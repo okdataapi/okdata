@@ -118,12 +118,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "zhihu.trends.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -180,3 +183,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Zhihu user answers](https://okdata.online/apis/zhihu/users/answers/list/): $0.002 per call · about 20 posts per page
 - [Zhihu user articles](https://okdata.online/apis/zhihu/users/articles/list/): $0.002 per call · about 20 articles per page
 - [Zhihu user pins](https://okdata.online/apis/zhihu/users/pins/list/): $0.002 per call · about 20 posts per page
+- [Zhihu topic search](https://okdata.online/apis/zhihu/topics/search/): $0.002 per call · about 20 results per page
+- [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/): $0.02 per call · about 10 results per page

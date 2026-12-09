@@ -38,7 +38,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `title` | string \| null | 标题（视频、笔记、文章才有）。 |
 | `text` | string | 文案、正文或简介，纯文本；文章为 Markdown。 |
 | `lang` | string \| null | 语言代码，平台给出或检测得到。 |
-| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间时为 null（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时），并列在 meta.unavailable 里。 |
+| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时）或某次回答里缺了时间（youtube.videos.get 偶尔会）时为 null，并列在 meta.unavailable 里。不会是空字符串。 |
 | `author` | AccountRef | 发布者。 |
 | `metrics` | Metrics | 抓取时的数据；平台不公开的为 null。 |
 | `images` | string[] \| null | 图文内容的图片地址。 |
@@ -154,12 +154,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "weibo.users.posts.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -214,4 +217,11 @@ console.log('cost: $' + body.meta.billing.amount);
 - [微博点赞用户](https://okdata.online/zh/apis/weibo/posts/likers/list/)：$0.002/次 · 每页约 50 个账号
 - [微博用户粉丝列表](https://okdata.online/zh/apis/weibo/users/followers/list/)：$0.002/次 · 每页约 20 个账号
 - [微博用户搜索](https://okdata.online/zh/apis/weibo/users/search/)：$0.002/次 · 每页约 20 个账号
-- [微博热搜榜（备用版）](https://okdata.online/zh/apis/weibo/backup/trends/list/)：$0.0025/次 · 每页约 50 条榜单
+- [微博用户视频](https://okdata.online/zh/apis/weibo/users/videos/list/)：$0.002/次 · 每页约 20 条视频
+- [微博视频转文字](https://okdata.online/zh/apis/weibo/videos/transcript/get/)：$0.044/次
+- [微博话题搜索](https://okdata.online/zh/apis/weibo/topics/search/)：$0.002/次 · 每页约 20 条结果
+- [微博转发列表](https://okdata.online/zh/apis/weibo/posts/reposts/list/)：$0.002/次 · 每页约 20 条帖子
+- [微博按时间段搜索](https://okdata.online/zh/apis/weibo/posts/timerange/search/)：$0.002/次 · 每页约 10 条帖子
+- [微博视频/图片文件地址](https://okdata.online/zh/apis/weibo/posts/media/get/)：$0.002/次
+- [微博分类热榜](https://okdata.online/zh/apis/weibo/hotspots/list/)：$0.002/次 · 每页约 50 条榜单
+- [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/)：$0.002/次

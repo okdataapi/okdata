@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douyin_shop/products/get/
 
 - **Endpoint**: `GET /v1/douyin_shop/products/get`
 - **ID**: `douyin_shop.products.get`
-- **Price**: $0.039 per call
+- **Price**: $0.052 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research
 
 ## Price
 
-One call costs $0.039 and returns one product. 1,000 lookups cost $39.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.052 and returns one product. 1,000 lookups cost $52.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -71,7 +71,7 @@ if body["code"] != "ok":
     raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
 
 row = body["data"]["item"]
-print(row["price"], row["currency"], row["sold"], row["title"][:60])
+print(row["id"], row["sold"], row["title"][:60])
 print("cost: $" + body["meta"]["billing"]["amount"])
 ```
 
@@ -90,7 +90,7 @@ const body = await res.json();
 if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
 
 const row = body.data.item;
-console.log(row.price, row.currency, row.sold, row.title.slice(0, 60));
+console.log(row.id, row.sold, row.title.slice(0, 60));
 console.log('cost: $' + body.meta.billing.amount);
 ```
 
@@ -108,7 +108,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 Or ask an agent that has the MCP server connected:
 
-> Use Douyin Shop product details and show the price range and the five best sellers, with links.
+> Use Douyin Shop product details and tell me how many this product has sold, its share of good reviews and which shop sells it.
 
 ## Response example
 
@@ -121,7 +121,7 @@ Or ask an agent that has the MCP server connected:
       "id": "3750620912119054828",
       "url": "https://haohuo.jinritemai.com/ecommerce/trade/detail/index.html?id=3750620912119054828",
       "title": "CLITON三档调速充电款手持电动打奶器",
-      "price": 17.9,
+      "price": null,
       "original_price": null,
       "currency": "CNY",
       "sold": 33199,
@@ -140,12 +140,15 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "douyin_shop.products.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.039",
+      "amount": "0.052",
       "currency": "USD",
-      "balance_after": "9.961"
+      "balance_after": "9.948"
     },
-    "unavailable": {},
+    "unavailable": {
+      "price": "capability"
+    },
     "cached": false,
     "replayed": false,
     "fetched_at": "2026-11-11T08:00:00Z"
@@ -161,7 +164,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douyin Shop product details API cost?
 
-One call costs $0.039 and returns one product. 1,000 lookups cost $39.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.052 and returns one product. 1,000 lookups cost $52.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Douyin Shop account, cookies or a QR login?
 
@@ -177,6 +180,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Douyin Shop endpoints
 
-- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.054 per call · about 30 products per page
-- [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/): $0.039 per call · about 20 reviews per page
-- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.043 per call · about 10 products per page
+- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.072 per call · about 30 products per page
+- [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/): $0.052 per call · about 20 reviews per page
+- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.058 per call · about 10 products per page
+- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.072 per call · about 8 results per page

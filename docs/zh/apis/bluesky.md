@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/bluesky/
 
-5 个接口，每次 $0.001 到 $0.001。地区：海外。不需要Bluesky账号或 Cookie。
+5 个接口，每次 $0.001。地区：海外。不需要Bluesky账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|

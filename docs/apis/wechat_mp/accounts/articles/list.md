@@ -39,7 +39,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 | `title` | string \| null | Title, where the platform has one (videos, notes, articles). |
 | `text` | string | Caption, body or description as plain text; articles come as Markdown. |
 | `lang` | string \| null | Language code, as reported or detected. |
-| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short), then listed in meta.unavailable. |
+| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short) or left it out of an answer (youtube.videos.get now and then), then listed in meta.unavailable. Never an empty string. |
 | `author` | AccountRef | Who posted it. |
 | `metrics` | Metrics | Counts at fetch time; a count the platform hides is null. |
 | `images` | string[] \| null | Image URLs for image posts and notes. |
@@ -73,7 +73,7 @@ if body["code"] != "ok":
     raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
 
 for row in body["data"]["items"]:
-    print(row["id"], row["published_at"], row["title"])
+    print(row["id"], row["published_at"], row["title"] or row["text"][:60])
 print("cost: $" + body["meta"]["billing"]["amount"])
 ```
 
@@ -92,7 +92,7 @@ const body = await res.json();
 if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
 
 for (const row of body.data.items) {
-  console.log(row.id, row.published_at, row.title);
+  console.log(row.id, row.published_at, row.title ?? row.text.slice(0, 60));
 }
 console.log('cost: $' + body.meta.billing.amount);
 ```
@@ -151,12 +151,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat_mp.accounts.articles.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.02",
       "currency": "USD",
@@ -208,7 +211,13 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/): $0.058 per account · at most $0.58 per call
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/): $0.02 per call
 - [Official Account profile](https://okdata.online/apis/wechat_mp/accounts/get/): $0.02 per call
-- [Official Account article comments](https://okdata.online/apis/wechat_mp/articles/comments/list/): $0.02 per call · about 20 comments per page
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/): $0.02 per call
-- [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/): $0.02 per call · about 3 comments per page
+- [Official Account article comments](https://okdata.online/apis/wechat_mp/articles/comments/list/): $0.03 per call · about 20 comments per page
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/): $0.03 per call
+- [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/): $0.03 per call · about 3 comments per page
 - [Official Account owner](https://okdata.online/apis/wechat_mp/accounts/owner/get/): $0.15 per call
+- [Huxuan Official Account search](https://okdata.online/apis/wechat_mp/huxuan/creators/search/): $0.143 per call · about 30 creators per page
+- [Huxuan Official Account profile](https://okdata.online/apis/wechat_mp/huxuan/creators/get/): $0.086 per call
+- [Huxuan Official Account articles](https://okdata.online/apis/wechat_mp/huxuan/creators/articles/list/): $0.143 per call · about 20 articles per page
+- [Huxuan Official Account article](https://okdata.online/apis/wechat_mp/huxuan/articles/get/): $0.086 per call
+- [Official Account article with stats](https://okdata.online/apis/wechat_mp/articles/full/get/): $0.058 per call
+- [WeChat popular articles](https://okdata.online/apis/wechat_mp/articles/trending/): $0.058 per call · about 50 articles per page

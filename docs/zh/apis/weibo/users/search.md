@@ -136,12 +136,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "weibo.users.search",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -192,4 +195,11 @@ console.log('cost: $' + body.meta.billing.amount);
 - [微博点赞用户](https://okdata.online/zh/apis/weibo/posts/likers/list/)：$0.002/次 · 每页约 50 个账号
 - [微博用户微博](https://okdata.online/zh/apis/weibo/users/posts/list/)：$0.002/次 · 每页约 20 条帖子
 - [微博用户粉丝列表](https://okdata.online/zh/apis/weibo/users/followers/list/)：$0.002/次 · 每页约 20 个账号
-- [微博热搜榜（备用版）](https://okdata.online/zh/apis/weibo/backup/trends/list/)：$0.0025/次 · 每页约 50 条榜单
+- [微博用户视频](https://okdata.online/zh/apis/weibo/users/videos/list/)：$0.002/次 · 每页约 20 条视频
+- [微博视频转文字](https://okdata.online/zh/apis/weibo/videos/transcript/get/)：$0.044/次
+- [微博话题搜索](https://okdata.online/zh/apis/weibo/topics/search/)：$0.002/次 · 每页约 20 条结果
+- [微博转发列表](https://okdata.online/zh/apis/weibo/posts/reposts/list/)：$0.002/次 · 每页约 20 条帖子
+- [微博按时间段搜索](https://okdata.online/zh/apis/weibo/posts/timerange/search/)：$0.002/次 · 每页约 10 条帖子
+- [微博视频/图片文件地址](https://okdata.online/zh/apis/weibo/posts/media/get/)：$0.002/次
+- [微博分类热榜](https://okdata.online/zh/apis/weibo/hotspots/list/)：$0.002/次 · 每页约 50 条榜单
+- [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/)：$0.002/次

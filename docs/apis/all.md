@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/all/
 
-1 endpoints, $0.03 to $0.03 per call. Region: Mainland China. No All platforms login or cookies needed.
+1 endpoint, $0.03 per call. Region: Mainland China. No All platforms login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|

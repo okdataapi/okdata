@@ -3,7 +3,7 @@
 /** no: the same request fails the same way. yes: retry. once: one more try. after_fix: change what problems says. same_key: resend with the same Idempotency-Key. */
 export type RetryAdvice = 'no' | 'yes' | 'once' | 'after_fix' | 'same_key';
 
-export const ERROR_CODES = ['invalid_params', 'max_price_exceeded', 'cursor_invalid', 'cursor_mismatch', 'unauthorized', 'insufficient_balance', 'key_budget_exceeded', 'account_suspended', 'key_scope_denied', 'unknown_endpoint', 'not_found', 'result_not_found', 'idempotency_conflict', 'call_in_progress', 'cursor_expired', 'result_expired', 'rate_limited', 'cost_cap_exceeded', 'uncharged_cost_limit', 'settlement_unknown', 'internal_error', 'upstream_failed', 'cursor_unavailable', 'upstream_busy', 'capability_paused', 'timeout'] as const;
+export const ERROR_CODES = ['invalid_params', 'max_price_exceeded', 'cursor_invalid', 'cursor_mismatch', 'unauthorized', 'insufficient_balance', 'key_budget_exceeded', 'account_suspended', 'key_scope_denied', 'unknown_endpoint', 'not_found', 'result_not_found', 'idempotency_conflict', 'call_in_progress', 'cursor_expired', 'result_expired', 'rate_limited', 'cost_cap_exceeded', 'uncharged_cost_limit', 'settlement_unknown', 'internal_error', 'fetch_failed', 'cursor_unavailable', 'busy', 'capability_paused', 'timeout'] as const;
 
 export type ErrorCode = (typeof ERROR_CODES)[number];
 
@@ -30,9 +30,9 @@ export const ERRORS: Readonly<Record<ErrorCode, { http: number; charged: false |
   uncharged_cost_limit: { http: 429, charged: false, retry: 'yes' },
   settlement_unknown: { http: 500, charged: null, retry: 'same_key' },
   internal_error: { http: 500, charged: false, retry: 'yes' },
-  upstream_failed: { http: 502, charged: false, retry: 'yes' },
+  fetch_failed: { http: 502, charged: false, retry: 'yes' },
   cursor_unavailable: { http: 502, charged: false, retry: 'yes' },
-  upstream_busy: { http: 503, charged: false, retry: 'yes' },
+  busy: { http: 503, charged: false, retry: 'yes' },
   capability_paused: { http: 503, charged: false, retry: 'yes' },
   timeout: { http: 504, charged: false, retry: 'yes' },
 };

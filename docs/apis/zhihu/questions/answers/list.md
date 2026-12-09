@@ -1,6 +1,6 @@
 # Zhihu question answers API
 
-> The first 20 answers to a question, by ID or link, in Zhihu's own order: the question as title, full text, author and their followers, upvotes, comments, saves and time posted. One page: there is no next.
+> The answers to a question, by ID or link, 20 a page in Zhihu's own order: the question as title, full text, author and their followers, upvotes, comments, saves and time posted. Page on with the cursor to read them all. A cursor here lasts 10 minutes, not a day, so page straight through.
 
 Canonical page: https://okdata.online/apis/zhihu/questions/answers/list/
 
@@ -21,6 +21,7 @@ One call costs $0.002 and returns one page of about 20 posts. Collecting 1,000 p
 |---|---|---|---|---|
 | `id` | string | no |  | The question ID (digits): the number after zhihu.com/question/. Give id or url. (e.g. `55043447`) |
 | `url` | string | no |  | The question link (an answer link under it works too): zhihu.com/question/…. (e.g. `https://www.zhihu.com/question/55043447`) |
+| `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
@@ -39,7 +40,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 | `title` | string \| null | Title, where the platform has one (videos, notes, articles). |
 | `text` | string | Caption, body or description as plain text; articles come as Markdown. |
 | `lang` | string \| null | Language code, as reported or detected. |
-| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short), then listed in meta.unavailable. |
+| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short) or left it out of an answer (youtube.videos.get now and then), then listed in meta.unavailable. Never an empty string. |
 | `author` | AccountRef | Who posted it. |
 | `metrics` | Metrics | Counts at fetch time; a count the platform hides is null. |
 | `images` | string[] \| null | Image URLs for image posts and notes. |
@@ -151,12 +152,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-11T08:10:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "zhihu.questions.answers.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -217,3 +221,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Zhihu user answers](https://okdata.online/apis/zhihu/users/answers/list/): $0.002 per call · about 20 posts per page
 - [Zhihu user articles](https://okdata.online/apis/zhihu/users/articles/list/): $0.002 per call · about 20 articles per page
 - [Zhihu user pins](https://okdata.online/apis/zhihu/users/pins/list/): $0.002 per call · about 20 posts per page
+- [Zhihu topic search](https://okdata.online/apis/zhihu/topics/search/): $0.002 per call · about 20 results per page
+- [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/): $0.02 per call · about 10 results per page

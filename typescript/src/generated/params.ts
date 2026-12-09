@@ -41,6 +41,10 @@ export type DouyinUsersGetParams = CommonParams & ExactlyOne<{
 export type DouyinUsersVideosListParams = CommonParams & {
   /** The account ID (sec_uid / user id as the platform uses it). Example: `MS4wLjABAAAA...`. */
   id: string;
+  /** Result order: latest is newest first; most_liked is the most liked first. Default `latest`. */
+  sort?: 'latest' | 'most_liked';
+  /** Which Douyin app to read the list from: lite (Douyin Lite, the default) or standard. Lite lists the newest videos completely; standard can lag behind or show only part of an account's videos. Default `lite`. */
+  app?: 'standard' | 'lite';
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
   cursor?: string;
 };
@@ -64,7 +68,10 @@ export type XiaohongshuNotesSearchParams = CommonParams & {
 };
 
 /** Parameters of Xiaohongshu note detail (`xiaohongshu.notes.get`). */
-export type XiaohongshuNotesGetParams = CommonParams & ExactlyOne<{
+export type XiaohongshuNotesGetParams = CommonParams & {
+  /** Optional: the note’s xsec_token, as in a note link from search results or the share sheet (…?xsec_token=…), or the ext.xsec_token of a note from note search. A url that already carries one needs nothing here. With it the note is read faster and more reliably. Example: `ABk3xYc0mD5aZ9T1qG8hVw2nE4pLrS6uJ0fKoI7bCyX1A=`. */
+  xsec_token?: string;
+} & ExactlyOne<{
   /** The note ID. Give id or url. Example: `6650a1b2000000001e00abcd`. */
   id: string;
   /** A share link or page URL; the ID is read from it. Example: `https://www.xiaohongshu.com/explore/6650a1b2000000001e00abcd`. */
@@ -734,7 +741,10 @@ export type ZhihuPostsSearchParams = CommonParams & {
 };
 
 /** Parameters of Zhihu question answers (`zhihu.questions.answers.list`). */
-export type ZhihuQuestionsAnswersListParams = CommonParams & ExactlyOne<{
+export type ZhihuQuestionsAnswersListParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
   /** The question ID (digits): the number after zhihu.com/question/. Give id or url. Example: `55043447`. */
   id: string;
   /** The question link (an answer link under it works too): zhihu.com/question/…. Example: `https://www.zhihu.com/question/55043447`. */
@@ -1187,7 +1197,10 @@ export type XiaohongshuKeywordsRelatedParams = CommonParams & {
 };
 
 /** Parameters of Xiaohongshu video note with its video (`xiaohongshu.videos.get`). */
-export type XiaohongshuVideosGetParams = CommonParams & ExactlyOne<{
+export type XiaohongshuVideosGetParams = CommonParams & {
+  /** Optional: the note’s xsec_token, as in a note link from search results or the share sheet (…?xsec_token=…), or the ext.xsec_token of a note from note search. A url that already carries one needs nothing here. With it the note is read faster and more reliably. Example: `ABk3xYc0mD5aZ9T1qG8hVw2nE4pLrS6uJ0fKoI7bCyX1A=`. */
+  xsec_token?: string;
+} & ExactlyOne<{
   /** The note ID (24 hex characters). Give id or url. Example: `6ae3fe46000000000f0275ad`. */
   id: string;
   /** A share link or page URL; the ID is read from it. Example: `https://www.xiaohongshu.com/explore/6ae3fe46000000000f0275ad`. */
@@ -1491,46 +1504,6 @@ export type WechatMiniprogramsSearchParams = CommonParams & {
   query: string;
 };
 
-/** Parameters of WeChat Channels account profile (backup) (`wechat_channels.backup.users.get`). */
-export type WechatChannelsBackupUsersGetParams = CommonParams & {
-  /** The account ID: starts with v2_ and ends with @finder. Find it with wechat_channels.users.search, or read a video's author.id. The sph… ID the app shows is not it. Example: `v2_060000231003b20faec8c6e4811dc1d4c602ee30b0771bbcf220c67926bb76ab7702ac335a53@finder`. */
-  id: string;
-};
-
-/** Parameters of WeChat Channels account videos (backup) (`wechat_channels.backup.users.videos.list`). */
-export type WechatChannelsBackupUsersVideosListParams = CommonParams & {
-  /** The account ID: starts with v2_ and ends with @finder. Find it with wechat_channels.users.search, or read a video's author.id. The sph… ID the app shows is not it. Example: `v2_060000231003b20faec8c6e4811dc1d4c602ee30b0771bbcf220c67926bb76ab7702ac335a53@finder`. */
-  id: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
-/** Parameters of WeChat Channels video search (backup) (`wechat_channels.backup.videos.search`). */
-export type WechatChannelsBackupVideosSearchParams = CommonParams & {
-  /** Keywords, as a person would type them into the platform search box. Example: `露营装备推荐`. */
-  query: string;
-  /** Result order. Default `relevance`. */
-  sort?: 'relevance' | 'latest' | 'popular';
-  /** Only videos from the last day, week or half year. */
-  published_within?: 'day' | 'week' | 'half_year';
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
-/** Parameters of WeChat Search articles and videos (backup) (`wechat.backup.posts.search`). */
-export type WechatBackupPostsSearchParams = CommonParams & {
-  /** Keywords, as a person would type them into the platform search box. Example: `咖啡店开业`. */
-  query: string;
-  /** Result order. Default `relevance`. */
-  sort?: 'relevance' | 'latest' | 'popular';
-  /** Only results from the last day, week or half year. */
-  published_within?: 'day' | 'week' | 'half_year';
-  /** Official Account articles only, or Channels videos only; both, mixed, when left out. */
-  type?: 'article' | 'video';
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
 /** Parameters of Telegram channel profile (`telegram.channels.get`). */
 export type TelegramChannelsGetParams = CommonParams & {
   /** The public channel's handle (what follows t.me/), with or without @. Example: `telegram`. */
@@ -1552,6 +1525,36 @@ export type TelegramMessagesGetParams = CommonParams & ExactlyOne<{
   /** The message link: t.me/<channel>/<number>. Example: `https://t.me/telegram/401`. */
   url: string;
 }>;
+
+/** Parameters of Pinterest pin search (`pinterest.pins.search`). */
+export type PinterestPinsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `camping checklist`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Pinterest pin detail (`pinterest.pins.get`). */
+export type PinterestPinsGetParams = CommonParams & ExactlyOne<{
+  /** The pin ID (digits): the number in a pinterest.com/pin/ link. Give id or url. Example: `1115626138982953197`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.pinterest.com/pin/1115626138982953197/`. */
+  url: string;
+}>;
+
+/** Parameters of Pinterest board pins (`pinterest.boards.pins.list`). */
+export type PinterestBoardsPinsListParams = CommonParams & {
+  /** The board link: pinterest.com/<account>/<board>/. Example: `https://www.pinterest.com/cozycampfireclub/camping-tips/`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Twitch clip detail (`twitch.clips.get`). */
+export type TwitchClipsGetParams = CommonParams & {
+  /** The clip link (twitch.tv/<channel>/clip/<slug> or clips.twitch.tv/<slug>), or just the slug. Example: `https://www.twitch.tv/staryuuki/clip/CloudySavageMarjoramRuleFive--ErzsYbE7UWvgCMQ`. */
+  url: string;
+};
 
 /** Parameters of YouTube comment replies (`youtube.comments.replies.list`). */
 export type YoutubeCommentsRepliesListParams = CommonParams & {
@@ -1799,43 +1802,6 @@ export type XCommunitiesMembersListParams = CommonParams & {
   cursor?: string;
 };
 
-/** Parameters of Douyin account videos (backup) (`douyin.backup.users.videos.list`). */
-export type DouyinBackupUsersVideosListParams = CommonParams & {
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-} & ExactlyOne<{
-  /** The account ID (the sec_uid, starting MS4w). With only the app’s short link, give it as url. Give id or url. Example: `MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4`. */
-  id: string;
-  /** The profile link the app copies (v.douyin.com/…), as it is: it is opened once to find the account. Example: `https://v.douyin.com/xxxxxx/`. */
-  url: string;
-}>;
-
-/** Parameters of Douyin video search (backup) (`douyin.backup.videos.search`). */
-export type DouyinBackupVideosSearchParams = CommonParams & {
-  /** Keywords, as a person would type them into the platform search box. Example: `露营`. */
-  query: string;
-  /** Douyin's own order (the default), newest first, or most liked first. Douyin does not rank a day's videos by likes: with published_within=day, each page comes back sorted by likes. Default `relevance`. */
-  sort?: 'relevance' | 'latest' | 'popular';
-  /** Only videos posted within the last day, week or half year; any time when left out. */
-  published_within?: 'day' | 'week' | 'half_year';
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
-/** Parameters of Weibo hot search (backup) (`weibo.backup.trends.list`). */
-export type WeiboBackupTrendsListParams = CommonParams & {
-  /** Which list: the hot search list is the only one. Default `hot_search`. */
-  board?: 'hot_search';
-};
-
-/** Parameters of Bilibili account videos (backup) (`bilibili.backup.users.videos.list`). */
-export type BilibiliBackupUsersVideosListParams = CommonParams & {
-  /** The user ID (mid, digits): the number after space.bilibili.com/ in a space link. Example: `8047632`. */
-  id: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
 /** Parameters of Amazon product search (`amazon.products.search`). */
 export type AmazonProductsSearchParams = CommonParams & {
   /** Keywords, as a person would type them into the platform search box. Example: `portable espresso maker`. */
@@ -1876,6 +1842,18 @@ export type AmazonBestsellersListParams = CommonParams & {
   list?: 'best_sellers' | 'new_releases' | 'movers_and_shakers' | 'most_wished_for' | 'gift_ideas';
   /** The Amazon store, by country: US (amazon.com, the default), GB (amazon.co.uk), DE, JP and others. Prices come in that store's currency. Default `US`. */
   country?: 'US' | 'GB' | 'DE' | 'FR' | 'IT' | 'ES' | 'NL' | 'BE' | 'PL' | 'SE' | 'CA' | 'MX' | 'BR' | 'AU' | 'JP' | 'IN' | 'SG' | 'AE' | 'SA' | 'TR' | 'EG' | 'CN';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Amazon category products (`amazon.categories.products.list`). */
+export type AmazonCategoriesProductsListParams = CommonParams & {
+  /** The category node ID: the digits after node= in an Amazon category link. Example: `289913`. */
+  id: string;
+  /** The Amazon store, by country: US (amazon.com, the default), GB (amazon.co.uk), DE, JP and others. Prices come in that store's currency. Default `US`. */
+  country?: 'US' | 'GB' | 'DE' | 'FR' | 'IT' | 'ES' | 'NL' | 'BE' | 'PL' | 'SE' | 'CA' | 'MX' | 'BR' | 'AU' | 'JP' | 'IN' | 'SG' | 'AE' | 'SA' | 'TR' | 'EG' | 'CN';
+  /** Amazon's order: relevance (the default), best selling, most reviewed, newest, or by price. Default `relevance`. */
+  sort?: 'relevance' | 'best_sellers' | 'reviews' | 'newest' | 'lowest_price' | 'highest_price';
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
   cursor?: string;
 };
@@ -2040,6 +2018,658 @@ export type DouyinShopShopsProductsListParams = CommonParams & {
   cursor?: string;
 };
 
+/** Parameters of JD.com product search (`jd.products.search`). */
+export type JdProductsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `咖啡磨豆机`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of JD.com product details (`jd.products.get`). */
+export type JdProductsGetParams = CommonParams & {
+  /** The JD.com product (SKU) ID: the number in an item.jd.com/<id>.html link. Example: `10239654878399`. */
+  id: string;
+};
+
+/** Parameters of JD.com product description (`jd.products.description.get`). */
+export type JdProductsDescriptionGetParams = CommonParams & {
+  /** The JD.com product (SKU) ID: the number in an item.jd.com/<id>.html link. Example: `10239654878399`. */
+  id: string;
+};
+
+/** Parameters of JD.com price (`jd.products.prices.get`). */
+export type JdProductsPricesGetParams = CommonParams & {
+  /** One JD.com product ID, as a one-item list (POST with a JSON body) or a plain value in a GET. Example: `10239654878399`. */
+  ids: readonly string[];
+};
+
+/** Parameters of JD.com shop products (`jd.shops.products.list`). */
+export type JdShopsProductsListParams = CommonParams & {
+  /** The JD.com shop ID: shop.id in search results or product details. Example: `269027491`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of 1688 image search (`alibaba_1688.products.search_by_image`). */
+export type Alibaba1688ProductsSearchByImageParams = CommonParams & {
+  /** A link to the picture (https). Pictures on alicdn.com (1688, Alibaba, Taobao images) work best; others may not be readable. Example: `https://cbu01.alicdn.com/img/ibank/O1CN01yu4CHd1a38H3thOC_!!2222843280068-0-cib.jpg`. */
+  image_url: string;
+  /** 1688's order (the default), best selling, or by price. Default `default`. */
+  sort?: 'default' | 'sales' | 'price_asc' | 'price_desc';
+  /** Lowest price in yuan, inclusive. Example: `50`. */
+  price_min?: string;
+  /** Highest price in yuan, inclusive. Example: `300`. */
+  price_max?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of 1688 cross-border product search (`alibaba_1688.cross_border.products.search`). */
+export type Alibaba1688CrossBorderProductsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `coffee grinder`. */
+  query: string;
+  /** Language of the titles: en (the default), zh (as listed), ru, vi, ja or ko. The Chinese title is in ext.title_original. Default `en`. */
+  language?: 'en' | 'zh' | 'ru' | 'vi' | 'ja' | 'ko';
+  /** 1688's order (the default), best selling, or by price. Default `default`. */
+  sort?: 'default' | 'sales' | 'price_asc' | 'price_desc';
+  /** Lowest price in yuan, inclusive. Example: `50`. */
+  price_min?: string;
+  /** Highest price in yuan, inclusive. Example: `300`. */
+  price_max?: string;
+  /** Only offers that support dropshipping (一件代发). Default `false`. */
+  dropshipping?: boolean;
+  /** Only offers with free shipping. Default `false`. */
+  free_shipping?: boolean;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of 1688 cross-border image search (`alibaba_1688.cross_border.products.search_by_image`). */
+export type Alibaba1688CrossBorderProductsSearchByImageParams = CommonParams & {
+  /** A link to the picture (https). Pictures on alicdn.com (1688, Alibaba, Taobao images) work best; others may not be readable. Example: `https://cbu01.alicdn.com/img/ibank/O1CN01yu4CHd1a38H3thOC_!!2222843280068-0-cib.jpg`. */
+  image_url: string;
+  /** Language of the titles: en (the default), zh (as listed), ru, vi, ja or ko. The Chinese title is in ext.title_original. Default `en`. */
+  language?: 'en' | 'zh' | 'ru' | 'vi' | 'ja' | 'ko';
+  /** 1688's order (the default), best selling, or by price. Default `default`. */
+  sort?: 'default' | 'sales' | 'price_asc' | 'price_desc';
+  /** Lowest price in yuan, inclusive. Example: `50`. */
+  price_min?: string;
+  /** Highest price in yuan, inclusive. Example: `300`. */
+  price_max?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of 1688 factory search (`alibaba_1688.factories.search`). */
+export type Alibaba1688FactoriesSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `咖啡机`. */
+  query: string;
+  /** 1688's order (the default) or by repurchase rate. Default `default`. */
+  sort?: 'default' | 'repurchase_rate';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of 1688 categories (`alibaba_1688.categories.list`). */
+export type Alibaba1688CategoriesListParams = CommonParams & {
+  /** A category ID, to list its sub-categories; leave out for the top level. Example: `54`. */
+  id?: string;
+};
+
+/** Parameters of 1688 category products (`alibaba_1688.categories.products.list`). */
+export type Alibaba1688CategoriesProductsListParams = CommonParams & {
+  /** The category ID, from alibaba_1688.categories.list. Example: `54`. */
+  id: string;
+  /** Language of the titles: zh (the default, as listed), en, ru, vi, ja or ko. Default `zh`. */
+  language?: 'en' | 'zh' | 'ru' | 'vi' | 'ja' | 'ko';
+  /** 1688's order (the default), best selling, or by price. Default `default`. */
+  sort?: 'default' | 'sales' | 'price_asc' | 'price_desc';
+  /** Lowest price in yuan, inclusive. Example: `50`. */
+  price_min?: string;
+  /** Highest price in yuan, inclusive. Example: `300`. */
+  price_max?: string;
+  /** Only offers that support dropshipping (一件代发). Default `false`. */
+  dropshipping?: boolean;
+  /** Only offers with free shipping. Default `false`. */
+  free_shipping?: boolean;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of 1688 supplier profile (`alibaba_1688.shops.get`). */
+export type Alibaba1688ShopsGetParams = CommonParams & {
+  /** The supplier's member ID, starting b2b-: the shop.id in search results or product details. Example: `b2b-2222843280068b7e78`. */
+  id: string;
+};
+
+/** Parameters of 1688 supplier categories (`alibaba_1688.shops.categories.list`). */
+export type Alibaba1688ShopsCategoriesListParams = CommonParams & {
+  /** The supplier's member ID, starting b2b-: the shop.id in search results or product details. Example: `b2b-2222843280068b7e78`. */
+  id: string;
+};
+
+/** Parameters of 1688 shipping fee (`alibaba_1688.products.shipping.get`). */
+export type Alibaba1688ProductsShippingGetParams = CommonParams & {
+  /** The 1688 offer ID: the number in detail.1688.com/offer/<id>.html. Example: `1083411694147`. */
+  id: string;
+  /** The province it ships to, in Chinese or pinyin: 广东, Guangdong, gd. Example: `广东`. */
+  province: string;
+  /** How many items. Default `1`. Example: `10`. */
+  quantity?: number;
+  /** Total weight in kg, for templates priced by weight. Example: `2.5`. */
+  weight_kg?: string;
+};
+
+/** Parameters of 1688 product detail images (`alibaba_1688.products.detail_images.get`). */
+export type Alibaba1688ProductsDetailImagesGetParams = CommonParams & {
+  /** The 1688 offer ID: the number in detail.1688.com/offer/<id>.html. Example: `1083411694147`. */
+  id: string;
+};
+
+/** Parameters of Taobao shop profile (`taobao.shops.get`). */
+export type TaobaoShopsGetParams = CommonParams & {
+  /** The seller ID (also called user ID): shop.id in a product's details or in search results. Example: `4219453987`. */
+  id: string;
+  /** The shop ID: ext.shop_id in a product's details, or the number in a shop<id>.taobao.com link. Example: `425752538`. */
+  shop_id: string;
+};
+
+/** Parameters of Taobao product Q&A (`taobao.products.questions.list`). */
+export type TaobaoProductsQuestionsListParams = CommonParams & {
+  /** The Taobao or Tmall item ID: the id= number in an item.taobao.com or detail.tmall.com link. Example: `708174321498`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Taobao product detail images (`taobao.products.detail_images.get`). */
+export type TaobaoProductsDetailImagesGetParams = CommonParams & {
+  /** The Taobao or Tmall item ID: the id= number in an item.taobao.com or detail.tmall.com link. Example: `708174321498`. */
+  id: string;
+};
+
+/** Parameters of Douyin Shop product variants (`douyin_shop.products.skus.list`). */
+export type DouyinShopProductsSkusListParams = CommonParams & {
+  /** The Douyin Shop product ID: the id= number in a haohuo.jinritemai.com link. Example: `3750620912119054828`. */
+  id: string;
+};
+
+/** Parameters of Facebook post search (`facebook.posts.search`). */
+export type FacebookPostsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `espresso machine`. */
+  query: string;
+  /** Earliest day, YYYY-MM-DD. Example: `2026-11-01`. */
+  start_date?: string;
+  /** Latest day, YYYY-MM-DD. Example: `2026-11-26`. */
+  end_date?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Facebook page ID lookup (`facebook.pages.get`). */
+export type FacebookPagesGetParams = CommonParams & {
+  /** The page path: the part after facebook.com/ (no scheme or host). Example: `NASA`. */
+  username: string;
+};
+
+/** Parameters of Facebook page posts (`facebook.pages.posts.list`). */
+export type FacebookPagesPostsListParams = CommonParams & {
+  /** The page's numeric ID: from facebook.pages.get, or author.id in search results. Example: `100044561550831`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Facebook post comments (`facebook.posts.comments.list`). */
+export type FacebookPostsCommentsListParams = CommonParams & {
+  /** The Facebook post ID: post_id in search results or a page's posts. Example: `1125054683483627`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Facebook comment replies (`facebook.comments.replies.list`). */
+export type FacebookCommentsRepliesListParams = CommonParams & {
+  /** The numeric post ID, as given to facebook.posts.comments.list. Example: `30295784360008218`. */
+  post_id: string;
+  /** The comment ID: id of a comment from facebook.posts.comments.list. Example: `Y29tbWVudDoxMTI1MDU0NjgzNDgzNjI3XzEyMzQ=`. */
+  id: string;
+  /** ext.expansion_token of the comment. Example: `MTpBUUhSWg==`. */
+  expansion_token: string;
+};
+
+/** Parameters of LinkedIn job search (`linkedin.jobs.search`). */
+export type LinkedinJobsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `data engineer`. */
+  query: string;
+  /** Where, as you would type it on LinkedIn (city, region or country). Example: `United States`. */
+  location?: string;
+  /** Only postings from this recent period. Default `all`. */
+  posted_within?: 'all' | 'today' | '3days' | 'week' | 'month';
+  /** Most relevant (the default) or newest first. Default `relevance`. */
+  sort?: 'relevance' | 'date';
+  /** Only remote jobs. Default `false`. */
+  remote_only?: boolean;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of LinkedIn job details (`linkedin.jobs.get`). */
+export type LinkedinJobsGetParams = CommonParams & {
+  /** The job ID: the number in linkedin.com/jobs/view/<id>, or id in job search results. Example: `4493232607`. */
+  id: string;
+};
+
+/** Parameters of LinkedIn company page (`linkedin.companies.get`). */
+export type LinkedinCompaniesGetParams = CommonParams & {
+  /** The company: its vanity name (the part after linkedin.com/company/) or its page URL. Example: `microsoft`. */
+  company: string;
+};
+
+/** Parameters of LinkedIn company jobs (`linkedin.companies.jobs.list`). */
+export type LinkedinCompaniesJobsListParams = CommonParams & {
+  /** The company: its vanity name (the part after linkedin.com/company/) or its page URL. Example: `microsoft`. */
+  company: string;
+  /** Only jobs matching these words. Example: `engineer`. */
+  query?: string;
+  /** Where, as you would type it on LinkedIn (city, region or country). Example: `United States`. */
+  location?: string;
+  /** Only postings from this recent period. Default `all`. */
+  posted_within?: 'all' | 'today' | '3days' | 'week' | 'month';
+  /** Most relevant (the default) or newest first. Default `relevance`. */
+  sort?: 'relevance' | 'date';
+  /** Only remote jobs. Default `false`. */
+  remote_only?: boolean;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douban hot movies (`douban.movies.trending`). */
+export type DoubanMoviesTrendingParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douban hot TV series (`douban.tv.trending`). */
+export type DoubanTvTrendingParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douban title details (`douban.titles.get`). */
+export type DoubanTitlesGetParams = CommonParams & {
+  /** The Douban subject ID: the number in movie.douban.com/subject/<id>/. Example: `37657706`. */
+  id: string;
+};
+
+/** Parameters of Douban long reviews (`douban.titles.reviews.list`). */
+export type DoubanTitlesReviewsListParams = CommonParams & {
+  /** The Douban subject ID: the number in movie.douban.com/subject/<id>/. Example: `37657706`. */
+  id: string;
+  /** Newest first (the default) or most popular. Default `time`. */
+  sort?: 'time' | 'hot';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douban review full text (`douban.reviews.get`). */
+export type DoubanReviewsGetParams = CommonParams & {
+  /** The review ID: id in douban.titles.reviews.list, or the number in movie.douban.com/review/<id>/. Example: `17051234`. */
+  id: string;
+};
+
+/** Parameters of Douban short comments (`douban.titles.comments.list`). */
+export type DoubanTitlesCommentsListParams = CommonParams & {
+  /** The Douban subject ID: the number in movie.douban.com/subject/<id>/. Example: `37657706`. */
+  id: string;
+  /** Newest first (the default) or by the latest ratings. Default `time`. */
+  sort?: 'time' | 'new_score';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of IMDb title details (`imdb.titles.get`). */
+export type ImdbTitlesGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb title basics (`imdb.titles.base.get`). */
+export type ImdbTitlesBaseGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb extended details (`imdb.titles.extended.get`). */
+export type ImdbTitlesExtendedGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb title overview (`imdb.titles.overview.get`). */
+export type ImdbTitlesOverviewGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb top cast and crew (`imdb.titles.credits.get`). */
+export type ImdbTitlesCreditsGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb plot (`imdb.titles.plot.get`). */
+export type ImdbTitlesPlotGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb "Did you know" (`imdb.titles.trivia.get`). */
+export type ImdbTitlesTriviaGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb critic reviews summary (`imdb.titles.critics.get`). */
+export type ImdbTitlesCriticsGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb awards summary (`imdb.titles.awards.get`). */
+export type ImdbTitlesAwardsGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb user reviews summary (`imdb.titles.user_reviews.get`). */
+export type ImdbTitlesUserReviewsGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb box office (`imdb.titles.box_office.get`). */
+export type ImdbTitlesBoxOfficeGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb release expectation (`imdb.titles.release.get`). */
+export type ImdbTitlesReleaseGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb countries of origin (`imdb.titles.countries.get`). */
+export type ImdbTitlesCountriesGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb contribution questions (`imdb.titles.contribution_questions.get`). */
+export type ImdbTitlesContributionQuestionsGetParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb "More like this" (`imdb.titles.similar.list`). */
+export type ImdbTitlesSimilarListParams = CommonParams & {
+  /** The IMDb title ID (tt…), as in imdb.com/title/<id>/. Example: `tt0111161`. */
+  id: string;
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb Top 250 (`imdb.charts.titles.list`). */
+export type ImdbChartsTitlesListParams = CommonParams & {
+  /** Top 250 films (the default) or TV series. Default `movies`. */
+  chart?: 'movies' | 'tv';
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb streaming picks (`imdb.streaming.titles.list`). */
+export type ImdbStreamingTitlesListParams = CommonParams & {
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of IMDb news (`imdb.news.list`). */
+export type ImdbNewsListParams = CommonParams & {
+  /** Which section. Default `top`. */
+  category?: 'top' | 'movie' | 'tv' | 'celebrity';
+  /** Language and country of the answer. Default `en_US`. */
+  lang?: 'en_US' | 'fr_CA' | 'fr_FR' | 'de_DE' | 'hi_IN' | 'it_IT' | 'pt_BR' | 'es_ES' | 'es_US' | 'es_MX';
+};
+
+/** Parameters of Youku video search (`youku.videos.search`). */
+export type YoukuVideosSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `庆余年`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Youku video details (`youku.videos.get`). */
+export type YoukuVideosGetParams = CommonParams & {
+  /** The Youku video ID: the part after id_ in a v.youku.com/v_show/id_<id>.html link. Example: `XNjUwOTgwMDc2NA==`. */
+  id: string;
+};
+
+/** Parameters of Youku creator account (`youku.users.get`). */
+export type YoukuUsersGetParams = CommonParams & {
+  /** The Youku UID: author.id in video results, or the part after /i/ in an i.youku.com link. Example: `UNTkyNzc1MjczNg==`. */
+  id: string;
+};
+
+/** Parameters of Huxuan Channels creator search (`wechat_channels.huxuan.creators.search`). */
+export type WechatChannelsHuxuanCreatorsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `美食`. */
+  query?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Huxuan Channels creator profile (`wechat_channels.huxuan.creators.get`). */
+export type WechatChannelsHuxuanCreatorsGetParams = CommonParams & {
+  /** The Huxuan Channels creator ID: id in the Huxuan creator search results. Example: `sphXVR2MMxMWqBb`. */
+  id: string;
+};
+
+/** Parameters of Huxuan Channels creator videos (`wechat_channels.huxuan.creators.videos.list`). */
+export type WechatChannelsHuxuanCreatorsVideosListParams = CommonParams & {
+  /** The Huxuan Channels creator ID: id in the Huxuan creator search results. Example: `sphXVR2MMxMWqBb`. */
+  id: string;
+  /** First day, YYYY-MM-DD. Example: `2026-10-27`. */
+  start_date: string;
+  /** Last day, YYYY-MM-DD. Example: `2026-11-26`. */
+  end_date: string;
+  /** Which videos. Default `all`. */
+  type?: 'all' | 'sponsored' | 'hot' | 'personal';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Huxuan Channels video metrics (`wechat_channels.huxuan.videos.get`). */
+export type WechatChannelsHuxuanVideosGetParams = CommonParams & {
+  /** The video's export ID (export/…): id in Huxuan video lists. Example: `export/UzFfBgAAxJSGGAh2RWzck8zT4DCMWdmDLYrHxZWJo4koHYTtuw`. */
+  id: string;
+};
+
+/** Parameters of Huxuan hot Channels videos (`wechat_channels.huxuan.videos.trending`). */
+export type WechatChannelsHuxuanVideosTrendingParams = CommonParams & {
+  /** Creator category. Default `all`. */
+  category?: 'all' | 'food' | 'lifestyle' | 'comedy' | 'emotion' | 'society' | 'humanities_arts' | 'drama' | 'entertainment' | 'technology' | 'finance' | 'film_tv_variety' | 'gaming' | 'parenting' | 'music' | 'travel' | 'sports' | 'science' | 'automotive' | 'education' | 'career' | 'health' | 'pets';
+  /** Order, highest first. Default `interactions`. */
+  sort?: 'interactions' | 'plays' | 'likes' | 'hearts' | 'comments' | 'shares';
+  /** Month, YYYY-MM; the latest when left out. Example: `2026-10`. */
+  month?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Huxuan Official Account search (`wechat_mp.huxuan.creators.search`). */
+export type WechatMpHuxuanCreatorsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `科技`. */
+  query?: string;
+  /** Fewest followers. Example: `10000`. */
+  followers_min?: string;
+  /** Most followers. Example: `500000`. */
+  followers_max?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Huxuan Official Account profile (`wechat_mp.huxuan.creators.get`). */
+export type WechatMpHuxuanCreatorsGetParams = CommonParams & {
+  /** The Huxuan Official Account ID: id in the Huxuan creator search results. Example: `wx53ae5982c506aaac`. */
+  id: string;
+};
+
+/** Parameters of Huxuan Official Account articles (`wechat_mp.huxuan.creators.articles.list`). */
+export type WechatMpHuxuanCreatorsArticlesListParams = CommonParams & {
+  /** The Huxuan Official Account ID: id in the Huxuan creator search results. Example: `wx53ae5982c506aaac`. */
+  id: string;
+  /** First day, YYYY-MM-DD. Example: `2026-10-27`. */
+  start_date: string;
+  /** Last day, YYYY-MM-DD. Example: `2026-11-26`. */
+  end_date: string;
+  /** Only titles with these words. Example: `AI`. */
+  query?: string;
+  /** All articles or sponsored ones. Default `all`. */
+  type?: 'all' | 'sponsored';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Huxuan Official Account article (`wechat_mp.huxuan.articles.get`). */
+export type WechatMpHuxuanArticlesGetParams = CommonParams & {
+  /** The article ID: id in wechat_mp.huxuan.creators.articles.list. Example: `2247483650_1`. */
+  id: string;
+};
+
+/** Parameters of Bilibili Huahuo creator search (`bilibili.huahuo.creators.search`). */
+export type BilibiliHuahuoCreatorsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `露营`. */
+  query: string;
+  /** What the query matches: the content the creator makes (the default), or names and UIDs (comma-separated). Default `content`. */
+  by?: 'content' | 'name';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili Huahuo creator profile (`bilibili.huahuo.creators.get`). */
+export type BilibiliHuahuoCreatorsGetParams = CommonParams & {
+  /** The Bilibili UID (mid) of the creator, as in space.bilibili.com/<mid>. Example: `546195`. */
+  id: string;
+};
+
+/** Parameters of Bilibili Huahuo follower history (`bilibili.huahuo.creators.followers.history`). */
+export type BilibiliHuahuoCreatorsFollowersHistoryParams = CommonParams & {
+  /** The Bilibili UID (mid) of the creator, as in space.bilibili.com/<mid>. Example: `546195`. */
+  id: string;
+};
+
+/** Parameters of Bilibili Huahuo similar creators (`bilibili.huahuo.creators.similar`). */
+export type BilibiliHuahuoCreatorsSimilarParams = CommonParams & {
+  /** The Bilibili UID (mid) of the creator, as in space.bilibili.com/<mid>. Example: `546195`. */
+  id: string;
+};
+
+/** Parameters of Bilibili Huahuo creator rankings (`bilibili.huahuo.creators.rankings`). */
+export type BilibiliHuahuoCreatorsRankingsParams = CommonParams & {
+  /** Which ranking: top creators (the default), best value, or rising stars. Default `top`. */
+  board?: 'top' | 'value' | 'rising';
+  /** A Huahuo ranking category in Chinese, e.g. 游戏 or 美妆; all categories when left out. Example: `游戏`. */
+  category?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Baidu Index: keyword search index (`baidu.index.keywords.history`). */
+export type BaiduIndexKeywordsHistoryParams = CommonParams & {
+  /** One keyword, up to 20 characters. Example: `露营`. */
+  keyword: string;
+  /** The day, as YYYY-MM-DD in China time; a past day. Example: `2026-12-01`. */
+  date: string;
+  /** A province or city in Chinese, e.g. 广东 or 深圳; the whole country when left out. Example: `广东`. */
+  region?: string;
+  /** Which searches: all (the default), PC or mobile. Default `all`. */
+  device?: 'all' | 'pc' | 'mobile';
+};
+
+/** Parameters of Baidu Tieba hot list (`baidu.tieba.trends.list`). */
+export type BaiduTiebaTrendsListParams = CommonParams;
+
+/** Parameters of Pipixia post search (`pipixia.posts.search`). */
+export type PipixiaPostsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `猫`. */
+  query: string;
+  /** All results (the default), videos, image posts, the most popular or the newest. Default `all`. */
+  type?: 'all' | 'video' | 'image' | 'hot' | 'new';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Pipixia post details (`pipixia.posts.get`). */
+export type PipixiaPostsGetParams = CommonParams & {
+  /** The Pipixia post ID (cell_id), as in h5.pipix.com/ppx/item/<id>. Example: `6830389315340622092`. */
+  id: string;
+};
+
+/** Parameters of Pipixia post comments (`pipixia.posts.comments.list`). */
+export type PipixiaPostsCommentsListParams = CommonParams & {
+  /** The Pipixia post ID (cell_id), as in h5.pipix.com/ppx/item/<id>. Example: `6830389315340622092`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Pipixia hot boards (`pipixia.posts.trending`). */
+export type PipixiaPostsTrendingParams = CommonParams & {
+  /** The god-comment board (the default) or the video board. Default `comments`. */
+  board?: 'comments' | 'videos';
+};
+
+/** Parameters of NetEase Cloud Music charts (`netease_music.charts.list`). */
+export type NeteaseMusicChartsListParams = CommonParams;
+
+/** Parameters of iQiyi video search (`iqiyi.videos.search`). */
+export type IqiyiVideosSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `狂飙`. */
+  query: string;
+};
+
 /** Parameters of Toutiao article (`toutiao.articles.get`). */
 export type ToutiaoArticlesGetParams = CommonParams & ExactlyOne<{
   /** The article ID: the digits after /article/ in its toutiao.com link. Give id or url. Example: `7450114952884503059`. */
@@ -2196,10 +2826,1612 @@ export type AppStoreAppsReviewsListParams = CommonParams & {
   url: string;
 }>;
 
+/** Parameters of Douyin live room (`douyin.live.rooms.get`). */
+export type DouyinLiveRoomsGetParams = CommonParams & ExactlyOne<{
+  /** The room number: the digits in a live.douyin.com/… link. It stays the same from one session to the next. Give id or url. Example: `80017709309`. */
+  id: string;
+  /** A live.douyin.com link to the room, as copied. Example: `https://live.douyin.com/80017709309`. */
+  url: string;
+}>;
+
+/** Parameters of Douyin account live status (`douyin.live.users.get`). */
+export type DouyinLiveUsersGetParams = CommonParams & ExactlyOne<{
+  /** The account ID (sec_uid, starts with MS4wLjAB), as douyin.users.get takes it. Give id or url. Example: `MS4wLjABAAAAcud_llwUN1kpfpzeb3Xqbq8nsRwU7lxVzg3OSv31hNMPz95UspEw1L53dX-UDrE4`. */
+  id: string;
+  /** A douyin.com/user/… profile link, as copied. Example: `https://www.douyin.com/user/MS4wLjABAAAAcud_llwUN1kpfpzeb3Xqbq8nsRwU7lxVzg3OSv31hNMPz95UspEw1L53dX-UDrE4`. */
+  url: string;
+}>;
+
+/** Parameters of Douyin live streamer boards (`douyin.live.streamers.trending`). */
+export type DouyinLiveStreamersTrendingParams = CommonParams & {
+  /** Which board: live selling by sales in a product category (the default), top entertainment or gaming streamers by followers and views, or the entertainment or gaming streamers who gained the most followers live. Default `sales`. */
+  board?: 'sales' | 'top_entertainment' | 'top_gaming' | 'rising_entertainment' | 'rising_gaming';
+  /** The latest daily, weekly or monthly board (the default is the day before). Default `day`. */
+  period?: 'day' | 'week' | 'month';
+  /** For board=sales: the product category (apparel, shoes, bags, beauty and fragrance, personal care, home and daily goods, appliances, phones and electronics, snacks, alcohol). Ignored by the other boards. Default `apparel`. */
+  category?: 'apparel' | 'shoes' | 'bags' | 'beauty' | 'personal_care' | 'home' | 'appliances' | 'electronics' | 'snacks' | 'alcohol';
+};
+
+/** Parameters of Douyin streamer live figures (`douyin.live.streamers.metrics`). */
+export type DouyinLiveStreamersMetricsParams = CommonParams & {
+  /** The Xingtu creator ID (digits): a douyin.live.streamers.trending or Xingtu creator search result's id; not the Douyin account ID. Example: `6835457055260672014`. */
+  id: string;
+  /** The period: the last 30 days (the default) or 90 days. Default `30d`. */
+  window?: '30d' | '90d';
+  /** Which sessions: all of them (the default), live selling, gaming or the rest. Default `all`. */
+  type?: 'all' | 'ecommerce' | 'gaming' | 'other';
+};
+
+/** Parameters of Kuaishou account live status (`kuaishou.live.users.get`). */
+export type KuaishouLiveUsersGetParams = CommonParams & {
+  /** The user ID (digits, not the Kuaishou handle), from a search or a video’s author.id. Example: `1386761321`. */
+  id: string;
+};
+
+/** Parameters of Kuaishou live boards (`kuaishou.live.rooms.trending`). */
+export type KuaishouLiveRoomsTrendingParams = CommonParams & {
+  /** Which board: overall (the default), shopping (live sellers), or one content board: music, dance, looks, folk arts, dating, gaming, anime, stories, group streams or nine-grid multi-host streams. Default `all`. */
+  board?: 'all' | 'shopping' | 'music' | 'dance' | 'looks' | 'folk_art' | 'dating' | 'gaming' | 'anime' | 'story' | 'group' | 'grid';
+};
+
+/** Parameters of WeChat Channels account live status (`wechat_channels.live.users.get`). */
+export type WechatChannelsLiveUsersGetParams = CommonParams & {
+  /** The account ID: starts with v2_ and ends with @finder. Find it with wechat_channels.users.search, or read a video's author.id. Example: `v2_060000231003b20faec8c7e78d10cad5c60ce835b07750c30d46f2375d2e2b76d9fd609427c4@finder`. */
+  id: string;
+};
+
+/** Parameters of Bilibili live room (`bilibili.live.rooms.get`). */
+export type BilibiliLiveRoomsGetParams = CommonParams & ExactlyOne<{
+  /** The room number, long or short: the digits in a live.bilibili.com/… link. Give id or url. Example: `7734200`. */
+  id: string;
+  /** A live.bilibili.com link to the room, as copied. Example: `https://live.bilibili.com/6`. */
+  url: string;
+}>;
+
+/** Parameters of Bilibili account live status (`bilibili.live.users.get`). */
+export type BilibiliLiveUsersGetParams = CommonParams & {
+  /** The user ID (mid, digits): the number after space.bilibili.com/ in a space link. Example: `50329118`. */
+  id: string;
+};
+
+/** Parameters of TikTok account LIVE status (`tiktok.live.users.get`). */
+export type TiktokLiveUsersGetParams = CommonParams & {
+  /** The handle, with or without @. Example: `maryruthorganics`. */
+  username: string;
+};
+
+/** Parameters of TikTok LIVE shopping bag (`tiktok.live.rooms.products.list`). */
+export type TiktokLiveRoomsProductsListParams = CommonParams & {
+  /** The room ID: tiktok.live.users.get answers with it as id. Example: `7709227937228163870`. */
+  id: string;
+  /** The host's user ID (digits): tiktok.live.users.get answers with it as host.id. Example: `6920301638717965317`. */
+  host_id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of TikTok LIVE shopping ranking (`tiktok.live.streamers.trending`). */
+export type TiktokLiveStreamersTrendingParams = CommonParams;
+
+/** Parameters of Twitch streamer live status (`twitch.live.users.get`). */
+export type TwitchLiveUsersGetParams = CommonParams & {
+  /** The Twitch handle (login): the part after twitch.tv/, with or without @. Example: `bobross`. */
+  username: string;
+};
+
+/** Parameters of Kuaishou shopping board: hot products (`kuaishou.live.products.trending`). */
+export type KuaishouLiveProductsTrendingParams = CommonParams;
+
+/** Parameters of WeChat Channels live room (`wechat_channels.live.rooms.get`). */
+export type WechatChannelsLiveRoomsGetParams = CommonParams & {
+  /** The live ID (digits): the id wechat_channels.live.users.get answers with while the account is live. Example: `1214317309080180172`. */
+  id: string;
+  /** The host's account ID (v2_…@finder), host.id of that same answer. Optional; it helps WeChat find the live. Example: `v2_060000231003b20faec8c7e78d10cad5c60ce835b07750c30d46f2375d2e2b76d9fd609427c4@finder`. */
+  host_id?: string;
+};
+
+/** Parameters of Douyin image post search (`douyin.image_posts.search`). */
+export type DouyinImagePostsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `露营`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin live search (`douyin.live.rooms.search`). */
+export type DouyinLiveRoomsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `露营`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili danmaku (`bilibili.videos.danmaku.list`). */
+export type BilibiliVideosDanmakuListParams = CommonParams & {
+  /** The video's BV ID. Example: `BV1k1x769Ehh`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google web search (`google.search`). */
+export type GoogleSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `best running shoes`. */
+  query: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+  /** A place to search from, by name, for local results (city, region, country). Example: `Austin, Texas, United States`. */
+  location?: string;
+  /** Results page, from 1 (1 to 10). Default `1`. Example: `1`. */
+  page?: number;
+};
+
+/** Parameters of Google News search (`google.news.search`). */
+export type GoogleNewsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `artificial intelligence`. */
+  query: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+};
+
+/** Parameters of Google Images search (`google.images.search`). */
+export type GoogleImagesSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `mountain landscape`. */
+  query: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google Shopping search (`google.shopping.search`). */
+export type GoogleShoppingSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `running shoes`. */
+  query: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google Maps place search (`google.maps.places.search`). */
+export type GoogleMapsPlacesSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `coffee shops in Austin`. */
+  query: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+  /** Where to search around, as @latitude,longitude,zoom (as in a Google Maps link); the place named in the query when left out. Example: `@30.2672,-97.7431,14z`. */
+  coordinates?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google Trends trending now (`google.trends.trending.list`). */
+export type GoogleTrendsTrendingListParams = CommonParams & {
+  /** Where, as a two-letter country code (US, GB, JP…), or a region code such as US-CA. Example: `US`. */
+  country: string;
+  /** Over the past 4, 24 (the default), 48 hours, or 168 (7 days). Default `4`. */
+  hours?: '4' | '24' | '48' | '168';
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+  /** How many, from the top (1 to 1,000; 100 by default). Default `100`. Example: `100`. */
+  limit?: number;
+};
+
+/** Parameters of Google search suggestions (`google.suggestions.list`). */
+export type GoogleSuggestionsListParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `coffee`. */
+  query: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+};
+
+/** Parameters of Google Videos search (`google.videos.search`). */
+export type GoogleVideosSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `cold brew coffee`. */
+  query: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+  /** Results page, from 1 (1 to 10). Default `1`. Example: `1`. */
+  page?: number;
+};
+
+/** Parameters of Google Scholar search (`google.scholar.search`). */
+export type GoogleScholarSearchParams = CommonParams & {
+  /** Keywords. Needed unless cites is given. Example: `crispr gene editing`. */
+  query?: string;
+  /** The works citing a paper: its cites_id from a result's ext.details. Example: `12717189107322062669`. */
+  cites?: string;
+  /** Published in or after this year. Example: `2020`. */
+  year_from?: string;
+  /** Published in or before this year. Example: `2026`. */
+  year_to?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+  /** Results page, from 1 (1 to 10). Default `1`. Example: `1`. */
+  page?: number;
+};
+
+/** Parameters of Google Patents search (`google.patents.search`). */
+export type GooglePatentsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `coffee grinder`. */
+  query: string;
+  /** Results page, from 1 (1 to 10). Default `1`. Example: `1`. */
+  page?: number;
+};
+
+/** Parameters of Google Jobs search (`google.jobs.search`). */
+export type GoogleJobsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `barista Boston`. */
+  query: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+  /** Only work-from-home jobs. Default `false`. */
+  remote_only?: boolean;
+};
+
+/** Parameters of Lemon8 post search (`lemon8.posts.search`). */
+export type Lemon8PostsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `skincare routine`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Lemon8 post detail (`lemon8.posts.get`). */
+export type Lemon8PostsGetParams = CommonParams & ExactlyOne<{
+  /** The post ID (digits): the number at the end of a lemon8-app.com post link. Give id or url. Give id or url. Example: `7472961575519879726`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.lemon8-app.com/@q8lyinne/7472961575519879726`. */
+  url: string;
+}>;
+
+/** Parameters of Lemon8 post comments (`lemon8.posts.comments.list`). */
+export type Lemon8PostsCommentsListParams = CommonParams & {
+  /** The post ID (digits). Example: `7472961575519879726`. */
+  id: string;
+  /** The post's author ID (ext.author_id in search or detail). Optional. Example: `6647650088318337030`. */
+  author_id?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Lemon8 hot searches (`lemon8.trends.list`). */
+export type Lemon8TrendsListParams = CommonParams;
+
+/** Parameters of Threads post search (`threads.posts.search`). */
+export type ThreadsPostsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `bitcoin`. */
+  query: string;
+};
+
+/** Parameters of Threads post detail (`threads.posts.get`). */
+export type ThreadsPostsGetParams = CommonParams & ExactlyOne<{
+  /** The post ID (digits) or its short code (DPVUglOjOUu, from the post link). Give id or url. Give id or url. Example: `3734981665899734318`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.threads.com/@taylorswift/post/DPVUglOjOUu`. */
+  url: string;
+}>;
+
+/** Parameters of Threads account posts (`threads.users.posts.list`). */
+export type ThreadsUsersPostsListParams = CommonParams & ExactlyOne<{
+  /** The account ID (digits), as author.id in other answers. Give id or username. Example: `63625256886`. */
+  id: string;
+  /** The handle, with or without @. Give id or username. Example: `zuck`. */
+  username: string;
+}>;
+
+/** Parameters of Threads post replies (`threads.posts.comments.list`). */
+export type ThreadsPostsCommentsListParams = CommonParams & ExactlyOne<{
+  /** The post ID (digits) or its short code (DPVUglOjOUu, from the post link). Give id or url. Give id or url. Example: `3734981665899734318`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.threads.com/@taylorswift/post/DPVUglOjOUu`. */
+  url: string;
+}>;
+
+/** Parameters of LinkedIn company posts (`linkedin.companies.posts.list`). */
+export type LinkedinCompaniesPostsListParams = CommonParams & {
+  /** The company: its vanity name (the part after linkedin.com/company/) or its page URL. Example: `microsoft`. */
+  company: string;
+  /** Newest first (the default) or top posts. Default `recent`. */
+  sort?: 'recent' | 'top';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of LinkedIn post detail (`linkedin.posts.get`). */
+export type LinkedinPostsGetParams = CommonParams & ExactlyOne<{
+  /** The activity number: the digits in urn:li:activity:<id>. Give id or url. Give id or url. Example: `7531891774206676992`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.linkedin.com/feed/update/urn:li:activity:7531891774206676992`. */
+  url: string;
+}>;
+
+/** Parameters of TikTok Shop hot sellers (`tiktok.shop.products.trending`). */
+export type TiktokShopProductsTrendingParams = CommonParams & {
+  /** The TikTok Shop country, Malaysia by default. The US, UK and Brazil boards are not offered. Default `MY`. */
+  country?: 'MY' | 'ID' | 'JP' | 'MX' | 'PH' | 'SG' | 'TH' | 'VN';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of TikTok Shop categories (`tiktok.shop.categories.list`). */
+export type TiktokShopCategoriesListParams = CommonParams & {
+  /** The TikTok Shop country, the US by default. Default `US`. */
+  country?: 'US' | 'SG' | 'MY' | 'PH' | 'TH' | 'VN' | 'ID' | 'JP' | 'MX';
+};
+
+/** Parameters of TikTok Shop category products (`tiktok.shop.categories.products.list`). */
+export type TiktokShopCategoriesProductsListParams = CommonParams & {
+  /** The category ID, from tiktok.shop.categories.list. Example: `601450`. */
+  id: string;
+  /** The TikTok Shop country, the US by default. Default `US`. */
+  country?: 'US' | 'SG' | 'MY' | 'PH' | 'TH' | 'VN' | 'ID' | 'JP' | 'MX';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Weibo account videos (`weibo.users.videos.list`). */
+export type WeiboUsersVideosListParams = CommonParams & {
+  /** The user ID (uid, digits): the number after weibo.com/u/ in a profile link. Example: `2803301701`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili video subtitles (`bilibili.videos.transcript.get`). */
+export type BilibiliVideosTranscriptGetParams = CommonParams & {
+  /** The video's BV ID. Example: `BV1KjoxBoEQJ`. */
+  id: string;
+  /** The subtitles' language code as Bilibili names it (zh, en, ai-zh); Chinese when left out. Example: `zh`. */
+  lang?: string;
+};
+
+/** Parameters of Douyin video transcript (`douyin.videos.transcript.get`). */
+export type DouyinVideosTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The video ID (aweme_id): the digits in a douyin.com/video/<id> link. Give id or url. Example: `7616698712974233253`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://v.douyin.com/xxxxxx/`. */
+  url: string;
+}>;
+
+/** Parameters of RedNote video transcript (`xiaohongshu.videos.transcript.get`). */
+export type XiaohongshuVideosTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The note ID: the 24 hex characters in a xiaohongshu.com/explore/<id> link. Give id or url. Example: `64c8df3b000000001700cdbc`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://xhslink.com/xxxxxx`. */
+  url: string;
+}>;
+
+/** Parameters of Kuaishou video transcript (`kuaishou.videos.transcript.get`). */
+export type KuaishouVideosTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The video ID: the 3x… part of a kuaishou.com/short-video/<id> link. Give id or url. Example: `3xv88urbnic5abk`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://v.kuaishou.com/xxxxxx`. */
+  url: string;
+}>;
+
+/** Parameters of Weibo video transcript (`weibo.videos.transcript.get`). */
+export type WeiboVideosTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The post ID (mid, digits) of a post with a video. Give id or url. Example: `5364174473401962`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://weibo.com/2803301701/QhXzW3Hc8`. */
+  url: string;
+}>;
+
+/** Parameters of Toutiao video transcript (`toutiao.videos.transcript.get`). */
+export type ToutiaoVideosTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The video ID (group_id, digits): the number in a toutiao.com/video/<id>/ link. Give id or url. Example: `7709296912726114854`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.toutiao.com/video/7709296912726114854/`. */
+  url: string;
+}>;
+
+/** Parameters of Xigua video transcript (`xigua.videos.transcript.get`). */
+export type XiguaVideosTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The video ID (digits): the number in an ixigua.com/<id> link. Give id or url. Example: `7709296912726114854`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.ixigua.com/7709296912726114854`. */
+  url: string;
+}>;
+
+/** Parameters of Bilibili video speech to text (`bilibili.videos.asr.get`). */
+export type BilibiliVideosAsrGetParams = CommonParams & ExactlyOne<{
+  /** The video's BV ID. Give id or url. Example: `BV1hR4y1b7Bs`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://b23.tv/xxxxxx`. */
+  url: string;
+}>;
+
+/** Parameters of TikTok video speech to text (`tiktok.videos.asr.get`). */
+export type TiktokVideosAsrGetParams = CommonParams & ExactlyOne<{
+  /** The video ID (digits). Give id or url. Example: `7704006704538717470`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://vm.tiktok.com/xxxxxx/`. */
+  url: string;
+}>;
+
+/** Parameters of X video transcript (`x.posts.transcript.get`). */
+export type XPostsTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The post ID: the digits after /status/ in a post link. Give id or url. Example: `2120202353907486826`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://x.com/OpenAI/status/2120202353907486826`. */
+  url: string;
+}>;
+
+/** Parameters of RedNote image note text (`xiaohongshu.notes.text.get`). */
+export type XiaohongshuNotesTextGetParams = CommonParams & {
+  /** The note ID: the 24 hex characters in a xiaohongshu.com/explore/<id> link. Example: `6a9f62200000000025036d65`. */
+  id: string;
+};
+
+/** Parameters of Douyin image post text (`douyin.notes.text.get`). */
+export type DouyinNotesTextGetParams = CommonParams & {
+  /** The post ID (aweme_id): the digits in a douyin.com/video/<id> or /note/<id> link. Example: `7438206207434411264`. */
+  id: string;
+};
+
+/** Parameters of RedNote video on-screen text (`xiaohongshu.videos.screen_text.get`). */
+export type XiaohongshuVideosScreenTextGetParams = CommonParams & {
+  /** The note ID: the 24 hex characters in a xiaohongshu.com/explore/<id> link. Example: `64c8df3b000000001700cdbc`. */
+  id: string;
+};
+
+/** Parameters of Douyin video on-screen text (`douyin.videos.screen_text.get`). */
+export type DouyinVideosScreenTextGetParams = CommonParams & {
+  /** The post ID (aweme_id): the digits in a douyin.com/video/<id> or /note/<id> link. Example: `7604304811723816059`. */
+  id: string;
+};
+
+/** Parameters of Xiaoyuzhou episode transcript (`xiaoyuzhou.episodes.transcript.get`). */
+export type XiaoyuzhouEpisodesTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The episode ID: the 24 characters after /episode/ in a 小宇宙 link. Give id or url. Example: `672b81326c53cd405a74f3b0`. */
+  id: string;
+  /** The 小宇宙 episode link (xiaoyuzhoufm.com/episode/<id>); the ID is read from it. Example: `https://www.xiaoyuzhoufm.com/episode/672b81326c53cd405a74f3b0`. */
+  url: string;
+}>;
+
+/** Parameters of Apple Podcasts episode transcript (`apple_podcasts.episodes.transcript.get`). */
+export type ApplePodcastsEpisodesTranscriptGetParams = CommonParams & {
+  /** The episode's Apple Podcasts link (Share > Copy Link): podcasts.apple.com/<country>/podcast/<show>/id<show ID>?i=<episode ID>. Example: `https://podcasts.apple.com/us/podcast/npr-news-now/id121493675?i=1000804328690`. */
+  url: string;
+};
+
+/** Parameters of Weibo topic search (`weibo.topics.search`). */
+export type WeiboTopicsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `新能源`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Weibo post reposts (`weibo.posts.reposts.list`). */
+export type WeiboPostsRepostsListParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The post ID (digits). Give id or url. Example: `5346245006857089`. */
+  id: string;
+  /** The post link as it is: weibo.com/<user>/… (digits or letters after it), m.weibo.cn/detail/… or m.weibo.cn/status/…. Example: `https://weibo.com/2803301701/RqVtdeh0m`. */
+  url: string;
+}>;
+
+/** Parameters of Weibo post search by date (`weibo.posts.timerange.search`). */
+export type WeiboPostsTimerangeSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `新能源`. */
+  query: string;
+  /** First day, YYYY-MM-DD, Beijing time. Example: `2026-11-28`. */
+  since: string;
+  /** Last day, YYYY-MM-DD, Beijing time (that day included). Example: `2026-11-29`. */
+  until: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili account search (`bilibili.users.search`). */
+export type BilibiliUsersSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `影视飓风`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin hashtag search (`douyin.hashtags.search`). */
+export type DouyinHashtagsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `露营`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin music search (`douyin.music.search`). */
+export type DouyinMusicSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `周杰伦`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin music detail (`douyin.music.get`). */
+export type DouyinMusicGetParams = CommonParams & {
+  /** The music ID (digits), from douyin.music.search or a video's music. Example: `7702032573224060979`. */
+  id: string;
+};
+
+/** Parameters of Zhihu topic search (`zhihu.topics.search`). */
+export type ZhihuTopicsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `人工智能`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Zhihu search suggestions (`zhihu.keywords.related`). */
+export type ZhihuKeywordsRelatedParams = CommonParams & {
+  /** One keyword. Example: `人工智能`. */
+  keyword: string;
+};
+
+/** Parameters of Douyin video and image files (`douyin.videos.media.get`). */
+export type DouyinVideosMediaGetParams = CommonParams & ExactlyOne<{
+  /** The post ID (aweme_id): the digits in a douyin.com/video/<id> or /note/<id> link. Give id or url. Example: `7616698712974233253`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://v.douyin.com/xxxxxx/`. */
+  url: string;
+}>;
+
+/** Parameters of Kuaishou video files (`kuaishou.videos.media.get`). */
+export type KuaishouVideosMediaGetParams = CommonParams & ExactlyOne<{
+  /** The video ID: the 3x… part of a kuaishou.com/short-video/<id> link. Give id or url. Example: `3xv88urbnic5abk`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://v.kuaishou.com/xxxxxx`. */
+  url: string;
+}>;
+
+/** Parameters of Weibo post video and image files (`weibo.posts.media.get`). */
+export type WeiboPostsMediaGetParams = CommonParams & ExactlyOne<{
+  /** The post ID (mid, digits). Give id or url. Example: `5364174473401962`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://weibo.com/2803301701/QhXzW3Hc8`. */
+  url: string;
+}>;
+
+/** Parameters of Bilibili video and audio tracks (`bilibili.videos.media.get`). */
+export type BilibiliVideosMediaGetParams = CommonParams & ExactlyOne<{
+  /** The video's BV ID. Give id or url. Example: `BV1hR4y1b7Bs`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://b23.tv/xxxxxx`. */
+  url: string;
+}>;
+
+/** Parameters of TikTok video files (`tiktok.videos.media.get`). */
+export type TiktokVideosMediaGetParams = CommonParams & ExactlyOne<{
+  /** The video ID (digits). Give id or url. Example: `7704006704538717470`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://vm.tiktok.com/xxxxxx/`. */
+  url: string;
+}>;
+
+/** Parameters of Instagram post and reel files (`instagram.posts.media.get`). */
+export type InstagramPostsMediaGetParams = CommonParams & ExactlyOne<{
+  /** The shortcode: what follows /p/ or /reel/ in the link. Give id or url. Example: `DeCPVhERA8e`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.instagram.com/p/DeCPVhERA8e/`. */
+  url: string;
+}>;
+
+/** Parameters of RedNote image note files (`xiaohongshu.notes.media.get`). */
+export type XiaohongshuNotesMediaGetParams = CommonParams & ExactlyOne<{
+  /** The note ID: the 24 hex characters in a xiaohongshu.com/explore/<id> link. Give id or url. Example: `6ae466bf0000000027017945`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.xiaohongshu.com/explore/6ae466bf0000000027017945`. */
+  url: string;
+}>;
+
+/** Parameters of RedNote video note files (`xiaohongshu.videos.media.get`). */
+export type XiaohongshuVideosMediaGetParams = CommonParams & ExactlyOne<{
+  /** The note ID: the 24 hex characters in a xiaohongshu.com/explore/<id> link. Give id or url. Example: `64c8df3b000000001700cdbc`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.xiaohongshu.com/explore/64c8df3b000000001700cdbc`. */
+  url: string;
+}>;
+
+/** Parameters of Official Account article with stats (`wechat_mp.articles.full.get`). */
+export type WechatMpArticlesFullGetParams = CommonParams & {
+  /** The article's long link, with __biz, mid, idx and sn (a short /s/ link is not accepted here). Example: `https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec`. */
+  url: string;
+};
+
+/** Parameters of Douyin hotspot boards (`douyin.hotspots.list`). */
+export type DouyinHotspotsListParams = CommonParams & {
+  /** Which board: the overall hotspot board (the default), the fastest-rising hotspots, the hot challenges, or the most-searched words of the last 24 hours. Default `total`. */
+  board?: 'total' | 'rising' | 'challenges' | 'searches';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin trending hashtags (`douyin.hashtags.trending`). */
+export type DouyinHashtagsTrendingParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin hot accounts (`douyin.users.trending`). */
+export type DouyinUsersTrendingParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin music chart (`douyin.music.trending`). */
+export type DouyinMusicTrendingParams = CommonParams;
+
+/** Parameters of Douyin videos using a sound (`douyin.music.videos.list`). */
+export type DouyinMusicVideosListParams = CommonParams & {
+  /** The music ID (digits), from douyin.music.get, douyin.music.trending or a video's music. Example: `7136850194742315016`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin collection detail (`douyin.mixes.get`). */
+export type DouyinMixesGetParams = CommonParams & {
+  /** The collection ID (digits): the number in a douyin.com/collection/… link. Example: `7302011174286002217`. */
+  id: string;
+};
+
+/** Parameters of Douyin collection videos (`douyin.mixes.videos.list`). */
+export type DouyinMixesVideosListParams = CommonParams & {
+  /** The collection ID (digits). Example: `7302011174286002217`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin short drama detail (`douyin.series.get`). */
+export type DouyinSeriesGetParams = CommonParams & {
+  /** The short drama ID (digits): the number in an iesdouyin.com/share/playlet/detail/… link. Example: `7703828515069626394`. */
+  id: string;
+};
+
+/** Parameters of Douyin short drama episodes (`douyin.series.videos.list`). */
+export type DouyinSeriesVideosListParams = CommonParams & {
+  /** The short drama ID (digits). Example: `7703828515069626394`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Kuaishou themed hot boards (`kuaishou.hotspots.list`). */
+export type KuaishouHotspotsListParams = CommonParams & {
+  /** Which board: entertainment (the default), society, useful (how-to and knowledge) or challenges. Default `entertainment`. */
+  board?: 'entertainment' | 'society' | 'useful' | 'challenges';
+};
+
+/** Parameters of Kuaishou brand board (`kuaishou.brands.trending`). */
+export type KuaishouBrandsTrendingParams = CommonParams & {
+  /** The industry: beauty (the default), apparel, auto, gaming, health, electronics, phones, appliances, baby or food_drink. Default `beauty`. */
+  category?: 'beauty' | 'apparel' | 'auto' | 'gaming' | 'health' | 'electronics' | 'phones' | 'appliances' | 'baby' | 'food_drink';
+};
+
+/** Parameters of Kuaishou music chart (`kuaishou.music.trending`). */
+export type KuaishouMusicTrendingParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Weibo category boards (`weibo.hotspots.list`). */
+export type WeiboHotspotsListParams = CommonParams & {
+  /** Which board: entertainment (the default), life or society. Default `entertainment`. */
+  board?: 'entertainment' | 'life' | 'society';
+};
+
+/** Parameters of Weibo AI search answer (`weibo.ai_answers.get`). */
+export type WeiboAiAnswersGetParams = CommonParams & {
+  /** A question or keyword, as typed into Weibo search. Example: `人工智能`. */
+  query: string;
+};
+
+/** Parameters of Shopee product search (`shopee.products.search`). */
+export type ShopeeProductsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `phone case`. */
+  query: string;
+  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br, mx, co or cl. Prices come in that market's currency. Default `id`. */
+  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx' | 'co' | 'cl';
+  /** Relevance (the default), best selling, newest, or price low to high or high to low. Default `relevance`. */
+  sort?: 'relevance' | 'popular' | 'newest' | 'price_asc' | 'price_desc';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Shopee product details (`shopee.products.get`). */
+export type ShopeeProductsGetParams = CommonParams & {
+  /** The Shopee product link, with the shop ID and item ID in it (i.<shop>.<item> or /product/<shop>/<item>). Example: `https://shopee.co.id/product/1033236584/27556328487`. */
+  url: string;
+};
+
+/** Parameters of Shopee product reviews (`shopee.products.reviews.list`). */
+export type ShopeeProductsReviewsListParams = CommonParams & {
+  /** The Shopee product link, with the shop ID and item ID in it (i.<shop>.<item> or /product/<shop>/<item>). Example: `https://shopee.co.id/product/1033236584/27556328487`. */
+  url: string;
+  /** Every star rating (the default) or only one, 1 to 5. Default `all`. */
+  rating?: 'all' | '1' | '2' | '3' | '4' | '5';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Shopee shop profile (`shopee.shops.get`). */
+export type ShopeeShopsGetParams = CommonParams & {
+  /** The shop: its username (with or without @), its numeric shop ID, or its link. Example: `xiaomi.official.id`. */
+  shop: string;
+  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br, mx, co or cl. Prices come in that market's currency. Default `id`. */
+  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx' | 'co' | 'cl';
+};
+
+/** Parameters of Shopee shop products (`shopee.shops.products.list`). */
+export type ShopeeShopsProductsListParams = CommonParams & {
+  /** The shop: its username (with or without @), its numeric shop ID, or its link. Example: `xiaomi.official.id`. */
+  shop: string;
+  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br, mx, co or cl. Prices come in that market's currency. Default `id`. */
+  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx' | 'co' | 'cl';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Shopee trending searches (`shopee.trends.list`). */
+export type ShopeeTrendsListParams = CommonParams;
+
+/** Parameters of eBay listing search (`ebay.products.search`). */
+export type EbayProductsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `vintage camera`. */
+  query: string;
+  /** The eBay site: ebay.com (the default), ebay.co.uk, ebay.de and others. Prices come in that site's currency. Default `ebay.com`. */
+  domain?: 'ebay.com' | 'ebay.co.uk' | 'ebay.de' | 'ebay.fr' | 'ebay.it' | 'ebay.es' | 'ebay.com.au' | 'ebay.ca';
+  /** Any condition (the default), new, used, refurbished, or for parts. Default `any`. */
+  condition?: 'any' | 'New' | 'Used' | 'Refurbished' | 'For parts or not working';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of eBay listing details (`ebay.products.get`). */
+export type EbayProductsGetParams = CommonParams & {
+  /** The listing link (any eBay site) or its 9-15 digit item number. Example: `https://www.ebay.com/itm/398334948909`. */
+  url: string;
+};
+
+/** Parameters of eBay sold listings (`ebay.products.sold.list`). */
+export type EbayProductsSoldListParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `vintage camera`. */
+  query: string;
+  /** How many days back to look: 30 (the default) or 7, 14, 60, 90. Default `30`. */
+  days?: '30' | '7' | '14' | '60' | '90';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of eBay seller listings (`ebay.shops.products.list`). */
+export type EbayShopsProductsListParams = CommonParams & {
+  /** The seller's eBay user name (not the store's display name). Example: `flip2gold`. */
+  seller: string;
+  /** The eBay site: ebay.com (the default), ebay.co.uk, ebay.de and others. Prices come in that site's currency. Default `ebay.com`. */
+  domain?: 'ebay.com' | 'ebay.co.uk' | 'ebay.de' | 'ebay.fr' | 'ebay.it' | 'ebay.es' | 'ebay.com.au' | 'ebay.ca';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Trustpilot company profile (`trustpilot.companies.get`). */
+export type TrustpilotCompaniesGetParams = CommonParams & {
+  /** The company's domain as Trustpilot lists it, e.g. www.amazon.com. Example: `www.amazon.com`. */
+  company: string;
+};
+
+/** Parameters of Trustpilot reviews (`trustpilot.companies.reviews.list`). */
+export type TrustpilotCompaniesReviewsListParams = CommonParams & {
+  /** The company's domain as Trustpilot lists it, e.g. www.amazon.com. Example: `www.amazon.com`. */
+  company: string;
+  /** Newest first (the default) or most relevant first. Default `recency`. */
+  sort?: 'recency' | 'relevance';
+  /** Every star rating (the default) or only one, 1 to 5. Default `all`. */
+  stars?: 'all' | '1' | '2' | '3' | '4' | '5';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of G2 software search (`g2.products.search`). */
+export type G2ProductsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `crm`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of G2 software profile (`g2.products.get`). */
+export type G2ProductsGetParams = CommonParams & {
+  /** The product's G2 link, https://www.g2.com/products/<slug>. Example: `https://www.g2.com/products/creatio-ai-crm`. */
+  url: string;
+};
+
+/** Parameters of G2 software reviews (`g2.products.reviews.list`). */
+export type G2ProductsReviewsListParams = CommonParams & {
+  /** The product's G2 link, https://www.g2.com/products/<slug>. Example: `https://www.g2.com/products/creatio-ai-crm`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Capterra software reviews (`capterra.products.reviews.list`). */
+export type CapterraProductsReviewsListParams = CommonParams & {
+  /** The product as Capterra names it in its link, e.g. slack. Example: `slack`. */
+  company: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Yelp business search (`yelp.places.search`). */
+export type YelpPlacesSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `pizza`. */
+  query: string;
+  /** The city or area, e.g. New York or San Francisco, CA. Example: `New York`. */
+  location: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Yelp business details (`yelp.places.get`). */
+export type YelpPlacesGetParams = CommonParams & {
+  /** The business's Yelp link, https://www.yelp.com/biz/<id>. Example: `https://www.yelp.com/biz/joes-pizza-new-york-148`. */
+  url: string;
+};
+
+/** Parameters of Yelp reviews (`yelp.places.reviews.list`). */
+export type YelpPlacesReviewsListParams = CommonParams & {
+  /** The business's Yelp link, https://www.yelp.com/biz/<id>. Example: `https://www.yelp.com/biz/joes-pizza-new-york-148`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Tripadvisor search (`tripadvisor.places.search`). */
+export type TripadvisorPlacesSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `eiffel tower`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Tripadvisor place details (`tripadvisor.places.get`). */
+export type TripadvisorPlacesGetParams = CommonParams & {
+  /** The place's Tripadvisor link. Example: `https://www.tripadvisor.com/Attraction_Review-g187147-d188151-Reviews-Eiffel_Tower-Paris_Ile_de_France.html`. */
+  url: string;
+};
+
+/** Parameters of Tripadvisor reviews (`tripadvisor.places.reviews.list`). */
+export type TripadvisorPlacesReviewsListParams = CommonParams & {
+  /** The place's Tripadvisor link. Example: `https://www.tripadvisor.com/Attraction_Review-g187147-d188151-Reviews-Eiffel_Tower-Paris_Ile_de_France.html`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google Play app search (`google_play.apps.search`). */
+export type GooglePlayAppsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `photo editor`. */
+  query: string;
+  /** The Google Play store, by country: us (the default), gb, de, jp and others. Prices and ratings follow it. Default `us`. */
+  country?: 'us' | 'gb' | 'de' | 'fr' | 'jp' | 'kr' | 'in' | 'br' | 'id' | 'mx' | 'ca' | 'au';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google Play app details (`google_play.apps.get`). */
+export type GooglePlayAppsGetParams = CommonParams & {
+  /** The package name: the id= in a Google Play link, e.g. com.spotify.music. Example: `com.spotify.music`. */
+  id: string;
+  /** The Google Play store, by country: us (the default), gb, de, jp and others. Prices and ratings follow it. Default `us`. */
+  country?: 'us' | 'gb' | 'de' | 'fr' | 'jp' | 'kr' | 'in' | 'br' | 'id' | 'mx' | 'ca' | 'au';
+};
+
+/** Parameters of Google Play reviews (`google_play.apps.reviews.list`). */
+export type GooglePlayAppsReviewsListParams = CommonParams & {
+  /** The package name: the id= in a Google Play link, e.g. com.spotify.music. Example: `com.spotify.music`. */
+  id: string;
+  /** The reviews' language: en (the default), zh, ja and others. Google Play picks reviews by language, not by country. Default `en`. */
+  language?: 'en' | 'zh' | 'ja' | 'ko' | 'de' | 'fr' | 'es' | 'pt' | 'id' | 'ru' | 'ar';
+  /** Newest first (the default) or highest rated first. Default `newest`. */
+  sort?: 'newest' | 'top_rated';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Website traffic (`similarweb.sites.get`). */
+export type SimilarwebSitesGetParams = CommonParams & {
+  /** The website's domain, without https:// or a path, e.g. notion.so. Example: `notion.so`. */
+  domain: string;
+};
+
+/** Parameters of Website audience (`similarweb.sites.audience.get`). */
+export type SimilarwebSitesAudienceGetParams = CommonParams & {
+  /** The website's domain, without https:// or a path, e.g. notion.so. Example: `notion.so`. */
+  domain: string;
+};
+
+/** Parameters of Similar websites (`similarweb.sites.competitors.list`). */
+export type SimilarwebSitesCompetitorsListParams = CommonParams & {
+  /** The website's domain, without https:// or a path, e.g. notion.so. Example: `notion.so`. */
+  domain: string;
+};
+
+/** Parameters of Walmart product search (`walmart.products.search`). */
+export type WalmartProductsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `air fryer`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Walmart product details (`walmart.products.get`). */
+export type WalmartProductsGetParams = CommonParams & {
+  /** The product's Walmart.com link (…/ip/<id>). Example: `https://www.walmart.com/ip/20665210020`. */
+  url: string;
+};
+
+/** Parameters of Walmart product reviews (`walmart.products.reviews.list`). */
+export type WalmartProductsReviewsListParams = CommonParams & {
+  /** The product's Walmart.com link (…/ip/<id>). Example: `https://www.walmart.com/ip/20665210020`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Etsy listing search (`etsy.products.search`). */
+export type EtsyProductsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `leather wallet`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Etsy listing details (`etsy.products.get`). */
+export type EtsyProductsGetParams = CommonParams & {
+  /** The listing's Etsy link. Example: `https://www.etsy.com/listing/1241528786/personalized-leather-rfid-wallet`. */
+  url: string;
+};
+
+/** Parameters of Etsy shop profile (`etsy.shops.get`). */
+export type EtsyShopsGetParams = CommonParams & {
+  /** The shop's name as in its Etsy link (etsy.com/shop/<name>). Example: `PremiumEngrave`. */
+  shop: string;
+};
+
+/** Parameters of Etsy shop reviews (`etsy.shops.reviews.list`). */
+export type EtsyShopsReviewsListParams = CommonParams & {
+  /** The shop's name as in its Etsy link (etsy.com/shop/<name>). Example: `PremiumEngrave`. */
+  shop: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Temu product search (`temu.products.search`). */
+export type TemuProductsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `phone holder`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Temu product details (`temu.products.get`). */
+export type TemuProductsGetParams = CommonParams & {
+  /** The product's Temu link (with goods_id). Example: `https://www.temu.com/goods.html?goods_id=601101771324728`. */
+  url: string;
+};
+
+/** Parameters of GitHub repository details (`github.repos.get`). */
+export type GithubReposGetParams = CommonParams & {
+  /** The repository's GitHub link, https://github.com/<owner>/<repo>. Example: `https://github.com/vercel/next.js`. */
+  url: string;
+};
+
+/** Parameters of GitHub account repositories (`github.users.repos.list`). */
+export type GithubUsersReposListParams = CommonParams & {
+  /** The account or organisation name, as in github.com/<name>. Example: `vercel`. */
+  username: string;
+  /** Recently updated first (the default), newest, recently pushed, or by name. Default `updated`. */
+  sort?: 'updated' | 'created' | 'pushed' | 'full_name';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of GitHub trending repositories (`github.repos.trending`). */
+export type GithubReposTrendingParams = CommonParams;
+
+/** Parameters of GitHub repository issues and pull requests (`github.repos.issues.list`). */
+export type GithubReposIssuesListParams = CommonParams & {
+  /** The repository's GitHub link, https://github.com/<owner>/<repo>. Example: `https://github.com/vercel/next.js`. */
+  url: string;
+  /** Open ones (the default), closed ones, or both. Default `open`. */
+  state?: 'open' | 'closed' | 'all';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of GitHub issue search (`github.issues.search`). */
+export type GithubIssuesSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `memory leak`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of GitHub issue comments (`github.issues.comments.list`). */
+export type GithubIssuesCommentsListParams = CommonParams & {
+  /** The issue or pull request link, …/issues/<n> or …/pull/<n>. Example: `https://github.com/vercel/next.js/pull/102851`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Dailymotion video search (`dailymotion.videos.search`). */
+export type DailymotionVideosSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `football`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Dailymotion video details (`dailymotion.videos.get`). */
+export type DailymotionVideosGetParams = CommonParams & {
+  /** The video's Dailymotion link, https://www.dailymotion.com/video/<id>. Example: `https://www.dailymotion.com/video/xc24gde`. */
+  url: string;
+};
+
+/** Parameters of Dailymotion video comments (`dailymotion.videos.comments.list`). */
+export type DailymotionVideosCommentsListParams = CommonParams & {
+  /** The video's Dailymotion link. Example: `https://www.dailymotion.com/video/xc24gde`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Dailymotion channel profile (`dailymotion.channels.get`). */
+export type DailymotionChannelsGetParams = CommonParams & {
+  /** The channel's Dailymotion link, https://www.dailymotion.com/<channel>. Example: `https://www.dailymotion.com/SportsGrid`. */
+  url: string;
+};
+
+/** Parameters of Dailymotion channel videos (`dailymotion.channels.videos.list`). */
+export type DailymotionChannelsVideosListParams = CommonParams & {
+  /** The channel's Dailymotion link. Example: `https://www.dailymotion.com/SportsGrid`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of SoundCloud track search (`soundcloud.tracks.search`). */
+export type SoundcloudTracksSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `lofi`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of SoundCloud track details (`soundcloud.tracks.get`). */
+export type SoundcloudTracksGetParams = CommonParams & {
+  /** The track's SoundCloud link, https://soundcloud.com/<artist>/<track>. Example: `https://soundcloud.com/forss/flickermood`. */
+  url: string;
+};
+
+/** Parameters of SoundCloud artist profile (`soundcloud.users.get`). */
+export type SoundcloudUsersGetParams = CommonParams & {
+  /** The artist's SoundCloud link, https://soundcloud.com/<artist>. Example: `https://soundcloud.com/forss`. */
+  url: string;
+};
+
+/** Parameters of Spotify track search (`spotify.tracks.search`). */
+export type SpotifyTracksSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `taylor swift`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Spotify track details (`spotify.tracks.get`). */
+export type SpotifyTracksGetParams = CommonParams & {
+  /** The song's Spotify link, https://open.spotify.com/track/<id>. Example: `https://open.spotify.com/track/0V3wPSX9ygBnCm8psDIegu`. */
+  url: string;
+};
+
+/** Parameters of Spotify artist profile (`spotify.artists.get`). */
+export type SpotifyArtistsGetParams = CommonParams & {
+  /** The artist's Spotify link, https://open.spotify.com/artist/<id>. Example: `https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02`. */
+  url: string;
+};
+
+/** Parameters of Medium articles by tag (`medium.tags.posts.list`). */
+export type MediumTagsPostsListParams = CommonParams & {
+  /** The tag as in its Medium link, medium.com/tag/<tag>, e.g. programming. Example: `programming`. */
+  tag: string;
+};
+
+/** Parameters of Medium author articles (`medium.users.posts.list`). */
+export type MediumUsersPostsListParams = CommonParams & {
+  /** The author's Medium handle, as in medium.com/@<handle>. Example: `ev`. */
+  username: string;
+};
+
+/** Parameters of Medium publication articles (`medium.publications.posts.list`). */
+export type MediumPublicationsPostsListParams = CommonParams & {
+  /** The publication as in its Medium link, medium.com/<publication>. Example: `towards-data-science`. */
+  publication: string;
+};
+
+/** Parameters of Substack newsletter search (`substack.publications.search`). */
+export type SubstackPublicationsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `artificial intelligence`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Substack newsletter profile (`substack.publications.get`). */
+export type SubstackPublicationsGetParams = CommonParams & {
+  /** The newsletter's link, https://<name>.substack.com. Example: `https://lenny.substack.com`. */
+  url: string;
+};
+
+/** Parameters of Substack newsletter posts (`substack.publications.posts.list`). */
+export type SubstackPublicationsPostsListParams = CommonParams & {
+  /** The newsletter's link, its substack.com address or its own domain. Example: `https://www.lennysnewsletter.com`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Substack post details (`substack.posts.get`). */
+export type SubstackPostsGetParams = CommonParams & {
+  /** The post's link, …/p/<slug>. Example: `https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone`. */
+  url: string;
+};
+
+/** Parameters of Substack post comments (`substack.posts.comments.list`). */
+export type SubstackPostsCommentsListParams = CommonParams & {
+  /** The post's link, …/p/<slug>. Example: `https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Naver blog search (`naver.posts.search`). */
+export type NaverPostsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `서울 맛집`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Naver blog post details (`naver.posts.get`). */
+export type NaverPostsGetParams = CommonParams & {
+  /** The post's link, https://blog.naver.com/<blog>/<post number>. Example: `https://blog.naver.com/villt/224467133507`. */
+  url: string;
+};
+
+/** Parameters of Naver blog post comments (`naver.posts.comments.list`). */
+export type NaverPostsCommentsListParams = CommonParams & {
+  /** The post's link, https://blog.naver.com/<blog>/<post number>. Example: `https://blog.naver.com/villt/224467133507`. */
+  url: string;
+};
+
+/** Parameters of Booking.com hotel search (`booking.hotels.search`). */
+export type BookingHotelsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `Paris`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Booking.com hotel details (`booking.hotels.get`). */
+export type BookingHotelsGetParams = CommonParams & {
+  /** The property's Booking.com link, https://www.booking.com/hotel/<country>/<name>.html. Example: `https://www.booking.com/hotel/fr/confidential-room-3-a-stones-throw-from-the-louvre.en-gb.html`. */
+  url: string;
+};
+
+/** Parameters of Booking.com guest reviews (`booking.hotels.reviews.list`). */
+export type BookingHotelsReviewsListParams = CommonParams & {
+  /** The property's Booking.com link. Example: `https://www.booking.com/hotel/fr/confidential-room-3-a-stones-throw-from-the-louvre.en-gb.html`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Glassdoor company search (`glassdoor.companies.search`). */
+export type GlassdoorCompaniesSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `Google`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Glassdoor company profile (`glassdoor.companies.get`). */
+export type GlassdoorCompaniesGetParams = CommonParams & {
+  /** The company's Glassdoor link (its overview, reviews or salaries page). Example: `https://www.glassdoor.com/Overview/Working-at-Google-EI_IE9079.11,17.htm`. */
+  url: string;
+};
+
+/** Parameters of Glassdoor employee reviews (`glassdoor.companies.reviews.list`). */
+export type GlassdoorCompaniesReviewsListParams = CommonParams & {
+  /** The company's Glassdoor link. Example: `https://www.glassdoor.com/Overview/Working-at-Google-EI_IE9079.11,17.htm`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Glassdoor salaries by job title (`glassdoor.companies.salaries.list`). */
+export type GlassdoorCompaniesSalariesListParams = CommonParams & {
+  /** The company's Glassdoor link. Example: `https://www.glassdoor.com/Overview/Working-at-Google-EI_IE9079.11,17.htm`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Glassdoor company job openings (`glassdoor.companies.jobs.list`). */
+export type GlassdoorCompaniesJobsListParams = CommonParams & {
+  /** The company's Glassdoor link. Example: `https://www.glassdoor.com/Overview/Working-at-Google-EI_IE9079.11,17.htm`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Indeed job search (`indeed.jobs.search`). */
+export type IndeedJobsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `data analyst`. */
+  query: string;
+  /** A city, state or "Remote", as on Indeed. Example: `New York, NY`. */
+  location?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Indeed company reviews (`indeed.companies.reviews.list`). */
+export type IndeedCompaniesReviewsListParams = CommonParams & {
+  /** The company as in its Indeed link, indeed.com/cmp/<company>. Example: `Google`. */
+  company: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Indeed salaries by job title (`indeed.companies.salaries.list`). */
+export type IndeedCompaniesSalariesListParams = CommonParams & {
+  /** The company as in its Indeed link, indeed.com/cmp/<company>. Example: `Google`. */
+  company: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Airbnb listing search (`airbnb.listings.search`). */
+export type AirbnbListingsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `Lisbon`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Airbnb listing details (`airbnb.listings.get`). */
+export type AirbnbListingsGetParams = CommonParams & {
+  /** The listing's Airbnb link, https://www.airbnb.com/rooms/<id>. Example: `https://www.airbnb.com/rooms/20669368`. */
+  url: string;
+};
+
+/** Parameters of Airbnb guest reviews (`airbnb.listings.reviews.list`). */
+export type AirbnbListingsReviewsListParams = CommonParams & {
+  /** The listing's Airbnb link. Example: `https://www.airbnb.com/rooms/20669368`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Product Hunt top launches (`producthunt.products.trending`). */
+export type ProducthuntProductsTrendingParams = CommonParams & {
+  /** The launches of the last day (the default), week or month. Default `1`. */
+  days?: '1' | '7' | '30';
+};
+
+/** Parameters of Product Hunt product details (`producthunt.products.get`). */
+export type ProducthuntProductsGetParams = CommonParams & {
+  /** The product's Product Hunt link, https://www.producthunt.com/products/<slug>. Example: `https://www.producthunt.com/products/notion`. */
+  url: string;
+};
+
+/** Parameters of Product Hunt product reviews (`producthunt.products.reviews.list`). */
+export type ProducthuntProductsReviewsListParams = CommonParams & {
+  /** The product's Product Hunt link. Example: `https://www.producthunt.com/products/notion`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Quora question search (`quora.questions.search`). */
+export type QuoraQuestionsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `remote work`. */
+  query: string;
+  /** Any time (the default), or the last day, week, month or year. Default `all`. */
+  date_range?: 'all' | 'day' | 'week' | 'month' | 'year';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Quora answer search (`quora.answers.search`). */
+export type QuoraAnswersSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `remote work`. */
+  query: string;
+  /** Any time (the default), or the last day, week, month or year. Default `all`. */
+  date_range?: 'all' | 'day' | 'week' | 'month' | 'year';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
 /** Parameters of All hot lists in one call (`all.trends.list`). */
 export type AllTrendsListParams = CommonParams & {
   /** Comma-separated platforms to include, any of weibo, zhihu, baidu, toutiao, douyin, bilibili, xiaohongshu, kuaishou; all of them when left out. Example: `weibo,zhihu,douyin`. */
   platforms?: string;
   /** Entries per platform, from its top (1 to 50; 10 by default). Default `10`. Example: `10`. */
   limit?: number;
+};
+
+/** Parameters of TikTok trending hashtags (`tiktok.trends.hashtags.list`). */
+export type TiktokTrendsHashtagsListParams = CommonParams & {
+  /** The country whose board to read (two-letter code). US by default. Default `US`. */
+  country?: 'US' | 'GB' | 'CA' | 'AU' | 'DE' | 'FR' | 'IT' | 'ES' | 'JP' | 'KR' | 'TW' | 'ID' | 'MY' | 'PH' | 'SG' | 'TH' | 'VN' | 'BR' | 'MX' | 'AR' | 'CO' | 'TR' | 'SA' | 'AE' | 'EG' | 'IL' | 'ZA';
+  /** The period counted: 7 days (the default), 30 or 90. Default `7d`. */
+  period?: '7d' | '30d' | '90d';
+  /** Only one industry: its top 3 hashtags. Leave out for all. */
+  industry?: 'apparel' | 'appliances' | 'apps' | 'baby' | 'beauty' | 'business_services' | 'education' | 'finance' | 'food' | 'games' | 'health' | 'home_improvement' | 'household' | 'news_entertainment' | 'pets' | 'sports' | 'tech' | 'travel' | 'vehicles';
+};
+
+/** Parameters of TikTok music chart (`tiktok.trends.music.list`). */
+export type TiktokTrendsMusicListParams = CommonParams & {
+  /** Top 50 (the default) or Viral 50. Default `top50`. */
+  chart?: 'top50' | 'viral50';
+};
+
+/** Parameters of TikTok hashtag search (`tiktok.hashtags.search`). */
+export type TiktokHashtagsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `skincare`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of TikTok music search (`tiktok.music.search`). */
+export type TiktokMusicSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `espresso`. */
+  query: string;
+};
+
+/** Parameters of TikTok music detail (`tiktok.music.get`). */
+export type TiktokMusicGetParams = CommonParams & {
+  /** The music ID (digits): the id of a music search or chart result, or the number at the end of a tiktok.com/music/ link. Example: `7689586231114942470`. */
+  id: string;
+};
+
+/** Parameters of TikTok videos using a sound (`tiktok.music.videos.list`). */
+export type TiktokMusicVideosListParams = CommonParams & {
+  /** The music ID (digits). Example: `7689586231114942470`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of TikTok trending searches (`tiktok.trends.keywords.list`). */
+export type TiktokTrendsKeywordsListParams = CommonParams;
+
+/** Parameters of Instagram Reels search (`instagram.reels.search`). */
+export type InstagramReelsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `skincare`. */
+  query: string;
+};
+
+/** Parameters of Instagram hashtag search (`instagram.hashtags.search`). */
+export type InstagramHashtagsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `skincare`. */
+  query: string;
+};
+
+/** Parameters of Instagram posts at a place (`instagram.locations.posts.list`). */
+export type InstagramLocationsPostsListParams = CommonParams & {
+  /** The location ID (digits), from an instagram.com/explore/locations/<id>/ link. Example: `212988663`. */
+  id: string;
+  /** Newest first (the default) or top posts. Default `recent`. */
+  sort?: 'recent' | 'top';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of YouTube Shorts search (`youtube.shorts.search`). */
+export type YoutubeShortsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `skincare`. */
+  query: string;
+  /** Most relevant (the default), most viewed or newest. Default `relevance`. */
+  sort?: 'relevance' | 'views' | 'latest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of YouTube channel playlists (`youtube.channels.playlists.list`). */
+export type YoutubeChannelsPlaylistsListParams = CommonParams & {
+  /** The channel ID, starting with UC. Example: `UCLA_DiR1FfKNvjuUpBHmylQ`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of YouTube playlist videos (`youtube.playlists.videos.list`). */
+export type YoutubePlaylistsVideosListParams = CommonParams & {
+  /** The playlist ID (what follows list= in its link). Example: `PLF98rxtslw6s`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of YouTube related videos (`youtube.videos.related.list`). */
+export type YoutubeVideosRelatedListParams = CommonParams & {
+  /** The video ID (11 characters) or its link. Example: `dQw4w9WgXcQ`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of YouTube search suggestions (`youtube.suggestions.list`). */
+export type YoutubeSuggestionsListParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `skincare`. */
+  query: string;
+};
+
+/** Parameters of Threads profile (`threads.users.get`). */
+export type ThreadsUsersGetParams = CommonParams & {
+  /** The handle, with or without @. Example: `zuck`. */
+  username: string;
+};
+
+/** Parameters of Threads account search (`threads.users.search`). */
+export type ThreadsUsersSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `coffee`. */
+  query: string;
+};
+
+/** Parameters of Threads trending now (`threads.trends.list`). */
+export type ThreadsTrendsListParams = CommonParams;
+
+/** Parameters of Threads topic posts (`threads.topics.posts.list`). */
+export type ThreadsTopicsPostsListParams = CommonParams & {
+  /** The topic name, with or without #. Example: `bakingthreads`. */
+  name: string;
+  /** Top posts (the default) or newest. Default `top`. */
+  sort?: 'top' | 'recent';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Telegram search in a channel (`telegram.channels.messages.search`). */
+export type TelegramChannelsMessagesSearchParams = CommonParams & {
+  /** The channel's username (what follows t.me/), with or without @. Example: `durov`. */
+  username: string;
+  /** Keywords, as a person would type them into the platform search box. Example: `telegram`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of X account media posts (`x.users.media.list`). */
+export type XUsersMediaListParams = CommonParams & {
+  /** The handle, with or without @. Example: `NASA`. */
+  username: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of X account replies (`x.users.replies.list`). */
+export type XUsersRepliesListParams = CommonParams & {
+  /** The handle, with or without @. Example: `NASA`. */
+  username: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google Maps place detail (`google.maps.places.get`). */
+export type GoogleMapsPlacesGetParams = CommonParams & {
+  /** The place on Google Maps: the url of a google.maps.places.search result (it carries the place ID), or a maps link with query_place_id. Example: `https://www.google.com/maps/search/?api=1&query=Caffe%20Umbria&query_place_id=ChIJsQ9HCbEsDogRQOVaQvA1-hs`. */
+  url: string;
+};
+
+/** Parameters of Google Maps reviews (`google.maps.places.reviews.list`). */
+export type GoogleMapsPlacesReviewsListParams = CommonParams & {
+  /** The place on Google Maps: the url of a google.maps.places.search result (it carries the place ID), or a maps link with query_place_id. Example: `https://www.google.com/maps/search/?api=1&query=Caffe%20Umbria&query_place_id=ChIJsQ9HCbEsDogRQOVaQvA1-hs`. */
+  url: string;
+  /** Newest first (the default) or most relevant. Default `newest`. */
+  sort?: 'newest' | 'relevance';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Amazon product offers (`amazon.products.offers.list`). */
+export type AmazonProductsOffersListParams = CommonParams & {
+  /** The product ASIN (10 letters and digits) or its amazon.com link. Example: `B0C2JXSHSK`. */
+  id: string;
+};
+
+/** Parameters of Amazon seller products (`amazon.sellers.products.list`). */
+export type AmazonSellersProductsListParams = CommonParams & {
+  /** The seller ID (starts with A), or its seller page link. Example: `AH1YFAUS3NHX2`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Amazon product stock (`amazon.products.stock.get`). */
+export type AmazonProductsStockGetParams = CommonParams & {
+  /** The product ASIN (10 letters and digits) or its amazon.com link. Example: `B0C2JXSHSK`. */
+  id: string;
+};
+
+/** Parameters of Amazon keyword search volume (`amazon.keywords.volume.list`). */
+export type AmazonKeywordsVolumeListParams = CommonParams & {
+  /** The keywords, comma-separated (1-20, each up to 80 characters). Example: `yoga mat,water bottle`. */
+  query: string;
+};
+
+/** Parameters of Lemon8 topic (`lemon8.topics.get`). */
+export type Lemon8TopicsGetParams = CommonParams & {
+  /** The topic ID (digits), from a lemon8-app.com/topic/<id> link. Example: `7174447913778593798`. */
+  id: string;
+};
+
+/** Parameters of LinkedIn post search (`linkedin.posts.search`). */
+export type LinkedinPostsSearchParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `generative ai`. */
+  query: string;
+  /** Only posts from this recent period. Default `any`. */
+  posted_within?: 'any' | 'hour' | 'day' | 'week' | 'month' | 'year';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of LinkedIn post comments (`linkedin.posts.comments.list`). */
+export type LinkedinPostsCommentsListParams = CommonParams & {
+  /** Most relevant (the default) or newest first. Default `relevant`. */
+  sort?: 'relevant' | 'recent';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The activity number: the digits in urn:li:activity:<id>. Give id or url. Example: `7267273010393358336`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.linkedin.com/feed/update/urn:li:activity:7267273010393358336`. */
+  url: string;
+}>;
+
+/** Parameters of Facebook video transcript (`facebook.videos.transcript.get`). */
+export type FacebookVideosTranscriptGetParams = CommonParams & ExactlyOne<{
+  /** The video number: the digits in facebook.com/reel/<id> or watch/?v=<id>. Give id or url. Example: `2688015701636592`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.facebook.com/reel/2688015701636592/`. */
+  url: string;
+}>;
+
+/** Parameters of WeChat popular articles (`wechat_mp.articles.trending`). */
+export type WechatMpArticlesTrendingParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
 };

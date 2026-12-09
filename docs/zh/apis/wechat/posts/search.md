@@ -41,7 +41,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `title` | string \| null | 标题（视频、笔记、文章才有）。 |
 | `text` | string | 文案、正文或简介，纯文本；文章为 Markdown。 |
 | `lang` | string \| null | 语言代码，平台给出或检测得到。 |
-| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间时为 null（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时），并列在 meta.unavailable 里。 |
+| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时）或某次回答里缺了时间（youtube.videos.get 偶尔会）时为 null，并列在 meta.unavailable 里。不会是空字符串。 |
 | `author` | AccountRef | 发布者。 |
 | `metrics` | Metrics | 抓取时的数据；平台不公开的为 null。 |
 | `images` | string[] \| null | 图文内容的图片地址。 |
@@ -153,12 +153,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat.posts.search",
+    "result_status": "complete",
     "billing": {
       "amount": "0.02",
       "currency": "USD",
@@ -209,4 +212,3 @@ console.log('cost: $' + body.meta.billing.amount);
 - [微信指数](https://okdata.online/zh/apis/wechat/index/keywords/history/)：$0.15/次 · 每页约 1 条结果
 - [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/)：$0.15/次 · 每页约 9 条结果
 - [微信小程序搜索](https://okdata.online/zh/apis/wechat/miniprograms/search/)：$0.15/次 · 每页约 25 条结果
-- [微信搜一搜综合搜索（备用版）](https://okdata.online/zh/apis/wechat/backup/posts/search/)：$0.15/次 · 每页约 20 条帖子

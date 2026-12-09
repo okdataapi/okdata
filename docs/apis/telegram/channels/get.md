@@ -134,6 +134,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "telegram.channels.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -173,3 +174,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.002 per call · about 20 posts per page
 - [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.002 per call
+- [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0013 per call · about 20 posts per page

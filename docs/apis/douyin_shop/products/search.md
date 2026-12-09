@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douyin_shop/products/search/
 
 - **Endpoint**: `GET /v1/douyin_shop/products/search`
 - **ID**: `douyin_shop.products.search`
-- **Price**: $0.054 per call · about 30 products per page
+- **Price**: $0.072 per call · about 30 products per page
 - **Returns**: a page of about 30 products (`data.items`, Product objects)
 - **Status**: preview
 - **Good for**: Product research, Creator discovery
 
 ## Price
 
-One call costs $0.054 and returns one page of about 30 products. Collecting 1,000 products takes about 34 calls, $1.836 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.072 and returns one page of about 30 products. Collecting 1,000 products takes about 34 calls, $2.448 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -142,16 +142,19 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "douyin_shop.products.search",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.054",
+      "amount": "0.072",
       "currency": "USD",
-      "balance_after": "9.946"
+      "balance_after": "9.928"
     },
     "unavailable": {},
     "cached": false,
@@ -169,11 +172,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douyin Shop product search API cost?
 
-One call costs $0.054 and returns one page of about 30 products. Collecting 1,000 products takes about 34 calls, $1.836 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.072 and returns one page of about 30 products. Collecting 1,000 products takes about 34 calls, $2.448 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.054.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.072.
 
 ### Do I need a Douyin Shop account, cookies or a QR login?
 
@@ -189,6 +192,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Douyin Shop endpoints
 
-- [Douyin Shop product details](https://okdata.online/apis/douyin_shop/products/get/): $0.039 per call
-- [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/): $0.039 per call · about 20 reviews per page
-- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.043 per call · about 10 products per page
+- [Douyin Shop product details](https://okdata.online/apis/douyin_shop/products/get/): $0.052 per call
+- [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/): $0.052 per call · about 20 reviews per page
+- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.058 per call · about 10 products per page
+- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.072 per call · about 8 results per page

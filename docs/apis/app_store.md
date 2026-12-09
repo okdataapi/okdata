@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/app_store/
 
-2 endpoints, $0.001 to $0.001 per call. Region: Global. No App Store login or cookies needed.
+2 endpoints, $0.001 per call. Region: Global. No App Store login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|

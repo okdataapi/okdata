@@ -136,6 +136,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "xigua.users.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -181,3 +182,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [西瓜视频详情](https://okdata.online/zh/apis/xigua/videos/get/)：$0.004/次
 - [西瓜视频评论](https://okdata.online/zh/apis/xigua/videos/comments/list/)：$0.002/次 · 每页约 20 条评论
 - [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list/)：$0.002/次 · 每页约 30 条视频
+- [西瓜视频转文字](https://okdata.online/zh/apis/xigua/videos/transcript/get/)：$0.044/次

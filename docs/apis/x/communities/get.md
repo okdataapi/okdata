@@ -130,6 +130,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "x.communities.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.0004",
       "currency": "USD",
@@ -186,3 +187,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [X list followers](https://okdata.online/apis/x/lists/followers/list/): $0.0004 per account · at most $0.008 per call
 - [X community posts](https://okdata.online/apis/x/communities/posts/list/): $0.0003 per post · at most $0.006 per call
 - [X community members](https://okdata.online/apis/x/communities/members/list/): $0.0004 per account · at most $0.008 per call
+- [X video transcript](https://okdata.online/apis/x/posts/transcript/get/): $0.042 per call
+- [X account media posts](https://okdata.online/apis/x/users/media/list/): $0.002 per call · about 20 posts per page
+- [X account replies](https://okdata.online/apis/x/users/replies/list/): $0.002 per call · about 20 posts per page

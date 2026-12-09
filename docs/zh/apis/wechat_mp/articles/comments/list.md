@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/wechat_mp/articles/comments/list`
 - **ID**：`wechat_mp.articles.comments.list`
-- **价格**：$0.02/次 · 每页约 20 条评论
+- **价格**：$0.03/次 · 每页约 20 条评论
 - **返回**：一页约 20 条评论（`data.items`，Comment 对象）
 - **状态**：预览
 - **适合**：口碑分析
 
 ## 价格
 
-每次调用 $0.02，返回一页，约 20 条评论。抓 1,000 条评论大约要 50 次调用，合计 $1.00。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.03，返回一页，约 20 条评论。抓 1,000 条评论大约要 50 次调用，合计 $1.50。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -139,16 +139,19 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat_mp.articles.comments.list",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.03",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.97"
     },
     "unavailable": {},
     "cached": false,
@@ -166,11 +169,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 公众号文章评论接口多少钱？
 
-每次调用 $0.02，返回一页，约 20 条评论。抓 1,000 条评论大约要 50 次调用，合计 $1.00。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.03，返回一页，约 20 条评论。抓 1,000 条评论大约要 50 次调用，合计 $1.50。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.02 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.03 的调用。
 
 ### 需要微信公众号账号、Cookie 或扫码登录吗？
 
@@ -190,6 +193,12 @@ console.log('cost: $' + body.meta.billing.amount);
 - [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：$0.02/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)：$0.02/次
 - [公众号资料](https://okdata.online/zh/apis/wechat_mp/accounts/get/)：$0.02/次
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.02/次
-- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.02/次 · 每页约 3 条评论
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.03/次
+- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.03/次 · 每页约 3 条评论
 - [公众号主体信息](https://okdata.online/zh/apis/wechat_mp/accounts/owner/get/)：$0.15/次
+- [互选公众号达人搜索](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/search/)：$0.143/次 · 每页约 30 位达人
+- [互选公众号达人详情](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/get/)：$0.086/次
+- [互选公众号文章](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/articles/list/)：$0.143/次 · 每页约 20 篇文章
+- [互选公众号文章详情](https://okdata.online/zh/apis/wechat_mp/huxuan/articles/get/)：$0.086/次
+- [公众号文章详情（含阅读数）](https://okdata.online/zh/apis/wechat_mp/articles/full/get/)：$0.058/次
+- [公众号热门文章榜](https://okdata.online/zh/apis/wechat_mp/articles/trending/)：$0.058/次 · 每页约 50 篇文章

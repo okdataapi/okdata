@@ -125,12 +125,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "google.advertisers.search",
+    "result_status": "complete",
     "billing": {
       "amount": "0.004",
       "currency": "USD",
@@ -158,18 +161,31 @@ console.log('cost: $' + body.meta.billing.amount);
 
 把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.004 的调用。
 
-### 需要Google 广告透明中心账号、Cookie 或扫码登录吗？
+### 需要Google账号、Cookie 或扫码登录吗？
 
-不需要。只要带上 okdata 的 API key。返回的是Google 广告透明中心上的公开数据，不会用到你自己的Google 广告透明中心账号。
+不需要。只要带上 okdata 的 API key。返回的是Google上的公开数据，不会用到你自己的Google账号。
 
 ### 调用失败会扣费吗？
 
 请求到了平台就会扣一次：返回为空、查不到、平台出错或超时，都按一次调用计费（按条计价的按 1 条），错误里 charged 为 true，并给出 amount。参数错误、余额不足这类还没请求到平台就被拦下的不扣费。
 
-### Google 广告透明中心不展示某个字段怎么办？
+### Google不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
 
-## Google 广告透明中心的其他接口
+## Google的其他接口
 
 - [Google 广告主的广告](https://okdata.online/zh/apis/google/advertisers/ads/list/)：$0.004/次 · 每页约 40 条广告
+- [Google 网页搜索](https://okdata.online/zh/apis/google/search/)：$0.01/次
+- [Google 新闻搜索](https://okdata.online/zh/apis/google/news/search/)：$0.005/次 · 每页约 100 条结果
+- [Google 图片搜索](https://okdata.online/zh/apis/google/images/search/)：$0.01/次 · 每页约 20 条结果
+- [Google 购物搜索](https://okdata.online/zh/apis/google/shopping/search/)：$0.01/次 · 每页约 40 个商品
+- [Google 地图商户搜索](https://okdata.online/zh/apis/google/maps/places/search/)：$0.005/次 · 每页约 20 条结果
+- [Google 趋势：当下热搜](https://okdata.online/zh/apis/google/trends/trending/list/)：$0.01/次 · 每页约 100 条榜单
+- [Google 搜索联想词](https://okdata.online/zh/apis/google/suggestions/list/)：$0.01/次 · 每页约 15 条榜单
+- [Google 视频搜索](https://okdata.online/zh/apis/google/videos/search/)：$0.01/次
+- [Google 学术搜索](https://okdata.online/zh/apis/google/scholar/search/)：$0.01/次
+- [Google 专利搜索](https://okdata.online/zh/apis/google/patents/search/)：$0.01/次
+- [Google 招聘搜索](https://okdata.online/zh/apis/google/jobs/search/)：$0.01/次 · 每页约 10 条结果
+- [Google 地图地点详情](https://okdata.online/zh/apis/google/maps/places/get/)：$0.003/次
+- [Google 地图评论](https://okdata.online/zh/apis/google/maps/places/reviews/list/)：$0.003/次 · 每页约 20 条评价

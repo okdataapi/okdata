@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/meta/
 
-3 endpoints, $0.004 to $0.004 per call. Region: Global. No Meta Ad Library login or cookies needed.
+3 endpoints, $0.004 per call. Region: Global. No Meta Ad Library login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|

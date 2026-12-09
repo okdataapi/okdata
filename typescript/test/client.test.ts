@@ -176,7 +176,7 @@ describe('errors', () => {
 
 describe('retries', () => {
   it('retries retry=yes with the same Idempotency-Key and succeeds', async () => {
-    api.handle((_req, n) => (n < 2 ? errorReply('upstream_failed') : { body: itemBody({ id: '1' }) }));
+    api.handle((_req, n) => (n < 2 ? errorReply('fetch_failed') : { body: itemBody({ id: '1' }) }));
     const res = await client().x.posts.get({ id: '1' });
     expect(res.item).toEqual({ id: '1' });
     expect(api.seen).toHaveLength(3);
@@ -185,9 +185,9 @@ describe('retries', () => {
   });
 
   it('stops after maxRetries and throws the last error', async () => {
-    api.handle(() => errorReply('upstream_busy'));
+    api.handle(() => errorReply('busy'));
     const e = (await client({ maxRetries: 1 }).x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
-    expect(e.code).toBe('upstream_busy');
+    expect(e.code).toBe('busy');
     expect(e.charged).toBe(false);
     expect(api.seen).toHaveLength(2);
   });
@@ -211,7 +211,7 @@ describe('retries', () => {
   });
 
   it('tries retry=once one more time only', async () => {
-    api.handle(() => ({ status: 502, body: { ...errorReply('upstream_failed').body, retry: 'once' } }));
+    api.handle(() => ({ status: 502, body: { ...errorReply('fetch_failed').body, retry: 'once' } }));
     await client({ maxRetries: 5 }).x.posts.get({ id: '1' }).catch(() => undefined);
     expect(api.seen).toHaveLength(2);
   });
@@ -224,9 +224,9 @@ describe('retries', () => {
   });
 
   it('marks the charge unknown when an earlier attempt may have run', async () => {
-    api.handle((_req, n) => (n === 0 ? { destroy: true } : errorReply('upstream_failed')));
+    api.handle((_req, n) => (n === 0 ? { destroy: true } : errorReply('fetch_failed')));
     const e = (await client({ maxRetries: 1 }).x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
-    expect(e.code).toBe('upstream_failed');
+    expect(e.code).toBe('fetch_failed');
     expect(e.charged).toBeNull();
     expect(e.idempotencyKey).toBe(api.seen[0]!.headers['idempotency-key']);
   });

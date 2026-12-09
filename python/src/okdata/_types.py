@@ -7,8 +7,8 @@ from typing import Any, Dict, Generic, List, Literal, Mapping, Optional, Sequenc
 
 T = TypeVar("T")
 
-View = Literal["compact", "standard", "full"]
-"""compact (shortest; long text cut at 500 characters), standard (default) or full (adds ``ext``)."""
+View = Literal["brief", "compact", "standard", "full"]
+"""brief (fewest fields, text cut at 100 characters), compact (long text cut at 500 characters), standard (default) or full (adds ``ext``)."""
 
 Fields = Union[str, Sequence[str]]
 """Dotted paths to keep: ``["id", "metrics.likes"]`` or ``"id,metrics.likes"``."""
@@ -64,7 +64,8 @@ class EndpointInfo:
     post: bool
     """True: a list parameter (ids, keywords) sends the call as POST with a JSON body."""
     batch_max: Optional[int]
-    unit: Literal["call", "item"]
+    unit: Literal["call", "item", "minute10"]
+    """call: one price a call; item: per item returned; minute10: per started 10 minutes of audio (transcripts)."""
     price: str
     max_charge: str
     page_size: Optional[int]

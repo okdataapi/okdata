@@ -1,6 +1,6 @@
 # Kuaishou video comments API
 
-> Top-level comments on a video, newest first: text, commenter, likes, time posted and IP location.
+> Top-level comments on a video: text, commenter, likes, time posted and IP location. The first page is bigger, often 30 to 40: Kuaishou's featured comments, then the newest; later pages hold about 10 each, newest first. A featured comment can come again on a later page, so dedupe by id.
 
 Canonical page: https://okdata.online/apis/kuaishou/videos/comments/list/
 
@@ -141,12 +141,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "kuaishou.videos.comments.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -195,3 +198,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Kuaishou account search](https://okdata.online/apis/kuaishou/users/search/): $0.02 per call · about 20 accounts per page
 - [Kuaishou account videos](https://okdata.online/apis/kuaishou/users/videos/list/): $0.02 per call · about 20 videos per page
 - [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/): $0.002 per call · about 51 board entries per page
+- [Kuaishou account live status](https://okdata.online/apis/kuaishou/live/users/get/): $0.002 per call
+- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/): $0.002 per call · about 50 results per page
+- [Kuaishou shopping board: hot products](https://okdata.online/apis/kuaishou/live/products/trending/): $0.002 per call · about 50 products per page
+- [Kuaishou video transcript](https://okdata.online/apis/kuaishou/videos/transcript/get/): $0.044 per call
+- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.002 per call
+- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.002 per call · about 50 board entries per page
+- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/): $0.002 per call · about 50 board entries per page
+- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.002 per call · about 25 results per page

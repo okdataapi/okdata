@@ -1,0 +1,203 @@
+# TikTok music detail API
+
+> One TikTok sound or song by its music ID: title, artist, album, length, cover, a playable audio link, how many videos use it, and whether it is an original sound.
+
+Canonical page: https://okdata.online/apis/tiktok/music/get/
+
+- **Endpoint**: `GET /v1/tiktok/music/get`
+- **ID**: `tiktok.music.get`
+- **Price**: $0.0013 per call
+- **Returns**: one Music object (`data.item`)
+- **Status**: preview
+- **Good for**: Content research
+
+## Price
+
+One call costs $0.0013 and returns one music. 1,000 lookups cost $1.30. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+
+## Parameters
+
+| Name | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `id` | string | yes |  | The music ID (digits): the id of a music search or chart result, or the number at the end of a tiktok.com/music/ link. (e.g. `7689586231114942470`) |
+| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
+
+cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).
+
+## Returned fields
+
+Each item is a [Music](https://okdata.online/docs/objects/music/).
+
+| Field | Type | Description |
+|---|---|---|
+| `id` | string | The music ID; douyin.music.get takes it. |
+| `url` | string \| null | The music's page on the platform. |
+| `title` | string | Title, as the platform shows it. |
+| `artist` | string \| null | Who it is credited to: the singer, or the account an original sound comes from. |
+| `album` | string \| null | Album, where given. |
+| `duration_seconds` | integer \| null | Length in seconds. |
+| `cover_url` | string \| null | Cover image; the link expires in hours. |
+| `audio_url` | string \| null | The audio file; the link expires in hours, so download it soon. |
+| `uses` | integer \| null | Posts made with it, as the platform counts them. |
+| `original` | boolean \| null | true: an original sound from a user's own video; false: a licensed track. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
+
+## Request examples
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/tiktok/music/get" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'id=7689586231114942470'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/tiktok/music/get",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"id": "7689586231114942470"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+row = body["data"]["item"]
+print(row)
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/tiktok/music/get');
+url.searchParams.set('id', "7689586231114942470");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+const row = body.data.item;
+console.log(row);
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "tiktok.music.get",
+    "id": "7689586231114942470"
+  }
+}
+```
+
+Or ask an agent that has the MCP server connected:
+
+> Use TikTok music detail and sum up what comes back.
+
+## Response example
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "item": {
+      "id": "7702032573224060979",
+      "url": "https://www.douyin.com/music/7702032573224060979",
+      "title": "思绪绕着你打转",
+      "artist": "周杰伦",
+      "album": null,
+      "duration_seconds": 41,
+      "cover_url": "https://p3-sign.douyinpic.com/cover.jpeg",
+      "audio_url": "https://sf3-cdn-tos.douyinstatic.com/obj/music.mp3",
+      "uses": 5,
+      "original": false
+    }
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "tiktok.music.get",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.0013",
+      "currency": "USD",
+      "balance_after": "9.9987"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## Errors
+
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+
+## Questions
+
+### How much does the TikTok music detail API cost?
+
+One call costs $0.0013 and returns one music. 1,000 lookups cost $1.30. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+
+### Do I need a TikTok account, cookies or a QR login?
+
+No. You send only your okdata API key. The data is public data from TikTok; nothing is fetched with your own TikTok account.
+
+### Am I charged when a call fails?
+
+Yes, once, when the call reached the platform: an empty answer, a not_found, a failure or a timeout on the platform's side costs one call (one item for per-item endpoints), and the error says charged: true with amount. Calls refused before reaching the platform, such as bad parameters or a low balance, cost nothing.
+
+### What if TikTok does not show a field?
+
+The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More TikTok endpoints
+
+- [TikTok video search](https://okdata.online/apis/tiktok/videos/search/): $0.002 per call · about 30 videos per page
+- [TikTok video detail](https://okdata.online/apis/tiktok/videos/get/): $0.002 per call
+- [TikTok video comments](https://okdata.online/apis/tiktok/videos/comments/list/): $0.002 per call · about 50 comments per page
+- [TikTok account profile](https://okdata.online/apis/tiktok/users/get/): $0.002 per call
+- [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/): $0.004 per call · about 12 ads per page
+- [TikTok Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/): $0.002 per call · about 20 ads per page
+- [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/): $0.004 per call · about 20 products per page
+- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/): $0.003 per call
+- [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/): $0.004 per call · about 20 reviews per page
+- [TikTok video transcript](https://okdata.online/apis/tiktok/videos/transcript/get/): $0.002 per call
+- [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/): $0.002 per call · about 20 comments per page
+- [TikTok account search](https://okdata.online/apis/tiktok/users/search/): $0.002 per call · about 30 accounts per page
+- [TikTok account videos](https://okdata.online/apis/tiktok/users/videos/list/): $0.002 per call · about 10 videos per page
+- [TikTok Creative Center top ad](https://okdata.online/apis/tiktok/creative_center/ads/get/): $0.002 per call
+- [TikTok Shop seller products](https://okdata.online/apis/tiktok/shop/sellers/products/list/): $0.002 per call · about 20 products per page
+- [TikTok account followers](https://okdata.online/apis/tiktok/users/followers/list/): $0.002 per call · about 20 accounts per page
+- [TikTok hashtag videos](https://okdata.online/apis/tiktok/hashtags/videos/list/): $0.003 per call · about 20 videos per page
+- [TikTok account LIVE status](https://okdata.online/apis/tiktok/live/users/get/): $0.002 per call
+- [TikTok LIVE shopping bag](https://okdata.online/apis/tiktok/live/rooms/products/list/): $0.002 per call · about 15 products per page
+- [TikTok LIVE shopping ranking](https://okdata.online/apis/tiktok/live/streamers/trending/): $0.002 per call · about 99 results per page
+- [TikTok Shop hot sellers](https://okdata.online/apis/tiktok/shop/products/trending/): $0.002 per call · about 20 products per page
+- [TikTok Shop categories](https://okdata.online/apis/tiktok/shop/categories/list/): $0.002 per call · about 300 results per page
+- [TikTok Shop category products](https://okdata.online/apis/tiktok/shop/categories/products/list/): $0.002 per call · about 15 products per page
+- [TikTok video speech to text](https://okdata.online/apis/tiktok/videos/asr/get/): $0.044 per call
+- [TikTok video files](https://okdata.online/apis/tiktok/videos/media/get/): $0.002 per call
+- [TikTok trending hashtags](https://okdata.online/apis/tiktok/trends/hashtags/list/): $0.002 per call · about 50 board entries per page
+- [TikTok music chart](https://okdata.online/apis/tiktok/trends/music/list/): $0.002 per call · about 10 results per page
+- [TikTok hashtag search](https://okdata.online/apis/tiktok/hashtags/search/): $0.002 per call · about 20 results per page
+- [TikTok music search](https://okdata.online/apis/tiktok/music/search/): $0.002 per call · about 30 results per page
+- [TikTok videos using a sound](https://okdata.online/apis/tiktok/music/videos/list/): $0.0013 per call · about 15 videos per page
+- [TikTok trending searches](https://okdata.online/apis/tiktok/trends/keywords/list/): $0.002 per call · about 20 board entries per page

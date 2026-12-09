@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/aliexpress/
 
-3 endpoints, $0.002 to $0.002 per call. Region: Global. No AliExpress login or cookies needed.
+3 endpoints, $0.002 per call. Region: Global. No AliExpress login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|

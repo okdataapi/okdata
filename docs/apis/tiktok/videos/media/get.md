@@ -1,0 +1,216 @@
+# TikTok video files API
+
+> Where a TikTok post's files can be downloaded, by ID or share link: the video in each rendition (width, height, bitrate, size), the original sound when it is the video's own audio, or a photo post's pictures, with the cover and length. The links expire, mostly within hours: download soon after asking.
+
+Canonical page: https://okdata.online/apis/tiktok/videos/media/get/
+
+- **Endpoint**: `GET /v1/tiktok/videos/media/get`
+- **ID**: `tiktok.videos.media.get`
+- **Price**: $0.002 per call
+- **Returns**: one PostMedia object (`data.item`)
+- **Status**: preview
+- **Good for**: Content research
+
+## Price
+
+One call costs $0.002 and returns one post_media. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+
+## Parameters
+
+| Name | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `id` | string | no |  | The video ID (digits). Give id or url. (e.g. `7704006704538717470`) |
+| `url` | string | no |  | A share link or page URL; the ID is read from it. (e.g. `https://vm.tiktok.com/xxxxxx/`) |
+| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
+
+Give id or url; one of the two is enough. 
+cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).
+
+## Returned fields
+
+Each item is a [PostMedia](https://okdata.online/docs/objects/post_media/).
+
+| Field | Type | Description |
+|---|---|---|
+| `post_id` | string | The post or video ID asked for. |
+| `url` | string \| null | The post's page. |
+| `type` | string | video: a video post; image: an image post (its images, and the clips of any live photos). |
+| `title` | string \| null | The post's title or caption, as the platform gives it. |
+| `duration_seconds` | number \| null | The video's length in seconds; null for image posts. |
+| `cover_url` | string \| null | Cover image (it expires too). |
+| `files` | MediaFile[] | The files: video renditions best first, then audio tracks, then images in the post's order. |
+| `referer` | string \| null | Send this as the Referer header when downloading (the host refuses requests without it); null when none is needed. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
+
+## Request examples
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/tiktok/videos/media/get" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'id=7704006704538717470'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/tiktok/videos/media/get",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"id": "7704006704538717470"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+row = body["data"]["item"]
+print(row)
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/tiktok/videos/media/get');
+url.searchParams.set('id', "7704006704538717470");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+const row = body.data.item;
+console.log(row);
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "tiktok.videos.media.get",
+    "id": "7704006704538717470"
+  }
+}
+```
+
+Or ask an agent that has the MCP server connected:
+
+> Use TikTok video files and sum up what comes back.
+
+## Response example
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "item": {
+      "post_id": "7616698712974233253",
+      "url": "https://www.douyin.com/video/7616698712974233253",
+      "type": "video",
+      "title": "三天两晚怎么收拾行李",
+      "duration_seconds": 42.7,
+      "cover_url": "https://p3-sign.douyinpic.com/cover.webp",
+      "files": [
+        {
+          "kind": "video",
+          "url": "https://v3-dy-o.zjcdn.com/video/tos/cn/video.mp4",
+          "backup_urls": null,
+          "width": 720,
+          "height": 1280,
+          "bitrate": 475143,
+          "quality": "720p",
+          "size_bytes": 2536195
+        }
+      ],
+      "referer": "https://www.bilibili.com/"
+    }
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "tiktok.videos.media.get",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.002",
+      "currency": "USD",
+      "balance_after": "9.998"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## Errors
+
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+
+## Questions
+
+### How much does the TikTok video files API cost?
+
+One call costs $0.002 and returns one post_media. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+
+### Can I pass a share link instead of an ID?
+
+Yes. Put the link in url and okdata reads the ID from it. Short share links work too.
+
+### Do I need a TikTok account, cookies or a QR login?
+
+No. You send only your okdata API key. The data is public data from TikTok; nothing is fetched with your own TikTok account.
+
+### Am I charged when a call fails?
+
+Yes, once, when the call reached the platform: an empty answer, a not_found, a failure or a timeout on the platform's side costs one call (one item for per-item endpoints), and the error says charged: true with amount. Calls refused before reaching the platform, such as bad parameters or a low balance, cost nothing.
+
+### What if TikTok does not show a field?
+
+The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More TikTok endpoints
+
+- [TikTok video search](https://okdata.online/apis/tiktok/videos/search/): $0.002 per call · about 30 videos per page
+- [TikTok video detail](https://okdata.online/apis/tiktok/videos/get/): $0.002 per call
+- [TikTok video comments](https://okdata.online/apis/tiktok/videos/comments/list/): $0.002 per call · about 50 comments per page
+- [TikTok account profile](https://okdata.online/apis/tiktok/users/get/): $0.002 per call
+- [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/): $0.004 per call · about 12 ads per page
+- [TikTok Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/): $0.002 per call · about 20 ads per page
+- [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/): $0.004 per call · about 20 products per page
+- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/): $0.003 per call
+- [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/): $0.004 per call · about 20 reviews per page
+- [TikTok video transcript](https://okdata.online/apis/tiktok/videos/transcript/get/): $0.002 per call
+- [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/): $0.002 per call · about 20 comments per page
+- [TikTok account search](https://okdata.online/apis/tiktok/users/search/): $0.002 per call · about 30 accounts per page
+- [TikTok account videos](https://okdata.online/apis/tiktok/users/videos/list/): $0.002 per call · about 10 videos per page
+- [TikTok Creative Center top ad](https://okdata.online/apis/tiktok/creative_center/ads/get/): $0.002 per call
+- [TikTok Shop seller products](https://okdata.online/apis/tiktok/shop/sellers/products/list/): $0.002 per call · about 20 products per page
+- [TikTok account followers](https://okdata.online/apis/tiktok/users/followers/list/): $0.002 per call · about 20 accounts per page
+- [TikTok hashtag videos](https://okdata.online/apis/tiktok/hashtags/videos/list/): $0.003 per call · about 20 videos per page
+- [TikTok account LIVE status](https://okdata.online/apis/tiktok/live/users/get/): $0.002 per call
+- [TikTok LIVE shopping bag](https://okdata.online/apis/tiktok/live/rooms/products/list/): $0.002 per call · about 15 products per page
+- [TikTok LIVE shopping ranking](https://okdata.online/apis/tiktok/live/streamers/trending/): $0.002 per call · about 99 results per page
+- [TikTok Shop hot sellers](https://okdata.online/apis/tiktok/shop/products/trending/): $0.002 per call · about 20 products per page
+- [TikTok Shop categories](https://okdata.online/apis/tiktok/shop/categories/list/): $0.002 per call · about 300 results per page
+- [TikTok Shop category products](https://okdata.online/apis/tiktok/shop/categories/products/list/): $0.002 per call · about 15 products per page
+- [TikTok video speech to text](https://okdata.online/apis/tiktok/videos/asr/get/): $0.044 per call
+- [TikTok trending hashtags](https://okdata.online/apis/tiktok/trends/hashtags/list/): $0.002 per call · about 50 board entries per page
+- [TikTok music chart](https://okdata.online/apis/tiktok/trends/music/list/): $0.002 per call · about 10 results per page
+- [TikTok hashtag search](https://okdata.online/apis/tiktok/hashtags/search/): $0.002 per call · about 20 results per page
+- [TikTok music search](https://okdata.online/apis/tiktok/music/search/): $0.002 per call · about 30 results per page
+- [TikTok music detail](https://okdata.online/apis/tiktok/music/get/): $0.0013 per call
+- [TikTok videos using a sound](https://okdata.online/apis/tiktok/music/videos/list/): $0.0013 per call · about 15 videos per page
+- [TikTok trending searches](https://okdata.online/apis/tiktok/trends/keywords/list/): $0.002 per call · about 20 board entries per page

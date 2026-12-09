@@ -134,6 +134,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "kuaishou.users.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.02",
       "currency": "USD",
@@ -178,3 +179,11 @@ console.log('cost: $' + body.meta.billing.amount);
 - [快手账号搜索](https://okdata.online/zh/apis/kuaishou/users/search/)：$0.02/次 · 每页约 20 个账号
 - [快手账号作品](https://okdata.online/zh/apis/kuaishou/users/videos/list/)：$0.02/次 · 每页约 20 条视频
 - [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/)：$0.002/次 · 每页约 51 条榜单
+- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/)：$0.002/次
+- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/)：$0.002/次 · 每页约 50 条结果
+- [快手购物榜热销商品](https://okdata.online/zh/apis/kuaishou/live/products/trending/)：$0.002/次 · 每页约 50 个商品
+- [快手视频转文字](https://okdata.online/zh/apis/kuaishou/videos/transcript/get/)：$0.044/次
+- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/)：$0.002/次
+- [快手分类热榜](https://okdata.online/zh/apis/kuaishou/hotspots/list/)：$0.002/次 · 每页约 50 条榜单
+- [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/)：$0.002/次 · 每页约 50 条榜单
+- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/)：$0.002/次 · 每页约 25 条结果

@@ -132,6 +132,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "wechat_mp.accounts.owner.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.15",
       "currency": "USD",
@@ -173,6 +174,12 @@ console.log('cost: $' + body.meta.billing.amount);
 - [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：$0.02/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)：$0.02/次
 - [公众号资料](https://okdata.online/zh/apis/wechat_mp/accounts/get/)：$0.02/次
-- [公众号文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)：$0.02/次 · 每页约 20 条评论
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.02/次
-- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.02/次 · 每页约 3 条评论
+- [公众号文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)：$0.03/次 · 每页约 20 条评论
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.03/次
+- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.03/次 · 每页约 3 条评论
+- [互选公众号达人搜索](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/search/)：$0.143/次 · 每页约 30 位达人
+- [互选公众号达人详情](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/get/)：$0.086/次
+- [互选公众号文章](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/articles/list/)：$0.143/次 · 每页约 20 篇文章
+- [互选公众号文章详情](https://okdata.online/zh/apis/wechat_mp/huxuan/articles/get/)：$0.086/次
+- [公众号文章详情（含阅读数）](https://okdata.online/zh/apis/wechat_mp/articles/full/get/)：$0.058/次
+- [公众号热门文章榜](https://okdata.online/zh/apis/wechat_mp/articles/trending/)：$0.058/次 · 每页约 50 篇文章

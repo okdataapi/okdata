@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/wechat_channels/users/videos/list/
 
 - **Endpoint**: `GET /v1/wechat_channels/users/videos/list`
 - **ID**: `wechat_channels.users.videos.list`
-- **Price**: $0.02 per call · about 15 videos per page
+- **Price**: $0.04 per call · about 15 videos per page
 - **Returns**: a page of about 15 videos (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring, Content research
 
 ## Price
 
-One call costs $0.02 and returns one page of about 15 videos. Collecting 1,000 videos takes about 67 calls, $1.34 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.04 and returns one page of about 15 videos. Collecting 1,000 videos takes about 67 calls, $2.68 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -38,7 +38,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 | `title` | string \| null | Title, where the platform has one (videos, notes, articles). |
 | `text` | string | Caption, body or description as plain text; articles come as Markdown. |
 | `lang` | string \| null | Language code, as reported or detected. |
-| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short), then listed in meta.unavailable. |
+| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short) or left it out of an answer (youtube.videos.get now and then), then listed in meta.unavailable. Never an empty string. |
 | `author` | AccountRef | Who posted it. |
 | `metrics` | Metrics | Counts at fetch time; a count the platform hides is null. |
 | `images` | string[] \| null | Image URLs for image posts and notes. |
@@ -155,16 +155,19 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat_channels.users.videos.list",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.04",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.96"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -185,11 +188,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the WeChat Channels account videos API cost?
 
-One call costs $0.02 and returns one page of about 15 videos. Collecting 1,000 videos takes about 67 calls, $1.34 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.04 and returns one page of about 15 videos. Collecting 1,000 videos takes about 67 calls, $2.68 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.02.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.04.
 
 ### Do I need a WeChat Channels account, cookies or a QR login?
 
@@ -216,6 +219,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [WeChat Channels account collections](https://okdata.online/apis/wechat_channels/users/collections/list/): $0.02 per call · about 7 results per page
 - [WeChat Channels collection videos](https://okdata.online/apis/wechat_channels/collections/videos/list/): $0.02 per call · about 20 videos per page
 - [WeChat Channels video stats](https://okdata.online/apis/wechat_channels/videos/metrics/): $0.015 per call
-- [WeChat Channels account profile (backup)](https://okdata.online/apis/wechat_channels/backup/users/get/): $0.03 per call
-- [WeChat Channels account videos (backup)](https://okdata.online/apis/wechat_channels/backup/users/videos/list/): $0.06 per call · about 15 videos per page
-- [WeChat Channels video search (backup)](https://okdata.online/apis/wechat_channels/backup/videos/search/): $0.15 per call · about 10 videos per page
+- [Huxuan Channels creator search](https://okdata.online/apis/wechat_channels/huxuan/creators/search/): $0.143 per call · about 20 creators per page
+- [Huxuan Channels creator profile](https://okdata.online/apis/wechat_channels/huxuan/creators/get/): $0.086 per call
+- [Huxuan Channels creator videos](https://okdata.online/apis/wechat_channels/huxuan/creators/videos/list/): $0.143 per call · about 20 videos per page
+- [Huxuan Channels video metrics](https://okdata.online/apis/wechat_channels/huxuan/videos/get/): $0.086 per call
+- [Huxuan hot Channels videos](https://okdata.online/apis/wechat_channels/huxuan/videos/trending/): $0.086 per call · about 48 videos per page
+- [WeChat Channels account live status](https://okdata.online/apis/wechat_channels/live/users/get/): $0.02 per call
+- [WeChat Channels live room](https://okdata.online/apis/wechat_channels/live/rooms/get/): $0.02 per call

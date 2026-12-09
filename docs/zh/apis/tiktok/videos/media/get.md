@@ -1,0 +1,216 @@
+# TikTok 视频文件地址 API
+
+> 按视频 ID 或分享链接取 TikTok 作品的文件地址：视频的各个清晰度（宽高、码率、大小），视频自带的原声音频，或图文作品的全部图片，以及封面和时长。链接会过期，多数几小时内失效，请拿到后尽快下载。
+
+网页版：https://okdata.online/zh/apis/tiktok/videos/media/get/
+
+- **接口**：`GET /v1/tiktok/videos/media/get`
+- **ID**：`tiktok.videos.media.get`
+- **价格**：$0.002/次
+- **返回**：一个 PostMedia 对象（`data.item`）
+- **状态**：预览
+- **适合**：内容调研
+
+## 价格
+
+每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+## 参数
+
+| 参数名 | 类型 | 必填 | 默认值 | 说明 |
+|---|---|---|---|---|
+| `id` | string | 否 |  | 视频 ID（一串数字）。id 和 url 二选一。（例：`7704006704538717470`） |
+| `url` | string | 否 |  | 分享链接或网页地址，会从中解析出 ID。（例：`https://vm.tiktok.com/xxxxxx/`） |
+| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
+
+id 和 url 给一个就行。 
+cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs/requests/)。
+
+## 返回字段
+
+每一条都是一个 [PostMedia](https://okdata.online/zh/docs/objects/post_media/)。
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `post_id` | string | 查询的作品 ID。 |
+| `url` | string \| null | 作品页面地址。 |
+| `type` | string | video：视频作品；image：图文作品（图片，以及实况图里的短视频）。 |
+| `title` | string \| null | 作品标题或文案，平台原文。 |
+| `duration_seconds` | number \| null | 视频时长（秒）；图文为 null。 |
+| `cover_url` | string \| null | 封面图（同样会过期）。 |
+| `files` | MediaFile[] | 文件列表：视频按清晰度从高到低，然后是单独音轨，再是按顺序排列的图片。 |
+| `referer` | string \| null | 下载时把它作为 Referer 请求头发送（不带会被拒绝）；不需要时为 null。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
+
+## 请求示例
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/tiktok/videos/media/get" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'id=7704006704538717470'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/tiktok/videos/media/get",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"id": "7704006704538717470"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+row = body["data"]["item"]
+print(row)
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/tiktok/videos/media/get');
+url.searchParams.set('id', "7704006704538717470");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+const row = body.data.item;
+console.log(row);
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "tiktok.videos.media.get",
+    "id": "7704006704538717470"
+  }
+}
+```
+
+或者对接好 MCP 的智能体直接说：
+
+> 用「TikTok 视频文件地址」查一下，总结返回的结果。
+
+## 返回示例
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "item": {
+      "post_id": "7616698712974233253",
+      "url": "https://www.douyin.com/video/7616698712974233253",
+      "type": "video",
+      "title": "三天两晚怎么收拾行李",
+      "duration_seconds": 42.7,
+      "cover_url": "https://p3-sign.douyinpic.com/cover.webp",
+      "files": [
+        {
+          "kind": "video",
+          "url": "https://v3-dy-o.zjcdn.com/video/tos/cn/video.mp4",
+          "backup_urls": null,
+          "width": 720,
+          "height": 1280,
+          "bitrate": 475143,
+          "quality": "720p",
+          "size_bytes": 2536195
+        }
+      ],
+      "referer": "https://www.bilibili.com/"
+    }
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "tiktok.videos.media.get",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.002",
+      "currency": "USD",
+      "balance_after": "9.998"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## 错误
+
+所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
+
+## 常见问题
+
+### TikTok 视频文件地址接口多少钱？
+
+每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+### 可以直接传分享链接吗？
+
+可以。把链接放进 url 参数，okdata 会从中解析出 ID，短链接也行。
+
+### 需要TikTok账号、Cookie 或扫码登录吗？
+
+不需要。只要带上 okdata 的 API key。返回的是TikTok上的公开数据，不会用到你自己的TikTok账号。
+
+### 调用失败会扣费吗？
+
+请求到了平台就会扣一次：返回为空、查不到、平台出错或超时，都按一次调用计费（按条计价的按 1 条），错误里 charged 为 true，并给出 amount。参数错误、余额不足这类还没请求到平台就被拦下的不扣费。
+
+### TikTok不展示某个字段怎么办？
+
+这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## TikTok的其他接口
+
+- [TikTok 视频搜索](https://okdata.online/zh/apis/tiktok/videos/search/)：$0.002/次 · 每页约 30 条视频
+- [TikTok 视频详情](https://okdata.online/zh/apis/tiktok/videos/get/)：$0.002/次
+- [TikTok 视频评论](https://okdata.online/zh/apis/tiktok/videos/comments/list/)：$0.002/次 · 每页约 50 条评论
+- [TikTok 账号信息](https://okdata.online/zh/apis/tiktok/users/get/)：$0.002/次
+- [TikTok 广告库搜索](https://okdata.online/zh/apis/tiktok/ads/search/)：$0.004/次 · 每页约 12 条广告
+- [TikTok 创意中心热门广告](https://okdata.online/zh/apis/tiktok/creative_center/ads/search/)：$0.002/次 · 每页约 20 条广告
+- [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search/)：$0.004/次 · 每页约 20 个商品
+- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/)：$0.003/次
+- [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/)：$0.004/次 · 每页约 20 条评价
+- [TikTok 视频字幕](https://okdata.online/zh/apis/tiktok/videos/transcript/get/)：$0.002/次
+- [TikTok 评论回复](https://okdata.online/zh/apis/tiktok/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
+- [TikTok 账号搜索](https://okdata.online/zh/apis/tiktok/users/search/)：$0.002/次 · 每页约 30 个账号
+- [TikTok 账号作品](https://okdata.online/zh/apis/tiktok/users/videos/list/)：$0.002/次 · 每页约 10 条视频
+- [TikTok 创意中心热门广告详情](https://okdata.online/zh/apis/tiktok/creative_center/ads/get/)：$0.002/次
+- [TikTok Shop 店铺商品](https://okdata.online/zh/apis/tiktok/shop/sellers/products/list/)：$0.002/次 · 每页约 20 个商品
+- [TikTok 账号粉丝列表](https://okdata.online/zh/apis/tiktok/users/followers/list/)：$0.002/次 · 每页约 20 个账号
+- [TikTok 话题作品](https://okdata.online/zh/apis/tiktok/hashtags/videos/list/)：$0.003/次 · 每页约 20 条视频
+- [TikTok 账号开播状态](https://okdata.online/zh/apis/tiktok/live/users/get/)：$0.002/次
+- [TikTok 直播间商品](https://okdata.online/zh/apis/tiktok/live/rooms/products/list/)：$0.002/次 · 每页约 15 个商品
+- [TikTok 直播带货榜](https://okdata.online/zh/apis/tiktok/live/streamers/trending/)：$0.002/次 · 每页约 99 条结果
+- [TikTok Shop 热卖榜](https://okdata.online/zh/apis/tiktok/shop/products/trending/)：$0.002/次 · 每页约 20 个商品
+- [TikTok Shop 类目](https://okdata.online/zh/apis/tiktok/shop/categories/list/)：$0.002/次 · 每页约 300 条结果
+- [TikTok Shop 类目商品](https://okdata.online/zh/apis/tiktok/shop/categories/products/list/)：$0.002/次 · 每页约 15 个商品
+- [TikTok 视频语音转文字](https://okdata.online/zh/apis/tiktok/videos/asr/get/)：$0.044/次
+- [TikTok 趋势话题榜](https://okdata.online/zh/apis/tiktok/trends/hashtags/list/)：$0.002/次 · 每页约 50 条榜单
+- [TikTok 音乐榜](https://okdata.online/zh/apis/tiktok/trends/music/list/)：$0.002/次 · 每页约 10 条结果
+- [TikTok 话题搜索](https://okdata.online/zh/apis/tiktok/hashtags/search/)：$0.002/次 · 每页约 20 条结果
+- [TikTok 音乐搜索](https://okdata.online/zh/apis/tiktok/music/search/)：$0.002/次 · 每页约 30 条结果
+- [TikTok 音乐详情](https://okdata.online/zh/apis/tiktok/music/get/)：$0.0013/次
+- [TikTok 同款音乐视频](https://okdata.online/zh/apis/tiktok/music/videos/list/)：$0.0013/次 · 每页约 15 条视频
+- [TikTok 趋势搜索词](https://okdata.online/zh/apis/tiktok/trends/keywords/list/)：$0.002/次 · 每页约 20 条榜单

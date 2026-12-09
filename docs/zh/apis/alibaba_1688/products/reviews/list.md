@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/alibaba_1688/products/reviews/list`
 - **ID**：`alibaba_1688.products.reviews.list`
-- **价格**：$0.022/次 · 每页约 10 条评价
+- **价格**：$0.029/次 · 每页约 10 条评价
 - **返回**：一页约 10 条评价（`data.items`，Review 对象）
 - **状态**：预览
 - **适合**：口碑分析、选品定价
 
 ## 价格
 
-每次调用 $0.022，返回一页，约 10 条评价。抓 1,000 条评价大约要 100 次调用，合计 $2.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.029，返回一页，约 10 条评价。抓 1,000 条评价大约要 100 次调用，合计 $2.90。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -138,16 +138,19 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "alibaba_1688.products.reviews.list",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.022",
+      "amount": "0.029",
       "currency": "USD",
-      "balance_after": "9.978"
+      "balance_after": "9.971"
     },
     "unavailable": {},
     "cached": false,
@@ -165,11 +168,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 1688 商品评价接口多少钱？
 
-每次调用 $0.022，返回一页，约 10 条评价。抓 1,000 条评价大约要 100 次调用，合计 $2.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.029，返回一页，约 10 条评价。抓 1,000 条评价大约要 100 次调用，合计 $2.90。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.022 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.029 的调用。
 
 ### 需要1688账号、Cookie 或扫码登录吗？
 
@@ -185,6 +188,16 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 1688的其他接口
 
-- [1688 商品搜索](https://okdata.online/zh/apis/alibaba_1688/products/search/)：$0.022/次 · 每页约 20 个商品
-- [1688 商品详情](https://okdata.online/zh/apis/alibaba_1688/products/get/)：$0.022/次
-- [1688 店铺商品](https://okdata.online/zh/apis/alibaba_1688/shops/products/list/)：$0.022/次 · 每页约 20 个商品
+- [1688 商品搜索](https://okdata.online/zh/apis/alibaba_1688/products/search/)：$0.029/次 · 每页约 20 个商品
+- [1688 商品详情](https://okdata.online/zh/apis/alibaba_1688/products/get/)：$0.029/次
+- [1688 店铺商品](https://okdata.online/zh/apis/alibaba_1688/shops/products/list/)：$0.029/次 · 每页约 20 个商品
+- [1688 以图搜货](https://okdata.online/zh/apis/alibaba_1688/products/search_by_image/)：$0.029/次 · 每页约 20 个商品
+- [1688 跨境商品搜索](https://okdata.online/zh/apis/alibaba_1688/cross_border/products/search/)：$0.029/次 · 每页约 20 个商品
+- [1688 跨境以图搜货](https://okdata.online/zh/apis/alibaba_1688/cross_border/products/search_by_image/)：$0.029/次 · 每页约 20 个商品
+- [1688 找工厂](https://okdata.online/zh/apis/alibaba_1688/factories/search/)：$0.029/次 · 每页约 20 条结果
+- [1688 类目](https://okdata.online/zh/apis/alibaba_1688/categories/list/)：$0.029/次 · 每页约 52 条结果
+- [1688 类目商品](https://okdata.online/zh/apis/alibaba_1688/categories/products/list/)：$0.029/次 · 每页约 20 个商品
+- [1688 供应商资料](https://okdata.online/zh/apis/alibaba_1688/shops/get/)：$0.029/次
+- [1688 店铺分类](https://okdata.online/zh/apis/alibaba_1688/shops/categories/list/)：$0.029/次 · 每页约 10 条结果
+- [1688 运费](https://okdata.online/zh/apis/alibaba_1688/products/shipping/get/)：$0.029/次
+- [1688 商品详情图](https://okdata.online/zh/apis/alibaba_1688/products/detail_images/get/)：$0.029/次

@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/x/
 
-20 个接口，每次 $0.0001 到 $0.009。地区：海外。不需要X（推特）账号或 Cookie。
+23 个接口，每次 $0.0001 到 $0.042。地区：海外。不需要X（推特）账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -28,11 +28,15 @@
 | [X 社群资料](https://okdata.online/zh/apis/x/communities/get/) | `x.communities.get` | Community | $0.0004/次 |
 | [X 社群帖子](https://okdata.online/zh/apis/x/communities/posts/list/) | `x.communities.posts.list` | Post[] | $0.0003/条 · 每次最多 $0.006 |
 | [X 社群成员](https://okdata.online/zh/apis/x/communities/members/list/) | `x.communities.members.list` | Account[] | $0.0004/条 · 每次最多 $0.008 |
+| [X 视频转文字](https://okdata.online/zh/apis/x/posts/transcript/get/) | `x.posts.transcript.get` | Transcript | $0.042/次 |
+| [X 账号媒体帖子](https://okdata.online/zh/apis/x/users/media/list/) | `x.users.media.list` | Post[] | $0.002/次 · 每页约 20 条帖子 |
+| [X 账号回复](https://okdata.online/zh/apis/x/users/replies/list/) | `x.users.replies.list` | Post[] | $0.002/次 · 每页约 20 条帖子 |
 
 ## 适合做什么
 
-- 竞品监控: `x.posts.get`, `x.users.get`, `x.users.posts.list`, `x.users.search`, `x.users.followers.list`, `x.users.following.list`, `x.users.mentions.list`, `x.lists.posts.list`
-- 内容调研: `x.posts.get`, `x.posts.article.get`, `x.threads.posts.list`, `x.communities.get`, `x.communities.posts.list`
-- 口碑分析: `x.posts.search`, `x.posts.replies.list`, `x.posts.quotes.list`, `x.posts.retweeters.list`, `x.users.mentions.list`, `x.communities.posts.list`
+- 竞品监控: `x.posts.get`, `x.users.get`, `x.users.posts.list`, `x.users.search`, `x.users.followers.list`, `x.users.following.list`, `x.users.mentions.list`, `x.lists.posts.list`, `x.users.media.list`, `x.users.replies.list`
+- 内容调研: `x.posts.get`, `x.posts.article.get`, `x.threads.posts.list`, `x.communities.get`, `x.communities.posts.list`, `x.posts.transcript.get`, `x.users.media.list`
+- 口碑分析: `x.posts.search`, `x.posts.replies.list`, `x.posts.quotes.list`, `x.posts.retweeters.list`, `x.users.mentions.list`, `x.communities.posts.list`, `x.users.replies.list`
 - 热点研究: `x.posts.search`, `x.trends.list`
 - 找博主: `x.users.get`, `x.posts.retweeters.list`, `x.users.search`, `x.users.followers.list`, `x.users.following.list`, `x.lists.members.list`, `x.lists.followers.list`, `x.communities.members.list`
+- 视频转文字: `x.posts.transcript.get`

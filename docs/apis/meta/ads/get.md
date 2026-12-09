@@ -153,6 +153,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "meta.ads.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.004",
       "currency": "USD",

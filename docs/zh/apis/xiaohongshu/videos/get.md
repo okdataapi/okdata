@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/xiaohongshu/videos/get`
 - **ID**：`xiaohongshu.videos.get`
-- **价格**：$0.02/次
+- **价格**：$0.043/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研、视频转文字
 
 ## 价格
 
-每次调用 $0.02，返回一个结果。查 1,000 次共 $20.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.043，返回一个结果。查 1,000 次共 $43.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -21,6 +21,7 @@
 |---|---|---|---|---|
 | `id` | string | 否 |  | 笔记 ID（24 位十六进制）。id 和 url 二选一。（例：`6ae3fe46000000000f0275ad`） |
 | `url` | string | 否 |  | 分享链接或网页地址，会从中解析出 ID。（例：`https://www.xiaohongshu.com/explore/6ae3fe46000000000f0275ad`） |
+| `xsec_token` | string | 否 |  | 可选：笔记的 xsec_token，即搜索结果或分享链接里 …?xsec_token=… 那一段，或笔记搜索结果里的 ext.xsec_token。url 里已带的不用再填。带上它取数更快更稳。（例：`ABk3xYc0mD5aZ9T1qG8hVw2nE4pLrS6uJ0fKoI7bCyX1A=`） |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -39,7 +40,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `title` | string \| null | 标题（视频、笔记、文章才有）。 |
 | `text` | string | 文案、正文或简介，纯文本；文章为 Markdown。 |
 | `lang` | string \| null | 语言代码，平台给出或检测得到。 |
-| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间时为 null（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时），并列在 meta.unavailable 里。 |
+| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时）或某次回答里缺了时间（youtube.videos.get 偶尔会）时为 null，并列在 meta.unavailable 里。不会是空字符串。 |
 | `author` | AccountRef | 发布者。 |
 | `metrics` | Metrics | 抓取时的数据；平台不公开的为 null。 |
 | `images` | string[] \| null | 图文内容的图片地址。 |
@@ -156,10 +157,11 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "xiaohongshu.videos.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.043",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.957"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -180,7 +182,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 小红书视频笔记详情（视频地址）接口多少钱？
 
-每次调用 $0.02，返回一个结果。查 1,000 次共 $20.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.043，返回一个结果。查 1,000 次共 $43.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -200,28 +202,28 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 小红书的其他接口
 
-- [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/)：$0.02/次 · 每页约 20 篇笔记
-- [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/)：$0.02/次
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)：$0.02/次 · 每页约 10 条评论
+- [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/)：$0.036/次 · 每页约 20 篇笔记
+- [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/)：$0.035/次
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)：$0.035/次 · 每页约 10 条评论
 - [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/)：$0.02/次
-- [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/)：$0.02/次 · 每页约 20 篇笔记
-- [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list/)：$0.02/次 · 每页约 20 条榜单
+- [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/)：$0.03/次 · 每页约 20 篇笔记
+- [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list/)：$0.03/次 · 每页约 20 条榜单
 - [小红书蒲公英达人搜索](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/search/)：$0.04/次 · 每页约 20 位达人
 - [小红书蒲公英达人详情](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/get/)：$0.04/次
 - [小红书商城商品搜索](https://okdata.online/zh/apis/xiaohongshu/shop/products/search/)：$0.02/次 · 每页约 20 个商品
 - [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/)：$0.02/次 · 每页约 12 条评价
 - [小红书图片搜索](https://okdata.online/zh/apis/xiaohongshu/images/search/)：$0.02/次 · 每页约 20 条帖子
-- [小红书评论回复](https://okdata.online/zh/apis/xiaohongshu/comments/replies/list/)：$0.02/次 · 每页约 5 条评论
-- [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list/)：$0.02/次 · 每页约 10 篇笔记
+- [小红书评论回复](https://okdata.online/zh/apis/xiaohongshu/comments/replies/list/)：$0.03/次 · 每页约 5 条评论
+- [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list/)：$0.03/次 · 每页约 10 篇笔记
 - [小红书话题详情](https://okdata.online/zh/apis/xiaohongshu/topics/get/)：$0.02/次
-- [小红书账号搜索](https://okdata.online/zh/apis/xiaohongshu/users/search/)：$0.02/次 · 每页约 20 个账号
+- [小红书账号搜索](https://okdata.online/zh/apis/xiaohongshu/users/search/)：$0.03/次 · 每页约 20 个账号
 - [小红书商城商品详情](https://okdata.online/zh/apis/xiaohongshu/shop/products/get/)：$0.02/次
 - [小红书搜索联想词](https://okdata.online/zh/apis/xiaohongshu/keywords/related/)：$0.02/次 · 每页约 10 条结果
 - [小红书蒲公英关键词搜索指数](https://okdata.online/zh/apis/xiaohongshu/pgy/keywords/history/)：$0.04/次
 - [小红书蒲公英关联词](https://okdata.online/zh/apis/xiaohongshu/pgy/keywords/related/)：$0.04/次 · 每页约 98 条结果
 - [小红书蒲公英达人粉丝画像](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/audience/get/)：$0.04/次
 - [小红书蒲公英达人数据表现](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/metrics/)：$0.04/次
-- [小红书蒲公英达人笔记](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/notes/list/)：$0.04/次 · 每页约 8 篇笔记
+- [小红书蒲公英达人笔记](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/notes/list/)：$0.041/次 · 每页约 8 篇笔记
 - [小红书蒲公英达人粉丝趋势](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/followers/history/)：$0.04/次
 - [小红书蒲公英相似达人](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/related/)：$0.04/次 · 每页约 4 位达人
 - [小红书蒲公英内容广场热门笔记](https://okdata.online/zh/apis/xiaohongshu/pgy/notes/trending/)：$0.04/次 · 每页约 34 篇笔记
@@ -229,3 +231,8 @@ console.log('cost: $' + body.meta.billing.amount);
 - [小红书蒲公英达人粉丝概览](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/followers/metrics/)：$0.04/次
 - [小红书蒲公英达人核心数据趋势](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/costs/history/)：$0.04/次
 - [小红书蒲公英笔记数据](https://okdata.online/zh/apis/xiaohongshu/pgy/notes/get/)：$0.04/次
+- [小红书视频转文字](https://okdata.online/zh/apis/xiaohongshu/videos/transcript/get/)：$0.084/次
+- [小红书图文笔记图片取文字](https://okdata.online/zh/apis/xiaohongshu/notes/text/get/)：$0.059/次
+- [小红书视频画面文字](https://okdata.online/zh/apis/xiaohongshu/videos/screen_text/get/)：$0.052/次
+- [小红书图文笔记图片地址](https://okdata.online/zh/apis/xiaohongshu/notes/media/get/)：$0.043/次
+- [小红书视频笔记文件地址](https://okdata.online/zh/apis/xiaohongshu/videos/media/get/)：$0.043/次

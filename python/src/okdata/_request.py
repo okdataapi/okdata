@@ -12,7 +12,7 @@ from ._types import EndpointInfo
 
 _ID = re.compile(r"[a-z0-9_]+(\.[a-z0-9_]+)+")
 _FIELD = re.compile(r"[A-Za-z0-9_]+(\.[A-Za-z0-9_]+)*")
-VIEWS = ("compact", "standard", "full")
+VIEWS = ("brief", "compact", "standard", "full")
 
 
 @dataclass(frozen=True)

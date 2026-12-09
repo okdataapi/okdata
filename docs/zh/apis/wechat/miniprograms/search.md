@@ -131,12 +131,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat.miniprograms.search",
+    "result_status": "complete",
     "billing": {
       "amount": "0.15",
       "currency": "USD",
@@ -182,4 +185,3 @@ console.log('cost: $' + body.meta.billing.amount);
 - [微信公众号实时查找](https://okdata.online/zh/apis/wechat/accounts/search/)：$0.02/次 · 每页约 8 个账号
 - [微信指数](https://okdata.online/zh/apis/wechat/index/keywords/history/)：$0.15/次 · 每页约 1 条结果
 - [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/)：$0.15/次 · 每页约 9 条结果
-- [微信搜一搜综合搜索（备用版）](https://okdata.online/zh/apis/wechat/backup/posts/search/)：$0.15/次 · 每页约 20 条帖子

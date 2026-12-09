@@ -44,9 +44,9 @@ Canonical page: https://okdata.online/docs/errors/
 | `uncharged_cost_limit` | 429 | no | yes | Too many uncharged calls (nothing found) today. | Check the ids you send; it opens again at the next UTC day. |
 | `settlement_unknown` | 500 | unknown until looked up | with the same Idempotency-Key | The data came back, but the charge could not be confirmed. | Resend with the same Idempotency-Key to get the result without paying again, or look it up at /v1/calls/{request_id}. |
 | `internal_error` | 500 | no | yes | Something went wrong on our side; nothing was charged. | Retry with backoff. |
-| `upstream_failed` | 502 | no | yes | The request failed even after we retried automatically on our side. If it reached the platform and the request was billed, it is charged once at the endpoint's price (charged: true and amount); otherwise nothing is charged. | Retry with backoff; check the status page if it persists. |
+| `fetch_failed` | 502 | no | yes | The request failed even after we retried automatically on our side. If it reached the platform and the request was billed, it is charged once at the endpoint's price (charged: true and amount); otherwise nothing is charged. | Retry with backoff; check the status page if it persists. |
 | `cursor_unavailable` | 502 | no | yes | A cursor can only be continued the same way the previous page was served, and that is not available right now. | Retry later with the same cursor, or start the listing again without one. |
-| `upstream_busy` | 503 | no | yes | This endpoint is at capacity right now. If the request reached the platform and was billed, it is charged once at the endpoint's price (charged: true and amount); otherwise nothing is charged. | Retry with backoff. |
+| `busy` | 503 | no | yes | This endpoint is at capacity right now. If the request reached the platform and was billed, it is charged once at the endpoint's price (charged: true and amount); otherwise nothing is charged. | Retry with backoff. |
 | `capability_paused` | 503 | no | yes | This endpoint is paused right now; nothing ran. | Check /v1/catalog/status and retry once it is back. |
 | `timeout` | 504 | no | yes | The data did not come back in time. If the request had reached the platform and was billed, it is charged once at the endpoint's price (charged: true and amount); otherwise the hold is released. | Retry with backoff. |
 

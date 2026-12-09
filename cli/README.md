@@ -1,7 +1,7 @@
 # okdata command line
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 230+ endpoints on 23
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 500+ endpoints on 69
 platforms behind one key. This command finds and calls them from a terminal or an agent's shell, logs in
 with a browser link, checks your balance, and sets up the okdata MCP server in Claude Code, Cursor or Codex.
 You need no platform accounts, cookies or QR logins.

@@ -127,6 +127,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "reddit.posts.transcript.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.004",
       "currency": "USD",

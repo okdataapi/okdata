@@ -136,6 +136,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "xigua.users.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -181,3 +182,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xigua Video detail](https://okdata.online/apis/xigua/videos/get/): $0.004 per call
 - [Xigua Video comments](https://okdata.online/apis/xigua/videos/comments/list/): $0.002 per call · about 20 comments per page
 - [Xigua Video creator videos](https://okdata.online/apis/xigua/users/videos/list/): $0.002 per call · about 30 videos per page
+- [Xigua video transcript](https://okdata.online/apis/xigua/videos/transcript/get/): $0.044 per call

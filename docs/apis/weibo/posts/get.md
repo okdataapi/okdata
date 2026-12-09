@@ -39,7 +39,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 | `title` | string \| null | Title, where the platform has one (videos, notes, articles). |
 | `text` | string | Caption, body or description as plain text; articles come as Markdown. |
 | `lang` | string \| null | Language code, as reported or detected. |
-| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short), then listed in meta.unavailable. |
+| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short) or left it out of an answer (youtube.videos.get now and then), then listed in meta.unavailable. Never an empty string. |
 | `author` | AccountRef | Who posted it. |
 | `metrics` | Metrics | Counts at fetch time; a count the platform hides is null. |
 | `images` | string[] \| null | Image URLs for image posts and notes. |
@@ -154,6 +154,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "weibo.posts.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -208,4 +209,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Weibo account posts](https://okdata.online/apis/weibo/users/posts/list/): $0.002 per call · about 20 posts per page
 - [Weibo account followers](https://okdata.online/apis/weibo/users/followers/list/): $0.002 per call · about 20 accounts per page
 - [Weibo account search](https://okdata.online/apis/weibo/users/search/): $0.002 per call · about 20 accounts per page
-- [Weibo hot search (backup)](https://okdata.online/apis/weibo/backup/trends/list/): $0.0025 per call · about 50 board entries per page
+- [Weibo account videos](https://okdata.online/apis/weibo/users/videos/list/): $0.002 per call · about 20 videos per page
+- [Weibo video transcript](https://okdata.online/apis/weibo/videos/transcript/get/): $0.044 per call
+- [Weibo topic search](https://okdata.online/apis/weibo/topics/search/): $0.002 per call · about 20 results per page
+- [Weibo post reposts](https://okdata.online/apis/weibo/posts/reposts/list/): $0.002 per call · about 20 posts per page
+- [Weibo post search by date](https://okdata.online/apis/weibo/posts/timerange/search/): $0.002 per call · about 10 posts per page
+- [Weibo post video and image files](https://okdata.online/apis/weibo/posts/media/get/): $0.002 per call
+- [Weibo category boards](https://okdata.online/apis/weibo/hotspots/list/): $0.002 per call · about 50 board entries per page
+- [Weibo AI search answer](https://okdata.online/apis/weibo/ai_answers/get/): $0.002 per call

@@ -134,6 +134,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "bilibili.users.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -178,4 +179,15 @@ console.log('cost: $' + body.meta.billing.amount);
 - [B站用户投稿](https://okdata.online/zh/apis/bilibili/users/videos/list/)：$0.002/次 · 每页约 30 条视频
 - [B站评论回复](https://okdata.online/zh/apis/bilibili/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
 - [B站综合热门](https://okdata.online/zh/apis/bilibili/videos/trending/)：$0.002/次 · 每页约 20 条视频
-- [B站用户投稿（备用版）](https://okdata.online/zh/apis/bilibili/backup/users/videos/list/)：$0.0025/次 · 每页约 20 条视频
+- [B 站花火 UP 主搜索](https://okdata.online/zh/apis/bilibili/huahuo/creators/search/)：$0.024/次 · 每页约 20 位达人
+- [B 站花火 UP 主商业资料](https://okdata.online/zh/apis/bilibili/huahuo/creators/get/)：$0.012/次
+- [B 站花火 UP 主粉丝趋势](https://okdata.online/zh/apis/bilibili/huahuo/creators/followers/history/)：$0.012/次
+- [B 站花火相似 UP 主](https://okdata.online/zh/apis/bilibili/huahuo/creators/similar/)：$0.012/次 · 每页约 20 位达人
+- [B 站花火 UP 主榜单](https://okdata.online/zh/apis/bilibili/huahuo/creators/rankings/)：$0.012/次 · 每页约 50 位达人
+- [B站直播间信息](https://okdata.online/zh/apis/bilibili/live/rooms/get/)：$0.002/次
+- [B站用户开播状态](https://okdata.online/zh/apis/bilibili/live/users/get/)：$0.002/次
+- [B站弹幕](https://okdata.online/zh/apis/bilibili/videos/danmaku/list/)：$0.058/次 · 每页约 20 条结果
+- [B站视频字幕](https://okdata.online/zh/apis/bilibili/videos/transcript/get/)：$0.004/次
+- [B站视频语音转文字](https://okdata.online/zh/apis/bilibili/videos/asr/get/)：$0.046/次
+- [B站用户搜索](https://okdata.online/zh/apis/bilibili/users/search/)：$0.002/次 · 每页约 20 个账号
+- [B站视频音频流地址](https://okdata.online/zh/apis/bilibili/videos/media/get/)：$0.004/次

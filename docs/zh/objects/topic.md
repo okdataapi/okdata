@@ -25,3 +25,10 @@
 ## 返回 Topic 的接口
 
 - [小红书话题详情](https://okdata.online/zh/apis/xiaohongshu/topics/get/) (`xiaohongshu.topics.get`): $0.02/次
+- [微博话题搜索](https://okdata.online/zh/apis/weibo/topics/search/) (`weibo.topics.search`): $0.002/次 · 每页约 20 条结果
+- [抖音话题搜索](https://okdata.online/zh/apis/douyin/hashtags/search/) (`douyin.hashtags.search`): $0.02/次 · 每页约 20 条结果
+- [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/) (`zhihu.topics.search`): $0.002/次 · 每页约 20 条结果
+- [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending/) (`douyin.hashtags.trending`): $0.002/次 · 每页约 20 条结果
+- [TikTok 话题搜索](https://okdata.online/zh/apis/tiktok/hashtags/search/) (`tiktok.hashtags.search`): $0.002/次 · 每页约 20 条结果
+- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.0013/次 · 每页约 5 条结果
+- [Lemon8 话题](https://okdata.online/zh/apis/lemon8/topics/get/) (`lemon8.topics.get`): $0.002/次

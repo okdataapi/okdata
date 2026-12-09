@@ -1,0 +1,51 @@
+# MediaTitle
+
+> 影视数据库里的一部电影、剧集或单集：评分、年份、类型、主创和简介。
+
+网页版：https://okdata.online/zh/docs/objects/media_title/
+
+所有平台同一种结构。平台没有的字段为 null，meta.unavailable 会说明原因。用 fields= 只取需要的字段。
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `id` | string | 数据库里的 ID：豆瓣条目 ID，或 IMDb 的 tt 开头 ID。其他条目接口直接用它。 |
+| `url` | string | 条目页面地址。 |
+| `title` | string | 片名，按所选语言（豆瓣为中文）。 |
+| `original_title` | string \| null | 原名（有的话）。 |
+| `type` | string \| null | 条目类型，数据库原文转成小写下划线：movie、tv_series、tv_episode、short 等。 |
+| `year` | integer \| null | 上映年份（剧集为首播年份）。 |
+| `rating` | number \| null | 平均评分，满分见 rating_max；评分人数太少时为 null。 |
+| `rating_max` | number \| null | 评分满分（两者都是 10）。 |
+| `rating_count` | integer \| null | 评分人数。 |
+| `genres` | string[] \| null | 类型，数据库原文。 |
+| `countries` | string[] \| null | 制片国家/地区，数据库原文。 |
+| `runtime_minutes` | integer \| null | 片长（分钟）。 |
+| `poster_url` | string \| null | 海报图片。 |
+| `summary` | string \| null | 剧情简介。 |
+| `directors` | string[] \| null | 导演（署名）。 |
+| `cast` | string[] \| null | 主演（署名），按演职员表顺序。 |
+| `rank` | integer \| null | 在榜单上的名次，从 1 开始；不是榜单时为 null。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
+
+## 返回 MediaTitle 的接口
+
+- [豆瓣近期热门电影](https://okdata.online/zh/apis/douban/movies/trending/) (`douban.movies.trending`): $0.029/次 · 每页约 20 条结果
+- [豆瓣近期热门剧集](https://okdata.online/zh/apis/douban/tv/trending/) (`douban.tv.trending`): $0.029/次 · 每页约 20 条结果
+- [豆瓣条目详情](https://okdata.online/zh/apis/douban/titles/get/) (`douban.titles.get`): $0.029/次
+- [IMDb 条目详情](https://okdata.online/zh/apis/imdb/titles/get/) (`imdb.titles.get`): $0.015/次
+- [IMDb 条目基本信息](https://okdata.online/zh/apis/imdb/titles/base/get/) (`imdb.titles.base.get`): $0.015/次
+- [IMDb 扩展详情](https://okdata.online/zh/apis/imdb/titles/extended/get/) (`imdb.titles.extended.get`): $0.015/次
+- [IMDb 条目概览](https://okdata.online/zh/apis/imdb/titles/overview/get/) (`imdb.titles.overview.get`): $0.015/次
+- [IMDb 主要演职员](https://okdata.online/zh/apis/imdb/titles/credits/get/) (`imdb.titles.credits.get`): $0.015/次
+- [IMDb 剧情](https://okdata.online/zh/apis/imdb/titles/plot/get/) (`imdb.titles.plot.get`): $0.015/次
+- [IMDb 「你知道吗」](https://okdata.online/zh/apis/imdb/titles/trivia/get/) (`imdb.titles.trivia.get`): $0.015/次
+- [IMDb 影评人评价摘要](https://okdata.online/zh/apis/imdb/titles/critics/get/) (`imdb.titles.critics.get`): $0.015/次
+- [IMDb 奖项摘要](https://okdata.online/zh/apis/imdb/titles/awards/get/) (`imdb.titles.awards.get`): $0.015/次
+- [IMDb 用户评论摘要](https://okdata.online/zh/apis/imdb/titles/user_reviews/get/) (`imdb.titles.user_reviews.get`): $0.015/次
+- [IMDb 票房](https://okdata.online/zh/apis/imdb/titles/box_office/get/) (`imdb.titles.box_office.get`): $0.015/次
+- [IMDb 上映预期](https://okdata.online/zh/apis/imdb/titles/release/get/) (`imdb.titles.release.get`): $0.015/次
+- [IMDb 出品国家](https://okdata.online/zh/apis/imdb/titles/countries/get/) (`imdb.titles.countries.get`): $0.015/次
+- [IMDb 待补充信息](https://okdata.online/zh/apis/imdb/titles/contribution_questions/get/) (`imdb.titles.contribution_questions.get`): $0.015/次
+- [IMDb 相似推荐](https://okdata.online/zh/apis/imdb/titles/similar/list/) (`imdb.titles.similar.list`): $0.015/次 · 每页约 12 条结果
+- [IMDb Top 250 榜单](https://okdata.online/zh/apis/imdb/charts/titles/list/) (`imdb.charts.titles.list`): $0.015/次 · 每页约 250 条结果
+- [IMDb 流媒体精选](https://okdata.online/zh/apis/imdb/streaming/titles/list/) (`imdb.streaming.titles.list`): $0.015/次 · 每页约 20 条结果

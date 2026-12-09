@@ -106,7 +106,7 @@ def test_async_client_pages_items_and_calls(api: MockApi) -> None:
             pages = [p async for p in ok.pages("douyin.videos.search", query="x", max_spend="0.05")]
             items = ok.items("douyin.videos.search", query="x", max_items=3)
             got = [i["id"] async for i in items]
-            api.handle(lambda req, n: error_reply("upstream_failed") if n == 0 else Reply(body=item_body({"id": "p"})))
+            api.handle(lambda req, n: error_reply("fetch_failed") if n == 0 else Reply(body=item_body({"id": "p"})))
             api.seen.clear()
             one = await ok.x.posts.get(id="1")
             account_seen = len(api.seen)

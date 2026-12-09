@@ -4,18 +4,23 @@
 
 网页版：https://okdata.online/zh/apis/amazon/
 
-4 个接口，每次 $0.006 到 $0.006。地区：海外。不需要亚马逊账号或 Cookie。
+9 个接口，每次 $0.012 到 $0.029。地区：海外。不需要亚马逊账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [亚马逊商品搜索](https://okdata.online/zh/apis/amazon/products/search/) | `amazon.products.search` | Product[] | $0.006/次 · 每页约 48 个商品 |
-| [亚马逊商品详情](https://okdata.online/zh/apis/amazon/products/get/) | `amazon.products.get` | Product | $0.006/次 |
-| [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/) | `amazon.products.reviews.list` | Review[] | $0.006/次 · 每页约 10 条评价 |
-| [亚马逊畅销榜](https://okdata.online/zh/apis/amazon/bestsellers/list/) | `amazon.bestsellers.list` | Product[] | $0.006/次 · 每页约 50 个商品 |
+| [亚马逊商品搜索](https://okdata.online/zh/apis/amazon/products/search/) | `amazon.products.search` | Product[] | $0.015/次 · 每页约 48 个商品 |
+| [亚马逊商品详情](https://okdata.online/zh/apis/amazon/products/get/) | `amazon.products.get` | Product | $0.015/次 |
+| [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/) | `amazon.products.reviews.list` | Review[] | $0.015/次 · 每页约 10 条评价 |
+| [亚马逊畅销榜](https://okdata.online/zh/apis/amazon/bestsellers/list/) | `amazon.bestsellers.list` | Product[] | $0.015/次 · 每页约 50 个商品 |
+| [亚马逊类目商品](https://okdata.online/zh/apis/amazon/categories/products/list/) | `amazon.categories.products.list` | Product[] | $0.029/次 · 每页约 48 个商品 |
+| [Amazon 商品卖家报价](https://okdata.online/zh/apis/amazon/products/offers/list/) | `amazon.products.offers.list` | Sku[] | $0.012/次 · 每页约 10 条结果 |
+| [Amazon 卖家在售商品](https://okdata.online/zh/apis/amazon/sellers/products/list/) | `amazon.sellers.products.list` | Product[] | $0.02/次 · 每页约 16 个商品 |
+| [Amazon 商品库存](https://okdata.online/zh/apis/amazon/products/stock/get/) | `amazon.products.stock.get` | Sku | $0.012/次 |
+| [Amazon 关键词搜索量](https://okdata.online/zh/apis/amazon/keywords/volume/list/) | `amazon.keywords.volume.list` | KeywordRelated[] | $0.025/次 · 每页约 20 条结果 |
 
 ## 适合做什么
 
-- 选品定价: `amazon.products.search`, `amazon.products.get`, `amazon.products.reviews.list`, `amazon.bestsellers.list`
-- 竞品监控: `amazon.products.search`, `amazon.products.get`
+- 选品定价: `amazon.products.search`, `amazon.products.get`, `amazon.products.reviews.list`, `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.keywords.volume.list`
+- 竞品监控: `amazon.products.search`, `amazon.products.get`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`
 - 口碑分析: `amazon.products.reviews.list`
-- 热点研究: `amazon.bestsellers.list`
+- 热点研究: `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.keywords.volume.list`

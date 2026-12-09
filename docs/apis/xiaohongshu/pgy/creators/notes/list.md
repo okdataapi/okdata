@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/xiaohongshu/pgy/creators/notes/list/
 
 - **Endpoint**: `GET /v1/xiaohongshu/pgy/creators/notes/list`
 - **ID**: `xiaohongshu.pgy.creators.notes.list`
-- **Price**: $0.04 per call · about 8 notes per page
+- **Price**: $0.041 per call · about 8 notes per page
 - **Returns**: a page of about 8 notes (`data.items`, PgyCreatorPost objects)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-One call costs $0.04 and returns one page of about 8 notes. Collecting 1,000 notes takes about 125 calls, $5.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.041 and returns one page of about 8 notes. Collecting 1,000 notes takes about 125 calls, $5.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -143,16 +143,19 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "xiaohongshu.pgy.creators.notes.list",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.04",
+      "amount": "0.041",
       "currency": "USD",
-      "balance_after": "9.96"
+      "balance_after": "9.959"
     },
     "unavailable": {},
     "cached": false,
@@ -170,11 +173,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xiaohongshu PGY creator notes API cost?
 
-One call costs $0.04 and returns one page of about 8 notes. Collecting 1,000 notes takes about 125 calls, $5.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.041 and returns one page of about 8 notes. Collecting 1,000 notes takes about 125 calls, $5.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.04.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.041.
 
 ### Do I need a Xiaohongshu (RedNote) account, cookies or a QR login?
 
@@ -190,24 +193,24 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Xiaohongshu (RedNote) endpoints
 
-- [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/): $0.02 per call · about 20 notes per page
-- [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/): $0.02 per call
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/): $0.02 per call · about 10 comments per page
+- [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/): $0.036 per call · about 20 notes per page
+- [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/): $0.035 per call
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/): $0.035 per call · about 10 comments per page
 - [Xiaohongshu account profile](https://okdata.online/apis/xiaohongshu/users/get/): $0.02 per call
-- [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/): $0.02 per call · about 20 notes per page
-- [Xiaohongshu hot topics](https://okdata.online/apis/xiaohongshu/trends/list/): $0.02 per call · about 20 board entries per page
+- [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/): $0.03 per call · about 20 notes per page
+- [Xiaohongshu hot topics](https://okdata.online/apis/xiaohongshu/trends/list/): $0.03 per call · about 20 board entries per page
 - [Xiaohongshu PGY creator search](https://okdata.online/apis/xiaohongshu/pgy/creators/search/): $0.04 per call · about 20 creators per page
 - [Xiaohongshu PGY creator detail](https://okdata.online/apis/xiaohongshu/pgy/creators/get/): $0.04 per call
 - [Xiaohongshu shop product search](https://okdata.online/apis/xiaohongshu/shop/products/search/): $0.02 per call · about 20 products per page
 - [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/): $0.02 per call · about 12 reviews per page
 - [Xiaohongshu image search](https://okdata.online/apis/xiaohongshu/images/search/): $0.02 per call · about 20 posts per page
-- [Xiaohongshu comment replies](https://okdata.online/apis/xiaohongshu/comments/replies/list/): $0.02 per call · about 5 comments per page
-- [Xiaohongshu topic notes](https://okdata.online/apis/xiaohongshu/topics/notes/list/): $0.02 per call · about 10 notes per page
+- [Xiaohongshu comment replies](https://okdata.online/apis/xiaohongshu/comments/replies/list/): $0.03 per call · about 5 comments per page
+- [Xiaohongshu topic notes](https://okdata.online/apis/xiaohongshu/topics/notes/list/): $0.03 per call · about 10 notes per page
 - [Xiaohongshu topic detail](https://okdata.online/apis/xiaohongshu/topics/get/): $0.02 per call
-- [Xiaohongshu account search](https://okdata.online/apis/xiaohongshu/users/search/): $0.02 per call · about 20 accounts per page
+- [Xiaohongshu account search](https://okdata.online/apis/xiaohongshu/users/search/): $0.03 per call · about 20 accounts per page
 - [Xiaohongshu shop product detail](https://okdata.online/apis/xiaohongshu/shop/products/get/): $0.02 per call
 - [Xiaohongshu search suggestions](https://okdata.online/apis/xiaohongshu/keywords/related/): $0.02 per call · about 10 results per page
-- [Xiaohongshu video note with its video](https://okdata.online/apis/xiaohongshu/videos/get/): $0.02 per call
+- [Xiaohongshu video note with its video](https://okdata.online/apis/xiaohongshu/videos/get/): $0.043 per call
 - [Xiaohongshu PGY keyword search index](https://okdata.online/apis/xiaohongshu/pgy/keywords/history/): $0.04 per call
 - [Xiaohongshu PGY related keywords](https://okdata.online/apis/xiaohongshu/pgy/keywords/related/): $0.04 per call · about 98 results per page
 - [Xiaohongshu PGY creator audience](https://okdata.online/apis/xiaohongshu/pgy/creators/audience/get/): $0.04 per call
@@ -219,3 +222,8 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xiaohongshu PGY creator follower quality](https://okdata.online/apis/xiaohongshu/pgy/creators/followers/metrics/): $0.04 per call
 - [Xiaohongshu PGY creator core figures history](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/history/): $0.04 per call
 - [Xiaohongshu PGY note figures](https://okdata.online/apis/xiaohongshu/pgy/notes/get/): $0.04 per call
+- [RedNote video transcript](https://okdata.online/apis/xiaohongshu/videos/transcript/get/): $0.084 per call
+- [RedNote image note text](https://okdata.online/apis/xiaohongshu/notes/text/get/): $0.059 per call
+- [RedNote video on-screen text](https://okdata.online/apis/xiaohongshu/videos/screen_text/get/): $0.052 per call
+- [RedNote image note files](https://okdata.online/apis/xiaohongshu/notes/media/get/): $0.043 per call
+- [RedNote video note files](https://okdata.online/apis/xiaohongshu/videos/media/get/): $0.043 per call

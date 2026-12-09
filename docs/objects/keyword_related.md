@@ -24,3 +24,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Xiaohongshu search suggestions](https://okdata.online/apis/xiaohongshu/keywords/related/) (`xiaohongshu.keywords.related`): $0.02 per call · about 10 results per page
 - [Xiaohongshu PGY related keywords](https://okdata.online/apis/xiaohongshu/pgy/keywords/related/) (`xiaohongshu.pgy.keywords.related`): $0.04 per call · about 98 results per page
 - [WeChat Search suggestions](https://okdata.online/apis/wechat/keywords/related/) (`wechat.keywords.related`): $0.15 per call · about 9 results per page
+- [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/) (`zhihu.keywords.related`): $0.02 per call · about 10 results per page
+- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/) (`amazon.keywords.volume.list`): $0.025 per call · about 20 results per page

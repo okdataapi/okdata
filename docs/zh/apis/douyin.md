@@ -1,10 +1,10 @@
 # 抖音 API
 
-> 视频、账号、评论和热搜榜。
+> 视频、账号、评论、直播和热搜榜。
 
 网页版：https://okdata.online/zh/apis/douyin/
 
-38 个接口，每次 $0.002 到 $0.04。地区：中国大陆。不需要抖音账号或 Cookie。
+58 个接口，每次 $0.002 到 $0.058。地区：中国大陆。不需要抖音账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -44,14 +44,35 @@
 | [抖音星图达人转化能力](https://okdata.online/zh/apis/douyin/xingtu/creators/conversion/get/) | `douyin.xingtu.creators.conversion.get` | XingtuCreatorConversion | $0.004/次 |
 | [抖音星图营销活动日历](https://okdata.online/zh/apis/douyin/xingtu/campaigns/list/) | `douyin.xingtu.campaigns.list` | XingtuCampaign[] | $0.004/次 · 每页约 40 条结果 |
 | [抖音星图视频数据报告](https://okdata.online/zh/apis/douyin/xingtu/videos/get/) | `douyin.xingtu.videos.get` | Post | $0.004/次 |
-| [抖音用户视频（备用版）](https://okdata.online/zh/apis/douyin/backup/users/videos/list/) | `douyin.backup.users.videos.list` | Post[] | $0.0025/次 · 每页约 20 条视频 |
-| [抖音视频搜索（备用版）](https://okdata.online/zh/apis/douyin/backup/videos/search/) | `douyin.backup.videos.search` | Post[] | $0.03/次 · 每页约 8 条视频 |
+| [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get/) | `douyin.live.rooms.get` | LiveRoom | $0.002/次 |
+| [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get/) | `douyin.live.users.get` | LiveRoom | $0.004/次 |
+| [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending/) | `douyin.live.streamers.trending` | LiveStreamer[] | $0.006/次 · 每页约 100 条结果 |
+| [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics/) | `douyin.live.streamers.metrics` | LiveStreamer | $0.04/次 |
+| [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search/) | `douyin.image_posts.search` | Post[] | $0.058/次 · 每页约 10 条帖子 |
+| [抖音直播搜索](https://okdata.online/zh/apis/douyin/live/rooms/search/) | `douyin.live.rooms.search` | LiveRoom[] | $0.058/次 · 每页约 10 条结果 |
+| [抖音视频转文字](https://okdata.online/zh/apis/douyin/videos/transcript/get/) | `douyin.videos.transcript.get` | Transcript | $0.044/次 |
+| [抖音图文作品图片取文字](https://okdata.online/zh/apis/douyin/notes/text/get/) | `douyin.notes.text.get` | MediaText | $0.007/次 |
+| [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get/) | `douyin.videos.screen_text.get` | MediaText | $0.011/次 |
+| [抖音话题搜索](https://okdata.online/zh/apis/douyin/hashtags/search/) | `douyin.hashtags.search` | Topic[] | $0.02/次 · 每页约 20 条结果 |
+| [抖音音乐搜索](https://okdata.online/zh/apis/douyin/music/search/) | `douyin.music.search` | Music[] | $0.02/次 · 每页约 10 条结果 |
+| [抖音音乐详情](https://okdata.online/zh/apis/douyin/music/get/) | `douyin.music.get` | Music | $0.002/次 |
+| [抖音视频/图集文件地址](https://okdata.online/zh/apis/douyin/videos/media/get/) | `douyin.videos.media.get` | PostMedia | $0.002/次 |
+| [抖音热点榜](https://okdata.online/zh/apis/douyin/hotspots/list/) | `douyin.hotspots.list` | Trend[] | $0.002/次 · 每页约 50 条榜单 |
+| [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending/) | `douyin.hashtags.trending` | Topic[] | $0.002/次 · 每页约 20 条结果 |
+| [抖音热门账号榜](https://okdata.online/zh/apis/douyin/users/trending/) | `douyin.users.trending` | Account[] | $0.002/次 · 每页约 20 个账号 |
+| [抖音音乐榜](https://okdata.online/zh/apis/douyin/music/trending/) | `douyin.music.trending` | Music[] | $0.002/次 · 每页约 50 条结果 |
+| [抖音音乐下的视频](https://okdata.online/zh/apis/douyin/music/videos/list/) | `douyin.music.videos.list` | Post[] | $0.002/次 · 每页约 20 条视频 |
+| [抖音合集详情](https://okdata.online/zh/apis/douyin/mixes/get/) | `douyin.mixes.get` | ChannelsCollection | $0.002/次 |
+| [抖音合集视频](https://okdata.online/zh/apis/douyin/mixes/videos/list/) | `douyin.mixes.videos.list` | Post[] | $0.002/次 · 每页约 15 条视频 |
+| [抖音短剧详情](https://okdata.online/zh/apis/douyin/series/get/) | `douyin.series.get` | ChannelsCollection | $0.002/次 |
+| [抖音短剧分集](https://okdata.online/zh/apis/douyin/series/videos/list/) | `douyin.series.videos.list` | Post[] | $0.002/次 · 每页约 15 条视频 |
 
 ## 适合做什么
 
-- 内容调研: `douyin.videos.search`, `douyin.videos.get`, `douyin.hashtags.videos.list`, `douyin.videos.metrics`, `douyin.videos.related`, `douyin.videos.trending`, `douyin.keywords.related`, `douyin.index.creators.videos.list`, `douyin.index.keywords.related`, `douyin.index.videos.search`, `douyin.xingtu.creators.videos.list`, `douyin.backup.videos.search`
-- 竞品监控: `douyin.videos.search`, `douyin.videos.get`, `douyin.users.get`, `douyin.users.videos.list`, `douyin.users.search`, `douyin.videos.metrics`, `douyin.index.brands.history`, `douyin.index.brands.metrics`, `douyin.index.creators.videos.list`, `douyin.index.creators.audience.get`, `douyin.index.creators.metrics`, `douyin.users.history`, `douyin.xingtu.videos.get`, `douyin.backup.users.videos.list`, `douyin.backup.videos.search`
+- 内容调研: `douyin.videos.search`, `douyin.videos.get`, `douyin.hashtags.videos.list`, `douyin.videos.metrics`, `douyin.videos.related`, `douyin.videos.trending`, `douyin.keywords.related`, `douyin.index.creators.videos.list`, `douyin.index.keywords.related`, `douyin.index.videos.search`, `douyin.xingtu.creators.videos.list`, `douyin.image_posts.search`, `douyin.videos.transcript.get`, `douyin.notes.text.get`, `douyin.videos.screen_text.get`, `douyin.hashtags.search`, `douyin.music.search`, `douyin.music.get`, `douyin.videos.media.get`, `douyin.hashtags.trending`, `douyin.music.trending`, `douyin.music.videos.list`, `douyin.mixes.get`, `douyin.mixes.videos.list`, `douyin.series.get`, `douyin.series.videos.list`
+- 竞品监控: `douyin.videos.search`, `douyin.videos.get`, `douyin.users.get`, `douyin.users.videos.list`, `douyin.users.search`, `douyin.videos.metrics`, `douyin.index.brands.history`, `douyin.index.brands.metrics`, `douyin.index.creators.videos.list`, `douyin.index.creators.audience.get`, `douyin.index.creators.metrics`, `douyin.users.history`, `douyin.xingtu.videos.get`, `douyin.live.rooms.get`, `douyin.live.users.get`, `douyin.live.rooms.search`, `douyin.mixes.get`, `douyin.mixes.videos.list`, `douyin.series.get`, `douyin.series.videos.list`
 - 口碑分析: `douyin.videos.comments.list`, `douyin.comments.replies.list`
-- 找博主: `douyin.users.get`, `douyin.xingtu.creators.search`, `douyin.xingtu.creators.rates.get`, `douyin.users.search`, `douyin.index.creators.audience.get`, `douyin.index.creators.metrics`, `douyin.users.history`, `douyin.xingtu.creators.get`, `douyin.xingtu.creators.audience.get`, `douyin.xingtu.creators.metrics`, `douyin.xingtu.creators.videos.list`, `douyin.xingtu.creators.keywords.get`, `douyin.xingtu.creators.scores.get`, `douyin.xingtu.creators.content_mix.get`, `douyin.xingtu.creators.conversion.get`, `douyin.xingtu.videos.get`
-- 热点研究: `douyin.trends.list`, `douyin.hashtags.videos.list`, `douyin.videos.related`, `douyin.videos.trending`, `douyin.keywords.related`, `douyin.index.brands.history`, `douyin.index.keywords.audience.get`, `douyin.index.keywords.history`, `douyin.index.keywords.related`, `douyin.index.trends.list`, `douyin.index.videos.search`, `douyin.xingtu.campaigns.list`
+- 找博主: `douyin.users.get`, `douyin.xingtu.creators.search`, `douyin.xingtu.creators.rates.get`, `douyin.users.search`, `douyin.index.creators.audience.get`, `douyin.index.creators.metrics`, `douyin.users.history`, `douyin.xingtu.creators.get`, `douyin.xingtu.creators.audience.get`, `douyin.xingtu.creators.metrics`, `douyin.xingtu.creators.videos.list`, `douyin.xingtu.creators.keywords.get`, `douyin.xingtu.creators.scores.get`, `douyin.xingtu.creators.content_mix.get`, `douyin.xingtu.creators.conversion.get`, `douyin.xingtu.videos.get`, `douyin.live.streamers.trending`, `douyin.live.streamers.metrics`, `douyin.live.rooms.search`, `douyin.users.trending`
+- 热点研究: `douyin.trends.list`, `douyin.hashtags.videos.list`, `douyin.videos.related`, `douyin.videos.trending`, `douyin.keywords.related`, `douyin.index.brands.history`, `douyin.index.keywords.audience.get`, `douyin.index.keywords.history`, `douyin.index.keywords.related`, `douyin.index.trends.list`, `douyin.index.videos.search`, `douyin.xingtu.campaigns.list`, `douyin.live.streamers.trending`, `douyin.image_posts.search`, `douyin.hashtags.search`, `douyin.music.search`, `douyin.music.get`, `douyin.hotspots.list`, `douyin.hashtags.trending`, `douyin.users.trending`, `douyin.music.trending`, `douyin.music.videos.list`
 - 选品定价: `douyin.index.keywords.audience.get`, `douyin.index.keywords.history`, `douyin.xingtu.creators.conversion.get`
+- 视频转文字: `douyin.videos.transcript.get`, `douyin.notes.text.get`, `douyin.videos.screen_text.get`

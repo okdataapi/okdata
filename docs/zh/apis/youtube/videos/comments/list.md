@@ -140,12 +140,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "youtube.videos.comments.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -191,8 +194,13 @@ console.log('cost: $' + body.meta.billing.amount);
 - [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/)：$0.002/次
 - [YouTube 视频字幕](https://okdata.online/zh/apis/youtube/videos/transcript/get/)：$0.004/次
 - [YouTube 评论回复](https://okdata.online/zh/apis/youtube/comments/replies/list/)：$0.002/次 · 每页约 10 条评论
-- [YouTube 频道帖子](https://okdata.online/zh/apis/youtube/channels/posts/list/)：$0.002/次 · 每页约 10 条帖子
+- [YouTube 频道帖子](https://okdata.online/zh/apis/youtube/channels/posts/list/)：$0.004/次 · 每页约 10 条帖子
 - [YouTube 帖子详情](https://okdata.online/zh/apis/youtube/posts/get/)：$0.002/次
-- [YouTube 频道资料](https://okdata.online/zh/apis/youtube/channels/get/)：$0.002/次
+- [YouTube 频道资料](https://okdata.online/zh/apis/youtube/channels/get/)：$0.004/次
 - [YouTube 频道搜索](https://okdata.online/zh/apis/youtube/channels/search/)：$0.004/次 · 每页约 20 个账号
 - [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/)：$0.002/次 · 每页约 30 条视频
+- [YouTube Shorts 搜索](https://okdata.online/zh/apis/youtube/shorts/search/)：$0.0018/次 · 每页约 50 条帖子
+- [YouTube 频道播放列表](https://okdata.online/zh/apis/youtube/channels/playlists/list/)：$0.0013/次 · 每页约 30 条结果
+- [YouTube 播放列表视频](https://okdata.online/zh/apis/youtube/playlists/videos/list/)：$0.0013/次 · 每页约 100 条视频
+- [YouTube 相关视频](https://okdata.online/zh/apis/youtube/videos/related/list/)：$0.0013/次 · 每页约 20 条帖子
+- [YouTube 搜索联想词](https://okdata.online/zh/apis/youtube/suggestions/list/)：$0.0013/次 · 每页约 14 条榜单

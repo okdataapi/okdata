@@ -1,0 +1,20 @@
+# ImageResult
+
+> Google 图片里的一张图：原图、缩略图和所在网页。
+
+网页版：https://okdata.online/zh/docs/objects/image_result/
+
+所有平台同一种结构。平台没有的字段为 null，meta.unavailable 会说明原因。用 fields= 只取需要的字段。
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `rank` | integer | 在列表里的位置，从 1 开始。 |
+| `title` | string \| null | 图片标题或说明。 |
+| `image_url` | string \| null | 原图地址（托管它的网站上）。 |
+| `thumbnail_url` | string \| null | Google 的缩略图。 |
+| `page_url` | string \| null | 图片所在网页。 |
+| `source` | string \| null | 来源网站域名。 |
+
+## 返回 ImageResult 的接口
+
+- [Google 图片搜索](https://okdata.online/zh/apis/google/images/search/) (`google.images.search`): $0.01/次 · 每页约 20 条结果

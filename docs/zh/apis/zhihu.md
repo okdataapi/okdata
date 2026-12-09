@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/zhihu/
 
-16 个接口，每次 $0.002 到 $0.002。地区：中国大陆。不需要知乎账号或 Cookie。
+18 个接口，每次 $0.002 到 $0.02。地区：中国大陆。不需要知乎账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -24,11 +24,13 @@
 | [知乎用户回答](https://okdata.online/zh/apis/zhihu/users/answers/list/) | `zhihu.users.answers.list` | Post[] | $0.002/次 · 每页约 20 条帖子 |
 | [知乎用户文章](https://okdata.online/zh/apis/zhihu/users/articles/list/) | `zhihu.users.articles.list` | Post[] | $0.002/次 · 每页约 20 篇文章 |
 | [知乎用户想法](https://okdata.online/zh/apis/zhihu/users/pins/list/) | `zhihu.users.pins.list` | Post[] | $0.002/次 · 每页约 20 条帖子 |
+| [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/) | `zhihu.topics.search` | Topic[] | $0.002/次 · 每页约 20 条结果 |
+| [知乎搜索联想词](https://okdata.online/zh/apis/zhihu/keywords/related/) | `zhihu.keywords.related` | KeywordRelated[] | $0.02/次 · 每页约 10 条结果 |
 
 ## 适合做什么
 
 - 口碑分析: `zhihu.posts.search`, `zhihu.questions.answers.list`, `zhihu.questions.get`, `zhihu.answers.get`, `zhihu.answers.comments.list`, `zhihu.comments.replies.list`
-- 内容调研: `zhihu.posts.search`, `zhihu.questions.answers.list`, `zhihu.questions.get`, `zhihu.answers.get`, `zhihu.articles.get`, `zhihu.columns.articles.list`, `zhihu.pins.get`, `zhihu.users.answers.list`, `zhihu.users.articles.list`, `zhihu.users.pins.list`
+- 内容调研: `zhihu.posts.search`, `zhihu.questions.answers.list`, `zhihu.questions.get`, `zhihu.answers.get`, `zhihu.articles.get`, `zhihu.columns.articles.list`, `zhihu.pins.get`, `zhihu.users.answers.list`, `zhihu.users.articles.list`, `zhihu.users.pins.list`, `zhihu.topics.search`, `zhihu.keywords.related`
 - 竞品监控: `zhihu.articles.get`, `zhihu.columns.articles.list`, `zhihu.pins.get`, `zhihu.users.get`, `zhihu.users.search`, `zhihu.users.followers.list`, `zhihu.users.answers.list`, `zhihu.users.articles.list`, `zhihu.users.pins.list`
-- 热点研究: `zhihu.trends.list`
+- 热点研究: `zhihu.trends.list`, `zhihu.topics.search`, `zhihu.keywords.related`
 - 找博主: `zhihu.users.get`, `zhihu.users.search`, `zhihu.users.followers.list`

@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/x/
 
-20 endpoints, $0.0001 to $0.009 per call. Region: Global. No X (Twitter) login or cookies needed.
+23 endpoints, $0.0001 to $0.042 per call. Region: Global. No X (Twitter) login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -28,11 +28,15 @@ Canonical page: https://okdata.online/apis/x/
 | [X community profile](https://okdata.online/apis/x/communities/get/) | `x.communities.get` | Community | $0.0004 per call |
 | [X community posts](https://okdata.online/apis/x/communities/posts/list/) | `x.communities.posts.list` | Post[] | $0.0003 per post · at most $0.006 per call |
 | [X community members](https://okdata.online/apis/x/communities/members/list/) | `x.communities.members.list` | Account[] | $0.0004 per account · at most $0.008 per call |
+| [X video transcript](https://okdata.online/apis/x/posts/transcript/get/) | `x.posts.transcript.get` | Transcript | $0.042 per call |
+| [X account media posts](https://okdata.online/apis/x/users/media/list/) | `x.users.media.list` | Post[] | $0.002 per call · about 20 posts per page |
+| [X account replies](https://okdata.online/apis/x/users/replies/list/) | `x.users.replies.list` | Post[] | $0.002 per call · about 20 posts per page |
 
 ## Good for
 
-- Competitor monitoring: `x.posts.get`, `x.users.get`, `x.users.posts.list`, `x.users.search`, `x.users.followers.list`, `x.users.following.list`, `x.users.mentions.list`, `x.lists.posts.list`
-- Content research: `x.posts.get`, `x.posts.article.get`, `x.threads.posts.list`, `x.communities.get`, `x.communities.posts.list`
-- Word of mouth: `x.posts.search`, `x.posts.replies.list`, `x.posts.quotes.list`, `x.posts.retweeters.list`, `x.users.mentions.list`, `x.communities.posts.list`
+- Competitor monitoring: `x.posts.get`, `x.users.get`, `x.users.posts.list`, `x.users.search`, `x.users.followers.list`, `x.users.following.list`, `x.users.mentions.list`, `x.lists.posts.list`, `x.users.media.list`, `x.users.replies.list`
+- Content research: `x.posts.get`, `x.posts.article.get`, `x.threads.posts.list`, `x.communities.get`, `x.communities.posts.list`, `x.posts.transcript.get`, `x.users.media.list`
+- Word of mouth: `x.posts.search`, `x.posts.replies.list`, `x.posts.quotes.list`, `x.posts.retweeters.list`, `x.users.mentions.list`, `x.communities.posts.list`, `x.users.replies.list`
 - Trend research: `x.posts.search`, `x.trends.list`
 - Creator discovery: `x.users.get`, `x.posts.retweeters.list`, `x.users.search`, `x.users.followers.list`, `x.users.following.list`, `x.lists.members.list`, `x.lists.followers.list`, `x.communities.members.list`
+- Transcripts: `x.posts.transcript.get`

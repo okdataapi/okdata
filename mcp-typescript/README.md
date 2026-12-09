@@ -1,7 +1,7 @@
 # okdata MCP server for Claude Desktop, Cursor and other local clients
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 230+ endpoints on 23
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 500+ endpoints on 69
 platforms behind one key. This package is the okdata MCP server as a local stdio command, for clients that
 only start local servers (Claude Desktop, some IDEs and agent frameworks): it passes every request to the
 hosted server at `https://api.okdata.online/mcp` with your key. The agent looks up an endpoint and its price

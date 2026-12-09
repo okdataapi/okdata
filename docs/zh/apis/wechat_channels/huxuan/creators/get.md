@@ -1,0 +1,210 @@
+# 互选视频号达人详情 API
+
+> 腾讯互选里一位视频号达人给广告主看的资料：粉丝、类目、近期表现和报价。
+
+网页版：https://okdata.online/zh/apis/wechat_channels/huxuan/creators/get/
+
+- **接口**：`GET /v1/wechat_channels/huxuan/creators/get`
+- **ID**：`wechat_channels.huxuan.creators.get`
+- **价格**：$0.086/次
+- **返回**：一个 Creator 对象（`data.item`）
+- **状态**：预览
+- **适合**：找博主
+
+## 价格
+
+每次调用 $0.086，返回一个结果。查 1,000 次共 $86.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+## 参数
+
+| 参数名 | 类型 | 必填 | 默认值 | 说明 |
+|---|---|---|---|---|
+| `id` | string | 是 |  | 互选视频号达人 ID：互选达人搜索结果里的 id。（例：`sphXVR2MMxMWqBb`） |
+| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
+
+cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs/requests/)。
+
+## 返回字段
+
+每一条都是一个 [Creator](https://okdata.online/zh/docs/objects/creator/)。
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `id` | string | 达人广场里的达人 ID，其他达人广场接口用它。 |
+| `url` | string | 达人在达人广场的主页。 |
+| `account_id` | string \| null | 达人在平台上的账号 ID（达人广场给出时）：抖音是 douyin.users.get 用的 sec_uid（MS4w 开头），小红书是用户 ID。 |
+| `username` | string \| null | 平台上的用户名或号（有的话）。 |
+| `name` | string | 昵称。 |
+| `avatar_url` | string \| null | 头像图片地址。 |
+| `location` | string \| null | 达人所在地。 |
+| `gender` | string \| null | 达人广场标注的性别。 |
+| `followers` | integer \| null | 粉丝数。 |
+| `categories` | string[] \| null | 达人广场的内容类目，平台原文。 |
+| `engagement_rate` | number \| null | 近期作品的互动率，0 到 1（0.038 即 3.8%）。 |
+| `median_views` | integer \| null | 近期日常作品的播放或阅读中位数。 |
+| `median_engagements` | integer \| null | 近期日常作品的互动中位数（赞、评、藏、转）。 |
+| `rates` | Rate[] \| null | 公开的合作报价；达人广场不展示时为 null。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
+
+## 请求示例
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/wechat_channels/huxuan/creators/get" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'id=sphXVR2MMxMWqBb'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/wechat_channels/huxuan/creators/get",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"id": "sphXVR2MMxMWqBb"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+row = body["data"]["item"]
+print(row["name"], row["followers"], row["engagement_rate"])
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/wechat_channels/huxuan/creators/get');
+url.searchParams.set('id', "sphXVR2MMxMWqBb");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+const row = body.data.item;
+console.log(row.name, row.followers, row.engagement_rate);
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "wechat_channels.huxuan.creators.get",
+    "id": "sphXVR2MMxMWqBb"
+  }
+}
+```
+
+或者对接好 MCP 的智能体直接说：
+
+> 用「互选视频号达人详情」挑出十个互动好、报价划算的达人，附报价。
+
+## 返回示例
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "item": {
+      "id": "7283826197740388415",
+      "url": "https://www.xingtu.cn/ad/creator/author-homepage/douyin-video/7283826197740388415",
+      "account_id": "MS4wLjABAAAADCLMXvMISjsdNz2uITW-Jhir0LZCy31nBIgahVn-yIc",
+      "username": "shaka521",
+      "name": "二许趣野营",
+      "avatar_url": "https://cdn.example.com/avatar/creator.jpg",
+      "location": "天津",
+      "gender": "male",
+      "followers": 103008,
+      "categories": [
+        "户外运动",
+        "户外露营"
+      ],
+      "engagement_rate": 0.0384,
+      "median_views": 15231,
+      "median_engagements": 1601,
+      "rates": [
+        {
+          "type": "integrated_video",
+          "name": "植入视频",
+          "price": 6800,
+          "currency": "CNY",
+          "available": true,
+          "settlement": "固定价格"
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "wechat_channels.huxuan.creators.get",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.086",
+      "currency": "USD",
+      "balance_after": "9.914"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## 错误
+
+所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
+
+## 常见问题
+
+### 互选视频号达人详情接口多少钱？
+
+每次调用 $0.086，返回一个结果。查 1,000 次共 $86.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+### 需要微信视频号账号、Cookie 或扫码登录吗？
+
+不需要。只要带上 okdata 的 API key。返回的是微信视频号上的公开数据，不会用到你自己的微信视频号账号。
+
+### 调用失败会扣费吗？
+
+请求到了平台就会扣一次：返回为空、查不到、平台出错或超时，都按一次调用计费（按条计价的按 1 条），错误里 charged 为 true，并给出 amount。参数错误、余额不足这类还没请求到平台就被拦下的不扣费。
+
+### 微信视频号不展示某个字段怎么办？
+
+这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## 微信视频号的其他接口
+
+- [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/)：$0.02/次 · 每页约 10 条视频
+- [视频号账号搜索](https://okdata.online/zh/apis/wechat_channels/users/search/)：$0.02/次 · 每页约 1 个账号
+- [视频号账号信息](https://okdata.online/zh/apis/wechat_channels/users/get/)：$0.02/次
+- [视频号账号作品](https://okdata.online/zh/apis/wechat_channels/users/videos/list/)：$0.04/次 · 每页约 15 条视频
+- [视频号作品详情](https://okdata.online/zh/apis/wechat_channels/videos/get/)：$0.02/次
+- [视频号作品评论](https://okdata.online/zh/apis/wechat_channels/videos/comments/list/)：$0.015/次 · 每页约 25 条评论
+- [视频号评论回复](https://okdata.online/zh/apis/wechat_channels/comments/replies/list/)：$0.015/次 · 每页约 20 条评论
+- [视频号直播回放](https://okdata.online/zh/apis/wechat_channels/users/live_replays/list/)：$0.02/次 · 每页约 48 条帖子
+- [视频号作品分享链接](https://okdata.online/zh/apis/wechat_channels/videos/share_link/get/)：$0.02/次
+- [视频号账号合集](https://okdata.online/zh/apis/wechat_channels/users/collections/list/)：$0.02/次 · 每页约 7 条结果
+- [视频号合集视频](https://okdata.online/zh/apis/wechat_channels/collections/videos/list/)：$0.02/次 · 每页约 20 条视频
+- [视频号作品互动数据](https://okdata.online/zh/apis/wechat_channels/videos/metrics/)：$0.015/次
+- [互选视频号达人搜索](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/search/)：$0.143/次 · 每页约 20 位达人
+- [互选视频号达人作品](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/videos/list/)：$0.143/次 · 每页约 20 条视频
+- [互选视频号视频数据](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/get/)：$0.086/次
+- [互选视频号热门内容](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/trending/)：$0.086/次 · 每页约 48 条视频
+- [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/)：$0.02/次
+- [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/)：$0.02/次

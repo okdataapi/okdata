@@ -24,3 +24,5 @@
 - [小红书搜索联想词](https://okdata.online/zh/apis/xiaohongshu/keywords/related/) (`xiaohongshu.keywords.related`): $0.02/次 · 每页约 10 条结果
 - [小红书蒲公英关联词](https://okdata.online/zh/apis/xiaohongshu/pgy/keywords/related/) (`xiaohongshu.pgy.keywords.related`): $0.04/次 · 每页约 98 条结果
 - [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/) (`wechat.keywords.related`): $0.15/次 · 每页约 9 条结果
+- [知乎搜索联想词](https://okdata.online/zh/apis/zhihu/keywords/related/) (`zhihu.keywords.related`): $0.02/次 · 每页约 10 条结果
+- [Amazon 关键词搜索量](https://okdata.online/zh/apis/amazon/keywords/volume/list/) (`amazon.keywords.volume.list`): $0.025/次 · 每页约 20 条结果

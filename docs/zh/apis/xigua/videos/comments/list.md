@@ -141,12 +141,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "xigua.videos.comments.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -192,3 +195,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [西瓜视频详情](https://okdata.online/zh/apis/xigua/videos/get/)：$0.004/次
 - [西瓜视频创作者资料](https://okdata.online/zh/apis/xigua/users/get/)：$0.002/次
 - [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list/)：$0.002/次 · 每页约 30 条视频
+- [西瓜视频转文字](https://okdata.online/zh/apis/xigua/videos/transcript/get/)：$0.044/次

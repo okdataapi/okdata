@@ -155,12 +155,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "tiktok.creative_center.ads.search",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -208,8 +211,8 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [TikTok account profile](https://okdata.online/apis/tiktok/users/get/): $0.002 per call
 - [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/): $0.004 per call · about 12 ads per page
 - [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/): $0.004 per call · about 20 products per page
-- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/): $0.002 per call
-- [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/): $0.002 per call · about 20 reviews per page
+- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/): $0.003 per call
+- [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/): $0.004 per call · about 20 reviews per page
 - [TikTok video transcript](https://okdata.online/apis/tiktok/videos/transcript/get/): $0.002 per call
 - [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/): $0.002 per call · about 20 comments per page
 - [TikTok account search](https://okdata.online/apis/tiktok/users/search/): $0.002 per call · about 30 accounts per page
@@ -217,4 +220,19 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [TikTok Creative Center top ad](https://okdata.online/apis/tiktok/creative_center/ads/get/): $0.002 per call
 - [TikTok Shop seller products](https://okdata.online/apis/tiktok/shop/sellers/products/list/): $0.002 per call · about 20 products per page
 - [TikTok account followers](https://okdata.online/apis/tiktok/users/followers/list/): $0.002 per call · about 20 accounts per page
-- [TikTok hashtag videos](https://okdata.online/apis/tiktok/hashtags/videos/list/): $0.002 per call · about 20 videos per page
+- [TikTok hashtag videos](https://okdata.online/apis/tiktok/hashtags/videos/list/): $0.003 per call · about 20 videos per page
+- [TikTok account LIVE status](https://okdata.online/apis/tiktok/live/users/get/): $0.002 per call
+- [TikTok LIVE shopping bag](https://okdata.online/apis/tiktok/live/rooms/products/list/): $0.002 per call · about 15 products per page
+- [TikTok LIVE shopping ranking](https://okdata.online/apis/tiktok/live/streamers/trending/): $0.002 per call · about 99 results per page
+- [TikTok Shop hot sellers](https://okdata.online/apis/tiktok/shop/products/trending/): $0.002 per call · about 20 products per page
+- [TikTok Shop categories](https://okdata.online/apis/tiktok/shop/categories/list/): $0.002 per call · about 300 results per page
+- [TikTok Shop category products](https://okdata.online/apis/tiktok/shop/categories/products/list/): $0.002 per call · about 15 products per page
+- [TikTok video speech to text](https://okdata.online/apis/tiktok/videos/asr/get/): $0.044 per call
+- [TikTok video files](https://okdata.online/apis/tiktok/videos/media/get/): $0.002 per call
+- [TikTok trending hashtags](https://okdata.online/apis/tiktok/trends/hashtags/list/): $0.002 per call · about 50 board entries per page
+- [TikTok music chart](https://okdata.online/apis/tiktok/trends/music/list/): $0.002 per call · about 10 results per page
+- [TikTok hashtag search](https://okdata.online/apis/tiktok/hashtags/search/): $0.002 per call · about 20 results per page
+- [TikTok music search](https://okdata.online/apis/tiktok/music/search/): $0.002 per call · about 30 results per page
+- [TikTok music detail](https://okdata.online/apis/tiktok/music/get/): $0.0013 per call
+- [TikTok videos using a sound](https://okdata.online/apis/tiktok/music/videos/list/): $0.0013 per call · about 15 videos per page
+- [TikTok trending searches](https://okdata.online/apis/tiktok/trends/keywords/list/): $0.002 per call · about 20 board entries per page

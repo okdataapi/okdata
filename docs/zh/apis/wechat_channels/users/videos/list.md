@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/wechat_channels/users/videos/list`
 - **ID**：`wechat_channels.users.videos.list`
-- **价格**：$0.02/次 · 每页约 15 条视频
+- **价格**：$0.04/次 · 每页约 15 条视频
 - **返回**：一页约 15 条视频（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：竞品监控、内容调研
 
 ## 价格
 
-每次调用 $0.02，返回一页，约 15 条视频。抓 1,000 条视频大约要 67 次调用，合计 $1.34。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.04，返回一页，约 15 条视频。抓 1,000 条视频大约要 67 次调用，合计 $2.68。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -38,7 +38,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `title` | string \| null | 标题（视频、笔记、文章才有）。 |
 | `text` | string | 文案、正文或简介，纯文本；文章为 Markdown。 |
 | `lang` | string \| null | 语言代码，平台给出或检测得到。 |
-| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间时为 null（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时），并列在 meta.unavailable 里。 |
+| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时）或某次回答里缺了时间（youtube.videos.get 偶尔会）时为 null，并列在 meta.unavailable 里。不会是空字符串。 |
 | `author` | AccountRef | 发布者。 |
 | `metrics` | Metrics | 抓取时的数据；平台不公开的为 null。 |
 | `images` | string[] \| null | 图文内容的图片地址。 |
@@ -155,16 +155,19 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat_channels.users.videos.list",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.04",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.96"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -185,11 +188,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 视频号账号作品接口多少钱？
 
-每次调用 $0.02，返回一页，约 15 条视频。抓 1,000 条视频大约要 67 次调用，合计 $1.34。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.04，返回一页，约 15 条视频。抓 1,000 条视频大约要 67 次调用，合计 $2.68。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.02 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.04 的调用。
 
 ### 需要微信视频号账号、Cookie 或扫码登录吗？
 
@@ -216,6 +219,10 @@ console.log('cost: $' + body.meta.billing.amount);
 - [视频号账号合集](https://okdata.online/zh/apis/wechat_channels/users/collections/list/)：$0.02/次 · 每页约 7 条结果
 - [视频号合集视频](https://okdata.online/zh/apis/wechat_channels/collections/videos/list/)：$0.02/次 · 每页约 20 条视频
 - [视频号作品互动数据](https://okdata.online/zh/apis/wechat_channels/videos/metrics/)：$0.015/次
-- [视频号账号信息（备用版）](https://okdata.online/zh/apis/wechat_channels/backup/users/get/)：$0.03/次
-- [视频号账号作品（备用版）](https://okdata.online/zh/apis/wechat_channels/backup/users/videos/list/)：$0.06/次 · 每页约 15 条视频
-- [视频号视频搜索（备用版）](https://okdata.online/zh/apis/wechat_channels/backup/videos/search/)：$0.15/次 · 每页约 10 条视频
+- [互选视频号达人搜索](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/search/)：$0.143/次 · 每页约 20 位达人
+- [互选视频号达人详情](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/get/)：$0.086/次
+- [互选视频号达人作品](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/videos/list/)：$0.143/次 · 每页约 20 条视频
+- [互选视频号视频数据](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/get/)：$0.086/次
+- [互选视频号热门内容](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/trending/)：$0.086/次 · 每页约 48 条视频
+- [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/)：$0.02/次
+- [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/)：$0.02/次

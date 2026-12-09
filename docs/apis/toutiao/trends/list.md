@@ -118,12 +118,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "toutiao.trends.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -169,3 +172,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Toutiao video](https://okdata.online/apis/toutiao/videos/get/): $0.002 per call
 - [Toutiao comments](https://okdata.online/apis/toutiao/posts/comments/list/): $0.002 per call · about 20 comments per page
 - [Toutiao account profile](https://okdata.online/apis/toutiao/users/get/): $0.002 per call
+- [Toutiao video transcript](https://okdata.online/apis/toutiao/videos/transcript/get/): $0.044 per call

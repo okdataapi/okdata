@@ -125,12 +125,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "google.advertisers.search",
+    "result_status": "complete",
     "billing": {
       "amount": "0.004",
       "currency": "USD",
@@ -158,18 +161,31 @@ One call costs $0.004 and returns one page of about 10 advertisers. Collecting 1
 
 Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.004.
 
-### Do I need a Google Ads Transparency account, cookies or a QR login?
+### Do I need a Google account, cookies or a QR login?
 
-No. You send only your okdata API key. The data is public data from Google Ads Transparency; nothing is fetched with your own Google Ads Transparency account.
+No. You send only your okdata API key. The data is public data from Google; nothing is fetched with your own Google account.
 
 ### Am I charged when a call fails?
 
 Yes, once, when the call reached the platform: an empty answer, a not_found, a failure or a timeout on the platform's side costs one call (one item for per-item endpoints), and the error says charged: true with amount. Calls refused before reaching the platform, such as bad parameters or a low balance, cost nothing.
 
-### What if Google Ads Transparency does not show a field?
+### What if Google does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
 
-## More Google Ads Transparency endpoints
+## More Google endpoints
 
 - [Google advertiser ads](https://okdata.online/apis/google/advertisers/ads/list/): $0.004 per call · about 40 ads per page
+- [Google web search](https://okdata.online/apis/google/search/): $0.01 per call
+- [Google News search](https://okdata.online/apis/google/news/search/): $0.005 per call · about 100 results per page
+- [Google Images search](https://okdata.online/apis/google/images/search/): $0.01 per call · about 20 results per page
+- [Google Shopping search](https://okdata.online/apis/google/shopping/search/): $0.01 per call · about 40 products per page
+- [Google Maps place search](https://okdata.online/apis/google/maps/places/search/): $0.005 per call · about 20 results per page
+- [Google Trends trending now](https://okdata.online/apis/google/trends/trending/list/): $0.01 per call · about 100 board entries per page
+- [Google search suggestions](https://okdata.online/apis/google/suggestions/list/): $0.01 per call · about 15 board entries per page
+- [Google Videos search](https://okdata.online/apis/google/videos/search/): $0.01 per call
+- [Google Scholar search](https://okdata.online/apis/google/scholar/search/): $0.01 per call
+- [Google Patents search](https://okdata.online/apis/google/patents/search/): $0.01 per call
+- [Google Jobs search](https://okdata.online/apis/google/jobs/search/): $0.01 per call · about 10 results per page
+- [Google Maps place detail](https://okdata.online/apis/google/maps/places/get/): $0.003 per call
+- [Google Maps reviews](https://okdata.online/apis/google/maps/places/reviews/list/): $0.003 per call · about 20 reviews per page

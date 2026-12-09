@@ -134,6 +134,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "zhihu.users.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -186,3 +187,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [知乎用户回答](https://okdata.online/zh/apis/zhihu/users/answers/list/)：$0.002/次 · 每页约 20 条帖子
 - [知乎用户文章](https://okdata.online/zh/apis/zhihu/users/articles/list/)：$0.002/次 · 每页约 20 篇文章
 - [知乎用户想法](https://okdata.online/zh/apis/zhihu/users/pins/list/)：$0.002/次 · 每页约 20 条帖子
+- [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/)：$0.002/次 · 每页约 20 条结果
+- [知乎搜索联想词](https://okdata.online/zh/apis/zhihu/keywords/related/)：$0.02/次 · 每页约 10 条结果

@@ -153,6 +153,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "meta.ads.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.004",
       "currency": "USD",

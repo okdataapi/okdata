@@ -1,0 +1,20 @@
+# Pipixia (皮皮虾) API
+
+> ByteDance's meme and funny-video app: post search, posts, their famous comments and the hot boards.
+
+Canonical page: https://okdata.online/apis/pipixia/
+
+4 endpoints, $0.002 per call. Region: Mainland China. No Pipixia (皮皮虾) login or cookies needed.
+
+| Endpoint | ID | Returns | Price |
+|---|---|---|---|
+| [Pipixia post search](https://okdata.online/apis/pipixia/posts/search/) | `pipixia.posts.search` | Post[] | $0.002 per call · about 18 posts per page |
+| [Pipixia post details](https://okdata.online/apis/pipixia/posts/get/) | `pipixia.posts.get` | Post | $0.002 per call |
+| [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/) | `pipixia.posts.comments.list` | Comment[] | $0.002 per call · about 20 comments per page |
+| [Pipixia hot boards](https://okdata.online/apis/pipixia/posts/trending/) | `pipixia.posts.trending` | Post[] | $0.002 per call · about 20 posts per page |
+
+## Good for
+
+- Content research: `pipixia.posts.search`, `pipixia.posts.get`, `pipixia.posts.comments.list`, `pipixia.posts.trending`
+- Word of mouth: `pipixia.posts.comments.list`
+- Trend research: `pipixia.posts.trending`

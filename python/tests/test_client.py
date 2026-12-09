@@ -34,6 +34,12 @@ def test_get_with_flat_params_view_fields_and_headers(api: MockApi) -> None:
     assert page.idempotency_key == req.headers["idempotency-key"]
 
 
+def test_brief_view_is_sent(ok: OkData, api: MockApi) -> None:
+    api.handle(lambda req, n: Reply(body=page_body([{"id": "1"}], None)))
+    ok.call("x.posts.search", query="openai", view="brief")
+    assert api.seen[0].query["view"] == "brief"
+
+
 def test_max_price_goes_as_header(ok: OkData, api: MockApi) -> None:
     api.handle(lambda req, n: Reply(body=item_body({"id": "1"})))
     ok.x.posts.get(id="1850000000000000000", max_price="0.05")
@@ -151,17 +157,17 @@ def test_key_is_never_shown() -> None:
 
 class TestRetries:
     def test_retry_yes_reuses_the_key_and_succeeds(self, ok: OkData, api: MockApi, slept: List[float]) -> None:
-        api.handle(lambda req, n: error_reply("upstream_failed") if n < 2 else Reply(body=item_body({"id": "1"})))
+        api.handle(lambda req, n: error_reply("fetch_failed") if n < 2 else Reply(body=item_body({"id": "1"})))
         assert ok.x.posts.get(id="1").item == {"id": "1"}
         assert len(api.seen) == 3
         assert len({s.headers["idempotency-key"] for s in api.seen}) == 1
         assert len(slept) == 2
 
     def test_stops_after_max_retries(self, api: MockApi, slept: List[float]) -> None:
-        api.handle(lambda req, n: error_reply("upstream_busy"))
+        api.handle(lambda req, n: error_reply("busy"))
         with pytest.raises(OkDataError) as info:
             OkData(KEY, base_url=api.url, max_retries=1, sleep=slept.append).x.posts.get(id="1")
-        assert info.value.code == "upstream_busy" and info.value.charged is False
+        assert info.value.code == "busy" and info.value.charged is False
         assert len(api.seen) == 2
 
     def test_waits_retry_after_and_refuses_long_waits(self, ok: OkData, api: MockApi, slept: List[float]) -> None:
@@ -180,7 +186,7 @@ class TestRetries:
         assert info.value.reason == "key_disabled" and len(api.seen) == 1
 
     def test_once_means_one_more_try(self, api: MockApi, slept: List[float]) -> None:
-        api.handle(lambda req, n: Reply(502, {**api_error("upstream_failed"), "retry": "once"}))
+        api.handle(lambda req, n: Reply(502, {**api_error("fetch_failed"), "retry": "once"}))
         with pytest.raises(OkDataError):
             OkData(KEY, base_url=api.url, max_retries=5, sleep=slept.append).x.posts.get(id="1")
         assert len(api.seen) == 2
@@ -192,10 +198,10 @@ class TestRetries:
         assert len({s.headers["idempotency-key"] for s in api.seen}) == 1
 
     def test_charge_unknown_when_an_earlier_attempt_may_have_run(self, api: MockApi, slept: List[float]) -> None:
-        api.handle(lambda req, n: Reply(drop=True) if n == 0 else error_reply("upstream_failed"))
+        api.handle(lambda req, n: Reply(drop=True) if n == 0 else error_reply("fetch_failed"))
         with pytest.raises(OkDataError) as info:
             OkData(KEY, base_url=api.url, max_retries=1, sleep=slept.append).x.posts.get(id="1")
-        assert info.value.code == "upstream_failed" and info.value.charged is None
+        assert info.value.code == "fetch_failed" and info.value.charged is None
         assert info.value.idempotency_key == api.seen[0].headers["idempotency-key"]
 
     def test_dropped_connection_is_connection_error(self, api: MockApi, slept: List[float]) -> None:

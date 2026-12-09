@@ -1,19 +1,19 @@
 # YouTube channel profile API
 
-> A channel by ID or handle: name, description, avatar, verification, subscribers and video count (rounded as YouTube shows them), and under ext its total views, the day it joined, the links in its About section, country and banner. The handle comes back when you ask by handle.
+> A channel by ID or handle: name, handle, description, avatar, verification, subscribers and video count, and under ext its total views, the day it joined, the links in its About section, country and banner. Subscribers are rounded as YouTube shows them (15.1M comes back as 15100000), and so is the video count now and then (6.2K); ext.followers_text and ext.posts_text keep the text as shown.
 
 Canonical page: https://okdata.online/apis/youtube/channels/get/
 
 - **Endpoint**: `GET /v1/youtube/channels/get`
 - **ID**: `youtube.channels.get`
-- **Price**: $0.002 per call
+- **Price**: $0.004 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-One call costs $0.002 and returns one account. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.004 and returns one account. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -135,10 +135,11 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "youtube.channels.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.004",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.996"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +157,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the YouTube channel profile API cost?
 
-One call costs $0.002 and returns one account. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.004 and returns one account. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a YouTube account, cookies or a QR login?
 
@@ -177,7 +178,12 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/): $0.002 per call · about 20 comments per page
 - [YouTube video transcript](https://okdata.online/apis/youtube/videos/transcript/get/): $0.004 per call
 - [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/): $0.002 per call · about 10 comments per page
-- [YouTube channel posts](https://okdata.online/apis/youtube/channels/posts/list/): $0.002 per call · about 10 posts per page
+- [YouTube channel posts](https://okdata.online/apis/youtube/channels/posts/list/): $0.004 per call · about 10 posts per page
 - [YouTube post detail](https://okdata.online/apis/youtube/posts/get/): $0.002 per call
 - [YouTube channel search](https://okdata.online/apis/youtube/channels/search/): $0.004 per call · about 20 accounts per page
 - [YouTube channel videos](https://okdata.online/apis/youtube/channels/videos/list/): $0.002 per call · about 30 videos per page
+- [YouTube Shorts search](https://okdata.online/apis/youtube/shorts/search/): $0.0018 per call · about 50 posts per page
+- [YouTube channel playlists](https://okdata.online/apis/youtube/channels/playlists/list/): $0.0013 per call · about 30 results per page
+- [YouTube playlist videos](https://okdata.online/apis/youtube/playlists/videos/list/): $0.0013 per call · about 100 videos per page
+- [YouTube related videos](https://okdata.online/apis/youtube/videos/related/list/): $0.0013 per call · about 20 posts per page
+- [YouTube search suggestions](https://okdata.online/apis/youtube/suggestions/list/): $0.0013 per call · about 14 board entries per page

@@ -1,6 +1,6 @@
 # YouTube channel videos API
 
-> A channel's videos or its Shorts, newest first, about 30 a page, by channel ID or handle: title, views, cover and, for videos, length and roughly when it was published (YouTube says "3 weeks ago"). A channel ID nobody has reads like a channel without such videos: an empty page.
+> A channel's videos or its Shorts, newest first, about 30 a page, by channel ID or handle: title, views, cover and, for videos, length and roughly when it was published. These are the channel list as YouTube shows it: views are rounded ("75K views" comes back as 75000, the text in ext.views_text) and times approximate (YouTube says "3 weeks ago"). For a video's exact views, likes and publish time, call youtube.videos.get. A channel ID nobody has reads like a channel without such videos: an empty page.
 
 Canonical page: https://okdata.online/apis/youtube/channels/videos/list/
 
@@ -41,7 +41,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 | `title` | string \| null | Title, where the platform has one (videos, notes, articles). |
 | `text` | string | Caption, body or description as plain text; articles come as Markdown. |
 | `lang` | string \| null | Language code, as reported or detected. |
-| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short), then listed in meta.unavailable. |
+| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short) or left it out of an answer (youtube.videos.get now and then), then listed in meta.unavailable. Never an empty string. |
 | `author` | AccountRef | Who posted it. |
 | `metrics` | Metrics | Counts at fetch time; a count the platform hides is null. |
 | `images` | string[] \| null | Image URLs for image posts and notes. |
@@ -155,12 +155,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "youtube.channels.videos.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -211,7 +214,12 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/): $0.002 per call · about 20 comments per page
 - [YouTube video transcript](https://okdata.online/apis/youtube/videos/transcript/get/): $0.004 per call
 - [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/): $0.002 per call · about 10 comments per page
-- [YouTube channel posts](https://okdata.online/apis/youtube/channels/posts/list/): $0.002 per call · about 10 posts per page
+- [YouTube channel posts](https://okdata.online/apis/youtube/channels/posts/list/): $0.004 per call · about 10 posts per page
 - [YouTube post detail](https://okdata.online/apis/youtube/posts/get/): $0.002 per call
-- [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/): $0.002 per call
+- [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/): $0.004 per call
 - [YouTube channel search](https://okdata.online/apis/youtube/channels/search/): $0.004 per call · about 20 accounts per page
+- [YouTube Shorts search](https://okdata.online/apis/youtube/shorts/search/): $0.0018 per call · about 50 posts per page
+- [YouTube channel playlists](https://okdata.online/apis/youtube/channels/playlists/list/): $0.0013 per call · about 30 results per page
+- [YouTube playlist videos](https://okdata.online/apis/youtube/playlists/videos/list/): $0.0013 per call · about 100 videos per page
+- [YouTube related videos](https://okdata.online/apis/youtube/videos/related/list/): $0.0013 per call · about 20 posts per page
+- [YouTube search suggestions](https://okdata.online/apis/youtube/suggestions/list/): $0.0013 per call · about 14 board entries per page

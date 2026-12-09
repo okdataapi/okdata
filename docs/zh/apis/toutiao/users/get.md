@@ -136,6 +136,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "toutiao.users.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -181,3 +182,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [头条视频详情](https://okdata.online/zh/apis/toutiao/videos/get/)：$0.002/次
 - [头条评论](https://okdata.online/zh/apis/toutiao/posts/comments/list/)：$0.002/次 · 每页约 20 条评论
 - [头条热榜](https://okdata.online/zh/apis/toutiao/trends/list/)：$0.002/次 · 每页约 50 条榜单
+- [今日头条视频转文字](https://okdata.online/zh/apis/toutiao/videos/transcript/get/)：$0.044/次

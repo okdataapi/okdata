@@ -118,12 +118,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "baidu.trends.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -162,3 +165,8 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if Baidu does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Baidu endpoints
+
+- [Baidu Index: keyword search index](https://okdata.online/apis/baidu/index/keywords/history/): $0.06 per call
+- [Baidu Tieba hot list](https://okdata.online/apis/baidu/tieba/trends/list/): $0.03 per call · about 30 board entries per page

@@ -136,12 +136,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "x.posts.retweeters.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -202,3 +205,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [X 社群资料](https://okdata.online/zh/apis/x/communities/get/)：$0.0004/次
 - [X 社群帖子](https://okdata.online/zh/apis/x/communities/posts/list/)：$0.0003/条 · 每次最多 $0.006
 - [X 社群成员](https://okdata.online/zh/apis/x/communities/members/list/)：$0.0004/条 · 每次最多 $0.008
+- [X 视频转文字](https://okdata.online/zh/apis/x/posts/transcript/get/)：$0.042/次
+- [X 账号媒体帖子](https://okdata.online/zh/apis/x/users/media/list/)：$0.002/次 · 每页约 20 条帖子
+- [X 账号回复](https://okdata.online/zh/apis/x/users/replies/list/)：$0.002/次 · 每页约 20 条帖子

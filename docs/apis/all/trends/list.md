@@ -120,12 +120,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "all.trends.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.03",
       "currency": "USD",

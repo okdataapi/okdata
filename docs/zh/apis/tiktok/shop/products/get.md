@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/tiktok/shop/products/get`
 - **ID**：`tiktok.shop.products.get`
-- **价格**：$0.002/次
+- **价格**：$0.003/次
 - **返回**：一个 Product 对象（`data.item`）
 - **状态**：预览
 - **适合**：选品定价、竞品监控
 
 ## 价格
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.003，返回一个结果。查 1,000 次共 $3.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -143,10 +143,11 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "tiktok.shop.products.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.997"
     },
     "unavailable": {},
     "cached": false,
@@ -164,7 +165,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### TikTok Shop 商品详情接口多少钱？
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.003，返回一个结果。查 1,000 次共 $3.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -191,7 +192,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [TikTok 广告库搜索](https://okdata.online/zh/apis/tiktok/ads/search/)：$0.004/次 · 每页约 12 条广告
 - [TikTok 创意中心热门广告](https://okdata.online/zh/apis/tiktok/creative_center/ads/search/)：$0.002/次 · 每页约 20 条广告
 - [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search/)：$0.004/次 · 每页约 20 个商品
-- [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/)：$0.002/次 · 每页约 20 条评价
+- [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/)：$0.004/次 · 每页约 20 条评价
 - [TikTok 视频字幕](https://okdata.online/zh/apis/tiktok/videos/transcript/get/)：$0.002/次
 - [TikTok 评论回复](https://okdata.online/zh/apis/tiktok/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
 - [TikTok 账号搜索](https://okdata.online/zh/apis/tiktok/users/search/)：$0.002/次 · 每页约 30 个账号
@@ -199,4 +200,19 @@ console.log('cost: $' + body.meta.billing.amount);
 - [TikTok 创意中心热门广告详情](https://okdata.online/zh/apis/tiktok/creative_center/ads/get/)：$0.002/次
 - [TikTok Shop 店铺商品](https://okdata.online/zh/apis/tiktok/shop/sellers/products/list/)：$0.002/次 · 每页约 20 个商品
 - [TikTok 账号粉丝列表](https://okdata.online/zh/apis/tiktok/users/followers/list/)：$0.002/次 · 每页约 20 个账号
-- [TikTok 话题作品](https://okdata.online/zh/apis/tiktok/hashtags/videos/list/)：$0.002/次 · 每页约 20 条视频
+- [TikTok 话题作品](https://okdata.online/zh/apis/tiktok/hashtags/videos/list/)：$0.003/次 · 每页约 20 条视频
+- [TikTok 账号开播状态](https://okdata.online/zh/apis/tiktok/live/users/get/)：$0.002/次
+- [TikTok 直播间商品](https://okdata.online/zh/apis/tiktok/live/rooms/products/list/)：$0.002/次 · 每页约 15 个商品
+- [TikTok 直播带货榜](https://okdata.online/zh/apis/tiktok/live/streamers/trending/)：$0.002/次 · 每页约 99 条结果
+- [TikTok Shop 热卖榜](https://okdata.online/zh/apis/tiktok/shop/products/trending/)：$0.002/次 · 每页约 20 个商品
+- [TikTok Shop 类目](https://okdata.online/zh/apis/tiktok/shop/categories/list/)：$0.002/次 · 每页约 300 条结果
+- [TikTok Shop 类目商品](https://okdata.online/zh/apis/tiktok/shop/categories/products/list/)：$0.002/次 · 每页约 15 个商品
+- [TikTok 视频语音转文字](https://okdata.online/zh/apis/tiktok/videos/asr/get/)：$0.044/次
+- [TikTok 视频文件地址](https://okdata.online/zh/apis/tiktok/videos/media/get/)：$0.002/次
+- [TikTok 趋势话题榜](https://okdata.online/zh/apis/tiktok/trends/hashtags/list/)：$0.002/次 · 每页约 50 条榜单
+- [TikTok 音乐榜](https://okdata.online/zh/apis/tiktok/trends/music/list/)：$0.002/次 · 每页约 10 条结果
+- [TikTok 话题搜索](https://okdata.online/zh/apis/tiktok/hashtags/search/)：$0.002/次 · 每页约 20 条结果
+- [TikTok 音乐搜索](https://okdata.online/zh/apis/tiktok/music/search/)：$0.002/次 · 每页约 30 条结果
+- [TikTok 音乐详情](https://okdata.online/zh/apis/tiktok/music/get/)：$0.0013/次
+- [TikTok 同款音乐视频](https://okdata.online/zh/apis/tiktok/music/videos/list/)：$0.0013/次 · 每页约 15 条视频
+- [TikTok 趋势搜索词](https://okdata.online/zh/apis/tiktok/trends/keywords/list/)：$0.002/次 · 每页约 20 条榜单

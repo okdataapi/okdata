@@ -1,0 +1,186 @@
+# Kuaishou video transcript API
+
+> What is said in a Kuaishou video, by video ID or share link: the whole text and timed segments, transcribed from the video's sound by speech recognition. Videos up to 30 minutes; longer ones are refused before anything is charged for recognition. Asking again for the same video returns the transcript already made.
+
+Canonical page: https://okdata.online/apis/kuaishou/videos/transcript/get/
+
+- **Endpoint**: `GET /v1/kuaishou/videos/transcript/get`
+- **ID**: `kuaishou.videos.transcript.get`
+- **Price**: $0.044 per call
+- **Returns**: one Transcript object (`data.item`)
+- **Status**: preview
+- **Good for**: Transcripts, Content research
+
+## Price
+
+One call costs $0.044 and returns one transcript. 1,000 lookups cost $44.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+
+## Parameters
+
+| Name | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `id` | string | no |  | The video ID: the 3x… part of a kuaishou.com/short-video/<id> link. Give id or url. (e.g. `3xv88urbnic5abk`) |
+| `url` | string | no |  | A share link or page URL; the ID is read from it. (e.g. `https://v.kuaishou.com/xxxxxx`) |
+| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
+
+Give id or url; one of the two is enough. 
+cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).
+
+## Returned fields
+
+Each item is a [Transcript](https://okdata.online/docs/objects/transcript/).
+
+| Field | Type | Description |
+|---|---|---|
+| `video_id` | string | ID of the video. |
+| `lang` | string | Language of this transcript. |
+| `segments` | Segment[] | Timed segments in order. |
+| `text` | string | All segments joined as plain text. |
+
+## Request examples
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/kuaishou/videos/transcript/get" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'id=3xv88urbnic5abk'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/kuaishou/videos/transcript/get",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"id": "3xv88urbnic5abk"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+row = body["data"]["item"]
+print(row["text"][:200])
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/kuaishou/videos/transcript/get');
+url.searchParams.set('id', "3xv88urbnic5abk");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+const row = body.data.item;
+console.log(row.text.slice(0, 200));
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "kuaishou.videos.transcript.get",
+    "id": "3xv88urbnic5abk"
+  }
+}
+```
+
+Or ask an agent that has the MCP server connected:
+
+> Use Kuaishou video transcript and summarise what the video says in five bullet points.
+
+## Response example
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "item": {
+      "video_id": "dQw4w9WgXcQ",
+      "lang": "en",
+      "segments": [
+        {
+          "start": 0,
+          "end": 4.2,
+          "text": "Here is what I pack for a two-night trip."
+        }
+      ],
+      "text": "Here is what I pack for a two-night trip."
+    }
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "kuaishou.videos.transcript.get",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.044",
+      "currency": "USD",
+      "balance_after": "9.956"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## Errors
+
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+
+## Questions
+
+### How much does the Kuaishou video transcript API cost?
+
+One call costs $0.044 and returns one transcript. 1,000 lookups cost $44.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+
+### Can I pass a share link instead of an ID?
+
+Yes. Put the link in url and okdata reads the ID from it. Short share links work too.
+
+### Do I need a Kuaishou account, cookies or a QR login?
+
+No. You send only your okdata API key. The data is public data from Kuaishou; nothing is fetched with your own Kuaishou account.
+
+### Am I charged when a call fails?
+
+Yes, once, when the call reached the platform: an empty answer, a not_found, a failure or a timeout on the platform's side costs one call (one item for per-item endpoints), and the error says charged: true with amount. Calls refused before reaching the platform, such as bad parameters or a low balance, cost nothing.
+
+### What if Kuaishou does not show a field?
+
+The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Kuaishou endpoints
+
+- [Kuaishou video search](https://okdata.online/apis/kuaishou/videos/search/): $0.02 per call · about 10 videos per page
+- [Kuaishou video detail](https://okdata.online/apis/kuaishou/videos/get/): $0.002 per call
+- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/): $0.002 per call · about 10 comments per page
+- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/): $0.002 per call · about 20 comments per page
+- [Kuaishou account profile](https://okdata.online/apis/kuaishou/users/get/): $0.02 per call
+- [Kuaishou account search](https://okdata.online/apis/kuaishou/users/search/): $0.02 per call · about 20 accounts per page
+- [Kuaishou account videos](https://okdata.online/apis/kuaishou/users/videos/list/): $0.02 per call · about 20 videos per page
+- [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/): $0.002 per call · about 51 board entries per page
+- [Kuaishou account live status](https://okdata.online/apis/kuaishou/live/users/get/): $0.002 per call
+- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/): $0.002 per call · about 50 results per page
+- [Kuaishou shopping board: hot products](https://okdata.online/apis/kuaishou/live/products/trending/): $0.002 per call · about 50 products per page
+- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.002 per call
+- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.002 per call · about 50 board entries per page
+- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/): $0.002 per call · about 50 board entries per page
+- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.002 per call · about 25 results per page

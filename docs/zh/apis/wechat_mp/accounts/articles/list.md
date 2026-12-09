@@ -39,7 +39,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `title` | string \| null | 标题（视频、笔记、文章才有）。 |
 | `text` | string | 文案、正文或简介，纯文本；文章为 Markdown。 |
 | `lang` | string \| null | 语言代码，平台给出或检测得到。 |
-| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间时为 null（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时），并列在 meta.unavailable 里。 |
+| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时）或某次回答里缺了时间（youtube.videos.get 偶尔会）时为 null，并列在 meta.unavailable 里。不会是空字符串。 |
 | `author` | AccountRef | 发布者。 |
 | `metrics` | Metrics | 抓取时的数据；平台不公开的为 null。 |
 | `images` | string[] \| null | 图文内容的图片地址。 |
@@ -73,7 +73,7 @@ if body["code"] != "ok":
     raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
 
 for row in body["data"]["items"]:
-    print(row["id"], row["published_at"], row["title"])
+    print(row["id"], row["published_at"], row["title"] or row["text"][:60])
 print("cost: $" + body["meta"]["billing"]["amount"])
 ```
 
@@ -92,7 +92,7 @@ const body = await res.json();
 if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
 
 for (const row of body.data.items) {
-  console.log(row.id, row.published_at, row.title);
+  console.log(row.id, row.published_at, row.title ?? row.text.slice(0, 60));
 }
 console.log('cost: $' + body.meta.billing.amount);
 ```
@@ -151,12 +151,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat_mp.accounts.articles.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.02",
       "currency": "USD",
@@ -208,7 +211,13 @@ console.log('cost: $' + body.meta.billing.amount);
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/)：$0.058/条 · 每次最多 $0.58
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)：$0.02/次
 - [公众号资料](https://okdata.online/zh/apis/wechat_mp/accounts/get/)：$0.02/次
-- [公众号文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)：$0.02/次 · 每页约 20 条评论
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.02/次
-- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.02/次 · 每页约 3 条评论
+- [公众号文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)：$0.03/次 · 每页约 20 条评论
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.03/次
+- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.03/次 · 每页约 3 条评论
 - [公众号主体信息](https://okdata.online/zh/apis/wechat_mp/accounts/owner/get/)：$0.15/次
+- [互选公众号达人搜索](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/search/)：$0.143/次 · 每页约 30 位达人
+- [互选公众号达人详情](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/get/)：$0.086/次
+- [互选公众号文章](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/articles/list/)：$0.143/次 · 每页约 20 篇文章
+- [互选公众号文章详情](https://okdata.online/zh/apis/wechat_mp/huxuan/articles/get/)：$0.086/次
+- [公众号文章详情（含阅读数）](https://okdata.online/zh/apis/wechat_mp/articles/full/get/)：$0.058/次
+- [公众号热门文章榜](https://okdata.online/zh/apis/wechat_mp/articles/trending/)：$0.058/次 · 每页约 50 篇文章

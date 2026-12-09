@@ -38,7 +38,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 | `title` | string \| null | Title, where the platform has one (videos, notes, articles). |
 | `text` | string | Caption, body or description as plain text; articles come as Markdown. |
 | `lang` | string \| null | Language code, as reported or detected. |
-| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short), then listed in meta.unavailable. |
+| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short) or left it out of an answer (youtube.videos.get now and then), then listed in meta.unavailable. Never an empty string. |
 | `author` | AccountRef | Who posted it. |
 | `metrics` | Metrics | Counts at fetch time; a count the platform hides is null. |
 | `images` | string[] \| null | Image URLs for image posts and notes. |
@@ -153,12 +153,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "bilibili.users.videos.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -209,4 +212,15 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Bilibili account profile](https://okdata.online/apis/bilibili/users/get/): $0.002 per call
 - [Bilibili comment replies](https://okdata.online/apis/bilibili/comments/replies/list/): $0.002 per call · about 20 comments per page
 - [Bilibili popular videos](https://okdata.online/apis/bilibili/videos/trending/): $0.002 per call · about 20 videos per page
-- [Bilibili account videos (backup)](https://okdata.online/apis/bilibili/backup/users/videos/list/): $0.0025 per call · about 20 videos per page
+- [Bilibili Huahuo creator search](https://okdata.online/apis/bilibili/huahuo/creators/search/): $0.024 per call · about 20 creators per page
+- [Bilibili Huahuo creator profile](https://okdata.online/apis/bilibili/huahuo/creators/get/): $0.012 per call
+- [Bilibili Huahuo follower history](https://okdata.online/apis/bilibili/huahuo/creators/followers/history/): $0.012 per call
+- [Bilibili Huahuo similar creators](https://okdata.online/apis/bilibili/huahuo/creators/similar/): $0.012 per call · about 20 creators per page
+- [Bilibili Huahuo creator rankings](https://okdata.online/apis/bilibili/huahuo/creators/rankings/): $0.012 per call · about 50 creators per page
+- [Bilibili live room](https://okdata.online/apis/bilibili/live/rooms/get/): $0.002 per call
+- [Bilibili account live status](https://okdata.online/apis/bilibili/live/users/get/): $0.002 per call
+- [Bilibili danmaku](https://okdata.online/apis/bilibili/videos/danmaku/list/): $0.058 per call · about 20 results per page
+- [Bilibili video subtitles](https://okdata.online/apis/bilibili/videos/transcript/get/): $0.004 per call
+- [Bilibili video speech to text](https://okdata.online/apis/bilibili/videos/asr/get/): $0.046 per call
+- [Bilibili account search](https://okdata.online/apis/bilibili/users/search/): $0.002 per call · about 20 accounts per page
+- [Bilibili video and audio tracks](https://okdata.online/apis/bilibili/videos/media/get/): $0.004 per call

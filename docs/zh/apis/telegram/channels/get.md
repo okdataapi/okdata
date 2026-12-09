@@ -134,6 +134,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "telegram.channels.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -173,3 +174,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [Telegram 频道消息](https://okdata.online/zh/apis/telegram/channels/messages/list/)：$0.002/次 · 每页约 20 条帖子
 - [Telegram 单条消息](https://okdata.online/zh/apis/telegram/messages/get/)：$0.002/次
+- [Telegram 频道内搜索](https://okdata.online/zh/apis/telegram/channels/messages/search/)：$0.0013/次 · 每页约 20 条帖子

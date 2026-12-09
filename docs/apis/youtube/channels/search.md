@@ -136,12 +136,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "youtube.channels.search",
+    "result_status": "complete",
     "billing": {
       "amount": "0.004",
       "currency": "USD",
@@ -188,7 +191,12 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/): $0.002 per call · about 20 comments per page
 - [YouTube video transcript](https://okdata.online/apis/youtube/videos/transcript/get/): $0.004 per call
 - [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/): $0.002 per call · about 10 comments per page
-- [YouTube channel posts](https://okdata.online/apis/youtube/channels/posts/list/): $0.002 per call · about 10 posts per page
+- [YouTube channel posts](https://okdata.online/apis/youtube/channels/posts/list/): $0.004 per call · about 10 posts per page
 - [YouTube post detail](https://okdata.online/apis/youtube/posts/get/): $0.002 per call
-- [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/): $0.002 per call
+- [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/): $0.004 per call
 - [YouTube channel videos](https://okdata.online/apis/youtube/channels/videos/list/): $0.002 per call · about 30 videos per page
+- [YouTube Shorts search](https://okdata.online/apis/youtube/shorts/search/): $0.0018 per call · about 50 posts per page
+- [YouTube channel playlists](https://okdata.online/apis/youtube/channels/playlists/list/): $0.0013 per call · about 30 results per page
+- [YouTube playlist videos](https://okdata.online/apis/youtube/playlists/videos/list/): $0.0013 per call · about 100 videos per page
+- [YouTube related videos](https://okdata.online/apis/youtube/videos/related/list/): $0.0013 per call · about 20 posts per page
+- [YouTube search suggestions](https://okdata.online/apis/youtube/suggestions/list/): $0.0013 per call · about 14 board entries per page

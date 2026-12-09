@@ -1,6 +1,6 @@
 # 知乎问题回答 API
 
-> 按问题 ID 或链接取问题下排在最前的 20 条回答（知乎自己的顺序）：标题（即问题）、全文、作者和粉丝数、赞同、评论、收藏和发布时间。只有一页，不翻页。
+> 按问题 ID 或链接取问题下的回答，每页 20 条，按知乎自己的顺序：标题（即问题）、全文、作者和粉丝数、赞同、评论、收藏和发布时间。用 cursor 往下翻能取全部回答。这个接口的 cursor 只有 10 分钟有效（不是一天），要一口气翻完。
 
 网页版：https://okdata.online/zh/apis/zhihu/questions/answers/list/
 
@@ -21,6 +21,7 @@
 |---|---|---|---|---|
 | `id` | string | 否 |  | 问题 ID（一串数字）：zhihu.com/question/ 后面的数字。id 和 url 二选一。（例：`55043447`） |
 | `url` | string | 否 |  | 问题链接（问题下某条回答的链接也行）：zhihu.com/question/…。（例：`https://www.zhihu.com/question/55043447`） |
+| `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -39,7 +40,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `title` | string \| null | 标题（视频、笔记、文章才有）。 |
 | `text` | string | 文案、正文或简介，纯文本；文章为 Markdown。 |
 | `lang` | string \| null | 语言代码，平台给出或检测得到。 |
-| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间时为 null（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时），并列在 meta.unavailable 里。 |
+| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时）或某次回答里缺了时间（youtube.videos.get 偶尔会）时为 null，并列在 meta.unavailable 里。不会是空字符串。 |
 | `author` | AccountRef | 发布者。 |
 | `metrics` | Metrics | 抓取时的数据；平台不公开的为 null。 |
 | `images` | string[] \| null | 图文内容的图片地址。 |
@@ -151,12 +152,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-11T08:10:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "zhihu.questions.answers.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -217,3 +221,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [知乎用户回答](https://okdata.online/zh/apis/zhihu/users/answers/list/)：$0.002/次 · 每页约 20 条帖子
 - [知乎用户文章](https://okdata.online/zh/apis/zhihu/users/articles/list/)：$0.002/次 · 每页约 20 篇文章
 - [知乎用户想法](https://okdata.online/zh/apis/zhihu/users/pins/list/)：$0.002/次 · 每页约 20 条帖子
+- [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/)：$0.002/次 · 每页约 20 条结果
+- [知乎搜索联想词](https://okdata.online/zh/apis/zhihu/keywords/related/)：$0.02/次 · 每页约 10 条结果

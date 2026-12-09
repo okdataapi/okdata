@@ -143,12 +143,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat_channels.comments.replies.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.015",
       "currency": "USD",
@@ -193,7 +196,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/): $0.02 per call · about 10 videos per page
 - [WeChat Channels account search](https://okdata.online/apis/wechat_channels/users/search/): $0.02 per call · about 1 accounts per page
 - [WeChat Channels account profile](https://okdata.online/apis/wechat_channels/users/get/): $0.02 per call
-- [WeChat Channels account videos](https://okdata.online/apis/wechat_channels/users/videos/list/): $0.02 per call · about 15 videos per page
+- [WeChat Channels account videos](https://okdata.online/apis/wechat_channels/users/videos/list/): $0.04 per call · about 15 videos per page
 - [WeChat Channels video detail](https://okdata.online/apis/wechat_channels/videos/get/): $0.02 per call
 - [WeChat Channels video comments](https://okdata.online/apis/wechat_channels/videos/comments/list/): $0.015 per call · about 25 comments per page
 - [WeChat Channels live replays](https://okdata.online/apis/wechat_channels/users/live_replays/list/): $0.02 per call · about 48 posts per page
@@ -201,6 +204,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [WeChat Channels account collections](https://okdata.online/apis/wechat_channels/users/collections/list/): $0.02 per call · about 7 results per page
 - [WeChat Channels collection videos](https://okdata.online/apis/wechat_channels/collections/videos/list/): $0.02 per call · about 20 videos per page
 - [WeChat Channels video stats](https://okdata.online/apis/wechat_channels/videos/metrics/): $0.015 per call
-- [WeChat Channels account profile (backup)](https://okdata.online/apis/wechat_channels/backup/users/get/): $0.03 per call
-- [WeChat Channels account videos (backup)](https://okdata.online/apis/wechat_channels/backup/users/videos/list/): $0.06 per call · about 15 videos per page
-- [WeChat Channels video search (backup)](https://okdata.online/apis/wechat_channels/backup/videos/search/): $0.15 per call · about 10 videos per page
+- [Huxuan Channels creator search](https://okdata.online/apis/wechat_channels/huxuan/creators/search/): $0.143 per call · about 20 creators per page
+- [Huxuan Channels creator profile](https://okdata.online/apis/wechat_channels/huxuan/creators/get/): $0.086 per call
+- [Huxuan Channels creator videos](https://okdata.online/apis/wechat_channels/huxuan/creators/videos/list/): $0.143 per call · about 20 videos per page
+- [Huxuan Channels video metrics](https://okdata.online/apis/wechat_channels/huxuan/videos/get/): $0.086 per call
+- [Huxuan hot Channels videos](https://okdata.online/apis/wechat_channels/huxuan/videos/trending/): $0.086 per call · about 48 videos per page
+- [WeChat Channels account live status](https://okdata.online/apis/wechat_channels/live/users/get/): $0.02 per call
+- [WeChat Channels live room](https://okdata.online/apis/wechat_channels/live/rooms/get/): $0.02 per call

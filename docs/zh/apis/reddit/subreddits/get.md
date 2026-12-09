@@ -134,6 +134,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "reddit.subreddits.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",

@@ -1,19 +1,19 @@
 # Taobao product details API
 
-> One Taobao or Tmall product by ID: title, price, all main images and the video, item properties, the variants (SKUs) with their prices and stock, where it ships from, and the shop.
+> One Taobao or Tmall product by ID: title, price, all main images and the video, item properties, the variants (SKUs) with their prices and stock, where it ships from, and the shop. Stock reads at most 200, so 200 means 200 or more.
 
 Canonical page: https://okdata.online/apis/taobao/products/get/
 
 - **Endpoint**: `GET /v1/taobao/products/get`
 - **ID**: `taobao.products.get`
-- **Price**: $0.033 per call
+- **Price**: $0.043 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.033 and returns one product. 1,000 lookups cost $33.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.043 and returns one product. 1,000 lookups cost $43.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -140,10 +140,11 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "taobao.products.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.033",
+      "amount": "0.043",
       "currency": "USD",
-      "balance_after": "9.967"
+      "balance_after": "9.957"
     },
     "unavailable": {},
     "cached": false,
@@ -161,7 +162,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Taobao product details API cost?
 
-One call costs $0.033 and returns one product. 1,000 lookups cost $33.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.043 and returns one product. 1,000 lookups cost $43.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Taobao & Tmall account, cookies or a QR login?
 
@@ -177,6 +178,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Taobao & Tmall endpoints
 
-- [Taobao product search](https://okdata.online/apis/taobao/products/search/): $0.043 per call · about 10 products per page
-- [Taobao product reviews](https://okdata.online/apis/taobao/products/reviews/list/): $0.043 per call · about 20 reviews per page
-- [Taobao shop products](https://okdata.online/apis/taobao/shops/products/list/): $0.043 per call · about 60 products per page
+- [Taobao product search](https://okdata.online/apis/taobao/products/search/): $0.058 per call · about 10 products per page
+- [Taobao product reviews](https://okdata.online/apis/taobao/products/reviews/list/): $0.058 per call · about 20 reviews per page
+- [Taobao shop products](https://okdata.online/apis/taobao/shops/products/list/): $0.058 per call · about 60 products per page
+- [Taobao shop profile](https://okdata.online/apis/taobao/shops/get/): $0.086 per call
+- [Taobao product Q&A](https://okdata.online/apis/taobao/products/questions/list/): $0.043 per call · about 10 results per page
+- [Taobao product detail images](https://okdata.online/apis/taobao/products/detail_images/get/): $0.029 per call

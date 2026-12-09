@@ -141,12 +141,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "xigua.videos.comments.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -192,3 +195,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xigua Video detail](https://okdata.online/apis/xigua/videos/get/): $0.004 per call
 - [Xigua Video creator profile](https://okdata.online/apis/xigua/users/get/): $0.002 per call
 - [Xigua Video creator videos](https://okdata.online/apis/xigua/users/videos/list/): $0.002 per call · about 30 videos per page
+- [Xigua video transcript](https://okdata.online/apis/xigua/videos/transcript/get/): $0.044 per call

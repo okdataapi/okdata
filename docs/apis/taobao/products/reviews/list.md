@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/taobao/products/reviews/list/
 
 - **Endpoint**: `GET /v1/taobao/products/reviews/list`
 - **ID**: `taobao.products.reviews.list`
-- **Price**: $0.043 per call · about 20 reviews per page
+- **Price**: $0.058 per call · about 20 reviews per page
 - **Returns**: a page of about 20 reviews (`data.items`, Review objects)
 - **Status**: preview
 - **Good for**: Word of mouth, Product research
 
 ## Price
 
-One call costs $0.043 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $2.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.058 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $2.90 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -138,16 +138,19 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "taobao.products.reviews.list",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.043",
+      "amount": "0.058",
       "currency": "USD",
-      "balance_after": "9.957"
+      "balance_after": "9.942"
     },
     "unavailable": {},
     "cached": false,
@@ -165,11 +168,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Taobao product reviews API cost?
 
-One call costs $0.043 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $2.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.058 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $2.90 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.043.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.058.
 
 ### Do I need a Taobao & Tmall account, cookies or a QR login?
 
@@ -185,6 +188,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Taobao & Tmall endpoints
 
-- [Taobao product search](https://okdata.online/apis/taobao/products/search/): $0.043 per call · about 10 products per page
-- [Taobao product details](https://okdata.online/apis/taobao/products/get/): $0.033 per call
-- [Taobao shop products](https://okdata.online/apis/taobao/shops/products/list/): $0.043 per call · about 60 products per page
+- [Taobao product search](https://okdata.online/apis/taobao/products/search/): $0.058 per call · about 10 products per page
+- [Taobao product details](https://okdata.online/apis/taobao/products/get/): $0.043 per call
+- [Taobao shop products](https://okdata.online/apis/taobao/shops/products/list/): $0.058 per call · about 60 products per page
+- [Taobao shop profile](https://okdata.online/apis/taobao/shops/get/): $0.086 per call
+- [Taobao product Q&A](https://okdata.online/apis/taobao/products/questions/list/): $0.043 per call · about 10 results per page
+- [Taobao product detail images](https://okdata.online/apis/taobao/products/detail_images/get/): $0.029 per call

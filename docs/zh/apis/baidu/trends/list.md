@@ -118,12 +118,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "baidu.trends.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -162,3 +165,8 @@ console.log('cost: $' + body.meta.billing.amount);
 ### 百度不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## 百度的其他接口
+
+- [百度指数关键词搜索指数](https://okdata.online/zh/apis/baidu/index/keywords/history/)：$0.06/次
+- [百度贴吧热议榜](https://okdata.online/zh/apis/baidu/tieba/trends/list/)：$0.03/次 · 每页约 30 条榜单

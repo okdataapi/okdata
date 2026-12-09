@@ -23,7 +23,7 @@ export interface CatalogEndpoint {
   object: string;
   list: boolean;
   pageSize?: number;
-  unit: 'call' | 'item';
+  unit: 'call' | 'item' | 'minute10';
   price: string;
   maxCharge: string;
   minimum: string | null;
@@ -122,5 +122,6 @@ export function exampleParams(e: CatalogEndpoint): Record<string, string> {
 
 export function priceLine(e: CatalogEndpoint): string {
   if (e.unit === 'item') return `$${e.price} per item (at least $${e.minimum ?? e.price}, at most $${e.maxCharge} a call)`;
+  if (e.unit === 'minute10') return `$${e.price} per started 10 minutes of media (at most $${e.maxCharge} a call)`;
   return `$${e.price} per call`;
 }

@@ -1,6 +1,6 @@
 # 视频号视频搜索 API
 
-> 通过微信搜一搜按关键词搜视频号视频，可按相关、最新或最热排，可按发布时间筛选：描述、账号名称和头像、发布时间、时长和封面（url）。id 是 export/ 开头的加密 ID，传给 wechat_channels.videos.get 可以拿到视频、数字 ID 和账号 ID；它会过期，搜到后尽快用。
+> 通过微信搜一搜按关键词搜视频号视频，可按相关、最新或最热排，可按发布时间筛选：描述、账号名称和头像、发布时间、时长和封面（url）。点赞数常常没有，往往整页都没有，评论、转发和收藏数一直没有：这些字段返回 null，meta.unavailable 会列出来；要数字就用 wechat_channels.videos.get。id 是 export/ 开头的加密 ID，传给 wechat_channels.videos.get 可以拿到视频、数字 ID 和账号 ID；它会过期，搜到后尽快用。
 
 网页版：https://okdata.online/zh/apis/wechat_channels/videos/search/
 
@@ -40,7 +40,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `title` | string \| null | 标题（视频、笔记、文章才有）。 |
 | `text` | string | 文案、正文或简介，纯文本；文章为 Markdown。 |
 | `lang` | string \| null | 语言代码，平台给出或检测得到。 |
-| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间时为 null（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时），并列在 meta.unavailable 里。 |
+| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时）或某次回答里缺了时间（youtube.videos.get 偶尔会）时为 null，并列在 meta.unavailable 里。不会是空字符串。 |
 | `author` | AccountRef | 发布者。 |
 | `metrics` | Metrics | 抓取时的数据；平台不公开的为 null。 |
 | `images` | string[] \| null | 图文内容的图片地址。 |
@@ -74,7 +74,7 @@ if body["code"] != "ok":
     raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
 
 for row in body["data"]["items"]:
-    print(row["id"], row["metrics"]["likes"], row["text"][:60])
+    print(row["id"], row["published_at"], row["title"] or row["text"][:60])
 print("cost: $" + body["meta"]["billing"]["amount"])
 ```
 
@@ -93,7 +93,7 @@ const body = await res.json();
 if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
 
 for (const row of body.data.items) {
-  console.log(row.id, row.metrics.likes, row.text.slice(0, 60));
+  console.log(row.id, row.published_at, row.title ?? row.text.slice(0, 60));
 }
 console.log('cost: $' + body.meta.billing.amount);
 ```
@@ -112,7 +112,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 或者对接好 MCP 的智能体直接说：
 
-> 用「视频号视频搜索」找出点赞最多的五条内容，附链接。
+> 用「视频号视频搜索」列出最新的十条视频，附账号和日期，再挑最相关的三条查点赞数。
 
 ## 返回示例
 
@@ -140,10 +140,10 @@ console.log('cost: $' + body.meta.billing.amount);
         },
         "metrics": {
           "views": null,
-          "likes": 48200,
-          "comments": 1312,
-          "shares": 2210,
-          "favorites": 9650,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "favorites": null,
           "reposts": null
         },
         "images": [
@@ -157,18 +157,25 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "wechat_channels.videos.search",
+    "result_status": "complete",
     "billing": {
       "amount": "0.02",
       "currency": "USD",
       "balance_after": "9.98"
     },
     "unavailable": {
+      "metrics.likes": "capability",
+      "metrics.comments": "capability",
+      "metrics.shares": "capability",
+      "metrics.favorites": "capability",
       "metrics.views": "platform",
       "metrics.reposts": "platform"
     },
@@ -209,7 +216,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [视频号账号搜索](https://okdata.online/zh/apis/wechat_channels/users/search/)：$0.02/次 · 每页约 1 个账号
 - [视频号账号信息](https://okdata.online/zh/apis/wechat_channels/users/get/)：$0.02/次
-- [视频号账号作品](https://okdata.online/zh/apis/wechat_channels/users/videos/list/)：$0.02/次 · 每页约 15 条视频
+- [视频号账号作品](https://okdata.online/zh/apis/wechat_channels/users/videos/list/)：$0.04/次 · 每页约 15 条视频
 - [视频号作品详情](https://okdata.online/zh/apis/wechat_channels/videos/get/)：$0.02/次
 - [视频号作品评论](https://okdata.online/zh/apis/wechat_channels/videos/comments/list/)：$0.015/次 · 每页约 25 条评论
 - [视频号评论回复](https://okdata.online/zh/apis/wechat_channels/comments/replies/list/)：$0.015/次 · 每页约 20 条评论
@@ -218,6 +225,10 @@ console.log('cost: $' + body.meta.billing.amount);
 - [视频号账号合集](https://okdata.online/zh/apis/wechat_channels/users/collections/list/)：$0.02/次 · 每页约 7 条结果
 - [视频号合集视频](https://okdata.online/zh/apis/wechat_channels/collections/videos/list/)：$0.02/次 · 每页约 20 条视频
 - [视频号作品互动数据](https://okdata.online/zh/apis/wechat_channels/videos/metrics/)：$0.015/次
-- [视频号账号信息（备用版）](https://okdata.online/zh/apis/wechat_channels/backup/users/get/)：$0.03/次
-- [视频号账号作品（备用版）](https://okdata.online/zh/apis/wechat_channels/backup/users/videos/list/)：$0.06/次 · 每页约 15 条视频
-- [视频号视频搜索（备用版）](https://okdata.online/zh/apis/wechat_channels/backup/videos/search/)：$0.15/次 · 每页约 10 条视频
+- [互选视频号达人搜索](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/search/)：$0.143/次 · 每页约 20 位达人
+- [互选视频号达人详情](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/get/)：$0.086/次
+- [互选视频号达人作品](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/videos/list/)：$0.143/次 · 每页约 20 条视频
+- [互选视频号视频数据](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/get/)：$0.086/次
+- [互选视频号热门内容](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/trending/)：$0.086/次 · 每页约 48 条视频
+- [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/)：$0.02/次
+- [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/)：$0.02/次

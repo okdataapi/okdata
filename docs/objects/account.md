@@ -42,16 +42,15 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [WeChat Channels account search](https://okdata.online/apis/wechat_channels/users/search/) (`wechat_channels.users.search`): $0.02 per call · about 1 accounts per page
 - [WeChat Channels account profile](https://okdata.online/apis/wechat_channels/users/get/) (`wechat_channels.users.get`): $0.02 per call
 - [Douyin account search](https://okdata.online/apis/douyin/users/search/) (`douyin.users.search`): $0.002 per call · about 30 accounts per page
-- [Xiaohongshu account search](https://okdata.online/apis/xiaohongshu/users/search/) (`xiaohongshu.users.search`): $0.02 per call · about 20 accounts per page
+- [Xiaohongshu account search](https://okdata.online/apis/xiaohongshu/users/search/) (`xiaohongshu.users.search`): $0.03 per call · about 20 accounts per page
 - [Weibo post likers](https://okdata.online/apis/weibo/posts/likers/list/) (`weibo.posts.likers.list`): $0.002 per call · about 50 accounts per page
 - [Weibo account followers](https://okdata.online/apis/weibo/users/followers/list/) (`weibo.users.followers.list`): $0.002 per call · about 20 accounts per page
 - [Weibo account search](https://okdata.online/apis/weibo/users/search/) (`weibo.users.search`): $0.002 per call · about 20 accounts per page
 - [Bilibili account profile](https://okdata.online/apis/bilibili/users/get/) (`bilibili.users.get`): $0.002 per call
 - [WeChat Official Account live search](https://okdata.online/apis/wechat/accounts/search/) (`wechat.accounts.search`): $0.02 per call · about 8 accounts per page
 - [Official Account profile](https://okdata.online/apis/wechat_mp/accounts/get/) (`wechat_mp.accounts.get`): $0.02 per call
-- [WeChat Channels account profile (backup)](https://okdata.online/apis/wechat_channels/backup/users/get/) (`wechat_channels.backup.users.get`): $0.03 per call
 - [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/) (`telegram.channels.get`): $0.002 per call
-- [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/) (`youtube.channels.get`): $0.002 per call
+- [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/) (`youtube.channels.get`): $0.004 per call
 - [YouTube channel search](https://okdata.online/apis/youtube/channels/search/) (`youtube.channels.search`): $0.004 per call · about 20 accounts per page
 - [TikTok account search](https://okdata.online/apis/tiktok/users/search/) (`tiktok.users.search`): $0.002 per call · about 30 accounts per page
 - [TikTok account followers](https://okdata.online/apis/tiktok/users/followers/list/) (`tiktok.users.followers.list`): $0.002 per call · about 20 accounts per page
@@ -62,7 +61,19 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [X list members](https://okdata.online/apis/x/lists/members/list/) (`x.lists.members.list`): $0.0004 per account · at most $0.008 per call
 - [X list followers](https://okdata.online/apis/x/lists/followers/list/) (`x.lists.followers.list`): $0.0004 per account · at most $0.008 per call
 - [X community members](https://okdata.online/apis/x/communities/members/list/) (`x.communities.members.list`): $0.0004 per account · at most $0.008 per call
+- [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/) (`facebook.pages.get`): $0.058 per call
+- [LinkedIn company page](https://okdata.online/apis/linkedin/companies/get/) (`linkedin.companies.get`): $0.058 per call
+- [Youku creator account](https://okdata.online/apis/youku/users/get/) (`youku.users.get`): $0.029 per call
 - [Toutiao account profile](https://okdata.online/apis/toutiao/users/get/) (`toutiao.users.get`): $0.002 per call
 - [Xigua Video creator profile](https://okdata.online/apis/xigua/users/get/) (`xigua.users.get`): $0.002 per call
 - [Bluesky profile](https://okdata.online/apis/bluesky/users/get/) (`bluesky.users.get`): $0.001 per call
 - [Bluesky account search](https://okdata.online/apis/bluesky/users/search/) (`bluesky.users.search`): $0.001 per call · about 25 accounts per page
+- [Bilibili account search](https://okdata.online/apis/bilibili/users/search/) (`bilibili.users.search`): $0.002 per call · about 20 accounts per page
+- [Douyin hot accounts](https://okdata.online/apis/douyin/users/trending/) (`douyin.users.trending`): $0.002 per call · about 20 accounts per page
+- [Dailymotion channel profile](https://okdata.online/apis/dailymotion/channels/get/) (`dailymotion.channels.get`): $0.003 per call
+- [SoundCloud artist profile](https://okdata.online/apis/soundcloud/users/get/) (`soundcloud.users.get`): $0.003 per call
+- [Spotify artist profile](https://okdata.online/apis/spotify/artists/get/) (`spotify.artists.get`): $0.003 per call
+- [Substack newsletter search](https://okdata.online/apis/substack/publications/search/) (`substack.publications.search`): $0.003 per call · about 10 accounts per page
+- [Substack newsletter profile](https://okdata.online/apis/substack/publications/get/) (`substack.publications.get`): $0.003 per call
+- [Threads profile](https://okdata.online/apis/threads/users/get/) (`threads.users.get`): $0.004 per call
+- [Threads account search](https://okdata.online/apis/threads/users/search/) (`threads.users.search`): $0.004 per call · about 20 accounts per page

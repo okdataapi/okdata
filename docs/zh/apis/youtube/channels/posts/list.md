@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/youtube/channels/posts/list`
 - **ID**：`youtube.channels.posts.list`
-- **价格**：$0.002/次 · 每页约 10 条帖子
+- **价格**：$0.004/次 · 每页约 10 条帖子
 - **返回**：一页约 10 条帖子（`data.items`，Post 对象）
 - **状态**：稳定
 - **适合**：竞品监控、内容调研
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.004，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.40。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -39,7 +39,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `title` | string \| null | 标题（视频、笔记、文章才有）。 |
 | `text` | string | 文案、正文或简介，纯文本；文章为 Markdown。 |
 | `lang` | string \| null | 语言代码，平台给出或检测得到。 |
-| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间时为 null（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时），并列在 meta.unavailable 里。 |
+| `published_at` | string \| null | 发布时间，ISO 8601，UTC；只有平台不给时间（wechat_mp.articles.metrics、wechat_channels.videos.metrics、youtube.channels.videos.list 取 Shorts 时）或某次回答里缺了时间（youtube.videos.get 偶尔会）时为 null，并列在 meta.unavailable 里。不会是空字符串。 |
 | `author` | AccountRef | 发布者。 |
 | `metrics` | Metrics | 抓取时的数据；平台不公开的为 null。 |
 | `images` | string[] \| null | 图文内容的图片地址。 |
@@ -153,16 +153,19 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "youtube.channels.posts.list",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.004",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.996"
     },
     "unavailable": {
       "metrics.shares": "platform",
@@ -184,11 +187,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### YouTube 频道帖子接口多少钱？
 
-每次调用 $0.002，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.004，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.40。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.004 的调用。
 
 ### 需要YouTube账号、Cookie 或扫码登录吗？
 
@@ -210,6 +213,11 @@ console.log('cost: $' + body.meta.billing.amount);
 - [YouTube 视频字幕](https://okdata.online/zh/apis/youtube/videos/transcript/get/)：$0.004/次
 - [YouTube 评论回复](https://okdata.online/zh/apis/youtube/comments/replies/list/)：$0.002/次 · 每页约 10 条评论
 - [YouTube 帖子详情](https://okdata.online/zh/apis/youtube/posts/get/)：$0.002/次
-- [YouTube 频道资料](https://okdata.online/zh/apis/youtube/channels/get/)：$0.002/次
+- [YouTube 频道资料](https://okdata.online/zh/apis/youtube/channels/get/)：$0.004/次
 - [YouTube 频道搜索](https://okdata.online/zh/apis/youtube/channels/search/)：$0.004/次 · 每页约 20 个账号
 - [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/)：$0.002/次 · 每页约 30 条视频
+- [YouTube Shorts 搜索](https://okdata.online/zh/apis/youtube/shorts/search/)：$0.0018/次 · 每页约 50 条帖子
+- [YouTube 频道播放列表](https://okdata.online/zh/apis/youtube/channels/playlists/list/)：$0.0013/次 · 每页约 30 条结果
+- [YouTube 播放列表视频](https://okdata.online/zh/apis/youtube/playlists/videos/list/)：$0.0013/次 · 每页约 100 条视频
+- [YouTube 相关视频](https://okdata.online/zh/apis/youtube/videos/related/list/)：$0.0013/次 · 每页约 20 条帖子
+- [YouTube 搜索联想词](https://okdata.online/zh/apis/youtube/suggestions/list/)：$0.0013/次 · 每页约 14 条榜单

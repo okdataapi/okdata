@@ -17,7 +17,7 @@
 ## 返回 Trend 的接口
 
 - [抖音热搜榜](https://okdata.online/zh/apis/douyin/trends/list/) (`douyin.trends.list`): $0.002/次 · 每页约 50 条榜单
-- [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list/) (`xiaohongshu.trends.list`): $0.02/次 · 每页约 20 条榜单
+- [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list/) (`xiaohongshu.trends.list`): $0.03/次 · 每页约 20 条榜单
 - [B站热搜榜](https://okdata.online/zh/apis/bilibili/trends/list/) (`bilibili.trends.list`): $0.002/次 · 每页约 50 条榜单
 - [微博热搜](https://okdata.online/zh/apis/weibo/trends/list/) (`weibo.trends.list`): $0.002/次 · 每页约 50 条榜单
 - [X 趋势](https://okdata.online/zh/apis/x/trends/list/) (`x.trends.list`): $0.009/次 · 每页约 30 条榜单
@@ -25,7 +25,19 @@
 - [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/) (`kuaishou.trends.list`): $0.002/次 · 每页约 51 条榜单
 - [知乎热榜](https://okdata.online/zh/apis/zhihu/trends/list/) (`zhihu.trends.list`): $0.002/次 · 每页约 30 条榜单
 - [抖音巨量算数实时热点](https://okdata.online/zh/apis/douyin/index/trends/list/) (`douyin.index.trends.list`): $0.002/次 · 每页约 30 条榜单
-- [微博热搜榜（备用版）](https://okdata.online/zh/apis/weibo/backup/trends/list/) (`weibo.backup.trends.list`): $0.0025/次 · 每页约 50 条榜单
+- [百度贴吧热议榜](https://okdata.online/zh/apis/baidu/tieba/trends/list/) (`baidu.tieba.trends.list`): $0.03/次 · 每页约 30 条榜单
 - [头条热榜](https://okdata.online/zh/apis/toutiao/trends/list/) (`toutiao.trends.list`): $0.002/次 · 每页约 50 条榜单
 - [百度热搜](https://okdata.online/zh/apis/baidu/trends/list/) (`baidu.trends.list`): $0.002/次 · 每页约 50 条榜单
+- [Google 趋势：当下热搜](https://okdata.online/zh/apis/google/trends/trending/list/) (`google.trends.trending.list`): $0.01/次 · 每页约 100 条榜单
+- [Google 搜索联想词](https://okdata.online/zh/apis/google/suggestions/list/) (`google.suggestions.list`): $0.01/次 · 每页约 15 条榜单
+- [Lemon8 热搜](https://okdata.online/zh/apis/lemon8/trends/list/) (`lemon8.trends.list`): $0.002/次 · 每页约 10 条榜单
+- [抖音热点榜](https://okdata.online/zh/apis/douyin/hotspots/list/) (`douyin.hotspots.list`): $0.002/次 · 每页约 50 条榜单
+- [快手分类热榜](https://okdata.online/zh/apis/kuaishou/hotspots/list/) (`kuaishou.hotspots.list`): $0.002/次 · 每页约 50 条榜单
+- [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/) (`kuaishou.brands.trending`): $0.002/次 · 每页约 50 条榜单
+- [微博分类热榜](https://okdata.online/zh/apis/weibo/hotspots/list/) (`weibo.hotspots.list`): $0.002/次 · 每页约 50 条榜单
+- [Shopee 热门搜索](https://okdata.online/zh/apis/shopee/trends/list/) (`shopee.trends.list`): $0.0012/次 · 每页约 35 条榜单
 - [全网热榜](https://okdata.online/zh/apis/all/trends/list/) (`all.trends.list`): $0.03/次 · 每页约 400 条榜单
+- [TikTok 趋势话题榜](https://okdata.online/zh/apis/tiktok/trends/hashtags/list/) (`tiktok.trends.hashtags.list`): $0.002/次 · 每页约 50 条榜单
+- [TikTok 趋势搜索词](https://okdata.online/zh/apis/tiktok/trends/keywords/list/) (`tiktok.trends.keywords.list`): $0.002/次 · 每页约 20 条榜单
+- [YouTube 搜索联想词](https://okdata.online/zh/apis/youtube/suggestions/list/) (`youtube.suggestions.list`): $0.0013/次 · 每页约 14 条榜单
+- [Threads 热门话题](https://okdata.online/zh/apis/threads/trends/list/) (`threads.trends.list`): $0.0013/次 · 每页约 15 条榜单

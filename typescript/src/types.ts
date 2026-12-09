@@ -41,7 +41,8 @@ export interface EndpointInfo {
   /** true: a list parameter (ids, keywords) sends the call as POST with a JSON body. */
   post: boolean;
   batchMax: number | null;
-  unit: 'call' | 'item';
+  /** `minute10`: priced per started 10 minutes of the media read (at least one unit). */
+  unit: 'call' | 'item' | 'minute10';
   /** US dollars, decimal strings. */
   price: string;
   maxCharge: string;

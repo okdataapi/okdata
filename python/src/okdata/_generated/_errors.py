@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from typing import Dict, Optional, Tuple
 
-ERROR_CODES: Tuple[str, ...] = ("invalid_params", "max_price_exceeded", "cursor_invalid", "cursor_mismatch", "unauthorized", "insufficient_balance", "key_budget_exceeded", "account_suspended", "key_scope_denied", "unknown_endpoint", "not_found", "result_not_found", "idempotency_conflict", "call_in_progress", "cursor_expired", "result_expired", "rate_limited", "cost_cap_exceeded", "uncharged_cost_limit", "settlement_unknown", "internal_error", "upstream_failed", "cursor_unavailable", "upstream_busy", "capability_paused", "timeout")
+ERROR_CODES: Tuple[str, ...] = ("invalid_params", "max_price_exceeded", "cursor_invalid", "cursor_mismatch", "unauthorized", "insufficient_balance", "key_budget_exceeded", "account_suspended", "key_scope_denied", "unknown_endpoint", "not_found", "result_not_found", "idempotency_conflict", "call_in_progress", "cursor_expired", "result_expired", "rate_limited", "cost_cap_exceeded", "uncharged_cost_limit", "settlement_unknown", "internal_error", "fetch_failed", "cursor_unavailable", "busy", "capability_paused", "timeout")
 
 # code: (HTTP status, charged (None: not known yet), retry advice)
 ERRORS: Dict[str, Tuple[int, Optional[bool], str]] = {
@@ -28,9 +28,9 @@ ERRORS: Dict[str, Tuple[int, Optional[bool], str]] = {
     "uncharged_cost_limit": (429, False, "yes"),
     "settlement_unknown": (500, None, "same_key"),
     "internal_error": (500, False, "yes"),
-    "upstream_failed": (502, False, "yes"),
+    "fetch_failed": (502, False, "yes"),
     "cursor_unavailable": (502, False, "yes"),
-    "upstream_busy": (503, False, "yes"),
+    "busy": (503, False, "yes"),
     "capability_paused": (503, False, "yes"),
     "timeout": (504, False, "yes"),
 }

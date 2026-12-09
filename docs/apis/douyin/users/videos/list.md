@@ -1,6 +1,6 @@
 # Douyin account videos API
 
-> An account's videos, newest first, with metrics.
+> An account's videos, newest first or most liked first, with metrics.
 
 Canonical page: https://okdata.online/apis/douyin/users/videos/list/
 
@@ -20,6 +20,8 @@ One call costs $0.002 and returns one page of about 20 videos. Collecting 1,000 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
 | `id` | string | yes |  | The account ID (sec_uid / user id as the platform uses it). (e.g. `MS4wLjABAAAA...`) |
+| `sort` | string: latest / most_liked | no | `latest` | Result order: latest is newest first; most_liked is the most liked first. |
+| `app` | string: standard / lite | no | `lite` | Which Douyin app to read the list from: lite (Douyin Lite, the default) or standard. Lite lists the newest videos completely; standard can lag behind or show only part of an account's videos. |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
@@ -38,7 +40,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 | `title` | string \| null | Title, where the platform has one (videos, notes, articles). |
 | `text` | string | Caption, body or description as plain text; articles come as Markdown. |
 | `lang` | string \| null | Language code, as reported or detected. |
-| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short), then listed in meta.unavailable. |
+| `published_at` | string \| null | When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short) or left it out of an answer (youtube.videos.get now and then), then listed in meta.unavailable. Never an empty string. |
 | `author` | AccountRef | Who posted it. |
 | `metrics` | Metrics | Counts at fetch time; a count the platform hides is null. |
 | `images` | string[] \| null | Image URLs for image posts and notes. |
@@ -153,12 +155,15 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "douyin.users.videos.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -238,5 +243,25 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin Xingtu creator conversion](https://okdata.online/apis/douyin/xingtu/creators/conversion/get/): $0.004 per call
 - [Douyin Xingtu marketing calendar](https://okdata.online/apis/douyin/xingtu/campaigns/list/): $0.004 per call · about 40 results per page
 - [Douyin Xingtu video report](https://okdata.online/apis/douyin/xingtu/videos/get/): $0.004 per call
-- [Douyin account videos (backup)](https://okdata.online/apis/douyin/backup/users/videos/list/): $0.0025 per call · about 20 videos per page
-- [Douyin video search (backup)](https://okdata.online/apis/douyin/backup/videos/search/): $0.03 per call · about 8 videos per page
+- [Douyin live room](https://okdata.online/apis/douyin/live/rooms/get/): $0.002 per call
+- [Douyin account live status](https://okdata.online/apis/douyin/live/users/get/): $0.004 per call
+- [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/): $0.006 per call · about 100 results per page
+- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/): $0.04 per call
+- [Douyin image post search](https://okdata.online/apis/douyin/image_posts/search/): $0.058 per call · about 10 posts per page
+- [Douyin live search](https://okdata.online/apis/douyin/live/rooms/search/): $0.058 per call · about 10 results per page
+- [Douyin video transcript](https://okdata.online/apis/douyin/videos/transcript/get/): $0.044 per call
+- [Douyin image post text](https://okdata.online/apis/douyin/notes/text/get/): $0.007 per call
+- [Douyin video on-screen text](https://okdata.online/apis/douyin/videos/screen_text/get/): $0.011 per call
+- [Douyin hashtag search](https://okdata.online/apis/douyin/hashtags/search/): $0.02 per call · about 20 results per page
+- [Douyin music search](https://okdata.online/apis/douyin/music/search/): $0.02 per call · about 10 results per page
+- [Douyin music detail](https://okdata.online/apis/douyin/music/get/): $0.002 per call
+- [Douyin video and image files](https://okdata.online/apis/douyin/videos/media/get/): $0.002 per call
+- [Douyin hotspot boards](https://okdata.online/apis/douyin/hotspots/list/): $0.002 per call · about 50 board entries per page
+- [Douyin trending hashtags](https://okdata.online/apis/douyin/hashtags/trending/): $0.002 per call · about 20 results per page
+- [Douyin hot accounts](https://okdata.online/apis/douyin/users/trending/): $0.002 per call · about 20 accounts per page
+- [Douyin music chart](https://okdata.online/apis/douyin/music/trending/): $0.002 per call · about 50 results per page
+- [Douyin videos using a sound](https://okdata.online/apis/douyin/music/videos/list/): $0.002 per call · about 20 videos per page
+- [Douyin collection detail](https://okdata.online/apis/douyin/mixes/get/): $0.002 per call
+- [Douyin collection videos](https://okdata.online/apis/douyin/mixes/videos/list/): $0.002 per call · about 15 videos per page
+- [Douyin short drama detail](https://okdata.online/apis/douyin/series/get/): $0.002 per call
+- [Douyin short drama episodes](https://okdata.online/apis/douyin/series/videos/list/): $0.002 per call · about 15 videos per page

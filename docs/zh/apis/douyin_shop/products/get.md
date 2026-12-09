@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/douyin_shop/products/get`
 - **ID**：`douyin_shop.products.get`
-- **价格**：$0.039/次
+- **价格**：$0.052/次
 - **返回**：一个 Product 对象（`data.item`）
 - **状态**：预览
 - **适合**：选品定价
 
 ## 价格
 
-每次调用 $0.039，返回一个结果。查 1,000 次共 $39.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.052，返回一个结果。查 1,000 次共 $52.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -71,7 +71,7 @@ if body["code"] != "ok":
     raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
 
 row = body["data"]["item"]
-print(row["price"], row["currency"], row["sold"], row["title"][:60])
+print(row["id"], row["sold"], row["title"][:60])
 print("cost: $" + body["meta"]["billing"]["amount"])
 ```
 
@@ -90,7 +90,7 @@ const body = await res.json();
 if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
 
 const row = body.data.item;
-console.log(row.price, row.currency, row.sold, row.title.slice(0, 60));
+console.log(row.id, row.sold, row.title.slice(0, 60));
 console.log('cost: $' + body.meta.billing.amount);
 ```
 
@@ -108,7 +108,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 或者对接好 MCP 的智能体直接说：
 
-> 用「抖音电商商品详情」看价格区间和销量前五的商品，附链接。
+> 用「抖音电商商品详情」查这个商品累计卖了多少、好评率多少、是哪家店在卖。
 
 ## 返回示例
 
@@ -121,7 +121,7 @@ console.log('cost: $' + body.meta.billing.amount);
       "id": "3750620912119054828",
       "url": "https://haohuo.jinritemai.com/ecommerce/trade/detail/index.html?id=3750620912119054828",
       "title": "CLITON三档调速充电款手持电动打奶器",
-      "price": 17.9,
+      "price": null,
       "original_price": null,
       "currency": "CNY",
       "sold": 33199,
@@ -140,12 +140,15 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "douyin_shop.products.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.039",
+      "amount": "0.052",
       "currency": "USD",
-      "balance_after": "9.961"
+      "balance_after": "9.948"
     },
-    "unavailable": {},
+    "unavailable": {
+      "price": "capability"
+    },
     "cached": false,
     "replayed": false,
     "fetched_at": "2026-11-11T08:00:00Z"
@@ -161,7 +164,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 抖音电商商品详情接口多少钱？
 
-每次调用 $0.039，返回一个结果。查 1,000 次共 $39.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.052，返回一个结果。查 1,000 次共 $52.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要抖音电商账号、Cookie 或扫码登录吗？
 
@@ -177,6 +180,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 抖音电商的其他接口
 
-- [抖音电商商品搜索](https://okdata.online/zh/apis/douyin_shop/products/search/)：$0.054/次 · 每页约 30 个商品
-- [抖音电商商品评价](https://okdata.online/zh/apis/douyin_shop/products/reviews/list/)：$0.039/次 · 每页约 20 条评价
-- [抖音电商店铺商品](https://okdata.online/zh/apis/douyin_shop/shops/products/list/)：$0.043/次 · 每页约 10 个商品
+- [抖音电商商品搜索](https://okdata.online/zh/apis/douyin_shop/products/search/)：$0.072/次 · 每页约 30 个商品
+- [抖音电商商品评价](https://okdata.online/zh/apis/douyin_shop/products/reviews/list/)：$0.052/次 · 每页约 20 条评价
+- [抖音电商店铺商品](https://okdata.online/zh/apis/douyin_shop/shops/products/list/)：$0.058/次 · 每页约 10 个商品
+- [抖音电商商品规格](https://okdata.online/zh/apis/douyin_shop/products/skus/list/)：$0.072/次 · 每页约 8 条结果

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/alibaba_1688/products/get/
 
 - **Endpoint**: `GET /v1/alibaba_1688/products/get`
 - **ID**: `alibaba_1688.products.get`
-- **Price**: $0.022 per call
+- **Price**: $0.029 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research
 
 ## Price
 
-One call costs $0.022 and returns one product. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.029 and returns one product. 1,000 lookups cost $29.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -140,10 +140,11 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "alibaba_1688.products.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.022",
+      "amount": "0.029",
       "currency": "USD",
-      "balance_after": "9.978"
+      "balance_after": "9.971"
     },
     "unavailable": {},
     "cached": false,
@@ -161,7 +162,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the 1688 product details API cost?
 
-One call costs $0.022 and returns one product. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.029 and returns one product. 1,000 lookups cost $29.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a 1688 account, cookies or a QR login?
 
@@ -177,6 +178,16 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More 1688 endpoints
 
-- [1688 product search](https://okdata.online/apis/alibaba_1688/products/search/): $0.022 per call · about 20 products per page
-- [1688 product reviews](https://okdata.online/apis/alibaba_1688/products/reviews/list/): $0.022 per call · about 10 reviews per page
-- [1688 supplier products](https://okdata.online/apis/alibaba_1688/shops/products/list/): $0.022 per call · about 20 products per page
+- [1688 product search](https://okdata.online/apis/alibaba_1688/products/search/): $0.029 per call · about 20 products per page
+- [1688 product reviews](https://okdata.online/apis/alibaba_1688/products/reviews/list/): $0.029 per call · about 10 reviews per page
+- [1688 supplier products](https://okdata.online/apis/alibaba_1688/shops/products/list/): $0.029 per call · about 20 products per page
+- [1688 image search](https://okdata.online/apis/alibaba_1688/products/search_by_image/): $0.029 per call · about 20 products per page
+- [1688 cross-border product search](https://okdata.online/apis/alibaba_1688/cross_border/products/search/): $0.029 per call · about 20 products per page
+- [1688 cross-border image search](https://okdata.online/apis/alibaba_1688/cross_border/products/search_by_image/): $0.029 per call · about 20 products per page
+- [1688 factory search](https://okdata.online/apis/alibaba_1688/factories/search/): $0.029 per call · about 20 results per page
+- [1688 categories](https://okdata.online/apis/alibaba_1688/categories/list/): $0.029 per call · about 52 results per page
+- [1688 category products](https://okdata.online/apis/alibaba_1688/categories/products/list/): $0.029 per call · about 20 products per page
+- [1688 supplier profile](https://okdata.online/apis/alibaba_1688/shops/get/): $0.029 per call
+- [1688 supplier categories](https://okdata.online/apis/alibaba_1688/shops/categories/list/): $0.029 per call · about 10 results per page
+- [1688 shipping fee](https://okdata.online/apis/alibaba_1688/products/shipping/get/): $0.029 per call
+- [1688 product detail images](https://okdata.online/apis/alibaba_1688/products/detail_images/get/): $0.029 per call

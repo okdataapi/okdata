@@ -141,6 +141,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "aliexpress.products.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",

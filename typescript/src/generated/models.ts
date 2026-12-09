@@ -222,6 +222,13 @@ export interface AudienceSegment {
   count: number | null;
 }
 
+export interface Band {
+  /** Low end of the band; null when open-ended ("< 400"). */
+  min: number | null;
+  /** High end of the band; null when open-ended ("> 0.95"). */
+  max: number | null;
+}
+
 export interface BrandBenchmark {
   /** Which brands the average is over: the whole industry, or its top 3, 5, 10, 15 or 30. */
   scope: 'all' | 'top3' | 'top5' | 'top10' | 'top15' | 'top30';
@@ -432,6 +439,21 @@ export interface CreatorScore {
   rank_share: number | null;
 }
 
+export interface Danmaku {
+  /** Danmaku ID. */
+  id: string;
+  /** The video (BV ID). */
+  video_id: string;
+  /** What it says. */
+  text: string;
+  /** Seconds into the video when it shows. */
+  position_s: number | null;
+  /** When it was sent. */
+  published_at: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface FollowerHistory {
   /** The creator ID asked about. */
   creator_id: string;
@@ -452,6 +474,21 @@ export interface FollowerPoint {
   date: string;
   /** Followers that day. */
   followers: number | null;
+}
+
+export interface ImageResult {
+  /** Place in the list, from 1. */
+  rank: number;
+  /** The image's title or caption. */
+  title: string | null;
+  /** The full-size image on the site that hosts it. */
+  image_url: string | null;
+  /** Google's small copy of it. (view=standard and up) */
+  thumbnail_url?: string | null;
+  /** The page the image is on. */
+  page_url: string | null;
+  /** The site, by domain. */
+  source: string | null;
 }
 
 export interface IndexCreatorMetrics {
@@ -491,6 +528,47 @@ export interface IndexDailyChange {
   comments: number | null;
 }
 
+export interface Job {
+  /** The posting ID; linkedin.jobs.get takes it. */
+  id: string;
+  /** The posting's page. */
+  url: string;
+  /** JobPosting title. */
+  title: string;
+  /** The employer's company ID. */
+  company_id: string | null;
+  /** The employer. */
+  company_name: string | null;
+  /** The employer's company page. (view=standard and up) */
+  company_url?: string | null;
+  /** Where the job is, as the posting says. */
+  location: string | null;
+  /** ISO country code, where given. (view=standard and up) */
+  country?: string | null;
+  /** Full-time, part-time, contract…, as the posting says. */
+  employment_type: string | null;
+  /** Seniority level, as the posting says. (view=standard and up) */
+  seniority?: string | null;
+  /** Whether it is remote; null where the posting does not say. (view=standard and up) */
+  remote?: boolean | null;
+  /** When it was posted, ISO 8601 in UTC (often day precision). */
+  posted_at: string | null;
+  /** Applicants so far, where shown. (view=standard and up) */
+  applicants?: number | null;
+  /** Lowest pay offered, where given. (view=standard and up) */
+  salary_min?: number | null;
+  /** Highest pay offered, where given. (view=standard and up) */
+  salary_max?: number | null;
+  /** Currency of the pay figures. (view=standard and up) */
+  salary_currency?: string | null;
+  /** What the pay is per: hour, month, year… (view=standard and up) */
+  salary_period?: string | null;
+  /** The job description; null in results that do not carry it. (view=standard and up) */
+  description?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface KeywordAudience {
   /** The keyword. */
   keyword: string;
@@ -522,9 +600,9 @@ export interface KeywordHistory {
 export interface KeywordPoint {
   /** The day: a calendar day in China time (UTC+8), written as 00:00 UTC of that date. */
   date: string;
-  /** That day's search index: the platform's measure of search interest, not a count of searches. */
+  /** That day's search index: the platform's measure of search interest, not a count of searches; null for a day the index has not published yet. */
   search_index: number | null;
-  /** That day's composite index: the platform's measure of attention to content about the keyword, not a count. */
+  /** That day's composite index: the platform's measure of attention to content about the keyword, not a count; null for a day the index has not published yet. */
   composite_index: number | null;
   /** Posts about the keyword that day. (view=standard and up) */
   notes?: number | null;
@@ -564,6 +642,185 @@ export interface KeywordSegment {
   tgi: number | null;
 }
 
+export interface KnowledgePanel {
+  /** The entity. */
+  title: string;
+  /** What it is, in Google's words. */
+  type: string | null;
+  /** The panel's description. */
+  description: string | null;
+  /** The entity's own website, where Google gives it. */
+  website: string | null;
+  /** The panel's image. (view=standard and up) */
+  image_url?: string | null;
+}
+
+export interface LiveMetrics {
+  /** People in the room right now. */
+  viewers: number | null;
+  /** People who have come into the room since it started; where the platform rounds it (100,000+), the lower bound. */
+  total_viewers: number | null;
+  /** Likes since it started. */
+  likes: number | null;
+  /** The platform's own popularity score for the room, not a head count (Kuaishou's and Bilibili's). */
+  heat: number | null;
+  /** Products on sale in the room (the shopping bag). */
+  products: number | null;
+}
+
+export interface LiveRoom {
+  /** The room's ID; the endpoints that read a room take it. Null where the platform names no room: an account that is not live, or a board entry that links to the host only. */
+  id: string | null;
+  /** The room's web page; null where the platform gives the room none. */
+  url: string | null;
+  /** live: streaming now. offline: not streaming (the other fields then describe the last session, where the platform still shows it). */
+  status: 'live' | 'offline';
+  /** The room's title as the host set it. */
+  title: string | null;
+  /** The room's category or game, in the platform's words (Twitch's game, Bilibili's area); null where the platform gives none. */
+  category: string | null;
+  /** Cover image. (view=standard and up) */
+  cover_url?: string | null;
+  /** The host's public account. */
+  host: AccountRef;
+  /** When the current (or last) session started, ISO 8601 in UTC. */
+  started_at: string | null;
+  /** Place on the board, from 1; null outside boards. */
+  rank: number | null;
+  /** Room-level counts at fetch time; a count the platform does not show is null. */
+  metrics: LiveMetrics;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface LiveStreamer {
+  /** The streamer's ID on the board's source: the Xingtu creator ID on Douyin (what douyin.live.streamers.metrics takes), the user ID on TikTok. */
+  id: string;
+  /** The streamer's page, where there is one. */
+  url: string | null;
+  /** Handle, where the board gives one. */
+  username: string | null;
+  /** Display name; null where the platform gives none (douyin.live.streamers.metrics). */
+  name: string | null;
+  /** Avatar image URL. (view=standard and up) */
+  avatar_url?: string | null;
+  /** Followers. */
+  followers: number | null;
+  /** Place on the board, from 1; null outside boards. */
+  rank: number | null;
+  /** The board's score: TikTok's points, or Xingtu's score from 0 to 1. (view=standard and up) */
+  score?: number | null;
+  /** Content or product category, in the platform's words. */
+  category: string | null;
+  /** The room the streamer is live in now, where the board gives it. (view=standard and up) */
+  room_id?: string | null;
+  /** Days the figures cover; null when the board does not say. */
+  days: number | null;
+  /** Live sessions in the period. */
+  sessions: number | null;
+  /** Average views a session. */
+  avg_views: number | null;
+  /** Average people who watched a session. (view=standard and up) */
+  avg_unique_viewers?: number | null;
+  /** Average people watching at once. */
+  avg_viewers: number | null;
+  /** Most people watching at once. (view=standard and up) */
+  peak_viewers?: number | null;
+  /** Average seconds a viewer stayed. (view=standard and up) */
+  avg_watch_seconds?: number | null;
+  /** Followers gained live in the period. */
+  new_followers: number | null;
+  /** Engagement rate as the platform works it out, 0 to 1, as a band. (view=standard and up) */
+  engagement_rate?: Band | null;
+  /** Sales over the period, in yuan, as a band. */
+  gmv: Band | null;
+  /** Average sales a session, in yuan, as a band. */
+  avg_gmv: Band | null;
+  /** Sales per thousand views (GPM), in yuan, as a band. (view=standard and up) */
+  gpm?: Band | null;
+  /** Average price of the products sold, in yuan, as a band. (view=standard and up) */
+  avg_price?: Band | null;
+  /** Products sold live in the period. */
+  products: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface MediaFile {
+  /** video: a video rendition (with sound unless the post has separate audio tracks); audio: a sound-only track; image: a picture. */
+  kind: 'video' | 'audio' | 'image';
+  /** The file. Signed, and it expires: download it soon. */
+  url: string;
+  /** Mirrors of the same file, to try in order when url fails. (view=standard and up) */
+  backup_urls?: string[] | null;
+  /** Width in pixels. */
+  width: number | null;
+  /** Height in pixels. */
+  height: number | null;
+  /** Bits per second, where given. (view=standard and up) */
+  bitrate?: number | null;
+  /** The platform's name for this rendition, where given. */
+  quality: string | null;
+  /** File size in bytes, where given. (view=standard and up) */
+  size_bytes?: number | null;
+}
+
+export interface MediaText {
+  /** The post or video ID asked for. */
+  post_id: string;
+  /** images: an image post, one block per image with text. frames: a video, one block per stretch of frames showing the same words. */
+  source: 'images' | 'frames';
+  /** The post's own title, as the platform gives it. */
+  title: string | null;
+  /** The post's own caption, as the platform gives it. (view=standard and up) */
+  description?: string | null;
+  /** Text read, image by image or by time; images and frames without text are left out. (view=standard and up) */
+  blocks?: TextBlock[];
+  /** All blocks joined with new lines. */
+  text: string;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface MediaTitle {
+  /** The database's ID: the Douban subject ID, or the IMDb tt… ID. The other title endpoints take it. */
+  id: string;
+  /** The title's page. */
+  url: string;
+  /** Title, in the language asked for (Douban: Chinese). */
+  title: string;
+  /** Title in its original language, where given. (view=standard and up) */
+  original_title?: string | null;
+  /** Kind of title in the database's words, lower snake case: movie, tv_series, tv_episode, short… */
+  type: string | null;
+  /** Release year (a series: the first year). */
+  year: number | null;
+  /** Average rating on the scale in rating_max; null when there are too few ratings. */
+  rating: number | null;
+  /** Top of the rating scale (10 on both). (view=standard and up) */
+  rating_max?: number | null;
+  /** How many people rated it. */
+  rating_count: number | null;
+  /** Genres, in the database's words. */
+  genres: string[] | null;
+  /** Countries of origin, in the database's words. (view=standard and up) */
+  countries?: string[] | null;
+  /** Running time in minutes. (view=standard and up) */
+  runtime_minutes?: number | null;
+  /** Poster image. (view=standard and up) */
+  poster_url?: string | null;
+  /** Plot summary. */
+  summary: string | null;
+  /** Directors, by credited name. (view=standard and up) */
+  directors?: string[] | null;
+  /** Leading cast, by credited name, in billing order. (view=standard and up) */
+  cast?: string[] | null;
+  /** Place on the chart or board, from 1; null outside them. */
+  rank: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface Metrics {
   /** Views or plays. */
   views: number | null;
@@ -600,6 +857,48 @@ export interface Miniprogram {
   is_game?: boolean | null;
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
+}
+
+export interface Music {
+  /** The music ID; douyin.music.get takes it. */
+  id: string;
+  /** The music's page on the platform. */
+  url: string | null;
+  /** Title, as the platform shows it. */
+  title: string;
+  /** Who it is credited to: the singer, or the account an original sound comes from. */
+  artist: string | null;
+  /** Album, where given. (view=standard and up) */
+  album?: string | null;
+  /** Length in seconds. */
+  duration_seconds: number | null;
+  /** Cover image; the link expires in hours. (view=standard and up) */
+  cover_url?: string | null;
+  /** The audio file; the link expires in hours, so download it soon. (view=standard and up) */
+  audio_url?: string | null;
+  /** Posts made with it, as the platform counts them. */
+  uses: number | null;
+  /** true: an original sound from a user's own video; false: a licensed track. */
+  original: boolean | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface NewsArticle {
+  /** Place in the list, from 1. */
+  rank: number;
+  /** Headline. */
+  title: string;
+  /** The article. */
+  url: string;
+  /** The publication's name. */
+  source: string | null;
+  /** Bylines, where Google lists them. */
+  authors: string[] | null;
+  /** When it was published, ISO 8601 in UTC. */
+  published_at: string | null;
+  /** Thumbnail. (view=standard and up) */
+  thumbnail_url?: string | null;
 }
 
 export interface PgyComponentClicks {
@@ -1003,6 +1302,47 @@ export interface PgyTrafficSources {
   reads?: PgySourceShares | null;
 }
 
+export interface Place {
+  /** The place's ID on its platform (Google's place ID on Google Maps). */
+  id: string;
+  /** Business name. */
+  name: string;
+  /** The place on its platform. */
+  url: string | null;
+  /** The main category, in the platform's words. */
+  category: string | null;
+  /** All its categories. (view=standard and up) */
+  categories?: string[] | null;
+  /** Street address. */
+  address: string | null;
+  /** The business's phone number. */
+  phone: string | null;
+  /** The business's website. */
+  website: string | null;
+  /** Average stars, 1 to 5. */
+  rating: number | null;
+  /** Number of reviews. */
+  reviews: number | null;
+  /** "$$" and the like, where the platform shows a price level. (view=standard and up) */
+  price_level?: string | null;
+  /** Latitude. (view=standard and up) */
+  latitude?: number | null;
+  /** Longitude. (view=standard and up) */
+  longitude?: number | null;
+  /** Opening hours by weekday, as Google prints them. (view=standard and up) */
+  hours?: Record<string, unknown> | null;
+  /** Open or closed now, as Google says it at fetch time. (view=standard and up) */
+  open_state?: string | null;
+  /** The platform's short description of the place. (view=standard and up) */
+  description?: string | null;
+  /** Photo. (view=standard and up) */
+  thumbnail_url?: string | null;
+  /** Place in the results, from 1. */
+  rank: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface Post {
   /** Post ID on the platform. */
   id: string;
@@ -1016,7 +1356,7 @@ export interface Post {
   text: string;
   /** Language code, as reported or detected. (view=standard and up) */
   lang?: string | null;
-  /** When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short), then listed in meta.unavailable. */
+  /** When it was published, ISO 8601 in UTC; null only where the platform gives no time (wechat_mp.articles.metrics, wechat_channels.videos.metrics, youtube.channels.videos.list with type=short) or left it out of an answer (youtube.videos.get now and then), then listed in meta.unavailable. Never an empty string. */
   published_at: string | null;
   /** Who posted it. */
   author: AccountRef;
@@ -1026,6 +1366,27 @@ export interface Post {
   images?: string[] | null;
   /** Hashtags or topics, without the # sign. (view=standard and up) */
   hashtags?: string[] | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface PostMedia {
+  /** The post or video ID asked for. */
+  post_id: string;
+  /** The post's page. */
+  url: string | null;
+  /** video: a video post; image: an image post (its images, and the clips of any live photos). */
+  type: 'video' | 'image';
+  /** The post's title or caption, as the platform gives it. */
+  title: string | null;
+  /** The video's length in seconds; null for image posts. */
+  duration_seconds: number | null;
+  /** Cover image (it expires too). (view=standard and up) */
+  cover_url?: string | null;
+  /** The files: video renditions best first, then audio tracks, then images in the post's order. */
+  files: MediaFile[];
+  /** Send this as the Referer header when downloading (the host refuses requests without it); null when none is needed. */
+  referer: string | null;
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
 }
@@ -1053,6 +1414,53 @@ export interface Product {
   images?: string[] | null;
   /** Who sells it. */
   shop: ShopRef;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface ProductCategory {
+  /** Category ID; give it to the endpoints that list a category. */
+  id: string;
+  /** Category name. */
+  name: string;
+  /** English name, where given. */
+  name_en: string | null;
+  /** The parent category; null at the top. */
+  parent_id: string | null;
+  /** Depth in the tree, 1 for the top. */
+  level: number | null;
+  /** Whether it has sub-categories. */
+  has_children: boolean | null;
+  /** Products in it, where the shop counts them. */
+  products: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface ProductMedia {
+  /** The product. */
+  product_id: string;
+  /** The description images, top to bottom. */
+  images: string[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface Question {
+  /** Question ID. */
+  id: string;
+  /** The product asked about. */
+  product_id: string;
+  /** The question. */
+  text: string;
+  /** The answers shown with the question, text only: who answered is left out. */
+  answers: string[];
+  /** All answers it has; answers can hold fewer. */
+  answer_count: number | null;
+  /** When it was asked. */
+  published_at: string | null;
+  /** The question page. (view=standard and up) */
+  url?: string | null;
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
 }
@@ -1115,6 +1523,109 @@ export interface Segment {
   text?: string;
 }
 
+export interface Serp {
+  /** The search as asked. */
+  query: string;
+  /** Which page this is, from 1. */
+  page: number;
+  /** Google's own estimate of how many results there are. */
+  total_results: number | null;
+  /** Organic results, in page order (usually up to 10). */
+  organic: SerpResult[];
+  /** Paid results on the page; empty when Google shows none. */
+  ads: SerpAd[];
+  /** The AI overview's text, where Google shows one with the page; null when it has none or loads it separately. (view=standard and up) */
+  ai_overview?: string | null;
+  /** "People also ask" questions. */
+  related_questions: string[];
+  /** "Related searches" at the foot of the page. */
+  related_searches: string[];
+  /** The knowledge panel, when the query names an entity Google knows; null otherwise. */
+  knowledge_panel: KnowledgePanel | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface SerpAd {
+  /** Place in the list, from 1. */
+  rank: number;
+  /** Above the organic results, or below them. */
+  position: 'top' | 'bottom';
+  /** Ad headline. */
+  title: string;
+  /** The ad's landing page. */
+  url: string;
+  /** The address the ad shows. (view=standard and up) */
+  displayed_url?: string | null;
+  /** Ad text. */
+  snippet: string | null;
+}
+
+export interface SerpResult {
+  /** Place in the list, from 1. */
+  rank: number;
+  /** Title. */
+  title: string;
+  /** The page. */
+  url: string;
+  /** The address as Google prints it under the title. (view=standard and up) */
+  displayed_url?: string | null;
+  /** The site's name, as Google shows it. */
+  source: string | null;
+  /** The text Google shows under the title. */
+  snippet: string | null;
+  /** The date Google prints before the snippet, as it shows it ("3 days ago"); null when there is none. (view=standard and up) */
+  date?: string | null;
+}
+
+export interface ShippingQuote {
+  /** The product. */
+  product_id: string;
+  /** Where it ships to, as shown. */
+  destination: string;
+  /** What the fee is counted by: kg or piece. */
+  unit: string | null;
+  /** How much the first fee covers, in unit. */
+  first_units: number | null;
+  /** The first fee, in the currency given. */
+  first_fee: number | null;
+  /** Each further step, in unit. */
+  next_units: number | null;
+  /** The fee for each further step. */
+  next_fee: number | null;
+  /** Items the quote is for. */
+  quantity: number | null;
+  /** Weight the quote is for, in kg, where given. */
+  weight_kg: number | null;
+  /** The fee for that quantity or weight; null where the marketplace does not work it out (use the steps above). */
+  total_fee: number | null;
+  /** ISO 4217 currency code. */
+  currency: string;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface Shop {
+  /** Shop or supplier ID: the seller ID on Taobao, the member ID (b2b-…) on 1688. */
+  id: string;
+  /** Shop page. */
+  url: string | null;
+  /** Shop or company name. */
+  name: string;
+  /** Shop logo. (view=standard and up) */
+  logo_url?: string | null;
+  /** Where it is, as the marketplace shows it. */
+  location: string | null;
+  /** People who follow or saved the shop. */
+  followers: number | null;
+  /** The marketplace's ratings for the shop, by the name it shows, as numbers (5.0, 4.7). */
+  ratings: Record<string, unknown> | null;
+  /** Labels the marketplace puts on the shop: factory, flagship, years on the platform, services. (view=standard and up) */
+  tags?: string[] | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface ShopRef {
   /** Shop or seller ID. */
   id: string | null;
@@ -1122,6 +1633,77 @@ export interface ShopRef {
   name: string | null;
   /** Shop page. (view=standard and up) */
   url?: string | null;
+}
+
+export interface SiteTraffic {
+  /** The domain. */
+  id: string;
+  /** The site's page on the analytics platform. */
+  url: string | null;
+  /** The site's category, in the platform's words. */
+  category: string | null;
+  /** Rank among all sites worldwide. */
+  global_rank: number | null;
+  /** Rank in its top country. (view=standard and up) */
+  country_rank?: number | null;
+  /** Rank in its category. (view=standard and up) */
+  category_rank?: number | null;
+  /** Estimated visits in the month of snapshot_date. */
+  monthly_visits: number | null;
+  /** Share of visits that leave after one page, 0 to 1. (view=standard and up) */
+  bounce_rate?: number | null;
+  /** Pages seen per visit. (view=standard and up) */
+  pages_per_visit?: number | null;
+  /** Average visit length in seconds. (view=standard and up) */
+  avg_visit_seconds?: number | null;
+  /** Share of visits by country (ISO code), 0 to 1, largest first. (view=standard and up) */
+  top_countries?: Record<string, unknown> | null;
+  /** Share of visits by source (direct, search, social, referrals, mail, paid), as given. (view=standard and up) */
+  traffic_sources?: Record<string, unknown> | null;
+  /** Search keywords that bring visits, largest first. (view=standard and up) */
+  top_keywords?: string[] | null;
+  /** Similar sites, by domain. (view=standard and up) */
+  competitors?: string[] | null;
+  /** Visitors by gender and age, and the sites, topics and categories they also visit; null outside the audience endpoint. (view=standard and up) */
+  audience?: Record<string, unknown> | null;
+  /** The month the estimate is for (ISO date). */
+  snapshot_date: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface Sku {
+  /** Variant (SKU) ID. */
+  id: string;
+  /** The product. */
+  product_id: string;
+  /** The options that make the variant. */
+  name: string;
+  /** Price of the variant, in the currency given. */
+  price: number | null;
+  /** Price before discount, where it differs. */
+  original_price: number | null;
+  /** ISO 4217 currency code. */
+  currency: string;
+  /** Picture of the option. (view=standard and up) */
+  image_url?: string | null;
+  /** Units in stock, where shown. */
+  stock: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface TextBlock {
+  /** Which image, from 0, in the post's order; null for video frames. */
+  index: number | null;
+  /** The image read; null for video frames. (view=standard and up) */
+  image_url?: string | null;
+  /** Seconds into the video where the words appear; null for images. */
+  start: number | null;
+  /** Seconds into the video where the words were last seen; null for images. */
+  end: number | null;
+  /** The words read, lines kept. */
+  text: string;
 }
 
 export interface Topic {

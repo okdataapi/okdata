@@ -274,7 +274,7 @@
       "docs_url": "https://okdata.online/docs/errors/#internal_error"
     },
     {
-      "code": "upstream_failed",
+      "code": "fetch_failed",
       "http": 502,
       "charged": false,
       "retry": "yes",
@@ -284,7 +284,7 @@
       "meaning_zh": "我们这边自动重试后，这次请求仍然失败了。如果请求到了平台、且这次请求产生了费用，就按接口价格计一次费（charged 为 true，并给出 amount）；否则不计费。",
       "fix": "Retry with backoff; check the status page if it persists.",
       "fix_zh": "退避后重试；持续失败就看状态页。",
-      "docs_url": "https://okdata.online/docs/errors/#upstream_failed"
+      "docs_url": "https://okdata.online/docs/errors/#fetch_failed"
     },
     {
       "code": "cursor_unavailable",
@@ -300,7 +300,7 @@
       "docs_url": "https://okdata.online/docs/errors/#cursor_unavailable"
     },
     {
-      "code": "upstream_busy",
+      "code": "busy",
       "http": 503,
       "charged": false,
       "retry": "yes",
@@ -310,7 +310,7 @@
       "meaning_zh": "这个接口现在满负荷。如果请求到了平台、且这次请求产生了费用，就按接口价格计一次费（charged 为 true，并给出 amount）；否则不计费。",
       "fix": "Retry with backoff.",
       "fix_zh": "退避后重试。",
-      "docs_url": "https://okdata.online/docs/errors/#upstream_busy"
+      "docs_url": "https://okdata.online/docs/errors/#busy"
     },
     {
       "code": "capability_paused",

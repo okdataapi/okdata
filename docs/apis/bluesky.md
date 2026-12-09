@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/bluesky/
 
-5 endpoints, $0.001 to $0.001 per call. Region: Global. No Bluesky login or cookies needed.
+5 endpoints, $0.001 per call. Region: Global. No Bluesky login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|

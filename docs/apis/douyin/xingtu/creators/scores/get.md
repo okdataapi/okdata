@@ -156,6 +156,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "douyin.xingtu.creators.scores.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.008",
       "currency": "USD",
@@ -228,5 +229,25 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin Xingtu creator conversion](https://okdata.online/apis/douyin/xingtu/creators/conversion/get/): $0.004 per call
 - [Douyin Xingtu marketing calendar](https://okdata.online/apis/douyin/xingtu/campaigns/list/): $0.004 per call · about 40 results per page
 - [Douyin Xingtu video report](https://okdata.online/apis/douyin/xingtu/videos/get/): $0.004 per call
-- [Douyin account videos (backup)](https://okdata.online/apis/douyin/backup/users/videos/list/): $0.0025 per call · about 20 videos per page
-- [Douyin video search (backup)](https://okdata.online/apis/douyin/backup/videos/search/): $0.03 per call · about 8 videos per page
+- [Douyin live room](https://okdata.online/apis/douyin/live/rooms/get/): $0.002 per call
+- [Douyin account live status](https://okdata.online/apis/douyin/live/users/get/): $0.004 per call
+- [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/): $0.006 per call · about 100 results per page
+- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/): $0.04 per call
+- [Douyin image post search](https://okdata.online/apis/douyin/image_posts/search/): $0.058 per call · about 10 posts per page
+- [Douyin live search](https://okdata.online/apis/douyin/live/rooms/search/): $0.058 per call · about 10 results per page
+- [Douyin video transcript](https://okdata.online/apis/douyin/videos/transcript/get/): $0.044 per call
+- [Douyin image post text](https://okdata.online/apis/douyin/notes/text/get/): $0.007 per call
+- [Douyin video on-screen text](https://okdata.online/apis/douyin/videos/screen_text/get/): $0.011 per call
+- [Douyin hashtag search](https://okdata.online/apis/douyin/hashtags/search/): $0.02 per call · about 20 results per page
+- [Douyin music search](https://okdata.online/apis/douyin/music/search/): $0.02 per call · about 10 results per page
+- [Douyin music detail](https://okdata.online/apis/douyin/music/get/): $0.002 per call
+- [Douyin video and image files](https://okdata.online/apis/douyin/videos/media/get/): $0.002 per call
+- [Douyin hotspot boards](https://okdata.online/apis/douyin/hotspots/list/): $0.002 per call · about 50 board entries per page
+- [Douyin trending hashtags](https://okdata.online/apis/douyin/hashtags/trending/): $0.002 per call · about 20 results per page
+- [Douyin hot accounts](https://okdata.online/apis/douyin/users/trending/): $0.002 per call · about 20 accounts per page
+- [Douyin music chart](https://okdata.online/apis/douyin/music/trending/): $0.002 per call · about 50 results per page
+- [Douyin videos using a sound](https://okdata.online/apis/douyin/music/videos/list/): $0.002 per call · about 20 videos per page
+- [Douyin collection detail](https://okdata.online/apis/douyin/mixes/get/): $0.002 per call
+- [Douyin collection videos](https://okdata.online/apis/douyin/mixes/videos/list/): $0.002 per call · about 15 videos per page
+- [Douyin short drama detail](https://okdata.online/apis/douyin/series/get/): $0.002 per call
+- [Douyin short drama episodes](https://okdata.online/apis/douyin/series/videos/list/): $0.002 per call · about 15 videos per page

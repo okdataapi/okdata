@@ -1,0 +1,190 @@
+# Google search suggestions API
+
+> The suggestions Google offers as someone types a query (autocomplete), in its order, with its relevance score: long-tail keywords for SEO and content ideas. About 15 a call.
+
+Canonical page: https://okdata.online/apis/google/suggestions/list/
+
+- **Endpoint**: `GET /v1/google/suggestions/list`
+- **ID**: `google.suggestions.list`
+- **Price**: $0.01 per call · about 15 board entries per page
+- **Returns**: a page of about 15 board entries (`data.items`, Trend objects)
+- **Status**: preview
+- **Good for**: Content research
+
+## Price
+
+One call costs $0.01 and returns one page of about 15 board entries. Collecting 1,000 board entries takes about 67 calls, $0.67 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+
+## Parameters
+
+| Name | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `query` | string | yes |  | Keywords, as a person would type them into the platform search box. (e.g. `coffee`) |
+| `country` | string | no |  | Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. (e.g. `us`) |
+| `language` | string | no |  | Interface language, as a two-letter code (en, fr, zh-cn…). (e.g. `en`) |
+| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
+
+cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).
+
+## Returned fields
+
+Each item is a [Trend](https://okdata.online/docs/objects/trend/).
+
+| Field | Type | Description |
+|---|---|---|
+| `rank` | integer | Position on the board, 1 is the top. |
+| `name` | string | The topic or search term. |
+| `heat` | number \| null | The heat score the platform shows; scales differ by platform. |
+| `url` | string \| null | Link to the topic page, if there is one. |
+| `platform` | string | The platform whose list the entry is on, e.g. weibo: what tells entries apart on all.trends.list. |
+
+## Request examples
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/google/suggestions/list" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'query=coffee'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/google/suggestions/list",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"query": "coffee"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+for row in body["data"]["items"]:
+    print(row["rank"], row["name"], row["heat"])
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/google/suggestions/list');
+url.searchParams.set('query', "coffee");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+for (const row of body.data.items) {
+  console.log(row.rank, row.name, row.heat);
+}
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "google.suggestions.list",
+    "query": "coffee"
+  }
+}
+```
+
+Or ask an agent that has the MCP server connected:
+
+> Use Google search suggestions and show me the top ten right now.
+
+## Response example
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "items": [
+      {
+        "rank": 1,
+        "name": "first snow",
+        "heat": 4821000,
+        "url": "https://example.com/trend/first-snow",
+        "platform": "google"
+      }
+    ]
+  },
+  "page": {
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "google.suggestions.list",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.01",
+      "currency": "USD",
+      "balance_after": "9.99"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## Errors
+
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+
+## Questions
+
+### How much does the Google search suggestions API cost?
+
+One call costs $0.01 and returns one page of about 15 board entries. Collecting 1,000 board entries takes about 67 calls, $0.67 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+
+### How do I get the next page?
+
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.01.
+
+### Do I need a Google account, cookies or a QR login?
+
+No. You send only your okdata API key. The data is public data from Google; nothing is fetched with your own Google account.
+
+### Am I charged when a call fails?
+
+Yes, once, when the call reached the platform: an empty answer, a not_found, a failure or a timeout on the platform's side costs one call (one item for per-item endpoints), and the error says charged: true with amount. Calls refused before reaching the platform, such as bad parameters or a low balance, cost nothing.
+
+### What if Google does not show a field?
+
+The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Google endpoints
+
+- [Google Ads Transparency advertiser search](https://okdata.online/apis/google/advertisers/search/): $0.004 per call · about 10 advertisers per page
+- [Google advertiser ads](https://okdata.online/apis/google/advertisers/ads/list/): $0.004 per call · about 40 ads per page
+- [Google web search](https://okdata.online/apis/google/search/): $0.01 per call
+- [Google News search](https://okdata.online/apis/google/news/search/): $0.005 per call · about 100 results per page
+- [Google Images search](https://okdata.online/apis/google/images/search/): $0.01 per call · about 20 results per page
+- [Google Shopping search](https://okdata.online/apis/google/shopping/search/): $0.01 per call · about 40 products per page
+- [Google Maps place search](https://okdata.online/apis/google/maps/places/search/): $0.005 per call · about 20 results per page
+- [Google Trends trending now](https://okdata.online/apis/google/trends/trending/list/): $0.01 per call · about 100 board entries per page
+- [Google Videos search](https://okdata.online/apis/google/videos/search/): $0.01 per call
+- [Google Scholar search](https://okdata.online/apis/google/scholar/search/): $0.01 per call
+- [Google Patents search](https://okdata.online/apis/google/patents/search/): $0.01 per call
+- [Google Jobs search](https://okdata.online/apis/google/jobs/search/): $0.01 per call · about 10 results per page
+- [Google Maps place detail](https://okdata.online/apis/google/maps/places/get/): $0.003 per call
+- [Google Maps reviews](https://okdata.online/apis/google/maps/places/reviews/list/): $0.003 per call · about 20 reviews per page

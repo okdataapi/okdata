@@ -118,12 +118,15 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "toutiao.trends.list",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -169,3 +172,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [头条视频详情](https://okdata.online/zh/apis/toutiao/videos/get/)：$0.002/次
 - [头条评论](https://okdata.online/zh/apis/toutiao/posts/comments/list/)：$0.002/次 · 每页约 20 条评论
 - [头条号资料](https://okdata.online/zh/apis/toutiao/users/get/)：$0.002/次
+- [今日头条视频转文字](https://okdata.online/zh/apis/toutiao/videos/transcript/get/)：$0.044/次

@@ -136,6 +136,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "toutiao.users.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",
@@ -181,3 +182,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Toutiao video](https://okdata.online/apis/toutiao/videos/get/): $0.002 per call
 - [Toutiao comments](https://okdata.online/apis/toutiao/posts/comments/list/): $0.002 per call · about 20 comments per page
 - [Toutiao hot board](https://okdata.online/apis/toutiao/trends/list/): $0.002 per call · about 50 board entries per page
+- [Toutiao video transcript](https://okdata.online/apis/toutiao/videos/transcript/get/): $0.044 per call

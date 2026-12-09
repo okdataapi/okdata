@@ -25,3 +25,6 @@
 ## 返回 ChannelsCollection 的接口
 
 - [视频号账号合集](https://okdata.online/zh/apis/wechat_channels/users/collections/list/) (`wechat_channels.users.collections.list`): $0.02/次 · 每页约 7 条结果
+- [抖音合集详情](https://okdata.online/zh/apis/douyin/mixes/get/) (`douyin.mixes.get`): $0.002/次
+- [抖音短剧详情](https://okdata.online/zh/apis/douyin/series/get/) (`douyin.series.get`): $0.002/次
+- [YouTube 频道播放列表](https://okdata.online/zh/apis/youtube/channels/playlists/list/) (`youtube.channels.playlists.list`): $0.0013/次 · 每页约 30 条结果

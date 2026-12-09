@@ -134,6 +134,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "instagram.users.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.004",
       "currency": "USD",
@@ -178,3 +179,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Instagram 话题帖子](https://okdata.online/zh/apis/instagram/hashtags/posts/list/)：$0.004/次 · 每页约 10 条帖子
 - [Instagram 视频字幕](https://okdata.online/zh/apis/instagram/posts/transcript/get/)：$0.004/次
 - [Instagram 账号搜索](https://okdata.online/zh/apis/instagram/users/search/)：$0.002/次 · 每页约 20 个账号
+- [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get/)：$0.004/次
+- [Instagram Reels 搜索](https://okdata.online/zh/apis/instagram/reels/search/)：$0.016/次 · 每页约 20 条帖子
+- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/)：$0.0013/次 · 每页约 5 条结果
+- [Instagram 地点帖子](https://okdata.online/zh/apis/instagram/locations/posts/list/)：$0.0013/次 · 每页约 12 条帖子

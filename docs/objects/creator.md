@@ -42,3 +42,11 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Xiaohongshu PGY creator detail](https://okdata.online/apis/xiaohongshu/pgy/creators/get/) (`xiaohongshu.pgy.creators.get`): $0.04 per call
 - [Douyin Xingtu creator profile](https://okdata.online/apis/douyin/xingtu/creators/get/) (`douyin.xingtu.creators.get`): $0.004 per call
 - [Xiaohongshu PGY similar creators](https://okdata.online/apis/xiaohongshu/pgy/creators/related/) (`xiaohongshu.pgy.creators.related`): $0.04 per call · about 4 creators per page
+- [Huxuan Channels creator search](https://okdata.online/apis/wechat_channels/huxuan/creators/search/) (`wechat_channels.huxuan.creators.search`): $0.143 per call · about 20 creators per page
+- [Huxuan Channels creator profile](https://okdata.online/apis/wechat_channels/huxuan/creators/get/) (`wechat_channels.huxuan.creators.get`): $0.086 per call
+- [Huxuan Official Account search](https://okdata.online/apis/wechat_mp/huxuan/creators/search/) (`wechat_mp.huxuan.creators.search`): $0.143 per call · about 30 creators per page
+- [Huxuan Official Account profile](https://okdata.online/apis/wechat_mp/huxuan/creators/get/) (`wechat_mp.huxuan.creators.get`): $0.086 per call
+- [Bilibili Huahuo creator search](https://okdata.online/apis/bilibili/huahuo/creators/search/) (`bilibili.huahuo.creators.search`): $0.024 per call · about 20 creators per page
+- [Bilibili Huahuo creator profile](https://okdata.online/apis/bilibili/huahuo/creators/get/) (`bilibili.huahuo.creators.get`): $0.012 per call
+- [Bilibili Huahuo similar creators](https://okdata.online/apis/bilibili/huahuo/creators/similar/) (`bilibili.huahuo.creators.similar`): $0.012 per call · about 20 creators per page
+- [Bilibili Huahuo creator rankings](https://okdata.online/apis/bilibili/huahuo/creators/rankings/) (`bilibili.huahuo.creators.rankings`): $0.012 per call · about 50 creators per page

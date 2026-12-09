@@ -158,11 +158,11 @@ describe('pages and budgets', () => {
   });
 
   it('exits 3 when a later page fails after earlier ones were charged', async () => {
-    api.handle((req) => (req.query.get('cursor') === '2' ? errorReply('upstream_failed', { retry: 'no' }) : listing(req)));
+    api.handle((req) => (req.query.get('cursor') === '2' ? errorReply('fetch_failed', { retry: 'no' }) : listing(req)));
     const r = await box.run(['call', 'douyin.videos.search', 'query=x', '--pages', '3']);
     expect(r.code).toBe(3);
     expect(r.out.trim().split('\n')).toHaveLength(1);
-    expect(r.err).toContain('Error upstream_failed');
+    expect(r.err).toContain('Error fetch_failed');
   });
 });
 

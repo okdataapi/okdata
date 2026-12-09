@@ -1,19 +1,19 @@
 # YouTube 频道资料 API
 
-> 按频道 ID 或用户名取一个频道：名称、简介、头像、认证、订阅数和视频数（按 YouTube 显示的取整），ext 里还有总播放量、注册日期、“关于”里列的链接、国家和横幅图。按用户名查时会带回用户名。
+> 按频道 ID 或用户名取一个频道：名称、用户名、简介、头像、认证、订阅数和视频数，ext 里还有总播放量、注册日期、“关于”里列的链接、国家和横幅图。订阅数按 YouTube 显示的取整（15.1M 返回 15100000），视频数偶尔也是取整的（6.2K）；ext.followers_text 和 ext.posts_text 是页面上显示的原文。
 
 网页版：https://okdata.online/zh/apis/youtube/channels/get/
 
 - **接口**：`GET /v1/youtube/channels/get`
 - **ID**：`youtube.channels.get`
-- **价格**：$0.002/次
+- **价格**：$0.004/次
 - **返回**：一个 Account 对象（`data.item`）
 - **状态**：预览
 - **适合**：找博主、竞品监控
 
 ## 价格
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -135,10 +135,11 @@ console.log('cost: $' + body.meta.billing.amount);
   "warnings": [],
   "meta": {
     "capability": "youtube.channels.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.004",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.996"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +157,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### YouTube 频道资料接口多少钱？
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要YouTube账号、Cookie 或扫码登录吗？
 
@@ -177,7 +178,12 @@ console.log('cost: $' + body.meta.billing.amount);
 - [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list/)：$0.002/次 · 每页约 20 条评论
 - [YouTube 视频字幕](https://okdata.online/zh/apis/youtube/videos/transcript/get/)：$0.004/次
 - [YouTube 评论回复](https://okdata.online/zh/apis/youtube/comments/replies/list/)：$0.002/次 · 每页约 10 条评论
-- [YouTube 频道帖子](https://okdata.online/zh/apis/youtube/channels/posts/list/)：$0.002/次 · 每页约 10 条帖子
+- [YouTube 频道帖子](https://okdata.online/zh/apis/youtube/channels/posts/list/)：$0.004/次 · 每页约 10 条帖子
 - [YouTube 帖子详情](https://okdata.online/zh/apis/youtube/posts/get/)：$0.002/次
 - [YouTube 频道搜索](https://okdata.online/zh/apis/youtube/channels/search/)：$0.004/次 · 每页约 20 个账号
 - [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/)：$0.002/次 · 每页约 30 条视频
+- [YouTube Shorts 搜索](https://okdata.online/zh/apis/youtube/shorts/search/)：$0.0018/次 · 每页约 50 条帖子
+- [YouTube 频道播放列表](https://okdata.online/zh/apis/youtube/channels/playlists/list/)：$0.0013/次 · 每页约 30 条结果
+- [YouTube 播放列表视频](https://okdata.online/zh/apis/youtube/playlists/videos/list/)：$0.0013/次 · 每页约 100 条视频
+- [YouTube 相关视频](https://okdata.online/zh/apis/youtube/videos/related/list/)：$0.0013/次 · 每页约 20 条帖子
+- [YouTube 搜索联想词](https://okdata.online/zh/apis/youtube/suggestions/list/)：$0.0013/次 · 每页约 14 条榜单

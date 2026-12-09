@@ -143,6 +143,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "app_store.apps.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.001",
       "currency": "USD",

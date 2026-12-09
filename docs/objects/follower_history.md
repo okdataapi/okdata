@@ -25,3 +25,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 ## Endpoints that return a FollowerHistory
 
 - [Xiaohongshu PGY creator follower history](https://okdata.online/apis/xiaohongshu/pgy/creators/followers/history/) (`xiaohongshu.pgy.creators.followers.history`): $0.04 per call
+- [Bilibili Huahuo follower history](https://okdata.online/apis/bilibili/huahuo/creators/followers/history/) (`bilibili.huahuo.creators.followers.history`): $0.012 per call

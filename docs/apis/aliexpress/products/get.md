@@ -141,6 +141,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "aliexpress.products.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.002",
       "currency": "USD",

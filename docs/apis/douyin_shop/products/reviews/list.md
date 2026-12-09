@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douyin_shop/products/reviews/list/
 
 - **Endpoint**: `GET /v1/douyin_shop/products/reviews/list`
 - **ID**: `douyin_shop.products.reviews.list`
-- **Price**: $0.039 per call · about 20 reviews per page
+- **Price**: $0.052 per call · about 20 reviews per page
 - **Returns**: a page of about 20 reviews (`data.items`, Review objects)
 - **Status**: preview
 - **Good for**: Word of mouth, Product research
 
 ## Price
 
-One call costs $0.039 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $1.95 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.052 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $2.60 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -137,16 +137,19 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "eyJvIjoyMH0",
-    "has_more": true
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
   },
   "warnings": [],
   "meta": {
     "capability": "douyin_shop.products.reviews.list",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.039",
+      "amount": "0.052",
       "currency": "USD",
-      "balance_after": "9.961"
+      "balance_after": "9.948"
     },
     "unavailable": {},
     "cached": false,
@@ -164,11 +167,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douyin Shop product reviews API cost?
 
-One call costs $0.039 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $1.95 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.052 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $2.60 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.039.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.052.
 
 ### Do I need a Douyin Shop account, cookies or a QR login?
 
@@ -184,6 +187,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Douyin Shop endpoints
 
-- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.054 per call · about 30 products per page
-- [Douyin Shop product details](https://okdata.online/apis/douyin_shop/products/get/): $0.039 per call
-- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.043 per call · about 10 products per page
+- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.072 per call · about 30 products per page
+- [Douyin Shop product details](https://okdata.online/apis/douyin_shop/products/get/): $0.052 per call
+- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.058 per call · about 10 products per page
+- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.072 per call · about 8 results per page

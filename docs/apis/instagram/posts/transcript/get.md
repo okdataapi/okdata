@@ -127,6 +127,7 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "instagram.posts.transcript.get",
+    "result_status": "complete",
     "billing": {
       "amount": "0.004",
       "currency": "USD",
@@ -175,3 +176,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Instagram comment replies](https://okdata.online/apis/instagram/comments/replies/list/): $0.004 per call · about 15 comments per page
 - [Instagram hashtag posts](https://okdata.online/apis/instagram/hashtags/posts/list/): $0.004 per call · about 10 posts per page
 - [Instagram account search](https://okdata.online/apis/instagram/users/search/): $0.002 per call · about 20 accounts per page
+- [Instagram post and reel files](https://okdata.online/apis/instagram/posts/media/get/): $0.004 per call
+- [Instagram Reels search](https://okdata.online/apis/instagram/reels/search/): $0.016 per call · about 20 posts per page
+- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/): $0.0013 per call · about 5 results per page
+- [Instagram posts at a place](https://okdata.online/apis/instagram/locations/posts/list/): $0.0013 per call · about 12 posts per page

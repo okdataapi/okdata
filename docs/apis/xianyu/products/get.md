@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/xianyu/products/get/
 
 - **Endpoint**: `GET /v1/xianyu/products/get`
 - **ID**: `xianyu.products.get`
-- **Price**: $0.022 per call
+- **Price**: $0.029 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research
 
 ## Price
 
-One call costs $0.022 and returns one product. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.029 and returns one product. 1,000 lookups cost $29.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -140,10 +140,11 @@ Or ask an agent that has the MCP server connected:
   "warnings": [],
   "meta": {
     "capability": "xianyu.products.get",
+    "result_status": "complete",
     "billing": {
-      "amount": "0.022",
+      "amount": "0.029",
       "currency": "USD",
-      "balance_after": "9.978"
+      "balance_after": "9.971"
     },
     "unavailable": {},
     "cached": false,
@@ -161,7 +162,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xianyu listing details API cost?
 
-One call costs $0.022 and returns one product. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.029 and returns one product. 1,000 lookups cost $29.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Xianyu (Goofish) account, cookies or a QR login?
 
@@ -177,4 +178,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Xianyu (Goofish) endpoints
 
-- [Xianyu listing search](https://okdata.online/apis/xianyu/products/search/): $0.022 per call · about 10 products per page
+- [Xianyu listing search](https://okdata.online/apis/xianyu/products/search/): $0.029 per call · about 10 products per page

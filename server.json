@@ -3,7 +3,7 @@
   "name": "online.okdata/mcp",
   "title": "okdata",
   "description": "Social data for AI agents: TikTok, RedNote, Douyin, WeChat, X, YouTube and more. Pay per call.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://okdata.online/mcp/",
   "repository": {
     "url": "https://github.com/okdataapi/okdata",
@@ -44,14 +44,14 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Your okdata API key as a bearer token (make one at https://okdata.online/console/). find, describe and account status work without it.",
+          "description": "Optional: your okdata API key as a bearer token (make one at https://okdata.online/console/). Clients that support OAuth sign in instead; find, describe and account status work without either.",
           "value": "Bearer {okdata_api_key}",
           "isRequired": false,
           "isSecret": true,
           "variables": {
             "okdata_api_key": {
               "description": "okdata API key, starts with okd_",
-              "isRequired": true,
+              "isRequired": false,
               "isSecret": true,
               "placeholder": "okd_..."
             }

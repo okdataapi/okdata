@@ -1,0 +1,218 @@
+# 互选公众号达人搜索 API
+
+> 在腾讯互选里按关键词和粉丝范围搜公众号：粉丝量级、近 30 天平均阅读、点赞和评论，以及报价（元）。
+
+网页版：https://okdata.online/zh/apis/wechat_mp/huxuan/creators/search/
+
+- **接口**：`GET /v1/wechat_mp/huxuan/creators/search`
+- **ID**：`wechat_mp.huxuan.creators.search`
+- **价格**：$0.143/次 · 每页约 30 位达人
+- **返回**：一页约 30 位达人（`data.items`，Creator 对象）
+- **状态**：预览
+- **适合**：找博主
+
+## 价格
+
+每次调用 $0.143，返回一页，约 30 位达人。抓 1,000 位达人大约要 34 次调用，合计 $4.862。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+## 参数
+
+| 参数名 | 类型 | 必填 | 默认值 | 说明 |
+|---|---|---|---|---|
+| `query` | string | 否 |  | 关键词，和在平台搜索框里输入的一样。（例：`科技`） |
+| `followers_min` | string | 否 |  | 最少粉丝数。（例：`10000`） |
+| `followers_max` | string | 否 |  | 最多粉丝数。（例：`500000`） |
+| `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
+| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
+
+cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs/requests/)。
+
+## 返回字段
+
+每一条都是一个 [Creator](https://okdata.online/zh/docs/objects/creator/)。
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `id` | string | 达人广场里的达人 ID，其他达人广场接口用它。 |
+| `url` | string | 达人在达人广场的主页。 |
+| `account_id` | string \| null | 达人在平台上的账号 ID（达人广场给出时）：抖音是 douyin.users.get 用的 sec_uid（MS4w 开头），小红书是用户 ID。 |
+| `username` | string \| null | 平台上的用户名或号（有的话）。 |
+| `name` | string | 昵称。 |
+| `avatar_url` | string \| null | 头像图片地址。 |
+| `location` | string \| null | 达人所在地。 |
+| `gender` | string \| null | 达人广场标注的性别。 |
+| `followers` | integer \| null | 粉丝数。 |
+| `categories` | string[] \| null | 达人广场的内容类目，平台原文。 |
+| `engagement_rate` | number \| null | 近期作品的互动率，0 到 1（0.038 即 3.8%）。 |
+| `median_views` | integer \| null | 近期日常作品的播放或阅读中位数。 |
+| `median_engagements` | integer \| null | 近期日常作品的互动中位数（赞、评、藏、转）。 |
+| `rates` | Rate[] \| null | 公开的合作报价；达人广场不展示时为 null。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
+
+## 请求示例
+
+### cURL
+
+```bash
+curl "https://api.okdata.online/v1/wechat_mp/huxuan/creators/search" \
+  -H "Authorization: Bearer $OKDATA_API_KEY"
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/wechat_mp/huxuan/creators/search",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+for row in body["data"]["items"]:
+    print(row["name"], row["followers"], row["engagement_rate"])
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/wechat_mp/huxuan/creators/search');
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+for (const row of body.data.items) {
+  console.log(row.name, row.followers, row.engagement_rate);
+}
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "wechat_mp.huxuan.creators.search"
+  }
+}
+```
+
+或者对接好 MCP 的智能体直接说：
+
+> 用「互选公众号达人搜索」挑出十个互动好、报价划算的达人，附报价。
+
+## 返回示例
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "items": [
+      {
+        "id": "7283826197740388415",
+        "url": "https://www.xingtu.cn/ad/creator/author-homepage/douyin-video/7283826197740388415",
+        "account_id": "MS4wLjABAAAADCLMXvMISjsdNz2uITW-Jhir0LZCy31nBIgahVn-yIc",
+        "username": "shaka521",
+        "name": "二许趣野营",
+        "avatar_url": "https://cdn.example.com/avatar/creator.jpg",
+        "location": "天津",
+        "gender": "male",
+        "followers": 103008,
+        "categories": [
+          "户外运动",
+          "户外露营"
+        ],
+        "engagement_rate": 0.0384,
+        "median_views": 15231,
+        "median_engagements": 1601,
+        "rates": [
+          {
+            "type": "integrated_video",
+            "name": "植入视频",
+            "price": 6800,
+            "currency": "CNY",
+            "available": true,
+            "settlement": "固定价格"
+          }
+        ]
+      }
+    ]
+  },
+  "page": {
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "wechat_mp.huxuan.creators.search",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.143",
+      "currency": "USD",
+      "balance_after": "9.857"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## 错误
+
+所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
+
+## 常见问题
+
+### 互选公众号达人搜索接口多少钱？
+
+每次调用 $0.143，返回一页，约 30 位达人。抓 1,000 位达人大约要 34 次调用，合计 $4.862。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+### 怎么翻页？
+
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.143 的调用。
+
+### 需要微信公众号账号、Cookie 或扫码登录吗？
+
+不需要。只要带上 okdata 的 API key。返回的是微信公众号上的公开数据，不会用到你自己的微信公众号账号。
+
+### 调用失败会扣费吗？
+
+请求到了平台就会扣一次：返回为空、查不到、平台出错或超时，都按一次调用计费（按条计价的按 1 条），错误里 charged 为 true，并给出 amount。参数错误、余额不足这类还没请求到平台就被拦下的不扣费。
+
+### 微信公众号不展示某个字段怎么办？
+
+这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## 微信公众号的其他接口
+
+- [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/)：$0.058/条 · 每次最多 $0.58
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：$0.02/次 · 每页约 10 篇文章
+- [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)：$0.02/次
+- [公众号资料](https://okdata.online/zh/apis/wechat_mp/accounts/get/)：$0.02/次
+- [公众号文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)：$0.03/次 · 每页约 20 条评论
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.03/次
+- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.03/次 · 每页约 3 条评论
+- [公众号主体信息](https://okdata.online/zh/apis/wechat_mp/accounts/owner/get/)：$0.15/次
+- [互选公众号达人详情](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/get/)：$0.086/次
+- [互选公众号文章](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/articles/list/)：$0.143/次 · 每页约 20 篇文章
+- [互选公众号文章详情](https://okdata.online/zh/apis/wechat_mp/huxuan/articles/get/)：$0.086/次
+- [公众号文章详情（含阅读数）](https://okdata.online/zh/apis/wechat_mp/articles/full/get/)：$0.058/次
+- [公众号热门文章榜](https://okdata.online/zh/apis/wechat_mp/articles/trending/)：$0.058/次 · 每页约 50 篇文章
