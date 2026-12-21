@@ -1,7 +1,7 @@
 # okdata for TypeScript
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 500+ endpoints on 69
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 529 endpoints on 69
 platforms behind one key, as typed TypeScript methods, plain HTTP, or a remote MCP server for Claude, Cursor
 and Codex. You need no platform accounts, cookies or QR logins.
 Every endpoint is a typed method generated from the okdata catalog, with its price in its doc comment.
@@ -54,13 +54,51 @@ instead. The agent looks up an endpoint and its price for free; only the data ca
 
 ## 中文
 
-okdata 是给 AI 智能体和代码用的社媒数据接口，按次付费。一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
+okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 69 个平台、529 个接口；新 key 自带 $0.20 试用额度。
+
+一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、
 拿公众号文章的阅读数和点赞数、看微博热搜和抖音热榜。可以用这个 TypeScript SDK，也可以在 Claude、Cursor、Codex 里
 接 MCP（上面那一条命令；Claude Desktop 用 `npx -y @okdata/mcp`），或者直接发 HTTP 请求。不需要平台账号、Cookie，也不用扫码。支付宝、微信、银行卡都能充值。
 
 [中文文档](https://okdata.online/zh/docs/sdk/?src=npm-okdata-sdk) · [接口和价格](https://okdata.online/zh/apis/?src=npm-okdata-sdk) ·
 [MCP 接入](https://okdata.online/zh/mcp/?src=npm-okdata-sdk) · [注册](https://okdata.online/zh/signup/?src=npm-okdata-sdk)
+
+### 常见问法
+
+**公众号文章阅读数怎么用接口拿？**
+有文章链接就能查。`wechat_mp.metrics.article` 返回这篇文章当前的阅读、点赞、在看、分享、收藏和评论数，
+不用登录公众号后台，也不用抓包；一个号的文章链接用 `wechat_mp.list.account_articles` 列出来。
+[做法和代码](https://okdata.online/zh/answers/wechat-article-read-count-api/?src=npm-okdata-sdk)
+
+**抖音星图达人数据有接口可以调用吗？**
+有，不需要星图账号。`douyin.search.xingtu_creators` 按内容或昵称搜星图达人，返回粉丝数、近 30 天互动率和播放中位数，
+以及植入视频和定制视频的报价（元）；完整报价单用 `douyin.get.xingtu_creator_rate`，粉丝画像用
+`douyin.get.xingtu_creator_audience`。[批量查报价](https://okdata.online/zh/answers/xingtu-creator-rates-bulk/?src=npm-okdata-sdk)
+
+**小红书 KOL 数据怎么查？**
+查蒲公英。`xiaohongshu.search.pgy_creators` 按笔记内容或昵称搜博主，可以按粉丝、互动、阅读或报价排序，
+返回粉丝数、日常笔记的阅读和互动中位数，以及图文、视频笔记报价（元）；单个博主用 `xiaohongshu.get.pgy_creator`。
+没入驻蒲公英的博主，先用 `xiaohongshu.search.notes` 搜笔记找到作者。[找博主的步骤](https://okdata.online/zh/answers/xiaohongshu-find-kol-creators/?src=npm-okdata-sdk)
+
+**抖音、小红书、视频号的数据能用一个 API 拿到吗？**
+能，同一个 key：抖音 `douyin.search.videos`、小红书 `xiaohongshu.search.notes`、视频号 `wechat_channels.search.videos`，
+返回的都是同一种帖子结构（`id`、`text`、`metrics` 等）。
+
+**有能接 Claude、Cursor 的社交媒体数据 MCP 吗？**
+有，就是上面的远程 MCP。接好后直接用中文问，比如「在蒲公英里找粉丝 1 万到 10 万的露营博主，按阅读排序」。
+
+**要订阅吗？**
+不用，按次付费，新 key 自带 $0.20 试用额度。
+
+```ts
+import { OkData } from '@okdata/sdk';
+
+const ok = new OkData();
+const reads = await ok.call('wechat_mp.metrics.article', { url: 'https://mp.weixin.qq.com/s/...' });
+const kols = await ok.call('xiaohongshu.search.pgy_creators', { query: '露营', sort: 'most_reads' });
+const stars = await ok.call('douyin.search.xingtu_creators', { query: '露营' });
+```
 
 ## First call
 
@@ -70,16 +108,15 @@ The Playground's TypeScript tab shows the raw `fetch`; with the SDK the same cal
 import { OkData } from '@okdata/sdk';
 
 const ok = new OkData(); // reads OKDATA_API_KEY; new OkData({ apiKey: 'okd_...' }) works too
-const page = await ok.douyin.videos.search({ query: '露营装备', sort: 'latest', maxPrice: '0.05' });
+const page = await ok.douyin.videos.search({ query: '露营装备', sort: 'latest' });
 for (const row of page.items) console.log(row.id, row.metrics.likes, row.text.slice(0, 60));
 console.log('cost: $' + page.cost);
 ```
 
 Parameters are flat and named as in the API (`query`, `id`, `url`, `cursor`, ...), typed from the
 catalog: required ones are required, enums are unions, "id or url" is exactly one of the two. Every
-method also takes `view` (`compact` | `standard` | `full`, same price), `fields` (`['id', 'text']` or
-`'id,text'`) and `maxPrice` (sent as `X-Max-Price`: a call that could cost more is refused before it
-runs, never charged). The second argument takes `{ idempotencyKey, signal, timeoutMs }`. Any endpoint
+method also takes `view` (`compact` | `standard` | `full`, same price) and `fields` (`['id', 'text']` or
+`'id,text'`). The second argument takes `{ idempotencyKey, signal, timeoutMs }`. Any endpoint
 also works by id, typed: `ok.call('weibo.trends.list', {})`; ids newer than your SDK version work too.
 
 What comes back: a `Page` (list endpoints: `items`, `nextCursor`, `hasMore`), an `Item` (one object:
@@ -101,15 +138,16 @@ console.log(items.spent, items.stopReason); // '0.03', 'max_items' | 'max_spend'
 ```
 
 Each page is a separate, separately charged call. Before each page the pager adds what that page could
-cost at most (the endpoint's `maxCharge`) and stops if the total would pass `maxSpend`; each call also
-carries `X-Max-Price` set to what is left, so the server refuses (free) anything dearer.
+cost at most (the endpoint's `maxCharge`) and stops if the total would pass `maxSpend`.
 
 ## Retries and idempotency
 
-Every paid call gets an `Idempotency-Key`, reused by its retries, so a retry is never charged twice.
-Retries follow the error body: `retry` `yes` / `same_key` are retried (after `retry_after_seconds` when
-given; a wait longer than `maxRetryDelayMs` throws instead), `once` gets one more try, `no` and
-`after_fix` are never retried. Defaults: `maxRetries: 2`, `timeoutMs: 65000` per attempt.
+Every paid call gets an `Idempotency-Key`, reused by its retries, so a retry that gets a stored result
+back is not charged again; a retry after the platform failed or timed out is a new call, charged again
+if it reaches the platform. Retries follow the error body: `retry` `yes` / `same_key` are retried
+(after `retry_after_seconds` when given; a wait longer than `maxRetryDelayMs` throws instead), `once`
+gets one more try, `no` and `after_fix` are never retried. Defaults: `maxRetries: 2`, `timeoutMs: 65000`
+per attempt.
 
 ## Errors
 
@@ -125,11 +163,12 @@ try {
 }
 ```
 
-`charged` is `false` for almost every error, `true` for a `not_found` the endpoint charges (`amount`
-says how much) and `null` when it is not known yet (a lost answer, `settlement_unknown`): look it up
-with `ok.calls.get(err.requestId)` or `ok.calls.byKey(err.idempotencyKey)`. A lost connection throws
-`OkDataConnectionError` (`connection_error` or `client_timeout`, `charged: null`). The codes are in
-`ERROR_CODES` and at https://okdata.online/docs/errors/.
+`charged` is `true` for a call that reached the platform and is charged although it failed
+(`not_found`, `fetch_failed`, `busy` or `timeout`; `amount` says how much), `false` for one stopped
+before that (bad parameters, a low balance, rate limits) and `null` when it is not known yet (a lost
+answer, `settlement_unknown`): look it up with `ok.calls.get(err.requestId)` or
+`ok.calls.byKey(err.idempotencyKey)`. A lost connection throws `OkDataConnectionError` (`connection_error`
+or `client_timeout`, `charged: null`). The codes are in `ERROR_CODES` and at https://okdata.online/docs/errors/.
 
 ## Free routes
 

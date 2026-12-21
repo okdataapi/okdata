@@ -2,7 +2,7 @@
 
     >>> from okdata import OkData
     >>> ok = OkData()  # reads OKDATA_API_KEY
-    >>> page = ok.douyin.videos.search(query="露营装备", max_price="0.05")
+    >>> page = ok.douyin.videos.search(query="露营装备")
 
 One typed method per endpoint (generated from the catalog), sync (OkData) and async (AsyncOkData),
 an automatic Idempotency-Key per call, retries driven by the error's ``retry`` field, and

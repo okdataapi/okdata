@@ -14,8 +14,7 @@ export interface PageOptions {
   maxItems?: number;
   /**
    * The most all pages together may cost, US dollars. Before each page the pager adds what that page
-   * could cost at most (the endpoint's maxCharge) and stops if it would go past; each call is also
-   * sent with X-Max-Price set to what is left, so the server refuses (free) anything dearer.
+   * could cost at most (the endpoint's maxCharge) and stops if it would go past.
    */
   maxSpend?: string | number;
   signal?: AbortSignal;

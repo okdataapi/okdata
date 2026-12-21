@@ -71,7 +71,7 @@ export interface OkData extends Platforms {}
  * Client for the okdata API.
  *
  *     const ok = new OkData();                      // reads OKDATA_API_KEY
- *     const page = await ok.douyin.videos.search({ query: '露营装备', maxPrice: '0.05' });
+ *     const page = await ok.douyin.videos.search({ query: '露营装备' });
  *
  * Every paid call carries an Idempotency-Key, reused by its retries, so a retry is never charged twice.
  * Keep keys on a server: a key in a browser bundle is a key anyone can read.

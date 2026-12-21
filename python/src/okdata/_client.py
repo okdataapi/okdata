@@ -38,7 +38,7 @@ class OkData(SyncEndpoints):
     """Client for the okdata API.
 
     >>> ok = OkData()  # reads OKDATA_API_KEY
-    >>> page = ok.douyin.videos.search(query="露营装备", max_price="0.05")
+    >>> page = ok.douyin.videos.search(query="露营装备")
     >>> page.items[0]["text"], page.cost
 
     Every paid call carries an Idempotency-Key, reused by its retries, so a retry is never charged
@@ -102,7 +102,7 @@ class OkData(SyncEndpoints):
         """Pages of a list endpoint, following next_cursor, within max_pages / max_spend (US dollars).
 
         Before each page the pager adds what it could cost at most and stops if that would pass
-        max_spend; each call also carries X-Max-Price = what is left, so the server refuses dearer ones.
+        max_spend.
         """
         budget = _Budget(endpoint_id, endpoint(endpoint_id), merge_params(params, kwargs), max_pages, max_spend)
         return Pager(budget, lambda p: self._call(endpoint_id, p, timeout=timeout))

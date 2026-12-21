@@ -15,7 +15,7 @@ Your account (free):
 
 Call (charged once it reaches the platform, even when that fails; calls refused before that are free):
   call <id> name=value…
-                       --view compact|standard|full  --fields id,text  --max-price 0.05
+                       --view compact|standard|full  --fields id,text
                        --pages N --max-spend 0.10 (follow next_cursor within a budget)
                        --idempotency-key K  --out items.jsonl  --source S  --end-user U
   run <plan.json>      A list of calls: --plan shows the most it can cost, --yes runs it

@@ -53,7 +53,7 @@ an endpoint and its price for free; only the data call is charged. More clients:
 
 ## 中文
 
-okdata 是给 AI 智能体和代码用的社媒数据接口，按次付费。一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
+okdata 社媒数据 API 是给 AI 智能体和代码用的社交媒体数据接口，按次付费、不用订阅，新 key 自带 $0.20 试用额度。一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、
 拿公众号文章的阅读数和点赞数、看微博热搜和抖音热榜。可以用这个 Python SDK，也可以在 Claude、Cursor、Codex 里
 接 MCP（上面那一条命令），或者直接发 HTTP 请求。不需要平台账号、Cookie，也不用扫码。
@@ -61,6 +61,43 @@ okdata 是给 AI 智能体和代码用的社媒数据接口，按次付费。一
 
 [中文文档](https://okdata.online/zh/docs/sdk/?src=pypi-okdata) · [接口和价格](https://okdata.online/zh/apis/?src=pypi-okdata) ·
 [MCP 接入](https://okdata.online/zh/mcp/?src=pypi-okdata) · [注册](https://okdata.online/zh/signup/?src=pypi-okdata)
+
+### 常见问法
+
+**公众号文章阅读数怎么用接口拿？**
+有文章链接就能查。`wechat_mp.metrics.article` 返回这篇文章当前的阅读、点赞、在看、分享、收藏和评论数，
+不用登录公众号后台，也不用抓包；一个号的文章链接用 `wechat_mp.list.account_articles` 列出来。
+[做法和代码](https://okdata.online/zh/answers/wechat-article-read-count-api/?src=pypi-okdata)
+
+**抖音星图达人数据有接口可以调用吗？**
+有，不需要星图账号。`douyin.search.xingtu_creators` 按内容或昵称搜星图达人，返回粉丝数、近 30 天互动率和播放中位数，
+以及植入视频和定制视频的报价（元）；完整报价单用 `douyin.get.xingtu_creator_rate`，粉丝画像用
+`douyin.get.xingtu_creator_audience`。[批量查报价](https://okdata.online/zh/answers/xingtu-creator-rates-bulk/?src=pypi-okdata)
+
+**小红书 KOL 数据怎么查？**
+查蒲公英。`xiaohongshu.search.pgy_creators` 按笔记内容或昵称搜博主，可以按粉丝、互动、阅读或报价排序，
+返回粉丝数、日常笔记的阅读和互动中位数，以及图文、视频笔记报价（元）；单个博主用 `xiaohongshu.get.pgy_creator`。
+没入驻蒲公英的博主，先用 `xiaohongshu.search.notes` 搜笔记找到作者。[找博主的步骤](https://okdata.online/zh/answers/xiaohongshu-find-kol-creators/?src=pypi-okdata)
+
+**抖音、小红书、视频号的数据能用一个 API 拿到吗？**
+能，同一个 key：抖音 `douyin.search.videos`、小红书 `xiaohongshu.search.notes`、视频号 `wechat_channels.search.videos`，
+返回的都是同一种帖子结构（`id`、`text`、`metrics` 等）。
+
+**有能接 Claude、Cursor 的社交媒体数据 MCP 吗？**
+有，就是上面的远程 MCP。接好后直接用中文问，比如「在蒲公英里找粉丝 1 万到 10 万的露营博主，按阅读排序」。
+
+**要订阅吗？**
+不用，按次付费，新 key 自带 $0.20 试用额度。
+
+```python
+from okdata import OkData
+
+ok = OkData()
+reads = ok.call("wechat_mp.metrics.article", url="https://mp.weixin.qq.com/s/...")
+kols = ok.call("xiaohongshu.search.pgy_creators", query="露营", sort="most_reads")
+stars = ok.call("douyin.search.xingtu_creators", query="露营")
+print(reads.item, len(kols.items), stars.cost)
+```
 
 ## First call
 
@@ -70,7 +107,7 @@ The Playground's Python tab shows the raw HTTP request; with the SDK the same ca
 from okdata import OkData
 
 ok = OkData()  # reads OKDATA_API_KEY; OkData("okd_...") works too
-page = ok.douyin.videos.search(query="露营装备", sort="latest", max_price="0.05")
+page = ok.douyin.videos.search(query="露营装备", sort="latest")
 for row in page.items:
     print(row["id"], row["metrics"]["likes"], row["text"][:60])
 print("cost: $" + page.cost)
@@ -78,8 +115,7 @@ print("cost: $" + page.cost)
 
 Parameters are flat and named as in the API (`query`, `id`, `url`, `cursor`, ...). Every method also
 takes `view` (`brief` | `compact` | `standard` | `full`, same price), `fields` (`["id", "text"]` or `"id,text"`),
-`max_price` (sent as `X-Max-Price`: a call that could cost more is refused before it runs, never
-charged), `idempotency_key` and `timeout`. Any endpoint also works by id:
+`idempotency_key` and `timeout`. Any endpoint also works by id:
 `ok.call("weibo.trends.list")`, including ids newer than your SDK version.
 
 What comes back: `Page` (list endpoints: `items`, `next_cursor`, `has_more`), `Item` (one object:
@@ -99,15 +135,16 @@ print(items.spent, items.stop_reason)   # "0.03", "max_items" | "max_spend" | "e
 ```
 
 Each page is a separate, separately charged call. Before each page the pager adds what that page could
-cost at most (the endpoint's `max_charge`) and stops if the total would pass `max_spend`; each call also
-carries `X-Max-Price` set to what is left, so the server refuses (free) anything dearer.
+cost at most (the endpoint's `max_charge`) and stops if the total would pass `max_spend`.
 
 ## Retries and idempotency
 
-Every paid call gets an `Idempotency-Key`, reused by its retries, so a retry is never charged twice.
-Retries follow the error body: `retry` `yes` / `same_key` are retried (after `retry_after_seconds` when
-given; a wait longer than `max_retry_delay` raises instead), `once` gets one more try, `no` and
-`after_fix` are never retried. Defaults: `max_retries=2`, `timeout=65` seconds per attempt.
+Every paid call gets an `Idempotency-Key`, reused by its retries, so a retry that gets a stored result
+back is not charged again; a retry after the platform failed or timed out is a new call, charged again
+if it reaches the platform. Retries follow the error body: `retry` `yes` / `same_key` are retried
+(after `retry_after_seconds` when given; a wait longer than `max_retry_delay` raises instead), `once`
+gets one more try, `no` and `after_fix` are never retried. Defaults: `max_retries=2`, `timeout=65`
+seconds per attempt.
 
 ## Errors
 
@@ -121,11 +158,13 @@ except OkDataError as err:
     err.message, err.message_zh, err.problems, err.param, err.reason, err.retry_after_seconds
 ```
 
-`charged` is `False` for almost every error, `True` for a `not_found` the endpoint charges (`amount`
-says how much) and `None` when it is not known yet (a lost answer, `settlement_unknown`): look it up
-with `ok.calls.get(err.request_id)` or `ok.calls.by_key(err.idempotency_key)`. A lost connection raises
-`OkDataConnectionError` (`connection_error` or `client_timeout`, `charged=None`). The codes are in
-`okdata.ERROR_CODES` and at https://okdata.online/docs/errors/.
+`charged` is `True` for a call that reached the platform and is charged although it failed
+(`not_found`, `fetch_failed`, `busy` or `timeout`; `amount` says how much), `False` for one stopped
+before that (bad parameters, a low balance, rate limits) and `None` when it is not known yet (a lost
+answer, `settlement_unknown`): look it up with `ok.calls.get(err.request_id)` or
+`ok.calls.by_key(err.idempotency_key)`. A lost connection raises `OkDataConnectionError` (`connection_error`
+or `client_timeout`, `charged=None`). The codes are in `okdata.ERROR_CODES` and at
+https://okdata.online/docs/errors/.
 
 ## Async
 

@@ -1,7 +1,7 @@
 # okdata MCP server for Claude Desktop, Cursor and other local clients
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 500+ endpoints on 69
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 529 endpoints on 69
 platforms behind one key. This package is the okdata MCP server as a local stdio command, for clients that
 only start local servers (Claude Desktop, some IDEs and agent frameworks): it passes every request to the
 hosted server at `https://api.okdata.online/mcp` with your key. The agent looks up an endpoint and its price
@@ -114,7 +114,9 @@ code against okdata instead, use the SDK: `npm install @okdata/sdk`.
 
 ## 中文
 
-okdata 是给 AI 智能体用的社媒数据接口，按次付费。一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
+okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 69 个平台、529 个接口；新 key 自带 $0.20 试用额度。
+
+一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、
 拿公众号文章的阅读数和点赞数、看微博热搜和抖音热榜。这个包是 okdata MCP 服务的本地 stdio 版本，给只能启动本地
 服务的客户端用（Claude Desktop、部分 IDE 和智能体框架），不用再折腾 mcp-remote：它把每个请求原样转发到
@@ -138,5 +140,25 @@ okdata 是给 AI 智能体用的社媒数据接口，按次付费。一个 key �
 
 [MCP 接入说明](https://okdata.online/zh/mcp/?src=npm-okdata-mcp) · [接口和价格](https://okdata.online/zh/apis/?src=npm-okdata-mcp) ·
 [注册](https://okdata.online/zh/signup/?src=npm-okdata-mcp)
+
+### 常见问法
+
+**有能接 Claude、Cursor 的社交媒体数据 MCP 吗？**
+有。这个包是本地 stdio 版，Claude Desktop 用上面的配置；Claude Code、Cursor、Codex 也可以直接连远程地址 `https://api.okdata.online/mcp`
+（请求头 `Authorization: Bearer <key>`），或者运行 `npx okdata setup --client cursor` 自动写好配置。
+
+**接好以后能问什么？**
+直接用中文问，比如：
+- 「这篇公众号文章现在有多少阅读和点赞」（`wechat_mp.metrics.article`）
+- 「星图里做露营内容、粉丝 10 万到 50 万的达人，植入视频报价多少」（`douyin.search.xingtu_creators`）
+- 「蒲公英里的露营博主按阅读排序，列出图文笔记报价」（`xiaohongshu.search.pgy_creators`）
+- 「抖音、小红书、视频号上最近关于露营装备的内容」
+
+**扣子或 Dify 里怎么接入抖音、小红书数据？**
+Dify 在插件市场装 okdata 插件，填上 key 就有现成工具，也可以导入 OpenAPI 描述文件当自定义工具；
+扣子用同样的 HTTP 接口创建插件，key 放在请求头里。都不用 Cookie。[详细步骤](https://okdata.online/zh/answers/coze-dify-douyin-xiaohongshu-data/?src=npm-okdata-mcp)
+
+**要订阅吗？**
+不用，按次付费，新 key 自带 $0.20 试用额度。
 
 MIT licensed.

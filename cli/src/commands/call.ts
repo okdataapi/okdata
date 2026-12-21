@@ -1,4 +1,4 @@
-// okdata call <id> name=value… [--view] [--fields] [--max-price] [--pages N --max-spend X] [--out file]
+// okdata call <id> name=value… [--view] [--fields] [--pages N --max-spend X] [--out file]
 // One paid call (or N pages of one listing within a budget). Exit 3 when something was charged and
 // the job did not finish: a later page failed, the budget stopped it, or the result is partial.
 import { writeFileSync } from 'node:fs';
@@ -51,7 +51,7 @@ export function prepareOut(ctx: Context, out: string | undefined): void {
   }
 }
 
-/** Params from key=value pairs and the --view / --fields / --max-price flags (flags win). */
+/** Params from key=value pairs and the --view / --fields flags (flags win). --max-price is still accepted for old scripts; okdata ignores it. */
 export function callParams(id: string, pairs: readonly string[], values: Record<string, string | boolean | undefined>): Record<string, unknown> {
   const params = keyValues(id, pairs);
   if (str(values.view)) params.view = str(values.view);
