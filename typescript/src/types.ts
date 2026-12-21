@@ -12,6 +12,12 @@ export interface CommonParams {
   view?: View;
   /** Keep only these dotted paths, e.g. ['id', 'text', 'metrics.likes'] or 'id,text,metrics.likes'. */
   fields?: string | readonly string[];
+  /**
+   * @deprecated Ignored and never sent: okdata no longer caps the price of one call (since 2026-12-11).
+   * Still accepted so code written for an older SDK compiles; leave it out. `maxSpend` on pages() and
+   * items() caps a run of pages.
+   */
+  maxPrice?: string | number;
 }
 
 /** Exactly one of the keys of T: the catalog's oneOf groups ("id or url"). */

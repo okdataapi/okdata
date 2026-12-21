@@ -22,7 +22,7 @@
 | `id` | string | 否 |  | 应用的 App Store ID：apps.apple.com 链接里 id 后面那串数字。id 和 url 二选一。（例：`6448311069`） |
 | `url` | string | 否 |  | 应用的 apps.apple.com 链接，会从中读出 ID；没传 country 时也按链接里的国家/地区商店查。（例：`https://apps.apple.com/us/app/chatgpt/id6448311069`） |
 | `country` | string | 否 |  | 哪个国家/地区的商店，用两位代码（US、GB、JP、CN……）：价格、评分和评论都按这个商店的来。默认用 url 里的国家，没有就是 US。（例：`US`） |
-| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `view` | string: brief / compact / standard / full | 否 | `full` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
 id 和 url 给一个就行。 

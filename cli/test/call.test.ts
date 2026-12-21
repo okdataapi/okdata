@@ -43,11 +43,18 @@ describe('okdata call', () => {
     expect([r.code, api.seen[0]!.path]).toEqual([0, '/v1/douyin/search/videos']);
   });
 
-  it('says --max-price is gone and sends nothing', async () => {
-    const r = await box.run(['call', 'douyin.search.videos', 'query=x', '--max-price', '0.05']);
-    expect(r.code).toBe(1);
-    expect(r.err).toContain('--max-price is gone');
-    expect(api.seen).toHaveLength(0);
+  it('takes --max-price from older scripts with a one-line deprecation note, ignores it and calls', async () => {
+    api.handle(() => ({ body: pageBody([{ id: 'a' }]) }));
+    for (const flag of [['--max-price', '0.05'], ['--max-price=0.05']]) {
+      const r = await box.run(['call', 'douyin.search.videos', 'query=x', ...flag]);
+      expect(r.code).toBe(0);
+      expect(r.err.split('\n').filter((l) => l.includes('--max-price'))).toEqual([expect.stringContaining('deprecated and ignored')]);
+    }
+    expect(api.seen).toHaveLength(2);
+    for (const req of api.seen) {
+      expect(req.headers['x-max-price']).toBeUndefined();
+      expect(Object.fromEntries(req.query)).toEqual({ query: 'x' });
+    }
   });
 
   it('sends a list as the batch POST, and exits 3 on a partial batch', async () => {
@@ -80,7 +87,6 @@ describe('okdata call', () => {
       ['call'],
       ['call', 'douyin.search.videos', 'query'],
       ['call', 'douyin.search.xingtu_creators', 'followers_min=lots'],
-      ['call', 'douyin.search.videos', 'query=x', '--max-price=0.05'],
       ['call', 'douyin.search.videos', 'query=x', '--bogus'],
       ['call', 'x.get.post', 'id=1', '--pages', '2'],
       ['nope'],

@@ -53,3 +53,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Bilibili Huahuo creator profile](https://okdata.online/apis/bilibili/huahuo/creators/get/) (`bilibili.huahuo.creators.get`): $0.016 per call
 - [Bilibili Huahuo similar creators](https://okdata.online/apis/bilibili/huahuo/creators/similar/) (`bilibili.huahuo.creators.similar`): $0.016 per call · about 20 creators per page
 - [Bilibili Huahuo creator rankings](https://okdata.online/apis/bilibili/huahuo/creators/rankings/) (`bilibili.huahuo.creators.rankings`): $0.016 per call · about 50 creators per page
+- [Douyin index: creators like this one](https://okdata.online/apis/douyin/index/creators/similar/) (`douyin.related.index_creators`): $0.0035 per call · about 20 creators per page

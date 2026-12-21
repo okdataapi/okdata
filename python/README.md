@@ -1,7 +1,7 @@
 # okdata for Python
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 825 endpoints on 98
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 836 endpoints on 98
 platforms behind one key, as typed Python methods, plain HTTP, or a remote MCP server for Claude, Cursor
 and Codex. You need no platform accounts, cookies or QR logins.
 Every endpoint is a typed method generated from the okdata catalog, with its price in its docstring.
@@ -140,6 +140,9 @@ print(items.spent, items.stop_reason)   # "0.03", "max_items" | "max_spend" | "e
 
 Each page is a separate, separately charged call. Before each page the pager adds what that page could
 cost at most (the endpoint's `max_charge`) and stops if the total would pass `max_spend`.
+
+`max_price` from older versions is deprecated and ignored (okdata no longer caps the price of one call):
+code that passes it still runs, with a `DeprecationWarning`, and nothing is sent for it.
 
 ## Retries and idempotency
 

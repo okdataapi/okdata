@@ -30,10 +30,10 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 
 | 字段 | 类型 | 说明 |
 |---|---|---|
-| `id` | string | 主播在榜单来源里的 ID：抖音是星图达人 ID（douyin.live.streamers.metrics 用它），TikTok 是用户 ID。 |
+| `id` | string | 主播在榜单来源里的 ID：抖音是星图达人 ID（douyin.xingtu.creators.get 用它），TikTok 是用户 ID。 |
 | `url` | string \| null | 主播主页（有的话）。 |
 | `username` | string \| null | 用户名（榜单给的话）。 |
-| `name` | string \| null | 昵称；平台不给时为 null（douyin.live.streamers.metrics）。 |
+| `name` | string \| null | 昵称；平台不给时为 null。 |
 | `avatar_url` | string \| null | 头像图片地址。 |
 | `followers` | integer \| null | 粉丝数。 |
 | `rank` | integer \| null | 在榜单上的名次，从 1 开始；不是榜单时为 null。 |

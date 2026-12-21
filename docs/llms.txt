@@ -1,8 +1,8 @@
 # okdata
 
-> Public social and content data for AI agents and code: 825 endpoints on 98 platforms behind one HTTP API and one MCP server, paid per call from $0.00033. No platform accounts, cookies or QR logins.
+> Public social and content data for AI agents and code: 836 endpoints on 98 platforms behind one HTTP API and one MCP server, paid per call from $0.00033. No platform accounts, cookies or QR logins.
 
-Catalog 7ab0e0cc0cbe45af, price book fb583dd2a224300a. 中文版：https://okdata.online/zh/llms.txt
+Catalog 631c86ad0b9629a6, price book 2755f11a98d7b322. 中文版：https://okdata.online/zh/llms.txt
 
 ## Call it
 
@@ -61,7 +61,7 @@ Each is a few calls laid out as one table, with a SKILL.md an agent can install 
 Each platform's Markdown lists its endpoints with parameters and prices and links each full contract. Each platform also has a skill named `okdata-<platform>` (`_` as `-`), e.g. https://okdata.online/.well-known/agent-skills/okdata-douyin/SKILL.md.
 
 - [Xiaohongshu (RedNote)](https://okdata.online/apis/xiaohongshu.md) `xiaohongshu` (36)
-- [Douyin](https://okdata.online/apis/douyin.md) `douyin` (60)
+- [Douyin](https://okdata.online/apis/douyin.md) `douyin` (71)
 - [WeChat Official Accounts](https://okdata.online/apis/wechat_mp.md) `wechat_mp` (14)
 - [WeChat Channels](https://okdata.online/apis/wechat_channels.md) `wechat_channels` (18)
 - [Weibo](https://okdata.online/apis/weibo.md) `weibo` (16)

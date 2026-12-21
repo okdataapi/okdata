@@ -22,7 +22,7 @@
 | `id` | string | 否 |  | 商品 ID（一串数字）：alibaba.com/product-detail/ 链接末尾的数字。id 和 url 二选一。（例：`1601725735477`） |
 | `url` | string | 否 |  | 分享链接或网页地址，会从中解析出 ID。（例：`https://www.alibaba.com/product-detail/Phone-Case_1601725735477.html`） |
 | `type` | string: same_shop / bought_together / shop_popular | 否 |  | 只看一种：same_shop（同店商品）、bought_together（经常一起买）或 shop_popular（本店热卖）。不填时三种都有。 |
-| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `view` | string: brief / compact / standard / full | 否 | `full` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
 id 和 url 给一个就行。 

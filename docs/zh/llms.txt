@@ -1,8 +1,8 @@
 # okdata
 
-> 给 AI 智能体和代码用的公开社媒与内容数据：98 个平台共 825 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
+> 给 AI 智能体和代码用的公开社媒与内容数据：98 个平台共 836 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
 
-接口目录 7ab0e0cc0cbe45af，价目表 fb583dd2a224300a。 English: https://okdata.online/llms.txt
+接口目录 631c86ad0b9629a6，价目表 2755f11a98d7b322。 English: https://okdata.online/llms.txt
 
 ## 调用方式
 
@@ -60,7 +60,7 @@
 
 每个平台的 Markdown 列出接口、参数和价格，并链接到完整说明。每个平台也有技能包，名为 `okdata-<平台>`（`_` 换成 `-`），如 https://okdata.online/.well-known/agent-skills/okdata-douyin/SKILL.md。
 
-- [抖音](https://okdata.online/zh/apis/douyin.md) `douyin` (60)
+- [抖音](https://okdata.online/zh/apis/douyin.md) `douyin` (71)
 - [小红书](https://okdata.online/zh/apis/xiaohongshu.md) `xiaohongshu` (36)
 - [微信公众号](https://okdata.online/zh/apis/wechat_mp.md) `wechat_mp` (14)
 - [B站](https://okdata.online/zh/apis/bilibili.md) `bilibili` (28)

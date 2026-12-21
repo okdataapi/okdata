@@ -1,8 +1,8 @@
 {
-  "revision": "7ab0e0cc0cbe45af",
-  "priceBook": "fb583dd2a224300a",
+  "revision": "631c86ad0b9629a6",
+  "priceBook": "2755f11a98d7b322",
   "prices": {
-    "version": "fb583dd2a224300a",
+    "version": "2755f11a98d7b322",
     "effectiveAt": null,
     "currency": "USD"
   },
@@ -6748,7 +6748,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -6862,7 +6862,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -7070,7 +7070,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -13361,8 +13361,8 @@
         "zh": "抖音视频榜"
       },
       "summary": {
-        "en": "One of Douyin's video boards for the last 24 hours: breakouts from small accounts, highest like rate, highest completion rate or most followers won. Each with caption, plays, likes, the author's name and followers, and the followers it brought.",
-        "zh": "抖音近 24 小时的视频榜之一：低粉爆款、高点赞率、高完播率或高涨粉率。每条带文案、播放、点赞、作者名称和粉丝数，以及这条视频带来的新粉丝。"
+        "en": "One of Douyin's video boards for the last 24 hours: breakouts from small accounts, highest like rate, highest completion rate, most followers won, or the overall video board. Each with caption, plays, likes, the author's name and followers, and the followers it brought.",
+        "zh": "抖音近 24 小时的视频榜之一：低粉爆款、高点赞率、高完播率、高涨粉率或视频总榜。每条带文案、播放、点赞、作者名称和粉丝数，以及这条视频带来的新粉丝。"
       },
       "params": [
         {
@@ -13373,12 +13373,13 @@
             "low_fan",
             "high_like",
             "high_completion",
-            "high_follow"
+            "high_follow",
+            "hot"
           ],
           "default": "low_fan",
           "description": {
-            "en": "Which board: breakouts from small accounts (the default), highest like rate, highest completion rate, most followers won.",
-            "zh": "哪个榜：低粉爆款（默认）、高点赞率、高完播率、高涨粉率。"
+            "en": "Which board: breakouts from small accounts (the default), highest like rate, highest completion rate, most followers won, or the overall video board (hot).",
+            "zh": "哪个榜：低粉爆款（默认）、高点赞率、高完播率、高涨粉率，或视频总榜（hot）。"
           }
         },
         {
@@ -14472,8 +14473,8 @@
         "zh": "抖音巨量算数实时热点"
       },
       "summary": {
-        "en": "巨量算数's live hot-topic board or its fastest-rising board, about 30 each: place, topic and topic index (the heat). The topic index is the platform's score, not a count.",
-        "zh": "巨量算数的实时热点榜或飙升热点榜，各约 30 条：名次、热点和热点指数（热度）。热点指数是平台算出的分，不是次数。"
+        "en": "巨量算数's live hot-topic board or its fastest-rising board, about 30 each: place, topic and topic index (the heat). The topic index is the platform's score, not a count. board=keywords gives its 20 hot keywords with their index (the heat) and growth in ext; board=recommended the few words it recommends, without an index.",
+        "zh": "巨量算数的实时热点榜或飙升热点榜，各约 30 条：名次、热点和热点指数（热度）。热点指数是平台算出的分，不是次数。board=keywords 给它的 20 个热门关键词，带指数（热度），增长在 ext 里；board=recommended 给它推荐的几个词，没有指数。"
       },
       "params": [
         {
@@ -14482,12 +14483,14 @@
           "required": false,
           "enum": [
             "topics",
-            "rising"
+            "rising",
+            "keywords",
+            "recommended"
           ],
           "default": "topics",
           "description": {
-            "en": "Which board: the hottest topics now (the default) or the fastest rising.",
-            "zh": "哪个榜：实时热点（默认）或飙升热点。"
+            "en": "Which board: the hottest topics now (the default), the fastest rising, the hot keywords, or the recommended words.",
+            "zh": "哪个榜：实时热点（默认）、飙升热点、热门关键词或推荐词。"
           }
         },
         {
@@ -17090,7 +17093,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -23398,7 +23401,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -26828,7 +26831,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -26955,7 +26958,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -27261,7 +27264,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -27416,7 +27419,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -27547,7 +27550,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -27645,7 +27648,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -27912,7 +27915,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -28006,7 +28009,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -28254,7 +28257,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -28396,7 +28399,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -28488,7 +28491,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -28722,7 +28725,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -28844,7 +28847,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -28935,7 +28938,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -29019,7 +29022,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -29127,7 +29130,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -29219,7 +29222,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -29436,7 +29439,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -29541,7 +29544,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -29636,7 +29639,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -29826,7 +29829,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -29928,7 +29931,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -30069,7 +30072,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -30247,7 +30250,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -30398,7 +30401,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -30782,7 +30785,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -32091,7 +32094,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -32312,7 +32315,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -32415,7 +32418,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -32757,7 +32760,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -32946,7 +32949,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -33159,7 +33162,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -33345,7 +33348,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -33440,7 +33443,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -34795,7 +34798,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -43401,7 +43404,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -43509,7 +43512,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -48084,7 +48087,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -48520,8 +48523,8 @@
         "zh": "抖音直播达人榜"
       },
       "summary": {
-        "en": "Douyin's live streamer boards as Xingtu publishes them, the latest daily, weekly or monthly one, 100 streamers each: the live-selling board by product category (sales and GPM bands, products sold), the top entertainment and gaming streamers (sessions, average views, engagement) and the fastest-growing ones (followers gained). Each with rank, name, avatar, followers and the Xingtu creator ID that douyin.live.streamers.metrics takes.",
-        "zh": "星图发布的抖音直播达人榜，可选最新一期的日榜、周榜或月榜，每榜 100 位：按商品类目的带货榜（销售额和 GPM 区间、带货商品数）、娱乐和游戏主播的头部榜（场次、场均观看、互动率），以及涨粉最快的黑马榜（涨粉数）。每位带名次、昵称、头像、粉丝数和星图达人 ID（可传给 douyin.live.streamers.metrics）。"
+        "en": "Douyin's live streamer boards as Xingtu publishes them, the latest daily, weekly or monthly one, 100 streamers each: the live-selling board by product category (sales and GPM bands, products sold), the top entertainment and gaming streamers (sessions, average views, engagement) and the fastest-growing ones (followers gained). Each with rank, name, avatar, followers and the Xingtu creator ID that douyin.xingtu.creators.get takes.",
+        "zh": "星图发布的抖音直播达人榜，可选最新一期的日榜、周榜或月榜，每榜 100 位：按商品类目的带货榜（销售额和 GPM 区间、带货商品数）、娱乐和游戏主播的头部榜（场次、场均观看、互动率），以及涨粉最快的黑马榜（涨粉数）。每位带名次、昵称、头像、粉丝数和星图达人 ID（可传给 douyin.xingtu.creators.get）。"
       },
       "params": [
         {
@@ -49418,7 +49421,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -49684,7 +49687,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -50604,7 +50607,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -52661,7 +52664,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -52889,7 +52892,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -56768,8 +56771,8 @@
         "zh": "抖音热点榜"
       },
       "summary": {
-        "en": "One of Douyin's hotspot boards, refreshed every few minutes: the overall hotspot board, the fastest-rising hotspots, the hot challenges, or the most-searched words of the last 24 hours. Each entry with its rank, name and heat (search volume on the search board).",
-        "zh": "抖音热点榜之一，每几分钟更新：热点总榜、上升热点榜、挑战热榜，或近 24 小时搜索热榜。每条带排名、名称和热度（搜索热榜为搜索量）。"
+        "en": "One of Douyin's hotspot boards, refreshed every few minutes: the overall hotspot board, the fastest-rising hotspots, the hot challenges, the most-searched words of the last 24 hours, the searches rising fastest, the hot content words, or one city's hotspots. Each entry with its rank, name and heat (search volume on the search boards).",
+        "zh": "抖音热点榜之一，每几分钟更新：热点总榜、上升热点榜、挑战热榜、近 24 小时搜索热榜、搜索飙升榜、热门内容词，或某个城市的热点榜。每条带排名、名称和热度（搜索类榜单为搜索量）。"
       },
       "params": [
         {
@@ -56780,12 +56783,25 @@
             "total",
             "rising",
             "challenges",
-            "searches"
+            "searches",
+            "rising_searches",
+            "words",
+            "city"
           ],
           "default": "total",
           "description": {
-            "en": "Which board: the overall hotspot board (the default), the fastest-rising hotspots, the hot challenges, or the most-searched words of the last 24 hours.",
-            "zh": "哪个榜：热点总榜（默认）、上升热点榜、挑战热榜，或近 24 小时搜索热榜。"
+            "en": "Which board: the overall hotspot board (the default), the fastest-rising hotspots, the hot challenges, the most-searched words of the last 24 hours, the searches rising fastest, the hot content words, or the hotspots of the city given in city.",
+            "zh": "哪个榜：热点总榜（默认）、上升热点榜、挑战热榜、近 24 小时搜索热榜、搜索飙升榜、热门内容词，或 city 指定城市的热点榜。"
+          }
+        },
+        {
+          "name": "city",
+          "type": "string",
+          "required": false,
+          "example": "杭州",
+          "description": {
+            "en": "With board=city: the city as Douyin names it (北京, 杭州) or its six-digit code (110000).",
+            "zh": "board=city 时用：城市名（如北京、杭州）或六位城市代码（如 110000）。"
           }
         },
         {
@@ -56851,11 +56867,13 @@
       "aliases": {
         "en": [
           "douyin hot hashtags",
-          "douyin topic ranking"
+          "douyin topic ranking",
+          "douyin rising hashtags"
         ],
         "zh": [
           "抖音热门话题",
-          "抖音话题榜"
+          "抖音话题榜",
+          "抖音飙升话题"
         ]
       },
       "category": "social",
@@ -56876,10 +56894,24 @@
         "zh": "抖音话题热榜"
       },
       "summary": {
-        "en": "Douyin's hashtag board for the last 24 hours, hottest first: hashtag ID and name, total plays, videos posted, the board's heat score and average plays per video.",
-        "zh": "抖音近 24 小时话题热榜，按热度排：话题 ID 和名称、总播放、投稿数、榜单热度值和平均每条播放。"
+        "en": "Douyin's hashtag board for the last 24 hours, hottest first, or (board=rising) the hashtags rising fastest: hashtag ID and name, total plays, videos posted, the board's heat score and average plays per video.",
+        "zh": "抖音近 24 小时话题热榜，按热度排，或（board=rising）上升最快的话题：话题 ID 和名称、总播放、投稿数、榜单热度值和平均每条播放。"
       },
       "params": [
+        {
+          "name": "board",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "hot",
+            "rising"
+          ],
+          "default": "hot",
+          "description": {
+            "en": "Which board: the hot hashtags (the default) or the ones rising fastest.",
+            "zh": "哪个榜：热门话题（默认）或上升最快的话题。"
+          }
+        },
         {
           "name": "cursor",
           "type": "string",
@@ -58217,7 +58249,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -58310,7 +58342,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -58671,7 +58703,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -58897,7 +58929,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -58989,7 +59021,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -59109,7 +59141,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -59231,7 +59263,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -59563,7 +59595,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -59654,7 +59686,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -60583,7 +60615,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -60700,7 +60732,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -60977,7 +61009,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -61364,7 +61396,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -61455,7 +61487,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -61769,7 +61801,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -61874,7 +61906,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -61978,7 +62010,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -62069,7 +62101,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -62365,7 +62397,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -62456,7 +62488,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -70609,7 +70641,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -77236,7 +77268,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -80824,7 +80856,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -80976,7 +81008,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -81143,7 +81175,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -81285,7 +81317,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -81427,7 +81459,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -81582,7 +81614,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -82035,7 +82067,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -85339,7 +85371,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -85437,7 +85469,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -85553,7 +85585,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -86318,7 +86350,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -86599,7 +86631,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -86711,7 +86743,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -87212,7 +87244,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -93010,7 +93042,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -93109,7 +93141,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -93194,7 +93226,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -93383,7 +93415,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -93673,7 +93705,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -94070,7 +94102,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -94165,7 +94197,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -94486,7 +94518,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -94598,7 +94630,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -94727,7 +94759,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -94839,7 +94871,7 @@
             "standard",
             "full"
           ],
-          "default": "standard",
+          "default": "full",
           "description": {
             "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
             "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
@@ -94868,6 +94900,1286 @@
         "tiktok.users.milestones.get"
       ],
       "path": "/v1/tiktok/history/user_milestones"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin video comment keywords",
+        "zh": "抖音视频评论关键词"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin comment word cloud",
+          "douyin comment keywords"
+        ],
+        "zh": [
+          "抖音评论词云",
+          "抖音评论高频词",
+          "抖音评论关键词"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": 600,
+      "paused": false,
+      "id": "douyin.list.video_comment_keywords",
+      "platform": "douyin",
+      "object": "trend",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin video comment keywords",
+        "zh": "抖音视频评论关键词"
+      },
+      "summary": {
+        "en": "The words that come up most in a Douyin video's comments, by video ID, heaviest first, as Douyin's 热点宝 counts them: each word with its weight. The comments themselves are not included; douyin.videos.comments.list gives them.",
+        "zh": "按视频 ID 取这条抖音视频评论里出现最多的词，按权重从高到低，取自抖音热点宝的统计：每个词带权重。不含评论原文，评论用 douyin.videos.comments.list 取。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "7717178902385846710",
+          "description": {
+            "en": "The video ID (digits).",
+            "zh": "视频 ID（一串数字）。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "word-of-mouth",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.videos.comment_keywords.list"
+      ],
+      "path": "/v1/douyin/list/video_comment_keywords"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin video bullet comments",
+        "zh": "抖音视频弹幕"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin danmaku",
+          "douyin video barrage"
+        ],
+        "zh": [
+          "抖音弹幕",
+          "抖音视频弹幕列表"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.list.video_danmaku",
+      "platform": "douyin",
+      "object": "danmaku",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin video bullet comments",
+        "zh": "抖音视频弹幕"
+      },
+      "summary": {
+        "en": "A Douyin video's bullet comments (danmaku) by video ID, newest first, a page at a time: the text, the second of the video it shows at, its likes and when it was sent. Senders are not included.",
+        "zh": "按视频 ID 取抖音视频的弹幕，从新到旧，一页一页取：弹幕内容、出现在视频第几秒、点赞数和发送时间，不含发送者。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "7545659154417896746",
+          "description": {
+            "en": "The video ID (digits).",
+            "zh": "视频 ID（一串数字）。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "word-of-mouth",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.videos.danmaku.list"
+      ],
+      "path": "/v1/douyin/list/video_danmaku"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin trending effects",
+        "zh": "抖音热门道具榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin hot effects",
+          "douyin popular filters",
+          "douyin props ranking"
+        ],
+        "zh": [
+          "抖音道具榜",
+          "抖音热门特效",
+          "抖音热门道具"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": 600,
+      "paused": false,
+      "id": "douyin.trending.props",
+      "platform": "douyin",
+      "object": "trend",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin trending effects",
+        "zh": "抖音热门道具榜"
+      },
+      "summary": {
+        "en": "The effects (props) Douyin creators shoot with most, 20 a board, from Douyin's creator center: each effect's name, and in ext its ID, the videos posted with it, shoots, impressions, likes and saves; heat is the plays of those videos. By category, sorted by plays, videos, impressions or saves, over the last day, week or month.",
+        "zh": "抖音创作者中心的热门道具榜，每榜 20 个：道具名称，ext 里有道具 ID、用它发布的视频数、拍摄次数、曝光、点赞和收藏；热度是这些视频的播放量。可按类目筛选，按播放、投稿、曝光或收藏排序，看近一天、一周或一个月。"
+      },
+      "params": [
+        {
+          "name": "category",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "all",
+            "food",
+            "travel",
+            "lifestyle",
+            "cars",
+            "tech",
+            "games",
+            "anime",
+            "entertainment",
+            "celebrities",
+            "sports",
+            "education",
+            "campus",
+            "government",
+            "fashion",
+            "talent",
+            "finance",
+            "everyday",
+            "animals",
+            "image_posts",
+            "skits",
+            "parenting",
+            "rural",
+            "creative",
+            "outdoors",
+            "charity"
+          ],
+          "default": "all",
+          "description": {
+            "en": "Which category: all (the default), food, travel, lifestyle, cars, tech, games, anime, entertainment, celebrities, sports, education, campus, government, fashion, talent, finance, everyday clips, animals and plants, image posts, skits, parenting, rural life, creative, outdoors or charity.",
+            "zh": "哪个类目：全部（默认）、美食、旅行、泛生活、汽车、科技、游戏、二次元、娱乐、明星、体育、文化教育、校园、政务、时尚、才艺、财经、随拍、动植物、图文控、剧情、亲子、三农、创意、户外或公益。"
+          }
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "views",
+            "videos",
+            "impressions",
+            "favorites"
+          ],
+          "default": "views",
+          "description": {
+            "en": "Sort by the plays of the videos made with it (the default), the videos posted, impressions or saves.",
+            "zh": "排序：按用它拍的视频的播放量（默认）、投稿数、曝光或收藏。"
+          }
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "day",
+            "week",
+            "month"
+          ],
+          "default": "day",
+          "description": {
+            "en": "Over the last 24 hours (the default), 7 days or 30 days.",
+            "zh": "时间范围：近 24 小时（默认）、7 天或 30 天。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.props.trending"
+      ],
+      "path": "/v1/douyin/trending/props"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin brand boards",
+        "zh": "抖音品牌热榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin brand ranking",
+          "douyin top brands"
+        ],
+        "zh": [
+          "抖音品牌榜",
+          "抖音品牌热度榜",
+          "抖音品牌排行"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": 600,
+      "paused": false,
+      "id": "douyin.trending.brands",
+      "platform": "douyin",
+      "object": "trend",
+      "list": true,
+      "pageSize": 30,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin brand boards",
+        "zh": "抖音品牌热榜"
+      },
+      "summary": {
+        "en": "Douyin's brand board for one category, 30 brands by heat: rank, brand name and heat, with the change in heat and rank, the logo and the brand's official Douyin account where it has one (url, and ext.account_id, the sec_uid douyin.users.get takes).",
+        "zh": "按类目取抖音品牌热榜，每榜 30 个品牌，按热度排：排名、品牌名和热度，以及热度和排名的变化、logo 和品牌的抖音官方账号（有的话：url，以及 ext.account_id，即 douyin.users.get 用的 sec_uid）。"
+      },
+      "params": [
+        {
+          "name": "category",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "cars",
+            "phones",
+            "beauty",
+            "luxury",
+            "food_drinks",
+            "appliances",
+            "fashion",
+            "baby",
+            "household",
+            "games",
+            "health",
+            "restaurants",
+            "travel"
+          ],
+          "default": "cars",
+          "description": {
+            "en": "Which category: cars (the default), phones, beauty, luxury, food and drinks, home appliances, clothing and shoes, mother and baby, household care, games, health, restaurants, or hotels and travel.",
+            "zh": "哪个类目：汽车（默认）、手机、美妆、奢侈品、食品饮料、家用电器、服饰鞋帽、母婴、日化、游戏、大健康、餐饮或酒旅。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "trend-research"
+      ],
+      "previousIds": [
+        "douyin.brands.trending"
+      ],
+      "path": "/v1/douyin/trending/brands"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0.0025",
+      "short": {
+        "en": "Douyin hashtag detail",
+        "zh": "抖音话题详情"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin challenge detail",
+          "douyin hashtag views"
+        ],
+        "zh": [
+          "抖音话题信息",
+          "抖音话题播放量",
+          "抖音挑战详情"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.get.hashtag",
+      "platform": "douyin",
+      "object": "topic",
+      "list": false,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin hashtag detail",
+        "zh": "抖音话题详情"
+      },
+      "summary": {
+        "en": "A Douyin hashtag by its ID: name, description, total views, how many people have joined it, and its cover; douyin.hashtags.videos.list gives its videos.",
+        "zh": "按话题 ID 取一个抖音话题：名称、简介、总播放量、参与人数和封面；话题下的视频用 douyin.hashtags.videos.list 取。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "1575791821492238",
+          "description": {
+            "en": "The hashtag ID (digits): a video's text_extra hashtag_id, or the number in a douyin.com/hashtag/… link.",
+            "zh": "话题 ID（一串数字）：视频 text_extra 里的 hashtag_id，或 douyin.com/hashtag/… 链接里的数字。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.hashtags.get"
+      ],
+      "path": "/v1/douyin/get/hashtag"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin account's short dramas",
+        "zh": "抖音账号的短剧"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin creator short dramas",
+          "douyin playlets by account"
+        ],
+        "zh": [
+          "抖音作者短剧",
+          "抖音账号短剧列表",
+          "抖音短剧作品"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.list.user_series",
+      "platform": "douyin",
+      "object": "channels_collection",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin account's short dramas",
+        "zh": "抖音账号的短剧"
+      },
+      "summary": {
+        "en": "The short dramas (短剧) a Douyin account has published: each drama's ID, name, description, cover, episodes so far and in total, plays, status and when it was created. douyin.series.videos.list gives a drama's episodes.",
+        "zh": "取一个抖音账号发布的短剧：每部的 ID、名称、简介、封面、已更新集数和总集数、播放量、状态和创建时间。每部的剧集用 douyin.series.videos.list 取。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "MS4wLjABAAAAxKtExlVPfMALHjIWbFLJ1HhhJUebELJXNU6UQw42-kY",
+          "description": {
+            "en": "The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link.",
+            "zh": "账号 ID：sec_uid（MS4wLjAB 开头），和 douyin.users.get 用的一样，也就是主页链接 douyin.com/user/ 后面那段。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "douyin.users.series.list"
+      ],
+      "path": "/v1/douyin/list/user_series"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin account's collections",
+        "zh": "抖音账号的合集"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin creator playlists",
+          "douyin mixes by account"
+        ],
+        "zh": [
+          "抖音作者合集",
+          "抖音账号合集列表"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.list.user_mixes",
+      "platform": "douyin",
+      "object": "channels_collection",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin account's collections",
+        "zh": "抖音账号的合集"
+      },
+      "summary": {
+        "en": "The collections (合集) a Douyin account has made: each collection's ID, name, description, cover, episodes, plays and when it was created and last updated. douyin.mixes.videos.list gives a collection's videos.",
+        "zh": "取一个抖音账号建的合集：每个合集的 ID、名称、简介、封面、集数、播放量，以及创建和最近更新时间。合集里的视频用 douyin.mixes.videos.list 取。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "MS4wLjABAAAA9amfVS5taLxREK7GB4URQnro_NcbwLTNqwFIK5TC0pk",
+          "description": {
+            "en": "The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link.",
+            "zh": "账号 ID：sec_uid（MS4wLjAB 开头），和 douyin.users.get 用的一样，也就是主页链接 douyin.com/user/ 后面那段。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "douyin.users.mixes.list"
+      ],
+      "path": "/v1/douyin/list/user_mixes"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin recommended videos",
+        "zh": "抖音推荐视频"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin feed",
+          "douyin for you videos",
+          "douyin channel videos"
+        ],
+        "zh": [
+          "抖音推荐流",
+          "抖音首页推荐",
+          "抖音频道视频"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.list.recommended_videos",
+      "platform": "douyin",
+      "object": "post",
+      "list": true,
+      "pageSize": 16,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin recommended videos",
+        "zh": "抖音推荐视频"
+      },
+      "summary": {
+        "en": "The videos Douyin's web app recommends on its home page or in one of its channels (food, music, anime, games, knowledge), a new set on each page: caption, author, likes, comments, shares, saves and time posted. Not personal: what Douyin shows a visitor who is not signed in.",
+        "zh": "抖音网页版首页或某个频道（美食、音乐、二次元、游戏、知识）推荐的视频，每翻一页换一批：文案、作者、点赞、评论、分享、收藏和发布时间。推荐不针对个人，是抖音给未登录访客看的内容。"
+      },
+      "params": [
+        {
+          "name": "channel",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "home",
+            "food",
+            "music",
+            "anime",
+            "games",
+            "knowledge"
+          ],
+          "default": "home",
+          "description": {
+            "en": "Which feed: the home page (the default), food, music, anime, games or knowledge.",
+            "zh": "哪个推荐流：首页（默认）、美食、音乐、二次元、游戏或知识。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.videos.recommended.list"
+      ],
+      "path": "/v1/douyin/list/recommended_videos"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0035",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0035",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin index: creators like this one",
+        "zh": "抖音巨量算数相似达人"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin similar creators",
+          "douyin lookalike influencers"
+        ],
+        "zh": [
+          "抖音相似达人",
+          "巨量算数相似达人",
+          "抖音同类达人"
+        ]
+      },
+      "category": "creator",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.related.index_creators",
+      "platform": "douyin",
+      "object": "creator",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.0035",
+      "title": {
+        "en": "Douyin index: creators like this one",
+        "zh": "抖音巨量算数相似达人"
+      },
+      "summary": {
+        "en": "Up to 20 Douyin creators like a given one, by the numeric uid, as 巨量算数 matches them, closest first: name, avatar, account ID (sec_uid) and profile link, Douyin handle, followers and content categories, with likes and videos in ext.",
+        "zh": "按抖音数字 uid 取巨量算数给出的相似达人，最多 20 位，最像的在前：昵称、头像、账号 ID（sec_uid）和主页链接、抖音号、粉丝数和内容类目，获赞和作品数在 ext 里。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "3100268042915212",
+          "description": {
+            "en": "The creator's numeric Douyin uid. Not the MS4w… sec_uid and not the Douyin handle: it is ext.uid in douyin.users.get with view=full.",
+            "zh": "达人的抖音数字 uid。不是 MS4w 开头的 sec_uid，也不是抖音号：它在 douyin.users.get（view=full）返回的 ext.uid 里。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "creator-discovery"
+      ],
+      "previousIds": [
+        "douyin.index.creators.similar"
+      ],
+      "path": "/v1/douyin/related/index_creators"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Hashtags a Douyin account's fans watch",
+        "zh": "抖音账号粉丝爱看的话题"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin audience interests",
+          "douyin fan interest topics"
+        ],
+        "zh": [
+          "抖音粉丝兴趣话题",
+          "粉丝爱看的话题",
+          "抖音粉丝画像话题"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.list.user_fan_interest_topics",
+      "platform": "douyin",
+      "object": "topic",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Hashtags a Douyin account's fans watch",
+        "zh": "抖音账号粉丝爱看的话题"
+      },
+      "summary": {
+        "en": "The hashtags a Douyin account's fans watched most over the last 3 days, as Douyin's 热点宝 reads its audience: 20 hashtags with ID, name, total plays and videos posted, and in ext the average plays per video, cover and when each began. An aggregate of the whole audience; no fan is named or listed.",
+        "zh": "取一个抖音账号的粉丝近 3 天最爱看的话题，取自抖音热点宝的粉丝画像：20 个话题，带话题 ID、名称、总播放和投稿数，ext 里有平均每条播放、封面和创建时间。是整个粉丝群体的统计，不列出、也不含任何粉丝。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4",
+          "description": {
+            "en": "The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link.",
+            "zh": "账号 ID：sec_uid（MS4wLjAB 开头），和 douyin.users.get 用的一样，也就是主页链接 douyin.com/user/ 后面那段。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "creator-discovery",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "douyin.users.fans.interest_topics.list"
+      ],
+      "path": "/v1/douyin/list/user_fan_interest_topics"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Accounts a Douyin account's fans also follow",
+        "zh": "抖音账号粉丝还关注的账号"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin audience overlap",
+          "douyin fans also follow"
+        ],
+        "zh": [
+          "抖音粉丝还关注",
+          "粉丝重合账号",
+          "抖音粉丝画像账号"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.list.user_fan_interest_accounts",
+      "platform": "douyin",
+      "object": "account",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Accounts a Douyin account's fans also follow",
+        "zh": "抖音账号粉丝还关注的账号"
+      },
+      "summary": {
+        "en": "The accounts a Douyin account's fans also follow most, as Douyin's 热点宝 reads its audience: 20 accounts with ID (sec_uid), name, avatar, followers, likes and videos, and in ext the followers and likes they gained lately. An aggregate of the whole audience; no fan is named or listed.",
+        "zh": "取一个抖音账号的粉丝还关注最多的账号，取自抖音热点宝的粉丝画像：20 个账号，带账号 ID（sec_uid）、昵称、头像、粉丝数、获赞数和作品数，ext 里有近期新增粉丝和新增点赞。是整个粉丝群体的统计，不列出、也不含任何粉丝。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4",
+          "description": {
+            "en": "The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link.",
+            "zh": "账号 ID：sec_uid（MS4wLjAB 开头），和 douyin.users.get 用的一样，也就是主页链接 douyin.com/user/ 后面那段。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "creator-discovery",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "douyin.users.fans.interest_accounts.list"
+      ],
+      "path": "/v1/douyin/list/user_fan_interest_accounts"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "What a Douyin account's fans search",
+        "zh": "抖音账号粉丝搜索的词"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin audience searches",
+          "douyin fan search terms"
+        ],
+        "zh": [
+          "抖音粉丝搜索词",
+          "粉丝在搜什么",
+          "抖音粉丝画像搜索"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": 600,
+      "paused": false,
+      "id": "douyin.list.user_fan_interest_searches",
+      "platform": "douyin",
+      "object": "trend",
+      "list": true,
+      "pageSize": 100,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "What a Douyin account's fans search",
+        "zh": "抖音账号粉丝搜索的词"
+      },
+      "summary": {
+        "en": "What a Douyin account's fans searched for most on Douyin over the last 3 days, as 热点宝 reads its audience: up to 100 searches, each with its heat. An aggregate of the whole audience; no fan is named or listed.",
+        "zh": "取一个抖音账号的粉丝近 3 天在抖音上搜得最多的词，取自热点宝的粉丝画像：最多 100 个搜索词，每个带热度。是整个粉丝群体的统计，不列出、也不含任何粉丝。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4",
+          "description": {
+            "en": "The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link.",
+            "zh": "账号 ID：sec_uid（MS4wLjAB 开头），和 douyin.users.get 用的一样，也就是主页链接 douyin.com/user/ 后面那段。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "creator-discovery",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.users.fans.interest_searches.list"
+      ],
+      "path": "/v1/douyin/list/user_fan_interest_searches"
     }
   ]
 }

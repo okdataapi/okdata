@@ -1,7 +1,7 @@
 # okdata: social data API for AI agents and code
 
 Public data from TikTok, YouTube, Instagram, X, Reddit, Amazon, RedNote (Xiaohongshu), Douyin, WeChat and more for AI
-agents and code: 825 endpoints on 98 platforms, one key, pay per call, no platform accounts or cookies.
+agents and code: 836 endpoints on 98 platforms, one key, pay per call, no platform accounts or cookies.
 
 [Website](https://okdata.online/?src=gh-okdata) · [Get a key with free trial credit](https://okdata.online/signup/?src=gh-okdata) · [Remote MCP](https://okdata.online/mcp/?src=gh-okdata) · [Prices](https://okdata.online/pricing/?src=gh-okdata)
 
@@ -14,7 +14,7 @@ agents and code: 825 endpoints on 98 platforms, one key, pay per call, no platfo
 [okdata](https://okdata.online/?src=gh-okdata) reads public data from TikTok, YouTube, Instagram, X, Reddit, Amazon, Bluesky, Telegram,
 the Meta and Google ad libraries, Xiaohongshu (RedNote), Douyin, WeChat (Official Accounts, Channels and Search), Kuaishou,
 Bilibili, Weibo and Zhihu: posts, accounts, comments, hot lists, transcripts, creators and ads.
-825 endpoints on 98 platforms, one key, one response shape. You pay per call or per item returned, from $0.00033,
+836 endpoints on 98 platforms, one key, one response shape. You pay per call or per item returned, from $0.00033,
 with no subscription; the balance never expires. No platform accounts, cookies or QR logins on your side.
 
 This repository holds the source of the two SDKs and the command line, and the documents agents read (one
@@ -136,6 +136,9 @@ endpoint at its price; `read_more` returns the rest of a long answer for free. M
 - **Billing.** `meta.billing.amount` is what the call cost, in USD. Most endpoints charge per call; some charge per
   item returned, up to a fixed amount per call. One call is one page; the next page (`page.next_cursor` sent back
   as `cursor`) is a new call. What is and is not charged: [billing](https://okdata.online/docs/billing/?src=gh-okdata).
+- **No per-call price cap.** `maxPrice` / `max_price` / `--max-price` from older SDK and command line versions are
+  deprecated and ignored: code that passes them still runs, and nothing is sent for them. `maxSpend` / `max_spend` /
+  `--max-spend` caps a run of pages.
 - **Safe retries.** Send an `Idempotency-Key`. The same key and request within 24 hours replays the stored result
   for free, so resending a call whose answer never arrived is charged once. The SDKs and the command line do this
   for you.
@@ -162,7 +165,7 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 | [Meta Ad Library](docs/apis/meta.md) | 5 | $0.005 | Ads running on Facebook and Instagram, by keyword or advertiser. |
 | [Google](docs/apis/google.md) | 21 | $0.0035–$0.19 | Web search results, News, Images, Shopping and Maps places, and advertisers and their ads in the Ads Transparency Center. |
 | [Telegram](docs/apis/telegram.md) | 4 | $0.0025 | Public channels and their messages. |
-| [Douyin](docs/apis/douyin.md) | 60 | $0.0025–$0.06 | China’s TikTok: videos, accounts, comments, live rooms and the hot search board. |
+| [Douyin](docs/apis/douyin.md) | 71 | $0.0025–$0.06 | China’s TikTok: videos, accounts, comments, live rooms and the hot search board. |
 | [Xiaohongshu (RedNote)](docs/apis/xiaohongshu.md) | 36 | $0.016–$0.095 | Lifestyle notes, creators and what people search for. |
 | [WeChat Official Accounts](docs/apis/wechat_mp.md) | 14 | $0.022–$0.19 | Official Account articles and history, without a QR login. |
 | [Bilibili](docs/apis/bilibili.md) | 28 | $0.0025–$0.075 | Videos, comments, live rooms and the popular board. |
@@ -290,7 +293,7 @@ Questions and bugs: open an issue. MIT licence. okdata is not affiliated with an
 
 [okdata](https://okdata.online/zh/?src=gh-okdata) 是给 AI 智能体和代码用的社媒数据接口：抖音、小红书、微信（公众号、视频号、搜一搜）、
 快手、B站、微博、知乎、TikTok、X、YouTube、Instagram、Reddit、Telegram，以及 Meta 和 Google 的广告库，
-能查公开的内容、账号、评论、热榜、字幕、达人和广告。98 个平台、825 个接口，一个 key，同一种返回结构。
+能查公开的内容、账号、评论、热榜、字幕、达人和广告。98 个平台、836 个接口，一个 key，同一种返回结构。
 按次或按返回条数付费，最低 $0.00033，不用订阅，余额不过期。你这边不需要平台账号、Cookie，也不用扫码。
 
 这个仓库放的是两个 SDK 和命令行工具的源码，以及给智能体读的文档（每个接口一页中英文 Markdown、`llms.txt`、
@@ -357,6 +360,8 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 
 - **扣费**：`meta.billing.amount` 就是这次花的钱（美元）。大多数接口按次计费，少数按返回条数计费、每次有封顶。
   一次调用一页，翻页是新的一次调用。哪些调用计费见[计费说明](https://okdata.online/zh/docs/billing/?src=gh-okdata)。
+- **没有单次限价**：旧版 SDK 和命令行里的 `maxPrice` / `max_price` / `--max-price` 已弃用，传了也会被忽略，老代码照常能跑。
+  翻多页时用 `maxSpend` / `max_spend` / `--max-spend` 控制总花费。
 - **安全重试**：带上 `Idempotency-Key`，24 小时内同一个 key、同一个请求直接返回上次的结果，不再扣费；没收到结果时重发，只扣一次。SDK 和命令行都会自动带。
 - **省 token**：`view=compact` 去掉空字段，`fields=id,text,metrics.likes` 只要需要的字段。
 - **错误**：返回 `code`、`charged`（是否扣费）、`retry`（要不要重试），见 [docs/zh/errors.md](docs/zh/errors.md)。
@@ -370,7 +375,7 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 <!-- okdata:platforms:zh:start -->
 | 平台 | 接口数 | 单价 | 能查什么 |
 |---|---|---|---|
-| [抖音](docs/zh/apis/douyin.md) | 60 | $0.0025–$0.06 | 视频、账号、评论、直播和热搜榜。 |
+| [抖音](docs/zh/apis/douyin.md) | 71 | $0.0025–$0.06 | 视频、账号、评论、直播和热搜榜。 |
 | [小红书](docs/zh/apis/xiaohongshu.md) | 36 | $0.016–$0.095 | 笔记、博主和大家在搜什么。 |
 | [微信公众号](docs/zh/apis/wechat_mp.md) | 14 | $0.022–$0.19 | 公众号文章和历史文章，不用扫码。 |
 | [B站](docs/zh/apis/bilibili.md) | 28 | $0.0025–$0.075 | 视频、评论、直播和热门榜。 |

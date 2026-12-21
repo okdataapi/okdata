@@ -23,7 +23,7 @@
 | `filters` | string | 否 |  | 可选，用逗号分隔：brand（品牌）、free_shipping（包邮）、fast_delivery_48h（48 小时发货）、super_factory（超级工厂），给几个就要同时满足。（例：`free_shipping`） |
 | `sort` | string: default / sales_desc / price_asc / price_desc | 否 | `default` | 综合排序（默认）、销量从高到低、价格从低到高或从高到低；只有传了 category_id 才能用。 |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
-| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `view` | string: brief / compact / standard / full | 否 | `full` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
 cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs/requests/)。

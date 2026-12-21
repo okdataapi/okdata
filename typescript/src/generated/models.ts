@@ -789,13 +789,13 @@ export interface LiveRoom {
 }
 
 export interface LiveStreamer {
-  /** The streamer's ID on the board's source: the Xingtu creator ID on Douyin (what douyin.live.streamers.metrics takes), the user ID on TikTok. */
+  /** The streamer's ID on the board's source: the Xingtu creator ID on Douyin (what douyin.xingtu.creators.get takes), the user ID on TikTok. */
   id: string;
   /** The streamer's page, where there is one. */
   url: string | null;
   /** Handle, where the board gives one. */
   username: string | null;
-  /** Display name; null where the platform gives none (douyin.live.streamers.metrics). */
+  /** Display name; null where the platform gives none. */
   name: string | null;
   /** Avatar image URL. (view=standard and up) */
   avatar_url?: string | null;

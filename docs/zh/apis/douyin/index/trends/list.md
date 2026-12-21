@@ -1,6 +1,6 @@
 # 抖音巨量算数实时热点 API
 
-> 巨量算数的实时热点榜或飙升热点榜，各约 30 条：名次、热点和热点指数（热度）。热点指数是平台算出的分，不是次数。
+> 巨量算数的实时热点榜或飙升热点榜，各约 30 条：名次、热点和热点指数（热度）。热点指数是平台算出的分，不是次数。board=keywords 给它的 20 个热门关键词，带指数（热度），增长在 ext 里；board=recommended 给它推荐的几个词，没有指数。
 
 网页版：https://okdata.online/zh/apis/douyin/index/trends/list/
 
@@ -19,7 +19,7 @@
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
-| `board` | string: topics / rising | 否 | `topics` | 哪个榜：实时热点（默认）或飙升热点。 |
+| `board` | string: topics / rising / keywords / recommended | 否 | `topics` | 哪个榜：实时热点（默认）、飙升热点、热门关键词或推荐词。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -228,3 +228,14 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音合集视频](https://okdata.online/zh/apis/douyin/mixes/videos/list/)：$0.0025/次 · 每页约 15 条视频
 - [抖音短剧详情](https://okdata.online/zh/apis/douyin/series/get/)：$0.0025/次
 - [抖音短剧分集](https://okdata.online/zh/apis/douyin/series/videos/list/)：$0.0025/次 · 每页约 15 条视频
+- [抖音视频评论关键词](https://okdata.online/zh/apis/douyin/videos/comment_keywords/list/)：$0.0025/次 · 每页约 20 条榜单
+- [抖音视频弹幕](https://okdata.online/zh/apis/douyin/videos/danmaku/list/)：$0.0025/次 · 每页约 50 条结果
+- [抖音热门道具榜](https://okdata.online/zh/apis/douyin/props/trending/)：$0.0025/次 · 每页约 20 条榜单
+- [抖音品牌热榜](https://okdata.online/zh/apis/douyin/brands/trending/)：$0.0025/次 · 每页约 30 条榜单
+- [抖音话题详情](https://okdata.online/zh/apis/douyin/hashtags/get/)：$0.0025/次
+- [抖音账号的短剧](https://okdata.online/zh/apis/douyin/users/series/list/)：$0.0025/次 · 每页约 20 条结果
+- [抖音账号的合集](https://okdata.online/zh/apis/douyin/users/mixes/list/)：$0.0025/次 · 每页约 20 条结果
+- [抖音推荐视频](https://okdata.online/zh/apis/douyin/videos/recommended/list/)：$0.0025/次 · 每页约 16 条帖子
+- [抖音巨量算数相似达人](https://okdata.online/zh/apis/douyin/index/creators/similar/)：$0.0035/次 · 每页约 20 位达人
+- [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list/)：$0.0025/次 · 每页约 20 条结果
+- [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list/)：$0.0025/次 · 每页约 100 条榜单

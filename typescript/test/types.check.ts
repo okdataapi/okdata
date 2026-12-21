@@ -22,8 +22,9 @@ export async function checks(): Promise<void> {
   const web: Item<unknown> = await ok.google.search({ query: 'x' });
   const advertisers = await ok.google.search.advertisers({ query: 'x' });
   void [old, oldCall, oldParams, oldBatch, web, advertisers];
-  // @ts-expect-error maxPrice is gone: okdata no longer caps a call's price
+  // maxPrice is deprecated and ignored, but code written for an older SDK still compiles.
   await ok.douyin.search.videos({ query: 'x', maxPrice: '0.05' });
+  await ok.douyin.videos.search({ query: 'x', maxPrice: 0.05 });
 
   // The README's examples.
   for (const row of page.items) console.log(row.id, row.metrics.likes, row.text.slice(0, 60));

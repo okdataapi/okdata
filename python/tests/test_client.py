@@ -1,11 +1,12 @@
 from __future__ import annotations
 
+import asyncio
 import re
 from typing import List
 
 import pytest
 
-from okdata import ALIASES, Batch, Item, OkData, OkDataConnectionError, OkDataError, Page, endpoint
+from okdata import ALIASES, AsyncOkData, Batch, Item, OkData, OkDataConnectionError, OkDataError, Page, endpoint
 
 from .conftest import KEY
 from .mock_api import MockApi, Reply, api_error, batch_body, error_reply, item_body, page_body, plain_body
@@ -40,13 +41,31 @@ def test_brief_view_is_sent(ok: OkData, api: MockApi) -> None:
     assert api.seen[0].query["view"] == "brief"
 
 
-def test_no_price_cap_is_sent(ok: OkData, api: MockApi) -> None:
+def test_max_price_from_older_code_is_ignored_with_a_deprecation_warning(ok: OkData, api: MockApi) -> None:
+    api.handle(lambda req, n: Reply(body=page_body([{"id": "1"}], None) if req.path == "/v1/douyin/search/videos" else item_body({"id": "1"})))
+    with pytest.warns(DeprecationWarning, match="max_price is deprecated and ignored") as caught:
+        ok.x.get.post(id="1", max_price="0.05")  # a typed method
+        ok.x.posts.get(id="1", max_price="0.05")  # an alias
+        ok.call("x.get.post", id="1", max_price="0.05")  # by id
+        list(ok.pages("douyin.search.videos", {"query": "x", "max_price": "0.05"}, max_pages=1))
+    assert [w.filename for w in caught] == [__file__] * 4  # pointed at the caller's line
+    assert len(api.seen) == 4
+    assert all("x-max-price" not in s.headers and "max_price" not in s.query for s in api.seen)
+    assert api.seen[0].query == {"id": "1"}
+
+
+def test_max_price_on_the_async_client_is_ignored_with_a_deprecation_warning(api: MockApi) -> None:
     api.handle(lambda req, n: Reply(body=item_body({"id": "1"})))
-    ok.call("x.get.post", id="1850000000000000000", max_price="0.05")  # from older code: left out
-    assert "x-max-price" not in api.seen[0].headers
-    assert api.seen[0].query == {"id": "1850000000000000000"}
-    with pytest.raises(TypeError):
-        ok.x.get.post(id="1", max_price="0.05")  # type: ignore[call-arg]
+
+    async def run() -> None:
+        async with AsyncOkData(KEY, base_url=api.url) as aok:
+            await aok.x.get.post(id="1", max_price="0.05")
+            await aok.call("x.get.post", id="1", max_price="0.05")
+
+    with pytest.warns(DeprecationWarning, match="max_price") as caught:
+        asyncio.run(run())
+    assert len(caught) == 2 and all(w.filename == __file__ for w in caught)
+    assert all("x-max-price" not in s.headers and "max_price" not in s.query for s in api.seen)
 
 
 def test_previous_ids_are_aliases_of_the_public_ids(ok: OkData, api: MockApi) -> None:

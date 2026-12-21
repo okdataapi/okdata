@@ -4,6 +4,7 @@ that takes one. view and fields ride along."""
 from __future__ import annotations
 
 import re
+import warnings
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Mapping, Optional, Sequence, Tuple, Union
 
@@ -52,10 +53,22 @@ def _is_list(value: Any) -> bool:
     return isinstance(value, (list, tuple))
 
 
+MAX_PRICE_IGNORED = (
+    "max_price is deprecated and ignored: okdata no longer caps the price of one call (since 2026-12-11). "
+    "Leave it out; max_spend on pages() and items() caps a run of pages."
+)
+
+
+def warn_if_max_price(params: Mapping[str, Any]) -> None:
+    """A DeprecationWarning, pointed at the caller of the public method that calls this, when params has max_price."""
+    if params.get("max_price") is not None:
+        warnings.warn(MAX_PRICE_IGNORED, DeprecationWarning, stacklevel=3)
+
+
 def build_request(endpoint_id: str, info: Optional[EndpointInfo], params: Mapping[str, Any]) -> HttpRequest:
     values: Dict[str, Any] = {k: v for k, v in params.items() if v is not None}
-    # max_price is left out: okdata stopped capping a call's price (2026-12-11) and ignores it, so code
-    # written for an older SDK keeps working.
+    # max_price is left out, never sent: okdata stopped capping a call's price (2026-12-11) and ignores
+    # it, so code written for an older SDK keeps working (deprecated; the public methods warn).
     values.pop("max_price", None)
     view = values.pop("view", None)
     fields = values.pop("fields", None)

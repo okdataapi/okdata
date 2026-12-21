@@ -47,3 +47,7 @@
 - [Pinterest 热门搜索词](https://okdata.online/zh/apis/pinterest/keywords/trending/) (`pinterest.trending.keywords`): $0.095/次 · 每页约 50 条榜单
 - [阿里巴巴国际站热门搜索](https://okdata.online/zh/apis/alibaba_intl/trends/list/) (`alibaba_intl.list.trends`): $0.007/次 · 每页约 18 条榜单
 - [拼多多热搜词](https://okdata.online/zh/apis/pinduoduo/trends/list/) (`pinduoduo.list.trends`): $0.007/次 · 每页约 20 条榜单
+- [抖音视频评论关键词](https://okdata.online/zh/apis/douyin/videos/comment_keywords/list/) (`douyin.list.video_comment_keywords`): $0.0025/次 · 每页约 20 条榜单
+- [抖音热门道具榜](https://okdata.online/zh/apis/douyin/props/trending/) (`douyin.trending.props`): $0.0025/次 · 每页约 20 条榜单
+- [抖音品牌热榜](https://okdata.online/zh/apis/douyin/brands/trending/) (`douyin.trending.brands`): $0.0025/次 · 每页约 30 条榜单
+- [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list/) (`douyin.list.user_fan_interest_searches`): $0.0025/次 · 每页约 100 条榜单

@@ -40,12 +40,17 @@ describe('requests', () => {
     expect(page.idempotencyKey).toBe(req.headers['idempotency-key']);
   });
 
-  it('sends no price cap: maxPrice and max_price from older code are left out', async () => {
+  it('accepts maxPrice from older code (deprecated) and ignores it: typed methods, aliases and call() send no price cap', async () => {
     api.handle(() => ({ body: itemBody({ id: '1' }) }));
-    await client().call('x.get.post', { id: '1850000000000000000', maxPrice: '0.05', max_price: '0.05' });
-    const req = api.seen[0]!;
-    expect(req.headers['x-max-price']).toBeUndefined();
-    expect(Object.fromEntries(req.query)).toEqual({ id: '1850000000000000000' });
+    const ok = client();
+    await ok.x.get.post({ id: '1850000000000000000', maxPrice: '0.05' });
+    await ok.x.posts.get({ id: '1850000000000000000', maxPrice: 0.05 });
+    await ok.call('x.get.post', { id: '1850000000000000000', maxPrice: '0.05', max_price: '0.05' });
+    expect(api.seen).toHaveLength(3);
+    for (const req of api.seen) {
+      expect(req.headers['x-max-price']).toBeUndefined();
+      expect(Object.fromEntries(req.query)).toEqual({ id: '1850000000000000000' });
+    }
   });
 
   it('keeps the ids endpoints had before: methods, call() and pages() by an alias go to the public path', async () => {

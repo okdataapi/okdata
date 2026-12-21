@@ -1,6 +1,6 @@
 # Connect okdata in this agent
 
-> You are an AI agent and a person wants you to use okdata: public data from 98 social and content platforms, 825 endpoints behind one key, paid per call from $0.00033. Work through the four steps in order. If one fails, stop and tell the person which step and why.
+> You are an AI agent and a person wants you to use okdata: public data from 98 social and content platforms, 836 endpoints behind one key, paid per call from $0.00033. Work through the four steps in order. If one fails, stop and tell the person which step and why.
 
 中文版在本文件后半部分，也可单独读：https://okdata.online/zh/agents.md
 
@@ -96,13 +96,13 @@ The server has 6 tools:
 - No key needed: [catalog](https://api.okdata.online/v1/catalog) and [status](https://api.okdata.online/v1/catalog/status)
 - [Agent skills](https://okdata.online/.well-known/agent-skills/index.json), [MCP server card](https://okdata.online/.well-known/mcp/server-card.json), [API catalog](https://okdata.online/.well-known/api-catalog), [AI catalog](https://okdata.online/.well-known/ai-catalog.json)
 
-Generated from catalog 7ab0e0cc0cbe45af, price book fb583dd2a224300a.
+Generated from catalog 631c86ad0b9629a6, price book 2755f11a98d7b322.
 
 ---
 
 ## 在这个 agent 里接入 okdata
 
-> 你是一个 AI agent，有人想让你用上 okdata：98 个社媒和内容平台的公开数据，一把 Key 调 825 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
+> 你是一个 AI agent，有人想让你用上 okdata：98 个社媒和内容平台的公开数据，一把 Key 调 836 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
 
 ### 1. 保存 Key
 
@@ -196,4 +196,4 @@ bearer_token_env_var = "OKDATA_API_KEY"
 - 不需要 Key：[接口目录](https://api.okdata.online/v1/catalog)和[服务状态](https://api.okdata.online/v1/catalog/status)
 - [Agent Skills](https://okdata.online/.well-known/agent-skills/index.json)、[MCP 服务卡片](https://okdata.online/.well-known/mcp/server-card.json)、[API 目录](https://okdata.online/.well-known/api-catalog)、[AI 目录](https://okdata.online/.well-known/ai-catalog.json)
 
-根据接口目录 7ab0e0cc0cbe45af、价目表 fb583dd2a224300a 生成。
+根据接口目录 631c86ad0b9629a6、价目表 2755f11a98d7b322 生成。

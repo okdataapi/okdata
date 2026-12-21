@@ -46,3 +46,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pinterest trend reports](https://okdata.online/apis/pinterest/trend_reports/list/) (`pinterest.list.trend_reports`): $0.0025 per call · about 10 results per page
 - [Pinterest trending topics](https://okdata.online/apis/pinterest/topics/trending/) (`pinterest.trending.topics`): $0.0025 per call · about 10 results per page
 - [Lobsters tags](https://okdata.online/apis/lobsters/tags/list/) (`lobsters.list.tags`): $0.007 per call · about 120 results per page
+- [Douyin hashtag detail](https://okdata.online/apis/douyin/hashtags/get/) (`douyin.get.hashtag`): $0.0025 per call
+- [Hashtags a Douyin account's fans watch](https://okdata.online/apis/douyin/users/fans/interest_topics/list/) (`douyin.list.user_fan_interest_topics`): $0.0025 per call · about 20 results per page

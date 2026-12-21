@@ -1,7 +1,7 @@
 # okdata command line
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 825 endpoints on 98
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 836 endpoints on 98
 platforms behind one key. This command finds and calls them from a terminal or an agent's shell, logs in
 with a browser link, checks your balance, and sets up the okdata MCP server in Claude Code, Cursor or Codex.
 You need no platform accounts, cookies or QR logins.
@@ -56,7 +56,7 @@ instead. The agent looks up an endpoint and its price for free; only the data ca
 
 ## 中文
 
-okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 98 个平台、825 个接口；新 key 自带 $0.20 试用额度。
+okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 98 个平台、836 个接口；新 key 自带 $0.20 试用额度。
 
 一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、
@@ -108,7 +108,7 @@ npx okdata call xiaohongshu.search.pgy_creators query=露营 sort=most_reads
 | `okdata find <words…>` | free, no key | Endpoints for plain words, English or 中文. A platform named in the words (or `--platform`) limits the search to it; `--category`, `--limit`. |
 | `okdata show <id>` | free, no key | Parameters, price, paging, an example call and the docs link. `--lang zh` for Chinese. |
 | `okdata call <id> name=value…` | charged | One call. `--view compact\|standard\|full`, `--fields id,text`, `--idempotency-key K`, `--out items.jsonl`, `--source S`, `--end-user U`. |
-| `okdata call … --pages N --max-spend X` | charged | Follow `next_cursor` for up to N pages, stopping before the total could pass X dollars. |
+| `okdata call … --pages N --max-spend X` | charged | Follow `next_cursor` for up to N pages, stopping before the total could pass X dollars. `--max-price` from older scripts is deprecated and ignored, with a one-line note. |
 | `okdata more <request_id>` | free | A call's kept result again (24 h), in any `--view` / `--fields`; `--receipt` shows the call record (status, charge). |
 | `okdata balance` | free | Balance, this key's limits and the account's rate tier. |
 | `okdata run <plan.json>` | charged with `--yes` | A list of calls: `--plan` (the default) prints the most it can cost; `--yes` runs it within `--max-spend`, `--out` writes the items. |

@@ -1025,8 +1025,8 @@ export type DouyinRelatedVideosParams = CommonParams & {
 
 /** Parameters of Douyin video boards (`douyin.trending.videos`). */
 export type DouyinTrendingVideosParams = CommonParams & {
-  /** Which board: breakouts from small accounts (the default), highest like rate, highest completion rate, most followers won. Default `low_fan`. */
-  board?: 'low_fan' | 'high_like' | 'high_completion' | 'high_follow';
+  /** Which board: breakouts from small accounts (the default), highest like rate, highest completion rate, most followers won, or the overall video board (hot). Default `low_fan`. */
+  board?: 'low_fan' | 'high_like' | 'high_completion' | 'high_follow' | 'hot';
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
   cursor?: string;
 };
@@ -1112,8 +1112,8 @@ export type DouyinRelatedIndexKeywordsParams = CommonParams & {
 
 /** Parameters of Douyin index: live hot topics (`douyin.list.index_trends`). */
 export type DouyinListIndexTrendsParams = CommonParams & {
-  /** Which board: the hottest topics now (the default) or the fastest rising. Default `topics`. */
-  board?: 'topics' | 'rising';
+  /** Which board: the hottest topics now (the default), the fastest rising, the hot keywords, or the recommended words. Default `topics`. */
+  board?: 'topics' | 'rising' | 'keywords' | 'recommended';
 };
 
 /** Parameters of Douyin index: top videos for a keyword (`douyin.search.index_videos`). */
@@ -4287,14 +4287,18 @@ export type WechatMpGetArticleFullParams = CommonParams & {
 
 /** Parameters of Douyin hotspot boards (`douyin.hotspots.list`). */
 export type DouyinHotspotsListParams = CommonParams & {
-  /** Which board: the overall hotspot board (the default), the fastest-rising hotspots, the hot challenges, or the most-searched words of the last 24 hours. Default `total`. */
-  board?: 'total' | 'rising' | 'challenges' | 'searches';
+  /** Which board: the overall hotspot board (the default), the fastest-rising hotspots, the hot challenges, the most-searched words of the last 24 hours, the searches rising fastest, the hot content words, or the hotspots of the city given in city. Default `total`. */
+  board?: 'total' | 'rising' | 'challenges' | 'searches' | 'rising_searches' | 'words' | 'city';
+  /** With board=city: the city as Douyin names it (北京, 杭州) or its six-digit code (110000). Example: `杭州`. */
+  city?: string;
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
   cursor?: string;
 };
 
 /** Parameters of Douyin trending hashtags (`douyin.hashtags.trending`). */
 export type DouyinHashtagsTrendingParams = CommonParams & {
+  /** Which board: the hot hashtags (the default) or the ones rising fastest. Default `hot`. */
+  board?: 'hot' | 'rising';
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
   cursor?: string;
 };
@@ -7121,6 +7125,90 @@ export type TiktokHistoryUserMilestonesParams = CommonParams & ExactlyOne<{
   username: string;
 }>;
 
+/** Parameters of Douyin video comment keywords (`douyin.list.video_comment_keywords`). */
+export type DouyinListVideoCommentKeywordsParams = CommonParams & {
+  /** The video ID (digits). Example: `7717178902385846710`. */
+  id: string;
+};
+
+/** Parameters of Douyin video bullet comments (`douyin.list.video_danmaku`). */
+export type DouyinListVideoDanmakuParams = CommonParams & {
+  /** The video ID (digits). Example: `7545659154417896746`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin trending effects (`douyin.trending.props`). */
+export type DouyinTrendingPropsParams = CommonParams & {
+  /** Which category: all (the default), food, travel, lifestyle, cars, tech, games, anime, entertainment, celebrities, sports, education, campus, government, fashion, talent, finance, everyday clips, animals and plants, image posts, skits, parenting, rural life, creative, outdoors or charity. Default `all`. */
+  category?: 'all' | 'food' | 'travel' | 'lifestyle' | 'cars' | 'tech' | 'games' | 'anime' | 'entertainment' | 'celebrities' | 'sports' | 'education' | 'campus' | 'government' | 'fashion' | 'talent' | 'finance' | 'everyday' | 'animals' | 'image_posts' | 'skits' | 'parenting' | 'rural' | 'creative' | 'outdoors' | 'charity';
+  /** Sort by the plays of the videos made with it (the default), the videos posted, impressions or saves. Default `views`. */
+  sort?: 'views' | 'videos' | 'impressions' | 'favorites';
+  /** Over the last 24 hours (the default), 7 days or 30 days. Default `day`. */
+  period?: 'day' | 'week' | 'month';
+};
+
+/** Parameters of Douyin brand boards (`douyin.trending.brands`). */
+export type DouyinTrendingBrandsParams = CommonParams & {
+  /** Which category: cars (the default), phones, beauty, luxury, food and drinks, home appliances, clothing and shoes, mother and baby, household care, games, health, restaurants, or hotels and travel. Default `cars`. */
+  category?: 'cars' | 'phones' | 'beauty' | 'luxury' | 'food_drinks' | 'appliances' | 'fashion' | 'baby' | 'household' | 'games' | 'health' | 'restaurants' | 'travel';
+};
+
+/** Parameters of Douyin hashtag detail (`douyin.get.hashtag`). */
+export type DouyinGetHashtagParams = CommonParams & {
+  /** The hashtag ID (digits): a video's text_extra hashtag_id, or the number in a douyin.com/hashtag/… link. Example: `1575791821492238`. */
+  id: string;
+};
+
+/** Parameters of Douyin account's short dramas (`douyin.list.user_series`). */
+export type DouyinListUserSeriesParams = CommonParams & {
+  /** The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link. Example: `MS4wLjABAAAAxKtExlVPfMALHjIWbFLJ1HhhJUebELJXNU6UQw42-kY`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin account's collections (`douyin.list.user_mixes`). */
+export type DouyinListUserMixesParams = CommonParams & {
+  /** The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link. Example: `MS4wLjABAAAA9amfVS5taLxREK7GB4URQnro_NcbwLTNqwFIK5TC0pk`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin recommended videos (`douyin.list.recommended_videos`). */
+export type DouyinListRecommendedVideosParams = CommonParams & {
+  /** Which feed: the home page (the default), food, music, anime, games or knowledge. Default `home`. */
+  channel?: 'home' | 'food' | 'music' | 'anime' | 'games' | 'knowledge';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin index: creators like this one (`douyin.related.index_creators`). */
+export type DouyinRelatedIndexCreatorsParams = CommonParams & {
+  /** The creator's numeric Douyin uid. Not the MS4w… sec_uid and not the Douyin handle: it is ext.uid in douyin.users.get with view=full. Example: `3100268042915212`. */
+  id: string;
+};
+
+/** Parameters of Hashtags a Douyin account's fans watch (`douyin.list.user_fan_interest_topics`). */
+export type DouyinListUserFanInterestTopicsParams = CommonParams & {
+  /** The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link. Example: `MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4`. */
+  id: string;
+};
+
+/** Parameters of Accounts a Douyin account's fans also follow (`douyin.list.user_fan_interest_accounts`). */
+export type DouyinListUserFanInterestAccountsParams = CommonParams & {
+  /** The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link. Example: `MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4`. */
+  id: string;
+};
+
+/** Parameters of What a Douyin account's fans search (`douyin.list.user_fan_interest_searches`). */
+export type DouyinListUserFanInterestSearchesParams = CommonParams & {
+  /** The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link. Example: `MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4`. */
+  id: string;
+};
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -8728,3 +8816,39 @@ export type TiktokVideosFakeViewsGetParams = TiktokGetVideoFakeViewsParams;
 
 /** @deprecated The previous name of TiktokHistoryUserMilestonesParams (`tiktok.users.milestones.get` is now `tiktok.history.user_milestones`). */
 export type TiktokUsersMilestonesGetParams = TiktokHistoryUserMilestonesParams;
+
+/** @deprecated The previous name of DouyinListVideoCommentKeywordsParams (`douyin.videos.comment_keywords.list` is now `douyin.list.video_comment_keywords`). */
+export type DouyinVideosCommentKeywordsListParams = DouyinListVideoCommentKeywordsParams;
+
+/** @deprecated The previous name of DouyinListVideoDanmakuParams (`douyin.videos.danmaku.list` is now `douyin.list.video_danmaku`). */
+export type DouyinVideosDanmakuListParams = DouyinListVideoDanmakuParams;
+
+/** @deprecated The previous name of DouyinTrendingPropsParams (`douyin.props.trending` is now `douyin.trending.props`). */
+export type DouyinPropsTrendingParams = DouyinTrendingPropsParams;
+
+/** @deprecated The previous name of DouyinTrendingBrandsParams (`douyin.brands.trending` is now `douyin.trending.brands`). */
+export type DouyinBrandsTrendingParams = DouyinTrendingBrandsParams;
+
+/** @deprecated The previous name of DouyinGetHashtagParams (`douyin.hashtags.get` is now `douyin.get.hashtag`). */
+export type DouyinHashtagsGetParams = DouyinGetHashtagParams;
+
+/** @deprecated The previous name of DouyinListUserSeriesParams (`douyin.users.series.list` is now `douyin.list.user_series`). */
+export type DouyinUsersSeriesListParams = DouyinListUserSeriesParams;
+
+/** @deprecated The previous name of DouyinListUserMixesParams (`douyin.users.mixes.list` is now `douyin.list.user_mixes`). */
+export type DouyinUsersMixesListParams = DouyinListUserMixesParams;
+
+/** @deprecated The previous name of DouyinListRecommendedVideosParams (`douyin.videos.recommended.list` is now `douyin.list.recommended_videos`). */
+export type DouyinVideosRecommendedListParams = DouyinListRecommendedVideosParams;
+
+/** @deprecated The previous name of DouyinRelatedIndexCreatorsParams (`douyin.index.creators.similar` is now `douyin.related.index_creators`). */
+export type DouyinIndexCreatorsSimilarParams = DouyinRelatedIndexCreatorsParams;
+
+/** @deprecated The previous name of DouyinListUserFanInterestTopicsParams (`douyin.users.fans.interest_topics.list` is now `douyin.list.user_fan_interest_topics`). */
+export type DouyinUsersFansInterestTopicsListParams = DouyinListUserFanInterestTopicsParams;
+
+/** @deprecated The previous name of DouyinListUserFanInterestAccountsParams (`douyin.users.fans.interest_accounts.list` is now `douyin.list.user_fan_interest_accounts`). */
+export type DouyinUsersFansInterestAccountsListParams = DouyinListUserFanInterestAccountsParams;
+
+/** @deprecated The previous name of DouyinListUserFanInterestSearchesParams (`douyin.users.fans.interest_searches.list` is now `douyin.list.user_fan_interest_searches`). */
+export type DouyinUsersFansInterestSearchesListParams = DouyinListUserFanInterestSearchesParams;

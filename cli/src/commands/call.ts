@@ -59,21 +59,17 @@ export function callParams(id: string, pairs: readonly string[], values: Record<
   return params;
 }
 
-/** --max-price is gone with the per-call price cap; say so instead of a bare "unknown option". */
-function refuseMaxPrice(argv: readonly string[]): void {
-  if (argv.some((a) => a === '--max-price' || a.startsWith('--max-price='))) {
-    throw new UsageError('--max-price is gone: okdata no longer caps the price of one call. Leave it out; --max-spend with --pages caps a run of pages.');
-  }
-}
+/** --max-price is deprecated: still taken from older scripts, ignored and never sent. */
+const MAX_PRICE_NOTE = 'note: --max-price is deprecated and ignored: okdata no longer caps the price of one call (--max-spend with --pages caps a run of pages).';
 
 export async function callCommand(ctx: Context, argv: readonly string[]): Promise<ExitCode> {
-  refuseMaxPrice(argv);
   const { values, positionals } = parse(argv, {
-    view: { type: 'string' }, fields: { type: 'string' }, 'idempotency-key': { type: 'string' },
+    view: { type: 'string' }, fields: { type: 'string' }, 'max-price': { type: 'string' }, 'idempotency-key': { type: 'string' },
     pages: { type: 'string' }, 'max-spend': { type: 'string' }, out: { type: 'string' }, ...LABEL_FLAGS,
   });
   const [id, ...pairs] = positionals;
   if (!id) throw new UsageError('call needs an endpoint id, e.g. okdata call douyin.search.videos query=露营装备');
+  if (values['max-price'] !== undefined) ctx.io.err(MAX_PRICE_NOTE);
   const params = callParams(id, pairs, values);
   const pages = int(values.pages, 'pages', 1, 100);
   const maxSpend = str(values['max-spend']);

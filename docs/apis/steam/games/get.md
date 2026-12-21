@@ -23,7 +23,7 @@ One call costs $0.0025 and returns one product. 1,000 lookups cost $2.50. A look
 | `url` | string | no |  | A share link or page URL; the ID is read from it. (e.g. `https://store.steampowered.com/app/1245620/ELDEN_RING/`) |
 | `country` | string | no |  | The store's country or region, a two-letter code (US, JP, CN…), which sets the price and currency; CN (yuan) when left out. (e.g. `US`) |
 | `lang` | string | no |  | The language of the text, as Steam names it, such as english, schinese or japanese; Simplified Chinese when left out. (e.g. `english`) |
-| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `view` | string: brief / compact / standard / full | no | `full` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
 Give id or url; one of the two is enough. 

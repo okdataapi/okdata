@@ -8,10 +8,10 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 | Field | Type | Description |
 |---|---|---|
-| `id` | string | The streamer's ID on the board's source: the Xingtu creator ID on Douyin (what douyin.live.streamers.metrics takes), the user ID on TikTok. |
+| `id` | string | The streamer's ID on the board's source: the Xingtu creator ID on Douyin (what douyin.xingtu.creators.get takes), the user ID on TikTok. |
 | `url` | string \| null | The streamer's page, where there is one. |
 | `username` | string \| null | Handle, where the board gives one. |
-| `name` | string \| null | Display name; null where the platform gives none (douyin.live.streamers.metrics). |
+| `name` | string \| null | Display name; null where the platform gives none. |
 | `avatar_url` | string \| null | Avatar image URL. |
 | `followers` | integer \| null | Followers. |
 | `rank` | integer \| null | Place on the board, from 1; null outside boards. |

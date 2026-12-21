@@ -1,6 +1,6 @@
 # Douyin hotspot boards API
 
-> One of Douyin's hotspot boards, refreshed every few minutes: the overall hotspot board, the fastest-rising hotspots, the hot challenges, or the most-searched words of the last 24 hours. Each entry with its rank, name and heat (search volume on the search board).
+> One of Douyin's hotspot boards, refreshed every few minutes: the overall hotspot board, the fastest-rising hotspots, the hot challenges, the most-searched words of the last 24 hours, the searches rising fastest, the hot content words, or one city's hotspots. Each entry with its rank, name and heat (search volume on the search boards).
 
 Canonical page: https://okdata.online/apis/douyin/hotspots/list/
 
@@ -19,7 +19,8 @@ One call costs $0.0025 and returns one page of about 50 board entries. Collectin
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
-| `board` | string: total / rising / challenges / searches | no | `total` | Which board: the overall hotspot board (the default), the fastest-rising hotspots, the hot challenges, or the most-searched words of the last 24 hours. |
+| `board` | string: total / rising / challenges / searches / rising_searches / words / city | no | `total` | Which board: the overall hotspot board (the default), the fastest-rising hotspots, the hot challenges, the most-searched words of the last 24 hours, the searches rising fastest, the hot content words, or the hotspots of the city given in city. |
+| `city` | string | no |  | With board=city: the city as Douyin names it (北京, 杭州) or its six-digit code (110000). (e.g. `杭州`) |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
@@ -229,3 +230,14 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin collection videos](https://okdata.online/apis/douyin/mixes/videos/list/): $0.0025 per call · about 15 videos per page
 - [Douyin short drama detail](https://okdata.online/apis/douyin/series/get/): $0.0025 per call
 - [Douyin short drama episodes](https://okdata.online/apis/douyin/series/videos/list/): $0.0025 per call · about 15 videos per page
+- [Douyin video comment keywords](https://okdata.online/apis/douyin/videos/comment_keywords/list/): $0.0025 per call · about 20 board entries per page
+- [Douyin video bullet comments](https://okdata.online/apis/douyin/videos/danmaku/list/): $0.0025 per call · about 50 results per page
+- [Douyin trending effects](https://okdata.online/apis/douyin/props/trending/): $0.0025 per call · about 20 board entries per page
+- [Douyin brand boards](https://okdata.online/apis/douyin/brands/trending/): $0.0025 per call · about 30 board entries per page
+- [Douyin hashtag detail](https://okdata.online/apis/douyin/hashtags/get/): $0.0025 per call
+- [Douyin account's short dramas](https://okdata.online/apis/douyin/users/series/list/): $0.0025 per call · about 20 results per page
+- [Douyin account's collections](https://okdata.online/apis/douyin/users/mixes/list/): $0.0025 per call · about 20 results per page
+- [Douyin recommended videos](https://okdata.online/apis/douyin/videos/recommended/list/): $0.0025 per call · about 16 posts per page
+- [Douyin index: creators like this one](https://okdata.online/apis/douyin/index/creators/similar/): $0.0035 per call · about 20 creators per page
+- [Hashtags a Douyin account's fans watch](https://okdata.online/apis/douyin/users/fans/interest_topics/list/): $0.0025 per call · about 20 results per page
+- [What a Douyin account's fans search](https://okdata.online/apis/douyin/users/fans/interest_searches/list/): $0.0025 per call · about 100 board entries per page

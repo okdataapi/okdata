@@ -21,7 +21,7 @@ One call costs $0.0025 and returns one account. 1,000 lookups cost $2.50. A look
 |---|---|---|---|---|
 | `username` | string | no |  | The TikTok handle, with or without @. Give username or id. (e.g. `nasa`) |
 | `id` | string | no |  | The account ID (digits) from tiktok.users.get instead of the handle. Saves the handle lookup. Give username or id. (e.g. `7664638705177150477`) |
-| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `view` | string: brief / compact / standard / full | no | `full` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
 cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).

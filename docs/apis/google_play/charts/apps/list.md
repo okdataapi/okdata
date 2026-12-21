@@ -22,7 +22,7 @@ One call costs $0.007 and returns one page of about 200 products. Collecting 1,0
 | `chart` | string: top_free / top_grossing / top_paid | no | `top_free` | Top free (the default), top grossing or top paid. |
 | `category` | string | no |  | APPLICATION (all apps, the default), GAME, FAMILY, or one Google Play category such as PRODUCTIVITY, SOCIAL or GAME_PUZZLE. (e.g. `GAME`) |
 | `country` | string: us / gb / de / fr / jp / kr / in / br / id / mx / ca / au | no | `us` | The Google Play store, by country: us (the default), gb, de, jp and others. Prices and ratings follow it. |
-| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `view` | string: brief / compact / standard / full | no | `full` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
 cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).

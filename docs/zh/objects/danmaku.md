@@ -18,3 +18,4 @@
 ## 返回 Danmaku 的接口
 
 - [B站弹幕](https://okdata.online/zh/apis/bilibili/videos/danmaku/list/) (`bilibili.list.video_danmaku`): $0.075/次
+- [抖音视频弹幕](https://okdata.online/zh/apis/douyin/videos/danmaku/list/) (`douyin.list.video_danmaku`): $0.0025/次 · 每页约 50 条结果

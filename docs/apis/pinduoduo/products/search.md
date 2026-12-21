@@ -22,7 +22,7 @@ One call costs $0.012 and returns one page of about 20 products. Collecting 1,00
 | `query` | string | yes |  | Product keywords in Chinese, as shoppers type them, up to 80 characters. (e.g. `蓝牙耳机`) |
 | `sort` | string: relevance / popular / price_asc / price_desc | no | `relevance` | Pinduoduo's own order (the default), best sellers first, or by price. |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
-| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `view` | string: brief / compact / standard / full | no | `full` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
 cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).

@@ -53,3 +53,4 @@
 - [B 站花火 UP 主商业资料](https://okdata.online/zh/apis/bilibili/huahuo/creators/get/) (`bilibili.huahuo.creators.get`): $0.016/次
 - [B 站花火相似 UP 主](https://okdata.online/zh/apis/bilibili/huahuo/creators/similar/) (`bilibili.huahuo.creators.similar`): $0.016/次 · 每页约 20 位达人
 - [B 站花火 UP 主榜单](https://okdata.online/zh/apis/bilibili/huahuo/creators/rankings/) (`bilibili.huahuo.creators.rankings`): $0.016/次 · 每页约 50 位达人
+- [抖音巨量算数相似达人](https://okdata.online/zh/apis/douyin/index/creators/similar/) (`douyin.related.index_creators`): $0.0035/次 · 每页约 20 位达人

@@ -47,3 +47,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pinterest trending keywords](https://okdata.online/apis/pinterest/keywords/trending/) (`pinterest.trending.keywords`): $0.095 per call · about 50 board entries per page
 - [Alibaba.com trending searches](https://okdata.online/apis/alibaba_intl/trends/list/) (`alibaba_intl.list.trends`): $0.007 per call · about 18 board entries per page
 - [Pinduoduo trending searches](https://okdata.online/apis/pinduoduo/trends/list/) (`pinduoduo.list.trends`): $0.007 per call · about 20 board entries per page
+- [Douyin video comment keywords](https://okdata.online/apis/douyin/videos/comment_keywords/list/) (`douyin.list.video_comment_keywords`): $0.0025 per call · about 20 board entries per page
+- [Douyin trending effects](https://okdata.online/apis/douyin/props/trending/) (`douyin.trending.props`): $0.0025 per call · about 20 board entries per page
+- [Douyin brand boards](https://okdata.online/apis/douyin/brands/trending/) (`douyin.trending.brands`): $0.0025 per call · about 30 board entries per page
+- [What a Douyin account's fans search](https://okdata.online/apis/douyin/users/fans/interest_searches/list/) (`douyin.list.user_fan_interest_searches`): $0.0025 per call · about 100 board entries per page

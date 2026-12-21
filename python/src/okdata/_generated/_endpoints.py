@@ -5,8 +5,8 @@ from typing import Dict
 
 from .._types import EndpointInfo
 
-CATALOG_REVISION = "7ab0e0cc0cbe45af"
-PRICE_BOOK = "fb583dd2a224300a"
+CATALOG_REVISION = "631c86ad0b9629a6"
+PRICE_BOOK = "2755f11a98d7b322"
 
 # public id: (id, path, list, post, batch_max, unit, price, max_charge, page_size, params, object, title, paused)
 ENDPOINTS: Dict[str, EndpointInfo] = {
@@ -518,8 +518,8 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "xiaohongshu.get.note_media": EndpointInfo("xiaohongshu.get.note_media", "/v1/xiaohongshu/get/note_media", False, False, None, "call", "0.06", "0.06", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "post_media", "RedNote image note files", False),
     "xiaohongshu.get.video_media": EndpointInfo("xiaohongshu.get.video_media", "/v1/xiaohongshu/get/video_media", False, False, None, "call", "0.06", "0.06", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "post_media", "RedNote video note files", False),
     "wechat_mp.get.article_full": EndpointInfo("wechat_mp.get.article_full", "/v1/wechat_mp/get/article_full", False, False, None, "call", "0.075", "0.075", None, {"url": "string", "view": "string", "fields": "string[]"}, "post", "Official Account article with stats", False),
-    "douyin.hotspots.list": EndpointInfo("douyin.hotspots.list", "/v1/douyin/hotspots/list", True, False, None, "call", "0.0025", "0.0025", 50, {"board": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "trend", "Douyin hotspot boards", False),
-    "douyin.hashtags.trending": EndpointInfo("douyin.hashtags.trending", "/v1/douyin/hashtags/trending", True, False, None, "call", "0.0025", "0.0025", 20, {"cursor": "string", "view": "string", "fields": "string[]"}, "topic", "Douyin trending hashtags", False),
+    "douyin.hotspots.list": EndpointInfo("douyin.hotspots.list", "/v1/douyin/hotspots/list", True, False, None, "call", "0.0025", "0.0025", 50, {"board": "string", "city": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "trend", "Douyin hotspot boards", False),
+    "douyin.hashtags.trending": EndpointInfo("douyin.hashtags.trending", "/v1/douyin/hashtags/trending", True, False, None, "call", "0.0025", "0.0025", 20, {"board": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "topic", "Douyin trending hashtags", False),
     "douyin.users.trending": EndpointInfo("douyin.users.trending", "/v1/douyin/users/trending", True, False, None, "call", "0.0025", "0.0025", 20, {"cursor": "string", "view": "string", "fields": "string[]"}, "account", "Douyin hot accounts", False),
     "douyin.music.trending": EndpointInfo("douyin.music.trending", "/v1/douyin/music/trending", True, False, None, "call", "0.0025", "0.0025", 50, {"view": "string", "fields": "string[]"}, "music", "Douyin music chart", False),
     "douyin.music.videos.list": EndpointInfo("douyin.music.videos.list", "/v1/douyin/music/videos/list", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "Douyin videos using a sound", False),
@@ -872,6 +872,18 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "tiktok.metrics.video": EndpointInfo("tiktok.metrics.video", "/v1/tiktok/metrics/video", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "post", "TikTok video stats by day", False),
     "tiktok.get.video_fake_views": EndpointInfo("tiktok.get.video_fake_views", "/v1/tiktok/get/video_fake_views", False, False, None, "call", "0.022", "0.022", None, {"id": "string", "url": "string", "category": "string", "view": "string", "fields": "string[]"}, "post", "TikTok fake view check", False),
     "tiktok.history.user_milestones": EndpointInfo("tiktok.history.user_milestones", "/v1/tiktok/history/user_milestones", False, False, None, "call", "0.0025", "0.0025", None, {"username": "string", "id": "string", "view": "string", "fields": "string[]"}, "account", "TikTok account milestones", False),
+    "douyin.list.video_comment_keywords": EndpointInfo("douyin.list.video_comment_keywords", "/v1/douyin/list/video_comment_keywords", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "view": "string", "fields": "string[]"}, "trend", "Douyin video comment keywords", False),
+    "douyin.list.video_danmaku": EndpointInfo("douyin.list.video_danmaku", "/v1/douyin/list/video_danmaku", True, False, None, "call", "0.0025", "0.0025", 50, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "danmaku", "Douyin video bullet comments", False),
+    "douyin.trending.props": EndpointInfo("douyin.trending.props", "/v1/douyin/trending/props", True, False, None, "call", "0.0025", "0.0025", 20, {"category": "string", "sort": "string", "period": "string", "view": "string", "fields": "string[]"}, "trend", "Douyin trending effects", False),
+    "douyin.trending.brands": EndpointInfo("douyin.trending.brands", "/v1/douyin/trending/brands", True, False, None, "call", "0.0025", "0.0025", 30, {"category": "string", "view": "string", "fields": "string[]"}, "trend", "Douyin brand boards", False),
+    "douyin.get.hashtag": EndpointInfo("douyin.get.hashtag", "/v1/douyin/get/hashtag", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "view": "string", "fields": "string[]"}, "topic", "Douyin hashtag detail", False),
+    "douyin.list.user_series": EndpointInfo("douyin.list.user_series", "/v1/douyin/list/user_series", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "channels_collection", "Douyin account's short dramas", False),
+    "douyin.list.user_mixes": EndpointInfo("douyin.list.user_mixes", "/v1/douyin/list/user_mixes", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "channels_collection", "Douyin account's collections", False),
+    "douyin.list.recommended_videos": EndpointInfo("douyin.list.recommended_videos", "/v1/douyin/list/recommended_videos", True, False, None, "call", "0.0025", "0.0025", 16, {"channel": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "Douyin recommended videos", False),
+    "douyin.related.index_creators": EndpointInfo("douyin.related.index_creators", "/v1/douyin/related/index_creators", True, False, None, "call", "0.0035", "0.0035", 20, {"id": "string", "view": "string", "fields": "string[]"}, "creator", "Douyin index: creators like this one", False),
+    "douyin.list.user_fan_interest_topics": EndpointInfo("douyin.list.user_fan_interest_topics", "/v1/douyin/list/user_fan_interest_topics", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "view": "string", "fields": "string[]"}, "topic", "Hashtags a Douyin account's fans watch", False),
+    "douyin.list.user_fan_interest_accounts": EndpointInfo("douyin.list.user_fan_interest_accounts", "/v1/douyin/list/user_fan_interest_accounts", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "view": "string", "fields": "string[]"}, "account", "Accounts a Douyin account's fans also follow", False),
+    "douyin.list.user_fan_interest_searches": EndpointInfo("douyin.list.user_fan_interest_searches", "/v1/douyin/list/user_fan_interest_searches", True, False, None, "call", "0.0025", "0.0025", 100, {"id": "string", "view": "string", "fields": "string[]"}, "trend", "What a Douyin account's fans search", False),
 }
 
 # Ids endpoints had before their public ids, each with the public id it is now; they keep working.
@@ -1412,4 +1424,16 @@ ALIASES: Dict[str, str] = {
     "tiktok.videos.metrics": "tiktok.metrics.video",
     "tiktok.videos.fake_views.get": "tiktok.get.video_fake_views",
     "tiktok.users.milestones.get": "tiktok.history.user_milestones",
+    "douyin.videos.comment_keywords.list": "douyin.list.video_comment_keywords",
+    "douyin.videos.danmaku.list": "douyin.list.video_danmaku",
+    "douyin.props.trending": "douyin.trending.props",
+    "douyin.brands.trending": "douyin.trending.brands",
+    "douyin.hashtags.get": "douyin.get.hashtag",
+    "douyin.users.series.list": "douyin.list.user_series",
+    "douyin.users.mixes.list": "douyin.list.user_mixes",
+    "douyin.videos.recommended.list": "douyin.list.recommended_videos",
+    "douyin.index.creators.similar": "douyin.related.index_creators",
+    "douyin.users.fans.interest_topics.list": "douyin.list.user_fan_interest_topics",
+    "douyin.users.fans.interest_accounts.list": "douyin.list.user_fan_interest_accounts",
+    "douyin.users.fans.interest_searches.list": "douyin.list.user_fan_interest_searches",
 }

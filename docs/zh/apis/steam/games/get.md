@@ -23,7 +23,7 @@
 | `url` | string | 否 |  | 分享链接或网页地址，会从中解析出 ID。（例：`https://store.steampowered.com/app/1245620/ELDEN_RING/`） |
 | `country` | string | 否 |  | 商店的国家或地区，两位代码（US、JP、CN……），决定价格和币种；不填为 CN（人民币）。（例：`US`） |
 | `lang` | string | 否 |  | 返回文字的语言，按 Steam 的写法，如 english、schinese、japanese；不填为简体中文。（例：`english`） |
-| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `view` | string: brief / compact / standard / full | 否 | `full` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
 id 和 url 给一个就行。 

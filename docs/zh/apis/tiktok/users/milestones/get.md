@@ -21,7 +21,7 @@
 |---|---|---|---|---|
 | `username` | string | 否 |  | TikTok 用户名，带不带 @ 都行。username 和 id 二选一。（例：`nasa`） |
 | `id` | string | 否 |  | 不用用户名时的账号 ID：tiktok.users.get 返回的 id（一串数字）。可省去按用户名查 ID 的那一步。username 和 id 二选一。（例：`7664638705177150477`） |
-| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `view` | string: brief / compact / standard / full | 否 | `full` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
 cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs/requests/)。

@@ -796,13 +796,13 @@ class LiveRoom(TypedDict, total=False):
 
 class LiveStreamer(TypedDict, total=False):
     id: str
-    """The streamer's ID on the board's source: the Xingtu creator ID on Douyin (what douyin.live.streamers.metrics takes), the user ID on TikTok."""
+    """The streamer's ID on the board's source: the Xingtu creator ID on Douyin (what douyin.xingtu.creators.get takes), the user ID on TikTok."""
     url: Optional[str]
     """The streamer's page, where there is one."""
     username: Optional[str]
     """Handle, where the board gives one."""
     name: Optional[str]
-    """Display name; null where the platform gives none (douyin.live.streamers.metrics)."""
+    """Display name; null where the platform gives none."""
     avatar_url: Optional[str]
     """Avatar image URL. (view=standard and up)"""
     followers: Optional[int]

@@ -32,3 +32,5 @@
 - [B站 UP 主合集](https://okdata.online/zh/apis/bilibili/users/collections/list/) (`bilibili.list.user_collections`): $0.06/次 · 每页约 20 条结果
 - [知乎用户专栏](https://okdata.online/zh/apis/zhihu/users/columns/list/) (`zhihu.list.user_columns`): $0.06/次 · 每页约 20 条结果
 - [知乎用户收藏夹](https://okdata.online/zh/apis/zhihu/users/collections/list/) (`zhihu.list.user_collections`): $0.06/次 · 每页约 20 条结果
+- [抖音账号的短剧](https://okdata.online/zh/apis/douyin/users/series/list/) (`douyin.list.user_series`): $0.0025/次 · 每页约 20 条结果
+- [抖音账号的合集](https://okdata.online/zh/apis/douyin/users/mixes/list/) (`douyin.list.user_mixes`): $0.0025/次 · 每页约 20 条结果

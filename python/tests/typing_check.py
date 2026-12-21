@@ -15,7 +15,7 @@ def sync_types(ok: OkData) -> None:
     ok.douyin.search.videos()  # type: ignore[call-arg]
     ok.douyin.search.videos(query="x", sort="loudest")  # type: ignore[arg-type]
     ok.douyin.search.videos(query="x", view="huge")  # type: ignore[arg-type]
-    ok.douyin.search.videos(query="x", max_price="0.05")  # type: ignore[call-arg]
+    ok.douyin.search.videos(query="x", max_price="0.05")  # deprecated and ignored, still accepted
     # Previous ids are the same methods, with the same types.
     old: Page[Post] = ok.douyin.videos.search(query="x")
     old_batch: Batch[Account] = ok.x.users.get(ids=["1", "2"])

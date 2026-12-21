@@ -18,3 +18,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 ## Endpoints that return a Danmaku
 
 - [Bilibili danmaku](https://okdata.online/apis/bilibili/videos/danmaku/list/) (`bilibili.list.video_danmaku`): $0.075 per call
+- [Douyin video bullet comments](https://okdata.online/apis/douyin/videos/danmaku/list/) (`douyin.list.video_danmaku`): $0.0025 per call · about 50 results per page

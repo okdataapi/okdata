@@ -1,8 +1,8 @@
 # okdata：全部接口
 
-> 全部 825 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 836 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
-接口目录 7ab0e0cc0cbe45af，价目表 fb583dd2a224300a。 English: https://okdata.online/llms-full.txt
+接口目录 631c86ad0b9629a6，价目表 2755f11a98d7b322。 English: https://okdata.online/llms-full.txt
 
 ## 抖音
 
@@ -19,7 +19,7 @@
 - [抖音账号搜索](https://okdata.online/zh/apis/douyin/users/search.md) `GET /v1/douyin/search/users` $0.0025/次 · 每页约 30 个账号。按关键词找抖音账号，每页约 30 个：账号 ID（douyin.users.get 用的 sec_uid）、名称、头像、粉丝数、作品数和获赞总数。这里没有简介和认证，账号信息接口里有。
 - [抖音视频播放量](https://okdata.online/zh/apis/douyin/videos/metrics.md) `GET /v1/douyin/metrics/video` $0.0025/次。按 ID 或链接取一条视频此刻的数字：播放、点赞和分享。播放数是抖音多数接口不给的。不返回视频的其他信息；published_at 由视频 ID 推出（误差在一分钟内）。
 - [抖音相关视频](https://okdata.online/zh/apis/douyin/videos/related.md) `GET /v1/douyin/related/videos` $0.0025/次 · 每页约 10 条视频。按视频 ID 取抖音在这条视频旁推荐的相关视频，一次约 10 条：文案、作者、点赞、评论、分享和收藏。推荐每次可能不同；不存在的视频 ID 也会得到一批无关的推荐。
-- [抖音视频榜](https://okdata.online/zh/apis/douyin/videos/trending.md) `GET /v1/douyin/trending/videos` $0.0025/次 · 每页约 9 条视频。抖音近 24 小时的视频榜之一：低粉爆款、高点赞率、高完播率或高涨粉率。每条带文案、播放、点赞、作者名称和粉丝数，以及这条视频带来的新粉丝。
+- [抖音视频榜](https://okdata.online/zh/apis/douyin/videos/trending.md) `GET /v1/douyin/trending/videos` $0.0025/次 · 每页约 9 条视频。抖音近 24 小时的视频榜之一：低粉爆款、高点赞率、高完播率、高涨粉率或视频总榜。每条带文案、播放、点赞、作者名称和粉丝数，以及这条视频带来的新粉丝。
 - [抖音搜索框联想词](https://okdata.online/zh/apis/douyin/keywords/related.md) `GET /v1/douyin/related/keywords` $0.022/次 · 每页约 10 条结果。在抖音搜索框输入一个词时下拉给出的联想词（自动补全），按抖音列出的顺序，一次约 10 个。只有词和名次，没有指数。没有联想词时返回空列表。
 - [抖音巨量算数品牌指数趋势](https://okdata.online/zh/apis/douyin/index/brands/history.md) `GET /v1/douyin/history/index_brand` $0.0025/次。按品牌名和起止日期取品牌在抖音上逐日的搜索指数、内容指数和传播指数（巨量算数），带品牌所属行业。指数是平台算出的分，不是次数。日期是中国时间的自然日。
 - [抖音巨量算数品牌指数对比](https://okdata.online/zh/apis/douyin/index/brands/metrics.md) `GET /v1/douyin/metrics/index_brand` $0.0025/次。按品牌名和起止日期取品牌在抖音上搜索、内容、传播指数的日均值（巨量算数），并带同行业全部品牌和前 3、5、10、15、30 名品牌的均值作对照。指数是平台算出的分，不是次数。
@@ -29,7 +29,7 @@
 - [抖音巨量算数关键词人群画像](https://okdata.online/zh/apis/douyin/index/keywords/audience/get.md) `GET /v1/douyin/get/index_keyword_audience` $0.0025/次。按关键词和起止日期取抖音上关注这个词的人群画像（巨量算数）：年龄、性别、省份、城市、城市等级和兴趣各段的占比和 TGI。
 - [抖音巨量算数关键词热度趋势](https://okdata.online/zh/apis/douyin/index/keywords/history.md) `GET /v1/douyin/history/index_keyword` $0.007/次 · 每页约 1 条结果。按一个关键词或一次最多 5 个关键词加起止日期，取每个词在抖音上逐日的搜索指数和综合指数（巨量算数，即抖音指数），本期、上期和去年同期的日均值放在 ext 里（view=full 时返回；指数没有那段时间的数据时为 null）。指数还没出的日子（一般是最近一两天）为 null。指数是平台算出的分，不是次数。每个有数的词返回一条，平台没收录的词不在返回里。
 - [抖音巨量算数关联词](https://okdata.online/zh/apis/douyin/index/keywords/related.md) `GET /v1/douyin/related/index_keywords` $0.0025/次 · 每页约 170 条结果。按关键词取它在抖音上某一周的关联词（巨量算数）：一起被搜索的词和视频里一起出现的词，各带相关度、相关度名次、搜索指数和综合指数。一次约 170 个：先是一起被搜的词，再是视频里一起出现的词，每组按名次排（1 最相关；平台给的名次可能跳号）。指数是平台算出的分，不是次数。
-- [抖音巨量算数实时热点](https://okdata.online/zh/apis/douyin/index/trends/list.md) `GET /v1/douyin/list/index_trends` $0.0025/次 · 每页约 30 条榜单。巨量算数的实时热点榜或飙升热点榜，各约 30 条：名次、热点和热点指数（热度）。热点指数是平台算出的分，不是次数。
+- [抖音巨量算数实时热点](https://okdata.online/zh/apis/douyin/index/trends/list.md) `GET /v1/douyin/list/index_trends` $0.0025/次 · 每页约 30 条榜单。巨量算数的实时热点榜或飙升热点榜，各约 30 条：名次、热点和热点指数（热度）。热点指数是平台算出的分，不是次数。board=keywords 给它的 20 个热门关键词，带指数（热度），增长在 ext 里；board=recommended 给它推荐的几个词，没有指数。
 - [抖音巨量算数关键词热门视频](https://okdata.online/zh/apis/douyin/index/videos/search.md) `GET /v1/douyin/search/index_videos` $0.0025/次 · 每页约 20 条视频。按关键词取巨量算数给出的视频指数最高的 20 条视频：文案、链接、作者昵称、头像和粉丝数、点赞、视频指数和发布时间。只有一页；没有作者 ID（douyin.videos.get 里有）。
 - [抖音达人互动与粉丝趋势](https://okdata.online/zh/apis/douyin/users/history.md) `GET /v1/douyin/history/user` $0.0025/次。按抖音账号的数字 ID 取最近 7 天或 30 天的变化（巨量算数）：净增粉丝、新增点赞、评论、分享和作品数，各自和上一周期相比的变化，以及现在的总数。一次最多 5 个账号（其中一个不存在，整批都取不到）。给的是一个周期的合计，不是逐日序列。
 - [抖音星图达人资料](https://okdata.online/zh/apis/douyin/xingtu/creators/get.md) `GET /v1/douyin/get/xingtu_creator` $0.005/次。按星图达人 ID 取这位抖音达人在星图上的资料：昵称、头像、所在地、性别、粉丝数和内容类目。取一个时带抖音账号 ID（sec_uid）、抖音号、签约机构和内容标签；一次取多个（最多 50 个）时改为带植入和定制视频报价、预期 CPM（元）和预估播放量。
@@ -49,7 +49,7 @@
 - [抖音星图营销活动详情](https://okdata.online/zh/apis/douyin/xingtu/campaigns/get.md) `GET /v1/douyin/get/xingtu_campaign` $0.0025/次。按营销日历里的活动 ID 取星图上的一个活动：名称、介绍、类型、阶段、招商期和活动期，以及招商权益档位和活动方案链接。
 - [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get.md) `GET /v1/douyin/live/rooms/get` $0.0025/次。按直播间号或 live.douyin.com 链接取抖音直播间此刻的情况：是否在播、标题、主播、开播时间、当前在线人数、累计观看人数、点赞数、小黄车里的商品数和封面。没在播的直播间返回 status 为 offline。
 - [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get.md) `GET /v1/douyin/live/users/get` $0.005/次。按账号 ID（sec_uid）或主页链接查抖音账号此刻是否在直播。在播时带直播间号和链接、标题、开播时间、当前在线和累计观看人数、封面；点赞和小黄车商品数在 douyin.live.rooms.get 里。没在播时返回 status 为 offline 和账号信息。
-- [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending.md) `GET /v1/douyin/live/streamers/trending` $0.007/次 · 每页约 100 条结果。星图发布的抖音直播达人榜，可选最新一期的日榜、周榜或月榜，每榜 100 位：按商品类目的带货榜（销售额和 GPM 区间、带货商品数）、娱乐和游戏主播的头部榜（场次、场均观看、互动率），以及涨粉最快的黑马榜（涨粉数）。每位带名次、昵称、头像、粉丝数和星图达人 ID（可传给 douyin.live.streamers.metrics）。
+- [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending.md) `GET /v1/douyin/live/streamers/trending` $0.007/次 · 每页约 100 条结果。星图发布的抖音直播达人榜，可选最新一期的日榜、周榜或月榜，每榜 100 位：按商品类目的带货榜（销售额和 GPM 区间、带货商品数）、娱乐和游戏主播的头部榜（场次、场均观看、互动率），以及涨粉最快的黑马榜（涨粉数）。每位带名次、昵称、头像、粉丝数和星图达人 ID（可传给 douyin.xingtu.creators.get）。
 - [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search.md) `GET /v1/douyin/image_posts/search` $0.045/次 · 每页约 10 条帖子。按关键词搜抖音图文（多图轮播）：文案、全部图片、点赞、评论、分享和收藏、作者和话题。视频搜索不含这类内容。
 - [抖音视频转文字](https://okdata.online/zh/apis/douyin/videos/transcript/get.md) `GET /v1/douyin/get/video_transcript` $0.06/次。按视频 ID 或分享链接取抖音视频里说的话：全文和带时间的分段，由语音识别从视频声音转写。支持 30 分钟以内的视频，更长的会被拒绝。同一个视频再次查询直接返回已转好的文字。
 - [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get.md) `GET /v1/douyin/videos/screen_text/get` $0.016/次。按视频 ID 读出抖音视频画面上出现的文字：烧录字幕、花字和标题，从画面中抽帧读取（每 2 秒一帧；更长的视频均匀取 60 帧），带出现时间，重复的合并。说的话请用 douyin.videos.transcript.get。再次查询直接返回已读好的文字。
@@ -57,8 +57,8 @@
 - [抖音音乐搜索](https://okdata.online/zh/apis/douyin/music/search.md) `GET /v1/douyin/search/music` $0.022/次 · 每页约 10 条结果。按关键词搜抖音视频用的音乐和原声，每页约 10 首：音乐 ID、标题、作者、时长、封面、音频地址和使用它的作品数。
 - [抖音音乐详情](https://okdata.online/zh/apis/douyin/music/get.md) `GET /v1/douyin/get/music` $0.0025/次。按音乐 ID 取一首抖音音乐或原声：标题、作者、专辑、时长、封面、音频地址、是否原声和使用它的作品数。
 - [抖音视频/图集文件地址](https://okdata.online/zh/apis/douyin/videos/media/get.md) `GET /v1/douyin/get/video_media` $0.0025/次。按作品 ID 或分享链接取抖音作品的文件地址：视频的各个清晰度（宽高、码率、大小；不需要 Referer 的 CDN 链接排在前面），视频自带的原声音频，或图集的全部图片，以及封面和时长。链接会过期，多数几小时内失效，请拿到后尽快下载。
-- [抖音热点榜](https://okdata.online/zh/apis/douyin/hotspots/list.md) `GET /v1/douyin/hotspots/list` $0.0025/次 · 每页约 50 条榜单。抖音热点榜之一，每几分钟更新：热点总榜、上升热点榜、挑战热榜，或近 24 小时搜索热榜。每条带排名、名称和热度（搜索热榜为搜索量）。
-- [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending.md) `GET /v1/douyin/hashtags/trending` $0.0025/次 · 每页约 20 条结果。抖音近 24 小时话题热榜，按热度排：话题 ID 和名称、总播放、投稿数、榜单热度值和平均每条播放。
+- [抖音热点榜](https://okdata.online/zh/apis/douyin/hotspots/list.md) `GET /v1/douyin/hotspots/list` $0.0025/次 · 每页约 50 条榜单。抖音热点榜之一，每几分钟更新：热点总榜、上升热点榜、挑战热榜、近 24 小时搜索热榜、搜索飙升榜、热门内容词，或某个城市的热点榜。每条带排名、名称和热度（搜索类榜单为搜索量）。
+- [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending.md) `GET /v1/douyin/hashtags/trending` $0.0025/次 · 每页约 20 条结果。抖音近 24 小时话题热榜，按热度排，或（board=rising）上升最快的话题：话题 ID 和名称、总播放、投稿数、榜单热度值和平均每条播放。
 - [抖音热门账号榜](https://okdata.online/zh/apis/douyin/users/trending.md) `GET /v1/douyin/users/trending` $0.0025/次 · 每页约 20 个账号。抖音近 24 小时热门账号榜：账号 ID（douyin.users.get 用的 sec_uid）、名称、头像、粉丝、获赞总数和作品数，以及新增粉丝和新增点赞。
 - [抖音音乐榜](https://okdata.online/zh/apis/douyin/music/trending.md) `GET /v1/douyin/music/trending` $0.0025/次 · 每页约 50 条结果。抖音热歌榜，按榜单顺序，约 50 首：音乐 ID、歌名、歌手、时长、封面和音频链接，榜单热度在 ext 里。
 - [抖音音乐下的视频](https://okdata.online/zh/apis/douyin/music/videos/list.md) `GET /v1/douyin/music/videos/list` $0.0025/次 · 每页约 20 条视频。按音乐 ID 取使用这段音乐的视频，按抖音的顺序：文案、作者、点赞、评论、分享、收藏和发布时间。
@@ -66,6 +66,17 @@
 - [抖音合集视频](https://okdata.online/zh/apis/douyin/mixes/videos/list.md) `GET /v1/douyin/mixes/videos/list` $0.0025/次 · 每页约 15 条视频。按合集 ID 取合集里的视频，从第一集起：文案、作者、点赞、评论、分享、收藏和发布时间。
 - [抖音短剧详情](https://okdata.online/zh/apis/douyin/series/get.md) `GET /v1/douyin/series/get` $0.0025/次。按短剧 ID 取一部短剧：剧名、简介、封面、已更新集数和总集数、总播放、收藏、出品账号，以及创建和最近更新时间。
 - [抖音短剧分集](https://okdata.online/zh/apis/douyin/series/videos/list.md) `GET /v1/douyin/series/videos/list` $0.0025/次 · 每页约 15 条视频。按短剧 ID 取短剧的分集视频，从第一集起：文案、点赞、评论、分享、收藏和发布时间。平台不公开的付费集不在其中。
+- [抖音视频评论关键词](https://okdata.online/zh/apis/douyin/videos/comment_keywords/list.md) `GET /v1/douyin/list/video_comment_keywords` $0.0025/次 · 每页约 20 条榜单。按视频 ID 取这条抖音视频评论里出现最多的词，按权重从高到低，取自抖音热点宝的统计：每个词带权重。不含评论原文，评论用 douyin.videos.comments.list 取。
+- [抖音视频弹幕](https://okdata.online/zh/apis/douyin/videos/danmaku/list.md) `GET /v1/douyin/list/video_danmaku` $0.0025/次 · 每页约 50 条结果。按视频 ID 取抖音视频的弹幕，从新到旧，一页一页取：弹幕内容、出现在视频第几秒、点赞数和发送时间，不含发送者。
+- [抖音热门道具榜](https://okdata.online/zh/apis/douyin/props/trending.md) `GET /v1/douyin/trending/props` $0.0025/次 · 每页约 20 条榜单。抖音创作者中心的热门道具榜，每榜 20 个：道具名称，ext 里有道具 ID、用它发布的视频数、拍摄次数、曝光、点赞和收藏；热度是这些视频的播放量。可按类目筛选，按播放、投稿、曝光或收藏排序，看近一天、一周或一个月。
+- [抖音品牌热榜](https://okdata.online/zh/apis/douyin/brands/trending.md) `GET /v1/douyin/trending/brands` $0.0025/次 · 每页约 30 条榜单。按类目取抖音品牌热榜，每榜 30 个品牌，按热度排：排名、品牌名和热度，以及热度和排名的变化、logo 和品牌的抖音官方账号（有的话：url，以及 ext.account_id，即 douyin.users.get 用的 sec_uid）。
+- [抖音话题详情](https://okdata.online/zh/apis/douyin/hashtags/get.md) `GET /v1/douyin/get/hashtag` $0.0025/次。按话题 ID 取一个抖音话题：名称、简介、总播放量、参与人数和封面；话题下的视频用 douyin.hashtags.videos.list 取。
+- [抖音账号的短剧](https://okdata.online/zh/apis/douyin/users/series/list.md) `GET /v1/douyin/list/user_series` $0.0025/次 · 每页约 20 条结果。取一个抖音账号发布的短剧：每部的 ID、名称、简介、封面、已更新集数和总集数、播放量、状态和创建时间。每部的剧集用 douyin.series.videos.list 取。
+- [抖音账号的合集](https://okdata.online/zh/apis/douyin/users/mixes/list.md) `GET /v1/douyin/list/user_mixes` $0.0025/次 · 每页约 20 条结果。取一个抖音账号建的合集：每个合集的 ID、名称、简介、封面、集数、播放量，以及创建和最近更新时间。合集里的视频用 douyin.mixes.videos.list 取。
+- [抖音推荐视频](https://okdata.online/zh/apis/douyin/videos/recommended/list.md) `GET /v1/douyin/list/recommended_videos` $0.0025/次 · 每页约 16 条帖子。抖音网页版首页或某个频道（美食、音乐、二次元、游戏、知识）推荐的视频，每翻一页换一批：文案、作者、点赞、评论、分享、收藏和发布时间。推荐不针对个人，是抖音给未登录访客看的内容。
+- [抖音巨量算数相似达人](https://okdata.online/zh/apis/douyin/index/creators/similar.md) `GET /v1/douyin/related/index_creators` $0.0035/次 · 每页约 20 位达人。按抖音数字 uid 取巨量算数给出的相似达人，最多 20 位，最像的在前：昵称、头像、账号 ID（sec_uid）和主页链接、抖音号、粉丝数和内容类目，获赞和作品数在 ext 里。
+- [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list.md) `GET /v1/douyin/list/user_fan_interest_topics` $0.0025/次 · 每页约 20 条结果。取一个抖音账号的粉丝近 3 天最爱看的话题，取自抖音热点宝的粉丝画像：20 个话题，带话题 ID、名称、总播放和投稿数，ext 里有平均每条播放、封面和创建时间。是整个粉丝群体的统计，不列出、也不含任何粉丝。
+- [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list.md) `GET /v1/douyin/list/user_fan_interest_searches` $0.0025/次 · 每页约 100 条榜单。取一个抖音账号的粉丝近 3 天在抖音上搜得最多的词，取自热点宝的粉丝画像：最多 100 个搜索词，每个带热度。是整个粉丝群体的统计，不列出、也不含任何粉丝。
 
 ## 小红书
 

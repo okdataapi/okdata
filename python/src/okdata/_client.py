@@ -11,6 +11,7 @@ from ._base import (
 )
 from ._generated._sync import SyncEndpoints
 from ._paging import ItemPager, Pager, _Budget
+from ._request import warn_if_max_price
 from ._result import to_result
 from ._transport import Send, send_sync
 from ._types import Price, Result, View
@@ -98,7 +99,9 @@ class OkData(SyncEndpoints):
     def call(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None,
              timeout: Optional[float] = None, **kwargs: Any) -> Result:
         """Any endpoint by id: ``call("weibo.list.trends")``. Ids newer than this SDK work too (GET)."""
-        return self._call(endpoint_id, merge_params(params, kwargs), idempotency_key=idempotency_key, timeout=timeout)
+        merged = merge_params(params, kwargs)
+        warn_if_max_price(merged)
+        return self._call(endpoint_id, merged, idempotency_key=idempotency_key, timeout=timeout)
 
     def pages(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, max_pages: Optional[int] = None,
               max_spend: Optional[Price] = None, timeout: Optional[float] = None, **kwargs: Any) -> Pager[Dict[str, Any]]:
@@ -107,14 +110,22 @@ class OkData(SyncEndpoints):
         Before each page the pager adds what it could cost at most and stops if that would pass
         max_spend.
         """
-        budget = _Budget(endpoint_id, endpoint(endpoint_id), merge_params(params, kwargs), max_pages, max_spend)
+        merged = merge_params(params, kwargs)
+        warn_if_max_price(merged)
+        return self._pager(endpoint_id, merged, max_pages, max_spend, timeout)
+
+    def _pager(self, endpoint_id: str, params: Mapping[str, Any], max_pages: Optional[int], max_spend: Optional[Price],
+               timeout: Optional[float]) -> Pager[Dict[str, Any]]:
+        budget = _Budget(endpoint_id, endpoint(endpoint_id), params, max_pages, max_spend)
         return Pager(budget, lambda p: self._call(endpoint_id, p, timeout=timeout))
 
     def items(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, max_items: Optional[int] = None,
               max_pages: Optional[int] = None, max_spend: Optional[Price] = None, timeout: Optional[float] = None,
               **kwargs: Any) -> ItemPager[Dict[str, Any]]:
         """The items of a list endpoint across pages, within max_items / max_pages / max_spend."""
-        return ItemPager(self.pages(endpoint_id, params, max_pages=max_pages, max_spend=max_spend, timeout=timeout, **kwargs), max_items)
+        merged = merge_params(params, kwargs)
+        warn_if_max_price(merged)
+        return ItemPager(self._pager(endpoint_id, merged, max_pages, max_spend, timeout), max_items)
 
     def account(self) -> Dict[str, Any]:
         """Balance, this key with its spending limits, and the account's rate limits. Free."""

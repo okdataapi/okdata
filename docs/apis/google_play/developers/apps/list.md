@@ -24,7 +24,7 @@ One call costs $0.005 and returns one page of about 50 products. Collecting 1,00
 | `country` | string: us / gb / de / fr / jp / kr / in / br / id / mx / ca / au | no | `us` | The Google Play store, by country: us (the default), gb, de, jp and others. Prices and ratings follow it. |
 | `language` | string: en / zh / ja / ko / de / fr / es / pt / id / ru / ar | no | `en` | The language of the store text: en (the default), zh, ja and others. |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
-| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `view` | string: brief / compact / standard / full | no | `full` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
 cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).

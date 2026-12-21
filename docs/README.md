@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-825 endpoints on 98 platforms take calls today, catalog revision 7ab0e0cc0cbe45af, price book fb583dd2a224300a. The 37 paused right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them. The same pages are at https://okdata.online/apis/. 中文在下面。
+836 endpoints on 98 platforms take calls today, catalog revision 631c86ad0b9629a6, price book 2755f11a98d7b322. The 37 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -263,6 +263,17 @@
 | [Douyin collection videos](apis/douyin/mixes/videos/list.md) | `douyin.mixes.videos.list` | $0.0025 per call · about 15 videos per page |
 | [Douyin short drama detail](apis/douyin/series/get.md) | `douyin.series.get` | $0.0025 per call |
 | [Douyin short drama episodes](apis/douyin/series/videos/list.md) | `douyin.series.videos.list` | $0.0025 per call · about 15 videos per page |
+| [Douyin video comment keywords](apis/douyin/videos/comment_keywords/list.md) | `douyin.list.video_comment_keywords` | $0.0025 per call · about 20 board entries per page |
+| [Douyin video bullet comments](apis/douyin/videos/danmaku/list.md) | `douyin.list.video_danmaku` | $0.0025 per call · about 50 results per page |
+| [Douyin trending effects](apis/douyin/props/trending.md) | `douyin.trending.props` | $0.0025 per call · about 20 board entries per page |
+| [Douyin brand boards](apis/douyin/brands/trending.md) | `douyin.trending.brands` | $0.0025 per call · about 30 board entries per page |
+| [Douyin hashtag detail](apis/douyin/hashtags/get.md) | `douyin.get.hashtag` | $0.0025 per call |
+| [Douyin account's short dramas](apis/douyin/users/series/list.md) | `douyin.list.user_series` | $0.0025 per call · about 20 results per page |
+| [Douyin account's collections](apis/douyin/users/mixes/list.md) | `douyin.list.user_mixes` | $0.0025 per call · about 20 results per page |
+| [Douyin recommended videos](apis/douyin/videos/recommended/list.md) | `douyin.list.recommended_videos` | $0.0025 per call · about 16 posts per page |
+| [Douyin index: creators like this one](apis/douyin/index/creators/similar.md) | `douyin.related.index_creators` | $0.0035 per call · about 20 creators per page |
+| [Hashtags a Douyin account's fans watch](apis/douyin/users/fans/interest_topics/list.md) | `douyin.list.user_fan_interest_topics` | $0.0025 per call · about 20 results per page |
+| [What a Douyin account's fans search](apis/douyin/users/fans/interest_searches/list.md) | `douyin.list.user_fan_interest_searches` | $0.0025 per call · about 100 board entries per page |
 
 **Xiaohongshu (RedNote)**
 
@@ -1403,6 +1414,17 @@
 | [抖音合集视频](zh/apis/douyin/mixes/videos/list.md) | `douyin.mixes.videos.list` | $0.0025/次 · 每页约 15 条视频 |
 | [抖音短剧详情](zh/apis/douyin/series/get.md) | `douyin.series.get` | $0.0025/次 |
 | [抖音短剧分集](zh/apis/douyin/series/videos/list.md) | `douyin.series.videos.list` | $0.0025/次 · 每页约 15 条视频 |
+| [抖音视频评论关键词](zh/apis/douyin/videos/comment_keywords/list.md) | `douyin.list.video_comment_keywords` | $0.0025/次 · 每页约 20 条榜单 |
+| [抖音视频弹幕](zh/apis/douyin/videos/danmaku/list.md) | `douyin.list.video_danmaku` | $0.0025/次 · 每页约 50 条结果 |
+| [抖音热门道具榜](zh/apis/douyin/props/trending.md) | `douyin.trending.props` | $0.0025/次 · 每页约 20 条榜单 |
+| [抖音品牌热榜](zh/apis/douyin/brands/trending.md) | `douyin.trending.brands` | $0.0025/次 · 每页约 30 条榜单 |
+| [抖音话题详情](zh/apis/douyin/hashtags/get.md) | `douyin.get.hashtag` | $0.0025/次 |
+| [抖音账号的短剧](zh/apis/douyin/users/series/list.md) | `douyin.list.user_series` | $0.0025/次 · 每页约 20 条结果 |
+| [抖音账号的合集](zh/apis/douyin/users/mixes/list.md) | `douyin.list.user_mixes` | $0.0025/次 · 每页约 20 条结果 |
+| [抖音推荐视频](zh/apis/douyin/videos/recommended/list.md) | `douyin.list.recommended_videos` | $0.0025/次 · 每页约 16 条帖子 |
+| [抖音巨量算数相似达人](zh/apis/douyin/index/creators/similar.md) | `douyin.related.index_creators` | $0.0035/次 · 每页约 20 位达人 |
+| [抖音账号粉丝爱看的话题](zh/apis/douyin/users/fans/interest_topics/list.md) | `douyin.list.user_fan_interest_topics` | $0.0025/次 · 每页约 20 条结果 |
+| [抖音账号粉丝搜索的词](zh/apis/douyin/users/fans/interest_searches/list.md) | `douyin.list.user_fan_interest_searches` | $0.0025/次 · 每页约 100 条榜单 |
 
 **小红书**
 

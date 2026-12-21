@@ -2,7 +2,7 @@
   {
     "name": "find",
     "title": "Find a capability",
-    "description": "Find the capability for a need described in plain words, English or Chinese, among 825 on 98 platforms: up to 5, best first, each with what it needs, its price and a ready call. With a platform and no match it lists everything that platform has; never use another platform's capability in its place. Free, no key.",
+    "description": "Find the capability for a need described in plain words, English or Chinese, among 836 on 98 platforms: up to 5, best first, each with what it needs, its price and a ready call. With a platform and no match it lists everything that platform has; never use another platform's capability in its place. Free, no key.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -125,10 +125,10 @@
         "category": {
           "type": "string"
         },
-        "city_id": {
+        "board": {
           "type": "string"
         },
-        "board": {
+        "city_id": {
           "type": "string"
         },
         "since": {
@@ -199,6 +199,9 @@
         "location": {
           "type": "string"
         },
+        "period": {
+          "type": "string"
+        },
         "shop_id": {
           "type": "string"
         },
@@ -215,9 +218,6 @@
           "type": "string"
         },
         "industry": {
-          "type": "string"
-        },
-        "period": {
           "type": "string"
         },
         "posted_within": {
@@ -297,6 +297,9 @@
         "by": {
           "type": "string"
         },
+        "channel": {
+          "type": "string"
+        },
         "days": {
           "type": "string"
         },
@@ -369,10 +372,10 @@
         "buyer_country": {
           "type": "string"
         },
-        "channel": {
+        "cites": {
           "type": "string"
         },
-        "cites": {
+        "city": {
           "type": "string"
         },
         "comment_id": {

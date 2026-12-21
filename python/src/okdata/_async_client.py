@@ -11,6 +11,7 @@ from ._base import (
 )
 from ._generated._async import AsyncEndpoints
 from ._paging import AsyncItemPager, AsyncPager, _Budget
+from ._request import warn_if_max_price
 from ._result import to_result
 from ._transport import Send, send_async
 from ._types import Price, Result, View
@@ -88,18 +89,28 @@ class AsyncOkData(AsyncEndpoints):
 
     async def call(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None,
                    timeout: Optional[float] = None, **kwargs: Any) -> Result:
-        return await self._call(endpoint_id, merge_params(params, kwargs), idempotency_key=idempotency_key, timeout=timeout)
+        merged = merge_params(params, kwargs)
+        warn_if_max_price(merged)
+        return await self._call(endpoint_id, merged, idempotency_key=idempotency_key, timeout=timeout)
 
     def pages(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, max_pages: Optional[int] = None,
               max_spend: Optional[Price] = None, timeout: Optional[float] = None, **kwargs: Any) -> AsyncPager[Dict[str, Any]]:
         """``async for page in ok.pages(...)``: see OkData.pages."""
-        budget = _Budget(endpoint_id, endpoint(endpoint_id), merge_params(params, kwargs), max_pages, max_spend)
+        merged = merge_params(params, kwargs)
+        warn_if_max_price(merged)
+        return self._pager(endpoint_id, merged, max_pages, max_spend, timeout)
+
+    def _pager(self, endpoint_id: str, params: Mapping[str, Any], max_pages: Optional[int], max_spend: Optional[Price],
+               timeout: Optional[float]) -> AsyncPager[Dict[str, Any]]:
+        budget = _Budget(endpoint_id, endpoint(endpoint_id), params, max_pages, max_spend)
         return AsyncPager(budget, lambda p: self._call(endpoint_id, p, timeout=timeout))
 
     def items(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, max_items: Optional[int] = None,
               max_pages: Optional[int] = None, max_spend: Optional[Price] = None, timeout: Optional[float] = None,
               **kwargs: Any) -> AsyncItemPager[Dict[str, Any]]:
-        return AsyncItemPager(self.pages(endpoint_id, params, max_pages=max_pages, max_spend=max_spend, timeout=timeout, **kwargs), max_items)
+        merged = merge_params(params, kwargs)
+        warn_if_max_price(merged)
+        return AsyncItemPager(self._pager(endpoint_id, merged, max_pages, max_spend, timeout), max_items)
 
     async def account(self) -> Dict[str, Any]:
         return await self.request("GET", "/v1/account")

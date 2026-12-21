@@ -23,7 +23,7 @@
 | `domain` | string: ebay.com / ebay.co.uk / ebay.de / ebay.fr / ebay.it / ebay.es / ebay.com.au / ebay.ca | 否 | `ebay.com` | eBay 站点：ebay.com（默认）、ebay.co.uk、ebay.de 等。价格为该站点币种。 |
 | `condition` | string: any / New / Used / Refurbished / For parts or not working | 否 | `any` | 任意成色（默认）、全新、二手、翻新或零件/故障品。 |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
-| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `view` | string: brief / compact / standard / full | 否 | `full` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
 cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs/requests/)。
