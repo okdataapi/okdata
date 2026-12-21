@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/xigua/videos/search`
 - **ID**：`xigua.videos.search`
-- **价格**：$0.002/次 · 每页约 10 条视频
+- **价格**：$0.0025/次 · 每页约 10 条视频
 - **返回**：一页约 10 条视频（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：内容调研、竞品监控
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 10 条视频。抓 1,000 条视频大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 10 条视频。抓 1,000 条视频大约要 100 次调用，合计 $0.25。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -161,9 +161,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "xigua.videos.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.likes": "capability",
@@ -186,11 +186,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 西瓜视频搜索接口多少钱？
 
-每次调用 $0.002，返回一页，约 10 条视频。抓 1,000 条视频大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 10 条视频。抓 1,000 条视频大约要 100 次调用，合计 $0.25。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要西瓜视频账号、Cookie 或扫码登录吗？
 
@@ -206,8 +206,8 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 西瓜视频的其他接口
 
-- [西瓜视频详情](https://okdata.online/zh/apis/xigua/videos/get/)：$0.004/次
-- [西瓜视频评论](https://okdata.online/zh/apis/xigua/videos/comments/list/)：$0.002/次 · 每页约 20 条评论
-- [西瓜视频创作者资料](https://okdata.online/zh/apis/xigua/users/get/)：$0.002/次
-- [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list/)：$0.002/次 · 每页约 30 条视频
-- [西瓜视频转文字](https://okdata.online/zh/apis/xigua/videos/transcript/get/)：$0.044/次
+- [西瓜视频详情](https://okdata.online/zh/apis/xigua/videos/get/)：$0.005/次
+- [西瓜视频评论](https://okdata.online/zh/apis/xigua/videos/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [西瓜视频创作者资料](https://okdata.online/zh/apis/xigua/users/get/)：$0.0025/次
+- [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list/)：$0.0025/次 · 每页约 30 条视频
+- [西瓜视频转文字](https://okdata.online/zh/apis/xigua/videos/transcript/get/)：$0.06/次

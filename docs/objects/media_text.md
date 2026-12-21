@@ -28,7 +28,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a MediaText
 
-- [RedNote image note text](https://okdata.online/apis/xiaohongshu/notes/text/get/) (`xiaohongshu.notes.text.get`): $0.059 per call
-- [Douyin image post text](https://okdata.online/apis/douyin/notes/text/get/) (`douyin.notes.text.get`): $0.007 per call
-- [RedNote video on-screen text](https://okdata.online/apis/xiaohongshu/videos/screen_text/get/) (`xiaohongshu.videos.screen_text.get`): $0.052 per call
-- [Douyin video on-screen text](https://okdata.online/apis/douyin/videos/screen_text/get/) (`douyin.videos.screen_text.get`): $0.011 per call
+- [RedNote image note text](https://okdata.online/apis/xiaohongshu/notes/text/get/) (`xiaohongshu.notes.text.get`): $0.075 per call
+- [RedNote video on-screen text](https://okdata.online/apis/xiaohongshu/videos/screen_text/get/) (`xiaohongshu.videos.screen_text.get`): $0.06 per call
+- [Douyin video on-screen text](https://okdata.online/apis/douyin/videos/screen_text/get/) (`douyin.videos.screen_text.get`): $0.016 per call

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/youku/videos/search/
 
 - **Endpoint**: `GET /v1/youku/videos/search`
 - **ID**: `youku.videos.search`
-- **Price**: $0.029 per call · about 30 videos per page
+- **Price**: $0.035 per call · about 30 videos per page
 - **Returns**: a page of about 30 videos (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research
 
 ## Price
 
-One call costs $0.029 and returns one page of about 30 videos. Collecting 1,000 videos takes about 34 calls, $0.986 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 30 videos. Collecting 1,000 videos takes about 34 calls, $1.19 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -162,9 +162,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "youku.videos.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {
       "metrics.reposts": "platform"
@@ -184,11 +184,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Youku video search API cost?
 
-One call costs $0.029 and returns one page of about 30 videos. Collecting 1,000 videos takes about 34 calls, $0.986 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 30 videos. Collecting 1,000 videos takes about 34 calls, $1.19 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.029.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.035.
 
 ### Do I need a Youku account, cookies or a QR login?
 
@@ -204,5 +204,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Youku endpoints
 
-- [Youku video details](https://okdata.online/apis/youku/videos/get/): $0.029 per call
-- [Youku creator account](https://okdata.online/apis/youku/users/get/): $0.029 per call
+- [Youku video details](https://okdata.online/apis/youku/videos/get/): $0.035 per call
+- [Youku creator account](https://okdata.online/apis/youku/users/get/): $0.035 per call

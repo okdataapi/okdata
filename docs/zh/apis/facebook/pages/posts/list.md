@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/facebook/pages/posts/list/
 
-- **接口**：`GET /v1/facebook/pages/posts/list`
-- **ID**：`facebook.pages.posts.list`
-- **价格**：$0.058/次 · 每页约 3 条帖子
+- **接口**：`GET /v1/facebook/list/page_posts`
+- **ID**：`facebook.list.page_posts`
+- **价格**：$0.075/次 · 每页约 3 条帖子
 - **返回**：一页约 3 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：竞品监控、内容调研
 
 ## 价格
 
-每次调用 $0.058，返回一页，约 3 条帖子。抓 1,000 条帖子大约要 334 次调用，合计 $19.372。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一页，约 3 条帖子。抓 1,000 条帖子大约要 334 次调用，合计 $25.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -50,7 +50,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/facebook/pages/posts/list" \
+curl -G "https://api.okdata.online/v1/facebook/list/page_posts" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=100044561550831'
 ```
@@ -62,7 +62,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/facebook/pages/posts/list",
+    "https://api.okdata.online/v1/facebook/list/page_posts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "100044561550831"},
     timeout=60,
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/facebook/pages/posts/list');
+const url = new URL('https://api.okdata.online/v1/facebook/list/page_posts');
 url.searchParams.set('id', "100044561550831");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "facebook.pages.posts.list",
+    "capability": "facebook.list.page_posts",
     "id": "100044561550831"
   }
 }
@@ -159,12 +159,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "facebook.pages.posts.list",
+    "capability": "facebook.list.page_posts",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {
       "metrics.favorites": "platform"
@@ -184,11 +184,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Facebook 主页帖子接口多少钱？
 
-每次调用 $0.058，返回一页，约 3 条帖子。抓 1,000 条帖子大约要 334 次调用，合计 $19.372。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一页，约 3 条帖子。抓 1,000 条帖子大约要 334 次调用，合计 $25.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.058 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.075 的调用。
 
 ### 需要Facebook账号、Cookie 或扫码登录吗？
 
@@ -204,8 +204,9 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Facebook的其他接口
 
-- [Facebook 帖子搜索](https://okdata.online/zh/apis/facebook/posts/search/)：$0.058/次 · 每页约 10 条帖子
-- [Facebook 主页 ID 查询](https://okdata.online/zh/apis/facebook/pages/get/)：$0.058/次
-- [Facebook 帖子评论](https://okdata.online/zh/apis/facebook/posts/comments/list/)：$0.058/次 · 每页约 10 条评论
-- [Facebook 评论回复](https://okdata.online/zh/apis/facebook/comments/replies/list/)：$0.058/次 · 每页约 10 条评论
-- [Facebook 视频字幕](https://okdata.online/zh/apis/facebook/videos/transcript/get/)：$0.004/次
+- [Facebook 帖子搜索](https://okdata.online/zh/apis/facebook/posts/search/)：$0.075/次 · 每页约 10 条帖子
+- [Facebook 主页 ID 查询](https://okdata.online/zh/apis/facebook/pages/get/)：$0.075/次
+- [Facebook 视频字幕](https://okdata.online/zh/apis/facebook/videos/transcript/get/)：$0.005/次
+- [Facebook 小组帖子](https://okdata.online/zh/apis/facebook/groups/posts/list/)：$0.005/次 · 每页约 5 条帖子
+- [Facebook 主页 Reels](https://okdata.online/zh/apis/facebook/pages/reels/list/)：$0.005/次 · 每页约 10 条帖子
+- [Facebook 帖子详情](https://okdata.online/zh/apis/facebook/posts/get/)：$0.005/次

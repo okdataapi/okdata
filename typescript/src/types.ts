@@ -12,11 +12,6 @@ export interface CommonParams {
   view?: View;
   /** Keep only these dotted paths, e.g. ['id', 'text', 'metrics.likes'] or 'id,text,metrics.likes'. */
   fields?: string | readonly string[];
-  /**
-   * The most this call may be charged, in US dollars ('0.05'). Sent as X-Max-Price: a call that could
-   * cost more is refused before it runs (max_price_exceeded) and never charged.
-   */
-  maxPrice?: string | number;
 }
 
 /** Exactly one of the keys of T: the catalog's oneOf groups ("id or url"). */

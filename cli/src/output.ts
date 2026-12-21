@@ -15,7 +15,7 @@ export const jsonLines = (items: readonly unknown[]): string => items.map((i) =>
 /** The next-page command for a page, ready to paste. */
 export function nextCommand(id: string, params: Record<string, unknown>, cursor: string): string {
   const pairs = Object.entries({ ...params, cursor })
-    .filter(([k, v]) => v !== undefined && v !== null && k !== 'maxPrice')
+    .filter(([k, v]) => v !== undefined && v !== null && k !== 'max_price') // max_price: from older Playground lines, ignored
     .map(([k, v]) => shellQuote(`${k}=${Array.isArray(v) ? v.join(',') : String(v)}`));
   return `okdata call ${id} ${pairs.join(' ')}`;
 }

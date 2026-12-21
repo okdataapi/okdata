@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/jd/shops/products/list/
 
 - **Endpoint**: `GET /v1/jd/shops/products/list`
 - **ID**: `jd.shops.products.list`
-- **Price**: $0.058 per call · about 24 products per page
+- **Price**: $0.075 per call · about 24 products per page
 - **Returns**: a page of about 24 products (`data.items`, Product objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring, Product research
 
 ## Price
 
-One call costs $0.058 and returns one page of about 24 products. Collecting 1,000 products takes about 42 calls, $2.436 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one page of about 24 products. Collecting 1,000 products takes about 42 calls, $3.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -152,9 +152,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "jd.shops.products.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {},
     "cached": false,
@@ -172,11 +172,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the JD.com shop products API cost?
 
-One call costs $0.058 and returns one page of about 24 products. Collecting 1,000 products takes about 42 calls, $2.436 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one page of about 24 products. Collecting 1,000 products takes about 42 calls, $3.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.058.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.075.
 
 ### Do I need a JD.com account, cookies or a QR login?
 
@@ -192,7 +192,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More JD.com endpoints
 
-- [JD.com product search](https://okdata.online/apis/jd/products/search/): $0.043 per call · about 48 products per page
-- [JD.com product details](https://okdata.online/apis/jd/products/get/): $0.115 per call
-- [JD.com product description](https://okdata.online/apis/jd/products/description/get/): $0.043 per call
-- [JD.com price](https://okdata.online/apis/jd/products/prices/get/): $0.429 per call · about 1 products per page
+- [JD.com product search](https://okdata.online/apis/jd/products/search/): $0.06 per call · about 48 products per page
+- [JD.com product details](https://okdata.online/apis/jd/products/get/): $0.15 per call
+- [JD.com product description](https://okdata.online/apis/jd/products/description/get/): $0.06 per call
+- [JD.com price](https://okdata.online/apis/jd/products/prices/get/): $0.48 per call · about 1 products per page
+- [JD.com trending searches](https://okdata.online/apis/jd/trends/list/): $0.007 per call · about 14 board entries per page
+- [JD.com categories](https://okdata.online/apis/jd/categories/list/): $0.007 per call · about 233 results per page

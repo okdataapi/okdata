@@ -28,4 +28,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a XingtuCreatorScores
 
-- [Douyin Xingtu creator scores](https://okdata.online/apis/douyin/xingtu/creators/scores/get/) (`douyin.xingtu.creators.scores.get`): $0.008 per call
+- [Douyin Xingtu creator scores](https://okdata.online/apis/douyin/xingtu/creators/scores/get/) (`douyin.get.xingtu_creator_score`): $0.009 per call

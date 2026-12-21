@@ -1,6 +1,6 @@
 # Connect okdata in this agent
 
-> You are an AI agent and a person wants you to use okdata: public data from 69 social and content platforms, 510 endpoints behind one key, paid per call from $0.0003. Work through the four steps in order. If one fails, stop and tell the person which step and why.
+> You are an AI agent and a person wants you to use okdata: public data from 98 social and content platforms, 825 endpoints behind one key, paid per call from $0.00033. Work through the four steps in order. If one fails, stop and tell the person which step and why.
 
 中文版在本文件后半部分，也可单独读：https://okdata.online/zh/agents.md
 
@@ -64,7 +64,7 @@ The server has 6 tools:
 |---|---|---|---|
 | `find` | no | free | Describe the data you need in words; get up to five capabilities with what they need, the price and a ready call. It never offers another platform in place of the one asked for. |
 | `describe` | no | free | Read the full contract of one to five capabilities: parameters, links taken, price and the most a call can cost, paging, fields and an example item. |
-| `call` | yes | the capability’s price | Fetch one page of data as text: the first lines say what it cost, the balance left and how to get the next page. max_price caps a call. |
+| `call` | yes | the capability’s price | Fetch one page of data as text: the first lines say what it cost, the balance left and how to get the next page. |
 | `collect_items` | yes | each page at the capability’s price | Page a list for you in one job: each item once, stopped at the number of items or the money you set; download the result as CSV or JSON lines. |
 | `read_more` | yes | free | Read the rest of an answer that was cut at about 20 KB, or the same result in another view, for 24 hours. |
 | `account` | no | free | Balance and the key’s spending limits, a receipt for one call, usage by day or capability; which capabilities are up, even without a key. |
@@ -96,13 +96,13 @@ The server has 6 tools:
 - No key needed: [catalog](https://api.okdata.online/v1/catalog) and [status](https://api.okdata.online/v1/catalog/status)
 - [Agent skills](https://okdata.online/.well-known/agent-skills/index.json), [MCP server card](https://okdata.online/.well-known/mcp/server-card.json), [API catalog](https://okdata.online/.well-known/api-catalog), [AI catalog](https://okdata.online/.well-known/ai-catalog.json)
 
-Generated from catalog 0e963abf01996134, price book ea8ed3c1ac1f142e.
+Generated from catalog 7ab0e0cc0cbe45af, price book fb583dd2a224300a.
 
 ---
 
 ## 在这个 agent 里接入 okdata
 
-> 你是一个 AI agent，有人想让你用上 okdata：69 个社媒和内容平台的公开数据，一把 Key 调 510 个接口，按次付费，最低 $0.0003。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
+> 你是一个 AI agent，有人想让你用上 okdata：98 个社媒和内容平台的公开数据，一把 Key 调 825 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
 
 ### 1. 保存 Key
 
@@ -164,7 +164,7 @@ bearer_token_env_var = "OKDATA_API_KEY"
 |---|---|---|---|
 | `find` | 不要 | 免费 | 用一句话说要什么数据，返回最多五个接口，带所需参数、价格和可直接用的调用；不会拿别的平台顶替你问的平台。 |
 | `describe` | 不要 | 免费 | 查看一到五个接口的完整说明：参数、支持的链接、价格和单次最多花费、翻页、字段和示例。 |
-| `call` | 要 | 按接口价格 | 取一页数据，以文本返回：开头几行写明花了多少、余额还剩多少、怎么翻下一页。max_price 可以给单次调用封顶。 |
+| `call` | 要 | 按接口价格 | 取一页数据，以文本返回：开头几行写明花了多少、余额还剩多少、怎么翻下一页。 |
 | `collect_items` | 要 | 每页按接口价格 | 一个任务替你连续翻页：同一条只保留一次，到设定的条数或金额就停；结果可下载为 CSV 或 JSON lines。 |
 | `read_more` | 要 | 免费 | 读完被截断（约 20 KB）的结果，或换一种视图再看同一份结果，24 小时内有效。 |
 | `account` | 不要 | 免费 | 余额和 key 的花费上限、单次调用的账单、按天或按接口的用量；不带 key 也能看哪些接口可用。 |
@@ -196,4 +196,4 @@ bearer_token_env_var = "OKDATA_API_KEY"
 - 不需要 Key：[接口目录](https://api.okdata.online/v1/catalog)和[服务状态](https://api.okdata.online/v1/catalog/status)
 - [Agent Skills](https://okdata.online/.well-known/agent-skills/index.json)、[MCP 服务卡片](https://okdata.online/.well-known/mcp/server-card.json)、[API 目录](https://okdata.online/.well-known/api-catalog)、[AI 目录](https://okdata.online/.well-known/ai-catalog.json)
 
-根据接口目录 0e963abf01996134、价目表 ea8ed3c1ac1f142e 生成。
+根据接口目录 7ab0e0cc0cbe45af、价目表 fb583dd2a224300a 生成。

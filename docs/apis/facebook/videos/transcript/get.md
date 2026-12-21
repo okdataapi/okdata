@@ -1,19 +1,19 @@
 # Facebook video transcript API
 
-> What is said in a public Facebook video or reel, by link or video number, with timestamps. Taken from the video's captions when it has them, otherwise transcribed from its sound for videos up to two minutes.
+> What is said in a public Facebook video or reel, by link or video number. Taken from the video's captions when it has them, with a timestamp on each line; otherwise transcribed from its sound, as one block of text without timestamps.
 
 Canonical page: https://okdata.online/apis/facebook/videos/transcript/get/
 
 - **Endpoint**: `GET /v1/facebook/videos/transcript/get`
 - **ID**: `facebook.videos.transcript.get`
-- **Price**: $0.004 per call
+- **Price**: $0.005 per call
 - **Returns**: one Transcript object (`data.item`)
 - **Status**: preview
 - **Good for**: Transcripts, Content research
 
 ## Price
 
-One call costs $0.004 and returns one transcript. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one transcript. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -129,9 +129,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "facebook.videos.transcript.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Facebook video transcript API cost?
 
-One call costs $0.004 and returns one transcript. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one transcript. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -169,8 +169,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Facebook endpoints
 
-- [Facebook post search](https://okdata.online/apis/facebook/posts/search/): $0.058 per call · about 10 posts per page
-- [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/): $0.058 per call
-- [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/): $0.058 per call · about 3 posts per page
-- [Facebook post comments](https://okdata.online/apis/facebook/posts/comments/list/): $0.058 per call · about 10 comments per page
-- [Facebook comment replies](https://okdata.online/apis/facebook/comments/replies/list/): $0.058 per call · about 10 comments per page
+- [Facebook post search](https://okdata.online/apis/facebook/posts/search/): $0.075 per call · about 10 posts per page
+- [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/): $0.075 per call
+- [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/): $0.075 per call · about 3 posts per page
+- [Facebook group posts](https://okdata.online/apis/facebook/groups/posts/list/): $0.005 per call · about 5 posts per page
+- [Facebook page reels](https://okdata.online/apis/facebook/pages/reels/list/): $0.005 per call · about 10 posts per page
+- [Facebook post detail](https://okdata.online/apis/facebook/posts/get/): $0.005 per call

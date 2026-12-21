@@ -24,11 +24,25 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Topic
 
-- [Xiaohongshu topic detail](https://okdata.online/apis/xiaohongshu/topics/get/) (`xiaohongshu.topics.get`): $0.02 per call
-- [Weibo topic search](https://okdata.online/apis/weibo/topics/search/) (`weibo.topics.search`): $0.002 per call · about 20 results per page
-- [Douyin hashtag search](https://okdata.online/apis/douyin/hashtags/search/) (`douyin.hashtags.search`): $0.02 per call · about 20 results per page
-- [Zhihu topic search](https://okdata.online/apis/zhihu/topics/search/) (`zhihu.topics.search`): $0.002 per call · about 20 results per page
-- [Douyin trending hashtags](https://okdata.online/apis/douyin/hashtags/trending/) (`douyin.hashtags.trending`): $0.002 per call · about 20 results per page
-- [TikTok hashtag search](https://okdata.online/apis/tiktok/hashtags/search/) (`tiktok.hashtags.search`): $0.002 per call · about 20 results per page
-- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.0013 per call · about 5 results per page
-- [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/) (`lemon8.topics.get`): $0.002 per call
+- [Xiaohongshu topic detail](https://okdata.online/apis/xiaohongshu/topics/get/) (`xiaohongshu.get.topic`): $0.022 per call
+- [TikTok hashtag detail](https://okdata.online/apis/tiktok/hashtags/get/) (`tiktok.get.hashtag`): $0.0025 per call
+- [Weibo topic search](https://okdata.online/apis/weibo/topics/search/) (`weibo.search.topics`): $0.0025 per call · about 20 results per page
+- [Douyin hashtag search](https://okdata.online/apis/douyin/hashtags/search/) (`douyin.search.hashtags`): $0.022 per call · about 20 results per page
+- [Zhihu topic search](https://okdata.online/apis/zhihu/topics/search/) (`zhihu.search.topics`): $0.0025 per call · about 20 results per page
+- [Douyin trending hashtags](https://okdata.online/apis/douyin/hashtags/trending/) (`douyin.hashtags.trending`): $0.0025 per call · about 20 results per page
+- [TikTok hashtag search](https://okdata.online/apis/tiktok/hashtags/search/) (`tiktok.hashtags.search`): $0.0025 per call · about 20 results per page
+- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.0025 per call · about 5 results per page
+- [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/) (`lemon8.topics.get`): $0.0025 per call
+- [Pinterest Today](https://okdata.online/apis/pinterest/today/articles/list/) (`pinterest.list.today_articles`): $0.06 per call · about 10 articles per page
+- [Pinterest featured boards](https://okdata.online/apis/pinterest/boards/featured/list/) (`pinterest.list.featured_boards`): $0.06 per call · about 10 results per page
+- [Pinterest interest search](https://okdata.online/apis/pinterest/interests/search/) (`pinterest.search.interests`): $0.06 per call · about 25 results per page
+- [Pinterest board](https://okdata.online/apis/pinterest/boards/get/) (`pinterest.get.board`): $0.0035 per call
+- [Pinterest board search](https://okdata.online/apis/pinterest/boards/search/) (`pinterest.search.boards`): $0.06 per call · about 50 results per page
+- [Pinterest account's boards](https://okdata.online/apis/pinterest/users/boards/list/) (`pinterest.list.user_boards`): $0.0035 per call · about 20 results per page
+- [Pinterest board sections](https://okdata.online/apis/pinterest/boards/sections/list/) (`pinterest.list.board_sections`): $0.095 per call · about 25 results per page
+- [Pinterest holidays and seasons](https://okdata.online/apis/pinterest/seasonal_moments/list/) (`pinterest.list.seasonal_moments`): $0.0025 per call · about 20 results per page
+- [Pinterest interests](https://okdata.online/apis/pinterest/interests/list/) (`pinterest.list.interests`): $0.0025 per call · about 20 results per page
+- [Pinterest interest](https://okdata.online/apis/pinterest/interests/get/) (`pinterest.get.interest`): $0.0025 per call
+- [Pinterest trend reports](https://okdata.online/apis/pinterest/trend_reports/list/) (`pinterest.list.trend_reports`): $0.0025 per call · about 10 results per page
+- [Pinterest trending topics](https://okdata.online/apis/pinterest/topics/trending/) (`pinterest.trending.topics`): $0.0025 per call · about 10 results per page
+- [Lobsters tags](https://okdata.online/apis/lobsters/tags/list/) (`lobsters.list.tags`): $0.007 per call · about 120 results per page

@@ -16,28 +16,34 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Trend
 
-- [Douyin hot search board](https://okdata.online/apis/douyin/trends/list/) (`douyin.trends.list`): $0.002 per call · about 50 board entries per page
-- [Xiaohongshu hot topics](https://okdata.online/apis/xiaohongshu/trends/list/) (`xiaohongshu.trends.list`): $0.03 per call · about 20 board entries per page
-- [Bilibili hot searches](https://okdata.online/apis/bilibili/trends/list/) (`bilibili.trends.list`): $0.002 per call · about 50 board entries per page
-- [Weibo hot search](https://okdata.online/apis/weibo/trends/list/) (`weibo.trends.list`): $0.002 per call · about 50 board entries per page
-- [X trending topics](https://okdata.online/apis/x/trends/list/) (`x.trends.list`): $0.009 per call · about 30 board entries per page
-- [Reddit trending searches](https://okdata.online/apis/reddit/trends/list/) (`reddit.trends.list`): $0.002 per call · about 6 board entries per page
-- [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/) (`kuaishou.trends.list`): $0.002 per call · about 51 board entries per page
-- [Zhihu hot list](https://okdata.online/apis/zhihu/trends/list/) (`zhihu.trends.list`): $0.002 per call · about 30 board entries per page
-- [Douyin index: live hot topics](https://okdata.online/apis/douyin/index/trends/list/) (`douyin.index.trends.list`): $0.002 per call · about 30 board entries per page
-- [Baidu Tieba hot list](https://okdata.online/apis/baidu/tieba/trends/list/) (`baidu.tieba.trends.list`): $0.03 per call · about 30 board entries per page
-- [Toutiao hot board](https://okdata.online/apis/toutiao/trends/list/) (`toutiao.trends.list`): $0.002 per call · about 50 board entries per page
-- [Baidu hot search](https://okdata.online/apis/baidu/trends/list/) (`baidu.trends.list`): $0.002 per call · about 50 board entries per page
-- [Google Trends trending now](https://okdata.online/apis/google/trends/trending/list/) (`google.trends.trending.list`): $0.01 per call · about 100 board entries per page
-- [Google search suggestions](https://okdata.online/apis/google/suggestions/list/) (`google.suggestions.list`): $0.01 per call · about 15 board entries per page
-- [Lemon8 hot searches](https://okdata.online/apis/lemon8/trends/list/) (`lemon8.trends.list`): $0.002 per call · about 10 board entries per page
-- [Douyin hotspot boards](https://okdata.online/apis/douyin/hotspots/list/) (`douyin.hotspots.list`): $0.002 per call · about 50 board entries per page
-- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/) (`kuaishou.hotspots.list`): $0.002 per call · about 50 board entries per page
-- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/) (`kuaishou.brands.trending`): $0.002 per call · about 50 board entries per page
-- [Weibo category boards](https://okdata.online/apis/weibo/hotspots/list/) (`weibo.hotspots.list`): $0.002 per call · about 50 board entries per page
-- [Shopee trending searches](https://okdata.online/apis/shopee/trends/list/) (`shopee.trends.list`): $0.0012 per call · about 35 board entries per page
-- [All hot lists in one call](https://okdata.online/apis/all/trends/list/) (`all.trends.list`): $0.03 per call · about 400 board entries per page
-- [TikTok trending hashtags](https://okdata.online/apis/tiktok/trends/hashtags/list/) (`tiktok.trends.hashtags.list`): $0.002 per call · about 50 board entries per page
-- [TikTok trending searches](https://okdata.online/apis/tiktok/trends/keywords/list/) (`tiktok.trends.keywords.list`): $0.002 per call · about 20 board entries per page
-- [YouTube search suggestions](https://okdata.online/apis/youtube/suggestions/list/) (`youtube.suggestions.list`): $0.0013 per call · about 14 board entries per page
-- [Threads trending now](https://okdata.online/apis/threads/trends/list/) (`threads.trends.list`): $0.0013 per call · about 15 board entries per page
+- [Douyin hot search board](https://okdata.online/apis/douyin/trends/list/) (`douyin.list.trends`): $0.0025 per call · about 50 board entries per page
+- [Xiaohongshu hot topics](https://okdata.online/apis/xiaohongshu/trends/list/) (`xiaohongshu.list.trends`): $0.035 per call · about 20 board entries per page
+- [Bilibili hot searches](https://okdata.online/apis/bilibili/trends/list/) (`bilibili.list.trends`): $0.0025 per call · about 50 board entries per page
+- [Weibo hot search](https://okdata.online/apis/weibo/trends/list/) (`weibo.list.trends`): $0.0025 per call · about 50 board entries per page
+- [X trending topics](https://okdata.online/apis/x/trends/list/) (`x.list.trends`): $0.012 per call · about 30 board entries per page
+- [Reddit trending searches](https://okdata.online/apis/reddit/trends/list/) (`reddit.list.trends`): $0.0025 per call · about 6 board entries per page
+- [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/) (`kuaishou.list.trends`): $0.0025 per call · about 51 board entries per page
+- [Zhihu hot list](https://okdata.online/apis/zhihu/trends/list/) (`zhihu.list.trends`): $0.0025 per call · about 30 board entries per page
+- [Douyin index: live hot topics](https://okdata.online/apis/douyin/index/trends/list/) (`douyin.list.index_trends`): $0.0025 per call · about 30 board entries per page
+- [TikTok search suggestions](https://okdata.online/apis/tiktok/suggestions/list/) (`tiktok.list.search_suggestions`): $0.0025 per call · about 10 board entries per page
+- [JD.com trending searches](https://okdata.online/apis/jd/trends/list/) (`jd.list.trends`): $0.007 per call · about 14 board entries per page
+- [Baidu Tieba hot list](https://okdata.online/apis/baidu/tieba/trends/list/) (`baidu.tieba.trends.list`): $0.035 per call · about 30 board entries per page
+- [Toutiao hot board](https://okdata.online/apis/toutiao/trends/list/) (`toutiao.trends.list`): $0.0025 per call · about 50 board entries per page
+- [Baidu hot search](https://okdata.online/apis/baidu/trends/list/) (`baidu.trends.list`): $0.0025 per call · about 50 board entries per page
+- [Google Trends trending now](https://okdata.online/apis/google/trends/trending/list/) (`google.trends.trending.list`): $0.012 per call · about 100 board entries per page
+- [Google search suggestions](https://okdata.online/apis/google/suggestions/list/) (`google.suggestions.list`): $0.012 per call · about 15 board entries per page
+- [Lemon8 hot searches](https://okdata.online/apis/lemon8/trends/list/) (`lemon8.trends.list`): $0.0025 per call · about 10 board entries per page
+- [Douyin hotspot boards](https://okdata.online/apis/douyin/hotspots/list/) (`douyin.hotspots.list`): $0.0025 per call · about 50 board entries per page
+- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/) (`kuaishou.hotspots.list`): $0.0025 per call · about 50 board entries per page
+- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/) (`kuaishou.brands.trending`): $0.0025 per call · about 50 board entries per page
+- [Weibo category boards](https://okdata.online/apis/weibo/hotspots/list/) (`weibo.hotspots.list`): $0.0025 per call · about 50 board entries per page
+- [Shopee trending searches](https://okdata.online/apis/shopee/trends/list/) (`shopee.trends.list`): $0.0025 per call · about 35 board entries per page
+- [All hot lists in one call](https://okdata.online/apis/all/trends/list/) (`all.trends.list`): $0.035 per call · about 400 board entries per page
+- [TikTok trending hashtags](https://okdata.online/apis/tiktok/trends/hashtags/list/) (`tiktok.trends.hashtags.list`): $0.0025 per call · about 50 board entries per page
+- [TikTok trending hashtags, past days](https://okdata.online/apis/tiktok/trends/hashtags/history/) (`tiktok.trends.hashtags.history`): $0.0025 per call · about 150 board entries per page
+- [TikTok trending searches](https://okdata.online/apis/tiktok/trends/keywords/list/) (`tiktok.trends.keywords.list`): $0.0025 per call · about 100 board entries per page
+- [YouTube search suggestions](https://okdata.online/apis/youtube/suggestions/list/) (`youtube.suggestions.list`): $0.0025 per call · about 14 board entries per page
+- [Threads trending now](https://okdata.online/apis/threads/trends/list/) (`threads.trends.list`): $0.0025 per call · about 15 board entries per page
+- [Pinterest trending keywords](https://okdata.online/apis/pinterest/keywords/trending/) (`pinterest.trending.keywords`): $0.095 per call · about 50 board entries per page
+- [Alibaba.com trending searches](https://okdata.online/apis/alibaba_intl/trends/list/) (`alibaba_intl.list.trends`): $0.007 per call · about 18 board entries per page
+- [Pinduoduo trending searches](https://okdata.online/apis/pinduoduo/trends/list/) (`pinduoduo.list.trends`): $0.007 per call · about 20 board entries per page

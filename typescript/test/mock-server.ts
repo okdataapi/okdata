@@ -82,7 +82,7 @@ export interface PageOpts {
 }
 
 const meta = (o: PageOpts) => ({
-  capability: o.capability ?? 'douyin.videos.search',
+  capability: o.capability ?? 'douyin.search.videos',
   result_status: o.status ?? 'complete',
   billing: { amount: o.amount ?? '0.02', currency: 'USD', balance_after: o.balance ?? '9.98', ...(o.coversNext === false ? { covers_next: false, top_up_url: 'https://okdata.online/console/billing/' } : {}) },
   unavailable: {},

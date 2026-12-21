@@ -24,7 +24,11 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a ChannelsCollection
 
-- [WeChat Channels account collections](https://okdata.online/apis/wechat_channels/users/collections/list/) (`wechat_channels.users.collections.list`): $0.02 per call · about 7 results per page
-- [Douyin collection detail](https://okdata.online/apis/douyin/mixes/get/) (`douyin.mixes.get`): $0.002 per call
-- [Douyin short drama detail](https://okdata.online/apis/douyin/series/get/) (`douyin.series.get`): $0.002 per call
-- [YouTube channel playlists](https://okdata.online/apis/youtube/channels/playlists/list/) (`youtube.channels.playlists.list`): $0.0013 per call · about 30 results per page
+- [WeChat Channels account collections](https://okdata.online/apis/wechat_channels/users/collections/list/) (`wechat_channels.list.user_collections`): $0.022 per call · about 7 results per page
+- [TikTok account playlists](https://okdata.online/apis/tiktok/users/playlists/list/) (`tiktok.list.user_playlists`): $0.0025 per call · about 30 results per page
+- [Douyin collection detail](https://okdata.online/apis/douyin/mixes/get/) (`douyin.mixes.get`): $0.0025 per call
+- [Douyin short drama detail](https://okdata.online/apis/douyin/series/get/) (`douyin.series.get`): $0.0025 per call
+- [YouTube channel playlists](https://okdata.online/apis/youtube/channels/playlists/list/) (`youtube.channels.playlists.list`): $0.0025 per call · about 30 results per page
+- [Bilibili account collections](https://okdata.online/apis/bilibili/users/collections/list/) (`bilibili.list.user_collections`): $0.06 per call · about 20 results per page
+- [Zhihu user columns](https://okdata.online/apis/zhihu/users/columns/list/) (`zhihu.list.user_columns`): $0.06 per call · about 20 results per page
+- [Zhihu user collections](https://okdata.online/apis/zhihu/users/collections/list/) (`zhihu.list.user_collections`): $0.06 per call · about 20 results per page

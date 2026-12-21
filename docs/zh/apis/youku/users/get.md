@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/youku/users/get`
 - **ID**：`youku.users.get`
-- **价格**：$0.029/次
+- **价格**：$0.035/次
 - **返回**：一个 Account 对象（`data.item`）
 - **状态**：预览
 - **适合**：找博主
 
 ## 价格
 
-每次调用 $0.029，返回一个结果。查 1,000 次共 $29.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一个结果。查 1,000 次共 $35.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -136,9 +136,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "youku.users.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +156,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 优酷创作者账号接口多少钱？
 
-每次调用 $0.029，返回一个结果。查 1,000 次共 $29.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一个结果。查 1,000 次共 $35.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要优酷账号、Cookie 或扫码登录吗？
 
@@ -172,5 +172,5 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 优酷的其他接口
 
-- [优酷视频搜索](https://okdata.online/zh/apis/youku/videos/search/)：$0.029/次 · 每页约 30 条视频
-- [优酷视频详情](https://okdata.online/zh/apis/youku/videos/get/)：$0.029/次
+- [优酷视频搜索](https://okdata.online/zh/apis/youku/videos/search/)：$0.035/次 · 每页约 30 条视频
+- [优酷视频详情](https://okdata.online/zh/apis/youku/videos/get/)：$0.035/次

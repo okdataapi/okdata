@@ -27,4 +27,5 @@
 
 ## 返回 KeywordAudience 的接口
 
-- [抖音巨量算数关键词人群画像](https://okdata.online/zh/apis/douyin/index/keywords/audience/get/) (`douyin.index.keywords.audience.get`): $0.002/次
+- [抖音巨量算数关键词人群画像](https://okdata.online/zh/apis/douyin/index/keywords/audience/get/) (`douyin.get.index_keyword_audience`): $0.0025/次
+- [Pinterest 关键词人群](https://okdata.online/zh/apis/pinterest/keywords/audience/get/) (`pinterest.get.keyword_audience`): $0.035/次

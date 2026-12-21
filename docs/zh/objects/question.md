@@ -19,4 +19,4 @@
 
 ## 返回 Question 的接口
 
-- [淘宝商品问大家](https://okdata.online/zh/apis/taobao/products/questions/list/) (`taobao.products.questions.list`): $0.043/次 · 每页约 10 条结果
+- [淘宝商品问大家](https://okdata.online/zh/apis/taobao/products/questions/list/) (`taobao.products.questions.list`): $0.06/次 · 每页约 10 条结果

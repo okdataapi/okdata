@@ -235,6 +235,35 @@ class Band(TypedDict, total=False):
     """High end of the band; null when open-ended ("> 0.95")."""
 
 
+class BoxOffice(TypedDict, total=False):
+    movie_id: str
+    """The film's ID on the platform; the film endpoints take it."""
+    title: str
+    """The film's title."""
+    date: str
+    """The day, YYYY-MM-DD in Beijing time."""
+    rank: Optional[int]
+    """Place on that day's chart, from 1; null in a film's own day-by-day figures."""
+    box_office: Optional[float]
+    """That day's box office in currency units (yuan); today's is the takings so far."""
+    currency: Optional[str]
+    """ISO currency code. (view=standard and up)"""
+    box_office_share: Optional[float]
+    """Share of that day's box office across all films, percent (28.8 means 28.8%)."""
+    shows: Optional[int]
+    """Shows that day."""
+    show_share: Optional[float]
+    """Share of all shows that day, percent. (view=standard and up)"""
+    occupancy: Optional[float]
+    """Seats filled, percent. (view=standard and up)"""
+    total_box_office: Optional[float]
+    """Box office since release, in currency units, rounded as the platform shows it."""
+    days_released: Optional[int]
+    """Days since release; 1 is the release day. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class BrandBenchmark(TypedDict, total=False):
     scope: Literal["all", "top3", "top5", "top10", "top15", "top30"]
     """Which brands the average is over: the whole industry, or its top 3, 5, 10, 15 or 30."""
@@ -372,6 +401,53 @@ class CommunityMetrics(TypedDict, total=False):
     """Members."""
 
 
+class Company(TypedDict, total=False):
+    id: str
+    """The unified social credit code (统一社会信用代码)."""
+    name: str
+    """The registered name."""
+    former_names: List[str]
+    """Names it was registered under before. (view=standard and up)"""
+    english_name: Optional[str]
+    """English name, where registered. (view=standard and up)"""
+    status: Optional[str]
+    """Registration status, in Chinese as the registry gives it."""
+    type: Optional[str]
+    """Company type, in Chinese. (view=standard and up)"""
+    legal_representative: Optional[str]
+    """The legal representative (法定代表人)."""
+    registered_capital: Optional[str]
+    """Registered capital as the registry writes it."""
+    founded_at: Optional[str]
+    """Date founded (ISO)."""
+    term_end: Optional[str]
+    """End of the business term; null when open-ended. (view=standard and up)"""
+    approved_at: Optional[str]
+    """Date of the last approval (核准日期). (view=standard and up)"""
+    registration_authority: Optional[str]
+    """The registering authority. (view=standard and up)"""
+    registration_number: Optional[str]
+    """Registration number (注册号). (view=standard and up)"""
+    organization_code: Optional[str]
+    """Organization code (组织机构代码). (view=standard and up)"""
+    tax_number: Optional[str]
+    """Taxpayer number. (view=standard and up)"""
+    industry: Optional[str]
+    """Industry, in Chinese."""
+    province: Optional[str]
+    """Province. (view=standard and up)"""
+    city: Optional[str]
+    """City."""
+    district: Optional[str]
+    """District. (view=standard and up)"""
+    address: Optional[str]
+    """Registered address. (view=standard and up)"""
+    business_scope: Optional[str]
+    """Business scope as registered. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class ContentShare(TypedDict, total=False):
     name: str
     """The content category, in the platform's words."""
@@ -482,6 +558,23 @@ class FollowerPoint(TypedDict, total=False):
     """Followers that day."""
 
 
+class IcpRecord(TypedDict, total=False):
+    domain: str
+    """The domain asked about."""
+    icp_number: Optional[str]
+    """The filing number."""
+    site_name: Optional[str]
+    """Site name as filed."""
+    owner: Optional[str]
+    """Who filed it, as the registry shows it."""
+    owner_type: Optional[str]
+    """Owner type: 企业, 个人, 事业单位…"""
+    approved_at: Optional[str]
+    """When the filing was approved (ISO). (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class ImageResult(TypedDict, total=False):
     rank: int
     """Place in the list, from 1."""
@@ -495,6 +588,8 @@ class ImageResult(TypedDict, total=False):
     """The page the image is on."""
     source: Optional[str]
     """The site, by domain."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class IndexCreatorMetrics(TypedDict, total=False):
@@ -1452,6 +1547,17 @@ class ProductMedia(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class ProductSales(TypedDict, total=False):
+    product_id: str
+    """The product."""
+    url: str
+    """The product page."""
+    sold_30d: Optional[int]
+    """Units paid for in the last 30 days."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class Question(TypedDict, total=False):
     id: str
     """Question ID."""
@@ -1509,6 +1615,8 @@ class Review(TypedDict, total=False):
     """Likes on the review. (view=standard and up)"""
     verified_purchase: Optional[bool]
     """Whether the shop marks it as a verified purchase. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class SalesCategory(TypedDict, total=False):
@@ -1518,6 +1626,21 @@ class SalesCategory(TypedDict, total=False):
     """The category's share, 0 to 1."""
     sales_range: Optional[str]
     """Band of the category's sales, in the platform's words."""
+
+
+class SearchFilter(TypedDict, total=False):
+    id: str
+    """What to pass back: in the filters parameter, or in the parameter the endpoint names (such as city_id)."""
+    label: str
+    """What the platform shows for it."""
+    group: Optional[str]
+    """The group it belongs to."""
+    parent: Optional[str]
+    """The option it sits under, such as a city's province."""
+    exclusive: Optional[bool]
+    """Only one option of its group can be given at a time."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class Segment(TypedDict, total=False):
@@ -1541,7 +1664,7 @@ class Serp(TypedDict, total=False):
     ads: List[SerpAd]
     """Paid results on the page; empty when Google shows none."""
     ai_overview: Optional[str]
-    """The AI overview's text, where Google shows one with the page; null when it has none or loads it separately. (view=standard and up)"""
+    """The AI overview's text, where Google shows one with the page; null when it has none or loads it separately."""
     related_questions: List[str]
     """"People also ask" questions."""
     related_searches: List[str]
@@ -1641,6 +1764,17 @@ class ShopRef(TypedDict, total=False):
     """Shop page. (view=standard and up)"""
 
 
+class SiteIndex(TypedDict, total=False):
+    domain: str
+    """The domain asked about."""
+    indexed_pages: Optional[int]
+    """Pages of the domain in Baidu's index."""
+    checked_at: Optional[str]
+    """When Baidu was asked (ISO)."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class SiteTraffic(TypedDict, total=False):
     id: str
     """The domain."""
@@ -1710,6 +1844,21 @@ class TextBlock(TypedDict, total=False):
     """Seconds into the video where the words were last seen; null for images."""
     text: str
     """The words read, lines kept."""
+
+
+class TextCheck(TypedDict, total=False):
+    text: str
+    """The text as sent."""
+    flagged: bool
+    """True when it has any banned or sensitive word."""
+    banned_words: List[str]
+    """Words platforms ban outright, in order of appearance."""
+    sensitive_words: List[str]
+    """Words platforms may limit or review, in order of appearance."""
+    categories: List[str]
+    """The kinds of word found, in Chinese, as the checker names them. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class Topic(TypedDict, total=False):

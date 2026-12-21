@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/youtube/comments/replies/list/
 
-- **接口**：`GET /v1/youtube/comments/replies/list`
-- **ID**：`youtube.comments.replies.list`
-- **价格**：$0.002/次 · 每页约 10 条评论
+- **接口**：`GET /v1/youtube/list/comment_replies`
+- **ID**：`youtube.list.comment_replies`
+- **价格**：$0.0025/次 · 每页约 10 条评论
 - **返回**：一页约 10 条评论（`data.items`，Comment 对象）
 - **状态**：稳定
 - **适合**：口碑分析
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 10 条评论。抓 1,000 条评论大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 10 条评论。抓 1,000 条评论大约要 100 次调用，合计 $0.25。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -48,7 +48,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/youtube/comments/replies/list" \
+curl -G "https://api.okdata.online/v1/youtube/list/comment_replies" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd6S1lrc3FlUTVnQTN0MGcwRjRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3pLWWtzcWVRNWdBM3QwZzBGNEFhQUJBZw%3D%3D'
 ```
@@ -60,7 +60,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/youtube/comments/replies/list",
+    "https://api.okdata.online/v1/youtube/list/comment_replies",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd6S1lrc3FlUTVnQTN0MGcwRjRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3pLWWtzcWVRNWdBM3QwZzBGNEFhQUJBZw%3D%3D"},
     timeout=60,
@@ -77,7 +77,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/youtube/comments/replies/list');
+const url = new URL('https://api.okdata.online/v1/youtube/list/comment_replies');
 url.searchParams.set('id', "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd6S1lrc3FlUTVnQTN0MGcwRjRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3pLWWtzcWVRNWdBM3QwZzBGNEFhQUJBZw%3D%3D");
 
 const res = await fetch(url, {
@@ -100,7 +100,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "youtube.comments.replies.list",
+    "capability": "youtube.list.comment_replies",
     "id": "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd6S1lrc3FlUTVnQTN0MGcwRjRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3pLWWtzcWVRNWdBM3QwZzBGNEFhQUJBZw%3D%3D"
   }
 }
@@ -146,12 +146,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "youtube.comments.replies.list",
+    "capability": "youtube.list.comment_replies",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -169,11 +169,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### YouTube 评论回复接口多少钱？
 
-每次调用 $0.002，返回一页，约 10 条评论。抓 1,000 条评论大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 10 条评论。抓 1,000 条评论大约要 100 次调用，合计 $0.25。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要YouTube账号、Cookie 或扫码登录吗？
 
@@ -189,17 +189,17 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## YouTube的其他接口
 
-- [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/)：$0.004/次 · 每页约 20 条视频
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/)：$0.002/次
-- [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list/)：$0.002/次 · 每页约 20 条评论
-- [YouTube 视频字幕](https://okdata.online/zh/apis/youtube/videos/transcript/get/)：$0.004/次
-- [YouTube 频道帖子](https://okdata.online/zh/apis/youtube/channels/posts/list/)：$0.004/次 · 每页约 10 条帖子
-- [YouTube 帖子详情](https://okdata.online/zh/apis/youtube/posts/get/)：$0.002/次
-- [YouTube 频道资料](https://okdata.online/zh/apis/youtube/channels/get/)：$0.004/次
-- [YouTube 频道搜索](https://okdata.online/zh/apis/youtube/channels/search/)：$0.004/次 · 每页约 20 个账号
-- [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/)：$0.002/次 · 每页约 30 条视频
-- [YouTube Shorts 搜索](https://okdata.online/zh/apis/youtube/shorts/search/)：$0.0018/次 · 每页约 50 条帖子
-- [YouTube 频道播放列表](https://okdata.online/zh/apis/youtube/channels/playlists/list/)：$0.0013/次 · 每页约 30 条结果
-- [YouTube 播放列表视频](https://okdata.online/zh/apis/youtube/playlists/videos/list/)：$0.0013/次 · 每页约 100 条视频
-- [YouTube 相关视频](https://okdata.online/zh/apis/youtube/videos/related/list/)：$0.0013/次 · 每页约 20 条帖子
-- [YouTube 搜索联想词](https://okdata.online/zh/apis/youtube/suggestions/list/)：$0.0013/次 · 每页约 14 条榜单
+- [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/)：$0.005/次 · 每页约 20 条视频
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/)：$0.0025/次
+- [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [YouTube 视频字幕](https://okdata.online/zh/apis/youtube/videos/transcript/get/)：$0.005/次
+- [YouTube 频道帖子](https://okdata.online/zh/apis/youtube/channels/posts/list/)：$0.005/次 · 每页约 10 条帖子
+- [YouTube 帖子详情](https://okdata.online/zh/apis/youtube/posts/get/)：$0.0025/次
+- [YouTube 频道资料](https://okdata.online/zh/apis/youtube/channels/get/)：$0.005/次
+- [YouTube 频道搜索](https://okdata.online/zh/apis/youtube/channels/search/)：$0.005/次 · 每页约 20 个账号
+- [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/)：$0.0025/次 · 每页约 30 条视频
+- [YouTube Shorts 搜索](https://okdata.online/zh/apis/youtube/shorts/search/)：$0.0025/次 · 每页约 50 条帖子
+- [YouTube 频道播放列表](https://okdata.online/zh/apis/youtube/channels/playlists/list/)：$0.0025/次 · 每页约 30 条结果
+- [YouTube 播放列表视频](https://okdata.online/zh/apis/youtube/playlists/videos/list/)：$0.0025/次 · 每页约 100 条视频
+- [YouTube 相关视频](https://okdata.online/zh/apis/youtube/videos/related/list/)：$0.0025/次 · 每页约 20 条帖子
+- [YouTube 搜索联想词](https://okdata.online/zh/apis/youtube/suggestions/list/)：$0.0025/次 · 每页约 14 条榜单

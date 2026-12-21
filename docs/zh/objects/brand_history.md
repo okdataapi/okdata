@@ -24,4 +24,4 @@
 
 ## 返回 BrandHistory 的接口
 
-- [抖音巨量算数品牌指数趋势](https://okdata.online/zh/apis/douyin/index/brands/history/) (`douyin.index.brands.history`): $0.002/次
+- [抖音巨量算数品牌指数趋势](https://okdata.online/zh/apis/douyin/index/brands/history/) (`douyin.history.index_brand`): $0.0025/次

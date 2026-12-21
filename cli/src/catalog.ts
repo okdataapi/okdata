@@ -17,7 +17,10 @@ export interface CatalogParam {
 }
 
 export interface CatalogEndpoint {
+  /** The public id (douyin.search.videos). */
   id: string;
+  /** Ids it had before, still answered (douyin.videos.search). */
+  previousIds?: string[];
   platform: string;
   path?: string;
   object: string;
@@ -98,7 +101,13 @@ export async function loadCatalog(ctx: Context): Promise<CatalogData> {
   }
 }
 
-export const docsUrl = (id: string, zh: boolean): string => `https://okdata.online${zh ? '/zh' : ''}/apis/${id.split('.').join('/')}/`;
+/** The endpoint's page on okdata.online: pages stay at the id an endpoint had first. */
+export const docsUrl = (e: Pick<CatalogEndpoint, 'id' | 'previousIds'>, zh: boolean): string =>
+  `https://okdata.online${zh ? '/zh' : ''}/apis/${(e.previousIds?.[0] ?? e.id).split('.').join('/')}/`;
+
+/** By public id or by an id it had before. */
+export const endpointIn = (catalog: CatalogData, id: string): CatalogEndpoint | undefined =>
+  catalog.endpoints.find((e) => e.id === id) ?? catalog.endpoints.find((e) => e.previousIds?.includes(id));
 
 /** "query", "id or url": what a call needs, from required params and oneOf groups. */
 export function needs(e: CatalogEndpoint): string[] {

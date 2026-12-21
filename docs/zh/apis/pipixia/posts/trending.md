@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/pipixia/posts/trending`
 - **ID**：`pipixia.posts.trending`
-- **价格**：$0.002/次 · 每页约 20 条帖子
+- **价格**：$0.0025/次 · 每页约 20 条帖子
 - **返回**：一页约 20 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：热点研究、内容调研
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.125。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -158,9 +158,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "pipixia.posts.trending",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.reposts": "platform"
@@ -180,11 +180,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 皮皮虾热榜接口多少钱？
 
-每次调用 $0.002，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.125。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要皮皮虾账号、Cookie 或扫码登录吗？
 
@@ -200,6 +200,6 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 皮皮虾的其他接口
 
-- [皮皮虾作品搜索](https://okdata.online/zh/apis/pipixia/posts/search/)：$0.002/次 · 每页约 18 条帖子
-- [皮皮虾作品详情](https://okdata.online/zh/apis/pipixia/posts/get/)：$0.002/次
-- [皮皮虾作品评论](https://okdata.online/zh/apis/pipixia/posts/comments/list/)：$0.002/次 · 每页约 20 条评论
+- [皮皮虾作品搜索](https://okdata.online/zh/apis/pipixia/posts/search/)：$0.0025/次 · 每页约 18 条帖子
+- [皮皮虾作品详情](https://okdata.online/zh/apis/pipixia/posts/get/)：$0.0025/次
+- [皮皮虾作品评论](https://okdata.online/zh/apis/pipixia/posts/comments/list/)：$0.0025/次 · 每页约 20 条评论

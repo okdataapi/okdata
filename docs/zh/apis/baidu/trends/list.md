@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/baidu/trends/list`
 - **ID**：`baidu.trends.list`
-- **价格**：$0.002/次 · 每页约 50 条榜单
+- **价格**：$0.0025/次 · 每页约 50 条榜单
 - **返回**：一页约 50 条榜单（`data.items`，Trend 对象）
 - **状态**：预览
 - **适合**：热点研究
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 50 条榜单。抓 1,000 条榜单大约要 20 次调用，合计 $0.04。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 50 条榜单。抓 1,000 条榜单大约要 20 次调用，合计 $0.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -128,9 +128,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "baidu.trends.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -148,11 +148,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 百度热搜接口多少钱？
 
-每次调用 $0.002，返回一页，约 50 条榜单。抓 1,000 条榜单大约要 20 次调用，合计 $0.04。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 50 条榜单。抓 1,000 条榜单大约要 20 次调用，合计 $0.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要百度账号、Cookie 或扫码登录吗？
 
@@ -168,5 +168,6 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 百度的其他接口
 
-- [百度指数关键词搜索指数](https://okdata.online/zh/apis/baidu/index/keywords/history/)：$0.06/次
-- [百度贴吧热议榜](https://okdata.online/zh/apis/baidu/tieba/trends/list/)：$0.03/次 · 每页约 30 条榜单
+- [百度指数关键词搜索指数](https://okdata.online/zh/apis/baidu/index/keywords/history/)：$0.075/次
+- [百度贴吧热议榜](https://okdata.online/zh/apis/baidu/tieba/trends/list/)：$0.035/次 · 每页约 30 条榜单
+- [百度收录量查询](https://okdata.online/zh/apis/baidu/get/site_index/)：$0.005/次

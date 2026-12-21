@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/ebay/products/search/
 
 - **Endpoint**: `GET /v1/ebay/products/search`
 - **ID**: `ebay.products.search`
-- **Price**: $0.003 per call · about 20 products per page
+- **Price**: $0.0035 per call · about 20 products per page
 - **Returns**: a page of about 20 products (`data.items`, Product objects)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -154,9 +154,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "ebay.products.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -174,11 +174,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the eBay listing search API cost?
 
-One call costs $0.003 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a eBay account, cookies or a QR login?
 
@@ -194,6 +194,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More eBay endpoints
 
-- [eBay listing details](https://okdata.online/apis/ebay/products/get/): $0.002 per call
-- [eBay sold listings](https://okdata.online/apis/ebay/products/sold/list/): $0.003 per call · about 20 products per page
-- [eBay seller listings](https://okdata.online/apis/ebay/shops/products/list/): $0.003 per call · about 20 products per page
+- [eBay listing details](https://okdata.online/apis/ebay/products/get/): $0.0025 per call
+- [eBay sold listings](https://okdata.online/apis/ebay/products/sold/list/): $0.0035 per call · about 20 products per page

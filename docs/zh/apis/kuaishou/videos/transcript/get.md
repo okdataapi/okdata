@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/kuaishou/videos/transcript/get/
 
-- **接口**：`GET /v1/kuaishou/videos/transcript/get`
-- **ID**：`kuaishou.videos.transcript.get`
-- **价格**：$0.044/次
+- **接口**：`GET /v1/kuaishou/get/video_transcript`
+- **ID**：`kuaishou.get.video_transcript`
+- **价格**：$0.06/次
 - **返回**：一个 Transcript 对象（`data.item`）
 - **状态**：预览
 - **适合**：视频转文字、内容调研
 
 ## 价格
 
-每次调用 $0.044，返回一个结果。查 1,000 次共 $44.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一个结果。查 1,000 次共 $60.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -43,7 +43,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/kuaishou/videos/transcript/get" \
+curl -G "https://api.okdata.online/v1/kuaishou/get/video_transcript" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=3xv88urbnic5abk'
 ```
@@ -55,7 +55,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/kuaishou/videos/transcript/get",
+    "https://api.okdata.online/v1/kuaishou/get/video_transcript",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "3xv88urbnic5abk"},
     timeout=60,
@@ -72,7 +72,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/kuaishou/videos/transcript/get');
+const url = new URL('https://api.okdata.online/v1/kuaishou/get/video_transcript');
 url.searchParams.set('id', "3xv88urbnic5abk");
 
 const res = await fetch(url, {
@@ -94,7 +94,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "kuaishou.videos.transcript.get",
+    "capability": "kuaishou.get.video_transcript",
     "id": "3xv88urbnic5abk"
   }
 }
@@ -126,12 +126,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "kuaishou.videos.transcript.get",
+    "capability": "kuaishou.get.video_transcript",
     "result_status": "complete",
     "billing": {
-      "amount": "0.044",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.956"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 快手视频转文字接口多少钱？
 
-每次调用 $0.044，返回一个结果。查 1,000 次共 $44.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一个结果。查 1,000 次共 $60.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -169,18 +169,18 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 快手的其他接口
 
-- [快手视频搜索](https://okdata.online/zh/apis/kuaishou/videos/search/)：$0.02/次 · 每页约 10 条视频
-- [快手作品详情](https://okdata.online/zh/apis/kuaishou/videos/get/)：$0.002/次
-- [快手作品评论](https://okdata.online/zh/apis/kuaishou/videos/comments/list/)：$0.002/次 · 每页约 10 条评论
-- [快手评论回复](https://okdata.online/zh/apis/kuaishou/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
-- [快手账号信息](https://okdata.online/zh/apis/kuaishou/users/get/)：$0.02/次
-- [快手账号搜索](https://okdata.online/zh/apis/kuaishou/users/search/)：$0.02/次 · 每页约 20 个账号
-- [快手账号作品](https://okdata.online/zh/apis/kuaishou/users/videos/list/)：$0.02/次 · 每页约 20 条视频
-- [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/)：$0.002/次 · 每页约 51 条榜单
-- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/)：$0.002/次
-- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/)：$0.002/次 · 每页约 50 条结果
-- [快手购物榜热销商品](https://okdata.online/zh/apis/kuaishou/live/products/trending/)：$0.002/次 · 每页约 50 个商品
-- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/)：$0.002/次
-- [快手分类热榜](https://okdata.online/zh/apis/kuaishou/hotspots/list/)：$0.002/次 · 每页约 50 条榜单
-- [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/)：$0.002/次 · 每页约 50 条榜单
-- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/)：$0.002/次 · 每页约 25 条结果
+- [快手视频搜索](https://okdata.online/zh/apis/kuaishou/videos/search/)：$0.022/次 · 每页约 10 条视频
+- [快手作品详情](https://okdata.online/zh/apis/kuaishou/videos/get/)：$0.0025/次
+- [快手作品评论](https://okdata.online/zh/apis/kuaishou/videos/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [快手评论回复](https://okdata.online/zh/apis/kuaishou/comments/replies/list/)：$0.0025/次 · 每页约 20 条评论
+- [快手账号信息](https://okdata.online/zh/apis/kuaishou/users/get/)：$0.022/次
+- [快手账号搜索](https://okdata.online/zh/apis/kuaishou/users/search/)：$0.022/次 · 每页约 20 个账号
+- [快手账号作品](https://okdata.online/zh/apis/kuaishou/users/videos/list/)：$0.022/次 · 每页约 20 条视频
+- [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/)：$0.0025/次 · 每页约 51 条榜单
+- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/)：$0.0025/次
+- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/)：$0.0025/次 · 每页约 50 条结果
+- [快手购物榜热销商品](https://okdata.online/zh/apis/kuaishou/live/products/trending/)：$0.0025/次 · 每页约 50 个商品
+- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/)：$0.0025/次
+- [快手分类热榜](https://okdata.online/zh/apis/kuaishou/hotspots/list/)：$0.0025/次 · 每页约 50 条榜单
+- [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/)：$0.0025/次 · 每页约 50 条榜单
+- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/)：$0.0025/次 · 每页约 25 条结果

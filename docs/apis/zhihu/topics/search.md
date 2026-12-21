@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/zhihu/topics/search/
 
-- **Endpoint**: `GET /v1/zhihu/topics/search`
-- **ID**: `zhihu.topics.search`
-- **Price**: $0.002 per call · about 20 results per page
+- **Endpoint**: `GET /v1/zhihu/search/topics`
+- **ID**: `zhihu.search.topics`
+- **Price**: $0.0025 per call · about 20 results per page
 - **Returns**: a page of about 20 results (`data.items`, Topic objects)
 - **Status**: preview
 - **Good for**: Trend research, Content research
 
 ## Price
 
-One call costs $0.002 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -44,7 +44,7 @@ Each item is a [Topic](https://okdata.online/docs/objects/topic/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/zhihu/topics/search" \
+curl -G "https://api.okdata.online/v1/zhihu/search/topics" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=人工智能'
 ```
@@ -56,7 +56,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/zhihu/topics/search",
+    "https://api.okdata.online/v1/zhihu/search/topics",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "人工智能"},
     timeout=60,
@@ -73,7 +73,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/zhihu/topics/search');
+const url = new URL('https://api.okdata.online/v1/zhihu/search/topics');
 url.searchParams.set('query', "人工智能");
 
 const res = await fetch(url, {
@@ -96,7 +96,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "zhihu.topics.search",
+    "capability": "zhihu.search.topics",
     "query": "人工智能"
   }
 }
@@ -134,12 +134,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "zhihu.topics.search",
+    "capability": "zhihu.search.topics",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -157,11 +157,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Zhihu topic search API cost?
 
-One call costs $0.002 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Zhihu account, cookies or a QR login?
 
@@ -177,20 +177,23 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Zhihu endpoints
 
-- [Zhihu search](https://okdata.online/apis/zhihu/posts/search/): $0.002 per call · about 20 posts per page
-- [Zhihu question answers](https://okdata.online/apis/zhihu/questions/answers/list/): $0.002 per call · about 20 posts per page
-- [Zhihu question detail](https://okdata.online/apis/zhihu/questions/get/): $0.002 per call
-- [Zhihu answer detail](https://okdata.online/apis/zhihu/answers/get/): $0.002 per call
-- [Zhihu answer comments](https://okdata.online/apis/zhihu/answers/comments/list/): $0.002 per call · about 10 comments per page
-- [Zhihu comment replies](https://okdata.online/apis/zhihu/comments/replies/list/): $0.002 per call · about 20 comments per page
-- [Zhihu article detail](https://okdata.online/apis/zhihu/articles/get/): $0.002 per call
-- [Zhihu column articles](https://okdata.online/apis/zhihu/columns/articles/list/): $0.002 per call · about 20 articles per page
-- [Zhihu pin detail](https://okdata.online/apis/zhihu/pins/get/): $0.002 per call
-- [Zhihu hot list](https://okdata.online/apis/zhihu/trends/list/): $0.002 per call · about 30 board entries per page
-- [Zhihu user profile](https://okdata.online/apis/zhihu/users/get/): $0.002 per call
-- [Zhihu user search](https://okdata.online/apis/zhihu/users/search/): $0.002 per call · about 20 accounts per page
-- [Zhihu user followers](https://okdata.online/apis/zhihu/users/followers/list/): $0.002 per call · about 20 accounts per page
-- [Zhihu user answers](https://okdata.online/apis/zhihu/users/answers/list/): $0.002 per call · about 20 posts per page
-- [Zhihu user articles](https://okdata.online/apis/zhihu/users/articles/list/): $0.002 per call · about 20 articles per page
-- [Zhihu user pins](https://okdata.online/apis/zhihu/users/pins/list/): $0.002 per call · about 20 posts per page
-- [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/): $0.02 per call · about 10 results per page
+- [Zhihu search](https://okdata.online/apis/zhihu/posts/search/): $0.0025 per call · about 20 posts per page
+- [Zhihu question answers](https://okdata.online/apis/zhihu/questions/answers/list/): $0.0025 per call · about 20 posts per page
+- [Zhihu question detail](https://okdata.online/apis/zhihu/questions/get/): $0.0025 per call
+- [Zhihu related questions](https://okdata.online/apis/zhihu/questions/related/list/): $0.0025 per call · about 5 posts per page
+- [Zhihu answer detail](https://okdata.online/apis/zhihu/answers/get/): $0.0025 per call
+- [Zhihu answer comments](https://okdata.online/apis/zhihu/answers/comments/list/): $0.0025 per call · about 10 comments per page
+- [Zhihu article detail](https://okdata.online/apis/zhihu/articles/get/): $0.0025 per call
+- [Zhihu column articles](https://okdata.online/apis/zhihu/columns/articles/list/): $0.0025 per call · about 20 articles per page
+- [Zhihu pin detail](https://okdata.online/apis/zhihu/pins/get/): $0.0025 per call
+- [Zhihu hot list](https://okdata.online/apis/zhihu/trends/list/): $0.0025 per call · about 30 board entries per page
+- [Zhihu user profile](https://okdata.online/apis/zhihu/users/get/): $0.0025 per call
+- [Zhihu user search](https://okdata.online/apis/zhihu/users/search/): $0.0025 per call · about 20 accounts per page
+- [Zhihu user answers](https://okdata.online/apis/zhihu/users/answers/list/): $0.0025 per call · about 20 posts per page
+- [Zhihu user articles](https://okdata.online/apis/zhihu/users/articles/list/): $0.0025 per call · about 20 articles per page
+- [Zhihu user pins](https://okdata.online/apis/zhihu/users/pins/list/): $0.0025 per call · about 20 posts per page
+- [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/): $0.022 per call · about 10 results per page
+- [Zhihu user questions](https://okdata.online/apis/zhihu/users/questions/list/): $0.06 per call · about 20 posts per page
+- [Zhihu user columns](https://okdata.online/apis/zhihu/users/columns/list/): $0.06 per call · about 20 results per page
+- [Zhihu user collections](https://okdata.online/apis/zhihu/users/collections/list/): $0.06 per call · about 20 results per page
+- [Zhihu collection items](https://okdata.online/apis/zhihu/collections/items/list/): $0.06 per call · about 20 posts per page

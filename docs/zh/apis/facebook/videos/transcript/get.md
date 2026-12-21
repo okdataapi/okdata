@@ -1,19 +1,19 @@
 # Facebook 视频字幕 API
 
-> Facebook 公开视频或 Reel 里说的话，带时间戳，按链接或视频编号取。有字幕时直接用字幕，没有时对两分钟以内的视频做语音转写。
+> Facebook 公开视频或 Reel 里说的话，按链接或视频编号取。有字幕时直接用字幕，每句带时间戳；没有字幕时从声音转写，整段文字，不带时间戳。
 
 网页版：https://okdata.online/zh/apis/facebook/videos/transcript/get/
 
 - **接口**：`GET /v1/facebook/videos/transcript/get`
 - **ID**：`facebook.videos.transcript.get`
-- **价格**：$0.004/次
+- **价格**：$0.005/次
 - **返回**：一个 Transcript 对象（`data.item`）
 - **状态**：预览
 - **适合**：视频转文字、内容调研
 
 ## 价格
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -129,9 +129,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "facebook.videos.transcript.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Facebook 视频字幕接口多少钱？
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -169,8 +169,9 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Facebook的其他接口
 
-- [Facebook 帖子搜索](https://okdata.online/zh/apis/facebook/posts/search/)：$0.058/次 · 每页约 10 条帖子
-- [Facebook 主页 ID 查询](https://okdata.online/zh/apis/facebook/pages/get/)：$0.058/次
-- [Facebook 主页帖子](https://okdata.online/zh/apis/facebook/pages/posts/list/)：$0.058/次 · 每页约 3 条帖子
-- [Facebook 帖子评论](https://okdata.online/zh/apis/facebook/posts/comments/list/)：$0.058/次 · 每页约 10 条评论
-- [Facebook 评论回复](https://okdata.online/zh/apis/facebook/comments/replies/list/)：$0.058/次 · 每页约 10 条评论
+- [Facebook 帖子搜索](https://okdata.online/zh/apis/facebook/posts/search/)：$0.075/次 · 每页约 10 条帖子
+- [Facebook 主页 ID 查询](https://okdata.online/zh/apis/facebook/pages/get/)：$0.075/次
+- [Facebook 主页帖子](https://okdata.online/zh/apis/facebook/pages/posts/list/)：$0.075/次 · 每页约 3 条帖子
+- [Facebook 小组帖子](https://okdata.online/zh/apis/facebook/groups/posts/list/)：$0.005/次 · 每页约 5 条帖子
+- [Facebook 主页 Reels](https://okdata.online/zh/apis/facebook/pages/reels/list/)：$0.005/次 · 每页约 10 条帖子
+- [Facebook 帖子详情](https://okdata.online/zh/apis/facebook/posts/get/)：$0.005/次

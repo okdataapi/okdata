@@ -24,11 +24,25 @@
 
 ## 返回 Topic 的接口
 
-- [小红书话题详情](https://okdata.online/zh/apis/xiaohongshu/topics/get/) (`xiaohongshu.topics.get`): $0.02/次
-- [微博话题搜索](https://okdata.online/zh/apis/weibo/topics/search/) (`weibo.topics.search`): $0.002/次 · 每页约 20 条结果
-- [抖音话题搜索](https://okdata.online/zh/apis/douyin/hashtags/search/) (`douyin.hashtags.search`): $0.02/次 · 每页约 20 条结果
-- [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/) (`zhihu.topics.search`): $0.002/次 · 每页约 20 条结果
-- [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending/) (`douyin.hashtags.trending`): $0.002/次 · 每页约 20 条结果
-- [TikTok 话题搜索](https://okdata.online/zh/apis/tiktok/hashtags/search/) (`tiktok.hashtags.search`): $0.002/次 · 每页约 20 条结果
-- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.0013/次 · 每页约 5 条结果
-- [Lemon8 话题](https://okdata.online/zh/apis/lemon8/topics/get/) (`lemon8.topics.get`): $0.002/次
+- [小红书话题详情](https://okdata.online/zh/apis/xiaohongshu/topics/get/) (`xiaohongshu.get.topic`): $0.022/次
+- [TikTok 话题详情](https://okdata.online/zh/apis/tiktok/hashtags/get/) (`tiktok.get.hashtag`): $0.0025/次
+- [微博话题搜索](https://okdata.online/zh/apis/weibo/topics/search/) (`weibo.search.topics`): $0.0025/次 · 每页约 20 条结果
+- [抖音话题搜索](https://okdata.online/zh/apis/douyin/hashtags/search/) (`douyin.search.hashtags`): $0.022/次 · 每页约 20 条结果
+- [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/) (`zhihu.search.topics`): $0.0025/次 · 每页约 20 条结果
+- [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending/) (`douyin.hashtags.trending`): $0.0025/次 · 每页约 20 条结果
+- [TikTok 话题搜索](https://okdata.online/zh/apis/tiktok/hashtags/search/) (`tiktok.hashtags.search`): $0.0025/次 · 每页约 20 条结果
+- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.0025/次 · 每页约 5 条结果
+- [Lemon8 话题](https://okdata.online/zh/apis/lemon8/topics/get/) (`lemon8.topics.get`): $0.0025/次
+- [Pinterest 今日灵感](https://okdata.online/zh/apis/pinterest/today/articles/list/) (`pinterest.list.today_articles`): $0.06/次 · 每页约 10 篇文章
+- [Pinterest 精选画板](https://okdata.online/zh/apis/pinterest/boards/featured/list/) (`pinterest.list.featured_boards`): $0.06/次 · 每页约 10 条结果
+- [Pinterest 兴趣分类搜索](https://okdata.online/zh/apis/pinterest/interests/search/) (`pinterest.search.interests`): $0.06/次 · 每页约 25 条结果
+- [Pinterest 画板详情](https://okdata.online/zh/apis/pinterest/boards/get/) (`pinterest.get.board`): $0.0035/次
+- [Pinterest 画板搜索](https://okdata.online/zh/apis/pinterest/boards/search/) (`pinterest.search.boards`): $0.06/次 · 每页约 50 条结果
+- [Pinterest 账号的画板](https://okdata.online/zh/apis/pinterest/users/boards/list/) (`pinterest.list.user_boards`): $0.0035/次 · 每页约 20 条结果
+- [Pinterest 画板分区](https://okdata.online/zh/apis/pinterest/boards/sections/list/) (`pinterest.list.board_sections`): $0.095/次 · 每页约 25 条结果
+- [Pinterest 节日与季节](https://okdata.online/zh/apis/pinterest/seasonal_moments/list/) (`pinterest.list.seasonal_moments`): $0.0025/次 · 每页约 20 条结果
+- [Pinterest 兴趣分类](https://okdata.online/zh/apis/pinterest/interests/list/) (`pinterest.list.interests`): $0.0025/次 · 每页约 20 条结果
+- [Pinterest 兴趣详情](https://okdata.online/zh/apis/pinterest/interests/get/) (`pinterest.get.interest`): $0.0025/次
+- [Pinterest 趋势报告](https://okdata.online/zh/apis/pinterest/trend_reports/list/) (`pinterest.list.trend_reports`): $0.0025/次 · 每页约 10 条结果
+- [Pinterest 上升话题](https://okdata.online/zh/apis/pinterest/topics/trending/) (`pinterest.trending.topics`): $0.0025/次 · 每页约 10 条结果
+- [Lobsters 标签](https://okdata.online/zh/apis/lobsters/tags/list/) (`lobsters.list.tags`): $0.007/次 · 每页约 120 条结果

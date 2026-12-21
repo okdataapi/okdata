@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/imdb/news/list`
 - **ID**：`imdb.news.list`
-- **价格**：$0.015/次 · 每页约 20 条帖子
+- **价格**：$0.022/次 · 每页约 20 条帖子
 - **返回**：一页约 20 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：热点研究
 
 ## 价格
 
-每次调用 $0.015，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.75。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $1.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -157,9 +157,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "imdb.news.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.015",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.985"
+      "balance_after": "9.978"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -184,11 +184,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### IMDb 娱乐新闻接口多少钱？
 
-每次调用 $0.015，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.75。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $1.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.015 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.022 的调用。
 
 ### 需要IMDb账号、Cookie 或扫码登录吗？
 
@@ -204,20 +204,19 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## IMDb的其他接口
 
-- [IMDb 条目详情](https://okdata.online/zh/apis/imdb/titles/get/)：$0.015/次
-- [IMDb 条目基本信息](https://okdata.online/zh/apis/imdb/titles/base/get/)：$0.015/次
-- [IMDb 扩展详情](https://okdata.online/zh/apis/imdb/titles/extended/get/)：$0.015/次
-- [IMDb 条目概览](https://okdata.online/zh/apis/imdb/titles/overview/get/)：$0.015/次
-- [IMDb 主要演职员](https://okdata.online/zh/apis/imdb/titles/credits/get/)：$0.015/次
-- [IMDb 剧情](https://okdata.online/zh/apis/imdb/titles/plot/get/)：$0.015/次
-- [IMDb 「你知道吗」](https://okdata.online/zh/apis/imdb/titles/trivia/get/)：$0.015/次
-- [IMDb 影评人评价摘要](https://okdata.online/zh/apis/imdb/titles/critics/get/)：$0.015/次
-- [IMDb 奖项摘要](https://okdata.online/zh/apis/imdb/titles/awards/get/)：$0.015/次
-- [IMDb 用户评论摘要](https://okdata.online/zh/apis/imdb/titles/user_reviews/get/)：$0.015/次
-- [IMDb 票房](https://okdata.online/zh/apis/imdb/titles/box_office/get/)：$0.015/次
-- [IMDb 上映预期](https://okdata.online/zh/apis/imdb/titles/release/get/)：$0.015/次
-- [IMDb 出品国家](https://okdata.online/zh/apis/imdb/titles/countries/get/)：$0.015/次
-- [IMDb 待补充信息](https://okdata.online/zh/apis/imdb/titles/contribution_questions/get/)：$0.015/次
-- [IMDb 相似推荐](https://okdata.online/zh/apis/imdb/titles/similar/list/)：$0.015/次 · 每页约 12 条结果
-- [IMDb Top 250 榜单](https://okdata.online/zh/apis/imdb/charts/titles/list/)：$0.015/次 · 每页约 250 条结果
-- [IMDb 流媒体精选](https://okdata.online/zh/apis/imdb/streaming/titles/list/)：$0.015/次 · 每页约 20 条结果
+- [IMDb 条目详情](https://okdata.online/zh/apis/imdb/titles/get/)：$0.022/次
+- [IMDb 条目基本信息](https://okdata.online/zh/apis/imdb/titles/base/get/)：$0.022/次
+- [IMDb 扩展详情](https://okdata.online/zh/apis/imdb/titles/extended/get/)：$0.022/次
+- [IMDb 条目概览](https://okdata.online/zh/apis/imdb/titles/overview/get/)：$0.022/次
+- [IMDb 主要演职员](https://okdata.online/zh/apis/imdb/titles/credits/get/)：$0.022/次
+- [IMDb 剧情](https://okdata.online/zh/apis/imdb/titles/plot/get/)：$0.022/次
+- [IMDb 「你知道吗」](https://okdata.online/zh/apis/imdb/titles/trivia/get/)：$0.022/次
+- [IMDb 影评人评价摘要](https://okdata.online/zh/apis/imdb/titles/critics/get/)：$0.022/次
+- [IMDb 奖项摘要](https://okdata.online/zh/apis/imdb/titles/awards/get/)：$0.022/次
+- [IMDb 用户评论摘要](https://okdata.online/zh/apis/imdb/titles/user_reviews/get/)：$0.022/次
+- [IMDb 票房](https://okdata.online/zh/apis/imdb/titles/box_office/get/)：$0.022/次
+- [IMDb 上映预期](https://okdata.online/zh/apis/imdb/titles/release/get/)：$0.022/次
+- [IMDb 出品国家](https://okdata.online/zh/apis/imdb/titles/countries/get/)：$0.022/次
+- [IMDb 相似推荐](https://okdata.online/zh/apis/imdb/titles/similar/list/)：$0.022/次 · 每页约 12 条结果
+- [IMDb Top 250 榜单](https://okdata.online/zh/apis/imdb/charts/titles/list/)：$0.022/次 · 每页约 250 条结果
+- [IMDb 流媒体精选](https://okdata.online/zh/apis/imdb/streaming/titles/list/)：$0.022/次 · 每页约 20 条结果

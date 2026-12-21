@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/amazon/categories/products/list`
 - **ID**：`amazon.categories.products.list`
-- **价格**：$0.029/次 · 每页约 48 个商品
+- **价格**：$0.035/次 · 每页约 48 个商品
 - **返回**：一页约 48 个商品（`data.items`，Product 对象）
 - **状态**：预览
 - **适合**：选品定价、热点研究
 
 ## 价格
 
-每次调用 $0.029，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.609。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.735。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -154,9 +154,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "amazon.categories.products.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -174,11 +174,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 亚马逊类目商品接口多少钱？
 
-每次调用 $0.029，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.609。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.735。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.029 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.035 的调用。
 
 ### 需要亚马逊账号、Cookie 或扫码登录吗？
 
@@ -194,11 +194,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 亚马逊的其他接口
 
-- [亚马逊商品搜索](https://okdata.online/zh/apis/amazon/products/search/)：$0.015/次 · 每页约 48 个商品
-- [亚马逊商品详情](https://okdata.online/zh/apis/amazon/products/get/)：$0.015/次
-- [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/)：$0.015/次 · 每页约 10 条评价
-- [亚马逊畅销榜](https://okdata.online/zh/apis/amazon/bestsellers/list/)：$0.015/次 · 每页约 50 个商品
-- [Amazon 商品卖家报价](https://okdata.online/zh/apis/amazon/products/offers/list/)：$0.012/次 · 每页约 10 条结果
-- [Amazon 卖家在售商品](https://okdata.online/zh/apis/amazon/sellers/products/list/)：$0.02/次 · 每页约 16 个商品
-- [Amazon 商品库存](https://okdata.online/zh/apis/amazon/products/stock/get/)：$0.012/次
-- [Amazon 关键词搜索量](https://okdata.online/zh/apis/amazon/keywords/volume/list/)：$0.025/次 · 每页约 20 条结果
+- [亚马逊商品搜索](https://okdata.online/zh/apis/amazon/products/search/)：$0.022/次 · 每页约 48 个商品
+- [亚马逊商品详情](https://okdata.online/zh/apis/amazon/products/get/)：$0.022/次
+- [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/)：$0.022/次 · 每页约 10 条评价
+- [亚马逊畅销榜](https://okdata.online/zh/apis/amazon/bestsellers/list/)：$0.022/次 · 每页约 50 个商品
+- [Amazon 商品卖家报价](https://okdata.online/zh/apis/amazon/products/offers/list/)：$0.016/次 · 每页约 10 条结果
+- [Amazon 卖家在售商品](https://okdata.online/zh/apis/amazon/sellers/products/list/)：$0.022/次 · 每页约 16 个商品
+- [Amazon 商品库存](https://okdata.online/zh/apis/amazon/products/stock/get/)：$0.016/次
+- [Amazon 关键词搜索量](https://okdata.online/zh/apis/amazon/keywords/volume/list/)：$0.028/次 · 每页约 20 条结果

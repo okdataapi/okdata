@@ -48,4 +48,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a AccountHistory
 
-- [Douyin account growth](https://okdata.online/apis/douyin/users/history/) (`douyin.users.history`): $0.002 per call
+- [Douyin account growth](https://okdata.online/apis/douyin/users/history/) (`douyin.history.user`): $0.0025 per call

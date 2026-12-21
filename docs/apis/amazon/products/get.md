@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/amazon/products/get/
 
 - **Endpoint**: `GET /v1/amazon/products/get`
 - **ID**: `amazon.products.get`
-- **Price**: $0.015 per call
+- **Price**: $0.022 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.015 and returns one product. 1,000 lookups cost $15.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one product. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -143,9 +143,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "amazon.products.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.015",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.985"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -163,7 +163,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Amazon product details API cost?
 
-One call costs $0.015 and returns one product. 1,000 lookups cost $15.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one product. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Amazon account, cookies or a QR login?
 
@@ -179,11 +179,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Amazon endpoints
 
-- [Amazon product search](https://okdata.online/apis/amazon/products/search/): $0.015 per call · about 48 products per page
-- [Amazon product reviews](https://okdata.online/apis/amazon/products/reviews/list/): $0.015 per call · about 10 reviews per page
-- [Amazon Best Sellers](https://okdata.online/apis/amazon/bestsellers/list/): $0.015 per call · about 50 products per page
-- [Amazon category products](https://okdata.online/apis/amazon/categories/products/list/): $0.029 per call · about 48 products per page
-- [Amazon product offers](https://okdata.online/apis/amazon/products/offers/list/): $0.012 per call · about 10 results per page
-- [Amazon seller products](https://okdata.online/apis/amazon/sellers/products/list/): $0.02 per call · about 16 products per page
-- [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/): $0.012 per call
-- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/): $0.025 per call · about 20 results per page
+- [Amazon product search](https://okdata.online/apis/amazon/products/search/): $0.022 per call · about 48 products per page
+- [Amazon product reviews](https://okdata.online/apis/amazon/products/reviews/list/): $0.022 per call · about 10 reviews per page
+- [Amazon Best Sellers](https://okdata.online/apis/amazon/bestsellers/list/): $0.022 per call · about 50 products per page
+- [Amazon category products](https://okdata.online/apis/amazon/categories/products/list/): $0.035 per call · about 48 products per page
+- [Amazon product offers](https://okdata.online/apis/amazon/products/offers/list/): $0.016 per call · about 10 results per page
+- [Amazon seller products](https://okdata.online/apis/amazon/sellers/products/list/): $0.022 per call · about 16 products per page
+- [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/): $0.016 per call
+- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/): $0.028 per call · about 20 results per page

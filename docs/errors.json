@@ -14,19 +14,6 @@
       "docs_url": "https://okdata.online/docs/errors/#invalid_params"
     },
     {
-      "code": "max_price_exceeded",
-      "http": 400,
-      "charged": false,
-      "retry": "after_fix",
-      "message": "This call could cost more than the price cap allows",
-      "message_zh": "这次调用可能超过你设的价格上限",
-      "meaning": "The most this call could cost (required) is above X-Max-Price (or max_price), so it did not run.",
-      "meaning_zh": "这次调用最多可能花的钱（required）超过了 X-Max-Price（或 max_price），所以没有执行。",
-      "fix": "Raise the cap to at least required, ask for fewer items, or leave the cap out.",
-      "fix_zh": "把上限调到 required 以上、少要一些条目，或者不设上限。",
-      "docs_url": "https://okdata.online/docs/errors/#max_price_exceeded"
-    },
-    {
       "code": "cursor_invalid",
       "http": 400,
       "charged": false,

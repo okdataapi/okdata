@@ -26,4 +26,9 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Community
 
-- [X community profile](https://okdata.online/apis/x/communities/get/) (`x.communities.get`): $0.0004 per call
+- [X community profile](https://okdata.online/apis/x/communities/get/) (`x.get.community`): $0.0025 per call
+- [X community search](https://okdata.online/apis/x/communities/search/) (`x.search.communities`): $0.0025 per call · about 20 results per page
+- [Discord server profile](https://okdata.online/apis/discord/servers/get/) (`discord.get.server`): $0.0025 per call
+- [Discord server widget](https://okdata.online/apis/discord/servers/widget/get/) (`discord.get.server_widget`): $0.007 per call
+- [Douban group profile](https://okdata.online/apis/douban/groups/get/) (`douban.get.group`): $0.0025 per call
+- [VK community profile](https://okdata.online/apis/vk/communities/get/) (`vk.get.community`): $0.0025 per call

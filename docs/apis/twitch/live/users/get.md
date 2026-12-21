@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/twitch/live/users/get/
 
 - **Endpoint**: `GET /v1/twitch/live/users/get`
 - **ID**: `twitch.live.users.get`
-- **Price**: $0.004 per call
+- **Price**: $0.005 per call
 - **Returns**: one LiveRoom object (`data.item`)
 - **Status**: preview
 - **Good for**: Competitor monitoring, Creator discovery
 
 ## Price
 
-One call costs $0.004 and returns one live_room. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one live_room. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -147,9 +147,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "twitch.live.users.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -167,7 +167,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Twitch streamer live status API cost?
 
-One call costs $0.004 and returns one live_room. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one live_room. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Twitch account, cookies or a QR login?
 
@@ -183,4 +183,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Twitch endpoints
 
-- [Twitch clip detail](https://okdata.online/apis/twitch/clips/get/): $0.004 per call
+- [Twitch clip detail](https://okdata.online/apis/twitch/clips/get/): $0.005 per call

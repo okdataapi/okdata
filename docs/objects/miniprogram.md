@@ -21,4 +21,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Miniprogram
 
-- [WeChat mini program search](https://okdata.online/apis/wechat/miniprograms/search/) (`wechat.miniprograms.search`): $0.15 per call · about 25 results per page
+- [WeChat mini program search](https://okdata.online/apis/wechat/miniprograms/search/) (`wechat.search.miniprograms`): $0.19 per call · about 25 results per page

@@ -54,8 +54,14 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Serp
 
-- [Google web search](https://okdata.online/apis/google/search/) (`google.search`): $0.01 per call
-- [Google Videos search](https://okdata.online/apis/google/videos/search/) (`google.videos.search`): $0.01 per call
-- [Google Scholar search](https://okdata.online/apis/google/scholar/search/) (`google.scholar.search`): $0.01 per call
-- [Google Patents search](https://okdata.online/apis/google/patents/search/) (`google.patents.search`): $0.01 per call
-- [Weibo AI search answer](https://okdata.online/apis/weibo/ai_answers/get/) (`weibo.ai_answers.get`): $0.002 per call
+- [Doubao answer](https://okdata.online/apis/ai_search/doubao/answers/get/) (`ai_search.doubao.answers.get`): $0.028 per call
+- [DeepSeek answer](https://okdata.online/apis/ai_search/deepseek/answers/get/) (`ai_search.deepseek.answers.get`): $0.035 per call
+- [Kimi answer](https://okdata.online/apis/ai_search/kimi/answers/get/) (`ai_search.kimi.answers.get`): $0.028 per call
+- [Yuanbao answer](https://okdata.online/apis/ai_search/yuanbao/answers/get/) (`ai_search.yuanbao.answers.get`): $0.028 per call
+- [Qwen answer](https://okdata.online/apis/ai_search/qwen/answers/get/) (`ai_search.qwen.answers.get`): $0.028 per call
+- [Baidu AI answer](https://okdata.online/apis/ai_search/baidu/answers/get/) (`ai_search.baidu.answers.get`): $0.028 per call
+- [Google web search](https://okdata.online/apis/google/search/) (`google.search`): $0.012 per call
+- [Google Videos search](https://okdata.online/apis/google/videos/search/) (`google.videos.search`): $0.012 per call
+- [Google Scholar search](https://okdata.online/apis/google/scholar/search/) (`google.scholar.search`): $0.012 per call
+- [Google Patents search](https://okdata.online/apis/google/patents/search/) (`google.patents.search`): $0.012 per call
+- [Weibo AI search answer](https://okdata.online/apis/weibo/ai_answers/get/) (`weibo.ai_answers.get`): $0.0025 per call

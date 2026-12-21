@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/google_play/apps/search/
 
 - **Endpoint**: `GET /v1/google_play/apps/search`
 - **ID**: `google_play.apps.search`
-- **Price**: $0.003 per call · about 20 products per page
+- **Price**: $0.0035 per call · about 20 products per page
 - **Returns**: a page of about 20 products (`data.items`, Product objects)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -153,9 +153,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "google_play.apps.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -173,11 +173,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Google Play app search API cost?
 
-One call costs $0.003 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a Google Play account, cookies or a QR login?
 
@@ -193,5 +193,14 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Google Play endpoints
 
-- [Google Play app details](https://okdata.online/apis/google_play/apps/get/): $0.003 per call
-- [Google Play reviews](https://okdata.online/apis/google_play/apps/reviews/list/): $0.003 per call · about 40 reviews per page
+- [Google Play app details](https://okdata.online/apis/google_play/apps/get/): $0.0035 per call
+- [Google Play reviews](https://okdata.online/apis/google_play/apps/reviews/list/): $0.0035 per call · about 40 reviews per page
+- [Google Play top charts](https://okdata.online/apis/google_play/charts/apps/list/): $0.007 per call · about 200 products per page
+- [Google Play similar apps](https://okdata.online/apis/google_play/apps/related/): $0.007 per call · about 50 products per page
+- [Google Play developer's apps](https://okdata.online/apis/google_play/developers/apps/list/): $0.005 per call · about 50 products per page
+- [Google Play data safety](https://okdata.online/apis/google_play/apps/data_safety/get/): $0.007 per call
+- [Google Play app permissions](https://okdata.online/apis/google_play/apps/permissions/get/): $0.007 per call
+- [Google Play book details](https://okdata.online/apis/google_play/books/get/): $0.007 per call
+- [Google Play book reviews](https://okdata.online/apis/google_play/books/reviews/list/): $0.035 per call · about 1000 reviews per page
+- [Google Play book categories](https://okdata.online/apis/google_play/books/categories/list/): $0.007 per call · about 70 results per page
+- [Google Play books in a category](https://okdata.online/apis/google_play/categories/books/list/): $0.007 per call · about 100 products per page

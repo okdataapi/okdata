@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/pinterest/boards/pins/list`
 - **ID**：`pinterest.boards.pins.list`
-- **价格**：$0.004/次 · 每页约 16 条帖子
+- **价格**：$0.005/次 · 每页约 16 条帖子
 - **返回**：一页约 16 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：内容调研、竞品监控
 
 ## 价格
 
-每次调用 $0.004，返回一页，约 16 条帖子。抓 1,000 条帖子大约要 63 次调用，合计 $0.252。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一页，约 16 条帖子。抓 1,000 条帖子大约要 63 次调用，合计 $0.315。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -162,9 +162,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "pinterest.boards.pins.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -185,11 +185,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Pinterest 画板 Pin接口多少钱？
 
-每次调用 $0.004，返回一页，约 16 条帖子。抓 1,000 条帖子大约要 63 次调用，合计 $0.252。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一页，约 16 条帖子。抓 1,000 条帖子大约要 63 次调用，合计 $0.315。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.004 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.005 的调用。
 
 ### 需要Pinterest账号、Cookie 或扫码登录吗？
 
@@ -205,5 +205,42 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Pinterest的其他接口
 
-- [Pinterest Pin 搜索](https://okdata.online/zh/apis/pinterest/pins/search/)：$0.004/次 · 每页约 20 条帖子
-- [Pinterest Pin 详情](https://okdata.online/zh/apis/pinterest/pins/get/)：$0.004/次
+- [Pinterest Pin 搜索](https://okdata.online/zh/apis/pinterest/pins/search/)：$0.005/次 · 每页约 20 条帖子
+- [Pinterest Pin 详情](https://okdata.online/zh/apis/pinterest/pins/get/)：$0.005/次
+- [Pinterest 账号发布的 Pin](https://okdata.online/zh/apis/pinterest/users/pins/list/)：$0.005/次 · 每页约 15 条帖子
+- [Pinterest 账号创意 Pin](https://okdata.online/zh/apis/pinterest/users/idea_pins/list/)：$0.06/次 · 每页约 15 条帖子
+- [Pinterest 账号内搜索](https://okdata.online/zh/apis/pinterest/users/pins/search/)：$0.06/次 · 每页约 25 条帖子
+- [Pinterest 相关 Pin](https://okdata.online/zh/apis/pinterest/pins/related/)：$0.005/次 · 每页约 12 条帖子
+- [Pinterest 画板推荐 Pin](https://okdata.online/zh/apis/pinterest/boards/pins/related/)：$0.045/次 · 每页约 25 条帖子
+- [Pinterest 以图搜图](https://okdata.online/zh/apis/pinterest/pins/search_by_image/)：$0.06/次 · 每页约 25 条帖子
+- [Pinterest Pin 关联搜索词](https://okdata.online/zh/apis/pinterest/pins/keywords/list/)：$0.06/次 · 每页约 20 条结果
+- [Pinterest 热门搜索词](https://okdata.online/zh/apis/pinterest/keywords/trending/)：$0.095/次 · 每页约 50 条榜单
+- [Pinterest 商品类目](https://okdata.online/zh/apis/pinterest/product_categories/list/)：$0.0025/次 · 每页约 400 条结果
+- [Pinterest 商品类目趋势](https://okdata.online/zh/apis/pinterest/product_categories/history/)：$0.007/次
+- [Pinterest 今日灵感](https://okdata.online/zh/apis/pinterest/today/articles/list/)：$0.06/次 · 每页约 10 篇文章
+- [Pinterest 精选画板](https://okdata.online/zh/apis/pinterest/boards/featured/list/)：$0.06/次 · 每页约 10 条结果
+- [Pinterest 商家认证](https://okdata.online/zh/apis/pinterest/merchants/get/)：$0.012/次
+- [Pinterest 兴趣分类搜索](https://okdata.online/zh/apis/pinterest/interests/search/)：$0.06/次 · 每页约 25 条结果
+- [Pinterest 商品搜索](https://okdata.online/zh/apis/pinterest/products/search/)：$0.06/次 · 每页约 15 个商品
+- [Pinterest 画板详情](https://okdata.online/zh/apis/pinterest/boards/get/)：$0.0035/次
+- [Pinterest 画板搜索](https://okdata.online/zh/apis/pinterest/boards/search/)：$0.06/次 · 每页约 50 条结果
+- [Pinterest 账号的画板](https://okdata.online/zh/apis/pinterest/users/boards/list/)：$0.0035/次 · 每页约 20 条结果
+- [Pinterest 画板最新 Pin](https://okdata.online/zh/apis/pinterest/boards/pins/newest/list/)：$0.0035/次 · 每页约 50 条帖子
+- [Pinterest 画板分区](https://okdata.online/zh/apis/pinterest/boards/sections/list/)：$0.095/次 · 每页约 25 条结果
+- [Pinterest 分区里的 Pin](https://okdata.online/zh/apis/pinterest/boards/sections/pins/list/)：$0.035/次 · 每页约 25 条帖子
+- [Pinterest Pin 评论](https://okdata.online/zh/apis/pinterest/pins/comments/list/)：$0.035/次 · 每页约 20 条评论
+- [Pinterest 评论的回复](https://okdata.online/zh/apis/pinterest/comments/replies/list/)：$0.075/次 · 每页约 20 条评论
+- [Pinterest 搜索框联想词](https://okdata.online/zh/apis/pinterest/keywords/related/)：$0.005/次 · 每页约 12 条结果
+- [Pinterest 搜索细分词](https://okdata.online/zh/apis/pinterest/keywords/refinements/list/)：$0.0035/次 · 每页约 40 条结果
+- [Pinterest 关键词人群](https://okdata.online/zh/apis/pinterest/keywords/audience/get/)：$0.035/次
+- [Pinterest 相关搜索的走势](https://okdata.online/zh/apis/pinterest/keywords/related/history/)：$0.0025/次 · 每页约 5 条结果
+- [Pinterest 节日与季节](https://okdata.online/zh/apis/pinterest/seasonal_moments/list/)：$0.0025/次 · 每页约 20 条结果
+- [Pinterest 兴趣分类](https://okdata.online/zh/apis/pinterest/interests/list/)：$0.0025/次 · 每页约 20 条结果
+- [Pinterest 兴趣详情](https://okdata.online/zh/apis/pinterest/interests/get/)：$0.0025/次
+- [Pinterest 兴趣下的 Pin](https://okdata.online/zh/apis/pinterest/interests/pins/list/)：$0.06/次 · 每页约 80 条帖子
+- [Pinterest 趋势报告](https://okdata.online/zh/apis/pinterest/trend_reports/list/)：$0.0025/次 · 每页约 10 条结果
+- [Pinterest 上升话题](https://okdata.online/zh/apis/pinterest/topics/trending/)：$0.0025/次 · 每页约 10 条结果
+- [Pinterest 上升商品类目](https://okdata.online/zh/apis/pinterest/product_categories/trending/)：$0.0025/次 · 每页约 60 条结果
+- [Pinterest 账号资料](https://okdata.online/zh/apis/pinterest/users/get/)：$0.0035/次
+- [Pinterest 账号搜索](https://okdata.online/zh/apis/pinterest/users/search/)：$0.06/次 · 每页约 50 个账号
+- [Pinterest 账号保存的 Pin](https://okdata.online/zh/apis/pinterest/users/saved_pins/list/)：$0.0025/次 · 每页约 25 条帖子

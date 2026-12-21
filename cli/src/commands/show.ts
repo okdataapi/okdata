@@ -1,6 +1,6 @@
 // okdata show <id>: what an endpoint takes, costs and returns. Free, no key.
 import { parse } from '../args.js';
-import { docsUrl, loadCatalog, needs, priceLine, type CatalogEndpoint, type CatalogParam } from '../catalog.js';
+import { docsUrl, endpointIn, loadCatalog, needs, priceLine, type CatalogEndpoint, type CatalogParam } from '../catalog.js';
 import type { Context } from '../context.js';
 import { EXIT, UsageError, type ExitCode } from '../exit.js';
 import { printJson } from '../output.js';
@@ -28,9 +28,9 @@ function chargesLine(e: CatalogEndpoint): string {
 export async function showCommand(ctx: Context, argv: readonly string[], zh: boolean): Promise<ExitCode> {
   const { positionals } = parse(argv, { lang: { type: 'string' } });
   const id = positionals[0];
-  if (!id || positionals.length > 1) throw new UsageError('show takes one endpoint id, e.g. okdata show douyin.videos.search');
+  if (!id || positionals.length > 1) throw new UsageError('show takes one endpoint id, e.g. okdata show douyin.search.videos');
   const catalog = await loadCatalog(ctx);
-  const e = catalog.endpoints.find((x) => x.id === id);
+  const e = endpointIn(catalog, id);
   if (!e) throw new UsageError(`no endpoint ${JSON.stringify(id)}; try okdata find <words>`);
   if (ctx.json) {
     printJson(ctx.io, e);
@@ -51,7 +51,7 @@ export async function showCommand(ctx: Context, argv: readonly string[], zh: boo
     '  fields             comma-separated paths to keep, e.g. id,text,metrics.likes',
     '',
     `Example: ${callLine(e)}`,
-    `Docs: ${docsUrl(e.id, zh)}`,
+    `Docs: ${docsUrl(e, zh)}`,
   ].join('\n'));
   return EXIT.ok;
 }

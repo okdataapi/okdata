@@ -65,7 +65,7 @@ export function tokens(words: string): string[] {
 
 function score(e: CatalogEndpoint, words: readonly string[]): number {
   const fields: [number, string][] = [
-    [3, `${e.id} ${e.title.en} ${e.title.zh} ${e.short.en} ${e.short.zh}`.toLowerCase()],
+    [3, `${e.id} ${(e.previousIds ?? []).join(' ')} ${e.title.en} ${e.title.zh} ${e.short.en} ${e.short.zh}`.toLowerCase()],
     [2, [...e.aliases.en, ...e.aliases.zh, e.group?.en ?? '', e.group?.zh ?? ''].join(' ').toLowerCase()],
     [1, `${e.summary.en} ${e.summary.zh}`.toLowerCase()],
   ];

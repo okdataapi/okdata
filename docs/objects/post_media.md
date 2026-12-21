@@ -33,11 +33,11 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a PostMedia
 
-- [Douyin video and image files](https://okdata.online/apis/douyin/videos/media/get/) (`douyin.videos.media.get`): $0.002 per call
-- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/) (`kuaishou.videos.media.get`): $0.002 per call
-- [Weibo post video and image files](https://okdata.online/apis/weibo/posts/media/get/) (`weibo.posts.media.get`): $0.002 per call
-- [Bilibili video and audio tracks](https://okdata.online/apis/bilibili/videos/media/get/) (`bilibili.videos.media.get`): $0.004 per call
-- [TikTok video files](https://okdata.online/apis/tiktok/videos/media/get/) (`tiktok.videos.media.get`): $0.002 per call
-- [Instagram post and reel files](https://okdata.online/apis/instagram/posts/media/get/) (`instagram.posts.media.get`): $0.004 per call
-- [RedNote image note files](https://okdata.online/apis/xiaohongshu/notes/media/get/) (`xiaohongshu.notes.media.get`): $0.043 per call
-- [RedNote video note files](https://okdata.online/apis/xiaohongshu/videos/media/get/) (`xiaohongshu.videos.media.get`): $0.043 per call
+- [Douyin video and image files](https://okdata.online/apis/douyin/videos/media/get/) (`douyin.get.video_media`): $0.0025 per call
+- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/) (`kuaishou.get.video_media`): $0.0025 per call
+- [Weibo post video and image files](https://okdata.online/apis/weibo/posts/media/get/) (`weibo.get.post_media`): $0.0025 per call
+- [Bilibili video and audio tracks](https://okdata.online/apis/bilibili/videos/media/get/) (`bilibili.get.video_media`): $0.005 per call
+- [TikTok video files](https://okdata.online/apis/tiktok/videos/media/get/) (`tiktok.get.video_media`): $0.0025 per call
+- [Instagram post and reel files](https://okdata.online/apis/instagram/posts/media/get/) (`instagram.get.post_media`): $0.005 per call
+- [RedNote image note files](https://okdata.online/apis/xiaohongshu/notes/media/get/) (`xiaohongshu.get.note_media`): $0.06 per call
+- [RedNote video note files](https://okdata.online/apis/xiaohongshu/videos/media/get/) (`xiaohongshu.get.video_media`): $0.06 per call

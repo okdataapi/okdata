@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/pipixia/posts/get/
 
 - **Endpoint**: `GET /v1/pipixia/posts/get`
 - **ID**: `pipixia.posts.get`
-- **Price**: $0.002 per call
+- **Price**: $0.0025 per call
 - **Returns**: one Post object (`data.item`)
 - **Status**: preview
 - **Good for**: Content research
 
 ## Price
 
-One call costs $0.002 and returns one post. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one post. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -152,9 +152,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "pipixia.posts.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.reposts": "platform"
@@ -174,7 +174,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Pipixia post details API cost?
 
-One call costs $0.002 and returns one post. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one post. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Pipixia (皮皮虾) account, cookies or a QR login?
 
@@ -190,6 +190,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Pipixia (皮皮虾) endpoints
 
-- [Pipixia post search](https://okdata.online/apis/pipixia/posts/search/): $0.002 per call · about 18 posts per page
-- [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/): $0.002 per call · about 20 comments per page
-- [Pipixia hot boards](https://okdata.online/apis/pipixia/posts/trending/): $0.002 per call · about 20 posts per page
+- [Pipixia post search](https://okdata.online/apis/pipixia/posts/search/): $0.0025 per call · about 18 posts per page
+- [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/): $0.0025 per call · about 20 comments per page
+- [Pipixia hot boards](https://okdata.online/apis/pipixia/posts/trending/): $0.0025 per call · about 20 posts per page

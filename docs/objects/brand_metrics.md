@@ -27,4 +27,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a BrandMetrics
 
-- [Douyin index: brand vs industry](https://okdata.online/apis/douyin/index/brands/metrics/) (`douyin.index.brands.metrics`): $0.002 per call
+- [Douyin index: brand vs industry](https://okdata.online/apis/douyin/index/brands/metrics/) (`douyin.metrics.index_brand`): $0.0025 per call

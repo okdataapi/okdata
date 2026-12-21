@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/temu/products/get/
 
 - **Endpoint**: `GET /v1/temu/products/get`
 - **ID**: `temu.products.get`
-- **Price**: $0.005 per call
+- **Price**: $0.007 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research
 
 ## Price
 
-One call costs $0.005 and returns one product. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.007 and returns one product. 1,000 lookups cost $7.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -142,9 +142,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "temu.products.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.005",
+      "amount": "0.007",
       "currency": "USD",
-      "balance_after": "9.995"
+      "balance_after": "9.993"
     },
     "unavailable": {},
     "cached": false,
@@ -162,7 +162,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Temu product details API cost?
 
-One call costs $0.005 and returns one product. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.007 and returns one product. 1,000 lookups cost $7.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -182,4 +182,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Temu endpoints
 
-- [Temu product search](https://okdata.online/apis/temu/products/search/): $0.003 per call · about 40 products per page
+- [Temu product search](https://okdata.online/apis/temu/products/search/): $0.0035 per call · about 40 products per page

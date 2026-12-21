@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/github/repos/get`
 - **ID**：`github.repos.get`
-- **价格**：$0.002/次
+- **价格**：$0.0025/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：竞品监控、选品定价
 
 ## 价格
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一个结果。查 1,000 次共 $2.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -153,9 +153,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "github.repos.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -177,7 +177,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### GitHub 仓库详情接口多少钱？
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一个结果。查 1,000 次共 $2.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -197,8 +197,8 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## GitHub的其他接口
 
-- [GitHub 账号的仓库](https://okdata.online/zh/apis/github/users/repos/list/)：$0.002/次 · 每页约 30 条帖子
-- [GitHub 热门仓库](https://okdata.online/zh/apis/github/repos/trending/)：$0.002/次 · 每页约 25 条帖子
-- [GitHub 仓库的 Issue 和 PR](https://okdata.online/zh/apis/github/repos/issues/list/)：$0.002/次 · 每页约 30 条帖子
-- [GitHub Issue 搜索](https://okdata.online/zh/apis/github/issues/search/)：$0.004/次 · 每页约 30 条帖子
-- [GitHub Issue 评论](https://okdata.online/zh/apis/github/issues/comments/list/)：$0.002/次 · 每页约 30 条评论
+- [GitHub 账号的仓库](https://okdata.online/zh/apis/github/users/repos/list/)：$0.0025/次 · 每页约 30 条帖子
+- [GitHub 热门仓库](https://okdata.online/zh/apis/github/repos/trending/)：$0.0025/次 · 每页约 25 条帖子
+- [GitHub 仓库的 Issue 和 PR](https://okdata.online/zh/apis/github/repos/issues/list/)：$0.0025/次 · 每页约 30 条帖子
+- [GitHub Issue 搜索](https://okdata.online/zh/apis/github/issues/search/)：$0.005/次 · 每页约 30 条帖子
+- [GitHub Issue 评论](https://okdata.online/zh/apis/github/issues/comments/list/)：$0.0025/次 · 每页约 30 条评论

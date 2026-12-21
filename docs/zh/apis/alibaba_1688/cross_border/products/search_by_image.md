@@ -1,26 +1,26 @@
 # 1688 跨境以图搜货 API
 
-> 按图片在 1688 跨境货源里找相似商品，标题可翻译（中文原标题在 ext 里）：价格、代发价、销量、品牌和供应商（是否工厂、年限、所在地）。alicdn.com 上的图片效果最好。
+> 按图片在 1688 跨境货源里找相似商品，标题可选英文或中文（中文原标题在 ext 里）：价格、代发价、销量、品牌和供应商（是否工厂、年限、所在地）。其他网站的图片先用「1688 图片上传」上传，再传返回的 image_url。
 
 网页版：https://okdata.online/zh/apis/alibaba_1688/cross_border/products/search_by_image/
 
 - **接口**：`GET /v1/alibaba_1688/cross_border/products/search_by_image`
 - **ID**：`alibaba_1688.cross_border.products.search_by_image`
-- **价格**：$0.029/次 · 每页约 20 个商品
+- **价格**：$0.035/次 · 每页约 20 个商品
 - **返回**：一页约 20 个商品（`data.items`，Product 对象）
 - **状态**：预览
 - **适合**：选品定价
 
 ## 价格
 
-每次调用 $0.029，返回一页，约 20 个商品。抓 1,000 个商品大约要 50 次调用，合计 $1.45。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 20 个商品。抓 1,000 个商品大约要 50 次调用，合计 $1.75。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
-| `image_url` | string | 是 |  | 图片链接（https）。alicdn.com 上的图片（1688、阿里巴巴、淘宝的图）效果最好，其他网站的图可能读不出来。（例：`https://cbu01.alicdn.com/img/ibank/O1CN01yu4CHd1a38H3thOC_!!2222843280068-0-cib.jpg`） |
-| `language` | string: en / zh / ru / vi / ja / ko | 否 | `en` | 标题语言：en（默认）、zh（原文）、ru、vi、ja 或 ko。中文原标题在 ext.title_original。 |
+| `image_url` | string | 是 |  | alicdn.com 上的图片链接（1688、阿里巴巴、淘宝的图），或「1688 图片上传」（alibaba_1688.images.upload）返回的 image_url（其他网站的图先上传）。（例：`https://cbu01.alicdn.com/img/ibank/O1CN01yu4CHd1a38H3thOC_!!2222843280068-0-cib.jpg`） |
+| `language` | string: en / zh | 否 | `en` | 标题语言：en（默认）或 zh（原文）。中文原标题在 ext.title_original。 |
 | `sort` | string: default / sales / price_asc / price_desc | 否 | `default` | 综合排序（默认）、销量，或按价格。 |
 | `price_min` | string | 否 |  | 最低价（元），含。（例：`50`） |
 | `price_max` | string | 否 |  | 最高价（元），含。（例：`300`） |
@@ -156,9 +156,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "alibaba_1688.cross_border.products.search_by_image",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -176,11 +176,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 1688 跨境以图搜货接口多少钱？
 
-每次调用 $0.029，返回一页，约 20 个商品。抓 1,000 个商品大约要 50 次调用，合计 $1.45。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 20 个商品。抓 1,000 个商品大约要 50 次调用，合计 $1.75。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.029 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.035 的调用。
 
 ### 需要1688账号、Cookie 或扫码登录吗？
 
@@ -196,16 +196,43 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 1688的其他接口
 
-- [1688 商品搜索](https://okdata.online/zh/apis/alibaba_1688/products/search/)：$0.029/次 · 每页约 20 个商品
-- [1688 商品详情](https://okdata.online/zh/apis/alibaba_1688/products/get/)：$0.029/次
-- [1688 商品评价](https://okdata.online/zh/apis/alibaba_1688/products/reviews/list/)：$0.029/次 · 每页约 10 条评价
-- [1688 店铺商品](https://okdata.online/zh/apis/alibaba_1688/shops/products/list/)：$0.029/次 · 每页约 20 个商品
-- [1688 以图搜货](https://okdata.online/zh/apis/alibaba_1688/products/search_by_image/)：$0.029/次 · 每页约 20 个商品
-- [1688 跨境商品搜索](https://okdata.online/zh/apis/alibaba_1688/cross_border/products/search/)：$0.029/次 · 每页约 20 个商品
-- [1688 找工厂](https://okdata.online/zh/apis/alibaba_1688/factories/search/)：$0.029/次 · 每页约 20 条结果
-- [1688 类目](https://okdata.online/zh/apis/alibaba_1688/categories/list/)：$0.029/次 · 每页约 52 条结果
-- [1688 类目商品](https://okdata.online/zh/apis/alibaba_1688/categories/products/list/)：$0.029/次 · 每页约 20 个商品
-- [1688 供应商资料](https://okdata.online/zh/apis/alibaba_1688/shops/get/)：$0.029/次
-- [1688 店铺分类](https://okdata.online/zh/apis/alibaba_1688/shops/categories/list/)：$0.029/次 · 每页约 10 条结果
-- [1688 运费](https://okdata.online/zh/apis/alibaba_1688/products/shipping/get/)：$0.029/次
-- [1688 商品详情图](https://okdata.online/zh/apis/alibaba_1688/products/detail_images/get/)：$0.029/次
+- [1688 商品搜索](https://okdata.online/zh/apis/alibaba_1688/products/search/)：$0.035/次 · 每页约 20 个商品
+- [1688 商品详情](https://okdata.online/zh/apis/alibaba_1688/products/get/)：$0.035/次
+- [1688 商品评价](https://okdata.online/zh/apis/alibaba_1688/products/reviews/list/)：$0.035/次 · 每页约 10 条评价
+- [1688 店铺商品](https://okdata.online/zh/apis/alibaba_1688/shops/products/list/)：$0.035/次 · 每页约 20 个商品
+- [1688 以图搜货](https://okdata.online/zh/apis/alibaba_1688/products/search_by_image/)：$0.035/次 · 每页约 20 个商品
+- [1688 跨境商品搜索](https://okdata.online/zh/apis/alibaba_1688/cross_border/products/search/)：$0.035/次 · 每页约 20 个商品
+- [1688 找工厂](https://okdata.online/zh/apis/alibaba_1688/factories/search/)：$0.035/次 · 每页约 20 条结果
+- [1688 类目](https://okdata.online/zh/apis/alibaba_1688/categories/list/)：$0.035/次 · 每页约 52 条结果
+- [1688 类目商品](https://okdata.online/zh/apis/alibaba_1688/categories/products/list/)：$0.035/次 · 每页约 20 个商品
+- [1688 供应商资料](https://okdata.online/zh/apis/alibaba_1688/shops/get/)：$0.035/次
+- [1688 店铺分类](https://okdata.online/zh/apis/alibaba_1688/shops/categories/list/)：$0.035/次 · 每页约 10 条结果
+- [1688 运费](https://okdata.online/zh/apis/alibaba_1688/products/shipping/get/)：$0.035/次
+- [1688 图片上传（以图搜货用）](https://okdata.online/zh/apis/alibaba_1688/images/upload/)：$0.035/次
+- [1688 商品详情图](https://okdata.online/zh/apis/alibaba_1688/products/detail_images/get/)：$0.035/次
+- [1688 珠峰榜商家排行](https://okdata.online/zh/apis/alibaba_1688/shops/rankings/list/)：$0.06/次 · 每页约 50 条结果
+- [1688 珠峰榜类目](https://okdata.online/zh/apis/alibaba_1688/shops/rankings/categories/list/)：$0.007/次 · 每页约 340 条结果
+- [1688 一件代发选品](https://okdata.online/zh/apis/alibaba_1688/dropship/products/search/)：$0.06/次 · 每页约 50 个商品
+- [1688 跨境选品](https://okdata.online/zh/apis/alibaba_1688/cross_border/products/list/)：$0.028/次 · 每页约 30 个商品
+- [1688 跨境推荐](https://okdata.online/zh/apis/alibaba_1688/cross_border/recommendations/list/)：$0.06/次 · 每页约 30 个商品
+- [1688 一件代发筛选项](https://okdata.online/zh/apis/alibaba_1688/dropship/filters/list/)：$0.007/次 · 每页约 34 条结果
+- [1688 一件代发类目](https://okdata.online/zh/apis/alibaba_1688/dropship/categories/list/)：$0.007/次 · 每页约 30 条结果
+- [1688 批发选品](https://okdata.online/zh/apis/alibaba_1688/wholesale/products/search/)：$0.012/次 · 每页约 50 个商品
+- [1688 企业采购商城类目](https://okdata.online/zh/apis/alibaba_1688/mall/categories/list/)：$0.007/次 · 每页约 173 条结果
+- [1688 企业采购商城商品](https://okdata.online/zh/apis/alibaba_1688/mall/products/list/)：$0.06/次 · 每页约 20 个商品
+- [1688 行家精选类目](https://okdata.online/zh/apis/alibaba_1688/expert/categories/list/)：$0.007/次 · 每页约 1288 条结果
+- [1688 行家精选](https://okdata.online/zh/apis/alibaba_1688/expert/products/list/)：$0.06/次 · 每页约 10 个商品
+- [1688 严选类目](https://okdata.online/zh/apis/alibaba_1688/strict/categories/list/)：$0.007/次 · 每页约 24 条结果
+- [1688 严选](https://okdata.online/zh/apis/alibaba_1688/strict/products/list/)：$0.06/次 · 每页约 50 个商品
+- [1688 限时拿样](https://okdata.online/zh/apis/alibaba_1688/samples/products/list/)：$0.06/次 · 每页约 10 个商品
+- [1688 工厂档案](https://okdata.online/zh/apis/alibaba_1688/factories/get/)：$0.0035/次
+- [1688 工厂评价](https://okdata.online/zh/apis/alibaba_1688/factories/reviews/list/)：$0.035/次 · 每页约 10 条评价
+- [1688 金牌制造工厂](https://okdata.online/zh/apis/alibaba_1688/factories/gold/list/)：$0.06/次 · 每页约 20 条结果
+- [1688 金牌制造类目](https://okdata.online/zh/apis/alibaba_1688/factories/gold/categories/list/)：$0.007/次 · 每页约 40 条结果
+- [1688 工厂排行榜](https://okdata.online/zh/apis/alibaba_1688/factories/rankings/list/)：$0.06/次 · 每页约 20 条结果
+- [1688 工厂榜单目录](https://okdata.online/zh/apis/alibaba_1688/factories/rankings/categories/list/)：$0.007/次 · 每页约 28 条结果
+- [1688 找工厂推荐](https://okdata.online/zh/apis/alibaba_1688/factories/recommended/list/)：$0.06/次 · 每页约 20 条结果
+- [1688 找工厂筛选项](https://okdata.online/zh/apis/alibaba_1688/factories/filters/list/)：$0.007/次 · 每页约 450 条结果
+- [1688 相似工厂](https://okdata.online/zh/apis/alibaba_1688/factories/similar/list/)：$0.06/次 · 每页约 15 条结果
+- [1688 必采好店榜](https://okdata.online/zh/apis/alibaba_1688/shops/picks/list/)：$0.06/次 · 每页约 12 条结果
+- [1688 必采好店榜类目](https://okdata.online/zh/apis/alibaba_1688/shops/picks/categories/list/)：$0.007/次 · 每页约 2322 条结果

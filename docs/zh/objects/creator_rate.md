@@ -27,4 +27,4 @@
 
 ## 返回 CreatorRate 的接口
 
-- [抖音星图达人报价](https://okdata.online/zh/apis/douyin/xingtu/creators/rates/get/) (`douyin.xingtu.creators.rates.get`): $0.04/次
+- [抖音星图达人报价](https://okdata.online/zh/apis/douyin/xingtu/creators/rates/get/) (`douyin.get.xingtu_creator_rate`): $0.045/次

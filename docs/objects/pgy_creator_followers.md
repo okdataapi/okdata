@@ -28,4 +28,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a PgyCreatorFollowers
 
-- [Xiaohongshu PGY creator follower quality](https://okdata.online/apis/xiaohongshu/pgy/creators/followers/metrics/) (`xiaohongshu.pgy.creators.followers.metrics`): $0.04 per call
+- [Xiaohongshu PGY creator follower quality](https://okdata.online/apis/xiaohongshu/pgy/creators/followers/metrics/) (`xiaohongshu.metrics.pgy_creator_follower`): $0.045 per call

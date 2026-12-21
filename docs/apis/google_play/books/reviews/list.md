@@ -1,0 +1,205 @@
+# Google Play book reviews API
+
+> Readers' reviews of one Google Play book, up to 1,000 a page, most relevant (the default) or newest first, optionally one star level only: stars, text, date and thumbs-up votes. No reviewer names or pictures.
+
+Canonical page: https://okdata.online/apis/google_play/books/reviews/list/
+
+- **Endpoint**: `GET /v1/google_play/list/book_reviews`
+- **ID**: `google_play.list.book_reviews`
+- **Price**: $0.035 per call · about 1000 reviews per page
+- **Returns**: a page of about 1000 reviews (`data.items`, Review objects)
+- **Status**: preview
+- **Good for**: Word of mouth, Product research
+
+## Price
+
+One call costs $0.035 and returns one page of about 1000 reviews. Collecting 1,000 reviews takes about 1 calls, $0.035 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+
+## Parameters
+
+| Name | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `id` | string | yes |  | The book's Google Play Books ID (the id= of its link), or the link itself. (e.g. `lRhJEAAAQBAJ`) |
+| `format` | string: ebook / audiobook | no |  | ebook or audiobook; worked out from the ID when left out. |
+| `sort` | string: most_relevant / newest | no | `most_relevant` | Most relevant first (the default) or newest first. |
+| `rating` | string: 1 / 2 / 3 / 4 / 5 | no |  | Only reviews with this many stars. |
+| `language` | string: en / zh / ja / ko / de / fr / es / pt / id / ru / ar | no | `en` | The language of the store text: en (the default), zh, ja and others. |
+| `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
+| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
+
+cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).
+
+## Returned fields
+
+Each item is a [Review](https://okdata.online/docs/objects/review/).
+
+| Field | Type | Description |
+|---|---|---|
+| `id` | string | Review ID. |
+| `product_id` | string | ID of the product reviewed. |
+| `rating` | number \| null | Stars, 1 to 5. |
+| `text` | string | Review text; empty when the buyer left only stars. |
+| `translation` | string \| null | The review in English, as the store translates it; null where the store gives no translation. |
+| `published_at` | string \| null | When it was posted, ISO 8601 in UTC (a day for platforms that show only the date). |
+| `author_name` | string \| null | Reviewer name as the shop shows it, often masked. |
+| `variant` | string \| null | The variant bought. |
+| `images` | string[] \| null | Photos attached to the review. |
+| `likes` | integer \| null | Likes on the review. |
+| `verified_purchase` | boolean \| null | Whether the shop marks it as a verified purchase. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
+
+## Request examples
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/google_play/list/book_reviews" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'id=lRhJEAAAQBAJ'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/google_play/list/book_reviews",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"id": "lRhJEAAAQBAJ"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+for row in body["data"]["items"]:
+    print(row["rating"], row["text"][:80])
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/google_play/list/book_reviews');
+url.searchParams.set('id', "lRhJEAAAQBAJ");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+for (const row of body.data.items) {
+  console.log(row.rating, row.text.slice(0, 80));
+}
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "google_play.list.book_reviews",
+    "id": "lRhJEAAAQBAJ"
+  }
+}
+```
+
+Or ask an agent that has the MCP server connected:
+
+> Use Google Play book reviews, read the first two pages and sum up what buyers like and what they complain about.
+
+## Response example
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "items": [
+      {
+        "id": "6d8dd0df-8041-4914-8a7c-c7aa9eebf771",
+        "product_id": "com.spotify.music",
+        "rating": 5,
+        "text": "Great playlists for the gym.",
+        "translation": "Great grinder, the espresso comes out much better.",
+        "published_at": "2026-12-03T16:17:55Z",
+        "author_name": null,
+        "variant": null,
+        "images": [
+          "https://cdn.example.com/review/1.jpg"
+        ],
+        "likes": 42,
+        "verified_purchase": null
+      }
+    ]
+  },
+  "page": {
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
+    "returned": 1
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "google_play.list.book_reviews",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.035",
+      "currency": "USD",
+      "balance_after": "9.965"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## Errors
+
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+
+## Questions
+
+### How much does the Google Play book reviews API cost?
+
+One call costs $0.035 and returns one page of about 1000 reviews. Collecting 1,000 reviews takes about 1 calls, $0.035 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+
+### How do I get the next page?
+
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.035.
+
+### Do I need a Google Play account, cookies or a QR login?
+
+No. You send only your okdata API key. The data is public data from Google Play; nothing is fetched with your own Google Play account.
+
+### Am I charged when a call fails?
+
+Yes, once, when the call reached the platform: an empty answer, a not_found, a failure or a timeout on the platform's side costs one call (one item for per-item endpoints), and the error says charged: true with amount. Calls refused before reaching the platform, such as bad parameters or a low balance, cost nothing.
+
+### What if Google Play does not show a field?
+
+The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Google Play endpoints
+
+- [Google Play app search](https://okdata.online/apis/google_play/apps/search/): $0.0035 per call · about 20 products per page
+- [Google Play app details](https://okdata.online/apis/google_play/apps/get/): $0.0035 per call
+- [Google Play reviews](https://okdata.online/apis/google_play/apps/reviews/list/): $0.0035 per call · about 40 reviews per page
+- [Google Play top charts](https://okdata.online/apis/google_play/charts/apps/list/): $0.007 per call · about 200 products per page
+- [Google Play similar apps](https://okdata.online/apis/google_play/apps/related/): $0.007 per call · about 50 products per page
+- [Google Play developer's apps](https://okdata.online/apis/google_play/developers/apps/list/): $0.005 per call · about 50 products per page
+- [Google Play data safety](https://okdata.online/apis/google_play/apps/data_safety/get/): $0.007 per call
+- [Google Play app permissions](https://okdata.online/apis/google_play/apps/permissions/get/): $0.007 per call
+- [Google Play book details](https://okdata.online/apis/google_play/books/get/): $0.007 per call
+- [Google Play book categories](https://okdata.online/apis/google_play/books/categories/list/): $0.007 per call · about 70 results per page
+- [Google Play books in a category](https://okdata.online/apis/google_play/categories/books/list/): $0.007 per call · about 100 products per page

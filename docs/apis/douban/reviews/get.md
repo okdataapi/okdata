@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douban/reviews/get/
 
 - **Endpoint**: `GET /v1/douban/reviews/get`
 - **ID**: `douban.reviews.get`
-- **Price**: $0.029 per call
+- **Price**: $0.035 per call
 - **Returns**: one Review object (`data.item`)
 - **Status**: preview
 - **Good for**: Word of mouth
 
 ## Price
 
-One call costs $0.029 and returns one review. 1,000 lookups cost $29.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one review. 1,000 lookups cost $35.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -42,6 +42,7 @@ Each item is a [Review](https://okdata.online/docs/objects/review/).
 | `images` | string[] \| null | Photos attached to the review. |
 | `likes` | integer \| null | Likes on the review. |
 | `verified_purchase` | boolean \| null | Whether the shop marks it as a verified purchase. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Request examples
 
@@ -135,9 +136,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "douban.reviews.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -155,7 +156,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douban review full text API cost?
 
-One call costs $0.029 and returns one review. 1,000 lookups cost $29.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one review. 1,000 lookups cost $35.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Douban Movie account, cookies or a QR login?
 
@@ -171,8 +172,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Douban Movie endpoints
 
-- [Douban hot movies](https://okdata.online/apis/douban/movies/trending/): $0.029 per call · about 20 results per page
-- [Douban hot TV series](https://okdata.online/apis/douban/tv/trending/): $0.029 per call · about 20 results per page
-- [Douban title details](https://okdata.online/apis/douban/titles/get/): $0.029 per call
-- [Douban long reviews](https://okdata.online/apis/douban/titles/reviews/list/): $0.029 per call · about 20 reviews per page
-- [Douban short comments](https://okdata.online/apis/douban/titles/comments/list/): $0.029 per call · about 20 reviews per page
+- [Douban hot movies](https://okdata.online/apis/douban/movies/trending/): $0.035 per call · about 20 results per page
+- [Douban hot TV series](https://okdata.online/apis/douban/tv/trending/): $0.035 per call · about 20 results per page
+- [Douban title details](https://okdata.online/apis/douban/titles/get/): $0.035 per call
+- [Douban long reviews](https://okdata.online/apis/douban/titles/reviews/list/): $0.035 per call · about 20 reviews per page
+- [Douban short comments](https://okdata.online/apis/douban/titles/comments/list/): $0.035 per call · about 20 reviews per page
+- [Douban official charts](https://okdata.online/apis/douban/charts/titles/list/): $0.016 per call · about 20 results per page
+- [Douban group profile](https://okdata.online/apis/douban/groups/get/): $0.0025 per call
+- [Douban group topics](https://okdata.online/apis/douban/groups/topics/list/): $0.06 per call · about 20 posts per page

@@ -54,8 +54,14 @@
 
 ## 返回 Serp 的接口
 
-- [Google 网页搜索](https://okdata.online/zh/apis/google/search/) (`google.search`): $0.01/次
-- [Google 视频搜索](https://okdata.online/zh/apis/google/videos/search/) (`google.videos.search`): $0.01/次
-- [Google 学术搜索](https://okdata.online/zh/apis/google/scholar/search/) (`google.scholar.search`): $0.01/次
-- [Google 专利搜索](https://okdata.online/zh/apis/google/patents/search/) (`google.patents.search`): $0.01/次
-- [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/) (`weibo.ai_answers.get`): $0.002/次
+- [豆包回答](https://okdata.online/zh/apis/ai_search/doubao/answers/get/) (`ai_search.doubao.answers.get`): $0.028/次
+- [DeepSeek 回答](https://okdata.online/zh/apis/ai_search/deepseek/answers/get/) (`ai_search.deepseek.answers.get`): $0.035/次
+- [Kimi 回答](https://okdata.online/zh/apis/ai_search/kimi/answers/get/) (`ai_search.kimi.answers.get`): $0.028/次
+- [元宝回答](https://okdata.online/zh/apis/ai_search/yuanbao/answers/get/) (`ai_search.yuanbao.answers.get`): $0.028/次
+- [千问回答](https://okdata.online/zh/apis/ai_search/qwen/answers/get/) (`ai_search.qwen.answers.get`): $0.028/次
+- [百度 AI 回答](https://okdata.online/zh/apis/ai_search/baidu/answers/get/) (`ai_search.baidu.answers.get`): $0.028/次
+- [Google 网页搜索](https://okdata.online/zh/apis/google/search/) (`google.search`): $0.012/次
+- [Google 视频搜索](https://okdata.online/zh/apis/google/videos/search/) (`google.videos.search`): $0.012/次
+- [Google 学术搜索](https://okdata.online/zh/apis/google/scholar/search/) (`google.scholar.search`): $0.012/次
+- [Google 专利搜索](https://okdata.online/zh/apis/google/patents/search/) (`google.patents.search`): $0.012/次
+- [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/) (`weibo.ai_answers.get`): $0.0025/次

@@ -1,6 +1,6 @@
 # 在这个 agent 里接入 okdata
 
-> 你是一个 AI agent，有人想让你用上 okdata：69 个社媒和内容平台的公开数据，一把 Key 调 510 个接口，按次付费，最低 $0.0003。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
+> 你是一个 AI agent，有人想让你用上 okdata：98 个社媒和内容平台的公开数据，一把 Key 调 825 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
 
 ## 1. 保存 Key
 
@@ -62,7 +62,7 @@ bearer_token_env_var = "OKDATA_API_KEY"
 |---|---|---|---|
 | `find` | 不要 | 免费 | 用一句话说要什么数据，返回最多五个接口，带所需参数、价格和可直接用的调用；不会拿别的平台顶替你问的平台。 |
 | `describe` | 不要 | 免费 | 查看一到五个接口的完整说明：参数、支持的链接、价格和单次最多花费、翻页、字段和示例。 |
-| `call` | 要 | 按接口价格 | 取一页数据，以文本返回：开头几行写明花了多少、余额还剩多少、怎么翻下一页。max_price 可以给单次调用封顶。 |
+| `call` | 要 | 按接口价格 | 取一页数据，以文本返回：开头几行写明花了多少、余额还剩多少、怎么翻下一页。 |
 | `collect_items` | 要 | 每页按接口价格 | 一个任务替你连续翻页：同一条只保留一次，到设定的条数或金额就停；结果可下载为 CSV 或 JSON lines。 |
 | `read_more` | 要 | 免费 | 读完被截断（约 20 KB）的结果，或换一种视图再看同一份结果，24 小时内有效。 |
 | `account` | 不要 | 免费 | 余额和 key 的花费上限、单次调用的账单、按天或按接口的用量；不带 key 也能看哪些接口可用。 |
@@ -94,4 +94,4 @@ bearer_token_env_var = "OKDATA_API_KEY"
 - 不需要 Key：[接口目录](https://api.okdata.online/v1/catalog)和[服务状态](https://api.okdata.online/v1/catalog/status)
 - [Agent Skills](https://okdata.online/.well-known/agent-skills/index.json)、[MCP 服务卡片](https://okdata.online/.well-known/mcp/server-card.json)、[API 目录](https://okdata.online/.well-known/api-catalog)、[AI 目录](https://okdata.online/.well-known/ai-catalog.json)
 
-根据接口目录 0e963abf01996134、价目表 ea8ed3c1ac1f142e 生成。
+根据接口目录 7ab0e0cc0cbe45af、价目表 fb583dd2a224300a 生成。

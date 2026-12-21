@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/amazon/products/offers/list/
 
 - **Endpoint**: `GET /v1/amazon/products/offers/list`
 - **ID**: `amazon.products.offers.list`
-- **Price**: $0.012 per call · about 10 results per page
+- **Price**: $0.016 per call · about 10 results per page
 - **Returns**: a page of about 10 results (`data.items`, Sku objects)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.012 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $1.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.016 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $1.60 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -139,9 +139,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "amazon.products.offers.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.012",
+      "amount": "0.016",
       "currency": "USD",
-      "balance_after": "9.988"
+      "balance_after": "9.984"
     },
     "unavailable": {},
     "cached": false,
@@ -159,11 +159,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Amazon product offers API cost?
 
-One call costs $0.012 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $1.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.016 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $1.60 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.012.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.016.
 
 ### Do I need a Amazon account, cookies or a QR login?
 
@@ -179,11 +179,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Amazon endpoints
 
-- [Amazon product search](https://okdata.online/apis/amazon/products/search/): $0.015 per call · about 48 products per page
-- [Amazon product details](https://okdata.online/apis/amazon/products/get/): $0.015 per call
-- [Amazon product reviews](https://okdata.online/apis/amazon/products/reviews/list/): $0.015 per call · about 10 reviews per page
-- [Amazon Best Sellers](https://okdata.online/apis/amazon/bestsellers/list/): $0.015 per call · about 50 products per page
-- [Amazon category products](https://okdata.online/apis/amazon/categories/products/list/): $0.029 per call · about 48 products per page
-- [Amazon seller products](https://okdata.online/apis/amazon/sellers/products/list/): $0.02 per call · about 16 products per page
-- [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/): $0.012 per call
-- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/): $0.025 per call · about 20 results per page
+- [Amazon product search](https://okdata.online/apis/amazon/products/search/): $0.022 per call · about 48 products per page
+- [Amazon product details](https://okdata.online/apis/amazon/products/get/): $0.022 per call
+- [Amazon product reviews](https://okdata.online/apis/amazon/products/reviews/list/): $0.022 per call · about 10 reviews per page
+- [Amazon Best Sellers](https://okdata.online/apis/amazon/bestsellers/list/): $0.022 per call · about 50 products per page
+- [Amazon category products](https://okdata.online/apis/amazon/categories/products/list/): $0.035 per call · about 48 products per page
+- [Amazon seller products](https://okdata.online/apis/amazon/sellers/products/list/): $0.022 per call · about 16 products per page
+- [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/): $0.016 per call
+- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/): $0.028 per call · about 20 results per page

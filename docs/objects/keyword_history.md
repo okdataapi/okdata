@@ -26,7 +26,9 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a KeywordHistory
 
-- [Douyin index: keyword trends](https://okdata.online/apis/douyin/index/keywords/history/) (`douyin.index.keywords.history`): $0.006 per call · about 1 results per page
-- [Xiaohongshu PGY keyword search index](https://okdata.online/apis/xiaohongshu/pgy/keywords/history/) (`xiaohongshu.pgy.keywords.history`): $0.04 per call
-- [WeChat Index](https://okdata.online/apis/wechat/index/keywords/history/) (`wechat.index.keywords.history`): $0.15 per call · about 1 results per page
-- [Baidu Index: keyword search index](https://okdata.online/apis/baidu/index/keywords/history/) (`baidu.index.keywords.history`): $0.06 per call
+- [Douyin index: keyword trends](https://okdata.online/apis/douyin/index/keywords/history/) (`douyin.history.index_keyword`): $0.007 per call · about 1 results per page
+- [Xiaohongshu PGY keyword search index](https://okdata.online/apis/xiaohongshu/pgy/keywords/history/) (`xiaohongshu.history.pgy_keyword`): $0.045 per call
+- [WeChat Index](https://okdata.online/apis/wechat/index/keywords/history/) (`wechat.history.index_keyword`): $0.19 per call · about 1 results per page
+- [Baidu Index: keyword search index](https://okdata.online/apis/baidu/index/keywords/history/) (`baidu.index.keywords.history`): $0.075 per call
+- [Pinterest product category trend](https://okdata.online/apis/pinterest/product_categories/history/) (`pinterest.history.product_category`): $0.007 per call
+- [Pinterest related searches' trend](https://okdata.online/apis/pinterest/keywords/related/history/) (`pinterest.history.related_keywords`): $0.0025 per call · about 5 results per page

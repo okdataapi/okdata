@@ -3,14 +3,13 @@
 /** no: the same request fails the same way. yes: retry. once: one more try. after_fix: change what problems says. same_key: resend with the same Idempotency-Key. */
 export type RetryAdvice = 'no' | 'yes' | 'once' | 'after_fix' | 'same_key';
 
-export const ERROR_CODES = ['invalid_params', 'max_price_exceeded', 'cursor_invalid', 'cursor_mismatch', 'unauthorized', 'insufficient_balance', 'key_budget_exceeded', 'account_suspended', 'key_scope_denied', 'unknown_endpoint', 'not_found', 'result_not_found', 'idempotency_conflict', 'call_in_progress', 'cursor_expired', 'result_expired', 'rate_limited', 'cost_cap_exceeded', 'uncharged_cost_limit', 'settlement_unknown', 'internal_error', 'fetch_failed', 'cursor_unavailable', 'busy', 'capability_paused', 'timeout'] as const;
+export const ERROR_CODES = ['invalid_params', 'cursor_invalid', 'cursor_mismatch', 'unauthorized', 'insufficient_balance', 'key_budget_exceeded', 'account_suspended', 'key_scope_denied', 'unknown_endpoint', 'not_found', 'result_not_found', 'idempotency_conflict', 'call_in_progress', 'cursor_expired', 'result_expired', 'rate_limited', 'cost_cap_exceeded', 'uncharged_cost_limit', 'settlement_unknown', 'internal_error', 'fetch_failed', 'cursor_unavailable', 'busy', 'capability_paused', 'timeout'] as const;
 
 export type ErrorCode = (typeof ERROR_CODES)[number];
 
 /** Each code's HTTP status, whether it is charged (null: not known yet) and whether to retry. */
 export const ERRORS: Readonly<Record<ErrorCode, { http: number; charged: false | null; retry: RetryAdvice }>> = {
   invalid_params: { http: 400, charged: false, retry: 'after_fix' },
-  max_price_exceeded: { http: 400, charged: false, retry: 'after_fix' },
   cursor_invalid: { http: 400, charged: false, retry: 'no' },
   cursor_mismatch: { http: 400, charged: false, retry: 'after_fix' },
   unauthorized: { http: 401, charged: false, retry: 'no' },

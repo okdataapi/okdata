@@ -4,33 +4,36 @@
 
 Canonical page: https://okdata.online/apis/zhihu/
 
-18 endpoints, $0.002 to $0.02 per call. Region: Mainland China. No Zhihu login or cookies needed.
+21 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Zhihu login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [Zhihu search](https://okdata.online/apis/zhihu/posts/search/) | `zhihu.posts.search` | Post[] | $0.002 per call · about 20 posts per page |
-| [Zhihu question answers](https://okdata.online/apis/zhihu/questions/answers/list/) | `zhihu.questions.answers.list` | Post[] | $0.002 per call · about 20 posts per page |
-| [Zhihu question detail](https://okdata.online/apis/zhihu/questions/get/) | `zhihu.questions.get` | Post | $0.002 per call |
-| [Zhihu answer detail](https://okdata.online/apis/zhihu/answers/get/) | `zhihu.answers.get` | Post | $0.002 per call |
-| [Zhihu answer comments](https://okdata.online/apis/zhihu/answers/comments/list/) | `zhihu.answers.comments.list` | Comment[] | $0.002 per call · about 10 comments per page |
-| [Zhihu comment replies](https://okdata.online/apis/zhihu/comments/replies/list/) | `zhihu.comments.replies.list` | Comment[] | $0.002 per call · about 20 comments per page |
-| [Zhihu article detail](https://okdata.online/apis/zhihu/articles/get/) | `zhihu.articles.get` | Post | $0.002 per call |
-| [Zhihu column articles](https://okdata.online/apis/zhihu/columns/articles/list/) | `zhihu.columns.articles.list` | Post[] | $0.002 per call · about 20 articles per page |
-| [Zhihu pin detail](https://okdata.online/apis/zhihu/pins/get/) | `zhihu.pins.get` | Post | $0.002 per call |
-| [Zhihu hot list](https://okdata.online/apis/zhihu/trends/list/) | `zhihu.trends.list` | Trend[] | $0.002 per call · about 30 board entries per page |
-| [Zhihu user profile](https://okdata.online/apis/zhihu/users/get/) | `zhihu.users.get` | Account | $0.002 per call |
-| [Zhihu user search](https://okdata.online/apis/zhihu/users/search/) | `zhihu.users.search` | Account[] | $0.002 per call · about 20 accounts per page |
-| [Zhihu user followers](https://okdata.online/apis/zhihu/users/followers/list/) | `zhihu.users.followers.list` | Account[] | $0.002 per call · about 20 accounts per page |
-| [Zhihu user answers](https://okdata.online/apis/zhihu/users/answers/list/) | `zhihu.users.answers.list` | Post[] | $0.002 per call · about 20 posts per page |
-| [Zhihu user articles](https://okdata.online/apis/zhihu/users/articles/list/) | `zhihu.users.articles.list` | Post[] | $0.002 per call · about 20 articles per page |
-| [Zhihu user pins](https://okdata.online/apis/zhihu/users/pins/list/) | `zhihu.users.pins.list` | Post[] | $0.002 per call · about 20 posts per page |
-| [Zhihu topic search](https://okdata.online/apis/zhihu/topics/search/) | `zhihu.topics.search` | Topic[] | $0.002 per call · about 20 results per page |
-| [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/) | `zhihu.keywords.related` | KeywordRelated[] | $0.02 per call · about 10 results per page |
+| [Zhihu search](https://okdata.online/apis/zhihu/posts/search/) | `zhihu.search.posts` | Post[] | $0.0025 per call · about 20 posts per page |
+| [Zhihu question answers](https://okdata.online/apis/zhihu/questions/answers/list/) | `zhihu.list.question_answers` | Post[] | $0.0025 per call · about 20 posts per page |
+| [Zhihu question detail](https://okdata.online/apis/zhihu/questions/get/) | `zhihu.get.question` | Post | $0.0025 per call |
+| [Zhihu related questions](https://okdata.online/apis/zhihu/questions/related/list/) | `zhihu.questions.related.list` | Post[] | $0.0025 per call · about 5 posts per page |
+| [Zhihu answer detail](https://okdata.online/apis/zhihu/answers/get/) | `zhihu.get.answer` | Post | $0.0025 per call |
+| [Zhihu answer comments](https://okdata.online/apis/zhihu/answers/comments/list/) | `zhihu.list.answer_comments` | Comment[] | $0.0025 per call · about 10 comments per page |
+| [Zhihu article detail](https://okdata.online/apis/zhihu/articles/get/) | `zhihu.get.article` | Post | $0.0025 per call |
+| [Zhihu column articles](https://okdata.online/apis/zhihu/columns/articles/list/) | `zhihu.list.column_articles` | Post[] | $0.0025 per call · about 20 articles per page |
+| [Zhihu pin detail](https://okdata.online/apis/zhihu/pins/get/) | `zhihu.get.pin` | Post | $0.0025 per call |
+| [Zhihu hot list](https://okdata.online/apis/zhihu/trends/list/) | `zhihu.list.trends` | Trend[] | $0.0025 per call · about 30 board entries per page |
+| [Zhihu user profile](https://okdata.online/apis/zhihu/users/get/) | `zhihu.get.user` | Account | $0.0025 per call |
+| [Zhihu user search](https://okdata.online/apis/zhihu/users/search/) | `zhihu.search.users` | Account[] | $0.0025 per call · about 20 accounts per page |
+| [Zhihu user answers](https://okdata.online/apis/zhihu/users/answers/list/) | `zhihu.list.user_answers` | Post[] | $0.0025 per call · about 20 posts per page |
+| [Zhihu user articles](https://okdata.online/apis/zhihu/users/articles/list/) | `zhihu.list.user_articles` | Post[] | $0.0025 per call · about 20 articles per page |
+| [Zhihu user pins](https://okdata.online/apis/zhihu/users/pins/list/) | `zhihu.list.user_pins` | Post[] | $0.0025 per call · about 20 posts per page |
+| [Zhihu topic search](https://okdata.online/apis/zhihu/topics/search/) | `zhihu.search.topics` | Topic[] | $0.0025 per call · about 20 results per page |
+| [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/) | `zhihu.related.keywords` | KeywordRelated[] | $0.022 per call · about 10 results per page |
+| [Zhihu user questions](https://okdata.online/apis/zhihu/users/questions/list/) | `zhihu.list.user_questions` | Post[] | $0.06 per call · about 20 posts per page |
+| [Zhihu user columns](https://okdata.online/apis/zhihu/users/columns/list/) | `zhihu.list.user_columns` | ChannelsCollection[] | $0.06 per call · about 20 results per page |
+| [Zhihu user collections](https://okdata.online/apis/zhihu/users/collections/list/) | `zhihu.list.user_collections` | ChannelsCollection[] | $0.06 per call · about 20 results per page |
+| [Zhihu collection items](https://okdata.online/apis/zhihu/collections/items/list/) | `zhihu.list.collection_items` | Post[] | $0.06 per call · about 20 posts per page |
 
 ## Good for
 
-- Word of mouth: `zhihu.posts.search`, `zhihu.questions.answers.list`, `zhihu.questions.get`, `zhihu.answers.get`, `zhihu.answers.comments.list`, `zhihu.comments.replies.list`
-- Content research: `zhihu.posts.search`, `zhihu.questions.answers.list`, `zhihu.questions.get`, `zhihu.answers.get`, `zhihu.articles.get`, `zhihu.columns.articles.list`, `zhihu.pins.get`, `zhihu.users.answers.list`, `zhihu.users.articles.list`, `zhihu.users.pins.list`, `zhihu.topics.search`, `zhihu.keywords.related`
-- Competitor monitoring: `zhihu.articles.get`, `zhihu.columns.articles.list`, `zhihu.pins.get`, `zhihu.users.get`, `zhihu.users.search`, `zhihu.users.followers.list`, `zhihu.users.answers.list`, `zhihu.users.articles.list`, `zhihu.users.pins.list`
-- Trend research: `zhihu.trends.list`, `zhihu.topics.search`, `zhihu.keywords.related`
-- Creator discovery: `zhihu.users.get`, `zhihu.users.search`, `zhihu.users.followers.list`
+- Word of mouth: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.list.answer_comments`
+- Content research: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.get.article`, `zhihu.list.column_articles`, `zhihu.get.pin`, `zhihu.list.user_answers`, `zhihu.list.user_articles`, `zhihu.list.user_pins`, `zhihu.search.topics`, `zhihu.related.keywords`, `zhihu.list.user_questions`, `zhihu.list.user_columns`, `zhihu.list.user_collections`, `zhihu.list.collection_items`
+- Competitor monitoring: `zhihu.get.article`, `zhihu.list.column_articles`, `zhihu.get.pin`, `zhihu.get.user`, `zhihu.search.users`, `zhihu.list.user_answers`, `zhihu.list.user_articles`, `zhihu.list.user_pins`, `zhihu.list.user_questions`, `zhihu.list.user_columns`
+- Trend research: `zhihu.list.trends`, `zhihu.search.topics`, `zhihu.related.keywords`
+- Creator discovery: `zhihu.get.user`, `zhihu.search.users`

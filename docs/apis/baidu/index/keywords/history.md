@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/baidu/index/keywords/history/
 
 - **Endpoint**: `GET /v1/baidu/index/keywords/history`
 - **ID**: `baidu.index.keywords.history`
-- **Price**: $0.06 per call
+- **Price**: $0.075 per call
 - **Returns**: one KeywordHistory object (`data.item`)
 - **Status**: preview
 - **Good for**: Trend research
 
 ## Price
 
-One call costs $0.06 and returns one keyword_history. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one keyword_history. 1,000 lookups cost $75.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -134,9 +134,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "baidu.index.keywords.history",
     "result_status": "complete",
     "billing": {
-      "amount": "0.06",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.94"
+      "balance_after": "9.925"
     },
     "unavailable": {},
     "cached": false,
@@ -148,13 +148,13 @@ Or ask an agent that has the MCP server connected:
 
 ## Errors
 
-Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged; not_found here costs at least $0.06. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged; not_found here costs at least $0.075. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
 
 ## Questions
 
 ### How much does the Baidu Index: keyword search index API cost?
 
-One call costs $0.06 and returns one keyword_history. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one keyword_history. 1,000 lookups cost $75.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Baidu account, cookies or a QR login?
 
@@ -170,5 +170,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Baidu endpoints
 
-- [Baidu Tieba hot list](https://okdata.online/apis/baidu/tieba/trends/list/): $0.03 per call · about 30 board entries per page
-- [Baidu hot search](https://okdata.online/apis/baidu/trends/list/): $0.002 per call · about 50 board entries per page
+- [Baidu Tieba hot list](https://okdata.online/apis/baidu/tieba/trends/list/): $0.035 per call · about 30 board entries per page
+- [Baidu index count for a domain](https://okdata.online/apis/baidu/get/site_index/): $0.005 per call
+- [Baidu hot search](https://okdata.online/apis/baidu/trends/list/): $0.0025 per call · about 50 board entries per page

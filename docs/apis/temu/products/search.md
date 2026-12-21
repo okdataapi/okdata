@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/temu/products/search/
 
 - **Endpoint**: `GET /v1/temu/products/search`
 - **ID**: `temu.products.search`
-- **Price**: $0.003 per call · about 40 products per page
+- **Price**: $0.0035 per call · about 40 products per page
 - **Returns**: a page of about 40 products (`data.items`, Product objects)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one page of about 40 products. Collecting 1,000 products takes about 25 calls, $0.075 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 40 products. Collecting 1,000 products takes about 25 calls, $0.0875 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -152,9 +152,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "temu.products.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -172,11 +172,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Temu product search API cost?
 
-One call costs $0.003 and returns one page of about 40 products. Collecting 1,000 products takes about 25 calls, $0.075 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 40 products. Collecting 1,000 products takes about 25 calls, $0.0875 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a Temu account, cookies or a QR login?
 
@@ -192,4 +192,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Temu endpoints
 
-- [Temu product details](https://okdata.online/apis/temu/products/get/): $0.005 per call
+- [Temu product details](https://okdata.online/apis/temu/products/get/): $0.007 per call

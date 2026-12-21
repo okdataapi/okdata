@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/douban/titles/get`
 - **ID**：`douban.titles.get`
-- **价格**：$0.029/次
+- **价格**：$0.035/次
 - **返回**：一个 MediaTitle 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研
 
 ## 价格
 
-每次调用 $0.029，返回一个结果。查 1,000 次共 $29.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一个结果。查 1,000 次共 $35.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -158,9 +158,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "douban.titles.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -178,7 +178,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 豆瓣条目详情接口多少钱？
 
-每次调用 $0.029，返回一个结果。查 1,000 次共 $29.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一个结果。查 1,000 次共 $35.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要豆瓣电影账号、Cookie 或扫码登录吗？
 
@@ -194,8 +194,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 豆瓣电影的其他接口
 
-- [豆瓣近期热门电影](https://okdata.online/zh/apis/douban/movies/trending/)：$0.029/次 · 每页约 20 条结果
-- [豆瓣近期热门剧集](https://okdata.online/zh/apis/douban/tv/trending/)：$0.029/次 · 每页约 20 条结果
-- [豆瓣影评](https://okdata.online/zh/apis/douban/titles/reviews/list/)：$0.029/次 · 每页约 20 条评价
-- [豆瓣影评全文](https://okdata.online/zh/apis/douban/reviews/get/)：$0.029/次
-- [豆瓣短评](https://okdata.online/zh/apis/douban/titles/comments/list/)：$0.029/次 · 每页约 20 条评价
+- [豆瓣近期热门电影](https://okdata.online/zh/apis/douban/movies/trending/)：$0.035/次 · 每页约 20 条结果
+- [豆瓣近期热门剧集](https://okdata.online/zh/apis/douban/tv/trending/)：$0.035/次 · 每页约 20 条结果
+- [豆瓣影评](https://okdata.online/zh/apis/douban/titles/reviews/list/)：$0.035/次 · 每页约 20 条评价
+- [豆瓣影评全文](https://okdata.online/zh/apis/douban/reviews/get/)：$0.035/次
+- [豆瓣短评](https://okdata.online/zh/apis/douban/titles/comments/list/)：$0.035/次 · 每页约 20 条评价
+- [豆瓣官方榜单](https://okdata.online/zh/apis/douban/charts/titles/list/)：$0.016/次 · 每页约 20 条结果
+- [豆瓣小组资料](https://okdata.online/zh/apis/douban/groups/get/)：$0.0025/次
+- [豆瓣小组帖子](https://okdata.online/zh/apis/douban/groups/topics/list/)：$0.06/次 · 每页约 20 条帖子

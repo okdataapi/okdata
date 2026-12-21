@@ -48,4 +48,4 @@
 
 ## 返回 AccountHistory 的接口
 
-- [抖音达人互动与粉丝趋势](https://okdata.online/zh/apis/douyin/users/history/) (`douyin.users.history`): $0.002/次
+- [抖音达人互动与粉丝趋势](https://okdata.online/zh/apis/douyin/users/history/) (`douyin.history.user`): $0.0025/次

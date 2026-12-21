@@ -21,7 +21,7 @@ def listing(last: int, amount: str = "0.02"):  # type: ignore[no-untyped-def]
 
 def test_follows_next_cursor_with_the_same_params(ok: OkData, api: MockApi) -> None:
     api.handle(listing(3))
-    pager = ok.pages("douyin.videos.search", query="露营", sort="latest")
+    pager = ok.pages("douyin.search.videos", query="露营", sort="latest")
     assert [len(p.items) for p in pager] == [2, 2, 2]
     assert [s.query.get("cursor") for s in api.seen] == [None, "2", "3"]
     assert all(s.query["query"] == "露营" and s.query["sort"] == "latest" for s in api.seen)
@@ -31,47 +31,41 @@ def test_follows_next_cursor_with_the_same_params(ok: OkData, api: MockApi) -> N
 
 def test_max_pages(ok: OkData, api: MockApi) -> None:
     api.handle(listing(10))
-    pager = ok.pages("douyin.videos.search", {"query": "x"}, max_pages=2)
+    pager = ok.pages("douyin.search.videos", {"query": "x"}, max_pages=2)
     assert len(list(pager)) == 2 and pager.stop_reason == "max_pages"
 
 
-def test_max_spend_stops_before_and_caps_each_call(ok: OkData, api: MockApi) -> None:
+def test_max_spend_stops_before_the_next_page_could_pass_it(ok: OkData, api: MockApi) -> None:
     api.handle(listing(10))
-    pager = ok.pages("douyin.videos.search", query="x", max_spend="0.05")
-    assert len(list(pager)) == 2
+    pager = ok.pages("douyin.search.videos", query="x", max_spend="0.05")
+    assert len(list(pager)) == 2  # 0.02 + 0.02; a third could reach 0.062 ($0.022 at most)
     assert (pager.stop_reason, pager.spent) == ("max_spend", "0.04")
-    assert [s.headers["x-max-price"] for s in api.seen] == ["0.05", "0.03"]
+    assert all("x-max-price" not in s.headers for s in api.seen)
 
 
 def test_no_call_when_budget_is_below_one_page(ok: OkData, api: MockApi) -> None:
-    pager = ok.pages("douyin.videos.search", query="x", max_spend=0.01)
+    pager = ok.pages("douyin.search.videos", query="x", max_spend=0.01)
     assert list(pager) == [] and pager.stop_reason == "max_spend" and api.seen == []
 
 
-def test_per_item_endpoint_uses_its_most_per_call_and_keeps_a_tighter_cap(ok: OkData, api: MockApi) -> None:
-    api.handle(listing(10, amount="0.116"))
-    pager = ok.pages("wechat_mp.accounts.search", query="咖啡", max_price="0.3", max_spend="0.8")
-    assert len(list(pager)) == 2  # 0.116 + 0.58 <= 0.8 once more; 0.232 + 0.58 > 0.8
-    assert (pager.spent, pager.stop_reason) == ("0.232", "max_spend")
-    assert [s.headers["x-max-price"] for s in api.seen] == ["0.3", "0.3"]
-
-
-def test_server_refusing_our_cap_is_the_budget(ok: OkData, api: MockApi) -> None:
-    api.handle(lambda req, n: error_reply("max_price_exceeded", required="0.5"))
-    pager = ok.pages("newplatform.things.list", max_spend="0.1")
-    assert list(pager) == [] and pager.stop_reason == "max_spend"
+def test_per_item_endpoint_uses_its_most_per_call(ok: OkData, api: MockApi) -> None:
+    # $0.064 an item, at most $0.64 a call; each page here charges 2 items ($0.128).
+    api.handle(listing(10, amount="0.128"))
+    pager = ok.pages("wechat_mp.search.accounts", query="咖啡", max_spend="0.8")
+    assert len(list(pager)) == 2  # 0.128 + 0.64 <= 0.8 once more; 0.256 + 0.64 > 0.8
+    assert (pager.spent, pager.stop_reason) == ("0.256", "max_spend")
 
 
 def test_stops_when_balance_will_not_cover_next(ok: OkData, api: MockApi) -> None:
     api.handle(lambda req, n: Reply(body=page_body([{"id": "1"}], "2", covers_next=False)))
-    pager = ok.pages("douyin.videos.search", query="x")
+    pager = ok.pages("douyin.search.videos", query="x")
     assert len(list(pager)) == 1 and pager.stop_reason == "balance"
 
 
 def test_error_on_a_later_page_passes_through(ok: OkData, api: MockApi) -> None:
     first = listing(5)
     api.handle(lambda req, n: error_reply("cursor_expired", param="cursor") if req.query.get("cursor") == "2" else first(req, n))
-    pager = ok.pages("douyin.videos.search", query="x")
+    pager = ok.pages("douyin.search.videos", query="x")
     with pytest.raises(OkDataError) as info:
         list(pager)
     assert info.value.code == "cursor_expired" and pager.spent == "0.02"
@@ -79,9 +73,9 @@ def test_error_on_a_later_page_passes_through(ok: OkData, api: MockApi) -> None:
 
 def test_refuses_single_object_endpoints_and_a_second_run(ok: OkData, api: MockApi) -> None:
     with pytest.raises(TypeError, match="one object"):
-        ok.pages("x.posts.get", id="1")
+        ok.pages("x.get.post", id="1")
     api.handle(listing(1))
-    pager = ok.pages("douyin.videos.search", query="x")
+    pager = ok.pages("douyin.search.videos", query="x")
     list(pager)
     with pytest.raises(RuntimeError, match="once"):
         list(pager)
@@ -89,7 +83,7 @@ def test_refuses_single_object_endpoints_and_a_second_run(ok: OkData, api: MockA
 
 def test_items_stop_at_max_items_without_fetching_more(ok: OkData, api: MockApi) -> None:
     api.handle(listing(10))
-    items = ok.items("douyin.videos.search", query="x", max_items=3)
+    items = ok.items("douyin.search.videos", query="x", max_items=3)
     assert [i["id"] for i in items] == ["1a", "1b", "2a"]
     assert (items.stop_reason, items.items, items.spent, len(api.seen)) == ("max_items", 3, "0.04", 2)
 
@@ -103,12 +97,12 @@ def test_async_client_pages_items_and_calls(api: MockApi) -> None:
     async def run() -> Any:
         async with AsyncOkData(KEY, base_url=api.url, sleep=sleep) as ok:
             api.handle(listing(10))
-            pages = [p async for p in ok.pages("douyin.videos.search", query="x", max_spend="0.05")]
-            items = ok.items("douyin.videos.search", query="x", max_items=3)
+            pages = [p async for p in ok.pages("douyin.search.videos", query="x", max_spend="0.05")]
+            items = ok.items("douyin.search.videos", query="x", max_items=3)
             got = [i["id"] async for i in items]
             api.handle(lambda req, n: error_reply("fetch_failed") if n == 0 else Reply(body=item_body({"id": "p"})))
             api.seen.clear()
-            one = await ok.x.posts.get(id="1")
+            one = await ok.x.get.post(id="1")
             account_seen = len(api.seen)
             return pages, got, items.stop_reason, one, account_seen
 
@@ -123,7 +117,7 @@ def test_async_errors_and_free_routes(api: MockApi) -> None:
         async with AsyncOkData(KEY, base_url=api.url, max_retries=0) as ok:
             api.handle(lambda req, n: error_reply("insufficient_balance", required="0.02", available="0.001"))
             try:
-                await ok.douyin.videos.search(query="x")
+                await ok.douyin.search.videos(query="x")
             except OkDataError as err:
                 caught = err
             api.handle(lambda req, n: Reply(body={"code": "ok", "request_id": "r", "data": {"balance": "1"}, "warnings": []}))

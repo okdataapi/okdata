@@ -3,9 +3,8 @@ call could take the total past max_spend (counted from meta.billing.amount of th
 from __future__ import annotations
 
 from decimal import Decimal
-from typing import Any, AsyncIterator, Awaitable, Callable, Dict, Generic, Iterator, Literal, Mapping, Optional, Tuple, TypeVar
+from typing import Any, AsyncIterator, Awaitable, Callable, Dict, Generic, Iterator, Literal, Mapping, Optional, TypeVar
 
-from ._errors import OkDataError
 from ._money import text, usd
 from ._types import EndpointInfo, Page, Price, Result
 
@@ -21,7 +20,7 @@ def _positive(n: Optional[int], name: str) -> Optional[int]:
 
 
 class _Budget:
-    """The paging state both pagers share: pages, spend, the per-call cap, why it stopped."""
+    """The paging state both pagers share: pages, spend, why it stopped."""
 
     def __init__(self, endpoint_id: str, info: Optional[EndpointInfo], params: Mapping[str, Any],
                  max_pages: Optional[int], max_spend: Optional[Price]) -> None:
@@ -32,8 +31,6 @@ class _Budget:
         self.params: Dict[str, Any] = dict(params)
         self.max_pages = _positive(max_pages, "max_pages")
         self.max_spend = usd(max_spend, "max_spend") if max_spend is not None else None
-        cap = self.params.get("max_price")
-        self.user_cap = usd(cap, "max_price") if cap is not None else None
         self.spent = Decimal(0)
         self.calls = 0
         self.stop_reason: Optional[StopReason] = None
@@ -44,8 +41,8 @@ class _Budget:
             raise RuntimeError("a pager can be iterated once; call pages() again for a new run")
         self.started = True
 
-    def next_call(self) -> Optional[Tuple[Dict[str, Any], bool]]:
-        """The params of the next call and whether our own cap is on it, or None to stop."""
+    def next_call(self) -> Optional[Dict[str, Any]]:
+        """The params of the next call, or None to stop."""
         if self.max_pages is not None and self.calls >= self.max_pages:
             self.stop_reason = "max_pages"
             return None
@@ -53,15 +50,7 @@ class _Budget:
         if left is not None and self.worst > left:
             self.stop_reason = "max_spend"
             return None
-        capped = left is not None and (self.user_cap is None or left < self.user_cap)
-        return ({**self.params, "max_price": text(left)} if capped and left is not None else self.params), capped
-
-    def refused(self, err: OkDataError, capped: bool) -> bool:
-        """Our own cap refused a page the catalog priced lower than the server does: that is the budget."""
-        if capped and err.code == "max_price_exceeded":
-            self.stop_reason = "max_spend"
-            return True
-        return False
+        return self.params
 
     def after(self, result: Result) -> bool:
         """Counts a page; True when there is a next one to fetch."""
@@ -106,16 +95,10 @@ class Pager(_Stats, Generic[T]):
     def __iter__(self) -> Iterator[Page[T]]:
         self._budget.start()
         while True:
-            step = self._budget.next_call()
-            if step is None:
+            params = self._budget.next_call()
+            if params is None:
                 return
-            params, capped = step
-            try:
-                result = self._call(params)
-            except OkDataError as err:
-                if self._budget.refused(err, capped):
-                    return
-                raise
+            result = self._call(params)
             more = self._budget.after(result)
             yield result  # type: ignore[misc]
             if not more:
@@ -164,16 +147,10 @@ class AsyncPager(_Stats, Generic[T]):
     async def __aiter__(self) -> AsyncIterator[Page[T]]:
         self._budget.start()
         while True:
-            step = self._budget.next_call()
-            if step is None:
+            params = self._budget.next_call()
+            if params is None:
                 return
-            params, capped = step
-            try:
-                result = await self._call(params)
-            except OkDataError as err:
-                if self._budget.refused(err, capped):
-                    return
-                raise
+            result = await self._call(params)
             more = self._budget.after(result)
             yield result  # type: ignore[misc]
             if not more:

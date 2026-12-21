@@ -4,14 +4,14 @@
 
 Canonical page: https://okdata.online/apis/pipixia/
 
-4 endpoints, $0.002 per call. Region: Mainland China. No Pipixia (皮皮虾) login or cookies needed.
+4 endpoints, $0.0025 per call. Region: Mainland China. No Pipixia (皮皮虾) login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [Pipixia post search](https://okdata.online/apis/pipixia/posts/search/) | `pipixia.posts.search` | Post[] | $0.002 per call · about 18 posts per page |
-| [Pipixia post details](https://okdata.online/apis/pipixia/posts/get/) | `pipixia.posts.get` | Post | $0.002 per call |
-| [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/) | `pipixia.posts.comments.list` | Comment[] | $0.002 per call · about 20 comments per page |
-| [Pipixia hot boards](https://okdata.online/apis/pipixia/posts/trending/) | `pipixia.posts.trending` | Post[] | $0.002 per call · about 20 posts per page |
+| [Pipixia post search](https://okdata.online/apis/pipixia/posts/search/) | `pipixia.posts.search` | Post[] | $0.0025 per call · about 18 posts per page |
+| [Pipixia post details](https://okdata.online/apis/pipixia/posts/get/) | `pipixia.posts.get` | Post | $0.0025 per call |
+| [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/) | `pipixia.posts.comments.list` | Comment[] | $0.0025 per call · about 20 comments per page |
+| [Pipixia hot boards](https://okdata.online/apis/pipixia/posts/trending/) | `pipixia.posts.trending` | Post[] | $0.0025 per call · about 20 posts per page |
 
 ## Good for
 

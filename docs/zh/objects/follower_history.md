@@ -24,5 +24,5 @@
 
 ## 返回 FollowerHistory 的接口
 
-- [小红书蒲公英达人粉丝趋势](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/followers/history/) (`xiaohongshu.pgy.creators.followers.history`): $0.04/次
-- [B 站花火 UP 主粉丝趋势](https://okdata.online/zh/apis/bilibili/huahuo/creators/followers/history/) (`bilibili.huahuo.creators.followers.history`): $0.012/次
+- [小红书蒲公英达人粉丝趋势](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/followers/history/) (`xiaohongshu.history.pgy_creator_follower`): $0.045/次
+- [B 站花火 UP 主粉丝趋势](https://okdata.online/zh/apis/bilibili/huahuo/creators/followers/history/) (`bilibili.huahuo.creators.followers.history`): $0.016/次

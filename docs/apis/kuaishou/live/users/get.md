@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/kuaishou/live/users/get/
 
 - **Endpoint**: `GET /v1/kuaishou/live/users/get`
 - **ID**: `kuaishou.live.users.get`
-- **Price**: $0.002 per call
+- **Price**: $0.0025 per call
 - **Returns**: one LiveRoom object (`data.item`)
 - **Status**: preview
 - **Good for**: Competitor monitoring
 
 ## Price
 
-One call costs $0.002 and returns one live_room. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one live_room. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -147,9 +147,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "kuaishou.live.users.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -167,7 +167,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Kuaishou account live status API cost?
 
-One call costs $0.002 and returns one live_room. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one live_room. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Kuaishou account, cookies or a QR login?
 
@@ -183,18 +183,18 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Kuaishou endpoints
 
-- [Kuaishou video search](https://okdata.online/apis/kuaishou/videos/search/): $0.02 per call · about 10 videos per page
-- [Kuaishou video detail](https://okdata.online/apis/kuaishou/videos/get/): $0.002 per call
-- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/): $0.002 per call · about 10 comments per page
-- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/): $0.002 per call · about 20 comments per page
-- [Kuaishou account profile](https://okdata.online/apis/kuaishou/users/get/): $0.02 per call
-- [Kuaishou account search](https://okdata.online/apis/kuaishou/users/search/): $0.02 per call · about 20 accounts per page
-- [Kuaishou account videos](https://okdata.online/apis/kuaishou/users/videos/list/): $0.02 per call · about 20 videos per page
-- [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/): $0.002 per call · about 51 board entries per page
-- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/): $0.002 per call · about 50 results per page
-- [Kuaishou shopping board: hot products](https://okdata.online/apis/kuaishou/live/products/trending/): $0.002 per call · about 50 products per page
-- [Kuaishou video transcript](https://okdata.online/apis/kuaishou/videos/transcript/get/): $0.044 per call
-- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.002 per call
-- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.002 per call · about 50 board entries per page
-- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/): $0.002 per call · about 50 board entries per page
-- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.002 per call · about 25 results per page
+- [Kuaishou video search](https://okdata.online/apis/kuaishou/videos/search/): $0.022 per call · about 10 videos per page
+- [Kuaishou video detail](https://okdata.online/apis/kuaishou/videos/get/): $0.0025 per call
+- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/): $0.0025 per call · about 20 comments per page
+- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/): $0.0025 per call · about 20 comments per page
+- [Kuaishou account profile](https://okdata.online/apis/kuaishou/users/get/): $0.022 per call
+- [Kuaishou account search](https://okdata.online/apis/kuaishou/users/search/): $0.022 per call · about 20 accounts per page
+- [Kuaishou account videos](https://okdata.online/apis/kuaishou/users/videos/list/): $0.022 per call · about 20 videos per page
+- [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/): $0.0025 per call · about 51 board entries per page
+- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/): $0.0025 per call · about 50 results per page
+- [Kuaishou shopping board: hot products](https://okdata.online/apis/kuaishou/live/products/trending/): $0.0025 per call · about 50 products per page
+- [Kuaishou video transcript](https://okdata.online/apis/kuaishou/videos/transcript/get/): $0.06 per call
+- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.0025 per call
+- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.0025 per call · about 50 board entries per page
+- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/): $0.0025 per call · about 50 board entries per page
+- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.0025 per call · about 25 results per page

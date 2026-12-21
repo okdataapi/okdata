@@ -1,0 +1,223 @@
+# TikTok Shop seller ID from a store link API
+
+> Turn a TikTok Shop store link (a vt.tiktok.com or vm.tiktok.com share link, or a tiktok.com store page) into the seller ID and the store's web link, ready for the seller products list. No store name. A product link or a dead link is not found.
+
+Canonical page: https://okdata.online/apis/tiktok/shop/sellers/resolve/
+
+- **Endpoint**: `GET /v1/tiktok/resolve/shop_seller`
+- **ID**: `tiktok.resolve.shop_seller`
+- **Price**: $0.0025 per call
+- **Returns**: one Shop object (`data.item`)
+- **Status**: preview
+- **Good for**: Product research, Competitor monitoring
+
+## Price
+
+One call costs $0.0025 and returns one shop. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+
+## Parameters
+
+| Name | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `url` | string | yes |  | The store link: a share link from vt.tiktok.com or vm.tiktok.com, or a tiktok.com store page. (e.g. `https://vt.tiktok.com/ZT2AHoGsE/`) |
+| `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
+| `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
+
+cursor, view and fields work as described in [Requests](https://okdata.online/docs/requests/).
+
+## Returned fields
+
+Each item is a [Shop](https://okdata.online/docs/objects/shop/).
+
+| Field | Type | Description |
+|---|---|---|
+| `id` | string | Shop or supplier ID: the seller ID on Taobao, the member ID (b2b-…) on 1688. |
+| `url` | string \| null | Shop page. |
+| `name` | string | Shop or company name. |
+| `logo_url` | string \| null | Shop logo. |
+| `location` | string \| null | Where it is, as the marketplace shows it. |
+| `followers` | integer \| null | People who follow or saved the shop. |
+| `ratings` | object \| null | The marketplace's ratings for the shop, by the name it shows, as numbers (5.0, 4.7). |
+| `tags` | string[] \| null | Labels the marketplace puts on the shop: factory, flagship, years on the platform, services. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
+
+## Request examples
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/tiktok/resolve/shop_seller" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'url=https://vt.tiktok.com/ZT2AHoGsE/'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/tiktok/resolve/shop_seller",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"url": "https://vt.tiktok.com/ZT2AHoGsE/"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+row = body["data"]["item"]
+print(row)
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/tiktok/resolve/shop_seller');
+url.searchParams.set('url', "https://vt.tiktok.com/ZT2AHoGsE/");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+const row = body.data.item;
+console.log(row);
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "tiktok.resolve.shop_seller",
+    "url": "https://vt.tiktok.com/ZT2AHoGsE/"
+  }
+}
+```
+
+Or ask an agent that has the MCP server connected:
+
+> Use TikTok Shop seller ID from a store link and sum up what comes back.
+
+## Response example
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "item": {
+      "id": "b2b-2222843280068b7e78",
+      "url": "https://shop425752538.taobao.com",
+      "name": "徐州朗安玻璃制品有限公司",
+      "logo_url": null,
+      "location": "江苏 铜山县",
+      "followers": 67063,
+      "ratings": {
+        "综合体验": 4.7
+      },
+      "tags": [
+        "源头工厂"
+      ]
+    }
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "tiktok.resolve.shop_seller",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.0025",
+      "currency": "USD",
+      "balance_after": "9.9975"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## Errors
+
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+
+## Questions
+
+### How much does the TikTok Shop seller ID from a store link API cost?
+
+One call costs $0.0025 and returns one shop. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+
+### Can I pass a share link instead of an ID?
+
+Yes. Put the link in url and okdata reads the ID from it. Short share links work too.
+
+### Do I need a TikTok account, cookies or a QR login?
+
+No. You send only your okdata API key. The data is public data from TikTok; nothing is fetched with your own TikTok account.
+
+### Am I charged when a call fails?
+
+Yes, once, when the call reached the platform: an empty answer, a not_found, a failure or a timeout on the platform's side costs one call (one item for per-item endpoints), and the error says charged: true with amount. Calls refused before reaching the platform, such as bad parameters or a low balance, cost nothing.
+
+### What if TikTok does not show a field?
+
+The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More TikTok endpoints
+
+- [TikTok video search](https://okdata.online/apis/tiktok/videos/search/): $0.0025 per call · about 30 videos per page
+- [TikTok video detail](https://okdata.online/apis/tiktok/videos/get/): $0.0025 per call
+- [TikTok video comments](https://okdata.online/apis/tiktok/videos/comments/list/): $0.0025 per call · about 50 comments per page
+- [TikTok account profile](https://okdata.online/apis/tiktok/users/get/): $0.0025 per call
+- [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/): $0.005 per call · about 12 ads per page
+- [TikTok Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/): $0.0025 per call · about 20 ads per page
+- [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/): $0.005 per call · about 30 products per page
+- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/): $0.0035 per call
+- [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/): $0.005 per call · about 20 reviews per page
+- [TikTok video transcript](https://okdata.online/apis/tiktok/videos/transcript/get/): $0.0025 per call
+- [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/): $0.0025 per call · about 20 comments per page
+- [TikTok account search](https://okdata.online/apis/tiktok/users/search/): $0.0025 per call · about 30 accounts per page
+- [TikTok account videos](https://okdata.online/apis/tiktok/users/videos/list/): $0.0025 per call · about 10 videos per page
+- [TikTok Creative Center top ad](https://okdata.online/apis/tiktok/creative_center/ads/get/): $0.0025 per call
+- [TikTok Shop seller products](https://okdata.online/apis/tiktok/shop/sellers/products/list/): $0.0025 per call · about 20 products per page
+- [TikTok hashtag videos](https://okdata.online/apis/tiktok/hashtags/videos/list/): $0.0035 per call · about 20 videos per page
+- [TikTok hashtag detail](https://okdata.online/apis/tiktok/hashtags/get/): $0.0025 per call
+- [TikTok account reposts](https://okdata.online/apis/tiktok/users/reposts/list/): $0.0025 per call · about 30 posts per page
+- [TikTok account playlists](https://okdata.online/apis/tiktok/users/playlists/list/): $0.0025 per call · about 30 results per page
+- [TikTok playlist videos](https://okdata.online/apis/tiktok/playlists/videos/list/): $0.0025 per call · about 30 videos per page
+- [TikTok LIVE search](https://okdata.online/apis/tiktok/live/rooms/search/): $0.0025 per call · about 20 results per page
+- [TikTok photo post search](https://okdata.online/apis/tiktok/image_posts/search/): $0.0025 per call · about 20 posts per page
+- [TikTok similar accounts](https://okdata.online/apis/tiktok/users/related/): $0.0025 per call · about 30 accounts per page
+- [TikTok search suggestions](https://okdata.online/apis/tiktok/suggestions/list/): $0.0025 per call · about 10 board entries per page
+- [TikTok Shop creator](https://okdata.online/apis/tiktok/shop/creators/get/): $0.0025 per call
+- [TikTok Explore videos](https://okdata.online/apis/tiktok/explore/videos/list/): $0.0025 per call · about 16 videos per page
+- [TikTok account LIVE status](https://okdata.online/apis/tiktok/live/users/get/): $0.0025 per call
+- [TikTok LIVE shopping bag](https://okdata.online/apis/tiktok/live/rooms/products/list/): $0.0025 per call · about 15 products per page
+- [TikTok LIVE shopping ranking](https://okdata.online/apis/tiktok/live/streamers/trending/): $0.0025 per call · about 99 results per page
+- [TikTok Shop hot sellers](https://okdata.online/apis/tiktok/shop/products/trending/): $0.0025 per call · about 20 products per page
+- [TikTok Shop categories](https://okdata.online/apis/tiktok/shop/categories/list/): $0.0025 per call · about 300 results per page
+- [TikTok Shop category products](https://okdata.online/apis/tiktok/shop/categories/products/list/): $0.0025 per call · about 15 products per page
+- [TikTok video speech to text](https://okdata.online/apis/tiktok/videos/asr/get/): $0.06 per call
+- [TikTok video files](https://okdata.online/apis/tiktok/videos/media/get/): $0.0025 per call
+- [TikTok trending hashtags](https://okdata.online/apis/tiktok/trends/hashtags/list/): $0.0025 per call · about 50 board entries per page
+- [TikTok trending hashtags, past days](https://okdata.online/apis/tiktok/trends/hashtags/history/): $0.0025 per call · about 150 board entries per page
+- [TikTok music chart](https://okdata.online/apis/tiktok/trends/music/list/): $0.0025 per call · about 10 results per page
+- [TikTok hashtag search](https://okdata.online/apis/tiktok/hashtags/search/): $0.0025 per call · about 20 results per page
+- [TikTok music search](https://okdata.online/apis/tiktok/music/search/): $0.0025 per call · about 30 results per page
+- [TikTok music detail](https://okdata.online/apis/tiktok/music/get/): $0.0025 per call
+- [TikTok videos using a sound](https://okdata.online/apis/tiktok/music/videos/list/): $0.0025 per call · about 15 videos per page
+- [TikTok trending searches](https://okdata.online/apis/tiktok/trends/keywords/list/): $0.0025 per call · about 100 board entries per page
+- [TikTok Ads Library ad detail](https://okdata.online/apis/tiktok/ads/get/): $0.005 per call
+- [TikTok trending feed](https://okdata.online/apis/tiktok/videos/trending/): $0.005 per call · about 15 videos per page
+- [TikTok video stats by day](https://okdata.online/apis/tiktok/videos/metrics/): $0.0025 per call
+- [TikTok fake view check](https://okdata.online/apis/tiktok/videos/fake_views/get/): $0.022 per call
+- [TikTok account milestones](https://okdata.online/apis/tiktok/users/milestones/get/): $0.0025 per call

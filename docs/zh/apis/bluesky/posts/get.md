@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/bluesky/posts/get`
 - **ID**：`bluesky.posts.get`
-- **价格**：$0.001/次
+- **价格**：$0.0025/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研、竞品监控
 
 ## 价格
 
-每次调用 $0.001，返回一个结果。查 1,000 次共 $1.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一个结果。查 1,000 次共 $2.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -156,9 +156,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "bluesky.posts.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.001",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.999"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -179,7 +179,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Bluesky 帖子详情接口多少钱？
 
-每次调用 $0.001，返回一个结果。查 1,000 次共 $1.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一个结果。查 1,000 次共 $2.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -199,7 +199,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Bluesky的其他接口
 
-- [Bluesky 账号资料](https://okdata.online/zh/apis/bluesky/users/get/)：$0.001/次
-- [Bluesky 找账号](https://okdata.online/zh/apis/bluesky/users/search/)：$0.001/次 · 每页约 25 个账号
-- [Bluesky 账号发帖](https://okdata.online/zh/apis/bluesky/users/posts/list/)：$0.001/次 · 每页约 30 条帖子
-- [Bluesky 帖子回复](https://okdata.online/zh/apis/bluesky/posts/comments/list/)：$0.001/次 · 每页约 200 条评论
+- [Bluesky 账号资料](https://okdata.online/zh/apis/bluesky/users/get/)：$0.0025/次
+- [Bluesky 找账号](https://okdata.online/zh/apis/bluesky/users/search/)：$0.0025/次 · 每页约 25 个账号
+- [Bluesky 账号发帖](https://okdata.online/zh/apis/bluesky/users/posts/list/)：$0.0025/次 · 每页约 30 条帖子
+- [Bluesky 帖子回复](https://okdata.online/zh/apis/bluesky/posts/comments/list/)：$0.0025/次 · 每页约 200 条评论

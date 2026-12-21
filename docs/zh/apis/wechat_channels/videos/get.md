@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/wechat_channels/videos/get/
 
-- **接口**：`GET /v1/wechat_channels/videos/get`
-- **ID**：`wechat_channels.videos.get`
-- **价格**：$0.02/次
+- **接口**：`GET /v1/wechat_channels/get/video`
+- **ID**：`wechat_channels.get.video`
+- **价格**：$0.022/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：竞品监控、内容调研
 
 ## 价格
 
-每次调用 $0.02，返回一个结果。查 1,000 次共 $20.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一个结果。查 1,000 次共 $22.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -51,7 +51,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/wechat_channels/videos/get" \
+curl -G "https://api.okdata.online/v1/wechat_channels/get/video" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=15051893554318805499'
 ```
@@ -63,7 +63,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/wechat_channels/videos/get",
+    "https://api.okdata.online/v1/wechat_channels/get/video",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "15051893554318805499"},
     timeout=60,
@@ -80,7 +80,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/wechat_channels/videos/get');
+const url = new URL('https://api.okdata.online/v1/wechat_channels/get/video');
 url.searchParams.set('id', "15051893554318805499");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "wechat_channels.videos.get",
+    "capability": "wechat_channels.get.video",
     "id": "15051893554318805499"
   }
 }
@@ -154,12 +154,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "wechat_channels.videos.get",
+    "capability": "wechat_channels.get.video",
     "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.978"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -180,7 +180,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 视频号作品详情接口多少钱？
 
-每次调用 $0.02，返回一个结果。查 1,000 次共 $20.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一个结果。查 1,000 次共 $22.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -200,21 +200,20 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 微信视频号的其他接口
 
-- [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/)：$0.02/次 · 每页约 10 条视频
-- [视频号账号搜索](https://okdata.online/zh/apis/wechat_channels/users/search/)：$0.02/次 · 每页约 1 个账号
-- [视频号账号信息](https://okdata.online/zh/apis/wechat_channels/users/get/)：$0.02/次
-- [视频号账号作品](https://okdata.online/zh/apis/wechat_channels/users/videos/list/)：$0.04/次 · 每页约 15 条视频
-- [视频号作品评论](https://okdata.online/zh/apis/wechat_channels/videos/comments/list/)：$0.015/次 · 每页约 25 条评论
-- [视频号评论回复](https://okdata.online/zh/apis/wechat_channels/comments/replies/list/)：$0.015/次 · 每页约 20 条评论
-- [视频号直播回放](https://okdata.online/zh/apis/wechat_channels/users/live_replays/list/)：$0.02/次 · 每页约 48 条帖子
-- [视频号作品分享链接](https://okdata.online/zh/apis/wechat_channels/videos/share_link/get/)：$0.02/次
-- [视频号账号合集](https://okdata.online/zh/apis/wechat_channels/users/collections/list/)：$0.02/次 · 每页约 7 条结果
-- [视频号合集视频](https://okdata.online/zh/apis/wechat_channels/collections/videos/list/)：$0.02/次 · 每页约 20 条视频
-- [视频号作品互动数据](https://okdata.online/zh/apis/wechat_channels/videos/metrics/)：$0.015/次
-- [互选视频号达人搜索](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/search/)：$0.143/次 · 每页约 20 位达人
-- [互选视频号达人详情](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/get/)：$0.086/次
-- [互选视频号达人作品](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/videos/list/)：$0.143/次 · 每页约 20 条视频
-- [互选视频号视频数据](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/get/)：$0.086/次
-- [互选视频号热门内容](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/trending/)：$0.086/次 · 每页约 48 条视频
-- [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/)：$0.02/次
-- [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/)：$0.02/次
+- [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/)：$0.022/次 · 每页约 10 条视频
+- [视频号账号搜索](https://okdata.online/zh/apis/wechat_channels/users/search/)：$0.022/次 · 每页约 1 个账号
+- [视频号账号信息](https://okdata.online/zh/apis/wechat_channels/users/get/)：$0.022/次
+- [视频号账号作品](https://okdata.online/zh/apis/wechat_channels/users/videos/list/)：$0.045/次 · 每页约 15 条视频
+- [视频号作品评论](https://okdata.online/zh/apis/wechat_channels/videos/comments/list/)：$0.022/次 · 每页约 25 条评论
+- [视频号评论回复](https://okdata.online/zh/apis/wechat_channels/comments/replies/list/)：$0.022/次 · 每页约 20 条评论
+- [视频号直播回放](https://okdata.online/zh/apis/wechat_channels/users/live_replays/list/)：$0.022/次 · 每页约 48 条帖子
+- [视频号作品分享链接](https://okdata.online/zh/apis/wechat_channels/videos/share_link/get/)：$0.022/次
+- [视频号账号合集](https://okdata.online/zh/apis/wechat_channels/users/collections/list/)：$0.022/次 · 每页约 7 条结果
+- [视频号合集视频](https://okdata.online/zh/apis/wechat_channels/collections/videos/list/)：$0.022/次 · 每页约 20 条视频
+- [视频号作品互动数据](https://okdata.online/zh/apis/wechat_channels/videos/metrics/)：$0.022/次
+- [互选视频号达人详情](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/get/)：$0.095/次
+- [互选视频号达人作品](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/videos/list/)：$0.19/次 · 每页约 20 条视频
+- [互选视频号视频数据](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/get/)：$0.095/次
+- [互选视频号热门内容](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/trending/)：$0.095/次 · 每页约 48 条视频
+- [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/)：$0.022/次
+- [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/)：$0.022/次

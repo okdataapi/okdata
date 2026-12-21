@@ -4,12 +4,12 @@
 
 Canonical page: https://okdata.online/apis/app_store/
 
-2 endpoints, $0.001 per call. Region: Global. No App Store login or cookies needed.
+2 endpoints, $0.0025 per call. Region: Global. No App Store login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [App Store app details](https://okdata.online/apis/app_store/apps/get/) | `app_store.apps.get` | Product | $0.001 per call |
-| [App Store reviews](https://okdata.online/apis/app_store/apps/reviews/list/) | `app_store.apps.reviews.list` | Review[] | $0.001 per call · about 50 reviews per page |
+| [App Store app details](https://okdata.online/apis/app_store/apps/get/) | `app_store.apps.get` | Product | $0.0025 per call |
+| [App Store reviews](https://okdata.online/apis/app_store/apps/reviews/list/) | `app_store.apps.reviews.list` | Review[] | $0.0025 per call · about 50 reviews per page |
 
 ## Good for
 

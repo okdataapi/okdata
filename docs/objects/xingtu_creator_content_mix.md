@@ -22,4 +22,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a XingtuCreatorContentMix
 
-- [Douyin Xingtu creator content mix](https://okdata.online/apis/douyin/xingtu/creators/content_mix/get/) (`douyin.xingtu.creators.content_mix.get`): $0.004 per call
+- [Douyin Xingtu creator content mix](https://okdata.online/apis/douyin/xingtu/creators/content_mix/get/) (`douyin.get.xingtu_creator_content_mix`): $0.005 per call

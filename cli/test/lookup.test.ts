@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { endpoint } from '@okdata/sdk';
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { find, tokens } from '../src/search.js';
 import { VERSION } from '../src/version.js';
@@ -22,8 +23,8 @@ describe('okdata find', () => {
   it('finds endpoints for Chinese words, with price, needs and a ready call', async () => {
     const r = await box.run(['find', '抖音 评论']);
     expect(r.code).toBe(0);
-    expect(r.out.split('\n')[0]).toMatch(/^douyin\.videos\.comments\.list/);
-    expect(r.out).toContain('okdata call douyin.videos.comments.list id=');
+    expect(r.out.split('\n')[0]).toMatch(/^douyin\.list\.video_comments/);
+    expect(r.out).toContain('okdata call douyin.list.video_comments id=');
     expect(api.seen[0]!.headers.authorization).toBeUndefined();
   });
 
@@ -35,8 +36,8 @@ describe('okdata find', () => {
     const all = find(cat, 'zzz', { platform: 'bilibili', limit: 5 });
     expect(all.listedAll).toBe(true);
     expect(all.matches.length).toBe(catalogData().endpoints.filter((e) => e.platform === 'bilibili').length);
-    expect(find(cat, '小红书笔记搜索', { limit: 3 }).matches[0]!.id).toBe('xiaohongshu.notes.search');
-    expect(find(cat, 'youtube transcript', { limit: 3 }).matches[0]!.id).toBe('youtube.videos.transcript.get');
+    expect(find(cat, '小红书笔记搜索', { limit: 3 }).matches[0]!.id).toBe('xiaohongshu.search.notes');
+    expect(find(cat, 'youtube transcript', { limit: 3 }).matches[0]!.id).toBe('youtube.get.video_transcript');
   });
 
   it('splits Chinese runs into pairs and drops filler words', () => {
@@ -48,8 +49,8 @@ describe('okdata find', () => {
     const r = await box.run(['find', 'weibo hot search', '--json', '--limit', '2']);
     const doc = JSON.parse(r.out);
     expect(doc.platform).toBe('weibo');
-    expect(doc.matches[0]).toMatchObject({ id: 'weibo.trends.list', unit: 'call' });
-    expect(doc.matches[0].call).toContain('okdata call weibo.trends.list');
+    expect(doc.matches[0]).toMatchObject({ id: 'weibo.list.trends', unit: 'call' });
+    expect(doc.matches[0].call).toContain('okdata call weibo.list.trends');
     expect(existsSync(join(box.configDir, 'catalog-cache.json'))).toBe(true);
     await box.run(['find', 'weibo']);
     expect(api.seen.filter((s) => s.path === '/v1/catalog')).toHaveLength(1);
@@ -64,18 +65,18 @@ describe('okdata find', () => {
 
 describe('okdata show', () => {
   it('shows params, price, paging and an example call', async () => {
-    const r = await box.run(['show', 'douyin.videos.search']);
+    const r = await box.run(['show', 'douyin.search.videos']);
     expect(r.code).toBe(0);
-    expect(r.out).toContain('Price: $0.02 per call');
+    expect(r.out).toContain(`Price: $${endpoint('douyin.search.videos')!.price} per call`);
     expect(r.out).toMatch(/query\s+string, required/);
     expect(r.out).toContain('one of relevance | latest | most_liked');
-    expect(r.out).toContain("okdata call douyin.videos.search 'query=露营装备'");
+    expect(r.out).toContain("okdata call douyin.search.videos 'query=露营装备'");
     expect(r.out).toContain('https://okdata.online/apis/douyin/videos/search/');
   });
 
   it('answers in Chinese with --lang zh, as JSON with --json, and refuses an unknown id', async () => {
-    expect((await box.run(['show', 'douyin.videos.search', '--lang', 'zh'])).out).toContain('抖音视频搜索');
-    expect(JSON.parse((await box.run(['show', 'x.posts.get', '--json'])).out).id).toBe('x.posts.get');
+    expect((await box.run(['show', 'douyin.search.videos', '--lang', 'zh'])).out).toContain('抖音视频搜索');
+    expect(JSON.parse((await box.run(['show', 'x.get.post', '--json'])).out).id).toBe('x.get.post');
     expect((await box.run(['show', 'nope.nothing'])).code).toBe(1);
   });
 });

@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/google_play/apps/reviews/list`
 - **ID**：`google_play.apps.reviews.list`
-- **价格**：$0.003/次 · 每页约 40 条评价
+- **价格**：$0.0035/次 · 每页约 40 条评价
 - **返回**：一页约 40 条评价（`data.items`，Review 对象）
 - **状态**：预览
 - **适合**：口碑分析、选品定价
 
 ## 价格
 
-每次调用 $0.003，返回一页，约 40 条评价。抓 1,000 条评价大约要 25 次调用，合计 $0.075。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一页，约 40 条评价。抓 1,000 条评价大约要 25 次调用，合计 $0.0875。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -45,6 +45,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `images` | string[] \| null | 晒图地址。 |
 | `likes` | integer \| null | 评价的点赞数。 |
 | `verified_purchase` | boolean \| null | 商城是否标为已验证购买。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 请求示例
 
@@ -149,9 +150,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "google_play.apps.reviews.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -169,11 +170,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Google Play 用户评论接口多少钱？
 
-每次调用 $0.003，返回一页，约 40 条评价。抓 1,000 条评价大约要 25 次调用，合计 $0.075。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一页，约 40 条评价。抓 1,000 条评价大约要 25 次调用，合计 $0.0875。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.003 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0035 的调用。
 
 ### 需要Google Play账号、Cookie 或扫码登录吗？
 
@@ -189,5 +190,14 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Google Play的其他接口
 
-- [Google Play 应用搜索](https://okdata.online/zh/apis/google_play/apps/search/)：$0.003/次 · 每页约 20 个商品
-- [Google Play 应用详情](https://okdata.online/zh/apis/google_play/apps/get/)：$0.003/次
+- [Google Play 应用搜索](https://okdata.online/zh/apis/google_play/apps/search/)：$0.0035/次 · 每页约 20 个商品
+- [Google Play 应用详情](https://okdata.online/zh/apis/google_play/apps/get/)：$0.0035/次
+- [Google Play 热门榜](https://okdata.online/zh/apis/google_play/charts/apps/list/)：$0.007/次 · 每页约 200 个商品
+- [Google Play 相似应用](https://okdata.online/zh/apis/google_play/apps/related/)：$0.007/次 · 每页约 50 个商品
+- [Google Play 开发者的应用](https://okdata.online/zh/apis/google_play/developers/apps/list/)：$0.005/次 · 每页约 50 个商品
+- [Google Play 数据安全](https://okdata.online/zh/apis/google_play/apps/data_safety/get/)：$0.007/次
+- [Google Play 应用权限](https://okdata.online/zh/apis/google_play/apps/permissions/get/)：$0.007/次
+- [Google Play 图书详情](https://okdata.online/zh/apis/google_play/books/get/)：$0.007/次
+- [Google Play 图书评论](https://okdata.online/zh/apis/google_play/books/reviews/list/)：$0.035/次 · 每页约 1000 条评价
+- [Google Play 图书分类](https://okdata.online/zh/apis/google_play/books/categories/list/)：$0.007/次 · 每页约 70 条结果
+- [Google Play 分类图书](https://okdata.online/zh/apis/google_play/categories/books/list/)：$0.007/次 · 每页约 100 个商品

@@ -29,23 +29,36 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a MediaTitle
 
-- [Douban hot movies](https://okdata.online/apis/douban/movies/trending/) (`douban.movies.trending`): $0.029 per call · about 20 results per page
-- [Douban hot TV series](https://okdata.online/apis/douban/tv/trending/) (`douban.tv.trending`): $0.029 per call · about 20 results per page
-- [Douban title details](https://okdata.online/apis/douban/titles/get/) (`douban.titles.get`): $0.029 per call
-- [IMDb title details](https://okdata.online/apis/imdb/titles/get/) (`imdb.titles.get`): $0.015 per call
-- [IMDb title basics](https://okdata.online/apis/imdb/titles/base/get/) (`imdb.titles.base.get`): $0.015 per call
-- [IMDb extended details](https://okdata.online/apis/imdb/titles/extended/get/) (`imdb.titles.extended.get`): $0.015 per call
-- [IMDb title overview](https://okdata.online/apis/imdb/titles/overview/get/) (`imdb.titles.overview.get`): $0.015 per call
-- [IMDb top cast and crew](https://okdata.online/apis/imdb/titles/credits/get/) (`imdb.titles.credits.get`): $0.015 per call
-- [IMDb plot](https://okdata.online/apis/imdb/titles/plot/get/) (`imdb.titles.plot.get`): $0.015 per call
-- [IMDb "Did you know"](https://okdata.online/apis/imdb/titles/trivia/get/) (`imdb.titles.trivia.get`): $0.015 per call
-- [IMDb critic reviews summary](https://okdata.online/apis/imdb/titles/critics/get/) (`imdb.titles.critics.get`): $0.015 per call
-- [IMDb awards summary](https://okdata.online/apis/imdb/titles/awards/get/) (`imdb.titles.awards.get`): $0.015 per call
-- [IMDb user reviews summary](https://okdata.online/apis/imdb/titles/user_reviews/get/) (`imdb.titles.user_reviews.get`): $0.015 per call
-- [IMDb box office](https://okdata.online/apis/imdb/titles/box_office/get/) (`imdb.titles.box_office.get`): $0.015 per call
-- [IMDb release expectation](https://okdata.online/apis/imdb/titles/release/get/) (`imdb.titles.release.get`): $0.015 per call
-- [IMDb countries of origin](https://okdata.online/apis/imdb/titles/countries/get/) (`imdb.titles.countries.get`): $0.015 per call
-- [IMDb contribution questions](https://okdata.online/apis/imdb/titles/contribution_questions/get/) (`imdb.titles.contribution_questions.get`): $0.015 per call
-- [IMDb "More like this"](https://okdata.online/apis/imdb/titles/similar/list/) (`imdb.titles.similar.list`): $0.015 per call · about 12 results per page
-- [IMDb Top 250](https://okdata.online/apis/imdb/charts/titles/list/) (`imdb.charts.titles.list`): $0.015 per call · about 250 results per page
-- [IMDb streaming picks](https://okdata.online/apis/imdb/streaming/titles/list/) (`imdb.streaming.titles.list`): $0.015 per call · about 20 results per page
+- [Douban hot movies](https://okdata.online/apis/douban/movies/trending/) (`douban.movies.trending`): $0.035 per call · about 20 results per page
+- [Douban hot TV series](https://okdata.online/apis/douban/tv/trending/) (`douban.tv.trending`): $0.035 per call · about 20 results per page
+- [Douban title details](https://okdata.online/apis/douban/titles/get/) (`douban.titles.get`): $0.035 per call
+- [IMDb title details](https://okdata.online/apis/imdb/titles/get/) (`imdb.titles.get`): $0.022 per call
+- [IMDb title basics](https://okdata.online/apis/imdb/titles/base/get/) (`imdb.titles.base.get`): $0.022 per call
+- [IMDb extended details](https://okdata.online/apis/imdb/titles/extended/get/) (`imdb.titles.extended.get`): $0.022 per call
+- [IMDb title overview](https://okdata.online/apis/imdb/titles/overview/get/) (`imdb.titles.overview.get`): $0.022 per call
+- [IMDb top cast and crew](https://okdata.online/apis/imdb/titles/credits/get/) (`imdb.titles.credits.get`): $0.022 per call
+- [IMDb plot](https://okdata.online/apis/imdb/titles/plot/get/) (`imdb.titles.plot.get`): $0.022 per call
+- [IMDb "Did you know"](https://okdata.online/apis/imdb/titles/trivia/get/) (`imdb.titles.trivia.get`): $0.022 per call
+- [IMDb critic reviews summary](https://okdata.online/apis/imdb/titles/critics/get/) (`imdb.titles.critics.get`): $0.022 per call
+- [IMDb awards summary](https://okdata.online/apis/imdb/titles/awards/get/) (`imdb.titles.awards.get`): $0.022 per call
+- [IMDb user reviews summary](https://okdata.online/apis/imdb/titles/user_reviews/get/) (`imdb.titles.user_reviews.get`): $0.022 per call
+- [IMDb box office](https://okdata.online/apis/imdb/titles/box_office/get/) (`imdb.titles.box_office.get`): $0.022 per call
+- [IMDb release expectation](https://okdata.online/apis/imdb/titles/release/get/) (`imdb.titles.release.get`): $0.022 per call
+- [IMDb countries of origin](https://okdata.online/apis/imdb/titles/countries/get/) (`imdb.titles.countries.get`): $0.022 per call
+- [IMDb "More like this"](https://okdata.online/apis/imdb/titles/similar/list/) (`imdb.titles.similar.list`): $0.022 per call · about 12 results per page
+- [IMDb Top 250](https://okdata.online/apis/imdb/charts/titles/list/) (`imdb.charts.titles.list`): $0.022 per call · about 250 results per page
+- [IMDb streaming picks](https://okdata.online/apis/imdb/streaming/titles/list/) (`imdb.streaming.titles.list`): $0.022 per call · about 20 results per page
+- [Hongguo series index](https://okdata.online/apis/hongguo/series/list/) (`hongguo.list.series`): $0.016 per call · about 500 results per page
+- [Hongguo series by genre](https://okdata.online/apis/hongguo/categories/series/list/) (`hongguo.list.category_series`): $0.016 per call · about 24 results per page
+- [Hongguo release calendar](https://okdata.online/apis/hongguo/releases/list/) (`hongguo.list.releases`): $0.016 per call · about 100 results per page
+- [Hongguo related series](https://okdata.online/apis/hongguo/series/related/list/) (`hongguo.list.related_series`): $0.016 per call · about 16 results per page
+- [Hongguo series seasons](https://okdata.online/apis/hongguo/series/seasons/list/) (`hongguo.list.series_seasons`): $0.06 per call · about 10 results per page
+- [Hongguo series search](https://okdata.online/apis/hongguo/series/search/) (`hongguo.search.series`): $0.06 per call · about 10 results per page
+- [Bangumi subject search](https://okdata.online/apis/bangumi/subjects/search/) (`bangumi.search.subjects`): $0.06 per call · about 20 results per page
+- [Bangumi subject details](https://okdata.online/apis/bangumi/subjects/get/) (`bangumi.get.subject`): $0.035 per call
+- [Douban official charts](https://okdata.online/apis/douban/charts/titles/list/) (`douban.list.chart_titles`): $0.016 per call · about 20 results per page
+- [Maoyan films now showing](https://okdata.online/apis/maoyan/movies/showing/list/) (`maoyan.list.showing_movies`): $0.06 per call · about 86 results per page
+- [Maoyan films coming soon](https://okdata.online/apis/maoyan/movies/upcoming/list/) (`maoyan.list.upcoming_movies`): $0.48 per call · about 128 results per page
+- [Maoyan most anticipated films](https://okdata.online/apis/maoyan/movies/anticipated/list/) (`maoyan.list.anticipated_movies`): $0.035 per call · about 10 results per page
+- [Maoyan title search](https://okdata.online/apis/maoyan/movies/search/) (`maoyan.search.movies`): $0.06 per call · about 20 results per page
+- [Maoyan film details](https://okdata.online/apis/maoyan/movies/get/) (`maoyan.get.movie`): $0.035 per call

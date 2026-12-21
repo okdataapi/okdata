@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/similarweb/sites/competitors/list/
 
 - **Endpoint**: `GET /v1/similarweb/sites/competitors/list`
 - **ID**: `similarweb.sites.competitors.list`
-- **Price**: $0.003 per call · about 20 results per page
+- **Price**: $0.0035 per call · about 20 results per page
 - **Returns**: a page of about 20 results (`data.items`, SiteTraffic objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -170,9 +170,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "similarweb.sites.competitors.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -190,11 +190,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Similar websites API cost?
 
-One call costs $0.003 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a Similarweb account, cookies or a QR login?
 
@@ -210,5 +210,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Similarweb endpoints
 
-- [Website traffic](https://okdata.online/apis/similarweb/sites/get/): $0.003 per call
-- [Website audience](https://okdata.online/apis/similarweb/sites/audience/get/): $0.003 per call
+- [Website traffic](https://okdata.online/apis/similarweb/sites/get/): $0.0035 per call
+- [Website audience](https://okdata.online/apis/similarweb/sites/audience/get/): $0.0035 per call

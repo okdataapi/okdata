@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/xiaohongshu/shop/products/get/
 
-- **Endpoint**: `GET /v1/xiaohongshu/shop/products/get`
-- **ID**: `xiaohongshu.shop.products.get`
-- **Price**: $0.02 per call
+- **Endpoint**: `GET /v1/xiaohongshu/get/shop_product`
+- **ID**: `xiaohongshu.get.shop_product`
+- **Price**: $0.022 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.02 and returns one product. 1,000 lookups cost $20.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one product. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -49,7 +49,7 @@ Each item is a [Product](https://okdata.online/docs/objects/product/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/xiaohongshu/shop/products/get" \
+curl -G "https://api.okdata.online/v1/xiaohongshu/get/shop_product" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=6441fb9a6cd6140001acf7b4'
 ```
@@ -61,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/xiaohongshu/shop/products/get",
+    "https://api.okdata.online/v1/xiaohongshu/get/shop_product",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "6441fb9a6cd6140001acf7b4"},
     timeout=60,
@@ -78,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/xiaohongshu/shop/products/get');
+const url = new URL('https://api.okdata.online/v1/xiaohongshu/get/shop_product');
 url.searchParams.set('id', "6441fb9a6cd6140001acf7b4");
 
 const res = await fetch(url, {
@@ -100,7 +100,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "xiaohongshu.shop.products.get",
+    "capability": "xiaohongshu.get.shop_product",
     "id": "6441fb9a6cd6140001acf7b4"
   }
 }
@@ -139,12 +139,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "xiaohongshu.shop.products.get",
+    "capability": "xiaohongshu.get.shop_product",
     "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -162,7 +162,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xiaohongshu shop product detail API cost?
 
-One call costs $0.02 and returns one product. 1,000 lookups cost $20.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one product. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Xiaohongshu (RedNote) account, cookies or a QR login?
 
@@ -178,37 +178,38 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Xiaohongshu (RedNote) endpoints
 
-- [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/): $0.036 per call · about 20 notes per page
-- [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/): $0.035 per call
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/): $0.035 per call · about 10 comments per page
-- [Xiaohongshu account profile](https://okdata.online/apis/xiaohongshu/users/get/): $0.02 per call
-- [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/): $0.03 per call · about 20 notes per page
-- [Xiaohongshu hot topics](https://okdata.online/apis/xiaohongshu/trends/list/): $0.03 per call · about 20 board entries per page
-- [Xiaohongshu PGY creator search](https://okdata.online/apis/xiaohongshu/pgy/creators/search/): $0.04 per call · about 20 creators per page
-- [Xiaohongshu PGY creator detail](https://okdata.online/apis/xiaohongshu/pgy/creators/get/): $0.04 per call
-- [Xiaohongshu shop product search](https://okdata.online/apis/xiaohongshu/shop/products/search/): $0.02 per call · about 20 products per page
-- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/): $0.02 per call · about 12 reviews per page
-- [Xiaohongshu image search](https://okdata.online/apis/xiaohongshu/images/search/): $0.02 per call · about 20 posts per page
-- [Xiaohongshu comment replies](https://okdata.online/apis/xiaohongshu/comments/replies/list/): $0.03 per call · about 5 comments per page
-- [Xiaohongshu topic notes](https://okdata.online/apis/xiaohongshu/topics/notes/list/): $0.03 per call · about 10 notes per page
-- [Xiaohongshu topic detail](https://okdata.online/apis/xiaohongshu/topics/get/): $0.02 per call
-- [Xiaohongshu account search](https://okdata.online/apis/xiaohongshu/users/search/): $0.03 per call · about 20 accounts per page
-- [Xiaohongshu search suggestions](https://okdata.online/apis/xiaohongshu/keywords/related/): $0.02 per call · about 10 results per page
-- [Xiaohongshu video note with its video](https://okdata.online/apis/xiaohongshu/videos/get/): $0.043 per call
-- [Xiaohongshu PGY keyword search index](https://okdata.online/apis/xiaohongshu/pgy/keywords/history/): $0.04 per call
-- [Xiaohongshu PGY related keywords](https://okdata.online/apis/xiaohongshu/pgy/keywords/related/): $0.04 per call · about 98 results per page
-- [Xiaohongshu PGY creator audience](https://okdata.online/apis/xiaohongshu/pgy/creators/audience/get/): $0.04 per call
-- [Xiaohongshu PGY creator note metrics](https://okdata.online/apis/xiaohongshu/pgy/creators/metrics/): $0.04 per call
-- [Xiaohongshu PGY creator notes](https://okdata.online/apis/xiaohongshu/pgy/creators/notes/list/): $0.041 per call · about 8 notes per page
-- [Xiaohongshu PGY creator follower history](https://okdata.online/apis/xiaohongshu/pgy/creators/followers/history/): $0.04 per call
-- [Xiaohongshu PGY similar creators](https://okdata.online/apis/xiaohongshu/pgy/creators/related/): $0.04 per call · about 4 creators per page
-- [Xiaohongshu PGY trending notes](https://okdata.online/apis/xiaohongshu/pgy/notes/trending/): $0.04 per call · about 34 notes per page
-- [Xiaohongshu PGY creator costs and summary](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/metrics/): $0.04 per call
-- [Xiaohongshu PGY creator follower quality](https://okdata.online/apis/xiaohongshu/pgy/creators/followers/metrics/): $0.04 per call
-- [Xiaohongshu PGY creator core figures history](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/history/): $0.04 per call
-- [Xiaohongshu PGY note figures](https://okdata.online/apis/xiaohongshu/pgy/notes/get/): $0.04 per call
-- [RedNote video transcript](https://okdata.online/apis/xiaohongshu/videos/transcript/get/): $0.084 per call
-- [RedNote image note text](https://okdata.online/apis/xiaohongshu/notes/text/get/): $0.059 per call
-- [RedNote video on-screen text](https://okdata.online/apis/xiaohongshu/videos/screen_text/get/): $0.052 per call
-- [RedNote image note files](https://okdata.online/apis/xiaohongshu/notes/media/get/): $0.043 per call
-- [RedNote video note files](https://okdata.online/apis/xiaohongshu/videos/media/get/): $0.043 per call
+- [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/): $0.045 per call · about 20 notes per page
+- [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/): $0.045 per call
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/): $0.045 per call · about 10 comments per page
+- [Xiaohongshu account profile](https://okdata.online/apis/xiaohongshu/users/get/): $0.022 per call
+- [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/): $0.035 per call · about 20 notes per page
+- [Xiaohongshu hot topics](https://okdata.online/apis/xiaohongshu/trends/list/): $0.035 per call · about 20 board entries per page
+- [Xiaohongshu PGY creator search](https://okdata.online/apis/xiaohongshu/pgy/creators/search/): $0.045 per call · about 20 creators per page
+- [Xiaohongshu PGY creator detail](https://okdata.online/apis/xiaohongshu/pgy/creators/get/): $0.045 per call
+- [Xiaohongshu shop product search](https://okdata.online/apis/xiaohongshu/shop/products/search/): $0.022 per call · about 20 products per page
+- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/): $0.022 per call · about 12 reviews per page
+- [Xiaohongshu image search](https://okdata.online/apis/xiaohongshu/images/search/): $0.022 per call · about 20 posts per page
+- [Xiaohongshu comment replies](https://okdata.online/apis/xiaohongshu/comments/replies/list/): $0.035 per call · about 5 comments per page
+- [Xiaohongshu topic notes](https://okdata.online/apis/xiaohongshu/topics/notes/list/): $0.035 per call · about 16 notes per page
+- [Xiaohongshu topic detail](https://okdata.online/apis/xiaohongshu/topics/get/): $0.022 per call
+- [Xiaohongshu account search](https://okdata.online/apis/xiaohongshu/users/search/): $0.035 per call · about 20 accounts per page
+- [Xiaohongshu search suggestions](https://okdata.online/apis/xiaohongshu/keywords/related/): $0.022 per call · about 10 results per page
+- [Xiaohongshu video note with its video](https://okdata.online/apis/xiaohongshu/videos/get/): $0.06 per call
+- [Xiaohongshu PGY keyword search index](https://okdata.online/apis/xiaohongshu/pgy/keywords/history/): $0.045 per call
+- [Xiaohongshu PGY related keywords](https://okdata.online/apis/xiaohongshu/pgy/keywords/related/): $0.045 per call · about 98 results per page
+- [Xiaohongshu PGY creator audience](https://okdata.online/apis/xiaohongshu/pgy/creators/audience/get/): $0.045 per call
+- [Xiaohongshu PGY creator note metrics](https://okdata.online/apis/xiaohongshu/pgy/creators/metrics/): $0.045 per call
+- [Xiaohongshu PGY creator notes](https://okdata.online/apis/xiaohongshu/pgy/creators/notes/list/): $0.075 per call · about 8 notes per page
+- [Xiaohongshu PGY creator follower history](https://okdata.online/apis/xiaohongshu/pgy/creators/followers/history/): $0.045 per call
+- [Xiaohongshu PGY similar creators](https://okdata.online/apis/xiaohongshu/pgy/creators/related/): $0.045 per call · about 4 creators per page
+- [Xiaohongshu PGY trending notes](https://okdata.online/apis/xiaohongshu/pgy/notes/trending/): $0.045 per call · about 34 notes per page
+- [Xiaohongshu PGY creator costs and summary](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/metrics/): $0.045 per call
+- [Xiaohongshu PGY creator follower quality](https://okdata.online/apis/xiaohongshu/pgy/creators/followers/metrics/): $0.045 per call
+- [Xiaohongshu PGY creator core figures history](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/history/): $0.045 per call
+- [Xiaohongshu PGY note figures](https://okdata.online/apis/xiaohongshu/pgy/notes/get/): $0.045 per call
+- [Xiaohongshu low-follower breakout notes](https://okdata.online/apis/xiaohongshu/notes/breakouts/list/): $0.016 per call · about 50 posts per page
+- [RedNote video transcript](https://okdata.online/apis/xiaohongshu/videos/transcript/get/): $0.095 per call
+- [RedNote image note text](https://okdata.online/apis/xiaohongshu/notes/text/get/): $0.075 per call
+- [RedNote video on-screen text](https://okdata.online/apis/xiaohongshu/videos/screen_text/get/): $0.06 per call
+- [RedNote image note files](https://okdata.online/apis/xiaohongshu/notes/media/get/): $0.06 per call
+- [RedNote video note files](https://okdata.online/apis/xiaohongshu/videos/media/get/): $0.06 per call

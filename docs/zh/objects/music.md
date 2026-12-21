@@ -22,15 +22,16 @@
 
 ## 返回 Music 的接口
 
-- [网易云音乐榜单](https://okdata.online/zh/apis/netease_music/charts/list/) (`netease_music.charts.list`): $0.0012/次 · 每页约 20 条结果
-- [抖音音乐搜索](https://okdata.online/zh/apis/douyin/music/search/) (`douyin.music.search`): $0.02/次 · 每页约 10 条结果
-- [抖音音乐详情](https://okdata.online/zh/apis/douyin/music/get/) (`douyin.music.get`): $0.002/次
-- [抖音音乐榜](https://okdata.online/zh/apis/douyin/music/trending/) (`douyin.music.trending`): $0.002/次 · 每页约 50 条结果
-- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/) (`kuaishou.music.trending`): $0.002/次 · 每页约 25 条结果
-- [SoundCloud 音轨搜索](https://okdata.online/zh/apis/soundcloud/tracks/search/) (`soundcloud.tracks.search`): $0.003/次 · 每页约 20 条结果
-- [SoundCloud 音轨详情](https://okdata.online/zh/apis/soundcloud/tracks/get/) (`soundcloud.tracks.get`): $0.003/次
-- [Spotify 歌曲搜索](https://okdata.online/zh/apis/spotify/tracks/search/) (`spotify.tracks.search`): $0.003/次 · 每页约 20 条结果
-- [Spotify 歌曲详情](https://okdata.online/zh/apis/spotify/tracks/get/) (`spotify.tracks.get`): $0.003/次
-- [TikTok 音乐榜](https://okdata.online/zh/apis/tiktok/trends/music/list/) (`tiktok.trends.music.list`): $0.002/次 · 每页约 10 条结果
-- [TikTok 音乐搜索](https://okdata.online/zh/apis/tiktok/music/search/) (`tiktok.music.search`): $0.002/次 · 每页约 30 条结果
-- [TikTok 音乐详情](https://okdata.online/zh/apis/tiktok/music/get/) (`tiktok.music.get`): $0.0013/次
+- [网易云音乐榜单](https://okdata.online/zh/apis/netease_music/charts/list/) (`netease_music.charts.list`): $0.0025/次 · 每页约 20 条结果
+- [抖音音乐搜索](https://okdata.online/zh/apis/douyin/music/search/) (`douyin.search.music`): $0.022/次 · 每页约 10 条结果
+- [抖音音乐详情](https://okdata.online/zh/apis/douyin/music/get/) (`douyin.get.music`): $0.0025/次
+- [抖音音乐榜](https://okdata.online/zh/apis/douyin/music/trending/) (`douyin.music.trending`): $0.0025/次 · 每页约 50 条结果
+- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/) (`kuaishou.music.trending`): $0.0025/次 · 每页约 25 条结果
+- [SoundCloud 音轨搜索](https://okdata.online/zh/apis/soundcloud/tracks/search/) (`soundcloud.tracks.search`): $0.0035/次 · 每页约 20 条结果
+- [SoundCloud 音轨详情](https://okdata.online/zh/apis/soundcloud/tracks/get/) (`soundcloud.tracks.get`): $0.0035/次
+- [Spotify 歌曲搜索](https://okdata.online/zh/apis/spotify/tracks/search/) (`spotify.tracks.search`): $0.0035/次 · 每页约 20 条结果
+- [Spotify 歌曲详情](https://okdata.online/zh/apis/spotify/tracks/get/) (`spotify.tracks.get`): $0.0035/次
+- [Spotify 歌手专辑](https://okdata.online/zh/apis/spotify/artists/albums/list/) (`spotify.list.artist_albums`): $0.0035/次 · 每页约 50 条结果
+- [TikTok 音乐榜](https://okdata.online/zh/apis/tiktok/trends/music/list/) (`tiktok.trends.music.list`): $0.0025/次 · 每页约 10 条结果
+- [TikTok 音乐搜索](https://okdata.online/zh/apis/tiktok/music/search/) (`tiktok.music.search`): $0.0025/次 · 每页约 30 条结果
+- [TikTok 音乐详情](https://okdata.online/zh/apis/tiktok/music/get/) (`tiktok.get.music`): $0.0025/次

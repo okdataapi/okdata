@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/kuaishou/hotspots/list`
 - **ID**：`kuaishou.hotspots.list`
-- **价格**：$0.002/次 · 每页约 50 条榜单
+- **价格**：$0.0025/次 · 每页约 50 条榜单
 - **返回**：一页约 50 条榜单（`data.items`，Trend 对象）
 - **状态**：预览
 - **适合**：热点研究
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 50 条榜单。抓 1,000 条榜单大约要 20 次调用，合计 $0.04。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 50 条榜单。抓 1,000 条榜单大约要 20 次调用，合计 $0.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -129,9 +129,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "kuaishou.hotspots.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -149,11 +149,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 快手分类热榜接口多少钱？
 
-每次调用 $0.002，返回一页，约 50 条榜单。抓 1,000 条榜单大约要 20 次调用，合计 $0.04。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 50 条榜单。抓 1,000 条榜单大约要 20 次调用，合计 $0.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要快手账号、Cookie 或扫码登录吗？
 
@@ -169,18 +169,18 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 快手的其他接口
 
-- [快手视频搜索](https://okdata.online/zh/apis/kuaishou/videos/search/)：$0.02/次 · 每页约 10 条视频
-- [快手作品详情](https://okdata.online/zh/apis/kuaishou/videos/get/)：$0.002/次
-- [快手作品评论](https://okdata.online/zh/apis/kuaishou/videos/comments/list/)：$0.002/次 · 每页约 10 条评论
-- [快手评论回复](https://okdata.online/zh/apis/kuaishou/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
-- [快手账号信息](https://okdata.online/zh/apis/kuaishou/users/get/)：$0.02/次
-- [快手账号搜索](https://okdata.online/zh/apis/kuaishou/users/search/)：$0.02/次 · 每页约 20 个账号
-- [快手账号作品](https://okdata.online/zh/apis/kuaishou/users/videos/list/)：$0.02/次 · 每页约 20 条视频
-- [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/)：$0.002/次 · 每页约 51 条榜单
-- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/)：$0.002/次
-- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/)：$0.002/次 · 每页约 50 条结果
-- [快手购物榜热销商品](https://okdata.online/zh/apis/kuaishou/live/products/trending/)：$0.002/次 · 每页约 50 个商品
-- [快手视频转文字](https://okdata.online/zh/apis/kuaishou/videos/transcript/get/)：$0.044/次
-- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/)：$0.002/次
-- [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/)：$0.002/次 · 每页约 50 条榜单
-- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/)：$0.002/次 · 每页约 25 条结果
+- [快手视频搜索](https://okdata.online/zh/apis/kuaishou/videos/search/)：$0.022/次 · 每页约 10 条视频
+- [快手作品详情](https://okdata.online/zh/apis/kuaishou/videos/get/)：$0.0025/次
+- [快手作品评论](https://okdata.online/zh/apis/kuaishou/videos/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [快手评论回复](https://okdata.online/zh/apis/kuaishou/comments/replies/list/)：$0.0025/次 · 每页约 20 条评论
+- [快手账号信息](https://okdata.online/zh/apis/kuaishou/users/get/)：$0.022/次
+- [快手账号搜索](https://okdata.online/zh/apis/kuaishou/users/search/)：$0.022/次 · 每页约 20 个账号
+- [快手账号作品](https://okdata.online/zh/apis/kuaishou/users/videos/list/)：$0.022/次 · 每页约 20 条视频
+- [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/)：$0.0025/次 · 每页约 51 条榜单
+- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/)：$0.0025/次
+- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/)：$0.0025/次 · 每页约 50 条结果
+- [快手购物榜热销商品](https://okdata.online/zh/apis/kuaishou/live/products/trending/)：$0.0025/次 · 每页约 50 个商品
+- [快手视频转文字](https://okdata.online/zh/apis/kuaishou/videos/transcript/get/)：$0.06/次
+- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/)：$0.0025/次
+- [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/)：$0.0025/次 · 每页约 50 条榜单
+- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/)：$0.0025/次 · 每页约 25 条结果

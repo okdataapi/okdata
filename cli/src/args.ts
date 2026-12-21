@@ -38,8 +38,6 @@ export function int(v: string | boolean | undefined, name: string, min = 1, max 
 }
 
 const NAME = /^[a-z_][a-z0-9_]*$/;
-/** Pairs that are not endpoint params but call options, as the Playground may print them. */
-const OPTION_KEYS: Readonly<Record<string, string>> = { max_price: 'maxPrice' };
 
 function typed(name: string, raw: string, type: ParamType | undefined): unknown {
   switch (type) {
@@ -79,7 +77,7 @@ export function keyValues(id: string, pairs: readonly string[]): Record<string, 
     const name = pair.slice(0, eq);
     if (!NAME.test(name)) throw new UsageError(`${JSON.stringify(name)} is not a parameter name`);
     const value = pair.slice(eq + 1);
-    out[OPTION_KEYS[name] ?? name] = OPTION_KEYS[name] ? value : typed(name, value, types[name]);
+    out[name] = typed(name, value, types[name]);
   }
   return out;
 }

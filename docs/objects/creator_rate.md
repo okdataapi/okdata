@@ -27,4 +27,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a CreatorRate
 
-- [Douyin Xingtu creator rate card](https://okdata.online/apis/douyin/xingtu/creators/rates/get/) (`douyin.xingtu.creators.rates.get`): $0.04 per call
+- [Douyin Xingtu creator rate card](https://okdata.online/apis/douyin/xingtu/creators/rates/get/) (`douyin.get.xingtu_creator_rate`): $0.045 per call

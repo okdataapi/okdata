@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/linkedin/jobs/get`
 - **ID**：`linkedin.jobs.get`
-- **价格**：$0.058/次
+- **价格**：$0.075/次
 - **返回**：一个 Job 对象（`data.item`）
 - **状态**：预览
 - **适合**：竞品监控
 
 ## 价格
 
-每次调用 $0.058，返回一个结果。查 1,000 次共 $58.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一个结果。查 1,000 次共 $75.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -150,9 +150,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "linkedin.jobs.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {},
     "cached": false,
@@ -170,7 +170,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### LinkedIn 职位详情接口多少钱？
 
-每次调用 $0.058，返回一个结果。查 1,000 次共 $58.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一个结果。查 1,000 次共 $75.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要LinkedIn账号、Cookie 或扫码登录吗？
 
@@ -186,10 +186,15 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## LinkedIn的其他接口
 
-- [LinkedIn 职位搜索](https://okdata.online/zh/apis/linkedin/jobs/search/)：$0.058/次 · 每页约 10 条结果
-- [LinkedIn 公司主页](https://okdata.online/zh/apis/linkedin/companies/get/)：$0.058/次
-- [LinkedIn 公司职位](https://okdata.online/zh/apis/linkedin/companies/jobs/list/)：$0.058/次 · 每页约 10 条结果
-- [LinkedIn 公司动态](https://okdata.online/zh/apis/linkedin/companies/posts/list/)：$0.10/次 · 每页约 10 条帖子
-- [LinkedIn 帖子详情](https://okdata.online/zh/apis/linkedin/posts/get/)：$0.016/次
-- [LinkedIn 帖子搜索](https://okdata.online/zh/apis/linkedin/posts/search/)：$0.004/次 · 每页约 10 条帖子
-- [LinkedIn 帖子评论](https://okdata.online/zh/apis/linkedin/posts/comments/list/)：$0.10/次 · 每页约 10 条评论
+- [LinkedIn 职位搜索](https://okdata.online/zh/apis/linkedin/jobs/search/)：$0.075/次 · 每页约 10 条结果
+- [LinkedIn 公司主页](https://okdata.online/zh/apis/linkedin/companies/get/)：$0.075/次
+- [LinkedIn 公司搜索](https://okdata.online/zh/apis/linkedin/companies/search/)：$0.009/次 · 每页约 10 个账号
+- [LinkedIn 公司职位](https://okdata.online/zh/apis/linkedin/companies/jobs/list/)：$0.075/次 · 每页约 10 条结果
+- [LinkedIn 公司动态](https://okdata.online/zh/apis/linkedin/companies/posts/list/)：$0.12/次 · 每页约 10 条帖子
+- [LinkedIn 帖子详情](https://okdata.online/zh/apis/linkedin/posts/get/)：$0.022/次
+- [LinkedIn 帖子搜索](https://okdata.online/zh/apis/linkedin/posts/search/)：$0.005/次 · 每页约 10 条帖子
+- [LinkedIn 帖子评论](https://okdata.online/zh/apis/linkedin/posts/comments/list/)：$0.12/次 · 每页约 10 条评论
+- [LinkedIn 广告库搜索](https://okdata.online/zh/apis/linkedin/ads/search/)：$0.005/次 · 每页约 24 条广告
+- [LinkedIn 广告详情](https://okdata.online/zh/apis/linkedin/ads/get/)：$0.005/次
+- [LinkedIn 视频字幕](https://okdata.online/zh/apis/linkedin/posts/transcript/get/)：$0.005/次
+- [LinkedIn 个人帖子](https://okdata.online/zh/apis/linkedin/users/posts/list/)：$0.12/次 · 每页约 20 条帖子

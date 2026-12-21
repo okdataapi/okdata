@@ -4,15 +4,15 @@
 
 网页版：https://okdata.online/zh/apis/lemon8/
 
-5 个接口，每次 $0.002 到 $0.004。地区：海外。不需要Lemon8账号或 Cookie。
+5 个接口，每次 $0.0025 到 $0.005。地区：海外。不需要Lemon8账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [Lemon8 帖子搜索](https://okdata.online/zh/apis/lemon8/posts/search/) | `lemon8.posts.search` | Post[] | $0.002/次 · 每页约 20 条帖子 |
-| [Lemon8 帖子详情](https://okdata.online/zh/apis/lemon8/posts/get/) | `lemon8.posts.get` | Post | $0.002/次 |
-| [Lemon8 帖子评论](https://okdata.online/zh/apis/lemon8/posts/comments/list/) | `lemon8.posts.comments.list` | Comment[] | $0.004/次 · 每页约 20 条评论 |
-| [Lemon8 热搜](https://okdata.online/zh/apis/lemon8/trends/list/) | `lemon8.trends.list` | Trend[] | $0.002/次 · 每页约 10 条榜单 |
-| [Lemon8 话题](https://okdata.online/zh/apis/lemon8/topics/get/) | `lemon8.topics.get` | Topic | $0.002/次 |
+| [Lemon8 帖子搜索](https://okdata.online/zh/apis/lemon8/posts/search/) | `lemon8.posts.search` | Post[] | $0.0025/次 · 每页约 8 条帖子 |
+| [Lemon8 帖子详情](https://okdata.online/zh/apis/lemon8/posts/get/) | `lemon8.posts.get` | Post | $0.0025/次 |
+| [Lemon8 帖子评论](https://okdata.online/zh/apis/lemon8/posts/comments/list/) | `lemon8.posts.comments.list` | Comment[] | $0.005/次 · 每页约 20 条评论 |
+| [Lemon8 热搜](https://okdata.online/zh/apis/lemon8/trends/list/) | `lemon8.trends.list` | Trend[] | $0.0025/次 · 每页约 10 条榜单 |
+| [Lemon8 话题](https://okdata.online/zh/apis/lemon8/topics/get/) | `lemon8.topics.get` | Topic | $0.0025/次 |
 
 ## 适合做什么
 

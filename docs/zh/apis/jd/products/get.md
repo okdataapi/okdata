@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/jd/products/get`
 - **ID**：`jd.products.get`
-- **价格**：$0.115/次
+- **价格**：$0.15/次
 - **返回**：一个 Product 对象（`data.item`）
 - **状态**：预览
 - **适合**：选品定价、竞品监控
 
 ## 价格
 
-每次调用 $0.115，返回一个结果。查 1,000 次共 $115.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.15，返回一个结果。查 1,000 次共 $150.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -142,9 +142,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "jd.products.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.115",
+      "amount": "0.15",
       "currency": "USD",
-      "balance_after": "9.885"
+      "balance_after": "9.85"
     },
     "unavailable": {},
     "cached": false,
@@ -162,7 +162,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 京东商品详情接口多少钱？
 
-每次调用 $0.115，返回一个结果。查 1,000 次共 $115.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.15，返回一个结果。查 1,000 次共 $150.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要京东账号、Cookie 或扫码登录吗？
 
@@ -178,7 +178,9 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 京东的其他接口
 
-- [京东商品搜索](https://okdata.online/zh/apis/jd/products/search/)：$0.043/次 · 每页约 48 个商品
-- [京东商品详情图](https://okdata.online/zh/apis/jd/products/description/get/)：$0.043/次
-- [京东查价](https://okdata.online/zh/apis/jd/products/prices/get/)：$0.429/次 · 每页约 1 个商品
-- [京东店铺商品](https://okdata.online/zh/apis/jd/shops/products/list/)：$0.058/次 · 每页约 24 个商品
+- [京东商品搜索](https://okdata.online/zh/apis/jd/products/search/)：$0.06/次 · 每页约 48 个商品
+- [京东商品详情图](https://okdata.online/zh/apis/jd/products/description/get/)：$0.06/次
+- [京东查价](https://okdata.online/zh/apis/jd/products/prices/get/)：$0.48/次 · 每页约 1 个商品
+- [京东店铺商品](https://okdata.online/zh/apis/jd/shops/products/list/)：$0.075/次 · 每页约 24 个商品
+- [京东热搜词](https://okdata.online/zh/apis/jd/trends/list/)：$0.007/次 · 每页约 14 条榜单
+- [京东商品类目](https://okdata.online/zh/apis/jd/categories/list/)：$0.007/次 · 每页约 233 条结果

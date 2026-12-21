@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/walmart/products/get/
 
 - **Endpoint**: `GET /v1/walmart/products/get`
 - **ID**: `walmart.products.get`
-- **Price**: $0.003 per call
+- **Price**: $0.0035 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research
 
 ## Price
 
-One call costs $0.003 and returns one product. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one product. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -142,9 +142,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "walmart.products.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -162,7 +162,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Walmart product details API cost?
 
-One call costs $0.003 and returns one product. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one product. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -182,5 +182,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Walmart endpoints
 
-- [Walmart product search](https://okdata.online/apis/walmart/products/search/): $0.003 per call · about 20 products per page
-- [Walmart product reviews](https://okdata.online/apis/walmart/products/reviews/list/): $0.003 per call · about 40 reviews per page
+- [Walmart product search](https://okdata.online/apis/walmart/products/search/): $0.0035 per call · about 20 products per page
+- [Walmart categories](https://okdata.online/apis/walmart/categories/list/): $0.0025 per call · about 40 results per page
+- [Walmart category products](https://okdata.online/apis/walmart/categories/products/list/): $0.0035 per call · about 40 products per page
+- [Walmart best sellers](https://okdata.online/apis/walmart/products/bestsellers/list/): $0.0035 per call · about 40 products per page

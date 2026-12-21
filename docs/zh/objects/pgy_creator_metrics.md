@@ -76,4 +76,4 @@
 
 ## 返回 PgyCreatorMetrics 的接口
 
-- [小红书蒲公英达人数据表现](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/metrics/) (`xiaohongshu.pgy.creators.metrics`): $0.04/次
+- [小红书蒲公英达人数据表现](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/metrics/) (`xiaohongshu.metrics.pgy_creator`): $0.045/次

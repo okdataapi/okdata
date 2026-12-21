@@ -14,6 +14,7 @@
 
 ## 返回 ProductMedia 的接口
 
-- [京东商品详情图](https://okdata.online/zh/apis/jd/products/description/get/) (`jd.products.description.get`): $0.043/次
-- [1688 商品详情图](https://okdata.online/zh/apis/alibaba_1688/products/detail_images/get/) (`alibaba_1688.products.detail_images.get`): $0.029/次
-- [淘宝商品详情图](https://okdata.online/zh/apis/taobao/products/detail_images/get/) (`taobao.products.detail_images.get`): $0.029/次
+- [京东商品详情图](https://okdata.online/zh/apis/jd/products/description/get/) (`jd.products.description.get`): $0.06/次
+- [1688 图片上传（以图搜货用）](https://okdata.online/zh/apis/alibaba_1688/images/upload/) (`alibaba_1688.images.upload`): $0.035/次
+- [1688 商品详情图](https://okdata.online/zh/apis/alibaba_1688/products/detail_images/get/) (`alibaba_1688.products.detail_images.get`): $0.035/次
+- [淘宝商品详情图](https://okdata.online/zh/apis/taobao/products/detail_images/get/) (`taobao.products.detail_images.get`): $0.035/次

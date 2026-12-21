@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/medium/tags/posts/list`
 - **ID**：`medium.tags.posts.list`
-- **价格**：$0.003/次 · 每页约 10 条帖子
+- **价格**：$0.0035/次 · 每页约 10 条帖子
 - **返回**：一页约 10 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：内容调研、热点研究
 
 ## 价格
 
-每次调用 $0.003，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.30。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.35。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -161,9 +161,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "medium.tags.posts.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -186,11 +186,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Medium 标签文章接口多少钱？
 
-每次调用 $0.003，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.30。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.35。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.003 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0035 的调用。
 
 ### 需要Medium账号、Cookie 或扫码登录吗？
 
@@ -206,5 +206,5 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Medium的其他接口
 
-- [Medium 作者文章](https://okdata.online/zh/apis/medium/users/posts/list/)：$0.003/次 · 每页约 10 条帖子
-- [Medium 专栏文章](https://okdata.online/zh/apis/medium/publications/posts/list/)：$0.003/次 · 每页约 10 条帖子
+- [Medium 作者文章](https://okdata.online/zh/apis/medium/users/posts/list/)：$0.0035/次 · 每页约 10 条帖子
+- [Medium 专栏文章](https://okdata.online/zh/apis/medium/publications/posts/list/)：$0.0035/次 · 每页约 10 条帖子

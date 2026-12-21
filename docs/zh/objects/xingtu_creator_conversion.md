@@ -32,4 +32,4 @@
 
 ## 返回 XingtuCreatorConversion 的接口
 
-- [抖音星图达人转化能力](https://okdata.online/zh/apis/douyin/xingtu/creators/conversion/get/) (`douyin.xingtu.creators.conversion.get`): $0.004/次
+- [抖音星图达人转化能力](https://okdata.online/zh/apis/douyin/xingtu/creators/conversion/get/) (`douyin.get.xingtu_creator_conversion`): $0.005/次

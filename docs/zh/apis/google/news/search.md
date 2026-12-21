@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/google/news/search`
 - **ID**：`google.news.search`
-- **价格**：$0.005/次 · 每页约 100 条结果
+- **价格**：$0.007/次 · 每页约 100 条结果
 - **返回**：一页约 100 条结果（`data.items`，NewsArticle 对象）
 - **状态**：预览
 - **适合**：口碑分析、竞品监控
 
 ## 价格
 
-每次调用 $0.005，返回一页，约 100 条结果。抓 1,000 条结果大约要 10 次调用，合计 $0.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.007，返回一页，约 100 条结果。抓 1,000 条结果大约要 10 次调用，合计 $0.07。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -140,9 +140,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "google.news.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.005",
+      "amount": "0.007",
       "currency": "USD",
-      "balance_after": "9.995"
+      "balance_after": "9.993"
     },
     "unavailable": {},
     "cached": false,
@@ -160,11 +160,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Google 新闻搜索接口多少钱？
 
-每次调用 $0.005，返回一页，约 100 条结果。抓 1,000 条结果大约要 10 次调用，合计 $0.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.007，返回一页，约 100 条结果。抓 1,000 条结果大约要 10 次调用，合计 $0.07。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.005 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.007 的调用。
 
 ### 需要Google账号、Cookie 或扫码登录吗？
 
@@ -180,17 +180,23 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Google的其他接口
 
-- [Google 广告透明中心广告主搜索](https://okdata.online/zh/apis/google/advertisers/search/)：$0.004/次 · 每页约 10 个广告主
-- [Google 广告主的广告](https://okdata.online/zh/apis/google/advertisers/ads/list/)：$0.004/次 · 每页约 40 条广告
-- [Google 网页搜索](https://okdata.online/zh/apis/google/search/)：$0.01/次
-- [Google 图片搜索](https://okdata.online/zh/apis/google/images/search/)：$0.01/次 · 每页约 20 条结果
-- [Google 购物搜索](https://okdata.online/zh/apis/google/shopping/search/)：$0.01/次 · 每页约 40 个商品
-- [Google 地图商户搜索](https://okdata.online/zh/apis/google/maps/places/search/)：$0.005/次 · 每页约 20 条结果
-- [Google 趋势：当下热搜](https://okdata.online/zh/apis/google/trends/trending/list/)：$0.01/次 · 每页约 100 条榜单
-- [Google 搜索联想词](https://okdata.online/zh/apis/google/suggestions/list/)：$0.01/次 · 每页约 15 条榜单
-- [Google 视频搜索](https://okdata.online/zh/apis/google/videos/search/)：$0.01/次
-- [Google 学术搜索](https://okdata.online/zh/apis/google/scholar/search/)：$0.01/次
-- [Google 专利搜索](https://okdata.online/zh/apis/google/patents/search/)：$0.01/次
-- [Google 招聘搜索](https://okdata.online/zh/apis/google/jobs/search/)：$0.01/次 · 每页约 10 条结果
-- [Google 地图地点详情](https://okdata.online/zh/apis/google/maps/places/get/)：$0.003/次
-- [Google 地图评论](https://okdata.online/zh/apis/google/maps/places/reviews/list/)：$0.003/次 · 每页约 20 条评价
+- [Google 广告透明中心广告主搜索](https://okdata.online/zh/apis/google/advertisers/search/)：$0.005/次 · 每页约 10 个广告主
+- [Google 广告主的广告](https://okdata.online/zh/apis/google/advertisers/ads/list/)：$0.005/次 · 每页约 40 条广告
+- [Google 网页搜索](https://okdata.online/zh/apis/google/search/)：$0.012/次
+- [Google 图片搜索](https://okdata.online/zh/apis/google/images/search/)：$0.012/次 · 每页约 20 条结果
+- [Google 购物搜索](https://okdata.online/zh/apis/google/shopping/search/)：$0.012/次 · 每页约 40 个商品
+- [Google 地图商户搜索](https://okdata.online/zh/apis/google/maps/places/search/)：$0.007/次 · 每页约 20 条结果
+- [Google 趋势：当下热搜](https://okdata.online/zh/apis/google/trends/trending/list/)：$0.012/次 · 每页约 100 条榜单
+- [Google 搜索联想词](https://okdata.online/zh/apis/google/suggestions/list/)：$0.012/次 · 每页约 15 条榜单
+- [Google 视频搜索](https://okdata.online/zh/apis/google/videos/search/)：$0.012/次
+- [Google 学术搜索](https://okdata.online/zh/apis/google/scholar/search/)：$0.012/次
+- [Google 专利搜索](https://okdata.online/zh/apis/google/patents/search/)：$0.012/次
+- [Google 招聘搜索](https://okdata.online/zh/apis/google/jobs/search/)：$0.012/次 · 每页约 10 条结果
+- [Google 地图地点详情](https://okdata.online/zh/apis/google/maps/places/get/)：$0.0035/次
+- [Google 地图评论](https://okdata.online/zh/apis/google/maps/places/reviews/list/)：$0.0035/次 · 每页约 20 条评价
+- [Google 广告详情](https://okdata.online/zh/apis/google/ads/get/)：$0.005/次
+- [Google 下架广告](https://okdata.online/zh/apis/google/ads/removed/list/)：$0.19/次 · 每页约 100 条广告
+- [Google 下架广告详情](https://okdata.online/zh/apis/google/ads/removed/get/)：$0.035/次
+- [Google 选举广告](https://okdata.online/zh/apis/google/ads/political/list/)：$0.016/次 · 每页约 100 条广告
+- [Google 选举广告主排行](https://okdata.online/zh/apis/google/advertisers/political/list/)：$0.012/次 · 每页约 100 个广告主
+- [Google 广告主资料](https://okdata.online/zh/apis/google/advertisers/get/)：$0.0035/次

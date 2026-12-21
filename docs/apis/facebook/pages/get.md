@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/facebook/pages/get/
 
-- **Endpoint**: `GET /v1/facebook/pages/get`
-- **ID**: `facebook.pages.get`
-- **Price**: $0.058 per call
+- **Endpoint**: `GET /v1/facebook/get/page`
+- **ID**: `facebook.get.page`
+- **Price**: $0.075 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: preview
 - **Good for**: Competitor monitoring
 
 ## Price
 
-One call costs $0.058 and returns one account. 1,000 lookups cost $58.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one account. 1,000 lookups cost $75.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -49,7 +49,7 @@ Each item is a [Account](https://okdata.online/docs/objects/account/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/facebook/pages/get" \
+curl -G "https://api.okdata.online/v1/facebook/get/page" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'username=NASA'
 ```
@@ -61,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/facebook/pages/get",
+    "https://api.okdata.online/v1/facebook/get/page",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"username": "NASA"},
     timeout=60,
@@ -78,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/facebook/pages/get');
+const url = new URL('https://api.okdata.online/v1/facebook/get/page');
 url.searchParams.set('username', "NASA");
 
 const res = await fetch(url, {
@@ -100,7 +100,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "facebook.pages.get",
+    "capability": "facebook.get.page",
     "username": "NASA"
   }
 }
@@ -133,12 +133,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "facebook.pages.get",
+    "capability": "facebook.get.page",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +156,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Facebook page ID lookup API cost?
 
-One call costs $0.058 and returns one account. 1,000 lookups cost $58.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one account. 1,000 lookups cost $75.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Facebook account, cookies or a QR login?
 
@@ -172,8 +172,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Facebook endpoints
 
-- [Facebook post search](https://okdata.online/apis/facebook/posts/search/): $0.058 per call · about 10 posts per page
-- [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/): $0.058 per call · about 3 posts per page
-- [Facebook post comments](https://okdata.online/apis/facebook/posts/comments/list/): $0.058 per call · about 10 comments per page
-- [Facebook comment replies](https://okdata.online/apis/facebook/comments/replies/list/): $0.058 per call · about 10 comments per page
-- [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/): $0.004 per call
+- [Facebook post search](https://okdata.online/apis/facebook/posts/search/): $0.075 per call · about 10 posts per page
+- [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/): $0.075 per call · about 3 posts per page
+- [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/): $0.005 per call
+- [Facebook group posts](https://okdata.online/apis/facebook/groups/posts/list/): $0.005 per call · about 5 posts per page
+- [Facebook page reels](https://okdata.online/apis/facebook/pages/reels/list/): $0.005 per call · about 10 posts per page
+- [Facebook post detail](https://okdata.online/apis/facebook/posts/get/): $0.005 per call

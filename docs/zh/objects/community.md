@@ -26,4 +26,9 @@
 
 ## 返回 Community 的接口
 
-- [X 社群资料](https://okdata.online/zh/apis/x/communities/get/) (`x.communities.get`): $0.0004/次
+- [X 社群资料](https://okdata.online/zh/apis/x/communities/get/) (`x.get.community`): $0.0025/次
+- [X 社群搜索](https://okdata.online/zh/apis/x/communities/search/) (`x.search.communities`): $0.0025/次 · 每页约 20 条结果
+- [Discord 服务器资料](https://okdata.online/zh/apis/discord/servers/get/) (`discord.get.server`): $0.0025/次
+- [Discord 服务器公开挂件](https://okdata.online/zh/apis/discord/servers/widget/get/) (`discord.get.server_widget`): $0.007/次
+- [豆瓣小组资料](https://okdata.online/zh/apis/douban/groups/get/) (`douban.get.group`): $0.0025/次
+- [VK 社区资料](https://okdata.online/zh/apis/vk/communities/get/) (`vk.get.community`): $0.0025/次

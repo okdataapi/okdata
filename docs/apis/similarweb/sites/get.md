@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/similarweb/sites/get/
 
 - **Endpoint**: `GET /v1/similarweb/sites/get`
 - **ID**: `similarweb.sites.get`
-- **Price**: $0.003 per call
+- **Price**: $0.0035 per call
 - **Returns**: one SiteTraffic object (`data.item`)
 - **Status**: preview
 - **Good for**: Competitor monitoring, Trend research
 
 ## Price
 
-One call costs $0.003 and returns one site_traffic. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one site_traffic. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -161,9 +161,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "similarweb.sites.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -181,7 +181,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Website traffic API cost?
 
-One call costs $0.003 and returns one site_traffic. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one site_traffic. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Similarweb account, cookies or a QR login?
 
@@ -197,5 +197,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Similarweb endpoints
 
-- [Website audience](https://okdata.online/apis/similarweb/sites/audience/get/): $0.003 per call
-- [Similar websites](https://okdata.online/apis/similarweb/sites/competitors/list/): $0.003 per call · about 20 results per page
+- [Website audience](https://okdata.online/apis/similarweb/sites/audience/get/): $0.0035 per call
+- [Similar websites](https://okdata.online/apis/similarweb/sites/competitors/list/): $0.0035 per call · about 20 results per page

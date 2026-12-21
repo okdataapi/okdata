@@ -43,6 +43,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a LiveStreamer
 
-- [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/) (`douyin.live.streamers.trending`): $0.006 per call · about 100 results per page
-- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/) (`douyin.live.streamers.metrics`): $0.04 per call
-- [TikTok LIVE shopping ranking](https://okdata.online/apis/tiktok/live/streamers/trending/) (`tiktok.live.streamers.trending`): $0.002 per call · about 99 results per page
+- [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/) (`douyin.live.streamers.trending`): $0.007 per call · about 100 results per page
+- [TikTok LIVE shopping ranking](https://okdata.online/apis/tiktok/live/streamers/trending/) (`tiktok.live.streamers.trending`): $0.0025 per call · about 99 results per page

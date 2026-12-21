@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/glassdoor/companies/get/
 
 - **Endpoint**: `GET /v1/glassdoor/companies/get`
 - **ID**: `glassdoor.companies.get`
-- **Price**: $0.003 per call
+- **Price**: $0.0035 per call
 - **Returns**: one Shop object (`data.item`)
 - **Status**: preview
 - **Good for**: Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one shop. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one shop. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -134,9 +134,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "glassdoor.companies.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -154,7 +154,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Glassdoor company profile API cost?
 
-One call costs $0.003 and returns one shop. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one shop. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -174,7 +174,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Glassdoor endpoints
 
-- [Glassdoor company search](https://okdata.online/apis/glassdoor/companies/search/): $0.003 per call · about 10 results per page
-- [Glassdoor employee reviews](https://okdata.online/apis/glassdoor/companies/reviews/list/): $0.003 per call · about 20 reviews per page
-- [Glassdoor salaries by job title](https://okdata.online/apis/glassdoor/companies/salaries/list/): $0.003 per call · about 20 results per page
-- [Glassdoor company job openings](https://okdata.online/apis/glassdoor/companies/jobs/list/): $0.003 per call · about 20 results per page
+- [Glassdoor company search](https://okdata.online/apis/glassdoor/companies/search/): $0.0035 per call · about 10 results per page
+- [Glassdoor employee reviews](https://okdata.online/apis/glassdoor/companies/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Glassdoor salaries by job title](https://okdata.online/apis/glassdoor/companies/salaries/list/): $0.0035 per call · about 20 results per page
+- [Glassdoor company job openings](https://okdata.online/apis/glassdoor/companies/jobs/list/): $0.0035 per call · about 20 results per page

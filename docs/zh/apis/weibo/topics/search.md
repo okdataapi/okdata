@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/weibo/topics/search/
 
-- **接口**：`GET /v1/weibo/topics/search`
-- **ID**：`weibo.topics.search`
-- **价格**：$0.002/次 · 每页约 20 条结果
+- **接口**：`GET /v1/weibo/search/topics`
+- **ID**：`weibo.search.topics`
+- **价格**：$0.0025/次 · 每页约 20 条结果
 - **返回**：一页约 20 条结果（`data.items`，Topic 对象）
 - **状态**：预览
 - **适合**：热点研究、内容调研
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 20 条结果。抓 1,000 条结果大约要 50 次调用，合计 $0.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 20 条结果。抓 1,000 条结果大约要 50 次调用，合计 $0.125。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -44,7 +44,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/weibo/topics/search" \
+curl -G "https://api.okdata.online/v1/weibo/search/topics" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=新能源'
 ```
@@ -56,7 +56,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/weibo/topics/search",
+    "https://api.okdata.online/v1/weibo/search/topics",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "新能源"},
     timeout=60,
@@ -73,7 +73,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/weibo/topics/search');
+const url = new URL('https://api.okdata.online/v1/weibo/search/topics');
 url.searchParams.set('query', "新能源");
 
 const res = await fetch(url, {
@@ -96,7 +96,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "weibo.topics.search",
+    "capability": "weibo.search.topics",
     "query": "新能源"
   }
 }
@@ -134,12 +134,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "weibo.topics.search",
+    "capability": "weibo.search.topics",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -157,11 +157,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 微博话题搜索接口多少钱？
 
-每次调用 $0.002，返回一页，约 20 条结果。抓 1,000 条结果大约要 50 次调用，合计 $0.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 20 条结果。抓 1,000 条结果大约要 50 次调用，合计 $0.125。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要微博账号、Cookie 或扫码登录吗？
 
@@ -177,20 +177,18 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 微博的其他接口
 
-- [微博搜索](https://okdata.online/zh/apis/weibo/posts/search/)：$0.002/次 · 每页约 10 条帖子
-- [微博热搜](https://okdata.online/zh/apis/weibo/trends/list/)：$0.002/次 · 每页约 50 条榜单
-- [微博账号信息](https://okdata.online/zh/apis/weibo/users/get/)：$0.002/次
-- [微博详情](https://okdata.online/zh/apis/weibo/posts/get/)：$0.002/次
-- [微博评论](https://okdata.online/zh/apis/weibo/posts/comments/list/)：$0.002/次 · 每页约 20 条评论
-- [微博评论回复](https://okdata.online/zh/apis/weibo/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
-- [微博点赞用户](https://okdata.online/zh/apis/weibo/posts/likers/list/)：$0.002/次 · 每页约 50 个账号
-- [微博用户微博](https://okdata.online/zh/apis/weibo/users/posts/list/)：$0.002/次 · 每页约 20 条帖子
-- [微博用户粉丝列表](https://okdata.online/zh/apis/weibo/users/followers/list/)：$0.002/次 · 每页约 20 个账号
-- [微博用户搜索](https://okdata.online/zh/apis/weibo/users/search/)：$0.002/次 · 每页约 20 个账号
-- [微博用户视频](https://okdata.online/zh/apis/weibo/users/videos/list/)：$0.002/次 · 每页约 20 条视频
-- [微博视频转文字](https://okdata.online/zh/apis/weibo/videos/transcript/get/)：$0.044/次
-- [微博转发列表](https://okdata.online/zh/apis/weibo/posts/reposts/list/)：$0.002/次 · 每页约 20 条帖子
-- [微博按时间段搜索](https://okdata.online/zh/apis/weibo/posts/timerange/search/)：$0.002/次 · 每页约 10 条帖子
-- [微博视频/图片文件地址](https://okdata.online/zh/apis/weibo/posts/media/get/)：$0.002/次
-- [微博分类热榜](https://okdata.online/zh/apis/weibo/hotspots/list/)：$0.002/次 · 每页约 50 条榜单
-- [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/)：$0.002/次
+- [微博搜索](https://okdata.online/zh/apis/weibo/posts/search/)：$0.0025/次 · 每页约 10 条帖子
+- [微博热搜](https://okdata.online/zh/apis/weibo/trends/list/)：$0.0025/次 · 每页约 50 条榜单
+- [微博账号信息](https://okdata.online/zh/apis/weibo/users/get/)：$0.0025/次
+- [微博详情](https://okdata.online/zh/apis/weibo/posts/get/)：$0.0025/次
+- [微博评论](https://okdata.online/zh/apis/weibo/posts/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [微博评论回复](https://okdata.online/zh/apis/weibo/comments/replies/list/)：$0.0025/次 · 每页约 20 条评论
+- [微博用户微博](https://okdata.online/zh/apis/weibo/users/posts/list/)：$0.0025/次 · 每页约 20 条帖子
+- [微博用户搜索](https://okdata.online/zh/apis/weibo/users/search/)：$0.0025/次 · 每页约 20 个账号
+- [微博用户视频](https://okdata.online/zh/apis/weibo/users/videos/list/)：$0.0025/次 · 每页约 20 条视频
+- [微博视频转文字](https://okdata.online/zh/apis/weibo/videos/transcript/get/)：$0.06/次
+- [微博转发列表](https://okdata.online/zh/apis/weibo/posts/reposts/list/)：$0.0025/次 · 每页约 20 条帖子
+- [微博按时间段搜索](https://okdata.online/zh/apis/weibo/posts/timerange/search/)：$0.0025/次 · 每页约 10 条帖子
+- [微博视频/图片文件地址](https://okdata.online/zh/apis/weibo/posts/media/get/)：$0.0025/次
+- [微博分类热榜](https://okdata.online/zh/apis/weibo/hotspots/list/)：$0.0025/次 · 每页约 50 条榜单
+- [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/)：$0.0025/次

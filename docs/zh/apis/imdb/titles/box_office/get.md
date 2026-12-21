@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/imdb/titles/box_office/get`
 - **ID**：`imdb.titles.box_office.get`
-- **价格**：$0.015/次
+- **价格**：$0.022/次
 - **返回**：一个 MediaTitle 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研
 
 ## 价格
 
-每次调用 $0.015，返回一个结果。查 1,000 次共 $15.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一个结果。查 1,000 次共 $22.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -158,9 +158,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "imdb.titles.box_office.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.015",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.985"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -178,7 +178,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### IMDb 票房接口多少钱？
 
-每次调用 $0.015，返回一个结果。查 1,000 次共 $15.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一个结果。查 1,000 次共 $22.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要IMDb账号、Cookie 或扫码登录吗？
 
@@ -194,20 +194,19 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## IMDb的其他接口
 
-- [IMDb 条目详情](https://okdata.online/zh/apis/imdb/titles/get/)：$0.015/次
-- [IMDb 条目基本信息](https://okdata.online/zh/apis/imdb/titles/base/get/)：$0.015/次
-- [IMDb 扩展详情](https://okdata.online/zh/apis/imdb/titles/extended/get/)：$0.015/次
-- [IMDb 条目概览](https://okdata.online/zh/apis/imdb/titles/overview/get/)：$0.015/次
-- [IMDb 主要演职员](https://okdata.online/zh/apis/imdb/titles/credits/get/)：$0.015/次
-- [IMDb 剧情](https://okdata.online/zh/apis/imdb/titles/plot/get/)：$0.015/次
-- [IMDb 「你知道吗」](https://okdata.online/zh/apis/imdb/titles/trivia/get/)：$0.015/次
-- [IMDb 影评人评价摘要](https://okdata.online/zh/apis/imdb/titles/critics/get/)：$0.015/次
-- [IMDb 奖项摘要](https://okdata.online/zh/apis/imdb/titles/awards/get/)：$0.015/次
-- [IMDb 用户评论摘要](https://okdata.online/zh/apis/imdb/titles/user_reviews/get/)：$0.015/次
-- [IMDb 上映预期](https://okdata.online/zh/apis/imdb/titles/release/get/)：$0.015/次
-- [IMDb 出品国家](https://okdata.online/zh/apis/imdb/titles/countries/get/)：$0.015/次
-- [IMDb 待补充信息](https://okdata.online/zh/apis/imdb/titles/contribution_questions/get/)：$0.015/次
-- [IMDb 相似推荐](https://okdata.online/zh/apis/imdb/titles/similar/list/)：$0.015/次 · 每页约 12 条结果
-- [IMDb Top 250 榜单](https://okdata.online/zh/apis/imdb/charts/titles/list/)：$0.015/次 · 每页约 250 条结果
-- [IMDb 流媒体精选](https://okdata.online/zh/apis/imdb/streaming/titles/list/)：$0.015/次 · 每页约 20 条结果
-- [IMDb 娱乐新闻](https://okdata.online/zh/apis/imdb/news/list/)：$0.015/次 · 每页约 20 条帖子
+- [IMDb 条目详情](https://okdata.online/zh/apis/imdb/titles/get/)：$0.022/次
+- [IMDb 条目基本信息](https://okdata.online/zh/apis/imdb/titles/base/get/)：$0.022/次
+- [IMDb 扩展详情](https://okdata.online/zh/apis/imdb/titles/extended/get/)：$0.022/次
+- [IMDb 条目概览](https://okdata.online/zh/apis/imdb/titles/overview/get/)：$0.022/次
+- [IMDb 主要演职员](https://okdata.online/zh/apis/imdb/titles/credits/get/)：$0.022/次
+- [IMDb 剧情](https://okdata.online/zh/apis/imdb/titles/plot/get/)：$0.022/次
+- [IMDb 「你知道吗」](https://okdata.online/zh/apis/imdb/titles/trivia/get/)：$0.022/次
+- [IMDb 影评人评价摘要](https://okdata.online/zh/apis/imdb/titles/critics/get/)：$0.022/次
+- [IMDb 奖项摘要](https://okdata.online/zh/apis/imdb/titles/awards/get/)：$0.022/次
+- [IMDb 用户评论摘要](https://okdata.online/zh/apis/imdb/titles/user_reviews/get/)：$0.022/次
+- [IMDb 上映预期](https://okdata.online/zh/apis/imdb/titles/release/get/)：$0.022/次
+- [IMDb 出品国家](https://okdata.online/zh/apis/imdb/titles/countries/get/)：$0.022/次
+- [IMDb 相似推荐](https://okdata.online/zh/apis/imdb/titles/similar/list/)：$0.022/次 · 每页约 12 条结果
+- [IMDb Top 250 榜单](https://okdata.online/zh/apis/imdb/charts/titles/list/)：$0.022/次 · 每页约 250 条结果
+- [IMDb 流媒体精选](https://okdata.online/zh/apis/imdb/streaming/titles/list/)：$0.022/次 · 每页约 20 条结果
+- [IMDb 娱乐新闻](https://okdata.online/zh/apis/imdb/news/list/)：$0.022/次 · 每页约 20 条帖子

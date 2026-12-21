@@ -30,13 +30,23 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Place
 
-- [Google Maps place search](https://okdata.online/apis/google/maps/places/search/) (`google.maps.places.search`): $0.005 per call · about 20 results per page
-- [Yelp business search](https://okdata.online/apis/yelp/places/search/) (`yelp.places.search`): $0.003 per call · about 10 results per page
-- [Yelp business details](https://okdata.online/apis/yelp/places/get/) (`yelp.places.get`): $0.003 per call
-- [Tripadvisor search](https://okdata.online/apis/tripadvisor/places/search/) (`tripadvisor.places.search`): $0.003 per call · about 10 results per page
-- [Tripadvisor place details](https://okdata.online/apis/tripadvisor/places/get/) (`tripadvisor.places.get`): $0.003 per call
-- [Booking.com hotel search](https://okdata.online/apis/booking/hotels/search/) (`booking.hotels.search`): $0.003 per call · about 10 results per page
-- [Booking.com hotel details](https://okdata.online/apis/booking/hotels/get/) (`booking.hotels.get`): $0.003 per call
-- [Airbnb listing search](https://okdata.online/apis/airbnb/listings/search/) (`airbnb.listings.search`): $0.003 per call · about 20 results per page
-- [Airbnb listing details](https://okdata.online/apis/airbnb/listings/get/) (`airbnb.listings.get`): $0.003 per call
-- [Google Maps place detail](https://okdata.online/apis/google/maps/places/get/) (`google.maps.places.get`): $0.003 per call
+- [Google Maps place search](https://okdata.online/apis/google/maps/places/search/) (`google.maps.places.search`): $0.007 per call · about 20 results per page
+- [Yelp business search](https://okdata.online/apis/yelp/places/search/) (`yelp.places.search`): $0.0035 per call · about 10 results per page
+- [Tripadvisor search](https://okdata.online/apis/tripadvisor/places/search/) (`tripadvisor.places.search`): $0.0035 per call · about 10 results per page
+- [Tripadvisor place details](https://okdata.online/apis/tripadvisor/places/get/) (`tripadvisor.places.get`): $0.0035 per call
+- [Booking.com hotel search](https://okdata.online/apis/booking/hotels/search/) (`booking.hotels.search`): $0.0035 per call · about 10 results per page
+- [Booking.com hotel details](https://okdata.online/apis/booking/hotels/get/) (`booking.hotels.get`): $0.0035 per call
+- [Airbnb listing details](https://okdata.online/apis/airbnb/listings/get/) (`airbnb.listings.get`): $0.0035 per call
+- [Google Maps place detail](https://okdata.online/apis/google/maps/places/get/) (`google.maps.places.get`): $0.0035 per call
+- [Instagram place detail](https://okdata.online/apis/instagram/locations/get/) (`instagram.get.location`): $0.0025 per call
+- [Maoyan cinemas showing a film](https://okdata.online/apis/maoyan/movies/cinemas/list/) (`maoyan.list.movie_cinemas`): $0.06 per call · about 100 results per page
+- [Maoyan cinemas in a city](https://okdata.online/apis/maoyan/cinemas/list/) (`maoyan.list.cinemas`): $0.06 per call · about 100 results per page
+- [Maoyan cinema showtimes and prices](https://okdata.online/apis/maoyan/cinemas/get/) (`maoyan.get.cinema`): $0.035 per call
+- [Dianping shop details](https://okdata.online/apis/dianping/shops/get/) (`dianping.get.shop`): $0.007 per call
+- [Dianping Must-Eat List](https://okdata.online/apis/dianping/must_eat/shops/list/) (`dianping.list.must_eat_shops`): $0.06 per call · about 157 results per page
+- [Dianping Must-Play List](https://okdata.online/apis/dianping/must_play/places/list/) (`dianping.list.must_play_places`): $0.06 per call · about 101 results per page
+- [Dianping Must-Stay List](https://okdata.online/apis/dianping/must_stay/hotels/list/) (`dianping.list.must_stay_hotels`): $0.06 per call · about 47 results per page
+- [Dianping hot ranking](https://okdata.online/apis/dianping/rankings/shops/list/) (`dianping.list.ranking_shops`): $0.06 per call · about 18 results per page
+- [Meituan shop details](https://okdata.online/apis/meituan/shops/get/) (`meituan.get.shop`): $0.035 per call
+- [Meituan Must-Eat List](https://okdata.online/apis/meituan/must_eat/shops/list/) (`meituan.list.must_eat_shops`): $0.06 per call · about 85 results per page
+- [Meituan Must-Play List](https://okdata.online/apis/meituan/must_play/places/list/) (`meituan.list.must_play_places`): $0.06 per call · about 56 results per page

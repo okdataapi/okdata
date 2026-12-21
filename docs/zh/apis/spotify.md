@@ -4,17 +4,21 @@
 
 网页版：https://okdata.online/zh/apis/spotify/
 
-3 个接口，每次 $0.003。地区：海外。不需要Spotify账号或 Cookie。
+7 个接口，每次 $0.0025 到 $0.0035。地区：海外。不需要Spotify账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [Spotify 歌曲搜索](https://okdata.online/zh/apis/spotify/tracks/search/) | `spotify.tracks.search` | Music[] | $0.003/次 · 每页约 20 条结果 |
-| [Spotify 歌曲详情](https://okdata.online/zh/apis/spotify/tracks/get/) | `spotify.tracks.get` | Music | $0.003/次 |
-| [Spotify 歌手资料](https://okdata.online/zh/apis/spotify/artists/get/) | `spotify.artists.get` | Account | $0.003/次 |
+| [Spotify 歌曲搜索](https://okdata.online/zh/apis/spotify/tracks/search/) | `spotify.tracks.search` | Music[] | $0.0035/次 · 每页约 20 条结果 |
+| [Spotify 歌曲详情](https://okdata.online/zh/apis/spotify/tracks/get/) | `spotify.tracks.get` | Music | $0.0035/次 |
+| [Spotify 歌词](https://okdata.online/zh/apis/spotify/tracks/lyrics/get/) | `spotify.get.track_lyrics` | Transcript | $0.0025/次 |
+| [Spotify 歌手资料](https://okdata.online/zh/apis/spotify/artists/get/) | `spotify.artists.get` | Account | $0.0035/次 |
+| [Spotify 歌手专辑](https://okdata.online/zh/apis/spotify/artists/albums/list/) | `spotify.list.artist_albums` | Music[] | $0.0035/次 · 每页约 50 条结果 |
+| [Spotify 播客节目](https://okdata.online/zh/apis/spotify/shows/get/) | `spotify.get.show` | Account | $0.0025/次 |
+| [Spotify 播客单集](https://okdata.online/zh/apis/spotify/shows/episodes/list/) | `spotify.list.show_episodes` | Post[] | $0.0025/次 · 每页约 50 条帖子 |
 
 ## 适合做什么
 
 - 热点研究: `spotify.tracks.search`
-- 内容调研: `spotify.tracks.search`, `spotify.tracks.get`
-- 竞品监控: `spotify.tracks.get`, `spotify.artists.get`
-- 找博主: `spotify.artists.get`
+- 内容调研: `spotify.tracks.search`, `spotify.tracks.get`, `spotify.get.track_lyrics`, `spotify.list.artist_albums`, `spotify.list.show_episodes`
+- 竞品监控: `spotify.tracks.get`, `spotify.artists.get`, `spotify.list.artist_albums`, `spotify.get.show`, `spotify.list.show_episodes`
+- 找博主: `spotify.artists.get`, `spotify.get.show`

@@ -30,11 +30,12 @@
 
 ## 返回 Job 的接口
 
-- [LinkedIn 职位搜索](https://okdata.online/zh/apis/linkedin/jobs/search/) (`linkedin.jobs.search`): $0.058/次 · 每页约 10 条结果
-- [LinkedIn 职位详情](https://okdata.online/zh/apis/linkedin/jobs/get/) (`linkedin.jobs.get`): $0.058/次
-- [LinkedIn 公司职位](https://okdata.online/zh/apis/linkedin/companies/jobs/list/) (`linkedin.companies.jobs.list`): $0.058/次 · 每页约 10 条结果
-- [Google 招聘搜索](https://okdata.online/zh/apis/google/jobs/search/) (`google.jobs.search`): $0.01/次 · 每页约 10 条结果
-- [Glassdoor 各职位薪资](https://okdata.online/zh/apis/glassdoor/companies/salaries/list/) (`glassdoor.companies.salaries.list`): $0.003/次 · 每页约 20 条结果
-- [Glassdoor 企业在招职位](https://okdata.online/zh/apis/glassdoor/companies/jobs/list/) (`glassdoor.companies.jobs.list`): $0.003/次 · 每页约 20 条结果
-- [Indeed 职位搜索](https://okdata.online/zh/apis/indeed/jobs/search/) (`indeed.jobs.search`): $0.003/次 · 每页约 15 条结果
-- [Indeed 各职位薪资](https://okdata.online/zh/apis/indeed/companies/salaries/list/) (`indeed.companies.salaries.list`): $0.003/次 · 每页约 20 条结果
+- [LinkedIn 职位搜索](https://okdata.online/zh/apis/linkedin/jobs/search/) (`linkedin.search.jobs`): $0.075/次 · 每页约 10 条结果
+- [LinkedIn 职位详情](https://okdata.online/zh/apis/linkedin/jobs/get/) (`linkedin.jobs.get`): $0.075/次
+- [LinkedIn 公司职位](https://okdata.online/zh/apis/linkedin/companies/jobs/list/) (`linkedin.companies.jobs.list`): $0.075/次 · 每页约 10 条结果
+- [Google 招聘搜索](https://okdata.online/zh/apis/google/jobs/search/) (`google.jobs.search`): $0.012/次 · 每页约 10 条结果
+- [Glassdoor 各职位薪资](https://okdata.online/zh/apis/glassdoor/companies/salaries/list/) (`glassdoor.companies.salaries.list`): $0.0035/次 · 每页约 20 条结果
+- [Glassdoor 企业在招职位](https://okdata.online/zh/apis/glassdoor/companies/jobs/list/) (`glassdoor.companies.jobs.list`): $0.0035/次 · 每页约 20 条结果
+- [Indeed 职位搜索](https://okdata.online/zh/apis/indeed/jobs/search/) (`indeed.jobs.search`): $0.0035/次 · 每页约 15 条结果
+- [Upwork 项目详情](https://okdata.online/zh/apis/upwork/jobs/get/) (`upwork.get.job`): $0.0025/次
+- [Upwork 职位搜索](https://okdata.online/zh/apis/upwork/jobs/search/) (`upwork.search.jobs`): $0.0035/次 · 每页约 20 条结果

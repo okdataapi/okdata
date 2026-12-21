@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/aliexpress/products/search/
 
 - **Endpoint**: `GET /v1/aliexpress/products/search`
 - **ID**: `aliexpress.products.search`
-- **Price**: $0.002 per call · about 20 products per page
+- **Price**: $0.0025 per call · about 20 products per page
 - **Returns**: a page of about 20 products (`data.items`, Product objects)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.002 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -154,9 +154,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "aliexpress.products.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -174,11 +174,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the AliExpress product search API cost?
 
-One call costs $0.002 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a AliExpress account, cookies or a QR login?
 
@@ -194,5 +194,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More AliExpress endpoints
 
-- [AliExpress product details](https://okdata.online/apis/aliexpress/products/get/): $0.002 per call
-- [AliExpress product reviews](https://okdata.online/apis/aliexpress/products/reviews/list/): $0.002 per call · about 20 reviews per page
+- [AliExpress product reviews](https://okdata.online/apis/aliexpress/products/reviews/list/): $0.0025 per call · about 20 reviews per page

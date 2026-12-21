@@ -26,7 +26,9 @@
 
 ## 返回 KeywordHistory 的接口
 
-- [抖音巨量算数关键词热度趋势](https://okdata.online/zh/apis/douyin/index/keywords/history/) (`douyin.index.keywords.history`): $0.006/次 · 每页约 1 条结果
-- [小红书蒲公英关键词搜索指数](https://okdata.online/zh/apis/xiaohongshu/pgy/keywords/history/) (`xiaohongshu.pgy.keywords.history`): $0.04/次
-- [微信指数](https://okdata.online/zh/apis/wechat/index/keywords/history/) (`wechat.index.keywords.history`): $0.15/次 · 每页约 1 条结果
-- [百度指数关键词搜索指数](https://okdata.online/zh/apis/baidu/index/keywords/history/) (`baidu.index.keywords.history`): $0.06/次
+- [抖音巨量算数关键词热度趋势](https://okdata.online/zh/apis/douyin/index/keywords/history/) (`douyin.history.index_keyword`): $0.007/次 · 每页约 1 条结果
+- [小红书蒲公英关键词搜索指数](https://okdata.online/zh/apis/xiaohongshu/pgy/keywords/history/) (`xiaohongshu.history.pgy_keyword`): $0.045/次
+- [微信指数](https://okdata.online/zh/apis/wechat/index/keywords/history/) (`wechat.history.index_keyword`): $0.19/次 · 每页约 1 条结果
+- [百度指数关键词搜索指数](https://okdata.online/zh/apis/baidu/index/keywords/history/) (`baidu.index.keywords.history`): $0.075/次
+- [Pinterest 商品类目趋势](https://okdata.online/zh/apis/pinterest/product_categories/history/) (`pinterest.history.product_category`): $0.007/次
+- [Pinterest 相关搜索的走势](https://okdata.online/zh/apis/pinterest/keywords/related/history/) (`pinterest.history.related_keywords`): $0.0025/次 · 每页约 5 条结果

@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/telegram/channels/get/
 
-- **Endpoint**: `GET /v1/telegram/channels/get`
-- **ID**: `telegram.channels.get`
-- **Price**: $0.002 per call
+- **Endpoint**: `GET /v1/telegram/get/channel`
+- **ID**: `telegram.get.channel`
+- **Price**: $0.0025 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: stable
 - **Good for**: Competitor monitoring, Creator discovery
 
 ## Price
 
-One call costs $0.002 and returns one account. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one account. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -49,7 +49,7 @@ Each item is a [Account](https://okdata.online/docs/objects/account/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/telegram/channels/get" \
+curl -G "https://api.okdata.online/v1/telegram/get/channel" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'username=telegram'
 ```
@@ -61,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/telegram/channels/get",
+    "https://api.okdata.online/v1/telegram/get/channel",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"username": "telegram"},
     timeout=60,
@@ -78,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/telegram/channels/get');
+const url = new URL('https://api.okdata.online/v1/telegram/get/channel');
 url.searchParams.set('username', "telegram");
 
 const res = await fetch(url, {
@@ -100,7 +100,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "telegram.channels.get",
+    "capability": "telegram.get.channel",
     "username": "telegram"
   }
 }
@@ -133,12 +133,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "telegram.channels.get",
+    "capability": "telegram.get.channel",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +156,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Telegram channel profile API cost?
 
-One call costs $0.002 and returns one account. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one account. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Telegram account, cookies or a QR login?
 
@@ -172,6 +172,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Telegram endpoints
 
-- [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.002 per call · about 20 posts per page
-- [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.002 per call
-- [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0013 per call · about 20 posts per page
+- [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.0025 per call · about 20 posts per page
+- [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.0025 per call
+- [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0025 per call · about 20 posts per page

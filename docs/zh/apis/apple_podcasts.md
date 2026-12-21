@@ -4,11 +4,11 @@
 
 网页版：https://okdata.online/zh/apis/apple_podcasts/
 
-1 个接口，每次 $0.014。地区：海外。不需要Apple 播客账号或 Cookie。
+1 个接口，每次 $0.016。地区：海外。不需要Apple 播客账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [Apple 播客单集转文字](https://okdata.online/zh/apis/apple_podcasts/episodes/transcript/get/) | `apple_podcasts.episodes.transcript.get` | Transcript | $0.014/次 |
+| [Apple 播客单集转文字](https://okdata.online/zh/apis/apple_podcasts/episodes/transcript/get/) | `apple_podcasts.episodes.transcript.get` | Transcript | $0.016/次 |
 
 ## 适合做什么
 

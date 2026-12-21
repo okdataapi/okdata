@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/youtube/suggestions/list/
 
 - **Endpoint**: `GET /v1/youtube/suggestions/list`
 - **ID**: `youtube.suggestions.list`
-- **Price**: $0.0013 per call · about 14 board entries per page
+- **Price**: $0.0025 per call · about 14 board entries per page
 - **Returns**: a page of about 14 board entries (`data.items`, Trend objects)
 - **Status**: preview
 - **Good for**: Trend research, Content research
 
 ## Price
 
-One call costs $0.0013 and returns one page of about 14 board entries. Collecting 1,000 board entries takes about 72 calls, $0.0936 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 14 board entries. Collecting 1,000 board entries takes about 72 calls, $0.18 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -132,9 +132,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "youtube.suggestions.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0013",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.9987"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -152,11 +152,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the YouTube search suggestions API cost?
 
-One call costs $0.0013 and returns one page of about 14 board entries. Collecting 1,000 board entries takes about 72 calls, $0.0936 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 14 board entries. Collecting 1,000 board entries takes about 72 calls, $0.18 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0013.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a YouTube account, cookies or a QR login?
 
@@ -172,17 +172,17 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More YouTube endpoints
 
-- [YouTube video search](https://okdata.online/apis/youtube/videos/search/): $0.004 per call · about 20 videos per page
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/): $0.002 per call
-- [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/): $0.002 per call · about 20 comments per page
-- [YouTube video transcript](https://okdata.online/apis/youtube/videos/transcript/get/): $0.004 per call
-- [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/): $0.002 per call · about 10 comments per page
-- [YouTube channel posts](https://okdata.online/apis/youtube/channels/posts/list/): $0.004 per call · about 10 posts per page
-- [YouTube post detail](https://okdata.online/apis/youtube/posts/get/): $0.002 per call
-- [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/): $0.004 per call
-- [YouTube channel search](https://okdata.online/apis/youtube/channels/search/): $0.004 per call · about 20 accounts per page
-- [YouTube channel videos](https://okdata.online/apis/youtube/channels/videos/list/): $0.002 per call · about 30 videos per page
-- [YouTube Shorts search](https://okdata.online/apis/youtube/shorts/search/): $0.0018 per call · about 50 posts per page
-- [YouTube channel playlists](https://okdata.online/apis/youtube/channels/playlists/list/): $0.0013 per call · about 30 results per page
-- [YouTube playlist videos](https://okdata.online/apis/youtube/playlists/videos/list/): $0.0013 per call · about 100 videos per page
-- [YouTube related videos](https://okdata.online/apis/youtube/videos/related/list/): $0.0013 per call · about 20 posts per page
+- [YouTube video search](https://okdata.online/apis/youtube/videos/search/): $0.005 per call · about 20 videos per page
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/): $0.0025 per call
+- [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/): $0.0025 per call · about 20 comments per page
+- [YouTube video transcript](https://okdata.online/apis/youtube/videos/transcript/get/): $0.005 per call
+- [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/): $0.0025 per call · about 10 comments per page
+- [YouTube channel posts](https://okdata.online/apis/youtube/channels/posts/list/): $0.005 per call · about 10 posts per page
+- [YouTube post detail](https://okdata.online/apis/youtube/posts/get/): $0.0025 per call
+- [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/): $0.005 per call
+- [YouTube channel search](https://okdata.online/apis/youtube/channels/search/): $0.005 per call · about 20 accounts per page
+- [YouTube channel videos](https://okdata.online/apis/youtube/channels/videos/list/): $0.0025 per call · about 30 videos per page
+- [YouTube Shorts search](https://okdata.online/apis/youtube/shorts/search/): $0.0025 per call · about 50 posts per page
+- [YouTube channel playlists](https://okdata.online/apis/youtube/channels/playlists/list/): $0.0025 per call · about 30 results per page
+- [YouTube playlist videos](https://okdata.online/apis/youtube/playlists/videos/list/): $0.0025 per call · about 100 videos per page
+- [YouTube related videos](https://okdata.online/apis/youtube/videos/related/list/): $0.0025 per call · about 20 posts per page

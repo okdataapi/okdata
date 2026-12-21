@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/xigua/videos/comments/list/
 
 - **Endpoint**: `GET /v1/xigua/videos/comments/list`
 - **ID**: `xigua.videos.comments.list`
-- **Price**: $0.002 per call · about 20 comments per page
+- **Price**: $0.0025 per call · about 20 comments per page
 - **Returns**: a page of about 20 comments (`data.items`, Comment objects)
 - **Status**: preview
 - **Good for**: Word of mouth
 
 ## Price
 
-One call costs $0.002 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -151,9 +151,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "xigua.videos.comments.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -171,11 +171,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xigua Video comments API cost?
 
-One call costs $0.002 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Xigua Video account, cookies or a QR login?
 
@@ -191,8 +191,8 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Xigua Video endpoints
 
-- [Xigua Video search](https://okdata.online/apis/xigua/videos/search/): $0.002 per call · about 10 videos per page
-- [Xigua Video detail](https://okdata.online/apis/xigua/videos/get/): $0.004 per call
-- [Xigua Video creator profile](https://okdata.online/apis/xigua/users/get/): $0.002 per call
-- [Xigua Video creator videos](https://okdata.online/apis/xigua/users/videos/list/): $0.002 per call · about 30 videos per page
-- [Xigua video transcript](https://okdata.online/apis/xigua/videos/transcript/get/): $0.044 per call
+- [Xigua Video search](https://okdata.online/apis/xigua/videos/search/): $0.0025 per call · about 10 videos per page
+- [Xigua Video detail](https://okdata.online/apis/xigua/videos/get/): $0.005 per call
+- [Xigua Video creator profile](https://okdata.online/apis/xigua/users/get/): $0.0025 per call
+- [Xigua Video creator videos](https://okdata.online/apis/xigua/users/videos/list/): $0.0025 per call · about 30 videos per page
+- [Xigua video transcript](https://okdata.online/apis/xigua/videos/transcript/get/): $0.06 per call

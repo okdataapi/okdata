@@ -22,15 +22,16 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Music
 
-- [NetEase Cloud Music charts](https://okdata.online/apis/netease_music/charts/list/) (`netease_music.charts.list`): $0.0012 per call · about 20 results per page
-- [Douyin music search](https://okdata.online/apis/douyin/music/search/) (`douyin.music.search`): $0.02 per call · about 10 results per page
-- [Douyin music detail](https://okdata.online/apis/douyin/music/get/) (`douyin.music.get`): $0.002 per call
-- [Douyin music chart](https://okdata.online/apis/douyin/music/trending/) (`douyin.music.trending`): $0.002 per call · about 50 results per page
-- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/) (`kuaishou.music.trending`): $0.002 per call · about 25 results per page
-- [SoundCloud track search](https://okdata.online/apis/soundcloud/tracks/search/) (`soundcloud.tracks.search`): $0.003 per call · about 20 results per page
-- [SoundCloud track details](https://okdata.online/apis/soundcloud/tracks/get/) (`soundcloud.tracks.get`): $0.003 per call
-- [Spotify track search](https://okdata.online/apis/spotify/tracks/search/) (`spotify.tracks.search`): $0.003 per call · about 20 results per page
-- [Spotify track details](https://okdata.online/apis/spotify/tracks/get/) (`spotify.tracks.get`): $0.003 per call
-- [TikTok music chart](https://okdata.online/apis/tiktok/trends/music/list/) (`tiktok.trends.music.list`): $0.002 per call · about 10 results per page
-- [TikTok music search](https://okdata.online/apis/tiktok/music/search/) (`tiktok.music.search`): $0.002 per call · about 30 results per page
-- [TikTok music detail](https://okdata.online/apis/tiktok/music/get/) (`tiktok.music.get`): $0.0013 per call
+- [NetEase Cloud Music charts](https://okdata.online/apis/netease_music/charts/list/) (`netease_music.charts.list`): $0.0025 per call · about 20 results per page
+- [Douyin music search](https://okdata.online/apis/douyin/music/search/) (`douyin.search.music`): $0.022 per call · about 10 results per page
+- [Douyin music detail](https://okdata.online/apis/douyin/music/get/) (`douyin.get.music`): $0.0025 per call
+- [Douyin music chart](https://okdata.online/apis/douyin/music/trending/) (`douyin.music.trending`): $0.0025 per call · about 50 results per page
+- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/) (`kuaishou.music.trending`): $0.0025 per call · about 25 results per page
+- [SoundCloud track search](https://okdata.online/apis/soundcloud/tracks/search/) (`soundcloud.tracks.search`): $0.0035 per call · about 20 results per page
+- [SoundCloud track details](https://okdata.online/apis/soundcloud/tracks/get/) (`soundcloud.tracks.get`): $0.0035 per call
+- [Spotify track search](https://okdata.online/apis/spotify/tracks/search/) (`spotify.tracks.search`): $0.0035 per call · about 20 results per page
+- [Spotify track details](https://okdata.online/apis/spotify/tracks/get/) (`spotify.tracks.get`): $0.0035 per call
+- [Spotify artist albums](https://okdata.online/apis/spotify/artists/albums/list/) (`spotify.list.artist_albums`): $0.0035 per call · about 50 results per page
+- [TikTok music chart](https://okdata.online/apis/tiktok/trends/music/list/) (`tiktok.trends.music.list`): $0.0025 per call · about 10 results per page
+- [TikTok music search](https://okdata.online/apis/tiktok/music/search/) (`tiktok.music.search`): $0.0025 per call · about 30 results per page
+- [TikTok music detail](https://okdata.online/apis/tiktok/music/get/) (`tiktok.get.music`): $0.0025 per call

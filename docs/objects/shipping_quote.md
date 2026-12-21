@@ -23,4 +23,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a ShippingQuote
 
-- [1688 shipping fee](https://okdata.online/apis/alibaba_1688/products/shipping/get/) (`alibaba_1688.products.shipping.get`): $0.029 per call
+- [1688 shipping fee](https://okdata.online/apis/alibaba_1688/products/shipping/get/) (`alibaba_1688.products.shipping.get`): $0.035 per call
+- [Alibaba.com shipping estimate](https://okdata.online/apis/alibaba_intl/products/shipping/get/) (`alibaba_intl.get.product_shipping`): $0.035 per call

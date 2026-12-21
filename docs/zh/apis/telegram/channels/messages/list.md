@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/telegram/channels/messages/list/
 
-- **接口**：`GET /v1/telegram/channels/messages/list`
-- **ID**：`telegram.channels.messages.list`
-- **价格**：$0.002/次 · 每页约 20 条帖子
+- **接口**：`GET /v1/telegram/list/channel_messages`
+- **ID**：`telegram.list.channel_messages`
+- **价格**：$0.0025/次 · 每页约 20 条帖子
 - **返回**：一页约 20 条帖子（`data.items`，Post 对象）
 - **状态**：稳定
 - **适合**：竞品监控、内容调研
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.125。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -50,7 +50,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/telegram/channels/messages/list" \
+curl -G "https://api.okdata.online/v1/telegram/list/channel_messages" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'username=telegram'
 ```
@@ -62,7 +62,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/telegram/channels/messages/list",
+    "https://api.okdata.online/v1/telegram/list/channel_messages",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"username": "telegram"},
     timeout=60,
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/telegram/channels/messages/list');
+const url = new URL('https://api.okdata.online/v1/telegram/list/channel_messages');
 url.searchParams.set('username', "telegram");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "telegram.channels.messages.list",
+    "capability": "telegram.list.channel_messages",
     "username": "telegram"
   }
 }
@@ -157,12 +157,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "telegram.channels.messages.list",
+    "capability": "telegram.list.channel_messages",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.likes": "platform",
@@ -185,11 +185,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Telegram 频道消息接口多少钱？
 
-每次调用 $0.002，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $0.125。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要Telegram账号、Cookie 或扫码登录吗？
 
@@ -205,6 +205,6 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Telegram的其他接口
 
-- [Telegram 频道资料](https://okdata.online/zh/apis/telegram/channels/get/)：$0.002/次
-- [Telegram 单条消息](https://okdata.online/zh/apis/telegram/messages/get/)：$0.002/次
-- [Telegram 频道内搜索](https://okdata.online/zh/apis/telegram/channels/messages/search/)：$0.0013/次 · 每页约 20 条帖子
+- [Telegram 频道资料](https://okdata.online/zh/apis/telegram/channels/get/)：$0.0025/次
+- [Telegram 单条消息](https://okdata.online/zh/apis/telegram/messages/get/)：$0.0025/次
+- [Telegram 频道内搜索](https://okdata.online/zh/apis/telegram/channels/messages/search/)：$0.0025/次 · 每页约 20 条帖子

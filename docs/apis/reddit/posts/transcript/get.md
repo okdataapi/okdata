@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/reddit/posts/transcript/get/
 
-- **Endpoint**: `GET /v1/reddit/posts/transcript/get`
-- **ID**: `reddit.posts.transcript.get`
-- **Price**: $0.004 per call
+- **Endpoint**: `GET /v1/reddit/get/post_transcript`
+- **ID**: `reddit.get.post_transcript`
+- **Price**: $0.005 per call
 - **Returns**: one Transcript object (`data.item`)
 - **Status**: preview
 - **Good for**: Transcripts, Content research
 
 ## Price
 
-One call costs $0.004 and returns one transcript. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one transcript. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -43,7 +43,7 @@ Each item is a [Transcript](https://okdata.online/docs/objects/transcript/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/reddit/posts/transcript/get" \
+curl -G "https://api.okdata.online/v1/reddit/get/post_transcript" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=t3_1nnrvkr'
 ```
@@ -55,7 +55,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/reddit/posts/transcript/get",
+    "https://api.okdata.online/v1/reddit/get/post_transcript",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "t3_1nnrvkr"},
     timeout=60,
@@ -72,7 +72,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/reddit/posts/transcript/get');
+const url = new URL('https://api.okdata.online/v1/reddit/get/post_transcript');
 url.searchParams.set('id', "t3_1nnrvkr");
 
 const res = await fetch(url, {
@@ -94,7 +94,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "reddit.posts.transcript.get",
+    "capability": "reddit.get.post_transcript",
     "id": "t3_1nnrvkr"
   }
 }
@@ -126,12 +126,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "reddit.posts.transcript.get",
+    "capability": "reddit.get.post_transcript",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Reddit video transcript API cost?
 
-One call costs $0.004 and returns one transcript. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one transcript. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -169,13 +169,15 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Reddit endpoints
 
-- [Reddit post search](https://okdata.online/apis/reddit/posts/search/): $0.004 per call · about 25 posts per page
-- [Reddit post detail](https://okdata.online/apis/reddit/posts/get/): $0.002 per call
-- [Reddit post comments](https://okdata.online/apis/reddit/posts/comments/list/): $0.002 per call · about 10 comments per page
-- [Reddit Popular feed](https://okdata.online/apis/reddit/popular/posts/list/): $0.002 per call · about 10 posts per page
-- [Reddit community posts](https://okdata.online/apis/reddit/subreddits/posts/list/): $0.004 per call · about 25 posts per page
-- [Reddit community profile](https://okdata.online/apis/reddit/subreddits/get/): $0.002 per call
-- [Reddit trending searches](https://okdata.online/apis/reddit/trends/list/): $0.002 per call · about 6 board entries per page
-- [Reddit user profile](https://okdata.online/apis/reddit/users/get/): $0.002 per call
-- [Reddit user posts](https://okdata.online/apis/reddit/users/posts/list/): $0.002 per call · about 25 posts per page
-- [Reddit user active communities](https://okdata.online/apis/reddit/users/subreddits/list/): $0.002 per call · about 30 accounts per page
+- [Reddit post search](https://okdata.online/apis/reddit/posts/search/): $0.005 per call · about 25 posts per page
+- [Reddit post detail](https://okdata.online/apis/reddit/posts/get/): $0.0025 per call
+- [Reddit post comments](https://okdata.online/apis/reddit/posts/comments/list/): $0.0025 per call · about 10 comments per page
+- [Reddit Popular feed](https://okdata.online/apis/reddit/popular/posts/list/): $0.0025 per call · about 10 posts per page
+- [Reddit community posts](https://okdata.online/apis/reddit/subreddits/posts/list/): $0.005 per call · about 25 posts per page
+- [Reddit community profile](https://okdata.online/apis/reddit/subreddits/get/): $0.0025 per call
+- [Reddit trending searches](https://okdata.online/apis/reddit/trends/list/): $0.0025 per call · about 6 board entries per page
+- [Reddit user profile](https://okdata.online/apis/reddit/users/get/): $0.0025 per call
+- [Reddit user posts](https://okdata.online/apis/reddit/users/posts/list/): $0.0025 per call · about 25 posts per page
+- [Reddit user active communities](https://okdata.online/apis/reddit/users/subreddits/list/): $0.0025 per call · about 30 accounts per page
+- [Reddit search inside a community](https://okdata.online/apis/reddit/subreddits/posts/search/): $0.005 per call · about 10 posts per page
+- [Reddit user comments](https://okdata.online/apis/reddit/users/comments/list/): $0.0025 per call · about 25 comments per page

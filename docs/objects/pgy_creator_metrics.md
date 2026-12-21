@@ -76,4 +76,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a PgyCreatorMetrics
 
-- [Xiaohongshu PGY creator note metrics](https://okdata.online/apis/xiaohongshu/pgy/creators/metrics/) (`xiaohongshu.pgy.creators.metrics`): $0.04 per call
+- [Xiaohongshu PGY creator note metrics](https://okdata.online/apis/xiaohongshu/pgy/creators/metrics/) (`xiaohongshu.metrics.pgy_creator`): $0.045 per call

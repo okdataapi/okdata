@@ -1,13 +1,12 @@
 """Turns an endpoint id and flat params into the HTTP request the contract wants: GET with query
 parameters, or POST with a JSON body when a list parameter (ids, keywords) is given to an endpoint
-that takes one. view, fields and max_price ride along; max_price becomes X-Max-Price."""
+that takes one. view and fields ride along."""
 from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Mapping, Optional, Sequence, Tuple, Union
 
-from ._money import max_price_header
 from ._types import EndpointInfo
 
 _ID = re.compile(r"[a-z0-9_]+(\.[a-z0-9_]+)+")
@@ -21,13 +20,12 @@ class HttpRequest:
     path: str
     query: List[Tuple[str, str]] = field(default_factory=list)
     body: Optional[Dict[str, Any]] = None
-    max_price: Optional[str] = None
 
 
 def path_of_id(endpoint_id: str) -> str:
-    """/v1/douyin/videos/search for douyin.videos.search."""
+    """/v1/douyin/search/videos for douyin.search.videos."""
     if not _ID.fullmatch(endpoint_id):
-        raise ValueError(f"not an endpoint id: {endpoint_id!r} (ids look like douyin.videos.search)")
+        raise ValueError(f"not an endpoint id: {endpoint_id!r} (ids look like douyin.search.videos)")
     return "/v1/" + endpoint_id.replace(".", "/")
 
 
@@ -56,7 +54,9 @@ def _is_list(value: Any) -> bool:
 
 def build_request(endpoint_id: str, info: Optional[EndpointInfo], params: Mapping[str, Any]) -> HttpRequest:
     values: Dict[str, Any] = {k: v for k, v in params.items() if v is not None}
-    cap = values.pop("max_price", None)
+    # max_price is left out: okdata stopped capping a call's price (2026-12-11) and ignores it, so code
+    # written for an older SDK keeps working.
+    values.pop("max_price", None)
     view = values.pop("view", None)
     fields = values.pop("fields", None)
     if view is not None:
@@ -66,9 +66,8 @@ def build_request(endpoint_id: str, info: Optional[EndpointInfo], params: Mappin
     if fields is not None:
         values["fields"] = field_list(fields)
     path = info.path if info is not None else path_of_id(endpoint_id)
-    max_price = max_price_header(cap) if cap is not None else None
     batch = info is not None and info.post and any(info.params.get(k) == "string[]" and _is_list(v) for k, v in values.items())
     if batch:
         body = {k: list(v) if _is_list(v) else v for k, v in values.items()}
-        return HttpRequest("POST", path, [], body, max_price)
-    return HttpRequest("GET", path, [(k, _query_value(v)) for k, v in values.items()], None, max_price)
+        return HttpRequest("POST", path, [], body)
+    return HttpRequest("GET", path, [(k, _query_value(v)) for k, v in values.items()], None)

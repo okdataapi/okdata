@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/instagram/users/get/
 
-- **接口**：`GET /v1/instagram/users/get`
-- **ID**：`instagram.users.get`
-- **价格**：$0.004/次
+- **接口**：`GET /v1/instagram/get/user`
+- **ID**：`instagram.get.user`
+- **价格**：$0.005/次
 - **返回**：一个 Account 对象（`data.item`）
 - **状态**：预览
 - **适合**：找博主、竞品监控
 
 ## 价格
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -49,7 +49,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/instagram/users/get" \
+curl -G "https://api.okdata.online/v1/instagram/get/user" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'username=nasa'
 ```
@@ -61,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/instagram/users/get",
+    "https://api.okdata.online/v1/instagram/get/user",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"username": "nasa"},
     timeout=60,
@@ -78,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/instagram/users/get');
+const url = new URL('https://api.okdata.online/v1/instagram/get/user');
 url.searchParams.set('username', "nasa");
 
 const res = await fetch(url, {
@@ -100,7 +100,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "instagram.users.get",
+    "capability": "instagram.get.user",
     "username": "nasa"
   }
 }
@@ -133,12 +133,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "instagram.users.get",
+    "capability": "instagram.get.user",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +156,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Instagram 账号信息接口多少钱？
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要Instagram账号、Cookie 或扫码登录吗？
 
@@ -172,14 +172,18 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Instagram的其他接口
 
-- [Instagram 账号帖子](https://okdata.online/zh/apis/instagram/users/posts/list/)：$0.004/次 · 每页约 12 条帖子
-- [Instagram 帖子详情](https://okdata.online/zh/apis/instagram/posts/get/)：$0.004/次
-- [Instagram 帖子评论](https://okdata.online/zh/apis/instagram/posts/comments/list/)：$0.004/次 · 每页约 15 条评论
-- [Instagram 评论回复](https://okdata.online/zh/apis/instagram/comments/replies/list/)：$0.004/次 · 每页约 15 条评论
-- [Instagram 话题帖子](https://okdata.online/zh/apis/instagram/hashtags/posts/list/)：$0.004/次 · 每页约 10 条帖子
-- [Instagram 视频字幕](https://okdata.online/zh/apis/instagram/posts/transcript/get/)：$0.004/次
-- [Instagram 账号搜索](https://okdata.online/zh/apis/instagram/users/search/)：$0.002/次 · 每页约 20 个账号
-- [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get/)：$0.004/次
-- [Instagram Reels 搜索](https://okdata.online/zh/apis/instagram/reels/search/)：$0.016/次 · 每页约 20 条帖子
-- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/)：$0.0013/次 · 每页约 5 条结果
-- [Instagram 地点帖子](https://okdata.online/zh/apis/instagram/locations/posts/list/)：$0.0013/次 · 每页约 12 条帖子
+- [Instagram 账号帖子](https://okdata.online/zh/apis/instagram/users/posts/list/)：$0.005/次 · 每页约 12 条帖子
+- [Instagram 帖子详情](https://okdata.online/zh/apis/instagram/posts/get/)：$0.005/次
+- [Instagram 帖子评论](https://okdata.online/zh/apis/instagram/posts/comments/list/)：$0.005/次 · 每页约 15 条评论
+- [Instagram 评论回复](https://okdata.online/zh/apis/instagram/comments/replies/list/)：$0.005/次 · 每页约 15 条评论
+- [Instagram 话题帖子](https://okdata.online/zh/apis/instagram/hashtags/posts/list/)：$0.005/次 · 每页约 10 条帖子
+- [Instagram 视频字幕](https://okdata.online/zh/apis/instagram/posts/transcript/get/)：$0.005/次
+- [Instagram 账号搜索](https://okdata.online/zh/apis/instagram/users/search/)：$0.0025/次 · 每页约 20 个账号
+- [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get/)：$0.005/次
+- [Instagram Reels 搜索](https://okdata.online/zh/apis/instagram/reels/search/)：$0.022/次 · 每页约 20 条帖子
+- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/)：$0.0025/次 · 每页约 5 条结果
+- [Instagram 地点帖子](https://okdata.online/zh/apis/instagram/locations/posts/list/)：$0.0025/次 · 每页约 12 条帖子
+- [Instagram 地点详情](https://okdata.online/zh/apis/instagram/locations/get/)：$0.0025/次
+- [Instagram 相似账号](https://okdata.online/zh/apis/instagram/users/related/)：$0.005/次 · 每页约 80 个账号
+- [Instagram 账号快拍](https://okdata.online/zh/apis/instagram/users/stories/list/)：$0.005/次 · 每页约 10 条帖子
+- [Instagram 账号被标记的帖子](https://okdata.online/zh/apis/instagram/users/tagged_posts/list/)：$0.005/次 · 每页约 20 条帖子

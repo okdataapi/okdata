@@ -19,7 +19,6 @@ export interface SendInput {
   query?: ReadonlyArray<readonly [string, string]>;
   body?: unknown;
   idempotencyKey?: string | null;
-  maxPrice?: string;
   /** false: send no Authorization header (the free catalog routes, the CLI link). */
   auth?: boolean;
   signal?: AbortSignal;
@@ -32,7 +31,6 @@ function headersFor(cfg: TransportConfig, input: SendInput): Record<string, stri
   const headers: Record<string, string> = { Accept: 'application/json', ...cfg.headers };
   if (input.auth !== false && cfg.apiKey) headers.Authorization = `Bearer ${cfg.apiKey}`;
   if (input.idempotencyKey) headers['Idempotency-Key'] = input.idempotencyKey;
-  if (input.maxPrice !== undefined) headers['X-Max-Price'] = input.maxPrice;
   if (input.body !== undefined) headers['Content-Type'] = 'application/json';
   return headers;
 }

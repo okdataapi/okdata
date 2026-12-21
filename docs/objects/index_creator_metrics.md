@@ -35,4 +35,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a IndexCreatorMetrics
 
-- [Douyin index: account daily averages](https://okdata.online/apis/douyin/index/creators/metrics/) (`douyin.index.creators.metrics`): $0.002 per call
+- [Douyin index: account daily averages](https://okdata.online/apis/douyin/index/creators/metrics/) (`douyin.metrics.index_creator`): $0.0025 per call

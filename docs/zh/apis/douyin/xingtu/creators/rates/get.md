@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/douyin/xingtu/creators/rates/get/
 
-- **接口**：`GET /v1/douyin/xingtu/creators/rates/get`
-- **ID**：`douyin.xingtu.creators.rates.get`
-- **价格**：$0.04/次
+- **接口**：`GET /v1/douyin/get/xingtu_creator_rate`
+- **ID**：`douyin.get.xingtu_creator_rate`
+- **价格**：$0.045/次
 - **返回**：一个 CreatorRate 对象（`data.item`）
 - **状态**：预览
 - **适合**：找博主
 
 ## 价格
 
-每次调用 $0.04，返回一个结果。查 1,000 次共 $40.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.045，返回一个结果。查 1,000 次共 $45.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -42,7 +42,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/douyin/xingtu/creators/rates/get" \
+curl -G "https://api.okdata.online/v1/douyin/get/xingtu_creator_rate" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=7283826197740388415'
 ```
@@ -54,7 +54,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/douyin/xingtu/creators/rates/get",
+    "https://api.okdata.online/v1/douyin/get/xingtu_creator_rate",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "7283826197740388415"},
     timeout=60,
@@ -71,7 +71,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/douyin/xingtu/creators/rates/get');
+const url = new URL('https://api.okdata.online/v1/douyin/get/xingtu_creator_rate');
 url.searchParams.set('id', "7283826197740388415");
 
 const res = await fetch(url, {
@@ -93,7 +93,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "douyin.xingtu.creators.rates.get",
+    "capability": "douyin.get.xingtu_creator_rate",
     "id": "7283826197740388415"
   }
 }
@@ -130,12 +130,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "douyin.xingtu.creators.rates.get",
+    "capability": "douyin.get.xingtu_creator_rate",
     "result_status": "complete",
     "billing": {
-      "amount": "0.04",
+      "amount": "0.045",
       "currency": "USD",
-      "balance_after": "9.96"
+      "balance_after": "9.955"
     },
     "unavailable": {},
     "cached": false,
@@ -153,7 +153,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 抖音星图达人报价接口多少钱？
 
-每次调用 $0.04，返回一个结果。查 1,000 次共 $40.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.045，返回一个结果。查 1,000 次共 $45.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要抖音账号、Cookie 或扫码登录吗？
 
@@ -169,60 +169,62 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 抖音的其他接口
 
-- [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/)：$0.02/次 · 每页约 20 条视频
-- [抖音视频详情](https://okdata.online/zh/apis/douyin/videos/get/)：$0.002/次
-- [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/)：$0.002/次 · 每页约 20 条评论
-- [抖音账号信息](https://okdata.online/zh/apis/douyin/users/get/)：$0.002/次
-- [抖音账号作品列表](https://okdata.online/zh/apis/douyin/users/videos/list/)：$0.002/次 · 每页约 20 条视频
-- [抖音热搜榜](https://okdata.online/zh/apis/douyin/trends/list/)：$0.002/次 · 每页约 50 条榜单
-- [抖音星图达人搜索](https://okdata.online/zh/apis/douyin/xingtu/creators/search/)：$0.004/次 · 每页约 20 位达人
-- [抖音评论回复](https://okdata.online/zh/apis/douyin/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
-- [抖音话题视频](https://okdata.online/zh/apis/douyin/hashtags/videos/list/)：$0.002/次 · 每页约 10 条视频
-- [抖音账号搜索](https://okdata.online/zh/apis/douyin/users/search/)：$0.002/次 · 每页约 30 个账号
-- [抖音视频播放量](https://okdata.online/zh/apis/douyin/videos/metrics/)：$0.002/次
-- [抖音相关视频](https://okdata.online/zh/apis/douyin/videos/related/)：$0.002/次 · 每页约 10 条视频
-- [抖音视频榜](https://okdata.online/zh/apis/douyin/videos/trending/)：$0.002/次 · 每页约 9 条视频
-- [抖音搜索框联想词](https://okdata.online/zh/apis/douyin/keywords/related/)：$0.02/次 · 每页约 10 条结果
-- [抖音巨量算数品牌指数趋势](https://okdata.online/zh/apis/douyin/index/brands/history/)：$0.002/次
-- [抖音巨量算数品牌指数对比](https://okdata.online/zh/apis/douyin/index/brands/metrics/)：$0.002/次
-- [抖音巨量算数达人热门视频](https://okdata.online/zh/apis/douyin/index/creators/videos/list/)：$0.002/次 · 每页约 20 条视频
-- [抖音巨量算数达人粉丝画像](https://okdata.online/zh/apis/douyin/index/creators/audience/get/)：$0.002/次
-- [抖音巨量算数达人核心指标](https://okdata.online/zh/apis/douyin/index/creators/metrics/)：$0.002/次
-- [抖音巨量算数关键词人群画像](https://okdata.online/zh/apis/douyin/index/keywords/audience/get/)：$0.002/次
-- [抖音巨量算数关键词热度趋势](https://okdata.online/zh/apis/douyin/index/keywords/history/)：$0.006/次 · 每页约 1 条结果
-- [抖音巨量算数关联词](https://okdata.online/zh/apis/douyin/index/keywords/related/)：$0.002/次 · 每页约 170 条结果
-- [抖音巨量算数实时热点](https://okdata.online/zh/apis/douyin/index/trends/list/)：$0.002/次 · 每页约 30 条榜单
-- [抖音巨量算数关键词热门视频](https://okdata.online/zh/apis/douyin/index/videos/search/)：$0.002/次 · 每页约 20 条视频
-- [抖音达人互动与粉丝趋势](https://okdata.online/zh/apis/douyin/users/history/)：$0.002/次
-- [抖音星图达人资料](https://okdata.online/zh/apis/douyin/xingtu/creators/get/)：$0.004/次
-- [抖音星图达人粉丝画像](https://okdata.online/zh/apis/douyin/xingtu/creators/audience/get/)：$0.004/次
-- [抖音星图达人传播数据](https://okdata.online/zh/apis/douyin/xingtu/creators/metrics/)：$0.004/次
-- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/)：$0.004/次 · 每页约 20 条视频
-- [抖音星图达人内容热词](https://okdata.online/zh/apis/douyin/xingtu/creators/keywords/get/)：$0.002/次
-- [抖音星图达人星图指数](https://okdata.online/zh/apis/douyin/xingtu/creators/scores/get/)：$0.008/次
-- [抖音星图达人内容分布](https://okdata.online/zh/apis/douyin/xingtu/creators/content_mix/get/)：$0.004/次
-- [抖音星图达人转化能力](https://okdata.online/zh/apis/douyin/xingtu/creators/conversion/get/)：$0.004/次
-- [抖音星图营销活动日历](https://okdata.online/zh/apis/douyin/xingtu/campaigns/list/)：$0.004/次 · 每页约 40 条结果
-- [抖音星图视频数据报告](https://okdata.online/zh/apis/douyin/xingtu/videos/get/)：$0.004/次
-- [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get/)：$0.002/次
-- [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get/)：$0.004/次
-- [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending/)：$0.006/次 · 每页约 100 条结果
-- [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics/)：$0.04/次
-- [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search/)：$0.058/次 · 每页约 10 条帖子
-- [抖音直播搜索](https://okdata.online/zh/apis/douyin/live/rooms/search/)：$0.058/次 · 每页约 10 条结果
-- [抖音视频转文字](https://okdata.online/zh/apis/douyin/videos/transcript/get/)：$0.044/次
-- [抖音图文作品图片取文字](https://okdata.online/zh/apis/douyin/notes/text/get/)：$0.007/次
-- [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get/)：$0.011/次
-- [抖音话题搜索](https://okdata.online/zh/apis/douyin/hashtags/search/)：$0.02/次 · 每页约 20 条结果
-- [抖音音乐搜索](https://okdata.online/zh/apis/douyin/music/search/)：$0.02/次 · 每页约 10 条结果
-- [抖音音乐详情](https://okdata.online/zh/apis/douyin/music/get/)：$0.002/次
-- [抖音视频/图集文件地址](https://okdata.online/zh/apis/douyin/videos/media/get/)：$0.002/次
-- [抖音热点榜](https://okdata.online/zh/apis/douyin/hotspots/list/)：$0.002/次 · 每页约 50 条榜单
-- [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending/)：$0.002/次 · 每页约 20 条结果
-- [抖音热门账号榜](https://okdata.online/zh/apis/douyin/users/trending/)：$0.002/次 · 每页约 20 个账号
-- [抖音音乐榜](https://okdata.online/zh/apis/douyin/music/trending/)：$0.002/次 · 每页约 50 条结果
-- [抖音音乐下的视频](https://okdata.online/zh/apis/douyin/music/videos/list/)：$0.002/次 · 每页约 20 条视频
-- [抖音合集详情](https://okdata.online/zh/apis/douyin/mixes/get/)：$0.002/次
-- [抖音合集视频](https://okdata.online/zh/apis/douyin/mixes/videos/list/)：$0.002/次 · 每页约 15 条视频
-- [抖音短剧详情](https://okdata.online/zh/apis/douyin/series/get/)：$0.002/次
-- [抖音短剧分集](https://okdata.online/zh/apis/douyin/series/videos/list/)：$0.002/次 · 每页约 15 条视频
+- [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/)：$0.022/次 · 每页约 7 条视频
+- [抖音视频详情](https://okdata.online/zh/apis/douyin/videos/get/)：$0.0025/次
+- [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [抖音账号信息](https://okdata.online/zh/apis/douyin/users/get/)：$0.0025/次
+- [抖音账号作品列表](https://okdata.online/zh/apis/douyin/users/videos/list/)：$0.0025/次 · 每页约 20 条视频
+- [抖音热搜榜](https://okdata.online/zh/apis/douyin/trends/list/)：$0.0025/次 · 每页约 50 条榜单
+- [抖音星图达人搜索](https://okdata.online/zh/apis/douyin/xingtu/creators/search/)：$0.005/次 · 每页约 20 位达人
+- [抖音评论回复](https://okdata.online/zh/apis/douyin/comments/replies/list/)：$0.0025/次 · 每页约 20 条评论
+- [抖音话题视频](https://okdata.online/zh/apis/douyin/hashtags/videos/list/)：$0.0025/次 · 每页约 10 条视频
+- [抖音账号搜索](https://okdata.online/zh/apis/douyin/users/search/)：$0.0025/次 · 每页约 30 个账号
+- [抖音视频播放量](https://okdata.online/zh/apis/douyin/videos/metrics/)：$0.0025/次
+- [抖音相关视频](https://okdata.online/zh/apis/douyin/videos/related/)：$0.0025/次 · 每页约 10 条视频
+- [抖音视频榜](https://okdata.online/zh/apis/douyin/videos/trending/)：$0.0025/次 · 每页约 9 条视频
+- [抖音搜索框联想词](https://okdata.online/zh/apis/douyin/keywords/related/)：$0.022/次 · 每页约 10 条结果
+- [抖音巨量算数品牌指数趋势](https://okdata.online/zh/apis/douyin/index/brands/history/)：$0.0025/次
+- [抖音巨量算数品牌指数对比](https://okdata.online/zh/apis/douyin/index/brands/metrics/)：$0.0025/次
+- [抖音巨量算数达人热门视频](https://okdata.online/zh/apis/douyin/index/creators/videos/list/)：$0.0025/次 · 每页约 20 条视频
+- [抖音巨量算数达人粉丝画像](https://okdata.online/zh/apis/douyin/index/creators/audience/get/)：$0.0025/次
+- [抖音巨量算数达人核心指标](https://okdata.online/zh/apis/douyin/index/creators/metrics/)：$0.0025/次
+- [抖音巨量算数关键词人群画像](https://okdata.online/zh/apis/douyin/index/keywords/audience/get/)：$0.0025/次
+- [抖音巨量算数关键词热度趋势](https://okdata.online/zh/apis/douyin/index/keywords/history/)：$0.007/次 · 每页约 1 条结果
+- [抖音巨量算数关联词](https://okdata.online/zh/apis/douyin/index/keywords/related/)：$0.0025/次 · 每页约 170 条结果
+- [抖音巨量算数实时热点](https://okdata.online/zh/apis/douyin/index/trends/list/)：$0.0025/次 · 每页约 30 条榜单
+- [抖音巨量算数关键词热门视频](https://okdata.online/zh/apis/douyin/index/videos/search/)：$0.0025/次 · 每页约 20 条视频
+- [抖音达人互动与粉丝趋势](https://okdata.online/zh/apis/douyin/users/history/)：$0.0025/次
+- [抖音星图达人资料](https://okdata.online/zh/apis/douyin/xingtu/creators/get/)：$0.005/次
+- [抖音星图达人粉丝画像](https://okdata.online/zh/apis/douyin/xingtu/creators/audience/get/)：$0.005/次
+- [抖音星图达人传播数据](https://okdata.online/zh/apis/douyin/xingtu/creators/metrics/)：$0.005/次
+- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/)：$0.005/次 · 每页约 20 条视频
+- [抖音星图达人内容热词](https://okdata.online/zh/apis/douyin/xingtu/creators/keywords/get/)：$0.0025/次
+- [抖音星图达人星图指数](https://okdata.online/zh/apis/douyin/xingtu/creators/scores/get/)：$0.009/次
+- [抖音星图达人内容分布](https://okdata.online/zh/apis/douyin/xingtu/creators/content_mix/get/)：$0.005/次
+- [抖音星图达人转化能力](https://okdata.online/zh/apis/douyin/xingtu/creators/conversion/get/)：$0.005/次
+- [抖音星图营销活动日历](https://okdata.online/zh/apis/douyin/xingtu/campaigns/list/)：$0.005/次 · 每页约 40 条结果
+- [抖音星图视频数据报告](https://okdata.online/zh/apis/douyin/xingtu/videos/get/)：$0.005/次
+- [抖音星图达人评论热词](https://okdata.online/zh/apis/douyin/xingtu/creators/comment_keywords/get/)：$0.0025/次
+- [抖音星图达人转化视频](https://okdata.online/zh/apis/douyin/xingtu/creators/conversion_videos/list/)：$0.005/次 · 每页约 10 条结果
+- [抖音星图相似达人](https://okdata.online/zh/apis/douyin/xingtu/creators/similar/)：$0.0035/次 · 每页约 12 位达人
+- [抖音星图达人榜](https://okdata.online/zh/apis/douyin/xingtu/creators/trending/)：$0.0025/次 · 每页约 5 位达人
+- [抖音星图营销活动详情](https://okdata.online/zh/apis/douyin/xingtu/campaigns/get/)：$0.0025/次
+- [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get/)：$0.0025/次
+- [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get/)：$0.005/次
+- [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending/)：$0.007/次 · 每页约 100 条结果
+- [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search/)：$0.045/次 · 每页约 10 条帖子
+- [抖音视频转文字](https://okdata.online/zh/apis/douyin/videos/transcript/get/)：$0.06/次
+- [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get/)：$0.016/次
+- [抖音话题搜索](https://okdata.online/zh/apis/douyin/hashtags/search/)：$0.022/次 · 每页约 20 条结果
+- [抖音音乐搜索](https://okdata.online/zh/apis/douyin/music/search/)：$0.022/次 · 每页约 10 条结果
+- [抖音音乐详情](https://okdata.online/zh/apis/douyin/music/get/)：$0.0025/次
+- [抖音视频/图集文件地址](https://okdata.online/zh/apis/douyin/videos/media/get/)：$0.0025/次
+- [抖音热点榜](https://okdata.online/zh/apis/douyin/hotspots/list/)：$0.0025/次 · 每页约 50 条榜单
+- [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending/)：$0.0025/次 · 每页约 20 条结果
+- [抖音热门账号榜](https://okdata.online/zh/apis/douyin/users/trending/)：$0.0025/次 · 每页约 20 个账号
+- [抖音音乐榜](https://okdata.online/zh/apis/douyin/music/trending/)：$0.0025/次 · 每页约 50 条结果
+- [抖音音乐下的视频](https://okdata.online/zh/apis/douyin/music/videos/list/)：$0.0025/次 · 每页约 20 条视频
+- [抖音合集详情](https://okdata.online/zh/apis/douyin/mixes/get/)：$0.0025/次
+- [抖音合集视频](https://okdata.online/zh/apis/douyin/mixes/videos/list/)：$0.0025/次 · 每页约 15 条视频
+- [抖音短剧详情](https://okdata.online/zh/apis/douyin/series/get/)：$0.0025/次
+- [抖音短剧分集](https://okdata.online/zh/apis/douyin/series/videos/list/)：$0.0025/次 · 每页约 15 条视频

@@ -21,4 +21,4 @@
 
 ## 返回 Miniprogram 的接口
 
-- [微信小程序搜索](https://okdata.online/zh/apis/wechat/miniprograms/search/) (`wechat.miniprograms.search`): $0.15/次 · 每页约 25 条结果
+- [微信小程序搜索](https://okdata.online/zh/apis/wechat/miniprograms/search/) (`wechat.search.miniprograms`): $0.19/次 · 每页约 25 条结果

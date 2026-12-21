@@ -43,14 +43,16 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a LiveRoom
 
-- [Douyin live room](https://okdata.online/apis/douyin/live/rooms/get/) (`douyin.live.rooms.get`): $0.002 per call
-- [Douyin account live status](https://okdata.online/apis/douyin/live/users/get/) (`douyin.live.users.get`): $0.004 per call
-- [Kuaishou account live status](https://okdata.online/apis/kuaishou/live/users/get/) (`kuaishou.live.users.get`): $0.002 per call
-- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/) (`kuaishou.live.rooms.trending`): $0.002 per call · about 50 results per page
-- [WeChat Channels account live status](https://okdata.online/apis/wechat_channels/live/users/get/) (`wechat_channels.live.users.get`): $0.02 per call
-- [Bilibili live room](https://okdata.online/apis/bilibili/live/rooms/get/) (`bilibili.live.rooms.get`): $0.002 per call
-- [Bilibili account live status](https://okdata.online/apis/bilibili/live/users/get/) (`bilibili.live.users.get`): $0.002 per call
-- [TikTok account LIVE status](https://okdata.online/apis/tiktok/live/users/get/) (`tiktok.live.users.get`): $0.002 per call
-- [Twitch streamer live status](https://okdata.online/apis/twitch/live/users/get/) (`twitch.live.users.get`): $0.004 per call
-- [WeChat Channels live room](https://okdata.online/apis/wechat_channels/live/rooms/get/) (`wechat_channels.live.rooms.get`): $0.02 per call
-- [Douyin live search](https://okdata.online/apis/douyin/live/rooms/search/) (`douyin.live.rooms.search`): $0.058 per call · about 10 results per page
+- [TikTok LIVE search](https://okdata.online/apis/tiktok/live/rooms/search/) (`tiktok.search.live_rooms`): $0.0025 per call · about 20 results per page
+- [X account live status](https://okdata.online/apis/x/live/users/get/) (`x.get.user_live`): $0.0025 per call
+- [Douyin live room](https://okdata.online/apis/douyin/live/rooms/get/) (`douyin.live.rooms.get`): $0.0025 per call
+- [Douyin account live status](https://okdata.online/apis/douyin/live/users/get/) (`douyin.live.users.get`): $0.005 per call
+- [Kuaishou account live status](https://okdata.online/apis/kuaishou/live/users/get/) (`kuaishou.live.users.get`): $0.0025 per call
+- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/) (`kuaishou.live.rooms.trending`): $0.0025 per call · about 50 results per page
+- [WeChat Channels account live status](https://okdata.online/apis/wechat_channels/live/users/get/) (`wechat_channels.live.users.get`): $0.022 per call
+- [Bilibili live room](https://okdata.online/apis/bilibili/live/rooms/get/) (`bilibili.live.rooms.get`): $0.0025 per call
+- [Bilibili account live status](https://okdata.online/apis/bilibili/live/users/get/) (`bilibili.live.users.get`): $0.0025 per call
+- [TikTok account LIVE status](https://okdata.online/apis/tiktok/live/users/get/) (`tiktok.live.users.get`): $0.0025 per call
+- [Twitch streamer live status](https://okdata.online/apis/twitch/live/users/get/) (`twitch.live.users.get`): $0.005 per call
+- [WeChat Channels live room](https://okdata.online/apis/wechat_channels/live/rooms/get/) (`wechat_channels.live.rooms.get`): $0.022 per call
+- [Pinduoduo live rooms](https://okdata.online/apis/pinduoduo/live/rooms/list/) (`pinduoduo.list.live_rooms`): $0.06 per call · about 16 results per page

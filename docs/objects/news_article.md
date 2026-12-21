@@ -18,4 +18,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a NewsArticle
 
-- [Google News search](https://okdata.online/apis/google/news/search/) (`google.news.search`): $0.005 per call · about 100 results per page
+- [Chinese news by category](https://okdata.online/apis/news/list/articles/) (`news.list.articles`): $0.005 per call · about 20 results per page
+- [Chinese news search](https://okdata.online/apis/news/search/articles/) (`news.search.articles`): $0.005 per call · about 20 results per page
+- [Chinese local news by region](https://okdata.online/apis/news/list/local_articles/) (`news.list.local_articles`): $0.005 per call · about 10 results per page
+- [Google News search](https://okdata.online/apis/google/news/search/) (`google.news.search`): $0.007 per call · about 100 results per page

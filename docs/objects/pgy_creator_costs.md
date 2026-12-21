@@ -57,4 +57,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a PgyCreatorCosts
 
-- [Xiaohongshu PGY creator costs and summary](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/metrics/) (`xiaohongshu.pgy.creators.costs.metrics`): $0.04 per call
+- [Xiaohongshu PGY creator costs and summary](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/metrics/) (`xiaohongshu.metrics.pgy_creator_cost`): $0.045 per call

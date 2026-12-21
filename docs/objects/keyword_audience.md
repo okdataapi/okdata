@@ -27,4 +27,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a KeywordAudience
 
-- [Douyin index: keyword audience](https://okdata.online/apis/douyin/index/keywords/audience/get/) (`douyin.index.keywords.audience.get`): $0.002 per call
+- [Douyin index: keyword audience](https://okdata.online/apis/douyin/index/keywords/audience/get/) (`douyin.get.index_keyword_audience`): $0.0025 per call
+- [Pinterest keyword audience](https://okdata.online/apis/pinterest/keywords/audience/get/) (`pinterest.get.keyword_audience`): $0.035 per call

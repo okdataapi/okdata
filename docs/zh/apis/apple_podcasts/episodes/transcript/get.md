@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/apple_podcasts/episodes/transcript/get`
 - **ID**：`apple_podcasts.episodes.transcript.get`
-- **价格**：$0.014/次
+- **价格**：$0.016/次
 - **返回**：一个 Transcript 对象（`data.item`）
 - **状态**：预览
 - **适合**：视频转文字、内容调研
 
 ## 价格
 
-每次调用 $0.014，返回一个结果。查 1,000 次共 $14.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.016，返回一个结果。查 1,000 次共 $16.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -127,9 +127,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "apple_podcasts.episodes.transcript.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.014",
+      "amount": "0.016",
       "currency": "USD",
-      "balance_after": "9.986"
+      "balance_after": "9.984"
     },
     "unavailable": {},
     "cached": false,
@@ -147,7 +147,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Apple 播客单集转文字接口多少钱？
 
-每次调用 $0.014，返回一个结果。查 1,000 次共 $14.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.016，返回一个结果。查 1,000 次共 $16.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 

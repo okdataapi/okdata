@@ -6,7 +6,7 @@ import re
 import uuid
 from typing import Any, Dict, List, Mapping, Optional, Sequence, Tuple, Union
 
-from ._generated._endpoints import ENDPOINTS
+from ._generated._endpoints import ALIASES, ENDPOINTS
 from ._request import build_request, field_list
 from ._result import RetryPolicy
 from ._transport import Config, Send
@@ -22,8 +22,8 @@ _REQUEST_ID = re.compile(r"[A-Za-z0-9-]{1,64}")
 
 
 def endpoint(endpoint_id: str) -> Optional[EndpointInfo]:
-    """The catalog entry this SDK was generated with, or None for an id it does not know."""
-    return ENDPOINTS.get(endpoint_id)
+    """The catalog entry this SDK was generated with, by public id or alias; None for an id it does not know."""
+    return ENDPOINTS.get(ALIASES.get(endpoint_id, endpoint_id))
 
 
 def _label(value: Optional[str], name: str, most: int = 128) -> Optional[str]:
@@ -54,8 +54,8 @@ def make_config(
 
 
 def call_request(endpoint_id: str, params: Mapping[str, Any], idempotency_key: Optional[str], timeout: Optional[float]) -> Send:
-    req = build_request(endpoint_id, ENDPOINTS.get(endpoint_id), params)
-    return Send(req.method, req.path, tuple(req.query), req.body, idempotency_key or str(uuid.uuid4()), req.max_price, True, timeout)
+    req = build_request(endpoint_id, endpoint(endpoint_id), params)
+    return Send(req.method, req.path, tuple(req.query), req.body, idempotency_key or str(uuid.uuid4()), True, timeout)
 
 
 def merge_params(params: Optional[Mapping[str, Any]], kwargs: Mapping[str, Any]) -> Dict[str, Any]:

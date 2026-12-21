@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/wechat/accounts/search/
 
-- **Endpoint**: `GET /v1/wechat/accounts/search`
-- **ID**: `wechat.accounts.search`
-- **Price**: $0.02 per call · about 8 accounts per page
-- **Returns**: a page of about 8 accounts (`data.items`, Account objects)
+- **Endpoint**: `GET /v1/wechat/search/accounts`
+- **ID**: `wechat.search.accounts`
+- **Price**: $0.022 per call · about 12 accounts per page
+- **Returns**: a page of about 12 accounts (`data.items`, Account objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring, Creator discovery
 
 ## Price
 
-One call costs $0.02 and returns one page of about 8 accounts. Collecting 1,000 accounts takes about 125 calls, $2.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one page of about 12 accounts. Collecting 1,000 accounts takes about 84 calls, $1.848 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -50,7 +50,7 @@ Each item is a [Account](https://okdata.online/docs/objects/account/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/wechat/accounts/search" \
+curl -G "https://api.okdata.online/v1/wechat/search/accounts" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=36氪'
 ```
@@ -62,7 +62,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/wechat/accounts/search",
+    "https://api.okdata.online/v1/wechat/search/accounts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "36氪"},
     timeout=60,
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/wechat/accounts/search');
+const url = new URL('https://api.okdata.online/v1/wechat/search/accounts');
 url.searchParams.set('query', "36氪");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "wechat.accounts.search",
+    "capability": "wechat.search.accounts",
     "query": "36氪"
   }
 }
@@ -143,12 +143,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "wechat.accounts.search",
+    "capability": "wechat.search.accounts",
     "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -166,11 +166,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the WeChat Official Account live search API cost?
 
-One call costs $0.02 and returns one page of about 8 accounts. Collecting 1,000 accounts takes about 125 calls, $2.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one page of about 12 accounts. Collecting 1,000 accounts takes about 84 calls, $1.848 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.02.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.022.
 
 ### Do I need a WeChat Search account, cookies or a QR login?
 
@@ -186,7 +186,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More WeChat Search endpoints
 
-- [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/): $0.02 per call · about 20 posts per page
-- [WeChat Index](https://okdata.online/apis/wechat/index/keywords/history/): $0.15 per call · about 1 results per page
-- [WeChat Search suggestions](https://okdata.online/apis/wechat/keywords/related/): $0.15 per call · about 9 results per page
-- [WeChat mini program search](https://okdata.online/apis/wechat/miniprograms/search/): $0.15 per call · about 25 results per page
+- [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/): $0.022 per call · about 20 posts per page
+- [WeChat Index](https://okdata.online/apis/wechat/index/keywords/history/): $0.19 per call · about 1 results per page
+- [WeChat Search suggestions](https://okdata.online/apis/wechat/keywords/related/): $0.19 per call · about 9 results per page
+- [WeChat mini program search](https://okdata.online/apis/wechat/miniprograms/search/): $0.19 per call · about 25 results per page

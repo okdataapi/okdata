@@ -19,32 +19,36 @@
 | `images` | string[] \| null | 晒图地址。 |
 | `likes` | integer \| null | 评价的点赞数。 |
 | `verified_purchase` | boolean \| null | 商城是否标为已验证购买。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 返回 Review 的接口
 
-- [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/) (`tiktok.shop.products.reviews.list`): $0.004/次 · 每页约 20 条评价
-- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) (`xiaohongshu.shop.products.reviews.list`): $0.02/次 · 每页约 12 条评价
-- [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/) (`amazon.products.reviews.list`): $0.015/次 · 每页约 10 条评价
-- [速卖通商品评价](https://okdata.online/zh/apis/aliexpress/products/reviews/list/) (`aliexpress.products.reviews.list`): $0.002/次 · 每页约 20 条评价
-- [淘宝商品评价](https://okdata.online/zh/apis/taobao/products/reviews/list/) (`taobao.products.reviews.list`): $0.058/次 · 每页约 20 条评价
-- [1688 商品评价](https://okdata.online/zh/apis/alibaba_1688/products/reviews/list/) (`alibaba_1688.products.reviews.list`): $0.029/次 · 每页约 10 条评价
-- [抖音电商商品评价](https://okdata.online/zh/apis/douyin_shop/products/reviews/list/) (`douyin_shop.products.reviews.list`): $0.052/次 · 每页约 20 条评价
-- [豆瓣影评](https://okdata.online/zh/apis/douban/titles/reviews/list/) (`douban.titles.reviews.list`): $0.029/次 · 每页约 20 条评价
-- [豆瓣影评全文](https://okdata.online/zh/apis/douban/reviews/get/) (`douban.reviews.get`): $0.029/次
-- [豆瓣短评](https://okdata.online/zh/apis/douban/titles/comments/list/) (`douban.titles.comments.list`): $0.029/次 · 每页约 20 条评价
-- [App Store 用户评论](https://okdata.online/zh/apis/app_store/apps/reviews/list/) (`app_store.apps.reviews.list`): $0.001/次 · 每页约 50 条评价
-- [Shopee 商品评价](https://okdata.online/zh/apis/shopee/products/reviews/list/) (`shopee.products.reviews.list`): $0.027/次 · 每页约 20 条评价
-- [Trustpilot 评论](https://okdata.online/zh/apis/trustpilot/companies/reviews/list/) (`trustpilot.companies.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [G2 软件评论](https://okdata.online/zh/apis/g2/products/reviews/list/) (`g2.products.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Capterra 软件评论](https://okdata.online/zh/apis/capterra/products/reviews/list/) (`capterra.products.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Yelp 评论](https://okdata.online/zh/apis/yelp/places/reviews/list/) (`yelp.places.reviews.list`): $0.003/次 · 每页约 10 条评价
-- [Tripadvisor 评论](https://okdata.online/zh/apis/tripadvisor/places/reviews/list/) (`tripadvisor.places.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Google Play 用户评论](https://okdata.online/zh/apis/google_play/apps/reviews/list/) (`google_play.apps.reviews.list`): $0.003/次 · 每页约 40 条评价
-- [Walmart 商品评论](https://okdata.online/zh/apis/walmart/products/reviews/list/) (`walmart.products.reviews.list`): $0.003/次 · 每页约 40 条评价
-- [Etsy 店铺评价](https://okdata.online/zh/apis/etsy/shops/reviews/list/) (`etsy.shops.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Booking.com 住客点评](https://okdata.online/zh/apis/booking/hotels/reviews/list/) (`booking.hotels.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Glassdoor 员工评价](https://okdata.online/zh/apis/glassdoor/companies/reviews/list/) (`glassdoor.companies.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Indeed 雇主评价](https://okdata.online/zh/apis/indeed/companies/reviews/list/) (`indeed.companies.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Airbnb 房客评价](https://okdata.online/zh/apis/airbnb/listings/reviews/list/) (`airbnb.listings.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Product Hunt 产品评价](https://okdata.online/zh/apis/producthunt/products/reviews/list/) (`producthunt.products.reviews.list`): $0.003/次 · 每页约 20 条评价
-- [Google 地图评论](https://okdata.online/zh/apis/google/maps/places/reviews/list/) (`google.maps.places.reviews.list`): $0.003/次 · 每页约 20 条评价
+- [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/) (`tiktok.list.shop_product_reviews`): $0.005/次 · 每页约 20 条评价
+- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) (`xiaohongshu.list.shop_product_reviews`): $0.022/次 · 每页约 12 条评价
+- [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/) (`amazon.products.reviews.list`): $0.022/次 · 每页约 10 条评价
+- [速卖通商品评价](https://okdata.online/zh/apis/aliexpress/products/reviews/list/) (`aliexpress.products.reviews.list`): $0.0025/次 · 每页约 20 条评价
+- [淘宝商品评价](https://okdata.online/zh/apis/taobao/products/reviews/list/) (`taobao.products.reviews.list`): $0.075/次 · 每页约 20 条评价
+- [1688 商品评价](https://okdata.online/zh/apis/alibaba_1688/products/reviews/list/) (`alibaba_1688.products.reviews.list`): $0.035/次 · 每页约 10 条评价
+- [抖音电商商品评价](https://okdata.online/zh/apis/douyin_shop/products/reviews/list/) (`douyin_shop.products.reviews.list`): $0.06/次 · 每页约 20 条评价
+- [1688 工厂评价](https://okdata.online/zh/apis/alibaba_1688/factories/reviews/list/) (`alibaba_1688.list.factory_reviews`): $0.035/次 · 每页约 10 条评价
+- [豆瓣影评](https://okdata.online/zh/apis/douban/titles/reviews/list/) (`douban.titles.reviews.list`): $0.035/次 · 每页约 20 条评价
+- [豆瓣影评全文](https://okdata.online/zh/apis/douban/reviews/get/) (`douban.reviews.get`): $0.035/次
+- [豆瓣短评](https://okdata.online/zh/apis/douban/titles/comments/list/) (`douban.titles.comments.list`): $0.035/次 · 每页约 20 条评价
+- [红果短剧剧评](https://okdata.online/zh/apis/hongguo/series/reviews/list/) (`hongguo.list.series_reviews`): $0.016/次 · 每页约 20 条评价
+- [App Store 用户评论](https://okdata.online/zh/apis/app_store/apps/reviews/list/) (`app_store.apps.reviews.list`): $0.0025/次 · 每页约 50 条评价
+- [Trustpilot 评论](https://okdata.online/zh/apis/trustpilot/companies/reviews/list/) (`trustpilot.companies.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [G2 软件评论](https://okdata.online/zh/apis/g2/products/reviews/list/) (`g2.products.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Yelp 评论](https://okdata.online/zh/apis/yelp/places/reviews/list/) (`yelp.places.reviews.list`): $0.0035/次 · 每页约 10 条评价
+- [Tripadvisor 评论](https://okdata.online/zh/apis/tripadvisor/places/reviews/list/) (`tripadvisor.places.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Google Play 用户评论](https://okdata.online/zh/apis/google_play/apps/reviews/list/) (`google_play.apps.reviews.list`): $0.0035/次 · 每页约 40 条评价
+- [Etsy 店铺评价](https://okdata.online/zh/apis/etsy/shops/reviews/list/) (`etsy.shops.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Booking.com 住客点评](https://okdata.online/zh/apis/booking/hotels/reviews/list/) (`booking.hotels.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Glassdoor 员工评价](https://okdata.online/zh/apis/glassdoor/companies/reviews/list/) (`glassdoor.companies.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Indeed 雇主评价](https://okdata.online/zh/apis/indeed/companies/reviews/list/) (`indeed.companies.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Airbnb 房客评价](https://okdata.online/zh/apis/airbnb/listings/reviews/list/) (`airbnb.listings.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Google 地图评论](https://okdata.online/zh/apis/google/maps/places/reviews/list/) (`google.maps.places.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Google Play 图书评论](https://okdata.online/zh/apis/google_play/books/reviews/list/) (`google_play.list.book_reviews`): $0.035/次 · 每页约 1000 条评价
+- [阿里巴巴国际站供应商评价](https://okdata.online/zh/apis/alibaba_intl/suppliers/reviews/list/) (`alibaba_intl.list.supplier_reviews`): $0.045/次 · 每页约 20 条评价
+- [阿里巴巴国际站商品评价](https://okdata.online/zh/apis/alibaba_intl/products/reviews/list/) (`alibaba_intl.list.product_reviews`): $0.016/次 · 每页约 20 条评价
+- [猫眼影片短评](https://okdata.online/zh/apis/maoyan/movies/comments/list/) (`maoyan.list.movie_comments`): $0.035/次 · 每页约 15 条评价
+- [拼多多商品评价](https://okdata.online/zh/apis/pinduoduo/products/reviews/list/) (`pinduoduo.list.product_reviews`): $0.035/次 · 每页约 10 条评价

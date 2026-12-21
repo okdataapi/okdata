@@ -52,15 +52,7 @@ interface StepRun {
   error: unknown;
 }
 
-/** The tighter of the step's own price cap and what is left of the budget. */
-function capFor(params: Record<string, unknown>, left: string): string {
-  const own = params.maxPrice ?? params.max_price;
-  if (own === undefined || own === null) return left;
-  const ownMicros = toMicros(String(own));
-  return ownMicros < toMicros(left) ? fromMicros(ownMicros) : left;
-}
-
-/** What a failed call cost: only a charged not_found costs anything (its amount). */
+/** What a failed call cost: its amount when it reached the platform and was charged, else nothing. */
 const chargedBy = (err: unknown): string =>
   err instanceof OkDataError && err.charged === true && err.amount ? err.amount : '0';
 
@@ -70,9 +62,7 @@ async function runStep(ok: OkData, step: Step, left: string | undefined): Promis
   if (info && !info.list) {
     if (left !== undefined && toMicros(info.maxCharge) > toMicros(left)) return { items: [], pages: 0, spent: '0', stopReason: 'max_spend', requestIds: [], partial: false, error: null };
     try {
-      const { max_price: _snake, ...rest } = step.params;
-      const params = left === undefined ? step.params : { ...rest, maxPrice: capFor(step.params, left) };
-      const r = await ok.call(step.capability, params);
+      const r = await ok.call(step.capability, step.params);
       return { items: itemsOf(r), pages: 1, spent: r.cost, stopReason: 'end', requestIds: [r.requestId], partial: r.resultStatus === 'partial', error: null };
     } catch (err) {
       const requestId = err instanceof OkDataError && err.requestId ? [err.requestId] : [];

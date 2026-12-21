@@ -19,10 +19,15 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a KeywordRelated
 
-- [Douyin search suggestions](https://okdata.online/apis/douyin/keywords/related/) (`douyin.keywords.related`): $0.02 per call · about 10 results per page
-- [Douyin index: related keywords](https://okdata.online/apis/douyin/index/keywords/related/) (`douyin.index.keywords.related`): $0.002 per call · about 170 results per page
-- [Xiaohongshu search suggestions](https://okdata.online/apis/xiaohongshu/keywords/related/) (`xiaohongshu.keywords.related`): $0.02 per call · about 10 results per page
-- [Xiaohongshu PGY related keywords](https://okdata.online/apis/xiaohongshu/pgy/keywords/related/) (`xiaohongshu.pgy.keywords.related`): $0.04 per call · about 98 results per page
-- [WeChat Search suggestions](https://okdata.online/apis/wechat/keywords/related/) (`wechat.keywords.related`): $0.15 per call · about 9 results per page
-- [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/) (`zhihu.keywords.related`): $0.02 per call · about 10 results per page
-- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/) (`amazon.keywords.volume.list`): $0.025 per call · about 20 results per page
+- [Douyin search suggestions](https://okdata.online/apis/douyin/keywords/related/) (`douyin.related.keywords`): $0.022 per call · about 10 results per page
+- [Douyin index: related keywords](https://okdata.online/apis/douyin/index/keywords/related/) (`douyin.related.index_keywords`): $0.0025 per call · about 170 results per page
+- [Xiaohongshu search suggestions](https://okdata.online/apis/xiaohongshu/keywords/related/) (`xiaohongshu.related.keywords`): $0.022 per call · about 10 results per page
+- [Xiaohongshu PGY related keywords](https://okdata.online/apis/xiaohongshu/pgy/keywords/related/) (`xiaohongshu.related.pgy_keywords`): $0.045 per call · about 98 results per page
+- [WeChat Search suggestions](https://okdata.online/apis/wechat/keywords/related/) (`wechat.related.keywords`): $0.19 per call · about 9 results per page
+- [Zhihu search suggestions](https://okdata.online/apis/zhihu/keywords/related/) (`zhihu.related.keywords`): $0.022 per call · about 10 results per page
+- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/) (`amazon.keywords.volume.list`): $0.028 per call · about 20 results per page
+- [Pinterest pin search guides](https://okdata.online/apis/pinterest/pins/keywords/list/) (`pinterest.list.pin_keywords`): $0.06 per call · about 20 results per page
+- [Pinterest search suggestions](https://okdata.online/apis/pinterest/keywords/related/) (`pinterest.related.keywords`): $0.005 per call · about 12 results per page
+- [Pinterest search refinements](https://okdata.online/apis/pinterest/keywords/refinements/list/) (`pinterest.list.keyword_refinements`): $0.0035 per call · about 40 results per page
+- [Alibaba.com search suggestions](https://okdata.online/apis/alibaba_intl/keywords/related/) (`alibaba_intl.related.keywords`): $0.007 per call · about 10 results per page
+- [Pinduoduo search suggestions](https://okdata.online/apis/pinduoduo/keywords/related/) (`pinduoduo.related.keywords`): $0.007 per call · about 20 results per page

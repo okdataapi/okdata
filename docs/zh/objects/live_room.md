@@ -43,14 +43,16 @@
 
 ## 返回 LiveRoom 的接口
 
-- [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get/) (`douyin.live.rooms.get`): $0.002/次
-- [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get/) (`douyin.live.users.get`): $0.004/次
-- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/) (`kuaishou.live.users.get`): $0.002/次
-- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/) (`kuaishou.live.rooms.trending`): $0.002/次 · 每页约 50 条结果
-- [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/) (`wechat_channels.live.users.get`): $0.02/次
-- [B站直播间信息](https://okdata.online/zh/apis/bilibili/live/rooms/get/) (`bilibili.live.rooms.get`): $0.002/次
-- [B站用户开播状态](https://okdata.online/zh/apis/bilibili/live/users/get/) (`bilibili.live.users.get`): $0.002/次
-- [TikTok 账号开播状态](https://okdata.online/zh/apis/tiktok/live/users/get/) (`tiktok.live.users.get`): $0.002/次
-- [Twitch 主播开播状态](https://okdata.online/zh/apis/twitch/live/users/get/) (`twitch.live.users.get`): $0.004/次
-- [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/) (`wechat_channels.live.rooms.get`): $0.02/次
-- [抖音直播搜索](https://okdata.online/zh/apis/douyin/live/rooms/search/) (`douyin.live.rooms.search`): $0.058/次 · 每页约 10 条结果
+- [TikTok 直播搜索](https://okdata.online/zh/apis/tiktok/live/rooms/search/) (`tiktok.search.live_rooms`): $0.0025/次 · 每页约 20 条结果
+- [X 账号直播状态](https://okdata.online/zh/apis/x/live/users/get/) (`x.get.user_live`): $0.0025/次
+- [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get/) (`douyin.live.rooms.get`): $0.0025/次
+- [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get/) (`douyin.live.users.get`): $0.005/次
+- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/) (`kuaishou.live.users.get`): $0.0025/次
+- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/) (`kuaishou.live.rooms.trending`): $0.0025/次 · 每页约 50 条结果
+- [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/) (`wechat_channels.live.users.get`): $0.022/次
+- [B站直播间信息](https://okdata.online/zh/apis/bilibili/live/rooms/get/) (`bilibili.live.rooms.get`): $0.0025/次
+- [B站用户开播状态](https://okdata.online/zh/apis/bilibili/live/users/get/) (`bilibili.live.users.get`): $0.0025/次
+- [TikTok 账号开播状态](https://okdata.online/zh/apis/tiktok/live/users/get/) (`tiktok.live.users.get`): $0.0025/次
+- [Twitch 主播开播状态](https://okdata.online/zh/apis/twitch/live/users/get/) (`twitch.live.users.get`): $0.005/次
+- [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/) (`wechat_channels.live.rooms.get`): $0.022/次
+- [拼多多直播间榜](https://okdata.online/zh/apis/pinduoduo/live/rooms/list/) (`pinduoduo.list.live_rooms`): $0.06/次 · 每页约 16 条结果

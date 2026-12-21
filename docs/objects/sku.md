@@ -20,6 +20,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Sku
 
-- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/) (`douyin_shop.products.skus.list`): $0.072 per call · about 8 results per page
-- [Amazon product offers](https://okdata.online/apis/amazon/products/offers/list/) (`amazon.products.offers.list`): $0.012 per call · about 10 results per page
-- [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/) (`amazon.products.stock.get`): $0.012 per call
+- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/) (`douyin_shop.products.skus.list`): $0.095 per call · about 8 results per page
+- [Amazon product offers](https://okdata.online/apis/amazon/products/offers/list/) (`amazon.products.offers.list`): $0.016 per call · about 10 results per page
+- [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/) (`amazon.products.stock.get`): $0.016 per call

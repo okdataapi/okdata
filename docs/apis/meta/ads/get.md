@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/meta/ads/get/
 
-- **Endpoint**: `GET /v1/meta/ads/get`
-- **ID**: `meta.ads.get`
-- **Price**: $0.004 per call
+- **Endpoint**: `GET /v1/meta/get/ad`
+- **ID**: `meta.get.ad`
+- **Price**: $0.005 per call
 - **Returns**: one Ad object (`data.item`)
 - **Status**: preview
 - **Good for**: Ad intelligence, Competitor monitoring
 
 ## Price
 
-One call costs $0.004 and returns one ad. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one ad. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -55,7 +55,7 @@ Each item is a [Ad](https://okdata.online/docs/objects/ad/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/meta/ads/get" \
+curl -G "https://api.okdata.online/v1/meta/get/ad" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=744979408183770'
 ```
@@ -67,7 +67,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/meta/ads/get",
+    "https://api.okdata.online/v1/meta/get/ad",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "744979408183770"},
     timeout=60,
@@ -84,7 +84,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/meta/ads/get');
+const url = new URL('https://api.okdata.online/v1/meta/get/ad');
 url.searchParams.set('id', "744979408183770");
 
 const res = await fetch(url, {
@@ -106,7 +106,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "meta.ads.get",
+    "capability": "meta.get.ad",
     "id": "744979408183770"
   }
 }
@@ -152,12 +152,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "meta.ads.get",
+    "capability": "meta.get.ad",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -175,7 +175,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Meta Ad Library ad detail API cost?
 
-One call costs $0.004 and returns one ad. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one ad. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -195,5 +195,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Meta Ad Library endpoints
 
-- [Meta Ad Library search](https://okdata.online/apis/meta/ads/search/): $0.004 per call · about 30 ads per page
-- [Meta advertiser ads](https://okdata.online/apis/meta/advertisers/ads/list/): $0.004 per call · about 30 ads per page
+- [Meta Ad Library search](https://okdata.online/apis/meta/ads/search/): $0.005 per call · about 30 ads per page
+- [Meta advertiser ads](https://okdata.online/apis/meta/advertisers/ads/list/): $0.005 per call · about 30 ads per page
+- [Meta advertiser search](https://okdata.online/apis/meta/advertisers/search/): $0.005 per call · about 15 advertisers per page
+- [Meta ad video transcript](https://okdata.online/apis/meta/ads/transcript/get/): $0.005 per call

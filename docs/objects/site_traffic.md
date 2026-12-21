@@ -28,6 +28,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a SiteTraffic
 
-- [Website traffic](https://okdata.online/apis/similarweb/sites/get/) (`similarweb.sites.get`): $0.003 per call
-- [Website audience](https://okdata.online/apis/similarweb/sites/audience/get/) (`similarweb.sites.audience.get`): $0.003 per call
-- [Similar websites](https://okdata.online/apis/similarweb/sites/competitors/list/) (`similarweb.sites.competitors.list`): $0.003 per call · about 20 results per page
+- [Website traffic](https://okdata.online/apis/similarweb/sites/get/) (`similarweb.sites.get`): $0.0035 per call
+- [Website audience](https://okdata.online/apis/similarweb/sites/audience/get/) (`similarweb.sites.audience.get`): $0.0035 per call
+- [Similar websites](https://okdata.online/apis/similarweb/sites/competitors/list/) (`similarweb.sites.competitors.list`): $0.0035 per call · about 20 results per page

@@ -23,4 +23,5 @@
 
 ## 返回 ShippingQuote 的接口
 
-- [1688 运费](https://okdata.online/zh/apis/alibaba_1688/products/shipping/get/) (`alibaba_1688.products.shipping.get`): $0.029/次
+- [1688 运费](https://okdata.online/zh/apis/alibaba_1688/products/shipping/get/) (`alibaba_1688.products.shipping.get`): $0.035/次
+- [阿里巴巴国际站运费估算](https://okdata.online/zh/apis/alibaba_intl/products/shipping/get/) (`alibaba_intl.get.product_shipping`): $0.035/次

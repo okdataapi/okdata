@@ -17,4 +17,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Danmaku
 
-- [Bilibili danmaku](https://okdata.online/apis/bilibili/videos/danmaku/list/) (`bilibili.videos.danmaku.list`): $0.058 per call · about 20 results per page
+- [Bilibili danmaku](https://okdata.online/apis/bilibili/videos/danmaku/list/) (`bilibili.list.video_danmaku`): $0.075 per call

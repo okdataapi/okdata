@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/etsy/shops/get`
 - **ID**：`etsy.shops.get`
-- **价格**：$0.003/次
+- **价格**：$0.0035/次
 - **返回**：一个 Shop 对象（`data.item`）
 - **状态**：预览
 - **适合**：竞品监控
 
 ## 价格
 
-每次调用 $0.003，返回一个结果。查 1,000 次共 $3.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一个结果。查 1,000 次共 $3.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -134,9 +134,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "etsy.shops.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -154,7 +154,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Etsy 店铺资料接口多少钱？
 
-每次调用 $0.003，返回一个结果。查 1,000 次共 $3.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一个结果。查 1,000 次共 $3.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要Etsy账号、Cookie 或扫码登录吗？
 
@@ -170,6 +170,6 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Etsy的其他接口
 
-- [Etsy 商品搜索](https://okdata.online/zh/apis/etsy/products/search/)：$0.003/次 · 每页约 20 个商品
-- [Etsy 商品详情](https://okdata.online/zh/apis/etsy/products/get/)：$0.003/次
-- [Etsy 店铺评价](https://okdata.online/zh/apis/etsy/shops/reviews/list/)：$0.003/次 · 每页约 20 条评价
+- [Etsy 商品搜索](https://okdata.online/zh/apis/etsy/products/search/)：$0.0035/次 · 每页约 20 个商品
+- [Etsy 商品详情](https://okdata.online/zh/apis/etsy/products/get/)：$0.0035/次
+- [Etsy 店铺评价](https://okdata.online/zh/apis/etsy/shops/reviews/list/)：$0.0035/次 · 每页约 20 条评价

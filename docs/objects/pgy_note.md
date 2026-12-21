@@ -45,4 +45,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a PgyNote
 
-- [Xiaohongshu PGY note figures](https://okdata.online/apis/xiaohongshu/pgy/notes/get/) (`xiaohongshu.pgy.notes.get`): $0.04 per call
+- [Xiaohongshu PGY note figures](https://okdata.online/apis/xiaohongshu/pgy/notes/get/) (`xiaohongshu.get.pgy_note`): $0.045 per call

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/naver/posts/comments/list/
 
 - **Endpoint**: `GET /v1/naver/posts/comments/list`
 - **ID**: `naver.posts.comments.list`
-- **Price**: $0.042 per call · about 20 comments per page
+- **Price**: $0.06 per call · about 20 comments per page
 - **Returns**: a page of about 20 comments (`data.items`, Comment objects)
 - **Status**: preview
 - **Good for**: Word of mouth
 
 ## Price
 
-One call costs $0.042 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $2.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $3.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -148,9 +148,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "naver.posts.comments.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.042",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.958"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -168,11 +168,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Naver blog post comments API cost?
 
-One call costs $0.042 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $2.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $3.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.042.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.06.
 
 ### Do I need a Naver account, cookies or a QR login?
 
@@ -188,5 +188,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Naver endpoints
 
-- [Naver blog search](https://okdata.online/apis/naver/posts/search/): $0.003 per call · about 10 posts per page
-- [Naver blog post details](https://okdata.online/apis/naver/posts/get/): $0.003 per call
+- [Naver blog search](https://okdata.online/apis/naver/posts/search/): $0.0035 per call · about 10 posts per page
+- [Naver blog post details](https://okdata.online/apis/naver/posts/get/): $0.0035 per call

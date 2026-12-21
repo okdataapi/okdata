@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/threads/posts/get/
 
-- **Endpoint**: `GET /v1/threads/posts/get`
-- **ID**: `threads.posts.get`
-- **Price**: $0.004 per call
+- **Endpoint**: `GET /v1/threads/get/post`
+- **ID**: `threads.get.post`
+- **Price**: $0.005 per call
 - **Returns**: one Post object (`data.item`)
 - **Status**: preview
 - **Good for**: Content research, Competitor monitoring
 
 ## Price
 
-One call costs $0.004 and returns one post. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one post. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -51,7 +51,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/threads/posts/get" \
+curl -G "https://api.okdata.online/v1/threads/get/post" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=3734981665899734318'
 ```
@@ -63,7 +63,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/threads/posts/get",
+    "https://api.okdata.online/v1/threads/get/post",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "3734981665899734318"},
     timeout=60,
@@ -80,7 +80,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/threads/posts/get');
+const url = new URL('https://api.okdata.online/v1/threads/get/post');
 url.searchParams.set('id', "3734981665899734318");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "threads.posts.get",
+    "capability": "threads.get.post",
     "id": "3734981665899734318"
   }
 }
@@ -149,12 +149,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "threads.posts.get",
+    "capability": "threads.get.post",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -175,7 +175,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Threads post detail API cost?
 
-One call costs $0.004 and returns one post. 1,000 lookups cost $4.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one post. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -195,10 +195,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Threads endpoints
 
-- [Threads post search](https://okdata.online/apis/threads/posts/search/): $0.004 per call · about 20 posts per page
-- [Threads account posts](https://okdata.online/apis/threads/users/posts/list/): $0.004 per call · about 25 posts per page
-- [Threads post replies](https://okdata.online/apis/threads/posts/comments/list/): $0.004 per call · about 20 comments per page
-- [Threads profile](https://okdata.online/apis/threads/users/get/): $0.004 per call
-- [Threads account search](https://okdata.online/apis/threads/users/search/): $0.004 per call · about 20 accounts per page
-- [Threads trending now](https://okdata.online/apis/threads/trends/list/): $0.0013 per call · about 15 board entries per page
-- [Threads topic posts](https://okdata.online/apis/threads/topics/posts/list/): $0.0013 per call · about 10 posts per page
+- [Threads post search](https://okdata.online/apis/threads/posts/search/): $0.005 per call · about 20 posts per page
+- [Threads account posts](https://okdata.online/apis/threads/users/posts/list/): $0.005 per call · about 25 posts per page
+- [Threads post replies](https://okdata.online/apis/threads/posts/comments/list/): $0.005 per call · about 20 comments per page
+- [Threads profile](https://okdata.online/apis/threads/users/get/): $0.005 per call
+- [Threads account search](https://okdata.online/apis/threads/users/search/): $0.005 per call · about 20 accounts per page
+- [Threads trending now](https://okdata.online/apis/threads/trends/list/): $0.0025 per call · about 15 board entries per page
+- [Threads topic posts](https://okdata.online/apis/threads/topics/posts/list/): $0.0025 per call · about 10 posts per page

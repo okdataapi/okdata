@@ -4,11 +4,11 @@
 
 Canonical page: https://okdata.online/apis/apple_podcasts/
 
-1 endpoint, $0.014 per call. Region: Global. No Apple Podcasts login or cookies needed.
+1 endpoint, $0.016 per call. Region: Global. No Apple Podcasts login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [Apple Podcasts episode transcript](https://okdata.online/apis/apple_podcasts/episodes/transcript/get/) | `apple_podcasts.episodes.transcript.get` | Transcript | $0.014 per call |
+| [Apple Podcasts episode transcript](https://okdata.online/apis/apple_podcasts/episodes/transcript/get/) | `apple_podcasts.episodes.transcript.get` | Transcript | $0.016 per call |
 
 ## Good for
 

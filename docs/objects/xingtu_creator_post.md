@@ -28,4 +28,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a XingtuCreatorPost
 
-- [Douyin Xingtu creator videos](https://okdata.online/apis/douyin/xingtu/creators/videos/list/) (`douyin.xingtu.creators.videos.list`): $0.004 per call · about 20 videos per page
+- [Douyin Xingtu creator videos](https://okdata.online/apis/douyin/xingtu/creators/videos/list/) (`douyin.list.xingtu_creator_videos`): $0.005 per call · about 20 videos per page
+- [Douyin Xingtu creator converting videos](https://okdata.online/apis/douyin/xingtu/creators/conversion_videos/list/) (`douyin.list.xingtu_creator_conversion_videos`): $0.005 per call · about 10 results per page

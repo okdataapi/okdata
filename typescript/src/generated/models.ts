@@ -229,6 +229,35 @@ export interface Band {
   max: number | null;
 }
 
+export interface BoxOffice {
+  /** The film's ID on the platform; the film endpoints take it. */
+  movie_id: string;
+  /** The film's title. */
+  title: string;
+  /** The day, YYYY-MM-DD in Beijing time. */
+  date: string;
+  /** Place on that day's chart, from 1; null in a film's own day-by-day figures. */
+  rank: number | null;
+  /** That day's box office in currency units (yuan); today's is the takings so far. */
+  box_office: number | null;
+  /** ISO currency code. (view=standard and up) */
+  currency?: string | null;
+  /** Share of that day's box office across all films, percent (28.8 means 28.8%). */
+  box_office_share: number | null;
+  /** Shows that day. */
+  shows: number | null;
+  /** Share of all shows that day, percent. (view=standard and up) */
+  show_share?: number | null;
+  /** Seats filled, percent. (view=standard and up) */
+  occupancy?: number | null;
+  /** Box office since release, in currency units, rounded as the platform shows it. */
+  total_box_office: number | null;
+  /** Days since release; 1 is the release day. (view=standard and up) */
+  days_released?: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface BrandBenchmark {
   /** Which brands the average is over: the whole industry, or its top 3, 5, 10, 15 or 30. */
   scope: 'all' | 'top3' | 'top5' | 'top10' | 'top15' | 'top30';
@@ -366,6 +395,53 @@ export interface CommunityMetrics {
   members: number | null;
 }
 
+export interface Company {
+  /** The unified social credit code (统一社会信用代码). */
+  id: string;
+  /** The registered name. */
+  name: string;
+  /** Names it was registered under before. (view=standard and up) */
+  former_names?: string[];
+  /** English name, where registered. (view=standard and up) */
+  english_name?: string | null;
+  /** Registration status, in Chinese as the registry gives it. */
+  status: string | null;
+  /** Company type, in Chinese. (view=standard and up) */
+  type?: string | null;
+  /** The legal representative (法定代表人). */
+  legal_representative: string | null;
+  /** Registered capital as the registry writes it. */
+  registered_capital: string | null;
+  /** Date founded (ISO). */
+  founded_at: string | null;
+  /** End of the business term; null when open-ended. (view=standard and up) */
+  term_end?: string | null;
+  /** Date of the last approval (核准日期). (view=standard and up) */
+  approved_at?: string | null;
+  /** The registering authority. (view=standard and up) */
+  registration_authority?: string | null;
+  /** Registration number (注册号). (view=standard and up) */
+  registration_number?: string | null;
+  /** Organization code (组织机构代码). (view=standard and up) */
+  organization_code?: string | null;
+  /** Taxpayer number. (view=standard and up) */
+  tax_number?: string | null;
+  /** Industry, in Chinese. */
+  industry: string | null;
+  /** Province. (view=standard and up) */
+  province?: string | null;
+  /** City. */
+  city: string | null;
+  /** District. (view=standard and up) */
+  district?: string | null;
+  /** Registered address. (view=standard and up) */
+  address?: string | null;
+  /** Business scope as registered. (view=standard and up) */
+  business_scope?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface ContentShare {
   /** The content category, in the platform's words. */
   name: string;
@@ -476,6 +552,23 @@ export interface FollowerPoint {
   followers: number | null;
 }
 
+export interface IcpRecord {
+  /** The domain asked about. */
+  domain: string;
+  /** The filing number. */
+  icp_number: string | null;
+  /** Site name as filed. */
+  site_name: string | null;
+  /** Who filed it, as the registry shows it. */
+  owner: string | null;
+  /** Owner type: 企业, 个人, 事业单位… */
+  owner_type: string | null;
+  /** When the filing was approved (ISO). (view=standard and up) */
+  approved_at?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface ImageResult {
   /** Place in the list, from 1. */
   rank: number;
@@ -489,6 +582,8 @@ export interface ImageResult {
   page_url: string | null;
   /** The site, by domain. */
   source: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
 }
 
 export interface IndexCreatorMetrics {
@@ -1446,6 +1541,17 @@ export interface ProductMedia {
   ext?: Record<string, unknown>;
 }
 
+export interface ProductSales {
+  /** The product. */
+  product_id: string;
+  /** The product page. */
+  url: string;
+  /** Units paid for in the last 30 days. */
+  sold_30d: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface Question {
   /** Question ID. */
   id: string;
@@ -1503,6 +1609,8 @@ export interface Review {
   likes?: number | null;
   /** Whether the shop marks it as a verified purchase. (view=standard and up) */
   verified_purchase?: boolean | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
 }
 
 export interface SalesCategory {
@@ -1512,6 +1620,21 @@ export interface SalesCategory {
   share: number | null;
   /** Band of the category's sales, in the platform's words. */
   sales_range: string | null;
+}
+
+export interface SearchFilter {
+  /** What to pass back: in the filters parameter, or in the parameter the endpoint names (such as city_id). */
+  id: string;
+  /** What the platform shows for it. */
+  label: string;
+  /** The group it belongs to. */
+  group: string | null;
+  /** The option it sits under, such as a city's province. */
+  parent: string | null;
+  /** Only one option of its group can be given at a time. */
+  exclusive: boolean | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
 }
 
 export interface Segment {
@@ -1534,8 +1657,8 @@ export interface Serp {
   organic: SerpResult[];
   /** Paid results on the page; empty when Google shows none. */
   ads: SerpAd[];
-  /** The AI overview's text, where Google shows one with the page; null when it has none or loads it separately. (view=standard and up) */
-  ai_overview?: string | null;
+  /** The AI overview's text, where Google shows one with the page; null when it has none or loads it separately. */
+  ai_overview: string | null;
   /** "People also ask" questions. */
   related_questions: string[];
   /** "Related searches" at the foot of the page. */
@@ -1635,6 +1758,17 @@ export interface ShopRef {
   url?: string | null;
 }
 
+export interface SiteIndex {
+  /** The domain asked about. */
+  domain: string;
+  /** Pages of the domain in Baidu's index. */
+  indexed_pages: number | null;
+  /** When Baidu was asked (ISO). */
+  checked_at: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface SiteTraffic {
   /** The domain. */
   id: string;
@@ -1704,6 +1838,21 @@ export interface TextBlock {
   end: number | null;
   /** The words read, lines kept. */
   text: string;
+}
+
+export interface TextCheck {
+  /** The text as sent. */
+  text: string;
+  /** True when it has any banned or sensitive word. */
+  flagged: boolean;
+  /** Words platforms ban outright, in order of appearance. */
+  banned_words: string[];
+  /** Words platforms may limit or review, in order of appearance. */
+  sensitive_words: string[];
+  /** The kinds of word found, in Chinese, as the checker names them. (view=standard and up) */
+  categories?: string[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
 }
 
 export interface Topic {

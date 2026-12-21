@@ -4,12 +4,12 @@
 
 网页版：https://okdata.online/zh/apis/twitch/
 
-2 个接口，每次 $0.004。地区：海外。不需要Twitch账号或 Cookie。
+2 个接口，每次 $0.005。地区：海外。不需要Twitch账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [Twitch 剪辑详情](https://okdata.online/zh/apis/twitch/clips/get/) | `twitch.clips.get` | Post | $0.004/次 |
-| [Twitch 主播开播状态](https://okdata.online/zh/apis/twitch/live/users/get/) | `twitch.live.users.get` | LiveRoom | $0.004/次 |
+| [Twitch 剪辑详情](https://okdata.online/zh/apis/twitch/clips/get/) | `twitch.clips.get` | Post | $0.005/次 |
+| [Twitch 主播开播状态](https://okdata.online/zh/apis/twitch/live/users/get/) | `twitch.live.users.get` | LiveRoom | $0.005/次 |
 
 ## 适合做什么
 

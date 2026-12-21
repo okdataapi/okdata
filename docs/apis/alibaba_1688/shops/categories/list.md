@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/alibaba_1688/shops/categories/list/
 
 - **Endpoint**: `GET /v1/alibaba_1688/shops/categories/list`
 - **ID**: `alibaba_1688.shops.categories.list`
-- **Price**: $0.029 per call · about 10 results per page
+- **Price**: $0.035 per call · about 10 results per page
 - **Returns**: a page of about 10 results (`data.items`, ProductCategory objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring
 
 ## Price
 
-One call costs $0.029 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $2.90 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $3.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -137,9 +137,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "alibaba_1688.shops.categories.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -157,11 +157,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the 1688 supplier categories API cost?
 
-One call costs $0.029 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $2.90 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $3.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.029.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.035.
 
 ### Do I need a 1688 account, cookies or a QR login?
 
@@ -177,16 +177,43 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More 1688 endpoints
 
-- [1688 product search](https://okdata.online/apis/alibaba_1688/products/search/): $0.029 per call · about 20 products per page
-- [1688 product details](https://okdata.online/apis/alibaba_1688/products/get/): $0.029 per call
-- [1688 product reviews](https://okdata.online/apis/alibaba_1688/products/reviews/list/): $0.029 per call · about 10 reviews per page
-- [1688 supplier products](https://okdata.online/apis/alibaba_1688/shops/products/list/): $0.029 per call · about 20 products per page
-- [1688 image search](https://okdata.online/apis/alibaba_1688/products/search_by_image/): $0.029 per call · about 20 products per page
-- [1688 cross-border product search](https://okdata.online/apis/alibaba_1688/cross_border/products/search/): $0.029 per call · about 20 products per page
-- [1688 cross-border image search](https://okdata.online/apis/alibaba_1688/cross_border/products/search_by_image/): $0.029 per call · about 20 products per page
-- [1688 factory search](https://okdata.online/apis/alibaba_1688/factories/search/): $0.029 per call · about 20 results per page
-- [1688 categories](https://okdata.online/apis/alibaba_1688/categories/list/): $0.029 per call · about 52 results per page
-- [1688 category products](https://okdata.online/apis/alibaba_1688/categories/products/list/): $0.029 per call · about 20 products per page
-- [1688 supplier profile](https://okdata.online/apis/alibaba_1688/shops/get/): $0.029 per call
-- [1688 shipping fee](https://okdata.online/apis/alibaba_1688/products/shipping/get/): $0.029 per call
-- [1688 product detail images](https://okdata.online/apis/alibaba_1688/products/detail_images/get/): $0.029 per call
+- [1688 product search](https://okdata.online/apis/alibaba_1688/products/search/): $0.035 per call · about 20 products per page
+- [1688 product details](https://okdata.online/apis/alibaba_1688/products/get/): $0.035 per call
+- [1688 product reviews](https://okdata.online/apis/alibaba_1688/products/reviews/list/): $0.035 per call · about 10 reviews per page
+- [1688 supplier products](https://okdata.online/apis/alibaba_1688/shops/products/list/): $0.035 per call · about 20 products per page
+- [1688 image search](https://okdata.online/apis/alibaba_1688/products/search_by_image/): $0.035 per call · about 20 products per page
+- [1688 cross-border product search](https://okdata.online/apis/alibaba_1688/cross_border/products/search/): $0.035 per call · about 20 products per page
+- [1688 cross-border image search](https://okdata.online/apis/alibaba_1688/cross_border/products/search_by_image/): $0.035 per call · about 20 products per page
+- [1688 factory search](https://okdata.online/apis/alibaba_1688/factories/search/): $0.035 per call · about 20 results per page
+- [1688 categories](https://okdata.online/apis/alibaba_1688/categories/list/): $0.035 per call · about 52 results per page
+- [1688 category products](https://okdata.online/apis/alibaba_1688/categories/products/list/): $0.035 per call · about 20 products per page
+- [1688 supplier profile](https://okdata.online/apis/alibaba_1688/shops/get/): $0.035 per call
+- [1688 shipping fee](https://okdata.online/apis/alibaba_1688/products/shipping/get/): $0.035 per call
+- [1688 image upload (for image search)](https://okdata.online/apis/alibaba_1688/images/upload/): $0.035 per call
+- [1688 product detail images](https://okdata.online/apis/alibaba_1688/products/detail_images/get/): $0.035 per call
+- [1688 top seller rankings](https://okdata.online/apis/alibaba_1688/shops/rankings/list/): $0.06 per call · about 50 results per page
+- [1688 top seller ranking categories](https://okdata.online/apis/alibaba_1688/shops/rankings/categories/list/): $0.007 per call · about 340 results per page
+- [1688 dropshipping picks](https://okdata.online/apis/alibaba_1688/dropship/products/search/): $0.06 per call · about 50 products per page
+- [1688 cross-border picks](https://okdata.online/apis/alibaba_1688/cross_border/products/list/): $0.028 per call · about 30 products per page
+- [1688 cross-border feed](https://okdata.online/apis/alibaba_1688/cross_border/recommendations/list/): $0.06 per call · about 30 products per page
+- [1688 dropshipping filters](https://okdata.online/apis/alibaba_1688/dropship/filters/list/): $0.007 per call · about 34 results per page
+- [1688 dropshipping categories](https://okdata.online/apis/alibaba_1688/dropship/categories/list/): $0.007 per call · about 30 results per page
+- [1688 wholesale picks](https://okdata.online/apis/alibaba_1688/wholesale/products/search/): $0.012 per call · about 50 products per page
+- [1688 procurement mall categories](https://okdata.online/apis/alibaba_1688/mall/categories/list/): $0.007 per call · about 173 results per page
+- [1688 procurement mall products](https://okdata.online/apis/alibaba_1688/mall/products/list/): $0.06 per call · about 20 products per page
+- [1688 expert choice categories](https://okdata.online/apis/alibaba_1688/expert/categories/list/): $0.007 per call · about 1288 results per page
+- [1688 expert choice](https://okdata.online/apis/alibaba_1688/expert/products/list/): $0.06 per call · about 10 products per page
+- [1688 strict selection categories](https://okdata.online/apis/alibaba_1688/strict/categories/list/): $0.007 per call · about 24 results per page
+- [1688 strict selection](https://okdata.online/apis/alibaba_1688/strict/products/list/): $0.06 per call · about 50 products per page
+- [1688 flash sample deals](https://okdata.online/apis/alibaba_1688/samples/products/list/): $0.06 per call · about 10 products per page
+- [1688 factory profile](https://okdata.online/apis/alibaba_1688/factories/get/): $0.0035 per call
+- [1688 factory reviews](https://okdata.online/apis/alibaba_1688/factories/reviews/list/): $0.035 per call · about 10 reviews per page
+- [1688 gold manufacturers](https://okdata.online/apis/alibaba_1688/factories/gold/list/): $0.06 per call · about 20 results per page
+- [1688 gold manufacturer categories](https://okdata.online/apis/alibaba_1688/factories/gold/categories/list/): $0.007 per call · about 40 results per page
+- [1688 factory rankings](https://okdata.online/apis/alibaba_1688/factories/rankings/list/): $0.06 per call · about 20 results per page
+- [1688 factory ranking list](https://okdata.online/apis/alibaba_1688/factories/rankings/categories/list/): $0.007 per call · about 28 results per page
+- [1688 recommended factories](https://okdata.online/apis/alibaba_1688/factories/recommended/list/): $0.06 per call · about 20 results per page
+- [1688 factory filters](https://okdata.online/apis/alibaba_1688/factories/filters/list/): $0.007 per call · about 450 results per page
+- [1688 similar factories](https://okdata.online/apis/alibaba_1688/factories/similar/list/): $0.06 per call · about 15 results per page
+- [1688 must-buy shops](https://okdata.online/apis/alibaba_1688/shops/picks/list/): $0.06 per call · about 12 results per page
+- [1688 must-buy shop categories](https://okdata.online/apis/alibaba_1688/shops/picks/categories/list/): $0.007 per call · about 2322 results per page

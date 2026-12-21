@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/meta/advertisers/ads/list/
 
-- **Endpoint**: `GET /v1/meta/advertisers/ads/list`
-- **ID**: `meta.advertisers.ads.list`
-- **Price**: $0.004 per call · about 30 ads per page
+- **Endpoint**: `GET /v1/meta/list/advertiser_ads`
+- **ID**: `meta.list.advertiser_ads`
+- **Price**: $0.005 per call · about 30 ads per page
 - **Returns**: a page of about 30 ads (`data.items`, Ad objects)
 - **Status**: preview
 - **Good for**: Ad intelligence, Competitor monitoring
 
 ## Price
 
-One call costs $0.004 and returns one page of about 30 ads. Collecting 1,000 ads takes about 34 calls, $0.136 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 30 ads. Collecting 1,000 ads takes about 34 calls, $0.17 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -59,7 +59,7 @@ Each item is a [Ad](https://okdata.online/docs/objects/ad/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/meta/advertisers/ads/list" \
+curl -G "https://api.okdata.online/v1/meta/list/advertiser_ads" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=30147264485'
 ```
@@ -71,7 +71,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/meta/advertisers/ads/list",
+    "https://api.okdata.online/v1/meta/list/advertiser_ads",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "30147264485"},
     timeout=60,
@@ -88,7 +88,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/meta/advertisers/ads/list');
+const url = new URL('https://api.okdata.online/v1/meta/list/advertiser_ads');
 url.searchParams.set('id', "30147264485");
 
 const res = await fetch(url, {
@@ -111,7 +111,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "meta.advertisers.ads.list",
+    "capability": "meta.list.advertiser_ads",
     "id": "30147264485"
   }
 }
@@ -165,12 +165,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "meta.advertisers.ads.list",
+    "capability": "meta.list.advertiser_ads",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -188,11 +188,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Meta advertiser ads API cost?
 
-One call costs $0.004 and returns one page of about 30 ads. Collecting 1,000 ads takes about 34 calls, $0.136 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 30 ads. Collecting 1,000 ads takes about 34 calls, $0.17 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.004.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.005.
 
 ### Do I need a Meta Ad Library account, cookies or a QR login?
 
@@ -208,5 +208,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Meta Ad Library endpoints
 
-- [Meta Ad Library search](https://okdata.online/apis/meta/ads/search/): $0.004 per call · about 30 ads per page
-- [Meta Ad Library ad detail](https://okdata.online/apis/meta/ads/get/): $0.004 per call
+- [Meta Ad Library search](https://okdata.online/apis/meta/ads/search/): $0.005 per call · about 30 ads per page
+- [Meta Ad Library ad detail](https://okdata.online/apis/meta/ads/get/): $0.005 per call
+- [Meta advertiser search](https://okdata.online/apis/meta/advertisers/search/): $0.005 per call · about 15 advertisers per page
+- [Meta ad video transcript](https://okdata.online/apis/meta/ads/transcript/get/): $0.005 per call

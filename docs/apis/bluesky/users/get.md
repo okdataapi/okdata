@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/bluesky/users/get/
 
 - **Endpoint**: `GET /v1/bluesky/users/get`
 - **ID**: `bluesky.users.get`
-- **Price**: $0.001 per call
+- **Price**: $0.0025 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-One call costs $0.001 and returns one account. 1,000 lookups cost $1.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one account. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -138,9 +138,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "bluesky.users.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.001",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.999"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -158,7 +158,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Bluesky profile API cost?
 
-One call costs $0.001 and returns one account. 1,000 lookups cost $1.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one account. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -178,7 +178,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Bluesky endpoints
 
-- [Bluesky account search](https://okdata.online/apis/bluesky/users/search/): $0.001 per call · about 25 accounts per page
-- [Bluesky account posts](https://okdata.online/apis/bluesky/users/posts/list/): $0.001 per call · about 30 posts per page
-- [Bluesky post](https://okdata.online/apis/bluesky/posts/get/): $0.001 per call
-- [Bluesky post replies](https://okdata.online/apis/bluesky/posts/comments/list/): $0.001 per call · about 200 comments per page
+- [Bluesky account search](https://okdata.online/apis/bluesky/users/search/): $0.0025 per call · about 25 accounts per page
+- [Bluesky account posts](https://okdata.online/apis/bluesky/users/posts/list/): $0.0025 per call · about 30 posts per page
+- [Bluesky post](https://okdata.online/apis/bluesky/posts/get/): $0.0025 per call
+- [Bluesky post replies](https://okdata.online/apis/bluesky/posts/comments/list/): $0.0025 per call · about 200 comments per page

@@ -4,22 +4,23 @@
 
 网页版：https://okdata.online/zh/apis/zhihu/answers/comments/list/
 
-- **接口**：`GET /v1/zhihu/answers/comments/list`
-- **ID**：`zhihu.answers.comments.list`
-- **价格**：$0.002/次 · 每页约 10 条评论
+- **接口**：`GET /v1/zhihu/list/answer_comments`
+- **ID**：`zhihu.list.answer_comments`
+- **价格**：$0.0025/次 · 每页约 10 条评论
 - **返回**：一页约 10 条评论（`data.items`，Comment 对象）
 - **状态**：预览
 - **适合**：口碑分析
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 10 条评论。抓 1,000 条评论大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 10 条评论。抓 1,000 条评论大约要 100 次调用，合计 $0.25。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
 | `id` | string | 是 |  | 回答 ID（一串数字）：链接里 /answer/ 后面的数字。（例：`2509154330`） |
+| `sort` | string: hot / latest | 否 |  | 按热度（默认）或按时间从新到旧。 |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
@@ -48,7 +49,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/zhihu/answers/comments/list" \
+curl -G "https://api.okdata.online/v1/zhihu/list/answer_comments" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=2509154330'
 ```
@@ -60,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/zhihu/answers/comments/list",
+    "https://api.okdata.online/v1/zhihu/list/answer_comments",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "2509154330"},
     timeout=60,
@@ -77,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/zhihu/answers/comments/list');
+const url = new URL('https://api.okdata.online/v1/zhihu/list/answer_comments');
 url.searchParams.set('id', "2509154330");
 
 const res = await fetch(url, {
@@ -100,7 +101,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "zhihu.answers.comments.list",
+    "capability": "zhihu.list.answer_comments",
     "id": "2509154330"
   }
 }
@@ -146,12 +147,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "zhihu.answers.comments.list",
+    "capability": "zhihu.list.answer_comments",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -169,11 +170,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 知乎回答评论接口多少钱？
 
-每次调用 $0.002，返回一页，约 10 条评论。抓 1,000 条评论大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 10 条评论。抓 1,000 条评论大约要 100 次调用，合计 $0.25。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要知乎账号、Cookie 或扫码登录吗？
 
@@ -189,20 +190,23 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 知乎的其他接口
 
-- [知乎内容搜索](https://okdata.online/zh/apis/zhihu/posts/search/)：$0.002/次 · 每页约 20 条帖子
-- [知乎问题回答](https://okdata.online/zh/apis/zhihu/questions/answers/list/)：$0.002/次 · 每页约 20 条帖子
-- [知乎问题详情](https://okdata.online/zh/apis/zhihu/questions/get/)：$0.002/次
-- [知乎回答详情](https://okdata.online/zh/apis/zhihu/answers/get/)：$0.002/次
-- [知乎评论回复](https://okdata.online/zh/apis/zhihu/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
-- [知乎文章详情](https://okdata.online/zh/apis/zhihu/articles/get/)：$0.002/次
-- [知乎专栏文章列表](https://okdata.online/zh/apis/zhihu/columns/articles/list/)：$0.002/次 · 每页约 20 篇文章
-- [知乎想法详情](https://okdata.online/zh/apis/zhihu/pins/get/)：$0.002/次
-- [知乎热榜](https://okdata.online/zh/apis/zhihu/trends/list/)：$0.002/次 · 每页约 30 条榜单
-- [知乎用户资料](https://okdata.online/zh/apis/zhihu/users/get/)：$0.002/次
-- [知乎用户搜索](https://okdata.online/zh/apis/zhihu/users/search/)：$0.002/次 · 每页约 20 个账号
-- [知乎用户粉丝列表](https://okdata.online/zh/apis/zhihu/users/followers/list/)：$0.002/次 · 每页约 20 个账号
-- [知乎用户回答](https://okdata.online/zh/apis/zhihu/users/answers/list/)：$0.002/次 · 每页约 20 条帖子
-- [知乎用户文章](https://okdata.online/zh/apis/zhihu/users/articles/list/)：$0.002/次 · 每页约 20 篇文章
-- [知乎用户想法](https://okdata.online/zh/apis/zhihu/users/pins/list/)：$0.002/次 · 每页约 20 条帖子
-- [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/)：$0.002/次 · 每页约 20 条结果
-- [知乎搜索联想词](https://okdata.online/zh/apis/zhihu/keywords/related/)：$0.02/次 · 每页约 10 条结果
+- [知乎内容搜索](https://okdata.online/zh/apis/zhihu/posts/search/)：$0.0025/次 · 每页约 20 条帖子
+- [知乎问题回答](https://okdata.online/zh/apis/zhihu/questions/answers/list/)：$0.0025/次 · 每页约 20 条帖子
+- [知乎问题详情](https://okdata.online/zh/apis/zhihu/questions/get/)：$0.0025/次
+- [知乎相关问题](https://okdata.online/zh/apis/zhihu/questions/related/list/)：$0.0025/次 · 每页约 5 条帖子
+- [知乎回答详情](https://okdata.online/zh/apis/zhihu/answers/get/)：$0.0025/次
+- [知乎文章详情](https://okdata.online/zh/apis/zhihu/articles/get/)：$0.0025/次
+- [知乎专栏文章列表](https://okdata.online/zh/apis/zhihu/columns/articles/list/)：$0.0025/次 · 每页约 20 篇文章
+- [知乎想法详情](https://okdata.online/zh/apis/zhihu/pins/get/)：$0.0025/次
+- [知乎热榜](https://okdata.online/zh/apis/zhihu/trends/list/)：$0.0025/次 · 每页约 30 条榜单
+- [知乎用户资料](https://okdata.online/zh/apis/zhihu/users/get/)：$0.0025/次
+- [知乎用户搜索](https://okdata.online/zh/apis/zhihu/users/search/)：$0.0025/次 · 每页约 20 个账号
+- [知乎用户回答](https://okdata.online/zh/apis/zhihu/users/answers/list/)：$0.0025/次 · 每页约 20 条帖子
+- [知乎用户文章](https://okdata.online/zh/apis/zhihu/users/articles/list/)：$0.0025/次 · 每页约 20 篇文章
+- [知乎用户想法](https://okdata.online/zh/apis/zhihu/users/pins/list/)：$0.0025/次 · 每页约 20 条帖子
+- [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/)：$0.0025/次 · 每页约 20 条结果
+- [知乎搜索联想词](https://okdata.online/zh/apis/zhihu/keywords/related/)：$0.022/次 · 每页约 10 条结果
+- [知乎用户提问](https://okdata.online/zh/apis/zhihu/users/questions/list/)：$0.06/次 · 每页约 20 条帖子
+- [知乎用户专栏](https://okdata.online/zh/apis/zhihu/users/columns/list/)：$0.06/次 · 每页约 20 条结果
+- [知乎用户收藏夹](https://okdata.online/zh/apis/zhihu/users/collections/list/)：$0.06/次 · 每页约 20 条结果
+- [知乎收藏夹内容](https://okdata.online/zh/apis/zhihu/collections/items/list/)：$0.06/次 · 每页约 20 条帖子

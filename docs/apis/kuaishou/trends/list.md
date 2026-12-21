@@ -4,21 +4,22 @@
 
 Canonical page: https://okdata.online/apis/kuaishou/trends/list/
 
-- **Endpoint**: `GET /v1/kuaishou/trends/list`
-- **ID**: `kuaishou.trends.list`
-- **Price**: $0.002 per call · about 51 board entries per page
+- **Endpoint**: `GET /v1/kuaishou/list/trends`
+- **ID**: `kuaishou.list.trends`
+- **Price**: $0.0025 per call · about 51 board entries per page
 - **Returns**: a page of about 51 board entries (`data.items`, Trend objects)
 - **Status**: preview
 - **Good for**: Trend research
 
 ## Price
 
-One call costs $0.002 and returns one page of about 51 board entries. Collecting 1,000 board entries takes about 20 calls, $0.04 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 51 board entries. Collecting 1,000 board entries takes about 20 calls, $0.05 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
+| `board` | string: hot / entertainment / society / useful / challenge / search | no | `hot` | Which board: hot (the default), entertainment, society, useful (how-tos and tips), challenge (hashtags) or search (most searched). |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
@@ -42,7 +43,7 @@ Each item is a [Trend](https://okdata.online/docs/objects/trend/).
 ### cURL
 
 ```bash
-curl "https://api.okdata.online/v1/kuaishou/trends/list" \
+curl "https://api.okdata.online/v1/kuaishou/list/trends" \
   -H "Authorization: Bearer $OKDATA_API_KEY"
 ```
 
@@ -53,7 +54,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/kuaishou/trends/list",
+    "https://api.okdata.online/v1/kuaishou/list/trends",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={},
     timeout=60,
@@ -70,7 +71,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/kuaishou/trends/list');
+const url = new URL('https://api.okdata.online/v1/kuaishou/list/trends');
 
 const res = await fetch(url, {
   headers: {
@@ -92,7 +93,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "kuaishou.trends.list"
+    "capability": "kuaishou.list.trends"
   }
 }
 ```
@@ -126,12 +127,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "kuaishou.trends.list",
+    "capability": "kuaishou.list.trends",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -149,11 +150,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Kuaishou hot list API cost?
 
-One call costs $0.002 and returns one page of about 51 board entries. Collecting 1,000 board entries takes about 20 calls, $0.04 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 51 board entries. Collecting 1,000 board entries takes about 20 calls, $0.05 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Kuaishou account, cookies or a QR login?
 
@@ -169,18 +170,18 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Kuaishou endpoints
 
-- [Kuaishou video search](https://okdata.online/apis/kuaishou/videos/search/): $0.02 per call · about 10 videos per page
-- [Kuaishou video detail](https://okdata.online/apis/kuaishou/videos/get/): $0.002 per call
-- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/): $0.002 per call · about 10 comments per page
-- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/): $0.002 per call · about 20 comments per page
-- [Kuaishou account profile](https://okdata.online/apis/kuaishou/users/get/): $0.02 per call
-- [Kuaishou account search](https://okdata.online/apis/kuaishou/users/search/): $0.02 per call · about 20 accounts per page
-- [Kuaishou account videos](https://okdata.online/apis/kuaishou/users/videos/list/): $0.02 per call · about 20 videos per page
-- [Kuaishou account live status](https://okdata.online/apis/kuaishou/live/users/get/): $0.002 per call
-- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/): $0.002 per call · about 50 results per page
-- [Kuaishou shopping board: hot products](https://okdata.online/apis/kuaishou/live/products/trending/): $0.002 per call · about 50 products per page
-- [Kuaishou video transcript](https://okdata.online/apis/kuaishou/videos/transcript/get/): $0.044 per call
-- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.002 per call
-- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.002 per call · about 50 board entries per page
-- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/): $0.002 per call · about 50 board entries per page
-- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.002 per call · about 25 results per page
+- [Kuaishou video search](https://okdata.online/apis/kuaishou/videos/search/): $0.022 per call · about 10 videos per page
+- [Kuaishou video detail](https://okdata.online/apis/kuaishou/videos/get/): $0.0025 per call
+- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/): $0.0025 per call · about 20 comments per page
+- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/): $0.0025 per call · about 20 comments per page
+- [Kuaishou account profile](https://okdata.online/apis/kuaishou/users/get/): $0.022 per call
+- [Kuaishou account search](https://okdata.online/apis/kuaishou/users/search/): $0.022 per call · about 20 accounts per page
+- [Kuaishou account videos](https://okdata.online/apis/kuaishou/users/videos/list/): $0.022 per call · about 20 videos per page
+- [Kuaishou account live status](https://okdata.online/apis/kuaishou/live/users/get/): $0.0025 per call
+- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/): $0.0025 per call · about 50 results per page
+- [Kuaishou shopping board: hot products](https://okdata.online/apis/kuaishou/live/products/trending/): $0.0025 per call · about 50 products per page
+- [Kuaishou video transcript](https://okdata.online/apis/kuaishou/videos/transcript/get/): $0.06 per call
+- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.0025 per call
+- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.0025 per call · about 50 board entries per page
+- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/): $0.0025 per call · about 50 board entries per page
+- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.0025 per call · about 25 results per page

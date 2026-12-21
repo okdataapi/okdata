@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/threads/posts/search/
 
-- **Endpoint**: `GET /v1/threads/posts/search`
-- **ID**: `threads.posts.search`
-- **Price**: $0.004 per call · about 20 posts per page
+- **Endpoint**: `GET /v1/threads/search/posts`
+- **ID**: `threads.search.posts`
+- **Price**: $0.005 per call · about 20 posts per page
 - **Returns**: a page of about 20 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research, Trend research
 
 ## Price
 
-One call costs $0.004 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -49,7 +49,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/threads/posts/search" \
+curl -G "https://api.okdata.online/v1/threads/search/posts" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=bitcoin'
 ```
@@ -61,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/threads/posts/search",
+    "https://api.okdata.online/v1/threads/search/posts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "bitcoin"},
     timeout=60,
@@ -78,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/threads/posts/search');
+const url = new URL('https://api.okdata.online/v1/threads/search/posts');
 url.searchParams.set('query', "bitcoin");
 
 const res = await fetch(url, {
@@ -101,7 +101,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "threads.posts.search",
+    "capability": "threads.search.posts",
     "query": "bitcoin"
   }
 }
@@ -156,12 +156,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "threads.posts.search",
+    "capability": "threads.search.posts",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -182,11 +182,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Threads post search API cost?
 
-One call costs $0.004 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.004.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.005.
 
 ### Do I need a Threads account, cookies or a QR login?
 
@@ -202,10 +202,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Threads endpoints
 
-- [Threads post detail](https://okdata.online/apis/threads/posts/get/): $0.004 per call
-- [Threads account posts](https://okdata.online/apis/threads/users/posts/list/): $0.004 per call · about 25 posts per page
-- [Threads post replies](https://okdata.online/apis/threads/posts/comments/list/): $0.004 per call · about 20 comments per page
-- [Threads profile](https://okdata.online/apis/threads/users/get/): $0.004 per call
-- [Threads account search](https://okdata.online/apis/threads/users/search/): $0.004 per call · about 20 accounts per page
-- [Threads trending now](https://okdata.online/apis/threads/trends/list/): $0.0013 per call · about 15 board entries per page
-- [Threads topic posts](https://okdata.online/apis/threads/topics/posts/list/): $0.0013 per call · about 10 posts per page
+- [Threads post detail](https://okdata.online/apis/threads/posts/get/): $0.005 per call
+- [Threads account posts](https://okdata.online/apis/threads/users/posts/list/): $0.005 per call · about 25 posts per page
+- [Threads post replies](https://okdata.online/apis/threads/posts/comments/list/): $0.005 per call · about 20 comments per page
+- [Threads profile](https://okdata.online/apis/threads/users/get/): $0.005 per call
+- [Threads account search](https://okdata.online/apis/threads/users/search/): $0.005 per call · about 20 accounts per page
+- [Threads trending now](https://okdata.online/apis/threads/trends/list/): $0.0025 per call · about 15 board entries per page
+- [Threads topic posts](https://okdata.online/apis/threads/topics/posts/list/): $0.0025 per call · about 10 posts per page

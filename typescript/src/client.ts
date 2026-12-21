@@ -1,5 +1,5 @@
 // The okdata client: options, typed endpoint methods, paging, and the free account routes.
-import { buildPlatforms, ENDPOINTS, type EndpointId, type EndpointTypes, type ListEndpointId, type Platforms } from './generated/endpoints.js';
+import { ALIASES, buildPlatforms, ENDPOINTS, type EndpointId, type EndpointTypes, type ListEndpointId, type Platforms } from './generated/endpoints.js';
 import { ItemPager, Pager, type PageOptions } from './paging.js';
 import { buildRequest, fieldList } from './request.js';
 import { toResult } from './result.js';
@@ -61,9 +61,15 @@ function nonNegativeInt(n: number, name: string): number {
   return n;
 }
 
-const endpointInfo = (id: string): EndpointInfo | undefined => (ENDPOINTS as Record<string, EndpointInfo>)[id];
+const has = (table: object, id: string): boolean => Object.prototype.hasOwnProperty.call(table, id);
 
-// Declaration merging gives the class its generated platform properties (ok.douyin.videos.search ...).
+/** By public id, or by an id an endpoint had before (an alias). */
+function endpointInfo(id: string): EndpointInfo | undefined {
+  const publicId = has(ALIASES, id) ? (ALIASES as Record<string, string>)[id]! : id;
+  return has(ENDPOINTS, publicId) ? (ENDPOINTS as Record<string, EndpointInfo>)[publicId] : undefined;
+}
+
+// Declaration merging gives the class its generated platform properties (ok.douyin.search.videos ...).
 // eslint-disable-next-line @typescript-eslint/no-unsafe-declaration-merging
 export interface OkData extends Platforms {}
 
@@ -71,9 +77,12 @@ export interface OkData extends Platforms {}
  * Client for the okdata API.
  *
  *     const ok = new OkData();                      // reads OKDATA_API_KEY
- *     const page = await ok.douyin.videos.search({ query: '露营装备' });
+ *     const page = await ok.douyin.search.videos({ query: '露营装备' });
  *
- * Every paid call carries an Idempotency-Key, reused by its retries, so a retry is never charged twice.
+ * Methods go by public id; the ids endpoints had before still work as aliases (ok.douyin.videos.search).
+ * Every paid call carries an Idempotency-Key that its retries reuse, so a retry that gets the stored
+ * result back is not charged again; a retry after the platform failed or timed out is a new call,
+ * charged again if it reaches the platform.
  * Keep keys on a server: a key in a browser bundle is a key anyone can read.
  */
 // eslint-disable-next-line @typescript-eslint/no-unsafe-declaration-merging
@@ -115,7 +124,7 @@ export class OkData {
     return { baseUrl: this.baseUrl, key: this.hasKey ? 'set' : 'missing' };
   }
 
-  /** Any endpoint by id: call('weibo.trends.list'). Ids newer than this SDK work too (GET). */
+  /** Any endpoint by id: call('weibo.list.trends'), or by an alias. Ids newer than this SDK work too (GET). */
   call<K extends EndpointId>(id: K, params: ParamsOf<K>, options?: CallOptions): Promise<ResultOf<K>>;
   call(id: string, params?: Json, options?: CallOptions): Promise<AnyResult>;
   call(id: string, params: object = {}, options?: CallOptions): Promise<AnyResult> {
@@ -177,7 +186,7 @@ export class OkData {
     const req = buildRequest(id, endpointInfo(id), params);
     const idempotencyKey = options.idempotencyKey ?? crypto.randomUUID();
     const body = await send(this.#cfg, {
-      method: req.method, path: req.path, query: req.query, body: req.body, maxPrice: req.maxPrice,
+      method: req.method, path: req.path, query: req.query, body: req.body,
       idempotencyKey, signal: options.signal, timeoutMs: options.timeoutMs,
     });
     return toResult(body as unknown as Envelope, idempotencyKey);
@@ -189,5 +198,5 @@ function checkRequestId(requestId: string): string {
   return requestId;
 }
 
-/** The catalog entry this SDK was generated with, or undefined for an id it does not know. */
+/** The catalog entry this SDK was generated with, by public id or alias; undefined for an id it does not know. */
 export const endpoint = (id: string): EndpointInfo | undefined => endpointInfo(id);

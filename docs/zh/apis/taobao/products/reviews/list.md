@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/taobao/products/reviews/list`
 - **ID**：`taobao.products.reviews.list`
-- **价格**：$0.058/次 · 每页约 20 条评价
+- **价格**：$0.075/次 · 每页约 20 条评价
 - **返回**：一页约 20 条评价（`data.items`，Review 对象）
 - **状态**：预览
 - **适合**：口碑分析、选品定价
 
 ## 价格
 
-每次调用 $0.058，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $2.90。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $3.75。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -44,6 +44,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `images` | string[] \| null | 晒图地址。 |
 | `likes` | integer \| null | 评价的点赞数。 |
 | `verified_purchase` | boolean \| null | 商城是否标为已验证购买。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 请求示例
 
@@ -148,9 +149,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "taobao.products.reviews.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {},
     "cached": false,
@@ -168,11 +169,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 淘宝商品评价接口多少钱？
 
-每次调用 $0.058，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $2.90。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $3.75。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.058 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.075 的调用。
 
 ### 需要淘宝天猫账号、Cookie 或扫码登录吗？
 
@@ -188,9 +189,10 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 淘宝天猫的其他接口
 
-- [淘宝商品搜索](https://okdata.online/zh/apis/taobao/products/search/)：$0.058/次 · 每页约 10 个商品
-- [淘宝商品详情](https://okdata.online/zh/apis/taobao/products/get/)：$0.043/次
-- [淘宝店铺商品](https://okdata.online/zh/apis/taobao/shops/products/list/)：$0.058/次 · 每页约 60 个商品
-- [淘宝店铺信息](https://okdata.online/zh/apis/taobao/shops/get/)：$0.086/次
-- [淘宝商品问大家](https://okdata.online/zh/apis/taobao/products/questions/list/)：$0.043/次 · 每页约 10 条结果
-- [淘宝商品详情图](https://okdata.online/zh/apis/taobao/products/detail_images/get/)：$0.029/次
+- [淘宝商品搜索](https://okdata.online/zh/apis/taobao/products/search/)：$0.075/次 · 每页约 10 个商品
+- [淘宝商品详情](https://okdata.online/zh/apis/taobao/products/get/)：$0.06/次
+- [淘宝店铺商品](https://okdata.online/zh/apis/taobao/shops/products/list/)：$0.075/次 · 每页约 60 个商品
+- [淘宝店铺信息](https://okdata.online/zh/apis/taobao/shops/get/)：$0.095/次
+- [淘宝商品问大家](https://okdata.online/zh/apis/taobao/products/questions/list/)：$0.06/次 · 每页约 10 条结果
+- [淘宝商品详情图](https://okdata.online/zh/apis/taobao/products/detail_images/get/)：$0.035/次
+- [淘宝商品销量](https://okdata.online/zh/apis/taobao/products/sales/get/)：$0.06/次

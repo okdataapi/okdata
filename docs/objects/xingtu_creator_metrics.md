@@ -27,4 +27,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a XingtuCreatorMetrics
 
-- [Douyin Xingtu creator reach](https://okdata.online/apis/douyin/xingtu/creators/metrics/) (`douyin.xingtu.creators.metrics`): $0.004 per call
+- [Douyin Xingtu creator reach](https://okdata.online/apis/douyin/xingtu/creators/metrics/) (`douyin.metrics.xingtu_creator`): $0.005 per call

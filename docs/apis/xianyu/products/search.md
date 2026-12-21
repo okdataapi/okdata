@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/xianyu/products/search/
 
 - **Endpoint**: `GET /v1/xianyu/products/search`
 - **ID**: `xianyu.products.search`
-- **Price**: $0.029 per call · about 10 products per page
+- **Price**: $0.035 per call · about 10 products per page
 - **Returns**: a page of about 10 products (`data.items`, Product objects)
 - **Status**: preview
 - **Good for**: Product research, Trend research
 
 ## Price
 
-One call costs $0.029 and returns one page of about 10 products. Collecting 1,000 products takes about 100 calls, $2.90 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 10 products. Collecting 1,000 products takes about 100 calls, $3.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -153,9 +153,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "xianyu.products.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -173,11 +173,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xianyu listing search API cost?
 
-One call costs $0.029 and returns one page of about 10 products. Collecting 1,000 products takes about 100 calls, $2.90 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 10 products. Collecting 1,000 products takes about 100 calls, $3.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.029.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.035.
 
 ### Do I need a Xianyu (Goofish) account, cookies or a QR login?
 
@@ -193,4 +193,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Xianyu (Goofish) endpoints
 
-- [Xianyu listing details](https://okdata.online/apis/xianyu/products/get/): $0.029 per call
+- [Xianyu listing details](https://okdata.online/apis/xianyu/products/get/): $0.035 per call
+- [Xianyu home feed](https://okdata.online/apis/xianyu/home/products/list/): $0.005 per call · about 20 products per page
+- [Xianyu home channels](https://okdata.online/apis/xianyu/channels/products/list/): $0.06 per call · about 30 products per page

@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/amazon/products/search`
 - **ID**：`amazon.products.search`
-- **价格**：$0.015/次 · 每页约 48 个商品
+- **价格**：$0.022/次 · 每页约 48 个商品
 - **返回**：一页约 48 个商品（`data.items`，Product 对象）
 - **状态**：预览
 - **适合**：选品定价、竞品监控
 
 ## 价格
 
-每次调用 $0.015，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.315。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.462。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -22,6 +22,7 @@
 | `query` | string | 是 |  | 关键词，和在平台搜索框里输入的一样。（例：`portable espresso maker`） |
 | `country` | string: US / GB / DE / FR / IT / ES / NL / BE / PL / SE / CA / MX / BR / AU / JP / IN / SG / AE / SA / TR / EG / CN | 否 | `US` | 哪个国家的亚马逊站：US（amazon.com，默认）、GB（英国站）、DE、JP 等。价格是该站点的币种。 |
 | `sort` | string: relevance / best_sellers / reviews / newest / lowest_price / highest_price | 否 | `relevance` | 亚马逊的排序：相关度（默认）、评论最多、最新，或按价格。best_sellers 仍按关键词搜：在匹配的商品里，上月购买量高的排前面（亚马逊自带的畅销排序会忽略关键词；要看某个品类的畅销榜，用 amazon.bestsellers.list）。 |
+| `discounted_only` | boolean | 否 | `false` | 只要在打折的商品（有高于售价的原价）。 |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
@@ -154,9 +155,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "amazon.products.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.015",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.985"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -174,11 +175,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 亚马逊商品搜索接口多少钱？
 
-每次调用 $0.015，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.315。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.462。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.015 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.022 的调用。
 
 ### 需要亚马逊账号、Cookie 或扫码登录吗？
 
@@ -194,11 +195,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 亚马逊的其他接口
 
-- [亚马逊商品详情](https://okdata.online/zh/apis/amazon/products/get/)：$0.015/次
-- [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/)：$0.015/次 · 每页约 10 条评价
-- [亚马逊畅销榜](https://okdata.online/zh/apis/amazon/bestsellers/list/)：$0.015/次 · 每页约 50 个商品
-- [亚马逊类目商品](https://okdata.online/zh/apis/amazon/categories/products/list/)：$0.029/次 · 每页约 48 个商品
-- [Amazon 商品卖家报价](https://okdata.online/zh/apis/amazon/products/offers/list/)：$0.012/次 · 每页约 10 条结果
-- [Amazon 卖家在售商品](https://okdata.online/zh/apis/amazon/sellers/products/list/)：$0.02/次 · 每页约 16 个商品
-- [Amazon 商品库存](https://okdata.online/zh/apis/amazon/products/stock/get/)：$0.012/次
-- [Amazon 关键词搜索量](https://okdata.online/zh/apis/amazon/keywords/volume/list/)：$0.025/次 · 每页约 20 条结果
+- [亚马逊商品详情](https://okdata.online/zh/apis/amazon/products/get/)：$0.022/次
+- [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/)：$0.022/次 · 每页约 10 条评价
+- [亚马逊畅销榜](https://okdata.online/zh/apis/amazon/bestsellers/list/)：$0.022/次 · 每页约 50 个商品
+- [亚马逊类目商品](https://okdata.online/zh/apis/amazon/categories/products/list/)：$0.035/次 · 每页约 48 个商品
+- [Amazon 商品卖家报价](https://okdata.online/zh/apis/amazon/products/offers/list/)：$0.016/次 · 每页约 10 条结果
+- [Amazon 卖家在售商品](https://okdata.online/zh/apis/amazon/sellers/products/list/)：$0.022/次 · 每页约 16 个商品
+- [Amazon 商品库存](https://okdata.online/zh/apis/amazon/products/stock/get/)：$0.016/次
+- [Amazon 关键词搜索量](https://okdata.online/zh/apis/amazon/keywords/volume/list/)：$0.028/次 · 每页约 20 条结果

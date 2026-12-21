@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/weibo/ai_answers/get/
 
 - **Endpoint**: `GET /v1/weibo/ai_answers/get`
 - **ID**: `weibo.ai_answers.get`
-- **Price**: $0.002 per call
+- **Price**: $0.0025 per call
 - **Returns**: one Serp object (`data.item`)
 - **Status**: preview
 - **Good for**: Trend research, Word of mouth
 
 ## Price
 
-One call costs $0.002 and returns one serp. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one serp. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -161,9 +161,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "weibo.ai_answers.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -181,7 +181,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Weibo AI search answer API cost?
 
-One call costs $0.002 and returns one serp. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one serp. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Weibo account, cookies or a QR login?
 
@@ -197,20 +197,18 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Weibo endpoints
 
-- [Weibo post search](https://okdata.online/apis/weibo/posts/search/): $0.002 per call · about 10 posts per page
-- [Weibo hot search](https://okdata.online/apis/weibo/trends/list/): $0.002 per call · about 50 board entries per page
-- [Weibo account profile](https://okdata.online/apis/weibo/users/get/): $0.002 per call
-- [Weibo post detail](https://okdata.online/apis/weibo/posts/get/): $0.002 per call
-- [Weibo post comments](https://okdata.online/apis/weibo/posts/comments/list/): $0.002 per call · about 20 comments per page
-- [Weibo comment replies](https://okdata.online/apis/weibo/comments/replies/list/): $0.002 per call · about 20 comments per page
-- [Weibo post likers](https://okdata.online/apis/weibo/posts/likers/list/): $0.002 per call · about 50 accounts per page
-- [Weibo account posts](https://okdata.online/apis/weibo/users/posts/list/): $0.002 per call · about 20 posts per page
-- [Weibo account followers](https://okdata.online/apis/weibo/users/followers/list/): $0.002 per call · about 20 accounts per page
-- [Weibo account search](https://okdata.online/apis/weibo/users/search/): $0.002 per call · about 20 accounts per page
-- [Weibo account videos](https://okdata.online/apis/weibo/users/videos/list/): $0.002 per call · about 20 videos per page
-- [Weibo video transcript](https://okdata.online/apis/weibo/videos/transcript/get/): $0.044 per call
-- [Weibo topic search](https://okdata.online/apis/weibo/topics/search/): $0.002 per call · about 20 results per page
-- [Weibo post reposts](https://okdata.online/apis/weibo/posts/reposts/list/): $0.002 per call · about 20 posts per page
-- [Weibo post search by date](https://okdata.online/apis/weibo/posts/timerange/search/): $0.002 per call · about 10 posts per page
-- [Weibo post video and image files](https://okdata.online/apis/weibo/posts/media/get/): $0.002 per call
-- [Weibo category boards](https://okdata.online/apis/weibo/hotspots/list/): $0.002 per call · about 50 board entries per page
+- [Weibo post search](https://okdata.online/apis/weibo/posts/search/): $0.0025 per call · about 10 posts per page
+- [Weibo hot search](https://okdata.online/apis/weibo/trends/list/): $0.0025 per call · about 50 board entries per page
+- [Weibo account profile](https://okdata.online/apis/weibo/users/get/): $0.0025 per call
+- [Weibo post detail](https://okdata.online/apis/weibo/posts/get/): $0.0025 per call
+- [Weibo post comments](https://okdata.online/apis/weibo/posts/comments/list/): $0.0025 per call · about 20 comments per page
+- [Weibo comment replies](https://okdata.online/apis/weibo/comments/replies/list/): $0.0025 per call · about 20 comments per page
+- [Weibo account posts](https://okdata.online/apis/weibo/users/posts/list/): $0.0025 per call · about 20 posts per page
+- [Weibo account search](https://okdata.online/apis/weibo/users/search/): $0.0025 per call · about 20 accounts per page
+- [Weibo account videos](https://okdata.online/apis/weibo/users/videos/list/): $0.0025 per call · about 20 videos per page
+- [Weibo video transcript](https://okdata.online/apis/weibo/videos/transcript/get/): $0.06 per call
+- [Weibo topic search](https://okdata.online/apis/weibo/topics/search/): $0.0025 per call · about 20 results per page
+- [Weibo post reposts](https://okdata.online/apis/weibo/posts/reposts/list/): $0.0025 per call · about 20 posts per page
+- [Weibo post search by date](https://okdata.online/apis/weibo/posts/timerange/search/): $0.0025 per call · about 10 posts per page
+- [Weibo post video and image files](https://okdata.online/apis/weibo/posts/media/get/): $0.0025 per call
+- [Weibo category boards](https://okdata.online/apis/weibo/hotspots/list/): $0.0025 per call · about 50 board entries per page

@@ -30,11 +30,12 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Job
 
-- [LinkedIn job search](https://okdata.online/apis/linkedin/jobs/search/) (`linkedin.jobs.search`): $0.058 per call · about 10 results per page
-- [LinkedIn job details](https://okdata.online/apis/linkedin/jobs/get/) (`linkedin.jobs.get`): $0.058 per call
-- [LinkedIn company jobs](https://okdata.online/apis/linkedin/companies/jobs/list/) (`linkedin.companies.jobs.list`): $0.058 per call · about 10 results per page
-- [Google Jobs search](https://okdata.online/apis/google/jobs/search/) (`google.jobs.search`): $0.01 per call · about 10 results per page
-- [Glassdoor salaries by job title](https://okdata.online/apis/glassdoor/companies/salaries/list/) (`glassdoor.companies.salaries.list`): $0.003 per call · about 20 results per page
-- [Glassdoor company job openings](https://okdata.online/apis/glassdoor/companies/jobs/list/) (`glassdoor.companies.jobs.list`): $0.003 per call · about 20 results per page
-- [Indeed job search](https://okdata.online/apis/indeed/jobs/search/) (`indeed.jobs.search`): $0.003 per call · about 15 results per page
-- [Indeed salaries by job title](https://okdata.online/apis/indeed/companies/salaries/list/) (`indeed.companies.salaries.list`): $0.003 per call · about 20 results per page
+- [LinkedIn job search](https://okdata.online/apis/linkedin/jobs/search/) (`linkedin.search.jobs`): $0.075 per call · about 10 results per page
+- [LinkedIn job details](https://okdata.online/apis/linkedin/jobs/get/) (`linkedin.jobs.get`): $0.075 per call
+- [LinkedIn company jobs](https://okdata.online/apis/linkedin/companies/jobs/list/) (`linkedin.companies.jobs.list`): $0.075 per call · about 10 results per page
+- [Google Jobs search](https://okdata.online/apis/google/jobs/search/) (`google.jobs.search`): $0.012 per call · about 10 results per page
+- [Glassdoor salaries by job title](https://okdata.online/apis/glassdoor/companies/salaries/list/) (`glassdoor.companies.salaries.list`): $0.0035 per call · about 20 results per page
+- [Glassdoor company job openings](https://okdata.online/apis/glassdoor/companies/jobs/list/) (`glassdoor.companies.jobs.list`): $0.0035 per call · about 20 results per page
+- [Indeed job search](https://okdata.online/apis/indeed/jobs/search/) (`indeed.jobs.search`): $0.0035 per call · about 15 results per page
+- [Upwork job details](https://okdata.online/apis/upwork/jobs/get/) (`upwork.get.job`): $0.0025 per call
+- [Upwork job search](https://okdata.online/apis/upwork/jobs/search/) (`upwork.search.jobs`): $0.0035 per call · about 20 results per page

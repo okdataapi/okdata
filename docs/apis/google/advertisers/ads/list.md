@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/google/advertisers/ads/list/
 
-- **Endpoint**: `GET /v1/google/advertisers/ads/list`
-- **ID**: `google.advertisers.ads.list`
-- **Price**: $0.004 per call · about 40 ads per page
+- **Endpoint**: `GET /v1/google/list/advertiser_ads`
+- **ID**: `google.list.advertiser_ads`
+- **Price**: $0.005 per call · about 40 ads per page
 - **Returns**: a page of about 40 ads (`data.items`, Ad objects)
 - **Status**: preview
 - **Good for**: Ad intelligence, Competitor monitoring
 
 ## Price
 
-One call costs $0.004 and returns one page of about 40 ads. Collecting 1,000 ads takes about 25 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 40 ads. Collecting 1,000 ads takes about 25 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -57,7 +57,7 @@ Each item is a [Ad](https://okdata.online/docs/objects/ad/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/google/advertisers/ads/list" \
+curl -G "https://api.okdata.online/v1/google/list/advertiser_ads" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=AR17172796163137470465'
 ```
@@ -69,7 +69,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/google/advertisers/ads/list",
+    "https://api.okdata.online/v1/google/list/advertiser_ads",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "AR17172796163137470465"},
     timeout=60,
@@ -86,7 +86,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/google/advertisers/ads/list');
+const url = new URL('https://api.okdata.online/v1/google/list/advertiser_ads');
 url.searchParams.set('id', "AR17172796163137470465");
 
 const res = await fetch(url, {
@@ -109,7 +109,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "google.advertisers.ads.list",
+    "capability": "google.list.advertiser_ads",
     "id": "AR17172796163137470465"
   }
 }
@@ -158,12 +158,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "google.advertisers.ads.list",
+    "capability": "google.list.advertiser_ads",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -181,11 +181,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Google advertiser ads API cost?
 
-One call costs $0.004 and returns one page of about 40 ads. Collecting 1,000 ads takes about 25 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 40 ads. Collecting 1,000 ads takes about 25 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.004.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.005.
 
 ### Do I need a Google account, cookies or a QR login?
 
@@ -201,17 +201,23 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Google endpoints
 
-- [Google Ads Transparency advertiser search](https://okdata.online/apis/google/advertisers/search/): $0.004 per call · about 10 advertisers per page
-- [Google web search](https://okdata.online/apis/google/search/): $0.01 per call
-- [Google News search](https://okdata.online/apis/google/news/search/): $0.005 per call · about 100 results per page
-- [Google Images search](https://okdata.online/apis/google/images/search/): $0.01 per call · about 20 results per page
-- [Google Shopping search](https://okdata.online/apis/google/shopping/search/): $0.01 per call · about 40 products per page
-- [Google Maps place search](https://okdata.online/apis/google/maps/places/search/): $0.005 per call · about 20 results per page
-- [Google Trends trending now](https://okdata.online/apis/google/trends/trending/list/): $0.01 per call · about 100 board entries per page
-- [Google search suggestions](https://okdata.online/apis/google/suggestions/list/): $0.01 per call · about 15 board entries per page
-- [Google Videos search](https://okdata.online/apis/google/videos/search/): $0.01 per call
-- [Google Scholar search](https://okdata.online/apis/google/scholar/search/): $0.01 per call
-- [Google Patents search](https://okdata.online/apis/google/patents/search/): $0.01 per call
-- [Google Jobs search](https://okdata.online/apis/google/jobs/search/): $0.01 per call · about 10 results per page
-- [Google Maps place detail](https://okdata.online/apis/google/maps/places/get/): $0.003 per call
-- [Google Maps reviews](https://okdata.online/apis/google/maps/places/reviews/list/): $0.003 per call · about 20 reviews per page
+- [Google Ads Transparency advertiser search](https://okdata.online/apis/google/advertisers/search/): $0.005 per call · about 10 advertisers per page
+- [Google web search](https://okdata.online/apis/google/search/): $0.012 per call
+- [Google News search](https://okdata.online/apis/google/news/search/): $0.007 per call · about 100 results per page
+- [Google Images search](https://okdata.online/apis/google/images/search/): $0.012 per call · about 20 results per page
+- [Google Shopping search](https://okdata.online/apis/google/shopping/search/): $0.012 per call · about 40 products per page
+- [Google Maps place search](https://okdata.online/apis/google/maps/places/search/): $0.007 per call · about 20 results per page
+- [Google Trends trending now](https://okdata.online/apis/google/trends/trending/list/): $0.012 per call · about 100 board entries per page
+- [Google search suggestions](https://okdata.online/apis/google/suggestions/list/): $0.012 per call · about 15 board entries per page
+- [Google Videos search](https://okdata.online/apis/google/videos/search/): $0.012 per call
+- [Google Scholar search](https://okdata.online/apis/google/scholar/search/): $0.012 per call
+- [Google Patents search](https://okdata.online/apis/google/patents/search/): $0.012 per call
+- [Google Jobs search](https://okdata.online/apis/google/jobs/search/): $0.012 per call · about 10 results per page
+- [Google Maps place detail](https://okdata.online/apis/google/maps/places/get/): $0.0035 per call
+- [Google Maps reviews](https://okdata.online/apis/google/maps/places/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Google ad detail](https://okdata.online/apis/google/ads/get/): $0.005 per call
+- [Google removed ads](https://okdata.online/apis/google/ads/removed/list/): $0.19 per call · about 100 ads per page
+- [Google removed ad detail](https://okdata.online/apis/google/ads/removed/get/): $0.035 per call
+- [Google election ads](https://okdata.online/apis/google/ads/political/list/): $0.016 per call · about 100 ads per page
+- [Google top election advertisers](https://okdata.online/apis/google/advertisers/political/list/): $0.012 per call · about 100 advertisers per page
+- [Google advertiser profile](https://okdata.online/apis/google/advertisers/get/): $0.0035 per call

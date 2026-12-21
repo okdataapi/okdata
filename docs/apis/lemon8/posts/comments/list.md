@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/lemon8/posts/comments/list/
 
 - **Endpoint**: `GET /v1/lemon8/posts/comments/list`
 - **ID**: `lemon8.posts.comments.list`
-- **Price**: $0.004 per call · about 20 comments per page
+- **Price**: $0.005 per call · about 20 comments per page
 - **Returns**: a page of about 20 comments (`data.items`, Comment objects)
 - **Status**: preview
 - **Good for**: Word of mouth
 
 ## Price
 
-One call costs $0.004 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -150,9 +150,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "lemon8.posts.comments.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -170,11 +170,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Lemon8 post comments API cost?
 
-One call costs $0.004 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.004.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.005.
 
 ### Do I need a Lemon8 account, cookies or a QR login?
 
@@ -190,7 +190,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Lemon8 endpoints
 
-- [Lemon8 post search](https://okdata.online/apis/lemon8/posts/search/): $0.002 per call · about 20 posts per page
-- [Lemon8 post detail](https://okdata.online/apis/lemon8/posts/get/): $0.002 per call
-- [Lemon8 hot searches](https://okdata.online/apis/lemon8/trends/list/): $0.002 per call · about 10 board entries per page
-- [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/): $0.002 per call
+- [Lemon8 post search](https://okdata.online/apis/lemon8/posts/search/): $0.0025 per call · about 8 posts per page
+- [Lemon8 post detail](https://okdata.online/apis/lemon8/posts/get/): $0.0025 per call
+- [Lemon8 hot searches](https://okdata.online/apis/lemon8/trends/list/): $0.0025 per call · about 10 board entries per page
+- [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/): $0.0025 per call

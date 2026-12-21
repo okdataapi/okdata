@@ -1,7 +1,6 @@
 // Turns an endpoint id and flat params into the HTTP request the contract wants: GET with query
 // parameters, or POST with a JSON body when a list parameter (ids, keywords) is given to an
-// endpoint that takes one. view, fields and maxPrice ride along; maxPrice becomes X-Max-Price.
-import { maxPriceHeader } from './money.js';
+// endpoint that takes one. view and fields ride along.
 import type { EndpointInfo, View } from './types.js';
 
 export interface HttpRequest {
@@ -9,16 +8,15 @@ export interface HttpRequest {
   path: string;
   query: [string, string][];
   body?: Record<string, unknown>;
-  maxPrice?: string;
 }
 
 const VIEWS: readonly View[] = ['compact', 'standard', 'full'];
 const ID = /^[a-z0-9_]+(\.[a-z0-9_]+)+$/;
 const FIELD = /^[A-Za-z0-9_]+(\.[A-Za-z0-9_]+)*$/;
 
-/** /v1/douyin/videos/search for douyin.videos.search. */
+/** /v1/douyin/search/videos for douyin.search.videos (an id this SDK does not know). */
 export function pathOfId(id: string): string {
-  if (!ID.test(id)) throw new TypeError(`not an endpoint id: ${JSON.stringify(id)} (ids look like douyin.videos.search)`);
+  if (!ID.test(id)) throw new TypeError(`not an endpoint id: ${JSON.stringify(id)} (ids look like douyin.search.videos)`);
   return `/v1/${id.split('.').join('/')}`;
 }
 
@@ -44,16 +42,15 @@ function isBatchCall(info: EndpointInfo | undefined, values: Record<string, unkn
 }
 
 export function buildRequest(id: string, info: EndpointInfo | undefined, params: Readonly<Record<string, unknown>>): HttpRequest {
-  const { view, fields, maxPrice, max_price: maxPriceSnake, ...rest } = params as Record<string, unknown>;
-  const cap = maxPrice ?? maxPriceSnake;
+  // maxPrice / max_price are left out: okdata stopped capping a call's price (2026-12-11) and ignores
+  // them, so code written for an older SDK keeps working.
+  const { view, fields, maxPrice: _maxPrice, max_price: _maxPriceSnake, ...rest } = params as Record<string, unknown>;
   const values: Record<string, unknown> = Object.fromEntries(
     Object.entries(rest).filter(([, v]) => v !== undefined && v !== null),
   );
   if (view !== undefined && view !== null) values.view = checkView(view);
   if (fields !== undefined && fields !== null) values.fields = fieldList(fields as string | readonly string[]);
   const path = info?.path ?? pathOfId(id);
-  const maxPriceText = cap === undefined || cap === null ? undefined : maxPriceHeader(cap as string | number);
-  const extra = maxPriceText === undefined ? {} : { maxPrice: maxPriceText };
-  if (isBatchCall(info, values)) return { method: 'POST', path, query: [], body: values, ...extra };
-  return { method: 'GET', path, query: Object.entries(values).map(([k, v]) => [k, queryValue(v)]), ...extra };
+  if (isBatchCall(info, values)) return { method: 'POST', path, query: [], body: values };
+  return { method: 'GET', path, query: Object.entries(values).map(([k, v]) => [k, queryValue(v)]) };
 }

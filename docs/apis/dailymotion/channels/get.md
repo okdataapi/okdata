@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/dailymotion/channels/get/
 
 - **Endpoint**: `GET /v1/dailymotion/channels/get`
 - **ID**: `dailymotion.channels.get`
-- **Price**: $0.003 per call
+- **Price**: $0.0035 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one account. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one account. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -136,9 +136,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "dailymotion.channels.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +156,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Dailymotion channel profile API cost?
 
-One call costs $0.003 and returns one account. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one account. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -176,7 +176,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Dailymotion endpoints
 
-- [Dailymotion video search](https://okdata.online/apis/dailymotion/videos/search/): $0.003 per call · about 10 videos per page
-- [Dailymotion video details](https://okdata.online/apis/dailymotion/videos/get/): $0.003 per call
-- [Dailymotion video comments](https://okdata.online/apis/dailymotion/videos/comments/list/): $0.003 per call · about 20 comments per page
-- [Dailymotion channel videos](https://okdata.online/apis/dailymotion/channels/videos/list/): $0.003 per call · about 20 videos per page
+- [Dailymotion video search](https://okdata.online/apis/dailymotion/videos/search/): $0.0035 per call · about 10 videos per page
+- [Dailymotion video details](https://okdata.online/apis/dailymotion/videos/get/): $0.0035 per call
+- [Dailymotion channel videos](https://okdata.online/apis/dailymotion/channels/videos/list/): $0.0035 per call · about 20 videos per page

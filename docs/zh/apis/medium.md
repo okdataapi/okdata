@@ -4,13 +4,13 @@
 
 网页版：https://okdata.online/zh/apis/medium/
 
-3 个接口，每次 $0.003。地区：海外。不需要Medium账号或 Cookie。
+3 个接口，每次 $0.0035。地区：海外。不需要Medium账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [Medium 标签文章](https://okdata.online/zh/apis/medium/tags/posts/list/) | `medium.tags.posts.list` | Post[] | $0.003/次 · 每页约 10 条帖子 |
-| [Medium 作者文章](https://okdata.online/zh/apis/medium/users/posts/list/) | `medium.users.posts.list` | Post[] | $0.003/次 · 每页约 10 条帖子 |
-| [Medium 专栏文章](https://okdata.online/zh/apis/medium/publications/posts/list/) | `medium.publications.posts.list` | Post[] | $0.003/次 · 每页约 10 条帖子 |
+| [Medium 标签文章](https://okdata.online/zh/apis/medium/tags/posts/list/) | `medium.tags.posts.list` | Post[] | $0.0035/次 · 每页约 10 条帖子 |
+| [Medium 作者文章](https://okdata.online/zh/apis/medium/users/posts/list/) | `medium.users.posts.list` | Post[] | $0.0035/次 · 每页约 10 条帖子 |
+| [Medium 专栏文章](https://okdata.online/zh/apis/medium/publications/posts/list/) | `medium.publications.posts.list` | Post[] | $0.0035/次 · 每页约 10 条帖子 |
 
 ## 适合做什么
 

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douban/tv/trending/
 
 - **Endpoint**: `GET /v1/douban/tv/trending`
 - **ID**: `douban.tv.trending`
-- **Price**: $0.029 per call · about 20 results per page
+- **Price**: $0.035 per call · about 20 results per page
 - **Returns**: a page of about 20 results (`data.items`, MediaTitle objects)
 - **Status**: preview
 - **Good for**: Trend research
 
 ## Price
 
-One call costs $0.029 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $1.45 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $1.75 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -164,9 +164,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "douban.tv.trending",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -184,11 +184,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douban hot TV series API cost?
 
-One call costs $0.029 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $1.45 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $1.75 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.029.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.035.
 
 ### Do I need a Douban Movie account, cookies or a QR login?
 
@@ -204,8 +204,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Douban Movie endpoints
 
-- [Douban hot movies](https://okdata.online/apis/douban/movies/trending/): $0.029 per call · about 20 results per page
-- [Douban title details](https://okdata.online/apis/douban/titles/get/): $0.029 per call
-- [Douban long reviews](https://okdata.online/apis/douban/titles/reviews/list/): $0.029 per call · about 20 reviews per page
-- [Douban review full text](https://okdata.online/apis/douban/reviews/get/): $0.029 per call
-- [Douban short comments](https://okdata.online/apis/douban/titles/comments/list/): $0.029 per call · about 20 reviews per page
+- [Douban hot movies](https://okdata.online/apis/douban/movies/trending/): $0.035 per call · about 20 results per page
+- [Douban title details](https://okdata.online/apis/douban/titles/get/): $0.035 per call
+- [Douban long reviews](https://okdata.online/apis/douban/titles/reviews/list/): $0.035 per call · about 20 reviews per page
+- [Douban review full text](https://okdata.online/apis/douban/reviews/get/): $0.035 per call
+- [Douban short comments](https://okdata.online/apis/douban/titles/comments/list/): $0.035 per call · about 20 reviews per page
+- [Douban official charts](https://okdata.online/apis/douban/charts/titles/list/): $0.016 per call · about 20 results per page
+- [Douban group profile](https://okdata.online/apis/douban/groups/get/): $0.0025 per call
+- [Douban group topics](https://okdata.online/apis/douban/groups/topics/list/): $0.06 per call · about 20 posts per page

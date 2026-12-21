@@ -21,4 +21,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a XingtuCreatorKeywords
 
-- [Douyin Xingtu creator keywords](https://okdata.online/apis/douyin/xingtu/creators/keywords/get/) (`douyin.xingtu.creators.keywords.get`): $0.002 per call
+- [Douyin Xingtu creator keywords](https://okdata.online/apis/douyin/xingtu/creators/keywords/get/) (`douyin.get.xingtu_creator_keyword`): $0.0025 per call
+- [Douyin Xingtu creator comment keywords](https://okdata.online/apis/douyin/xingtu/creators/comment_keywords/get/) (`douyin.get.xingtu_creator_comment_keyword`): $0.0025 per call

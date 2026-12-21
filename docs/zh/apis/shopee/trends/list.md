@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/shopee/trends/list`
 - **ID**：`shopee.trends.list`
-- **价格**：$0.0012/次 · 每页约 35 条榜单
+- **价格**：$0.0025/次 · 每页约 35 条榜单
 - **返回**：一页约 35 条榜单（`data.items`，Trend 对象）
 - **状态**：预览
 - **适合**：热点研究、选品定价
 
 ## 价格
 
-每次调用 $0.0012，返回一页，约 35 条榜单。抓 1,000 条榜单大约要 29 次调用，合计 $0.0348。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 35 条榜单。抓 1,000 条榜单大约要 29 次调用，合计 $0.0725。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -128,9 +128,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "shopee.trends.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0012",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.9988"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -148,11 +148,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Shopee 热门搜索接口多少钱？
 
-每次调用 $0.0012，返回一页，约 35 条榜单。抓 1,000 条榜单大约要 29 次调用，合计 $0.0348。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 35 条榜单。抓 1,000 条榜单大约要 29 次调用，合计 $0.0725。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0012 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要Shopee 虾皮账号、Cookie 或扫码登录吗？
 
@@ -165,11 +165,3 @@ console.log('cost: $' + body.meta.billing.amount);
 ### Shopee 虾皮不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
-
-## Shopee 虾皮的其他接口
-
-- [Shopee 商品搜索](https://okdata.online/zh/apis/shopee/products/search/)：$0.013/次 · 每页约 20 个商品
-- [Shopee 商品详情](https://okdata.online/zh/apis/shopee/products/get/)：$0.003/次
-- [Shopee 商品评价](https://okdata.online/zh/apis/shopee/products/reviews/list/)：$0.027/次 · 每页约 20 条评价
-- [Shopee 店铺资料](https://okdata.online/zh/apis/shopee/shops/get/)：$0.0012/次
-- [Shopee 店铺商品](https://okdata.online/zh/apis/shopee/shops/products/list/)：$0.003/次 · 每页约 20 个商品

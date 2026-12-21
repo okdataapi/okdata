@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/yelp/places/search`
 - **ID**：`yelp.places.search`
-- **价格**：$0.003/次 · 每页约 10 条结果
+- **价格**：$0.0035/次 · 每页约 10 条结果
 - **返回**：一页约 10 条结果（`data.items`，Place 对象）
 - **状态**：预览
 - **适合**：竞品监控、口碑分析
 
 ## 价格
 
-每次调用 $0.003，返回一页，约 10 条结果。抓 1,000 条结果大约要 100 次调用，合计 $0.30。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一页，约 10 条结果。抓 1,000 条结果大约要 100 次调用，合计 $0.35。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -169,9 +169,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "yelp.places.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -189,11 +189,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Yelp 商家搜索接口多少钱？
 
-每次调用 $0.003，返回一页，约 10 条结果。抓 1,000 条结果大约要 100 次调用，合计 $0.30。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一页，约 10 条结果。抓 1,000 条结果大约要 100 次调用，合计 $0.35。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.003 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0035 的调用。
 
 ### 需要Yelp账号、Cookie 或扫码登录吗？
 
@@ -209,5 +209,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Yelp的其他接口
 
-- [Yelp 商家详情](https://okdata.online/zh/apis/yelp/places/get/)：$0.003/次
-- [Yelp 评论](https://okdata.online/zh/apis/yelp/places/reviews/list/)：$0.003/次 · 每页约 10 条评价
+- [Yelp 评论](https://okdata.online/zh/apis/yelp/places/reviews/list/)：$0.0035/次 · 每页约 10 条评价

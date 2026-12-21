@@ -14,7 +14,9 @@
 | `thumbnail_url` | string \| null | Google 的缩略图。 |
 | `page_url` | string \| null | 图片所在网页。 |
 | `source` | string \| null | 来源网站域名。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 返回 ImageResult 的接口
 
-- [Google 图片搜索](https://okdata.online/zh/apis/google/images/search/) (`google.images.search`): $0.01/次 · 每页约 20 条结果
+- [Google 图片搜索](https://okdata.online/zh/apis/google/images/search/) (`google.images.search`): $0.012/次 · 每页约 20 条结果
+- [美团店铺相册](https://okdata.online/zh/apis/meituan/shops/photos/list/) (`meituan.list.shop_photos`): $0.035/次 · 每页约 72 条结果

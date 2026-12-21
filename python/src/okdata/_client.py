@@ -38,12 +38,15 @@ class OkData(SyncEndpoints):
     """Client for the okdata API.
 
     >>> ok = OkData()  # reads OKDATA_API_KEY
-    >>> page = ok.douyin.videos.search(query="露营装备")
+    >>> page = ok.douyin.search.videos(query="露营装备")
     >>> page.items[0]["text"], page.cost
 
-    Every paid call carries an Idempotency-Key, reused by its retries, so a retry is never charged
-    twice. A call that reaches the platform is charged even when it fails or times out; one
-    refused before that (bad parameters, low balance) is free.
+    Methods go by public id; the ids endpoints had before still work as aliases
+    (ok.douyin.videos.search). Every paid call carries an Idempotency-Key that its retries reuse, so
+    a retry that gets the stored result back is not charged again; a retry after the platform failed
+    or timed out is a new call, charged again if it reaches the platform. A call that reaches the
+    platform is charged even when it fails or times out; one refused before that (bad parameters,
+    low balance) is free.
     """
 
     def __init__(
@@ -94,7 +97,7 @@ class OkData(SyncEndpoints):
 
     def call(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None,
              timeout: Optional[float] = None, **kwargs: Any) -> Result:
-        """Any endpoint by id: ``call("weibo.trends.list")``. Ids newer than this SDK work too (GET)."""
+        """Any endpoint by id: ``call("weibo.list.trends")``. Ids newer than this SDK work too (GET)."""
         return self._call(endpoint_id, merge_params(params, kwargs), idempotency_key=idempotency_key, timeout=timeout)
 
     def pages(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, max_pages: Optional[int] = None,
@@ -131,6 +134,6 @@ class OkData(SyncEndpoints):
 
     def request(self, method: str, path: str, *, query: Sequence[Any] = (), body: Optional[Dict[str, Any]] = None, auth: bool = True) -> Dict[str, Any]:
         """A raw request to any route; returns the envelope's data."""
-        envelope = send_sync(self._cfg, self._http, self._sleep, Send(method, path, tuple(query), body, None, None, auth))
+        envelope = send_sync(self._cfg, self._http, self._sleep, Send(method, path, tuple(query), body, None, auth))
         data = envelope.get("data")
         return data if isinstance(data, dict) else {}

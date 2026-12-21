@@ -22,4 +22,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a XingtuCampaign
 
-- [Douyin Xingtu marketing calendar](https://okdata.online/apis/douyin/xingtu/campaigns/list/) (`douyin.xingtu.campaigns.list`): $0.004 per call · about 40 results per page
+- [Douyin Xingtu marketing calendar](https://okdata.online/apis/douyin/xingtu/campaigns/list/) (`douyin.list.xingtu_campaigns`): $0.005 per call · about 40 results per page
+- [Douyin Xingtu campaign](https://okdata.online/apis/douyin/xingtu/campaigns/get/) (`douyin.get.xingtu_campaign`): $0.0025 per call

@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/toutiao/videos/get`
 - **ID**：`toutiao.videos.get`
-- **价格**：$0.002/次
+- **价格**：$0.0025/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研、竞品监控
 
 ## 价格
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一个结果。查 1,000 次共 $2.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -154,9 +154,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "toutiao.videos.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -174,7 +174,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 头条视频详情接口多少钱？
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一个结果。查 1,000 次共 $2.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -194,8 +194,10 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 今日头条的其他接口
 
-- [头条文章详情](https://okdata.online/zh/apis/toutiao/articles/get/)：$0.002/次
-- [头条评论](https://okdata.online/zh/apis/toutiao/posts/comments/list/)：$0.002/次 · 每页约 20 条评论
-- [头条号资料](https://okdata.online/zh/apis/toutiao/users/get/)：$0.002/次
-- [头条热榜](https://okdata.online/zh/apis/toutiao/trends/list/)：$0.002/次 · 每页约 50 条榜单
-- [今日头条视频转文字](https://okdata.online/zh/apis/toutiao/videos/transcript/get/)：$0.044/次
+- [星图头条创作者搜索](https://okdata.online/zh/apis/toutiao/xingtu/creators/search/)：$0.0035/次 · 每页约 20 位达人
+- [头条文章详情](https://okdata.online/zh/apis/toutiao/articles/get/)：$0.0025/次
+- [头条评论](https://okdata.online/zh/apis/toutiao/posts/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [头条号资料](https://okdata.online/zh/apis/toutiao/users/get/)：$0.0025/次
+- [头条热榜](https://okdata.online/zh/apis/toutiao/trends/list/)：$0.0025/次 · 每页约 50 条榜单
+- [今日头条视频转文字](https://okdata.online/zh/apis/toutiao/videos/transcript/get/)：$0.06/次
+- [头条评论回复](https://okdata.online/zh/apis/toutiao/comments/replies/list/)：$0.035/次 · 每页约 20 条评论

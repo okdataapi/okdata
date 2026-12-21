@@ -33,11 +33,11 @@
 
 ## 返回 PostMedia 的接口
 
-- [抖音视频/图集文件地址](https://okdata.online/zh/apis/douyin/videos/media/get/) (`douyin.videos.media.get`): $0.002/次
-- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/) (`kuaishou.videos.media.get`): $0.002/次
-- [微博视频/图片文件地址](https://okdata.online/zh/apis/weibo/posts/media/get/) (`weibo.posts.media.get`): $0.002/次
-- [B站视频音频流地址](https://okdata.online/zh/apis/bilibili/videos/media/get/) (`bilibili.videos.media.get`): $0.004/次
-- [TikTok 视频文件地址](https://okdata.online/zh/apis/tiktok/videos/media/get/) (`tiktok.videos.media.get`): $0.002/次
-- [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get/) (`instagram.posts.media.get`): $0.004/次
-- [小红书图文笔记图片地址](https://okdata.online/zh/apis/xiaohongshu/notes/media/get/) (`xiaohongshu.notes.media.get`): $0.043/次
-- [小红书视频笔记文件地址](https://okdata.online/zh/apis/xiaohongshu/videos/media/get/) (`xiaohongshu.videos.media.get`): $0.043/次
+- [抖音视频/图集文件地址](https://okdata.online/zh/apis/douyin/videos/media/get/) (`douyin.get.video_media`): $0.0025/次
+- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/) (`kuaishou.get.video_media`): $0.0025/次
+- [微博视频/图片文件地址](https://okdata.online/zh/apis/weibo/posts/media/get/) (`weibo.get.post_media`): $0.0025/次
+- [B站视频音频流地址](https://okdata.online/zh/apis/bilibili/videos/media/get/) (`bilibili.get.video_media`): $0.005/次
+- [TikTok 视频文件地址](https://okdata.online/zh/apis/tiktok/videos/media/get/) (`tiktok.get.video_media`): $0.0025/次
+- [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get/) (`instagram.get.post_media`): $0.005/次
+- [小红书图文笔记图片地址](https://okdata.online/zh/apis/xiaohongshu/notes/media/get/) (`xiaohongshu.get.note_media`): $0.06/次
+- [小红书视频笔记文件地址](https://okdata.online/zh/apis/xiaohongshu/videos/media/get/) (`xiaohongshu.get.video_media`): $0.06/次

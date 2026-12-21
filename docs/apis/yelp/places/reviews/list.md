@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/yelp/places/reviews/list/
 
 - **Endpoint**: `GET /v1/yelp/places/reviews/list`
 - **ID**: `yelp.places.reviews.list`
-- **Price**: $0.003 per call · about 10 reviews per page
+- **Price**: $0.0035 per call · about 10 reviews per page
 - **Returns**: a page of about 10 reviews (`data.items`, Review objects)
 - **Status**: preview
 - **Good for**: Word of mouth, Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one page of about 10 reviews. Collecting 1,000 reviews takes about 100 calls, $0.30 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 10 reviews. Collecting 1,000 reviews takes about 100 calls, $0.35 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -43,6 +43,7 @@ Each item is a [Review](https://okdata.online/docs/objects/review/).
 | `images` | string[] \| null | Photos attached to the review. |
 | `likes` | integer \| null | Likes on the review. |
 | `verified_purchase` | boolean \| null | Whether the shop marks it as a verified purchase. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Request examples
 
@@ -147,9 +148,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "yelp.places.reviews.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -167,11 +168,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Yelp reviews API cost?
 
-One call costs $0.003 and returns one page of about 10 reviews. Collecting 1,000 reviews takes about 100 calls, $0.30 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 10 reviews. Collecting 1,000 reviews takes about 100 calls, $0.35 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a Yelp account, cookies or a QR login?
 
@@ -187,5 +188,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Yelp endpoints
 
-- [Yelp business search](https://okdata.online/apis/yelp/places/search/): $0.003 per call · about 10 results per page
-- [Yelp business details](https://okdata.online/apis/yelp/places/get/): $0.003 per call
+- [Yelp business search](https://okdata.online/apis/yelp/places/search/): $0.0035 per call · about 10 results per page

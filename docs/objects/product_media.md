@@ -14,6 +14,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a ProductMedia
 
-- [JD.com product description](https://okdata.online/apis/jd/products/description/get/) (`jd.products.description.get`): $0.043 per call
-- [1688 product detail images](https://okdata.online/apis/alibaba_1688/products/detail_images/get/) (`alibaba_1688.products.detail_images.get`): $0.029 per call
-- [Taobao product detail images](https://okdata.online/apis/taobao/products/detail_images/get/) (`taobao.products.detail_images.get`): $0.029 per call
+- [JD.com product description](https://okdata.online/apis/jd/products/description/get/) (`jd.products.description.get`): $0.06 per call
+- [1688 image upload (for image search)](https://okdata.online/apis/alibaba_1688/images/upload/) (`alibaba_1688.images.upload`): $0.035 per call
+- [1688 product detail images](https://okdata.online/apis/alibaba_1688/products/detail_images/get/) (`alibaba_1688.products.detail_images.get`): $0.035 per call
+- [Taobao product detail images](https://okdata.online/apis/taobao/products/detail_images/get/) (`taobao.products.detail_images.get`): $0.035 per call

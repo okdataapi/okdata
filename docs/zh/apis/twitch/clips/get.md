@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/twitch/clips/get`
 - **ID**：`twitch.clips.get`
-- **价格**：$0.004/次
+- **价格**：$0.005/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研
 
 ## 价格
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -155,9 +155,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "twitch.clips.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -175,7 +175,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Twitch 剪辑详情接口多少钱？
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -195,4 +195,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Twitch的其他接口
 
-- [Twitch 主播开播状态](https://okdata.online/zh/apis/twitch/live/users/get/)：$0.004/次
+- [Twitch 主播开播状态](https://okdata.online/zh/apis/twitch/live/users/get/)：$0.005/次

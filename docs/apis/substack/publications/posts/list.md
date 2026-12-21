@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/substack/publications/posts/list/
 
 - **Endpoint**: `GET /v1/substack/publications/posts/list`
 - **ID**: `substack.publications.posts.list`
-- **Price**: $0.003 per call · about 10 posts per page
+- **Price**: $0.0035 per call · about 10 posts per page
 - **Returns**: a page of about 10 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research, Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $0.30 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $0.35 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -160,9 +160,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "substack.publications.posts.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -184,11 +184,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Substack newsletter posts API cost?
 
-One call costs $0.003 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $0.30 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $0.35 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a Substack account, cookies or a QR login?
 
@@ -204,7 +204,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Substack endpoints
 
-- [Substack newsletter search](https://okdata.online/apis/substack/publications/search/): $0.003 per call · about 10 accounts per page
-- [Substack newsletter profile](https://okdata.online/apis/substack/publications/get/): $0.003 per call
-- [Substack post details](https://okdata.online/apis/substack/posts/get/): $0.003 per call
-- [Substack post comments](https://okdata.online/apis/substack/posts/comments/list/): $0.003 per call · about 20 comments per page
+- [Substack newsletter search](https://okdata.online/apis/substack/publications/search/): $0.0035 per call · about 10 accounts per page
+- [Substack newsletter profile](https://okdata.online/apis/substack/publications/get/): $0.0035 per call
+- [Substack post details](https://okdata.online/apis/substack/posts/get/): $0.0035 per call
+- [Substack post search](https://okdata.online/apis/substack/posts/search/): $0.005 per call · about 12 posts per page

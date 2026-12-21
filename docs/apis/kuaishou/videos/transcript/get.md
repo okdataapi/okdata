@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/kuaishou/videos/transcript/get/
 
-- **Endpoint**: `GET /v1/kuaishou/videos/transcript/get`
-- **ID**: `kuaishou.videos.transcript.get`
-- **Price**: $0.044 per call
+- **Endpoint**: `GET /v1/kuaishou/get/video_transcript`
+- **ID**: `kuaishou.get.video_transcript`
+- **Price**: $0.06 per call
 - **Returns**: one Transcript object (`data.item`)
 - **Status**: preview
 - **Good for**: Transcripts, Content research
 
 ## Price
 
-One call costs $0.044 and returns one transcript. 1,000 lookups cost $44.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one transcript. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -43,7 +43,7 @@ Each item is a [Transcript](https://okdata.online/docs/objects/transcript/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/kuaishou/videos/transcript/get" \
+curl -G "https://api.okdata.online/v1/kuaishou/get/video_transcript" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=3xv88urbnic5abk'
 ```
@@ -55,7 +55,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/kuaishou/videos/transcript/get",
+    "https://api.okdata.online/v1/kuaishou/get/video_transcript",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "3xv88urbnic5abk"},
     timeout=60,
@@ -72,7 +72,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/kuaishou/videos/transcript/get');
+const url = new URL('https://api.okdata.online/v1/kuaishou/get/video_transcript');
 url.searchParams.set('id', "3xv88urbnic5abk");
 
 const res = await fetch(url, {
@@ -94,7 +94,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "kuaishou.videos.transcript.get",
+    "capability": "kuaishou.get.video_transcript",
     "id": "3xv88urbnic5abk"
   }
 }
@@ -126,12 +126,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "kuaishou.videos.transcript.get",
+    "capability": "kuaishou.get.video_transcript",
     "result_status": "complete",
     "billing": {
-      "amount": "0.044",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.956"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Kuaishou video transcript API cost?
 
-One call costs $0.044 and returns one transcript. 1,000 lookups cost $44.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one transcript. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -169,18 +169,18 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Kuaishou endpoints
 
-- [Kuaishou video search](https://okdata.online/apis/kuaishou/videos/search/): $0.02 per call · about 10 videos per page
-- [Kuaishou video detail](https://okdata.online/apis/kuaishou/videos/get/): $0.002 per call
-- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/): $0.002 per call · about 10 comments per page
-- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/): $0.002 per call · about 20 comments per page
-- [Kuaishou account profile](https://okdata.online/apis/kuaishou/users/get/): $0.02 per call
-- [Kuaishou account search](https://okdata.online/apis/kuaishou/users/search/): $0.02 per call · about 20 accounts per page
-- [Kuaishou account videos](https://okdata.online/apis/kuaishou/users/videos/list/): $0.02 per call · about 20 videos per page
-- [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/): $0.002 per call · about 51 board entries per page
-- [Kuaishou account live status](https://okdata.online/apis/kuaishou/live/users/get/): $0.002 per call
-- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/): $0.002 per call · about 50 results per page
-- [Kuaishou shopping board: hot products](https://okdata.online/apis/kuaishou/live/products/trending/): $0.002 per call · about 50 products per page
-- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.002 per call
-- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.002 per call · about 50 board entries per page
-- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/): $0.002 per call · about 50 board entries per page
-- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.002 per call · about 25 results per page
+- [Kuaishou video search](https://okdata.online/apis/kuaishou/videos/search/): $0.022 per call · about 10 videos per page
+- [Kuaishou video detail](https://okdata.online/apis/kuaishou/videos/get/): $0.0025 per call
+- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/): $0.0025 per call · about 20 comments per page
+- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/): $0.0025 per call · about 20 comments per page
+- [Kuaishou account profile](https://okdata.online/apis/kuaishou/users/get/): $0.022 per call
+- [Kuaishou account search](https://okdata.online/apis/kuaishou/users/search/): $0.022 per call · about 20 accounts per page
+- [Kuaishou account videos](https://okdata.online/apis/kuaishou/users/videos/list/): $0.022 per call · about 20 videos per page
+- [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/): $0.0025 per call · about 51 board entries per page
+- [Kuaishou account live status](https://okdata.online/apis/kuaishou/live/users/get/): $0.0025 per call
+- [Kuaishou live boards](https://okdata.online/apis/kuaishou/live/rooms/trending/): $0.0025 per call · about 50 results per page
+- [Kuaishou shopping board: hot products](https://okdata.online/apis/kuaishou/live/products/trending/): $0.0025 per call · about 50 products per page
+- [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.0025 per call
+- [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.0025 per call · about 50 board entries per page
+- [Kuaishou brand board](https://okdata.online/apis/kuaishou/brands/trending/): $0.0025 per call · about 50 board entries per page
+- [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.0025 per call · about 25 results per page

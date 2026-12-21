@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/pipixia/posts/trending/
 
 - **Endpoint**: `GET /v1/pipixia/posts/trending`
 - **ID**: `pipixia.posts.trending`
-- **Price**: $0.002 per call · about 20 posts per page
+- **Price**: $0.0025 per call · about 20 posts per page
 - **Returns**: a page of about 20 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Trend research, Content research
 
 ## Price
 
-One call costs $0.002 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -158,9 +158,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "pipixia.posts.trending",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.reposts": "platform"
@@ -180,11 +180,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Pipixia hot boards API cost?
 
-One call costs $0.002 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Pipixia (皮皮虾) account, cookies or a QR login?
 
@@ -200,6 +200,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Pipixia (皮皮虾) endpoints
 
-- [Pipixia post search](https://okdata.online/apis/pipixia/posts/search/): $0.002 per call · about 18 posts per page
-- [Pipixia post details](https://okdata.online/apis/pipixia/posts/get/): $0.002 per call
-- [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/): $0.002 per call · about 20 comments per page
+- [Pipixia post search](https://okdata.online/apis/pipixia/posts/search/): $0.0025 per call · about 18 posts per page
+- [Pipixia post details](https://okdata.online/apis/pipixia/posts/get/): $0.0025 per call
+- [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/): $0.0025 per call · about 20 comments per page

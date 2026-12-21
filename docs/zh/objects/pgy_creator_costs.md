@@ -57,4 +57,4 @@
 
 ## 返回 PgyCreatorCosts 的接口
 
-- [小红书蒲公英达人合作成本概览](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/costs/metrics/) (`xiaohongshu.pgy.creators.costs.metrics`): $0.04/次
+- [小红书蒲公英达人合作成本概览](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/costs/metrics/) (`xiaohongshu.metrics.pgy_creator_cost`): $0.045/次

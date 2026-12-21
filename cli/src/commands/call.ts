@@ -51,22 +51,29 @@ export function prepareOut(ctx: Context, out: string | undefined): void {
   }
 }
 
-/** Params from key=value pairs and the --view / --fields flags (flags win). --max-price is still accepted for old scripts; okdata ignores it. */
+/** Params from key=value pairs and the --view / --fields flags (flags win). */
 export function callParams(id: string, pairs: readonly string[], values: Record<string, string | boolean | undefined>): Record<string, unknown> {
   const params = keyValues(id, pairs);
   if (str(values.view)) params.view = str(values.view);
   if (str(values.fields)) params.fields = str(values.fields);
-  if (str(values['max-price'])) params.maxPrice = str(values['max-price']);
   return params;
 }
 
+/** --max-price is gone with the per-call price cap; say so instead of a bare "unknown option". */
+function refuseMaxPrice(argv: readonly string[]): void {
+  if (argv.some((a) => a === '--max-price' || a.startsWith('--max-price='))) {
+    throw new UsageError('--max-price is gone: okdata no longer caps the price of one call. Leave it out; --max-spend with --pages caps a run of pages.');
+  }
+}
+
 export async function callCommand(ctx: Context, argv: readonly string[]): Promise<ExitCode> {
+  refuseMaxPrice(argv);
   const { values, positionals } = parse(argv, {
-    view: { type: 'string' }, fields: { type: 'string' }, 'max-price': { type: 'string' }, 'idempotency-key': { type: 'string' },
+    view: { type: 'string' }, fields: { type: 'string' }, 'idempotency-key': { type: 'string' },
     pages: { type: 'string' }, 'max-spend': { type: 'string' }, out: { type: 'string' }, ...LABEL_FLAGS,
   });
   const [id, ...pairs] = positionals;
-  if (!id) throw new UsageError('call needs an endpoint id, e.g. okdata call douyin.videos.search query=露营装备');
+  if (!id) throw new UsageError('call needs an endpoint id, e.g. okdata call douyin.search.videos query=露营装备');
   const params = callParams(id, pairs, values);
   const pages = int(values.pages, 'pages', 1, 100);
   const maxSpend = str(values['max-spend']);

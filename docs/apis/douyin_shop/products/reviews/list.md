@@ -6,20 +6,21 @@ Canonical page: https://okdata.online/apis/douyin_shop/products/reviews/list/
 
 - **Endpoint**: `GET /v1/douyin_shop/products/reviews/list`
 - **ID**: `douyin_shop.products.reviews.list`
-- **Price**: $0.052 per call · about 20 reviews per page
+- **Price**: $0.06 per call · about 20 reviews per page
 - **Returns**: a page of about 20 reviews (`data.items`, Review objects)
 - **Status**: preview
 - **Good for**: Word of mouth, Product research
 
 ## Price
 
-One call costs $0.052 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $2.60 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $3.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
 | `id` | string | yes |  | The Douyin Shop product ID: the id= number in a haohuo.jinritemai.com link. (e.g. `3750620912119054828`) |
+| `sort` | string: latest / default | no |  | Newest first (the default) or Douyin Shop's own order. |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
@@ -43,6 +44,7 @@ Each item is a [Review](https://okdata.online/docs/objects/review/).
 | `images` | string[] \| null | Photos attached to the review. |
 | `likes` | integer \| null | Likes on the review. |
 | `verified_purchase` | boolean \| null | Whether the shop marks it as a verified purchase. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Request examples
 
@@ -147,9 +149,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "douyin_shop.products.reviews.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.052",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.948"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -167,11 +169,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douyin Shop product reviews API cost?
 
-One call costs $0.052 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $2.60 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $3.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.052.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.06.
 
 ### Do I need a Douyin Shop account, cookies or a QR login?
 
@@ -187,7 +189,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Douyin Shop endpoints
 
-- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.072 per call · about 30 products per page
-- [Douyin Shop product details](https://okdata.online/apis/douyin_shop/products/get/): $0.052 per call
-- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.058 per call · about 10 products per page
-- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.072 per call · about 8 results per page
+- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.095 per call · about 30 products per page
+- [Douyin Shop product details](https://okdata.online/apis/douyin_shop/products/get/): $0.06 per call
+- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.075 per call · about 10 products per page
+- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.095 per call · about 8 results per page

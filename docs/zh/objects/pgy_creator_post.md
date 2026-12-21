@@ -30,4 +30,4 @@
 
 ## 返回 PgyCreatorPost 的接口
 
-- [小红书蒲公英达人笔记](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/notes/list/) (`xiaohongshu.pgy.creators.notes.list`): $0.041/次 · 每页约 8 篇笔记
+- [小红书蒲公英达人笔记](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/notes/list/) (`xiaohongshu.list.pgy_creator_notes`): $0.075/次 · 每页约 8 篇笔记

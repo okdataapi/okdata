@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/substack/posts/get`
 - **ID**：`substack.posts.get`
-- **价格**：$0.003/次
+- **价格**：$0.0035/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研
 
 ## 价格
 
-每次调用 $0.003，返回一个结果。查 1,000 次共 $3.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一个结果。查 1,000 次共 $3.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -150,9 +150,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "substack.posts.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -174,7 +174,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Substack 文章详情接口多少钱？
 
-每次调用 $0.003，返回一个结果。查 1,000 次共 $3.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一个结果。查 1,000 次共 $3.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -194,7 +194,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Substack的其他接口
 
-- [Substack 通讯搜索](https://okdata.online/zh/apis/substack/publications/search/)：$0.003/次 · 每页约 10 个账号
-- [Substack 通讯资料](https://okdata.online/zh/apis/substack/publications/get/)：$0.003/次
-- [Substack 通讯文章](https://okdata.online/zh/apis/substack/publications/posts/list/)：$0.003/次 · 每页约 10 条帖子
-- [Substack 文章评论](https://okdata.online/zh/apis/substack/posts/comments/list/)：$0.003/次 · 每页约 20 条评论
+- [Substack 通讯搜索](https://okdata.online/zh/apis/substack/publications/search/)：$0.0035/次 · 每页约 10 个账号
+- [Substack 通讯资料](https://okdata.online/zh/apis/substack/publications/get/)：$0.0035/次
+- [Substack 通讯文章](https://okdata.online/zh/apis/substack/publications/posts/list/)：$0.0035/次 · 每页约 10 条帖子
+- [Substack 全站文章搜索](https://okdata.online/zh/apis/substack/posts/search/)：$0.005/次 · 每页约 12 条帖子

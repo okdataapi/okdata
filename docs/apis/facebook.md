@@ -4,20 +4,21 @@
 
 Canonical page: https://okdata.online/apis/facebook/
 
-6 endpoints, $0.004 to $0.058 per call. Region: Global. No Facebook login or cookies needed.
+7 endpoints, $0.005 to $0.075 per call. Region: Global. No Facebook login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [Facebook post search](https://okdata.online/apis/facebook/posts/search/) | `facebook.posts.search` | Post[] | $0.058 per call · about 10 posts per page |
-| [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/) | `facebook.pages.get` | Account | $0.058 per call |
-| [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/) | `facebook.pages.posts.list` | Post[] | $0.058 per call · about 3 posts per page |
-| [Facebook post comments](https://okdata.online/apis/facebook/posts/comments/list/) | `facebook.posts.comments.list` | Comment[] | $0.058 per call · about 10 comments per page |
-| [Facebook comment replies](https://okdata.online/apis/facebook/comments/replies/list/) | `facebook.comments.replies.list` | Comment[] | $0.058 per call · about 10 comments per page |
-| [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/) | `facebook.videos.transcript.get` | Transcript | $0.004 per call |
+| [Facebook post search](https://okdata.online/apis/facebook/posts/search/) | `facebook.posts.search` | Post[] | $0.075 per call · about 10 posts per page |
+| [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/) | `facebook.get.page` | Account | $0.075 per call |
+| [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/) | `facebook.list.page_posts` | Post[] | $0.075 per call · about 3 posts per page |
+| [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/) | `facebook.videos.transcript.get` | Transcript | $0.005 per call |
+| [Facebook group posts](https://okdata.online/apis/facebook/groups/posts/list/) | `facebook.list.group_posts` | Post[] | $0.005 per call · about 5 posts per page |
+| [Facebook page reels](https://okdata.online/apis/facebook/pages/reels/list/) | `facebook.list.page_reels` | Post[] | $0.005 per call · about 10 posts per page |
+| [Facebook post detail](https://okdata.online/apis/facebook/posts/get/) | `facebook.get.post` | Post | $0.005 per call |
 
 ## Good for
 
-- Content research: `facebook.posts.search`, `facebook.pages.posts.list`, `facebook.videos.transcript.get`
-- Word of mouth: `facebook.posts.search`, `facebook.posts.comments.list`, `facebook.comments.replies.list`
-- Competitor monitoring: `facebook.pages.get`, `facebook.pages.posts.list`
+- Content research: `facebook.posts.search`, `facebook.list.page_posts`, `facebook.videos.transcript.get`, `facebook.list.group_posts`, `facebook.list.page_reels`, `facebook.get.post`
+- Word of mouth: `facebook.posts.search`, `facebook.list.group_posts`
+- Competitor monitoring: `facebook.get.page`, `facebook.list.page_posts`, `facebook.list.page_reels`, `facebook.get.post`
 - Transcripts: `facebook.videos.transcript.get`

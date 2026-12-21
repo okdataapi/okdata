@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/reddit/popular/posts/list/
 
 - **Endpoint**: `GET /v1/reddit/popular/posts/list`
 - **ID**: `reddit.popular.posts.list`
-- **Price**: $0.002 per call · about 10 posts per page
+- **Price**: $0.0025 per call · about 10 posts per page
 - **Returns**: a page of about 10 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Trend research
 
 ## Price
 
-One call costs $0.002 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $0.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -156,9 +156,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "reddit.popular.posts.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -180,11 +180,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Reddit Popular feed API cost?
 
-One call costs $0.002 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $0.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Reddit account, cookies or a QR login?
 
@@ -200,13 +200,15 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Reddit endpoints
 
-- [Reddit post search](https://okdata.online/apis/reddit/posts/search/): $0.004 per call · about 25 posts per page
-- [Reddit post detail](https://okdata.online/apis/reddit/posts/get/): $0.002 per call
-- [Reddit post comments](https://okdata.online/apis/reddit/posts/comments/list/): $0.002 per call · about 10 comments per page
-- [Reddit community posts](https://okdata.online/apis/reddit/subreddits/posts/list/): $0.004 per call · about 25 posts per page
-- [Reddit community profile](https://okdata.online/apis/reddit/subreddits/get/): $0.002 per call
-- [Reddit trending searches](https://okdata.online/apis/reddit/trends/list/): $0.002 per call · about 6 board entries per page
-- [Reddit user profile](https://okdata.online/apis/reddit/users/get/): $0.002 per call
-- [Reddit user posts](https://okdata.online/apis/reddit/users/posts/list/): $0.002 per call · about 25 posts per page
-- [Reddit user active communities](https://okdata.online/apis/reddit/users/subreddits/list/): $0.002 per call · about 30 accounts per page
-- [Reddit video transcript](https://okdata.online/apis/reddit/posts/transcript/get/): $0.004 per call
+- [Reddit post search](https://okdata.online/apis/reddit/posts/search/): $0.005 per call · about 25 posts per page
+- [Reddit post detail](https://okdata.online/apis/reddit/posts/get/): $0.0025 per call
+- [Reddit post comments](https://okdata.online/apis/reddit/posts/comments/list/): $0.0025 per call · about 10 comments per page
+- [Reddit community posts](https://okdata.online/apis/reddit/subreddits/posts/list/): $0.005 per call · about 25 posts per page
+- [Reddit community profile](https://okdata.online/apis/reddit/subreddits/get/): $0.0025 per call
+- [Reddit trending searches](https://okdata.online/apis/reddit/trends/list/): $0.0025 per call · about 6 board entries per page
+- [Reddit user profile](https://okdata.online/apis/reddit/users/get/): $0.0025 per call
+- [Reddit user posts](https://okdata.online/apis/reddit/users/posts/list/): $0.0025 per call · about 25 posts per page
+- [Reddit user active communities](https://okdata.online/apis/reddit/users/subreddits/list/): $0.0025 per call · about 30 accounts per page
+- [Reddit video transcript](https://okdata.online/apis/reddit/posts/transcript/get/): $0.005 per call
+- [Reddit search inside a community](https://okdata.online/apis/reddit/subreddits/posts/search/): $0.005 per call · about 10 posts per page
+- [Reddit user comments](https://okdata.online/apis/reddit/users/comments/list/): $0.0025 per call · about 25 comments per page

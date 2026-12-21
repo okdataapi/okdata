@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/telegram/messages/get/
 
-- **Endpoint**: `GET /v1/telegram/messages/get`
-- **ID**: `telegram.messages.get`
-- **Price**: $0.002 per call
+- **Endpoint**: `GET /v1/telegram/get/message`
+- **ID**: `telegram.get.message`
+- **Price**: $0.0025 per call
 - **Returns**: one Post object (`data.item`)
 - **Status**: stable
 - **Good for**: Content research
 
 ## Price
 
-One call costs $0.002 and returns one post. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one post. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -51,7 +51,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/telegram/messages/get" \
+curl -G "https://api.okdata.online/v1/telegram/get/message" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=telegram/401'
 ```
@@ -63,7 +63,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/telegram/messages/get",
+    "https://api.okdata.online/v1/telegram/get/message",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "telegram/401"},
     timeout=60,
@@ -80,7 +80,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/telegram/messages/get');
+const url = new URL('https://api.okdata.online/v1/telegram/get/message');
 url.searchParams.set('id', "telegram/401");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "telegram.messages.get",
+    "capability": "telegram.get.message",
     "id": "telegram/401"
   }
 }
@@ -149,12 +149,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "telegram.messages.get",
+    "capability": "telegram.get.message",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.likes": "platform",
@@ -177,7 +177,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Telegram message detail API cost?
 
-One call costs $0.002 and returns one post. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one post. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -197,6 +197,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Telegram endpoints
 
-- [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/): $0.002 per call
-- [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.002 per call · about 20 posts per page
-- [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0013 per call · about 20 posts per page
+- [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/): $0.0025 per call
+- [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.0025 per call · about 20 posts per page
+- [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0025 per call · about 20 posts per page

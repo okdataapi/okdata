@@ -28,7 +28,6 @@
 
 ## 返回 MediaText 的接口
 
-- [小红书图文笔记图片取文字](https://okdata.online/zh/apis/xiaohongshu/notes/text/get/) (`xiaohongshu.notes.text.get`): $0.059/次
-- [抖音图文作品图片取文字](https://okdata.online/zh/apis/douyin/notes/text/get/) (`douyin.notes.text.get`): $0.007/次
-- [小红书视频画面文字](https://okdata.online/zh/apis/xiaohongshu/videos/screen_text/get/) (`xiaohongshu.videos.screen_text.get`): $0.052/次
-- [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get/) (`douyin.videos.screen_text.get`): $0.011/次
+- [小红书图文笔记图片取文字](https://okdata.online/zh/apis/xiaohongshu/notes/text/get/) (`xiaohongshu.notes.text.get`): $0.075/次
+- [小红书视频画面文字](https://okdata.online/zh/apis/xiaohongshu/videos/screen_text/get/) (`xiaohongshu.videos.screen_text.get`): $0.06/次
+- [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get/) (`douyin.videos.screen_text.get`): $0.016/次

@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/pinterest/pins/search/
 
-- **Endpoint**: `GET /v1/pinterest/pins/search`
-- **ID**: `pinterest.pins.search`
-- **Price**: $0.004 per call · about 20 posts per page
+- **Endpoint**: `GET /v1/pinterest/search/pins`
+- **ID**: `pinterest.search.pins`
+- **Price**: $0.005 per call · about 20 posts per page
 - **Returns**: a page of about 20 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research, Trend research, Product research
 
 ## Price
 
-One call costs $0.004 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -50,7 +50,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/pinterest/pins/search" \
+curl -G "https://api.okdata.online/v1/pinterest/search/pins" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=camping checklist'
 ```
@@ -62,7 +62,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/pinterest/pins/search",
+    "https://api.okdata.online/v1/pinterest/search/pins",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "camping checklist"},
     timeout=60,
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/pinterest/pins/search');
+const url = new URL('https://api.okdata.online/v1/pinterest/search/pins');
 url.searchParams.set('query', "camping checklist");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "pinterest.pins.search",
+    "capability": "pinterest.search.pins",
     "query": "camping checklist"
   }
 }
@@ -159,12 +159,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "pinterest.pins.search",
+    "capability": "pinterest.search.pins",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -185,11 +185,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Pinterest pin search API cost?
 
-One call costs $0.004 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.004.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.005.
 
 ### Do I need a Pinterest account, cookies or a QR login?
 
@@ -205,5 +205,42 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Pinterest endpoints
 
-- [Pinterest pin detail](https://okdata.online/apis/pinterest/pins/get/): $0.004 per call
-- [Pinterest board pins](https://okdata.online/apis/pinterest/boards/pins/list/): $0.004 per call · about 16 posts per page
+- [Pinterest pin detail](https://okdata.online/apis/pinterest/pins/get/): $0.005 per call
+- [Pinterest board pins](https://okdata.online/apis/pinterest/boards/pins/list/): $0.005 per call · about 16 posts per page
+- [Pinterest account pins](https://okdata.online/apis/pinterest/users/pins/list/): $0.005 per call · about 15 posts per page
+- [Pinterest account Idea Pins](https://okdata.online/apis/pinterest/users/idea_pins/list/): $0.06 per call · about 15 posts per page
+- [Pinterest search within an account](https://okdata.online/apis/pinterest/users/pins/search/): $0.06 per call · about 25 posts per page
+- [Pinterest related pins](https://okdata.online/apis/pinterest/pins/related/): $0.005 per call · about 12 posts per page
+- [Pinterest board ideas](https://okdata.online/apis/pinterest/boards/pins/related/): $0.045 per call · about 25 posts per page
+- [Pinterest search by image](https://okdata.online/apis/pinterest/pins/search_by_image/): $0.06 per call · about 25 posts per page
+- [Pinterest pin search guides](https://okdata.online/apis/pinterest/pins/keywords/list/): $0.06 per call · about 20 results per page
+- [Pinterest trending keywords](https://okdata.online/apis/pinterest/keywords/trending/): $0.095 per call · about 50 board entries per page
+- [Pinterest product categories](https://okdata.online/apis/pinterest/product_categories/list/): $0.0025 per call · about 400 results per page
+- [Pinterest product category trend](https://okdata.online/apis/pinterest/product_categories/history/): $0.007 per call
+- [Pinterest Today](https://okdata.online/apis/pinterest/today/articles/list/): $0.06 per call · about 10 articles per page
+- [Pinterest featured boards](https://okdata.online/apis/pinterest/boards/featured/list/): $0.06 per call · about 10 results per page
+- [Pinterest merchant status](https://okdata.online/apis/pinterest/merchants/get/): $0.012 per call
+- [Pinterest interest search](https://okdata.online/apis/pinterest/interests/search/): $0.06 per call · about 25 results per page
+- [Pinterest shopping search](https://okdata.online/apis/pinterest/products/search/): $0.06 per call · about 15 products per page
+- [Pinterest board](https://okdata.online/apis/pinterest/boards/get/): $0.0035 per call
+- [Pinterest board search](https://okdata.online/apis/pinterest/boards/search/): $0.06 per call · about 50 results per page
+- [Pinterest account's boards](https://okdata.online/apis/pinterest/users/boards/list/): $0.0035 per call · about 20 results per page
+- [Newest pins on a Pinterest board](https://okdata.online/apis/pinterest/boards/pins/newest/list/): $0.0035 per call · about 50 posts per page
+- [Pinterest board sections](https://okdata.online/apis/pinterest/boards/sections/list/): $0.095 per call · about 25 results per page
+- [Pins in a board section](https://okdata.online/apis/pinterest/boards/sections/pins/list/): $0.035 per call · about 25 posts per page
+- [Pinterest pin comments](https://okdata.online/apis/pinterest/pins/comments/list/): $0.035 per call · about 20 comments per page
+- [Pinterest comment replies](https://okdata.online/apis/pinterest/comments/replies/list/): $0.075 per call · about 20 comments per page
+- [Pinterest search suggestions](https://okdata.online/apis/pinterest/keywords/related/): $0.005 per call · about 12 results per page
+- [Pinterest search refinements](https://okdata.online/apis/pinterest/keywords/refinements/list/): $0.0035 per call · about 40 results per page
+- [Pinterest keyword audience](https://okdata.online/apis/pinterest/keywords/audience/get/): $0.035 per call
+- [Pinterest related searches' trend](https://okdata.online/apis/pinterest/keywords/related/history/): $0.0025 per call · about 5 results per page
+- [Pinterest holidays and seasons](https://okdata.online/apis/pinterest/seasonal_moments/list/): $0.0025 per call · about 20 results per page
+- [Pinterest interests](https://okdata.online/apis/pinterest/interests/list/): $0.0025 per call · about 20 results per page
+- [Pinterest interest](https://okdata.online/apis/pinterest/interests/get/): $0.0025 per call
+- [Pinterest interest pins](https://okdata.online/apis/pinterest/interests/pins/list/): $0.06 per call · about 80 posts per page
+- [Pinterest trend reports](https://okdata.online/apis/pinterest/trend_reports/list/): $0.0025 per call · about 10 results per page
+- [Pinterest trending topics](https://okdata.online/apis/pinterest/topics/trending/): $0.0025 per call · about 10 results per page
+- [Pinterest trending product categories](https://okdata.online/apis/pinterest/product_categories/trending/): $0.0025 per call · about 60 results per page
+- [Pinterest account](https://okdata.online/apis/pinterest/users/get/): $0.0035 per call
+- [Pinterest account search](https://okdata.online/apis/pinterest/users/search/): $0.06 per call · about 50 accounts per page
+- [Pinterest account's saved pins](https://okdata.online/apis/pinterest/users/saved_pins/list/): $0.0025 per call · about 25 posts per page

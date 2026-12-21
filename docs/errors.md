@@ -24,7 +24,6 @@ Canonical page: https://okdata.online/docs/errors/
 | code | HTTP | Charged | Retry | Meaning | What to do |
 |---|---|---|---|---|---|
 | `invalid_params` | 400 | no | after a fix | A parameter is missing, has the wrong type or value, or the method is wrong. problems lists each one; param names the first. | Fix what problems says, then send the request again. |
-| `max_price_exceeded` | 400 | no | after a fix | The most this call could cost (required) is above X-Max-Price (or max_price), so it did not run. | Raise the cap to at least required, ask for fewer items, or leave the cap out. |
 | `cursor_invalid` | 400 | no | no | The cursor is not one this API issued, or it was issued to another account. | Send page.next_cursor exactly as it came, or start the listing again without a cursor. |
 | `cursor_mismatch` | 400 | no | after a fix | The cursor was sent to another endpoint, or with other parameters than the page it came from (view and fields may change). | Resend with the endpoint and parameters of the page it came from. |
 | `unauthorized` | 401 | no | no | The key is missing, malformed, revoked, disabled or expired (reason says which when known). | Send Authorization: Bearer <key> with a live key; next_step says where to get one. |

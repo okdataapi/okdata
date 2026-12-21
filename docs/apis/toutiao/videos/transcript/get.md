@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/toutiao/videos/transcript/get/
 
 - **Endpoint**: `GET /v1/toutiao/videos/transcript/get`
 - **ID**: `toutiao.videos.transcript.get`
-- **Price**: $0.044 per call
+- **Price**: $0.06 per call
 - **Returns**: one Transcript object (`data.item`)
 - **Status**: preview
 - **Good for**: Transcripts, Content research
 
 ## Price
 
-One call costs $0.044 and returns one transcript. 1,000 lookups cost $44.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one transcript. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -129,9 +129,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "toutiao.videos.transcript.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.044",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.956"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Toutiao video transcript API cost?
 
-One call costs $0.044 and returns one transcript. 1,000 lookups cost $44.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one transcript. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -169,8 +169,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Toutiao endpoints
 
-- [Toutiao article](https://okdata.online/apis/toutiao/articles/get/): $0.002 per call
-- [Toutiao video](https://okdata.online/apis/toutiao/videos/get/): $0.002 per call
-- [Toutiao comments](https://okdata.online/apis/toutiao/posts/comments/list/): $0.002 per call · about 20 comments per page
-- [Toutiao account profile](https://okdata.online/apis/toutiao/users/get/): $0.002 per call
-- [Toutiao hot board](https://okdata.online/apis/toutiao/trends/list/): $0.002 per call · about 50 board entries per page
+- [Toutiao creator search on Xingtu](https://okdata.online/apis/toutiao/xingtu/creators/search/): $0.0035 per call · about 20 creators per page
+- [Toutiao article](https://okdata.online/apis/toutiao/articles/get/): $0.0025 per call
+- [Toutiao video](https://okdata.online/apis/toutiao/videos/get/): $0.0025 per call
+- [Toutiao comments](https://okdata.online/apis/toutiao/posts/comments/list/): $0.0025 per call · about 20 comments per page
+- [Toutiao account profile](https://okdata.online/apis/toutiao/users/get/): $0.0025 per call
+- [Toutiao hot board](https://okdata.online/apis/toutiao/trends/list/): $0.0025 per call · about 50 board entries per page
+- [Toutiao comment replies](https://okdata.online/apis/toutiao/comments/replies/list/): $0.035 per call · about 20 comments per page

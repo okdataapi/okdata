@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/google/jobs/search/
 
 - **Endpoint**: `GET /v1/google/jobs/search`
 - **ID**: `google.jobs.search`
-- **Price**: $0.01 per call · about 10 results per page
+- **Price**: $0.012 per call · about 10 results per page
 - **Returns**: a page of about 10 results (`data.items`, Job objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring
 
 ## Price
 
-One call costs $0.01 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $1.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.012 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $1.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -162,9 +162,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "google.jobs.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.01",
+      "amount": "0.012",
       "currency": "USD",
-      "balance_after": "9.99"
+      "balance_after": "9.988"
     },
     "unavailable": {},
     "cached": false,
@@ -182,11 +182,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Google Jobs search API cost?
 
-One call costs $0.01 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $1.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.012 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $1.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.01.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.012.
 
 ### Do I need a Google account, cookies or a QR login?
 
@@ -202,17 +202,23 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Google endpoints
 
-- [Google Ads Transparency advertiser search](https://okdata.online/apis/google/advertisers/search/): $0.004 per call · about 10 advertisers per page
-- [Google advertiser ads](https://okdata.online/apis/google/advertisers/ads/list/): $0.004 per call · about 40 ads per page
-- [Google web search](https://okdata.online/apis/google/search/): $0.01 per call
-- [Google News search](https://okdata.online/apis/google/news/search/): $0.005 per call · about 100 results per page
-- [Google Images search](https://okdata.online/apis/google/images/search/): $0.01 per call · about 20 results per page
-- [Google Shopping search](https://okdata.online/apis/google/shopping/search/): $0.01 per call · about 40 products per page
-- [Google Maps place search](https://okdata.online/apis/google/maps/places/search/): $0.005 per call · about 20 results per page
-- [Google Trends trending now](https://okdata.online/apis/google/trends/trending/list/): $0.01 per call · about 100 board entries per page
-- [Google search suggestions](https://okdata.online/apis/google/suggestions/list/): $0.01 per call · about 15 board entries per page
-- [Google Videos search](https://okdata.online/apis/google/videos/search/): $0.01 per call
-- [Google Scholar search](https://okdata.online/apis/google/scholar/search/): $0.01 per call
-- [Google Patents search](https://okdata.online/apis/google/patents/search/): $0.01 per call
-- [Google Maps place detail](https://okdata.online/apis/google/maps/places/get/): $0.003 per call
-- [Google Maps reviews](https://okdata.online/apis/google/maps/places/reviews/list/): $0.003 per call · about 20 reviews per page
+- [Google Ads Transparency advertiser search](https://okdata.online/apis/google/advertisers/search/): $0.005 per call · about 10 advertisers per page
+- [Google advertiser ads](https://okdata.online/apis/google/advertisers/ads/list/): $0.005 per call · about 40 ads per page
+- [Google web search](https://okdata.online/apis/google/search/): $0.012 per call
+- [Google News search](https://okdata.online/apis/google/news/search/): $0.007 per call · about 100 results per page
+- [Google Images search](https://okdata.online/apis/google/images/search/): $0.012 per call · about 20 results per page
+- [Google Shopping search](https://okdata.online/apis/google/shopping/search/): $0.012 per call · about 40 products per page
+- [Google Maps place search](https://okdata.online/apis/google/maps/places/search/): $0.007 per call · about 20 results per page
+- [Google Trends trending now](https://okdata.online/apis/google/trends/trending/list/): $0.012 per call · about 100 board entries per page
+- [Google search suggestions](https://okdata.online/apis/google/suggestions/list/): $0.012 per call · about 15 board entries per page
+- [Google Videos search](https://okdata.online/apis/google/videos/search/): $0.012 per call
+- [Google Scholar search](https://okdata.online/apis/google/scholar/search/): $0.012 per call
+- [Google Patents search](https://okdata.online/apis/google/patents/search/): $0.012 per call
+- [Google Maps place detail](https://okdata.online/apis/google/maps/places/get/): $0.0035 per call
+- [Google Maps reviews](https://okdata.online/apis/google/maps/places/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Google ad detail](https://okdata.online/apis/google/ads/get/): $0.005 per call
+- [Google removed ads](https://okdata.online/apis/google/ads/removed/list/): $0.19 per call · about 100 ads per page
+- [Google removed ad detail](https://okdata.online/apis/google/ads/removed/get/): $0.035 per call
+- [Google election ads](https://okdata.online/apis/google/ads/political/list/): $0.016 per call · about 100 ads per page
+- [Google top election advertisers](https://okdata.online/apis/google/advertisers/political/list/): $0.012 per call · about 100 advertisers per page
+- [Google advertiser profile](https://okdata.online/apis/google/advertisers/get/): $0.0035 per call

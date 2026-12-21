@@ -17,4 +17,7 @@
 
 ## 返回 Advertiser 的接口
 
-- [Google 广告透明中心广告主搜索](https://okdata.online/zh/apis/google/advertisers/search/) (`google.advertisers.search`): $0.004/次 · 每页约 10 个广告主
+- [Google 广告透明中心广告主搜索](https://okdata.online/zh/apis/google/advertisers/search/) (`google.search.advertisers`): $0.005/次 · 每页约 10 个广告主
+- [Meta 广告主搜索](https://okdata.online/zh/apis/meta/advertisers/search/) (`meta.search.advertisers`): $0.005/次 · 每页约 15 个广告主
+- [Google 选举广告主排行](https://okdata.online/zh/apis/google/advertisers/political/list/) (`google.list.political_advertisers`): $0.012/次 · 每页约 100 个广告主
+- [Google 广告主资料](https://okdata.online/zh/apis/google/advertisers/get/) (`google.get.advertiser`): $0.0035/次

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/taobao/shops/get/
 
 - **Endpoint**: `GET /v1/taobao/shops/get`
 - **ID**: `taobao.shops.get`
-- **Price**: $0.086 per call
+- **Price**: $0.095 per call
 - **Returns**: one Shop object (`data.item`)
 - **Status**: preview
 - **Good for**: Competitor monitoring
 
 ## Price
 
-One call costs $0.086 and returns one shop. 1,000 lookups cost $86.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.095 and returns one shop. 1,000 lookups cost $95.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -138,9 +138,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "taobao.shops.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.086",
+      "amount": "0.095",
       "currency": "USD",
-      "balance_after": "9.914"
+      "balance_after": "9.905"
     },
     "unavailable": {},
     "cached": false,
@@ -158,7 +158,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Taobao shop profile API cost?
 
-One call costs $0.086 and returns one shop. 1,000 lookups cost $86.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.095 and returns one shop. 1,000 lookups cost $95.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Taobao & Tmall account, cookies or a QR login?
 
@@ -174,9 +174,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Taobao & Tmall endpoints
 
-- [Taobao product search](https://okdata.online/apis/taobao/products/search/): $0.058 per call · about 10 products per page
-- [Taobao product details](https://okdata.online/apis/taobao/products/get/): $0.043 per call
-- [Taobao product reviews](https://okdata.online/apis/taobao/products/reviews/list/): $0.058 per call · about 20 reviews per page
-- [Taobao shop products](https://okdata.online/apis/taobao/shops/products/list/): $0.058 per call · about 60 products per page
-- [Taobao product Q&A](https://okdata.online/apis/taobao/products/questions/list/): $0.043 per call · about 10 results per page
-- [Taobao product detail images](https://okdata.online/apis/taobao/products/detail_images/get/): $0.029 per call
+- [Taobao product search](https://okdata.online/apis/taobao/products/search/): $0.075 per call · about 10 products per page
+- [Taobao product details](https://okdata.online/apis/taobao/products/get/): $0.06 per call
+- [Taobao product reviews](https://okdata.online/apis/taobao/products/reviews/list/): $0.075 per call · about 20 reviews per page
+- [Taobao shop products](https://okdata.online/apis/taobao/shops/products/list/): $0.075 per call · about 60 products per page
+- [Taobao product Q&A](https://okdata.online/apis/taobao/products/questions/list/): $0.06 per call · about 10 results per page
+- [Taobao product detail images](https://okdata.online/apis/taobao/products/detail_images/get/): $0.035 per call
+- [Taobao product sales](https://okdata.online/apis/taobao/products/sales/get/): $0.06 per call

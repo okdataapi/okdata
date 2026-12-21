@@ -20,11 +20,23 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Shop
 
-- [1688 factory search](https://okdata.online/apis/alibaba_1688/factories/search/) (`alibaba_1688.factories.search`): $0.029 per call · about 20 results per page
-- [1688 supplier profile](https://okdata.online/apis/alibaba_1688/shops/get/) (`alibaba_1688.shops.get`): $0.029 per call
-- [Taobao shop profile](https://okdata.online/apis/taobao/shops/get/) (`taobao.shops.get`): $0.086 per call
-- [Shopee shop profile](https://okdata.online/apis/shopee/shops/get/) (`shopee.shops.get`): $0.0012 per call
-- [Trustpilot company profile](https://okdata.online/apis/trustpilot/companies/get/) (`trustpilot.companies.get`): $0.003 per call
-- [Etsy shop profile](https://okdata.online/apis/etsy/shops/get/) (`etsy.shops.get`): $0.003 per call
-- [Glassdoor company search](https://okdata.online/apis/glassdoor/companies/search/) (`glassdoor.companies.search`): $0.003 per call · about 10 results per page
-- [Glassdoor company profile](https://okdata.online/apis/glassdoor/companies/get/) (`glassdoor.companies.get`): $0.003 per call
+- [TikTok Shop seller ID from a store link](https://okdata.online/apis/tiktok/shop/sellers/resolve/) (`tiktok.resolve.shop_seller`): $0.0025 per call
+- [1688 factory search](https://okdata.online/apis/alibaba_1688/factories/search/) (`alibaba_1688.factories.search`): $0.035 per call · about 20 results per page
+- [1688 supplier profile](https://okdata.online/apis/alibaba_1688/shops/get/) (`alibaba_1688.shops.get`): $0.035 per call
+- [Taobao shop profile](https://okdata.online/apis/taobao/shops/get/) (`taobao.shops.get`): $0.095 per call
+- [1688 top seller rankings](https://okdata.online/apis/alibaba_1688/shops/rankings/list/) (`alibaba_1688.list.shop_rankings`): $0.06 per call · about 50 results per page
+- [1688 factory profile](https://okdata.online/apis/alibaba_1688/factories/get/) (`alibaba_1688.get.factory`): $0.0035 per call
+- [1688 gold manufacturers](https://okdata.online/apis/alibaba_1688/factories/gold/list/) (`alibaba_1688.list.gold_factories`): $0.06 per call · about 20 results per page
+- [1688 factory rankings](https://okdata.online/apis/alibaba_1688/factories/rankings/list/) (`alibaba_1688.list.factory_rankings`): $0.06 per call · about 20 results per page
+- [1688 recommended factories](https://okdata.online/apis/alibaba_1688/factories/recommended/list/) (`alibaba_1688.list.recommended_factories`): $0.06 per call · about 20 results per page
+- [1688 similar factories](https://okdata.online/apis/alibaba_1688/factories/similar/list/) (`alibaba_1688.related.factories`): $0.06 per call · about 15 results per page
+- [1688 must-buy shops](https://okdata.online/apis/alibaba_1688/shops/picks/list/) (`alibaba_1688.list.must_buy_shops`): $0.06 per call · about 12 results per page
+- [Trustpilot company profile](https://okdata.online/apis/trustpilot/companies/get/) (`trustpilot.companies.get`): $0.0035 per call
+- [Etsy shop profile](https://okdata.online/apis/etsy/shops/get/) (`etsy.shops.get`): $0.0035 per call
+- [Glassdoor company search](https://okdata.online/apis/glassdoor/companies/search/) (`glassdoor.companies.search`): $0.0035 per call · about 10 results per page
+- [Glassdoor company profile](https://okdata.online/apis/glassdoor/companies/get/) (`glassdoor.companies.get`): $0.0035 per call
+- [Pinterest merchant status](https://okdata.online/apis/pinterest/merchants/get/) (`pinterest.get.merchant`): $0.012 per call
+- [Alibaba.com supplier search](https://okdata.online/apis/alibaba_intl/suppliers/search/) (`alibaba_intl.search.suppliers`): $0.035 per call · about 20 results per page
+- [Alibaba.com top suppliers in a category](https://okdata.online/apis/alibaba_intl/suppliers/top/list/) (`alibaba_intl.list.top_suppliers`): $0.06 per call · about 20 results per page
+- [Alibaba.com supplier profile](https://okdata.online/apis/alibaba_intl/suppliers/get/) (`alibaba_intl.get.supplier`): $0.0025 per call
+- [Pinduoduo shop details](https://okdata.online/apis/pinduoduo/shops/get/) (`pinduoduo.get.shop`): $0.012 per call

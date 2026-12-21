@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/similarweb/sites/audience/get`
 - **ID**：`similarweb.sites.audience.get`
-- **价格**：$0.003/次
+- **价格**：$0.0035/次
 - **返回**：一个 SiteTraffic 对象（`data.item`）
 - **状态**：预览
 - **适合**：竞品监控
 
 ## 价格
 
-每次调用 $0.003，返回一个结果。查 1,000 次共 $3.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一个结果。查 1,000 次共 $3.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -161,9 +161,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "similarweb.sites.audience.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -181,7 +181,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 网站访客画像接口多少钱？
 
-每次调用 $0.003，返回一个结果。查 1,000 次共 $3.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0035，返回一个结果。查 1,000 次共 $3.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要Similarweb账号、Cookie 或扫码登录吗？
 
@@ -197,5 +197,5 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Similarweb的其他接口
 
-- [网站流量](https://okdata.online/zh/apis/similarweb/sites/get/)：$0.003/次
-- [相似网站](https://okdata.online/zh/apis/similarweb/sites/competitors/list/)：$0.003/次 · 每页约 20 条结果
+- [网站流量](https://okdata.online/zh/apis/similarweb/sites/get/)：$0.0035/次
+- [相似网站](https://okdata.online/zh/apis/similarweb/sites/competitors/list/)：$0.0035/次 · 每页约 20 条结果

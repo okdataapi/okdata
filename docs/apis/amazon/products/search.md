@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/amazon/products/search/
 
 - **Endpoint**: `GET /v1/amazon/products/search`
 - **ID**: `amazon.products.search`
-- **Price**: $0.015 per call · about 48 products per page
+- **Price**: $0.022 per call · about 48 products per page
 - **Returns**: a page of about 48 products (`data.items`, Product objects)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.015 and returns one page of about 48 products. Collecting 1,000 products takes about 21 calls, $0.315 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one page of about 48 products. Collecting 1,000 products takes about 21 calls, $0.462 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -22,6 +22,7 @@ One call costs $0.015 and returns one page of about 48 products. Collecting 1,00
 | `query` | string | yes |  | Keywords, as a person would type them into the platform search box. (e.g. `portable espresso maker`) |
 | `country` | string: US / GB / DE / FR / IT / ES / NL / BE / PL / SE / CA / MX / BR / AU / JP / IN / SG / AE / SA / TR / EG / CN | no | `US` | The Amazon store, by country: US (amazon.com, the default), GB (amazon.co.uk), DE, JP and others. Prices come in that store's currency. |
 | `sort` | string: relevance / best_sellers / reviews / newest / lowest_price / highest_price | no | `relevance` | Amazon's order: relevance (the default), most reviewed, newest, or by price. best_sellers keeps the search words: the matching products, the most bought last month first (Amazon's own Best Sellers sort drops the words; for a category's Best Sellers list use amazon.bestsellers.list). |
+| `discounted_only` | boolean | no | `false` | Only products on discount (with a list price above the price). |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
@@ -154,9 +155,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "amazon.products.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.015",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.985"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -174,11 +175,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Amazon product search API cost?
 
-One call costs $0.015 and returns one page of about 48 products. Collecting 1,000 products takes about 21 calls, $0.315 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one page of about 48 products. Collecting 1,000 products takes about 21 calls, $0.462 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.015.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.022.
 
 ### Do I need a Amazon account, cookies or a QR login?
 
@@ -194,11 +195,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Amazon endpoints
 
-- [Amazon product details](https://okdata.online/apis/amazon/products/get/): $0.015 per call
-- [Amazon product reviews](https://okdata.online/apis/amazon/products/reviews/list/): $0.015 per call · about 10 reviews per page
-- [Amazon Best Sellers](https://okdata.online/apis/amazon/bestsellers/list/): $0.015 per call · about 50 products per page
-- [Amazon category products](https://okdata.online/apis/amazon/categories/products/list/): $0.029 per call · about 48 products per page
-- [Amazon product offers](https://okdata.online/apis/amazon/products/offers/list/): $0.012 per call · about 10 results per page
-- [Amazon seller products](https://okdata.online/apis/amazon/sellers/products/list/): $0.02 per call · about 16 products per page
-- [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/): $0.012 per call
-- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/): $0.025 per call · about 20 results per page
+- [Amazon product details](https://okdata.online/apis/amazon/products/get/): $0.022 per call
+- [Amazon product reviews](https://okdata.online/apis/amazon/products/reviews/list/): $0.022 per call · about 10 reviews per page
+- [Amazon Best Sellers](https://okdata.online/apis/amazon/bestsellers/list/): $0.022 per call · about 50 products per page
+- [Amazon category products](https://okdata.online/apis/amazon/categories/products/list/): $0.035 per call · about 48 products per page
+- [Amazon product offers](https://okdata.online/apis/amazon/products/offers/list/): $0.016 per call · about 10 results per page
+- [Amazon seller products](https://okdata.online/apis/amazon/sellers/products/list/): $0.022 per call · about 16 products per page
+- [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/): $0.016 per call
+- [Amazon keyword search volume](https://okdata.online/apis/amazon/keywords/volume/list/): $0.028 per call · about 20 results per page

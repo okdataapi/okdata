@@ -4,11 +4,11 @@
 
 网页版：https://okdata.online/zh/apis/netease_music/
 
-1 个接口，每次 $0.0012。地区：中国大陆。不需要网易云音乐账号或 Cookie。
+1 个接口，每次 $0.0025。地区：中国大陆。不需要网易云音乐账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [网易云音乐榜单](https://okdata.online/zh/apis/netease_music/charts/list/) | `netease_music.charts.list` | Music[] | $0.0012/次 · 每页约 20 条结果 |
+| [网易云音乐榜单](https://okdata.online/zh/apis/netease_music/charts/list/) | `netease_music.charts.list` | Music[] | $0.0025/次 · 每页约 20 条结果 |
 
 ## 适合做什么
 

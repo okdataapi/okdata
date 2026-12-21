@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/netease_music/charts/list/
 
 - **Endpoint**: `GET /v1/netease_music/charts/list`
 - **ID**: `netease_music.charts.list`
-- **Price**: $0.0012 per call · about 20 results per page
+- **Price**: $0.0025 per call · about 20 results per page
 - **Returns**: a page of about 20 results (`data.items`, Music objects)
 - **Status**: preview
 - **Good for**: Trend research
 
 ## Price
 
-One call costs $0.0012 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.06 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -139,9 +139,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "netease_music.charts.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0012",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.9988"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -159,11 +159,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the NetEase Cloud Music charts API cost?
 
-One call costs $0.0012 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.06 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 results. Collecting 1,000 results takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0012.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a NetEase Cloud Music account, cookies or a QR login?
 

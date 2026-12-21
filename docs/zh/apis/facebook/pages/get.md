@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/facebook/pages/get/
 
-- **接口**：`GET /v1/facebook/pages/get`
-- **ID**：`facebook.pages.get`
-- **价格**：$0.058/次
+- **接口**：`GET /v1/facebook/get/page`
+- **ID**：`facebook.get.page`
+- **价格**：$0.075/次
 - **返回**：一个 Account 对象（`data.item`）
 - **状态**：预览
 - **适合**：竞品监控
 
 ## 价格
 
-每次调用 $0.058，返回一个结果。查 1,000 次共 $58.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一个结果。查 1,000 次共 $75.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -49,7 +49,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/facebook/pages/get" \
+curl -G "https://api.okdata.online/v1/facebook/get/page" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'username=NASA'
 ```
@@ -61,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/facebook/pages/get",
+    "https://api.okdata.online/v1/facebook/get/page",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"username": "NASA"},
     timeout=60,
@@ -78,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/facebook/pages/get');
+const url = new URL('https://api.okdata.online/v1/facebook/get/page');
 url.searchParams.set('username', "NASA");
 
 const res = await fetch(url, {
@@ -100,7 +100,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "facebook.pages.get",
+    "capability": "facebook.get.page",
     "username": "NASA"
   }
 }
@@ -133,12 +133,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "facebook.pages.get",
+    "capability": "facebook.get.page",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +156,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Facebook 主页 ID 查询接口多少钱？
 
-每次调用 $0.058，返回一个结果。查 1,000 次共 $58.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一个结果。查 1,000 次共 $75.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要Facebook账号、Cookie 或扫码登录吗？
 
@@ -172,8 +172,9 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Facebook的其他接口
 
-- [Facebook 帖子搜索](https://okdata.online/zh/apis/facebook/posts/search/)：$0.058/次 · 每页约 10 条帖子
-- [Facebook 主页帖子](https://okdata.online/zh/apis/facebook/pages/posts/list/)：$0.058/次 · 每页约 3 条帖子
-- [Facebook 帖子评论](https://okdata.online/zh/apis/facebook/posts/comments/list/)：$0.058/次 · 每页约 10 条评论
-- [Facebook 评论回复](https://okdata.online/zh/apis/facebook/comments/replies/list/)：$0.058/次 · 每页约 10 条评论
-- [Facebook 视频字幕](https://okdata.online/zh/apis/facebook/videos/transcript/get/)：$0.004/次
+- [Facebook 帖子搜索](https://okdata.online/zh/apis/facebook/posts/search/)：$0.075/次 · 每页约 10 条帖子
+- [Facebook 主页帖子](https://okdata.online/zh/apis/facebook/pages/posts/list/)：$0.075/次 · 每页约 3 条帖子
+- [Facebook 视频字幕](https://okdata.online/zh/apis/facebook/videos/transcript/get/)：$0.005/次
+- [Facebook 小组帖子](https://okdata.online/zh/apis/facebook/groups/posts/list/)：$0.005/次 · 每页约 5 条帖子
+- [Facebook 主页 Reels](https://okdata.online/zh/apis/facebook/pages/reels/list/)：$0.005/次 · 每页约 10 条帖子
+- [Facebook 帖子详情](https://okdata.online/zh/apis/facebook/posts/get/)：$0.005/次

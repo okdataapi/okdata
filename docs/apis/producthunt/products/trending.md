@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/producthunt/products/trending/
 
 - **Endpoint**: `GET /v1/producthunt/products/trending`
 - **ID**: `producthunt.products.trending`
-- **Price**: $0.003 per call · about 20 products per page
+- **Price**: $0.0035 per call · about 20 products per page
 - **Returns**: a page of about 20 products (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Trend research, Product research
 
 ## Price
 
-One call costs $0.003 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -156,9 +156,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "producthunt.products.trending",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -181,11 +181,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Product Hunt top launches API cost?
 
-One call costs $0.003 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a Product Hunt account, cookies or a QR login?
 
@@ -198,8 +198,3 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if Product Hunt does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
-
-## More Product Hunt endpoints
-
-- [Product Hunt product details](https://okdata.online/apis/producthunt/products/get/): $0.006 per call
-- [Product Hunt product reviews](https://okdata.online/apis/producthunt/products/reviews/list/): $0.003 per call · about 20 reviews per page

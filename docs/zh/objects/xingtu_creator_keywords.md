@@ -21,4 +21,5 @@
 
 ## 返回 XingtuCreatorKeywords 的接口
 
-- [抖音星图达人内容热词](https://okdata.online/zh/apis/douyin/xingtu/creators/keywords/get/) (`douyin.xingtu.creators.keywords.get`): $0.002/次
+- [抖音星图达人内容热词](https://okdata.online/zh/apis/douyin/xingtu/creators/keywords/get/) (`douyin.get.xingtu_creator_keyword`): $0.0025/次
+- [抖音星图达人评论热词](https://okdata.online/zh/apis/douyin/xingtu/creators/comment_keywords/get/) (`douyin.get.xingtu_creator_comment_keyword`): $0.0025/次

@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/wechat/keywords/related/
 
-- **Endpoint**: `GET /v1/wechat/keywords/related`
-- **ID**: `wechat.keywords.related`
-- **Price**: $0.15 per call · about 9 results per page
+- **Endpoint**: `GET /v1/wechat/related/keywords`
+- **ID**: `wechat.related.keywords`
+- **Price**: $0.19 per call · about 9 results per page
 - **Returns**: a page of about 9 results (`data.items`, KeywordRelated objects)
 - **Status**: preview
 - **Good for**: Trend research, Content research
 
 ## Price
 
-One call costs $0.15 and returns one page of about 9 results. Collecting 1,000 results takes about 112 calls, $16.80 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.19 and returns one page of about 9 results. Collecting 1,000 results takes about 112 calls, $21.28 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -45,7 +45,7 @@ Each item is a [KeywordRelated](https://okdata.online/docs/objects/keyword_relat
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/wechat/keywords/related" \
+curl -G "https://api.okdata.online/v1/wechat/related/keywords" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'keyword=咖啡'
 ```
@@ -57,7 +57,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/wechat/keywords/related",
+    "https://api.okdata.online/v1/wechat/related/keywords",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"keyword": "咖啡"},
     timeout=60,
@@ -74,7 +74,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/wechat/keywords/related');
+const url = new URL('https://api.okdata.online/v1/wechat/related/keywords');
 url.searchParams.set('keyword', "咖啡");
 
 const res = await fetch(url, {
@@ -97,7 +97,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "wechat.keywords.related",
+    "capability": "wechat.related.keywords",
     "keyword": "咖啡"
   }
 }
@@ -134,12 +134,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "wechat.keywords.related",
+    "capability": "wechat.related.keywords",
     "result_status": "complete",
     "billing": {
-      "amount": "0.15",
+      "amount": "0.19",
       "currency": "USD",
-      "balance_after": "9.85"
+      "balance_after": "9.81"
     },
     "unavailable": {},
     "cached": false,
@@ -157,11 +157,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the WeChat Search suggestions API cost?
 
-One call costs $0.15 and returns one page of about 9 results. Collecting 1,000 results takes about 112 calls, $16.80 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.19 and returns one page of about 9 results. Collecting 1,000 results takes about 112 calls, $21.28 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.15.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.19.
 
 ### Do I need a WeChat Search account, cookies or a QR login?
 
@@ -177,7 +177,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More WeChat Search endpoints
 
-- [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/): $0.02 per call · about 20 posts per page
-- [WeChat Official Account live search](https://okdata.online/apis/wechat/accounts/search/): $0.02 per call · about 8 accounts per page
-- [WeChat Index](https://okdata.online/apis/wechat/index/keywords/history/): $0.15 per call · about 1 results per page
-- [WeChat mini program search](https://okdata.online/apis/wechat/miniprograms/search/): $0.15 per call · about 25 results per page
+- [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/): $0.022 per call · about 20 posts per page
+- [WeChat Official Account live search](https://okdata.online/apis/wechat/accounts/search/): $0.022 per call · about 12 accounts per page
+- [WeChat Index](https://okdata.online/apis/wechat/index/keywords/history/): $0.19 per call · about 1 results per page
+- [WeChat mini program search](https://okdata.online/apis/wechat/miniprograms/search/): $0.19 per call · about 25 results per page

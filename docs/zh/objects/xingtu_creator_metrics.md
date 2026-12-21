@@ -27,4 +27,4 @@
 
 ## 返回 XingtuCreatorMetrics 的接口
 
-- [抖音星图达人传播数据](https://okdata.online/zh/apis/douyin/xingtu/creators/metrics/) (`douyin.xingtu.creators.metrics`): $0.004/次
+- [抖音星图达人传播数据](https://okdata.online/zh/apis/douyin/xingtu/creators/metrics/) (`douyin.metrics.xingtu_creator`): $0.005/次

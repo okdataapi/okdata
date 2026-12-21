@@ -8,8 +8,10 @@ import { main } from '../src/main.js';
 
 export { startMock, pageBody, itemBody, batchBody, plainBody, errorReply, apiError, type MockApi } from '../../typescript/test/mock-server.js';
 
-/** What GET /v1/catalog answers: the catalog with each endpoint's path. */
-export const catalogData = () => ({ ...catalog, endpoints: catalog.endpoints.map((e) => ({ ...e, path: pathOf(e) })) });
+/** What GET /v1/catalog answers: each endpoint by its public id, with its path and the ids it had before. */
+export const catalogData = () => ({
+  ...catalog, endpoints: catalog.endpoints.map((e) => ({ ...e, id: e.publicId ?? e.id, publicId: undefined, path: pathOf(e) })),
+});
 
 export interface RunResult {
   code: number;

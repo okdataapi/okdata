@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/meta/ads/search/
 
-- **接口**：`GET /v1/meta/ads/search`
-- **ID**：`meta.ads.search`
-- **价格**：$0.004/次 · 每页约 30 条广告
+- **接口**：`GET /v1/meta/search/ads`
+- **ID**：`meta.search.ads`
+- **价格**：$0.005/次 · 每页约 30 条广告
 - **返回**：一页约 30 条广告（`data.items`，Ad 对象）
 - **状态**：预览
 - **适合**：广告情报、竞品监控
 
 ## 价格
 
-每次调用 $0.004，返回一页，约 30 条广告。抓 1,000 条广告大约要 34 次调用，合计 $0.136。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一页，约 30 条广告。抓 1,000 条广告大约要 34 次调用，合计 $0.17。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -58,7 +58,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/meta/ads/search" \
+curl -G "https://api.okdata.online/v1/meta/search/ads" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=portable espresso'
 ```
@@ -70,7 +70,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/meta/ads/search",
+    "https://api.okdata.online/v1/meta/search/ads",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "portable espresso"},
     timeout=60,
@@ -87,7 +87,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/meta/ads/search');
+const url = new URL('https://api.okdata.online/v1/meta/search/ads');
 url.searchParams.set('query', "portable espresso");
 
 const res = await fetch(url, {
@@ -110,7 +110,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "meta.ads.search",
+    "capability": "meta.search.ads",
     "query": "portable espresso"
   }
 }
@@ -164,12 +164,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "meta.ads.search",
+    "capability": "meta.search.ads",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -187,11 +187,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Meta 广告库搜索接口多少钱？
 
-每次调用 $0.004，返回一页，约 30 条广告。抓 1,000 条广告大约要 34 次调用，合计 $0.136。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一页，约 30 条广告。抓 1,000 条广告大约要 34 次调用，合计 $0.17。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.004 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.005 的调用。
 
 ### 需要Meta 广告库账号、Cookie 或扫码登录吗？
 
@@ -207,5 +207,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Meta 广告库的其他接口
 
-- [Meta 广告详情](https://okdata.online/zh/apis/meta/ads/get/)：$0.004/次
-- [Meta 广告主的广告](https://okdata.online/zh/apis/meta/advertisers/ads/list/)：$0.004/次 · 每页约 30 条广告
+- [Meta 广告详情](https://okdata.online/zh/apis/meta/ads/get/)：$0.005/次
+- [Meta 广告主的广告](https://okdata.online/zh/apis/meta/advertisers/ads/list/)：$0.005/次 · 每页约 30 条广告
+- [Meta 广告主搜索](https://okdata.online/zh/apis/meta/advertisers/search/)：$0.005/次 · 每页约 15 个广告主
+- [Meta 广告视频字幕](https://okdata.online/zh/apis/meta/ads/transcript/get/)：$0.005/次

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douyin_shop/products/get/
 
 - **Endpoint**: `GET /v1/douyin_shop/products/get`
 - **ID**: `douyin_shop.products.get`
-- **Price**: $0.052 per call
+- **Price**: $0.06 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research
 
 ## Price
 
-One call costs $0.052 and returns one product. 1,000 lookups cost $52.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one product. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -142,9 +142,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "douyin_shop.products.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.052",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.948"
+      "balance_after": "9.94"
     },
     "unavailable": {
       "price": "capability"
@@ -164,7 +164,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douyin Shop product details API cost?
 
-One call costs $0.052 and returns one product. 1,000 lookups cost $52.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one product. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Douyin Shop account, cookies or a QR login?
 
@@ -180,7 +180,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Douyin Shop endpoints
 
-- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.072 per call · about 30 products per page
-- [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/): $0.052 per call · about 20 reviews per page
-- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.058 per call · about 10 products per page
-- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.072 per call · about 8 results per page
+- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.095 per call · about 30 products per page
+- [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/): $0.06 per call · about 20 reviews per page
+- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.075 per call · about 10 products per page
+- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.095 per call · about 8 results per page

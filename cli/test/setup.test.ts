@@ -1,5 +1,6 @@
 import { existsSync, lstatSync, mkdirSync, readFileSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { endpoint, fromMicros, toMicros } from '@okdata/sdk';
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { mergeToml } from '../src/setup-clients.js';
 import { apiError, batchBody, pageBody, itemBody, plainBody, sandbox, startMock, type MockApi, type Sandbox } from './helpers.js';
@@ -115,9 +116,9 @@ describe('okdata login', () => {
     expect(r.out + r.err).not.toContain('okdc_secret_device');
 
     // The saved key is used from now on (OKDATA_API_KEY unset).
-    api.handle(() => ({ body: itemBody({ id: '1' }, { capability: 'x.posts.get' }) }));
+    api.handle(() => ({ body: itemBody({ id: '1' }, { capability: 'x.get.post' }) }));
     api.seen.length = 0;
-    expect((await box.run(['call', 'x.posts.get', 'id=1'])).code).toBe(0);
+    expect((await box.run(['call', 'x.get.post', 'id=1'])).code).toBe(0);
     expect(api.seen[0]!.headers.authorization).toBe(`Bearer ${KEY}`);
   });
 
@@ -141,29 +142,30 @@ describe('okdata run', () => {
     return 'plan.json';
   };
   const listing = (req: { path: string; query: URLSearchParams }) => {
-    if (req.path === '/v1/x/posts/get') return { body: itemBody({ id: 'p' }, { capability: 'x.posts.get', amount: '0.0003' }) };
+    if (req.path === '/v1/x/get/post') return { body: itemBody({ id: 'p' }, { capability: 'x.get.post', amount: '0.0003' }) };
     const n = Number(req.query.get('cursor') ?? '1');
     return { body: pageBody([{ id: `${n}` }], { amount: '0.02', next: n < 5 ? String(n + 1) : null }) };
   };
 
   it('prints the most a plan can cost and runs nothing without --yes', async () => {
-    const r = await box.run(['run', plan({ steps: [{ capability: 'douyin.videos.search', params: { query: '露营' }, pages: 3 }, { capability: 'x.posts.get', params: { id: '1' } }] })], { OKDATA_API_KEY: KEY });
+    const r = await box.run(['run', plan({ steps: [{ capability: 'douyin.search.videos', params: { query: '露营' }, pages: 3 }, { capability: 'x.get.post', params: { id: '1' } }] })], { OKDATA_API_KEY: KEY });
     expect(r.code).toBe(0);
-    expect(r.out).toContain('at most $0.06');
-    expect(r.out).toContain('At most $0.0603 in all');
+    const most = (id: string): bigint => toMicros(endpoint(id)!.maxCharge);
+    expect(r.out).toContain(`at most $${fromMicros(3n * most('douyin.search.videos'))}`);
+    expect(r.out).toContain(`At most $${fromMicros(3n * most('douyin.search.videos') + most('x.get.post'))} in all`);
     expect(api.seen).toHaveLength(0);
   });
 
   it('runs the steps with --yes and writes items with their step', async () => {
     box = sandbox(api.url, { OKDATA_API_KEY: KEY });
     api.handle(listing);
-    const r = await box.run(['run', plan([{ capability: 'douyin.videos.search', params: { query: 'x' }, pages: 2 }, { capability: 'x.posts.get', params: { id: '1' } }]), '--yes', '--out', 'out.jsonl']);
+    const r = await box.run(['run', plan([{ capability: 'douyin.search.videos', params: { query: 'x' }, pages: 2 }, { capability: 'x.get.post', params: { id: '1' } }]), '--yes', '--out', 'out.jsonl']);
     expect(r.code).toBe(0);
     const lines = readFileSync(join(box.dir, 'out.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
     expect(lines).toEqual([
-      { step: 1, capability: 'douyin.videos.search', item: { id: '1' } },
-      { step: 1, capability: 'douyin.videos.search', item: { id: '2' } },
-      { step: 2, capability: 'x.posts.get', item: { id: 'p' } },
+      { step: 1, capability: 'douyin.search.videos', item: { id: '1' } },
+      { step: 1, capability: 'douyin.search.videos', item: { id: '2' } },
+      { step: 2, capability: 'x.get.post', item: { id: 'p' } },
     ]);
     expect(api.seen.every((s) => s.headers['x-source'] === 'cli.run')).toBe(true);
     expect(r.err).toContain('Spent $0.0403');
@@ -172,7 +174,7 @@ describe('okdata run', () => {
   it('stops before --max-spend across steps and exits 3', async () => {
     box = sandbox(api.url, { OKDATA_API_KEY: KEY });
     api.handle(listing);
-    const r = await box.run(['run', plan([{ capability: 'douyin.videos.search', params: { query: 'x' }, pages: 2 }, { capability: 'douyin.videos.search', params: { query: 'y' }, pages: 2 }]), '--yes', '--max-spend', '0.05', '--json']);
+    const r = await box.run(['run', plan([{ capability: 'douyin.search.videos', params: { query: 'x' }, pages: 2 }, { capability: 'douyin.search.videos', params: { query: 'y' }, pages: 2 }]), '--yes', '--max-spend', '0.05', '--json']);
     expect(r.code).toBe(3);
     const doc = JSON.parse(r.out);
     expect(doc.spent).toBe('0.04');
@@ -182,7 +184,7 @@ describe('okdata run', () => {
   it('refuses a bad plan with exit 1', async () => {
     expect((await box.run(['run', plan({ steps: [] })])).code).toBe(1);
     expect((await box.run(['run', plan([{ capability: 'Not An Id' }])])).code).toBe(1);
-    expect((await box.run(['run', plan([{ capability: 'x.posts.get', pages: 2 }])])).code).toBe(1);
+    expect((await box.run(['run', plan([{ capability: 'x.get.post', pages: 2 }])])).code).toBe(1);
     expect((await box.run(['run', 'missing.json'])).code).toBe(1);
   });
 });
@@ -206,25 +208,26 @@ describe('review fixes', () => {
   it('refuses an --out path it cannot write before anything is charged', async () => {
     box = sandbox(api.url, { OKDATA_API_KEY: KEY });
     api.handle(() => ({ body: pageBody([{ id: 'a' }]) }));
-    const r = await box.run(['call', 'douyin.videos.search', 'query=x', '--out', 'no/such/dir/items.jsonl']);
+    const r = await box.run(['call', 'douyin.search.videos', 'query=x', '--out', 'no/such/dir/items.jsonl']);
     expect(r.code).toBe(1);
     expect(r.err).toContain('cannot write --out');
     expect(api.seen).toHaveLength(0);
   });
 
-  it('run caps a step at what is left, counts a charged not_found, and exits 3 on a partial result', async () => {
+  it('run sends no price cap, counts a charged not_found, and exits 3 on a partial result', async () => {
     box = sandbox(api.url, { OKDATA_API_KEY: KEY });
     const plan = join(box.dir, 'p.json');
     writeFileSync(plan, JSON.stringify([
-      { capability: 'x.posts.get', params: { id: '1', max_price: '0.5' } },
-      { capability: 'x.posts.get', params: { id: 'gone' } },
-      { capability: 'x.users.get', params: { ids: ['1', 'missing'] } },
+      { capability: 'x.get.post', params: { id: '1', max_price: '0.5' } },
+      { capability: 'x.get.post', params: { id: 'gone' } },
+      { capability: 'x.get.user', params: { ids: ['1', 'missing'] } },
     ]));
     api.handle((req) => (req.query.get('id') === 'gone'
       ? { status: 404, body: { ...errorReplyBody('not_found'), charged: true, amount: '0.0003' } }
       : req.method === 'POST' ? { body: batchBody([{ id: '1' }], [{ id: 'missing', reason: 'not_found' }]) } : { body: itemBody({ id: '1' }, { amount: '0.0003' }) }));
     const r = await box.run(['run', 'p.json', '--yes', '--max-spend', '0.1', '--json']);
-    expect(api.seen[0]!.headers['x-max-price']).toBe('0.1');
+    expect(api.seen[0]!.headers['x-max-price']).toBeUndefined();
+    expect(api.seen[0]!.query.has('max_price')).toBe(false); // an older plan's max_price is left out
     expect(r.code).toBe(3);
     expect(JSON.parse(r.out).spent).toBe('0.0006');
   });

@@ -1,13 +1,13 @@
 # okdata
 
-> 给 AI 智能体和代码用的公开社媒与内容数据：69 个平台共 510 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.0003。不需要平台账号、Cookie 或扫码登录。
+> 给 AI 智能体和代码用的公开社媒与内容数据：98 个平台共 825 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
 
-接口目录 0e963abf01996134，价目表 ea8ed3c1ac1f142e。 English: https://okdata.online/llms.txt
+接口目录 7ab0e0cc0cbe45af，价目表 fb583dd2a224300a。 English: https://okdata.online/llms.txt
 
 ## 调用方式
 
 - 基础地址 `https://api.okdata.online`。请求头 `Authorization: Bearer $OKDATA_API_KEY`；Key 以 `okd_` 开头，绝不放进网址。
-- 路径是把接口 id 的点换成斜杠放在 /v1 下：`douyin.videos.comments.list` → `GET /v1/douyin/videos/comments/list`。参数放查询字符串。
+- 路径是把接口 id 的点换成斜杠放在 /v1 下：`douyin.list.video_comments` → `GET /v1/douyin/list/video_comments`。参数放查询字符串。
 - 一次调用返回一页：`data.items` 或 `data.item`、`page.next_cursor`（作为 `cursor` 传回即下一页，在 `page.cursor_expires_at` 之前有效，多数接口是 24 小时；只能用于同一接口和参数，每页单独计费）和 `meta.billing.amount`（美元）。
 - 错误带 `code`、`charged`、`retry` 和 `retry_after_seconds`。请求到了平台的调用，失败、超时或查不到也照常计费（`charged` 为 true，并给出 `amount`）；参数错误不扣费；`not_found` 是最终结果；只有 `settlement_unknown` 返回 `charged: null`（用同一个 Idempotency-Key 重发）。
 - 带上 `Idempotency-Key`：24 小时内同一个 Key 加同一个请求返回保存的结果，只扣一次费。
@@ -25,17 +25,23 @@
 
 每个任务是几次调用整理成一张表，附可安装的 SKILL.md（索引：https://okdata.online/.well-known/agent-skills/index.json）。
 
-- [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？18 个平台；例：3 次调用，最多 $0.006。技能 `okdata-comments`。
-- [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？15 个平台；例：2 次调用，最多 $0.004。技能 `okdata-competitors`。
-- [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？21 个平台；例：3 次调用，最多 $0.024。技能 `okdata-mentions`。
-- [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？17 个平台；例：3 次调用，最多 $0.006。技能 `okdata-trends`。
-- [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？14 个平台；例：2 次调用，最多 $0.004。技能 `okdata-account-audit`。
-- [爆款拆解](https://okdata.online/zh/skills/viral.md)：这条为什么能火？23 个平台；例：2 次调用，最多 $0.006。技能 `okdata-viral`。
-- [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？16 个平台；例：2 次调用，最多 $0.006。技能 `okdata-creators`。
-- [视频转文字](https://okdata.online/zh/skills/transcripts.md)：这条视频讲了什么？15 个平台；例：1 次调用，最多 $0.004。技能 `okdata-transcripts`。
-- [广告素材拆解](https://okdata.online/zh/skills/ads.md)：对手在投什么广告？2 个平台；例：2 次调用，最多 $0.008。技能 `okdata-ads`。
-- [商品与评价](https://okdata.online/zh/skills/products.md)：什么卖得好，买家怎么评价？11 个平台；例：4 次调用，最多 $0.016。技能 `okdata-products`。
-- [公众号文章监控与导出](https://okdata.online/zh/skills/wechat-articles.md)：这些公众号这周发了什么？能不能全文导出来？1 个平台；例：35 次调用，最多 $0.90。技能 `okdata-wechat-articles`。
+- [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？19 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-comment-analysis`。
+- [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？20 个平台；例：2 次调用，最多 $0.005。技能 `okdata-competitor-monitoring`。
+- [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？27 个平台；例：3 次调用，最多 $0.027。技能 `okdata-brand-mentions`。
+- [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？21 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-trending-topics`。
+- [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？15 个平台；例：2 次调用，最多 $0.005。技能 `okdata-account-audit`。
+- [爆款拆解](https://okdata.online/zh/skills/viral.md)：这条为什么能火？31 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-viral-post-breakdown`。
+- [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？22 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-influencer-search`。
+- [视频转文字](https://okdata.online/zh/skills/transcripts.md)：这条视频讲了什么？18 个平台；例：1 次调用，最多 $0.005。技能 `okdata-video-transcripts`。
+- [广告素材拆解](https://okdata.online/zh/skills/ads.md)：对手在投什么广告？3 个平台；例：2 次调用，最多 $0.01。技能 `okdata-ad-library-research`。
+- [商品与评价](https://okdata.online/zh/skills/products.md)：什么卖得好，买家怎么评价？13 个平台；例：4 次调用，最多 $0.02。技能 `okdata-product-research`。
+- [公众号文章监控与导出](https://okdata.online/zh/skills/wechat-articles.md)：这些公众号这周发了什么？能不能全文导出来？1 个平台；例：35 次调用，最多 $1.03。技能 `okdata-wechat-article-export`。
+- [找爆款选题](https://okdata.online/zh/skills/viral-topic-finder.md)：小红书、抖音最近什么在爆？粉丝不多也能火的选题有哪些？2 个平台；例：7 次调用，最多 $0.1545。技能 `okdata-viral-topic-finder`。
+- [评论导出](https://okdata.online/zh/skills/comments-export.md)：能把这条内容下面的评论全部导出成表格吗？19 个平台；例：10 次调用，最多 $0.025。技能 `okdata-comments-export`。
+- [账号视频批量转文字](https://okdata.online/zh/skills/account-videos-to-text.md)：这个号的视频都讲了什么？能全部转成文字稿吗？12 个平台；例：4 次调用，最多 $0.1825。技能 `okdata-account-videos-to-text`。
+- [达人报告](https://okdata.online/zh/skills/creator-report.md)：这个达人值不值得投？报价多少？5 个平台；例：5 次调用，最多 $0.065。技能 `okdata-creator-report`。
+- [关键词热度对比](https://okdata.online/zh/skills/keyword-heat-compare.md)：这几个词哪个更热？最近是涨还是跌？3 个平台；例：2 次调用，最多 $0.0095。技能 `okdata-keyword-heat-compare`。
+- [公众号历史文章导出](https://okdata.online/zh/skills/wechat-history-export.md)：能把这个公众号从第一篇到现在的文章全部列成表吗？1 个平台；例：10 次调用，最多 $0.22。技能 `okdata-wechat-history-export`。
 
 ## 查资料（不需要 Key）
 
@@ -54,75 +60,47 @@
 
 每个平台的 Markdown 列出接口、参数和价格，并链接到完整说明。每个平台也有技能包，名为 `okdata-<平台>`（`_` 换成 `-`），如 https://okdata.online/.well-known/agent-skills/okdata-douyin/SKILL.md。
 
-- [抖音](https://okdata.online/zh/apis/douyin.md) `douyin` (58): videos.search等
-- [小红书](https://okdata.online/zh/apis/xiaohongshu.md) `xiaohongshu` (35): notes.search等
-- [微信公众号](https://okdata.online/zh/apis/wechat_mp.md) `wechat_mp` (14): accounts.search等
-- [B站](https://okdata.online/zh/apis/bilibili.md) `bilibili` (20): videos.search等
-- [微博](https://okdata.online/zh/apis/weibo.md) `weibo` (18): posts.search等
-- [TikTok](https://okdata.online/zh/apis/tiktok.md) `tiktok` (32): videos.search等
-- [X（推特）](https://okdata.online/zh/apis/x.md) `x` (23): posts.get等
-- [YouTube](https://okdata.online/zh/apis/youtube.md) `youtube` (15): videos.search等
-- [Meta 广告库](https://okdata.online/zh/apis/meta.md) `meta` (3): ads.search等
-- [Google](https://okdata.online/zh/apis/google.md) `google` (15): advertisers.search等
-- [Instagram](https://okdata.online/zh/apis/instagram.md) `instagram` (12): users.get等
-- [Reddit](https://okdata.online/zh/apis/reddit.md) `reddit` (11): posts.search等
-- [快手](https://okdata.online/zh/apis/kuaishou.md) `kuaishou` (16): videos.search等
-- [知乎](https://okdata.online/zh/apis/zhihu.md) `zhihu` (18): posts.search等
-- [微信视频号](https://okdata.online/zh/apis/wechat_channels.md) `wechat_channels` (19): videos.search等
-- [微信搜一搜](https://okdata.online/zh/apis/wechat.md) `wechat` (5): posts.search等
-- [Facebook](https://okdata.online/zh/apis/facebook.md) `facebook` (6): posts.search等
-- [LinkedIn](https://okdata.online/zh/apis/linkedin.md) `linkedin` (8): jobs.search等
-- [Threads](https://okdata.online/zh/apis/threads.md) `threads` (8): posts.search等
-- [Telegram](https://okdata.online/zh/apis/telegram.md) `telegram` (4): channels.get等
-- [Pinterest](https://okdata.online/zh/apis/pinterest.md) `pinterest` (3): pins.search等
-- [亚马逊](https://okdata.online/zh/apis/amazon.md) `amazon` (9): products.search等
-- [速卖通](https://okdata.online/zh/apis/aliexpress.md) `aliexpress` (3): products.search等
-- [淘宝天猫](https://okdata.online/zh/apis/taobao.md) `taobao` (7): products.search等
-- [1688](https://okdata.online/zh/apis/alibaba_1688.md) `alibaba_1688` (14): products.search等
-- [闲鱼](https://okdata.online/zh/apis/xianyu.md) `xianyu` (2): products.search等
-- [京东](https://okdata.online/zh/apis/jd.md) `jd` (5): products.search等
-- [抖音电商](https://okdata.online/zh/apis/douyin_shop.md) `douyin_shop` (5): products.search等
-- [今日头条](https://okdata.online/zh/apis/toutiao.md) `toutiao` (6): articles.get等
-- [西瓜视频](https://okdata.online/zh/apis/xigua.md) `xigua` (6): videos.search等
-- [百度](https://okdata.online/zh/apis/baidu.md) `baidu` (3): index.keywords.history等
-- [Bluesky](https://okdata.online/zh/apis/bluesky.md) `bluesky` (5): users.get等
-- [苹果应用商店](https://okdata.online/zh/apis/app_store.md) `app_store` (2): apps.get等
-- [Twitch](https://okdata.online/zh/apis/twitch.md) `twitch` (2): clips.get等
-- [豆瓣电影](https://okdata.online/zh/apis/douban.md) `douban` (6): movies.trending等
-- [IMDb](https://okdata.online/zh/apis/imdb.md) `imdb` (18): titles.get等
-- [优酷](https://okdata.online/zh/apis/youku.md) `youku` (3): videos.search等
-- [Lemon8](https://okdata.online/zh/apis/lemon8.md) `lemon8` (5): posts.search等
-- [小宇宙](https://okdata.online/zh/apis/xiaoyuzhou.md) `xiaoyuzhou` (1): episodes.transcript.get
-- [Apple 播客](https://okdata.online/zh/apis/apple_podcasts.md) `apple_podcasts` (1): episodes.transcript.get
-- [皮皮虾](https://okdata.online/zh/apis/pipixia.md) `pipixia` (4): posts.search等
-- [网易云音乐](https://okdata.online/zh/apis/netease_music.md) `netease_music` (1): charts.list
-- [爱奇艺](https://okdata.online/zh/apis/iqiyi.md) `iqiyi` (1): videos.search
-- [Shopee 虾皮](https://okdata.online/zh/apis/shopee.md) `shopee` (6): products.search (即将上线)等
-- [eBay](https://okdata.online/zh/apis/ebay.md) `ebay` (4): products.search等
-- [Trustpilot](https://okdata.online/zh/apis/trustpilot.md) `trustpilot` (2): companies.get等
-- [G2](https://okdata.online/zh/apis/g2.md) `g2` (3): products.search等
-- [Capterra](https://okdata.online/zh/apis/capterra.md) `capterra` (1): products.reviews.list (即将上线)
-- [Yelp](https://okdata.online/zh/apis/yelp.md) `yelp` (3): places.search等
-- [Tripadvisor 猫途鹰](https://okdata.online/zh/apis/tripadvisor.md) `tripadvisor` (3): places.search等
-- [Google Play](https://okdata.online/zh/apis/google_play.md) `google_play` (3): apps.search等
-- [Similarweb](https://okdata.online/zh/apis/similarweb.md) `similarweb` (3): sites.get等
-- [Walmart 沃尔玛](https://okdata.online/zh/apis/walmart.md) `walmart` (3): products.search等
-- [Etsy](https://okdata.online/zh/apis/etsy.md) `etsy` (4): products.search等
-- [Temu](https://okdata.online/zh/apis/temu.md) `temu` (2): products.search等
-- [GitHub](https://okdata.online/zh/apis/github.md) `github` (6): repos.get等
-- [Dailymotion](https://okdata.online/zh/apis/dailymotion.md) `dailymotion` (5): videos.search等
-- [SoundCloud](https://okdata.online/zh/apis/soundcloud.md) `soundcloud` (3): tracks.search等
-- [Spotify](https://okdata.online/zh/apis/spotify.md) `spotify` (3): tracks.search等
-- [Medium](https://okdata.online/zh/apis/medium.md) `medium` (3): tags.posts.list等
-- [Substack](https://okdata.online/zh/apis/substack.md) `substack` (5): publications.search等
-- [Naver](https://okdata.online/zh/apis/naver.md) `naver` (3): posts.search等
-- [Booking.com 缤客](https://okdata.online/zh/apis/booking.md) `booking` (3): hotels.search等
-- [Glassdoor](https://okdata.online/zh/apis/glassdoor.md) `glassdoor` (5): companies.search等
-- [Indeed](https://okdata.online/zh/apis/indeed.md) `indeed` (3): jobs.search等
-- [Airbnb 爱彼迎](https://okdata.online/zh/apis/airbnb.md) `airbnb` (3): listings.search (即将上线)等
-- [Product Hunt](https://okdata.online/zh/apis/producthunt.md) `producthunt` (3): products.trending等
-- [Quora](https://okdata.online/zh/apis/quora.md) `quora` (2): questions.search (即将上线)等
-- [全网](https://okdata.online/zh/apis/all.md) `all` (1): trends.list
+- [抖音](https://okdata.online/zh/apis/douyin.md) `douyin` (60)
+- [小红书](https://okdata.online/zh/apis/xiaohongshu.md) `xiaohongshu` (36)
+- [微信公众号](https://okdata.online/zh/apis/wechat_mp.md) `wechat_mp` (14)
+- [B站](https://okdata.online/zh/apis/bilibili.md) `bilibili` (28)
+- [微博](https://okdata.online/zh/apis/weibo.md) `weibo` (16)
+- [TikTok](https://okdata.online/zh/apis/tiktok.md) `tiktok` (48)
+- [X（推特）](https://okdata.online/zh/apis/x.md) `x` (20)
+- [YouTube](https://okdata.online/zh/apis/youtube.md) `youtube` (15)
+- [Google](https://okdata.online/zh/apis/google.md) `google` (21)
+- [Instagram](https://okdata.online/zh/apis/instagram.md) `instagram` (16)
+- [Reddit](https://okdata.online/zh/apis/reddit.md) `reddit` (13)
+- [快手](https://okdata.online/zh/apis/kuaishou.md) `kuaishou` (16)
+- [知乎](https://okdata.online/zh/apis/zhihu.md) `zhihu` (21)
+- [微信视频号](https://okdata.online/zh/apis/wechat_channels.md) `wechat_channels` (18)
+- [Facebook](https://okdata.online/zh/apis/facebook.md) `facebook` (7)
+- [LinkedIn](https://okdata.online/zh/apis/linkedin.md) `linkedin` (13)
+- [Threads](https://okdata.online/zh/apis/threads.md) `threads` (8)
+- [Pinterest](https://okdata.online/zh/apis/pinterest.md) `pinterest` (40)
+- [亚马逊](https://okdata.online/zh/apis/amazon.md) `amazon` (9)
+- [淘宝天猫](https://okdata.online/zh/apis/taobao.md) `taobao` (8)
+- [1688](https://okdata.online/zh/apis/alibaba_1688.md) `alibaba_1688` (41)
+- [京东](https://okdata.online/zh/apis/jd.md) `jd` (7)
+- [抖音电商](https://okdata.online/zh/apis/douyin_shop.md) `douyin_shop` (5)
+- [今日头条](https://okdata.online/zh/apis/toutiao.md) `toutiao` (8)
+- [西瓜视频](https://okdata.online/zh/apis/xigua.md) `xigua` (6)
+- [Bluesky](https://okdata.online/zh/apis/bluesky.md) `bluesky` (5)
+- [豆瓣电影](https://okdata.online/zh/apis/douban.md) `douban` (9)
+- [IMDb](https://okdata.online/zh/apis/imdb.md) `imdb` (17)
+- [红果短剧](https://okdata.online/zh/apis/hongguo.md) `hongguo` (13)
+- [猫眼](https://okdata.online/zh/apis/maoyan.md) `maoyan` (16)
+- [大众点评](https://okdata.online/zh/apis/dianping.md) `dianping` (10)
+- [美团](https://okdata.online/zh/apis/meituan.md) `meituan` (9)
+- [拼多多](https://okdata.online/zh/apis/pinduoduo.md) `pinduoduo` (16)
+- [AI 搜索](https://okdata.online/zh/apis/ai_search.md) `ai_search` (8)
+- [Google Play](https://okdata.online/zh/apis/google_play.md) `google_play` (12)
+- [GitHub](https://okdata.online/zh/apis/github.md) `github` (6)
+- [Spotify](https://okdata.online/zh/apis/spotify.md) `spotify` (7)
+- [Hugging Face](https://okdata.online/zh/apis/huggingface.md) `huggingface` (6)
+- [阿里巴巴国际站](https://okdata.online/zh/apis/alibaba_intl.md) `alibaba_intl` (18)
+- [Lobsters](https://okdata.online/zh/apis/lobsters.md) `lobsters` (8)
+- [全部 98 个平台](https://okdata.online/zh/apis.md)，另有：Meta 广告库 `meta` (5)、微信搜一搜 `wechat` (5)、Telegram `telegram` (4)、Flickr `flickr` (3)、速卖通 `aliexpress` (2)、闲鱼 `xianyu` (4)、百度 `baidu` (4)、苹果应用商店 `app_store` (2)、Twitch `twitch` (2)、优酷 `youku` (3)、Lemon8 `lemon8` (5)、小宇宙 `xiaoyuzhou` (1)、Apple 播客 `apple_podcasts` (1)、皮皮虾 `pipixia` (4)、网易云音乐 `netease_music` (1)、爱奇艺 `iqiyi` (1)、虎扑 `hupu` (3)、V2EX `v2ex` (2)、少数派 `sspai` (2)、东方财富股吧 `guba` (1)、Bangumi 番组计划 `bangumi` (2)、稀土掘金 `juejin` (3)、懂车帝 `dongchedi` (4)、汽车之家 `autohome` (4)、易车 `yiche` (5)、百家号 `baijiahao` (4)、国内新闻 `news` (3)、企业工商 `company` (2)、Shopee 虾皮 `shopee` (1)、eBay `ebay` (3)、Trustpilot `trustpilot` (2)、G2 `g2` (3)、Yelp `yelp` (2)、Tripadvisor 猫途鹰 `tripadvisor` (3)、Similarweb `similarweb` (3)、Walmart 沃尔玛 `walmart` (5)、Etsy `etsy` (4)、Temu `temu` (2)、Dailymotion `dailymotion` (4)、SoundCloud `soundcloud` (3)、Medium `medium` (3)、Substack `substack` (5)、Naver `naver` (3)、Booking.com 缤客 `booking` (3)、Glassdoor `glassdoor` (5)、Indeed `indeed` (2)、Airbnb 爱彼迎 `airbnb` (2)、Product Hunt `producthunt` (1)、arXiv `arxiv` (3)、Hacker News `hackernews` (5)、Discourse 论坛 `discourse` (3)、Discord `discord` (2)、Steam `steam` (2)、DeviantArt `deviantart` (3)、维基百科 `wikipedia` (5)、VK `vk` (3)、Upwork `upwork` (2)、全网 `all` (2)
 
 ## 你的账户
 

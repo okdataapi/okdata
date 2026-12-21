@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/telegram/channels/messages/list/
 
-- **Endpoint**: `GET /v1/telegram/channels/messages/list`
-- **ID**: `telegram.channels.messages.list`
-- **Price**: $0.002 per call · about 20 posts per page
+- **Endpoint**: `GET /v1/telegram/list/channel_messages`
+- **ID**: `telegram.list.channel_messages`
+- **Price**: $0.0025 per call · about 20 posts per page
 - **Returns**: a page of about 20 posts (`data.items`, Post objects)
 - **Status**: stable
 - **Good for**: Competitor monitoring, Content research
 
 ## Price
 
-One call costs $0.002 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -50,7 +50,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/telegram/channels/messages/list" \
+curl -G "https://api.okdata.online/v1/telegram/list/channel_messages" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'username=telegram'
 ```
@@ -62,7 +62,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/telegram/channels/messages/list",
+    "https://api.okdata.online/v1/telegram/list/channel_messages",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"username": "telegram"},
     timeout=60,
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/telegram/channels/messages/list');
+const url = new URL('https://api.okdata.online/v1/telegram/list/channel_messages');
 url.searchParams.set('username', "telegram");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "telegram.channels.messages.list",
+    "capability": "telegram.list.channel_messages",
     "username": "telegram"
   }
 }
@@ -157,12 +157,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "telegram.channels.messages.list",
+    "capability": "telegram.list.channel_messages",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.likes": "platform",
@@ -185,11 +185,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Telegram channel messages API cost?
 
-One call costs $0.002 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Telegram account, cookies or a QR login?
 
@@ -205,6 +205,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Telegram endpoints
 
-- [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/): $0.002 per call
-- [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.002 per call
-- [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0013 per call · about 20 posts per page
+- [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/): $0.0025 per call
+- [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.0025 per call
+- [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0025 per call · about 20 posts per page

@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/jd/products/search`
 - **ID**：`jd.products.search`
-- **价格**：$0.043/次 · 每页约 48 个商品
+- **价格**：$0.06/次 · 每页约 48 个商品
 - **返回**：一页约 48 个商品（`data.items`，Product 对象）
 - **状态**：预览
 - **适合**：选品定价、竞品监控
 
 ## 价格
 
-每次调用 $0.043，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.903。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $1.26。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -152,9 +152,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "jd.products.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.043",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.957"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -172,11 +172,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 京东商品搜索接口多少钱？
 
-每次调用 $0.043，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $0.903。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一页，约 48 个商品。抓 1,000 个商品大约要 21 次调用，合计 $1.26。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.043 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.06 的调用。
 
 ### 需要京东账号、Cookie 或扫码登录吗？
 
@@ -192,7 +192,9 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 京东的其他接口
 
-- [京东商品详情](https://okdata.online/zh/apis/jd/products/get/)：$0.115/次
-- [京东商品详情图](https://okdata.online/zh/apis/jd/products/description/get/)：$0.043/次
-- [京东查价](https://okdata.online/zh/apis/jd/products/prices/get/)：$0.429/次 · 每页约 1 个商品
-- [京东店铺商品](https://okdata.online/zh/apis/jd/shops/products/list/)：$0.058/次 · 每页约 24 个商品
+- [京东商品详情](https://okdata.online/zh/apis/jd/products/get/)：$0.15/次
+- [京东商品详情图](https://okdata.online/zh/apis/jd/products/description/get/)：$0.06/次
+- [京东查价](https://okdata.online/zh/apis/jd/products/prices/get/)：$0.48/次 · 每页约 1 个商品
+- [京东店铺商品](https://okdata.online/zh/apis/jd/shops/products/list/)：$0.075/次 · 每页约 24 个商品
+- [京东热搜词](https://okdata.online/zh/apis/jd/trends/list/)：$0.007/次 · 每页约 14 条榜单
+- [京东商品类目](https://okdata.online/zh/apis/jd/categories/list/)：$0.007/次 · 每页约 233 条结果

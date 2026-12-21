@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/reddit/popular/posts/list`
 - **ID**：`reddit.popular.posts.list`
-- **价格**：$0.002/次 · 每页约 10 条帖子
+- **价格**：$0.0025/次 · 每页约 10 条帖子
 - **返回**：一页约 10 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：热点研究
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.25。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -156,9 +156,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "reddit.popular.posts.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -180,11 +180,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Reddit 热门帖子接口多少钱？
 
-每次调用 $0.002，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $0.25。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要Reddit账号、Cookie 或扫码登录吗？
 
@@ -200,13 +200,15 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Reddit的其他接口
 
-- [Reddit 帖子搜索](https://okdata.online/zh/apis/reddit/posts/search/)：$0.004/次 · 每页约 25 条帖子
-- [Reddit 帖子详情](https://okdata.online/zh/apis/reddit/posts/get/)：$0.002/次
-- [Reddit 帖子评论](https://okdata.online/zh/apis/reddit/posts/comments/list/)：$0.002/次 · 每页约 10 条评论
-- [Reddit 社区帖子](https://okdata.online/zh/apis/reddit/subreddits/posts/list/)：$0.004/次 · 每页约 25 条帖子
-- [Reddit 社区资料](https://okdata.online/zh/apis/reddit/subreddits/get/)：$0.002/次
-- [Reddit 趋势搜索](https://okdata.online/zh/apis/reddit/trends/list/)：$0.002/次 · 每页约 6 条榜单
-- [Reddit 用户资料](https://okdata.online/zh/apis/reddit/users/get/)：$0.002/次
-- [Reddit 用户帖子](https://okdata.online/zh/apis/reddit/users/posts/list/)：$0.002/次 · 每页约 25 条帖子
-- [Reddit 用户活跃社区](https://okdata.online/zh/apis/reddit/users/subreddits/list/)：$0.002/次 · 每页约 30 个账号
-- [Reddit 视频字幕](https://okdata.online/zh/apis/reddit/posts/transcript/get/)：$0.004/次
+- [Reddit 帖子搜索](https://okdata.online/zh/apis/reddit/posts/search/)：$0.005/次 · 每页约 25 条帖子
+- [Reddit 帖子详情](https://okdata.online/zh/apis/reddit/posts/get/)：$0.0025/次
+- [Reddit 帖子评论](https://okdata.online/zh/apis/reddit/posts/comments/list/)：$0.0025/次 · 每页约 10 条评论
+- [Reddit 社区帖子](https://okdata.online/zh/apis/reddit/subreddits/posts/list/)：$0.005/次 · 每页约 25 条帖子
+- [Reddit 社区资料](https://okdata.online/zh/apis/reddit/subreddits/get/)：$0.0025/次
+- [Reddit 趋势搜索](https://okdata.online/zh/apis/reddit/trends/list/)：$0.0025/次 · 每页约 6 条榜单
+- [Reddit 用户资料](https://okdata.online/zh/apis/reddit/users/get/)：$0.0025/次
+- [Reddit 用户帖子](https://okdata.online/zh/apis/reddit/users/posts/list/)：$0.0025/次 · 每页约 25 条帖子
+- [Reddit 用户活跃社区](https://okdata.online/zh/apis/reddit/users/subreddits/list/)：$0.0025/次 · 每页约 30 个账号
+- [Reddit 视频字幕](https://okdata.online/zh/apis/reddit/posts/transcript/get/)：$0.005/次
+- [Reddit 社区内搜索](https://okdata.online/zh/apis/reddit/subreddits/posts/search/)：$0.005/次 · 每页约 10 条帖子
+- [Reddit 用户评论](https://okdata.online/zh/apis/reddit/users/comments/list/)：$0.0025/次 · 每页约 25 条评论

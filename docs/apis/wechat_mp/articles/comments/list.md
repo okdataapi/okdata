@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/wechat_mp/articles/comments/list/
 
-- **Endpoint**: `GET /v1/wechat_mp/articles/comments/list`
-- **ID**: `wechat_mp.articles.comments.list`
-- **Price**: $0.03 per call · about 20 comments per page
+- **Endpoint**: `GET /v1/wechat_mp/list/article_comments`
+- **ID**: `wechat_mp.list.article_comments`
+- **Price**: $0.035 per call · about 20 comments per page
 - **Returns**: a page of about 20 comments (`data.items`, Comment objects)
 - **Status**: preview
 - **Good for**: Word of mouth
 
 ## Price
 
-One call costs $0.03 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $1.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $1.75 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -48,7 +48,7 @@ Each item is a [Comment](https://okdata.online/docs/objects/comment/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/wechat_mp/articles/comments/list" \
+curl -G "https://api.okdata.online/v1/wechat_mp/list/article_comments" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'url=https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec'
 ```
@@ -60,7 +60,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/wechat_mp/articles/comments/list",
+    "https://api.okdata.online/v1/wechat_mp/list/article_comments",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec"},
     timeout=60,
@@ -77,7 +77,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/wechat_mp/articles/comments/list');
+const url = new URL('https://api.okdata.online/v1/wechat_mp/list/article_comments');
 url.searchParams.set('url', "https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec");
 
 const res = await fetch(url, {
@@ -100,7 +100,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "wechat_mp.articles.comments.list",
+    "capability": "wechat_mp.list.article_comments",
     "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec"
   }
 }
@@ -146,12 +146,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "wechat_mp.articles.comments.list",
+    "capability": "wechat_mp.list.article_comments",
     "result_status": "complete",
     "billing": {
-      "amount": "0.03",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.97"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -169,11 +169,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Official Account article comments API cost?
 
-One call costs $0.03 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $1.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $1.75 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.03.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.035.
 
 ### Do I need a WeChat Official Accounts account, cookies or a QR login?
 
@@ -189,16 +189,16 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More WeChat Official Accounts endpoints
 
-- [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/): $0.058 per account · at most $0.58 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/): $0.02 per call · about 10 articles per page
-- [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/): $0.02 per call
-- [Official Account profile](https://okdata.online/apis/wechat_mp/accounts/get/): $0.02 per call
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/): $0.03 per call
-- [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/): $0.03 per call · about 3 comments per page
-- [Official Account owner](https://okdata.online/apis/wechat_mp/accounts/owner/get/): $0.15 per call
-- [Huxuan Official Account search](https://okdata.online/apis/wechat_mp/huxuan/creators/search/): $0.143 per call · about 30 creators per page
-- [Huxuan Official Account profile](https://okdata.online/apis/wechat_mp/huxuan/creators/get/): $0.086 per call
-- [Huxuan Official Account articles](https://okdata.online/apis/wechat_mp/huxuan/creators/articles/list/): $0.143 per call · about 20 articles per page
-- [Huxuan Official Account article](https://okdata.online/apis/wechat_mp/huxuan/articles/get/): $0.086 per call
-- [Official Account article with stats](https://okdata.online/apis/wechat_mp/articles/full/get/): $0.058 per call
-- [WeChat popular articles](https://okdata.online/apis/wechat_mp/articles/trending/): $0.058 per call · about 50 articles per page
+- [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/): $0.064 per account · at most $0.64 per call
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/): $0.022 per call · about 10 articles per page
+- [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/): $0.022 per call
+- [Official Account profile](https://okdata.online/apis/wechat_mp/accounts/get/): $0.022 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/): $0.035 per call
+- [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/): $0.035 per call · about 3 comments per page
+- [Official Account owner](https://okdata.online/apis/wechat_mp/accounts/owner/get/): $0.19 per call
+- [Huxuan Official Account search](https://okdata.online/apis/wechat_mp/huxuan/creators/search/): $0.19 per call · about 30 creators per page
+- [Huxuan Official Account profile](https://okdata.online/apis/wechat_mp/huxuan/creators/get/): $0.095 per call
+- [Huxuan Official Account articles](https://okdata.online/apis/wechat_mp/huxuan/creators/articles/list/): $0.19 per call · about 20 articles per page
+- [Huxuan Official Account article](https://okdata.online/apis/wechat_mp/huxuan/articles/get/): $0.095 per call
+- [Official Account article with stats](https://okdata.online/apis/wechat_mp/articles/full/get/): $0.075 per call
+- [WeChat popular articles](https://okdata.online/apis/wechat_mp/articles/trending/): $0.075 per call · about 50 articles per page

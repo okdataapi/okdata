@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/wechat/posts/search/
 
-- **接口**：`GET /v1/wechat/posts/search`
-- **ID**：`wechat.posts.search`
-- **价格**：$0.02/次 · 每页约 20 条帖子
+- **接口**：`GET /v1/wechat/search/posts`
+- **ID**：`wechat.search.posts`
+- **价格**：$0.022/次 · 每页约 20 条帖子
 - **返回**：一页约 20 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：内容调研、热点研究、口碑分析
 
 ## 价格
 
-每次调用 $0.02，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $1.00。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $1.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -53,7 +53,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/wechat/posts/search" \
+curl -G "https://api.okdata.online/v1/wechat/search/posts" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=咖啡店开业'
 ```
@@ -65,7 +65,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/wechat/posts/search",
+    "https://api.okdata.online/v1/wechat/search/posts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "咖啡店开业"},
     timeout=60,
@@ -82,7 +82,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/wechat/posts/search');
+const url = new URL('https://api.okdata.online/v1/wechat/search/posts');
 url.searchParams.set('query', "咖啡店开业");
 
 const res = await fetch(url, {
@@ -105,7 +105,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "wechat.posts.search",
+    "capability": "wechat.search.posts",
     "query": "咖啡店开业"
   }
 }
@@ -160,12 +160,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "wechat.posts.search",
+    "capability": "wechat.search.posts",
     "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.978"
     },
     "unavailable": {
       "metrics.comments": "platform",
@@ -188,11 +188,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 微信搜一搜综合搜索接口多少钱？
 
-每次调用 $0.02，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $1.00。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 20 条帖子。抓 1,000 条帖子大约要 50 次调用，合计 $1.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.02 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.022 的调用。
 
 ### 需要微信搜一搜账号、Cookie 或扫码登录吗？
 
@@ -208,7 +208,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 微信搜一搜的其他接口
 
-- [微信公众号实时查找](https://okdata.online/zh/apis/wechat/accounts/search/)：$0.02/次 · 每页约 8 个账号
-- [微信指数](https://okdata.online/zh/apis/wechat/index/keywords/history/)：$0.15/次 · 每页约 1 条结果
-- [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/)：$0.15/次 · 每页约 9 条结果
-- [微信小程序搜索](https://okdata.online/zh/apis/wechat/miniprograms/search/)：$0.15/次 · 每页约 25 条结果
+- [微信公众号实时查找](https://okdata.online/zh/apis/wechat/accounts/search/)：$0.022/次 · 每页约 12 个账号
+- [微信指数](https://okdata.online/zh/apis/wechat/index/keywords/history/)：$0.19/次 · 每页约 1 条结果
+- [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/)：$0.19/次 · 每页约 9 条结果
+- [微信小程序搜索](https://okdata.online/zh/apis/wechat/miniprograms/search/)：$0.19/次 · 每页约 25 条结果

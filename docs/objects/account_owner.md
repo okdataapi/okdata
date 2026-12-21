@@ -22,4 +22,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a AccountOwner
 
-- [Official Account owner](https://okdata.online/apis/wechat_mp/accounts/owner/get/) (`wechat_mp.accounts.owner.get`): $0.15 per call
+- [Official Account owner](https://okdata.online/apis/wechat_mp/accounts/owner/get/) (`wechat_mp.get.account_owner`): $0.19 per call

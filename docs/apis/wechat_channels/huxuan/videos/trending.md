@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/wechat_channels/huxuan/videos/trendin
 
 - **Endpoint**: `GET /v1/wechat_channels/huxuan/videos/trending`
 - **ID**: `wechat_channels.huxuan.videos.trending`
-- **Price**: $0.086 per call · about 48 videos per page
+- **Price**: $0.095 per call · about 48 videos per page
 - **Returns**: a page of about 48 videos (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Trend research, Content research
 
 ## Price
 
-One call costs $0.086 and returns one page of about 48 videos. Collecting 1,000 videos takes about 21 calls, $1.806 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.095 and returns one page of about 48 videos. Collecting 1,000 videos takes about 21 calls, $1.995 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -164,9 +164,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "wechat_channels.huxuan.videos.trending",
     "result_status": "complete",
     "billing": {
-      "amount": "0.086",
+      "amount": "0.095",
       "currency": "USD",
-      "balance_after": "9.914"
+      "balance_after": "9.905"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -187,11 +187,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Huxuan hot Channels videos API cost?
 
-One call costs $0.086 and returns one page of about 48 videos. Collecting 1,000 videos takes about 21 calls, $1.806 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.095 and returns one page of about 48 videos. Collecting 1,000 videos takes about 21 calls, $1.995 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.086.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.095.
 
 ### Do I need a WeChat Channels account, cookies or a QR login?
 
@@ -207,21 +207,20 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More WeChat Channels endpoints
 
-- [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/): $0.02 per call · about 10 videos per page
-- [WeChat Channels account search](https://okdata.online/apis/wechat_channels/users/search/): $0.02 per call · about 1 accounts per page
-- [WeChat Channels account profile](https://okdata.online/apis/wechat_channels/users/get/): $0.02 per call
-- [WeChat Channels account videos](https://okdata.online/apis/wechat_channels/users/videos/list/): $0.04 per call · about 15 videos per page
-- [WeChat Channels video detail](https://okdata.online/apis/wechat_channels/videos/get/): $0.02 per call
-- [WeChat Channels video comments](https://okdata.online/apis/wechat_channels/videos/comments/list/): $0.015 per call · about 25 comments per page
-- [WeChat Channels comment replies](https://okdata.online/apis/wechat_channels/comments/replies/list/): $0.015 per call · about 20 comments per page
-- [WeChat Channels live replays](https://okdata.online/apis/wechat_channels/users/live_replays/list/): $0.02 per call · about 48 posts per page
-- [WeChat Channels video share link](https://okdata.online/apis/wechat_channels/videos/share_link/get/): $0.02 per call
-- [WeChat Channels account collections](https://okdata.online/apis/wechat_channels/users/collections/list/): $0.02 per call · about 7 results per page
-- [WeChat Channels collection videos](https://okdata.online/apis/wechat_channels/collections/videos/list/): $0.02 per call · about 20 videos per page
-- [WeChat Channels video stats](https://okdata.online/apis/wechat_channels/videos/metrics/): $0.015 per call
-- [Huxuan Channels creator search](https://okdata.online/apis/wechat_channels/huxuan/creators/search/): $0.143 per call · about 20 creators per page
-- [Huxuan Channels creator profile](https://okdata.online/apis/wechat_channels/huxuan/creators/get/): $0.086 per call
-- [Huxuan Channels creator videos](https://okdata.online/apis/wechat_channels/huxuan/creators/videos/list/): $0.143 per call · about 20 videos per page
-- [Huxuan Channels video metrics](https://okdata.online/apis/wechat_channels/huxuan/videos/get/): $0.086 per call
-- [WeChat Channels account live status](https://okdata.online/apis/wechat_channels/live/users/get/): $0.02 per call
-- [WeChat Channels live room](https://okdata.online/apis/wechat_channels/live/rooms/get/): $0.02 per call
+- [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/): $0.022 per call · about 10 videos per page
+- [WeChat Channels account search](https://okdata.online/apis/wechat_channels/users/search/): $0.022 per call · about 1 accounts per page
+- [WeChat Channels account profile](https://okdata.online/apis/wechat_channels/users/get/): $0.022 per call
+- [WeChat Channels account videos](https://okdata.online/apis/wechat_channels/users/videos/list/): $0.045 per call · about 15 videos per page
+- [WeChat Channels video detail](https://okdata.online/apis/wechat_channels/videos/get/): $0.022 per call
+- [WeChat Channels video comments](https://okdata.online/apis/wechat_channels/videos/comments/list/): $0.022 per call · about 25 comments per page
+- [WeChat Channels comment replies](https://okdata.online/apis/wechat_channels/comments/replies/list/): $0.022 per call · about 20 comments per page
+- [WeChat Channels live replays](https://okdata.online/apis/wechat_channels/users/live_replays/list/): $0.022 per call · about 48 posts per page
+- [WeChat Channels video share link](https://okdata.online/apis/wechat_channels/videos/share_link/get/): $0.022 per call
+- [WeChat Channels account collections](https://okdata.online/apis/wechat_channels/users/collections/list/): $0.022 per call · about 7 results per page
+- [WeChat Channels collection videos](https://okdata.online/apis/wechat_channels/collections/videos/list/): $0.022 per call · about 20 videos per page
+- [WeChat Channels video stats](https://okdata.online/apis/wechat_channels/videos/metrics/): $0.022 per call
+- [Huxuan Channels creator profile](https://okdata.online/apis/wechat_channels/huxuan/creators/get/): $0.095 per call
+- [Huxuan Channels creator videos](https://okdata.online/apis/wechat_channels/huxuan/creators/videos/list/): $0.19 per call · about 20 videos per page
+- [Huxuan Channels video metrics](https://okdata.online/apis/wechat_channels/huxuan/videos/get/): $0.095 per call
+- [WeChat Channels account live status](https://okdata.online/apis/wechat_channels/live/users/get/): $0.022 per call
+- [WeChat Channels live room](https://okdata.online/apis/wechat_channels/live/rooms/get/): $0.022 per call

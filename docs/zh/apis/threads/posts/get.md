@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/threads/posts/get/
 
-- **接口**：`GET /v1/threads/posts/get`
-- **ID**：`threads.posts.get`
-- **价格**：$0.004/次
+- **接口**：`GET /v1/threads/get/post`
+- **ID**：`threads.get.post`
+- **价格**：$0.005/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研、竞品监控
 
 ## 价格
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -51,7 +51,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/threads/posts/get" \
+curl -G "https://api.okdata.online/v1/threads/get/post" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=3734981665899734318'
 ```
@@ -63,7 +63,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/threads/posts/get",
+    "https://api.okdata.online/v1/threads/get/post",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "3734981665899734318"},
     timeout=60,
@@ -80,7 +80,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/threads/posts/get');
+const url = new URL('https://api.okdata.online/v1/threads/get/post');
 url.searchParams.set('id', "3734981665899734318");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "threads.posts.get",
+    "capability": "threads.get.post",
     "id": "3734981665899734318"
   }
 }
@@ -149,12 +149,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "threads.posts.get",
+    "capability": "threads.get.post",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -175,7 +175,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Threads 帖子详情接口多少钱？
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -195,10 +195,10 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Threads的其他接口
 
-- [Threads 帖子搜索](https://okdata.online/zh/apis/threads/posts/search/)：$0.004/次 · 每页约 20 条帖子
-- [Threads 账号帖子](https://okdata.online/zh/apis/threads/users/posts/list/)：$0.004/次 · 每页约 25 条帖子
-- [Threads 帖子回复](https://okdata.online/zh/apis/threads/posts/comments/list/)：$0.004/次 · 每页约 20 条评论
-- [Threads 账号资料](https://okdata.online/zh/apis/threads/users/get/)：$0.004/次
-- [Threads 账号搜索](https://okdata.online/zh/apis/threads/users/search/)：$0.004/次 · 每页约 20 个账号
-- [Threads 热门话题](https://okdata.online/zh/apis/threads/trends/list/)：$0.0013/次 · 每页约 15 条榜单
-- [Threads 话题帖子](https://okdata.online/zh/apis/threads/topics/posts/list/)：$0.0013/次 · 每页约 10 条帖子
+- [Threads 帖子搜索](https://okdata.online/zh/apis/threads/posts/search/)：$0.005/次 · 每页约 20 条帖子
+- [Threads 账号帖子](https://okdata.online/zh/apis/threads/users/posts/list/)：$0.005/次 · 每页约 25 条帖子
+- [Threads 帖子回复](https://okdata.online/zh/apis/threads/posts/comments/list/)：$0.005/次 · 每页约 20 条评论
+- [Threads 账号资料](https://okdata.online/zh/apis/threads/users/get/)：$0.005/次
+- [Threads 账号搜索](https://okdata.online/zh/apis/threads/users/search/)：$0.005/次 · 每页约 20 个账号
+- [Threads 热门话题](https://okdata.online/zh/apis/threads/trends/list/)：$0.0025/次 · 每页约 15 条榜单
+- [Threads 话题帖子](https://okdata.online/zh/apis/threads/topics/posts/list/)：$0.0025/次 · 每页约 10 条帖子

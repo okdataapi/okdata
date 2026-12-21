@@ -36,8 +36,8 @@ class AsyncOkData(AsyncEndpoints):
     """Async client for the okdata API.
 
     >>> async with AsyncOkData() as ok:
-    ...     page = await ok.douyin.videos.search(query="露营装备")
-    ...     async for item in ok.items("douyin.videos.search", query="露营装备", max_spend="0.1"):
+    ...     page = await ok.douyin.search.videos(query="露营装备")
+    ...     async for item in ok.items("douyin.search.videos", query="露营装备", max_spend="0.1"):
     ...         ...
     """
 
@@ -114,6 +114,6 @@ class AsyncOkData(AsyncEndpoints):
         return await self.request("GET", "/v1/usage", query=usage_query(group_by, since, until))
 
     async def request(self, method: str, path: str, *, query: Sequence[Any] = (), body: Optional[Dict[str, Any]] = None, auth: bool = True) -> Dict[str, Any]:
-        envelope = await send_async(self._cfg, self._http, self._sleep, Send(method, path, tuple(query), body, None, None, auth))
+        envelope = await send_async(self._cfg, self._http, self._sleep, Send(method, path, tuple(query), body, None, auth))
         data = envelope.get("data")
         return data if isinstance(data, dict) else {}

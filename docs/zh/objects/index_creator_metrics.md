@@ -35,4 +35,4 @@
 
 ## 返回 IndexCreatorMetrics 的接口
 
-- [抖音巨量算数达人核心指标](https://okdata.online/zh/apis/douyin/index/creators/metrics/) (`douyin.index.creators.metrics`): $0.002/次
+- [抖音巨量算数达人核心指标](https://okdata.online/zh/apis/douyin/index/creators/metrics/) (`douyin.metrics.index_creator`): $0.0025/次

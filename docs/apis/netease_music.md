@@ -4,11 +4,11 @@
 
 Canonical page: https://okdata.online/apis/netease_music/
 
-1 endpoint, $0.0012 per call. Region: Mainland China. No NetEase Cloud Music login or cookies needed.
+1 endpoint, $0.0025 per call. Region: Mainland China. No NetEase Cloud Music login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [NetEase Cloud Music charts](https://okdata.online/apis/netease_music/charts/list/) | `netease_music.charts.list` | Music[] | $0.0012 per call · about 20 results per page |
+| [NetEase Cloud Music charts](https://okdata.online/apis/netease_music/charts/list/) | `netease_music.charts.list` | Music[] | $0.0025 per call · about 20 results per page |
 
 ## Good for
 

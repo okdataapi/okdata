@@ -1,0 +1,188 @@
+# Google Play 图书分类 API
+
+> Google Play 图书的分类树，一次返回：电子书、有声书、漫画和童书，以及各自的子分类（ID、名称、层级、上级）。分类随商店国家变化，比如日本有漫画子分类。
+
+网页版：https://okdata.online/zh/apis/google_play/books/categories/list/
+
+- **接口**：`GET /v1/google_play/list/book_categories`
+- **ID**：`google_play.list.book_categories`
+- **价格**：$0.007/次 · 每页约 70 条结果
+- **返回**：一页约 70 条结果（`data.items`，ProductCategory 对象）
+- **状态**：预览
+- **适合**：选品定价
+
+## 价格
+
+每次调用 $0.007，返回一页，约 70 条结果。抓 1,000 条结果大约要 15 次调用，合计 $0.105。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+## 参数
+
+| 参数名 | 类型 | 必填 | 默认值 | 说明 |
+|---|---|---|---|---|
+| `country` | string: us / gb / de / fr / jp / kr / in / br / id / mx / ca / au | 否 | `us` | 哪个国家/地区的 Google Play：us（默认）、gb、de、jp 等。价格和评分随之变化。 |
+| `language` | string: en / zh / ja / ko / de / fr / es / pt / id / ru / ar | 否 | `en` | 商店文字的语言：en（默认）、zh、ja 等。 |
+| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
+
+cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs/requests/)。
+
+## 返回字段
+
+每一条都是一个 [ProductCategory](https://okdata.online/zh/docs/objects/product_category/)。
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `id` | string | 类目 ID，按类目列商品的接口直接用它。 |
+| `name` | string | 类目名称。 |
+| `name_en` | string \| null | 英文名（有的话）。 |
+| `parent_id` | string \| null | 上级类目；顶级为 null。 |
+| `level` | integer \| null | 层级，顶级为 1。 |
+| `has_children` | boolean \| null | 是否还有子类目。 |
+| `products` | integer \| null | 类目下的商品数（店铺给出时）。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
+
+## 请求示例
+
+### cURL
+
+```bash
+curl "https://api.okdata.online/v1/google_play/list/book_categories" \
+  -H "Authorization: Bearer $OKDATA_API_KEY"
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/google_play/list/book_categories",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+for row in body["data"]["items"]:
+    print(row)
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/google_play/list/book_categories');
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+for (const row of body.data.items) {
+  console.log(row);
+}
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "google_play.list.book_categories"
+  }
+}
+```
+
+或者对接好 MCP 的智能体直接说：
+
+> 用「Google Play 图书分类」查一下，总结返回的结果。
+
+## 返回示例
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "items": [
+      {
+        "id": "54",
+        "name": "服饰配件、饰品",
+        "name_en": "Apparel Accessories & Jewelry",
+        "parent_id": null,
+        "level": 1,
+        "has_children": true,
+        "products": 15
+      }
+    ]
+  },
+  "page": {
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
+    "returned": 1
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "google_play.list.book_categories",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.007",
+      "currency": "USD",
+      "balance_after": "9.993"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## 错误
+
+所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
+
+## 常见问题
+
+### Google Play 图书分类接口多少钱？
+
+每次调用 $0.007，返回一页，约 70 条结果。抓 1,000 条结果大约要 15 次调用，合计 $0.105。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+### 怎么翻页？
+
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.007 的调用。
+
+### 需要Google Play账号、Cookie 或扫码登录吗？
+
+不需要。只要带上 okdata 的 API key。返回的是Google Play上的公开数据，不会用到你自己的Google Play账号。
+
+### 调用失败会扣费吗？
+
+请求到了平台就会扣一次：返回为空、查不到、平台出错或超时，都按一次调用计费（按条计价的按 1 条），错误里 charged 为 true，并给出 amount。参数错误、余额不足这类还没请求到平台就被拦下的不扣费。
+
+### Google Play不展示某个字段怎么办？
+
+这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## Google Play的其他接口
+
+- [Google Play 应用搜索](https://okdata.online/zh/apis/google_play/apps/search/)：$0.0035/次 · 每页约 20 个商品
+- [Google Play 应用详情](https://okdata.online/zh/apis/google_play/apps/get/)：$0.0035/次
+- [Google Play 用户评论](https://okdata.online/zh/apis/google_play/apps/reviews/list/)：$0.0035/次 · 每页约 40 条评价
+- [Google Play 热门榜](https://okdata.online/zh/apis/google_play/charts/apps/list/)：$0.007/次 · 每页约 200 个商品
+- [Google Play 相似应用](https://okdata.online/zh/apis/google_play/apps/related/)：$0.007/次 · 每页约 50 个商品
+- [Google Play 开发者的应用](https://okdata.online/zh/apis/google_play/developers/apps/list/)：$0.005/次 · 每页约 50 个商品
+- [Google Play 数据安全](https://okdata.online/zh/apis/google_play/apps/data_safety/get/)：$0.007/次
+- [Google Play 应用权限](https://okdata.online/zh/apis/google_play/apps/permissions/get/)：$0.007/次
+- [Google Play 图书详情](https://okdata.online/zh/apis/google_play/books/get/)：$0.007/次
+- [Google Play 图书评论](https://okdata.online/zh/apis/google_play/books/reviews/list/)：$0.035/次 · 每页约 1000 条评价
+- [Google Play 分类图书](https://okdata.online/zh/apis/google_play/categories/books/list/)：$0.007/次 · 每页约 100 个商品

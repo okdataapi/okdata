@@ -1,26 +1,25 @@
 # X 对话串 API
 
-> 给对话串里任意一条帖子的 ID，取整串帖子：起头的主帖、作者的续帖和其间的回复。每页多少由 X 决定，最多约 50 条。
+> 给串里任意一条帖子的 ID，按顺序取作者的整串帖子：首帖和作者陆续补上的续帖，一次最多 100 条，含正文、发布时间、浏览、点赞、回复、转发、引用和收藏。不含别人的回复。
 
 网页版：https://okdata.online/zh/apis/x/threads/posts/list/
 
-- **接口**：`GET /v1/x/threads/posts/list`
-- **ID**：`x.threads.posts.list`
-- **价格**：$0.0003/条 · 每次最多 $0.015
-- **返回**：一页约 20 条帖子（`data.items`，Post 对象）
+- **接口**：`GET /v1/x/list/thread_posts`
+- **ID**：`x.list.thread_posts`
+- **价格**：$0.005/次 · 每页约 100 条帖子
+- **返回**：一页约 100 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：内容调研
 
 ## 价格
 
-按返回条数计费：每条 $0.0003，每次至少按 1 条、最多按 $0.015（50 条）收费。1,000 条帖子共 $0.30。平台返回为空、查不到或出错时按 1 条计费；还没请求到平台就被拦下的调用不扣费。
+每次调用 $0.005，返回一页，约 100 条帖子。抓 1,000 条帖子大约要 10 次调用，合计 $0.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
 | `id` | string | 是 |  | 对话串里任意一条帖子的 ID。（例：`2120216594244849690`） |
-| `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -50,7 +49,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/x/threads/posts/list" \
+curl -G "https://api.okdata.online/v1/x/list/thread_posts" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=2120216594244849690'
 ```
@@ -62,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/x/threads/posts/list",
+    "https://api.okdata.online/v1/x/list/thread_posts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "2120216594244849690"},
     timeout=60,
@@ -79,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/x/threads/posts/list');
+const url = new URL('https://api.okdata.online/v1/x/list/thread_posts');
 url.searchParams.set('id', "2120216594244849690");
 
 const res = await fetch(url, {
@@ -102,7 +101,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "x.threads.posts.list",
+    "capability": "x.list.thread_posts",
     "id": "2120216594244849690"
   }
 }
@@ -150,19 +149,19 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
-    "cursor_expires_at": "2026-11-12T08:00:00Z",
-    "has_more": true,
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
     "returned": 1
   },
   "warnings": [],
   "meta": {
-    "capability": "x.threads.posts.list",
+    "capability": "x.list.thread_posts",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0003",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.9997"
+      "balance_after": "9.995"
     },
     "unavailable": {
       "metrics.shares": "platform"
@@ -182,11 +181,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### X 对话串接口多少钱？
 
-按返回条数计费：每条 $0.0003，每次至少按 1 条、最多按 $0.015（50 条）收费。1,000 条帖子共 $0.30。平台返回为空、查不到或出错时按 1 条计费；还没请求到平台就被拦下的调用不扣费。
+每次调用 $0.005，返回一页，约 100 条帖子。抓 1,000 条帖子大约要 10 次调用，合计 $0.05。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0003 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.005 的调用。
 
 ### 需要X（推特）账号、Cookie 或扫码登录吗？
 
@@ -202,25 +201,22 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## X（推特）的其他接口
 
-- [X 帖子详情](https://okdata.online/zh/apis/x/posts/get/)：$0.0003/次
-- [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/)：$0.002/次 · 每页约 20 条帖子
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/)：$0.0004/条 · 每次最多 $0.04
-- [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/)：$0.002/次 · 每页约 20 条帖子
-- [X 趋势](https://okdata.online/zh/apis/x/trends/list/)：$0.009/次 · 每页约 30 条榜单
-- [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list/)：$0.002/次 · 每页约 35 条帖子
-- [X 帖子引用](https://okdata.online/zh/apis/x/posts/quotes/list/)：$0.0003/条 · 每次最多 $0.006
-- [X 帖子转推用户](https://okdata.online/zh/apis/x/posts/retweeters/list/)：$0.002/次 · 每页约 100 个账号
-- [X 长文](https://okdata.online/zh/apis/x/posts/article/get/)：$0.002/次
-- [X 账号搜索](https://okdata.online/zh/apis/x/users/search/)：$0.0004/条 · 每次最多 $0.008
-- [X 账号粉丝](https://okdata.online/zh/apis/x/users/followers/list/)：$0.0001/条 · 每次最多 $0.02
-- [X 账号关注](https://okdata.online/zh/apis/x/users/following/list/)：$0.0001/条 · 每次最多 $0.02
-- [X 账号被提及](https://okdata.online/zh/apis/x/users/mentions/list/)：$0.0003/条 · 每次最多 $0.006
-- [X 列表帖子](https://okdata.online/zh/apis/x/lists/posts/list/)：$0.002/次 · 每页约 100 条帖子
-- [X 列表成员](https://okdata.online/zh/apis/x/lists/members/list/)：$0.0004/条 · 每次最多 $0.008
-- [X 列表关注者](https://okdata.online/zh/apis/x/lists/followers/list/)：$0.0004/条 · 每次最多 $0.008
-- [X 社群资料](https://okdata.online/zh/apis/x/communities/get/)：$0.0004/次
-- [X 社群帖子](https://okdata.online/zh/apis/x/communities/posts/list/)：$0.0003/条 · 每次最多 $0.006
-- [X 社群成员](https://okdata.online/zh/apis/x/communities/members/list/)：$0.0004/条 · 每次最多 $0.008
-- [X 视频转文字](https://okdata.online/zh/apis/x/posts/transcript/get/)：$0.042/次
-- [X 账号媒体帖子](https://okdata.online/zh/apis/x/users/media/list/)：$0.002/次 · 每页约 20 条帖子
-- [X 账号回复](https://okdata.online/zh/apis/x/users/replies/list/)：$0.002/次 · 每页约 20 条帖子
+- [X 帖子详情](https://okdata.online/zh/apis/x/posts/get/)：$0.0025/次
+- [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/)：$0.006/次 · 每页约 20 条帖子
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/)：$0.0025/条 · 每次最多 $0.25
+- [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/)：$0.0025/次 · 每页约 20 条帖子
+- [X 趋势](https://okdata.online/zh/apis/x/trends/list/)：$0.012/次 · 每页约 30 条榜单
+- [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list/)：$0.0035/次 · 每页约 35 条帖子
+- [X 帖子引用](https://okdata.online/zh/apis/x/posts/quotes/list/)：$0.00033/条 · 每次最多 $0.0066
+- [X 长文](https://okdata.online/zh/apis/x/posts/article/get/)：$0.0025/次
+- [X 账号搜索](https://okdata.online/zh/apis/x/users/search/)：$0.00044/条 · 每次最多 $0.0088
+- [X 账号被提及](https://okdata.online/zh/apis/x/users/mentions/list/)：$0.00033/条 · 每次最多 $0.0066
+- [X 列表帖子](https://okdata.online/zh/apis/x/lists/posts/list/)：$0.0035/次 · 每页约 100 条帖子
+- [X 社群资料](https://okdata.online/zh/apis/x/communities/get/)：$0.0025/次
+- [X 社群帖子](https://okdata.online/zh/apis/x/communities/posts/list/)：$0.00033/条 · 每次最多 $0.0066
+- [X 社群搜索](https://okdata.online/zh/apis/x/communities/search/)：$0.0025/次 · 每页约 20 条结果
+- [X 账号转发](https://okdata.online/zh/apis/x/users/reposts/list/)：$0.0025/次 · 每页约 20 条帖子
+- [X 账号直播状态](https://okdata.online/zh/apis/x/live/users/get/)：$0.0025/次
+- [X 视频转文字](https://okdata.online/zh/apis/x/posts/transcript/get/)：$0.06/次
+- [X 账号媒体帖子](https://okdata.online/zh/apis/x/users/media/list/)：$0.0035/次 · 每页约 20 条帖子
+- [X 账号回复](https://okdata.online/zh/apis/x/users/replies/list/)：$0.0035/次 · 每页约 20 条帖子

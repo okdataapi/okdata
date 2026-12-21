@@ -32,6 +32,6 @@
 
 ## 返回 Audience 的接口
 
-- [抖音巨量算数达人粉丝画像](https://okdata.online/zh/apis/douyin/index/creators/audience/get/) (`douyin.index.creators.audience.get`): $0.002/次
-- [抖音星图达人粉丝画像](https://okdata.online/zh/apis/douyin/xingtu/creators/audience/get/) (`douyin.xingtu.creators.audience.get`): $0.004/次
-- [小红书蒲公英达人粉丝画像](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/audience/get/) (`xiaohongshu.pgy.creators.audience.get`): $0.04/次
+- [抖音巨量算数达人粉丝画像](https://okdata.online/zh/apis/douyin/index/creators/audience/get/) (`douyin.get.index_creator_audience`): $0.0025/次
+- [抖音星图达人粉丝画像](https://okdata.online/zh/apis/douyin/xingtu/creators/audience/get/) (`douyin.get.xingtu_creator_audience`): $0.005/次
+- [小红书蒲公英达人粉丝画像](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/audience/get/) (`xiaohongshu.get.pgy_creator_audience`): $0.045/次

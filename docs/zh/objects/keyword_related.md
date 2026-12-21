@@ -19,10 +19,15 @@
 
 ## 返回 KeywordRelated 的接口
 
-- [抖音搜索框联想词](https://okdata.online/zh/apis/douyin/keywords/related/) (`douyin.keywords.related`): $0.02/次 · 每页约 10 条结果
-- [抖音巨量算数关联词](https://okdata.online/zh/apis/douyin/index/keywords/related/) (`douyin.index.keywords.related`): $0.002/次 · 每页约 170 条结果
-- [小红书搜索联想词](https://okdata.online/zh/apis/xiaohongshu/keywords/related/) (`xiaohongshu.keywords.related`): $0.02/次 · 每页约 10 条结果
-- [小红书蒲公英关联词](https://okdata.online/zh/apis/xiaohongshu/pgy/keywords/related/) (`xiaohongshu.pgy.keywords.related`): $0.04/次 · 每页约 98 条结果
-- [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/) (`wechat.keywords.related`): $0.15/次 · 每页约 9 条结果
-- [知乎搜索联想词](https://okdata.online/zh/apis/zhihu/keywords/related/) (`zhihu.keywords.related`): $0.02/次 · 每页约 10 条结果
-- [Amazon 关键词搜索量](https://okdata.online/zh/apis/amazon/keywords/volume/list/) (`amazon.keywords.volume.list`): $0.025/次 · 每页约 20 条结果
+- [抖音搜索框联想词](https://okdata.online/zh/apis/douyin/keywords/related/) (`douyin.related.keywords`): $0.022/次 · 每页约 10 条结果
+- [抖音巨量算数关联词](https://okdata.online/zh/apis/douyin/index/keywords/related/) (`douyin.related.index_keywords`): $0.0025/次 · 每页约 170 条结果
+- [小红书搜索联想词](https://okdata.online/zh/apis/xiaohongshu/keywords/related/) (`xiaohongshu.related.keywords`): $0.022/次 · 每页约 10 条结果
+- [小红书蒲公英关联词](https://okdata.online/zh/apis/xiaohongshu/pgy/keywords/related/) (`xiaohongshu.related.pgy_keywords`): $0.045/次 · 每页约 98 条结果
+- [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/) (`wechat.related.keywords`): $0.19/次 · 每页约 9 条结果
+- [知乎搜索联想词](https://okdata.online/zh/apis/zhihu/keywords/related/) (`zhihu.related.keywords`): $0.022/次 · 每页约 10 条结果
+- [Amazon 关键词搜索量](https://okdata.online/zh/apis/amazon/keywords/volume/list/) (`amazon.keywords.volume.list`): $0.028/次 · 每页约 20 条结果
+- [Pinterest Pin 关联搜索词](https://okdata.online/zh/apis/pinterest/pins/keywords/list/) (`pinterest.list.pin_keywords`): $0.06/次 · 每页约 20 条结果
+- [Pinterest 搜索框联想词](https://okdata.online/zh/apis/pinterest/keywords/related/) (`pinterest.related.keywords`): $0.005/次 · 每页约 12 条结果
+- [Pinterest 搜索细分词](https://okdata.online/zh/apis/pinterest/keywords/refinements/list/) (`pinterest.list.keyword_refinements`): $0.0035/次 · 每页约 40 条结果
+- [阿里巴巴国际站搜索联想词](https://okdata.online/zh/apis/alibaba_intl/keywords/related/) (`alibaba_intl.related.keywords`): $0.007/次 · 每页约 10 条结果
+- [拼多多搜索联想词](https://okdata.online/zh/apis/pinduoduo/keywords/related/) (`pinduoduo.related.keywords`): $0.007/次 · 每页约 20 条结果

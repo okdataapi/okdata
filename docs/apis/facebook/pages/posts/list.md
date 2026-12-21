@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/facebook/pages/posts/list/
 
-- **Endpoint**: `GET /v1/facebook/pages/posts/list`
-- **ID**: `facebook.pages.posts.list`
-- **Price**: $0.058 per call · about 3 posts per page
+- **Endpoint**: `GET /v1/facebook/list/page_posts`
+- **ID**: `facebook.list.page_posts`
+- **Price**: $0.075 per call · about 3 posts per page
 - **Returns**: a page of about 3 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring, Content research
 
 ## Price
 
-One call costs $0.058 and returns one page of about 3 posts. Collecting 1,000 posts takes about 334 calls, $19.372 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one page of about 3 posts. Collecting 1,000 posts takes about 334 calls, $25.05 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -50,7 +50,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/facebook/pages/posts/list" \
+curl -G "https://api.okdata.online/v1/facebook/list/page_posts" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=100044561550831'
 ```
@@ -62,7 +62,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/facebook/pages/posts/list",
+    "https://api.okdata.online/v1/facebook/list/page_posts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "100044561550831"},
     timeout=60,
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/facebook/pages/posts/list');
+const url = new URL('https://api.okdata.online/v1/facebook/list/page_posts');
 url.searchParams.set('id', "100044561550831");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "facebook.pages.posts.list",
+    "capability": "facebook.list.page_posts",
     "id": "100044561550831"
   }
 }
@@ -159,12 +159,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "facebook.pages.posts.list",
+    "capability": "facebook.list.page_posts",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {
       "metrics.favorites": "platform"
@@ -184,11 +184,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Facebook page posts API cost?
 
-One call costs $0.058 and returns one page of about 3 posts. Collecting 1,000 posts takes about 334 calls, $19.372 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one page of about 3 posts. Collecting 1,000 posts takes about 334 calls, $25.05 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.058.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.075.
 
 ### Do I need a Facebook account, cookies or a QR login?
 
@@ -204,8 +204,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Facebook endpoints
 
-- [Facebook post search](https://okdata.online/apis/facebook/posts/search/): $0.058 per call · about 10 posts per page
-- [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/): $0.058 per call
-- [Facebook post comments](https://okdata.online/apis/facebook/posts/comments/list/): $0.058 per call · about 10 comments per page
-- [Facebook comment replies](https://okdata.online/apis/facebook/comments/replies/list/): $0.058 per call · about 10 comments per page
-- [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/): $0.004 per call
+- [Facebook post search](https://okdata.online/apis/facebook/posts/search/): $0.075 per call · about 10 posts per page
+- [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/): $0.075 per call
+- [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/): $0.005 per call
+- [Facebook group posts](https://okdata.online/apis/facebook/groups/posts/list/): $0.005 per call · about 5 posts per page
+- [Facebook page reels](https://okdata.online/apis/facebook/pages/reels/list/): $0.005 per call · about 10 posts per page
+- [Facebook post detail](https://okdata.online/apis/facebook/posts/get/): $0.005 per call

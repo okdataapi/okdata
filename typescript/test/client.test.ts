@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
-import { OkData, OkDataConnectionError, OkDataError } from '../src/index.js';
+import { ALIASES, OkData, OkDataConnectionError, OkDataError, endpoint } from '../src/index.js';
 import { batchBody, errorReply, itemBody, pageBody, plainBody, startMock, type MockApi } from './mock-server.js';
 
 let api: MockApi;
@@ -15,12 +15,12 @@ beforeEach(() => { api.seen.length = 0; slept = []; });
 describe('requests', () => {
   it('sends a GET with flat params, view and fields, and the standard headers', async () => {
     api.handle(() => ({ body: pageBody([{ id: '1' }], { next: 'c1.abc' }) }));
-    const page = await client({ source: 'weekly-report', endUser: 'u_42' }).douyin.videos.search({
+    const page = await client({ source: 'weekly-report', endUser: 'u_42' }).douyin.search.videos({
       query: '露营装备', sort: 'latest', view: 'compact', fields: ['id', 'metrics.likes'],
     });
     const req = api.seen[0]!;
     expect(req.method).toBe('GET');
-    expect(req.path).toBe('/v1/douyin/videos/search');
+    expect(req.path).toBe('/v1/douyin/search/videos');
     expect(Object.fromEntries(req.query)).toEqual({ query: '露营装备', sort: 'latest', view: 'compact', fields: 'id,metrics.likes' });
     expect(req.headers.authorization).toBe(`Bearer ${KEY}`);
     expect(req.headers['x-entry']).toBe('sdk');
@@ -40,30 +40,57 @@ describe('requests', () => {
     expect(page.idempotencyKey).toBe(req.headers['idempotency-key']);
   });
 
-  it('sends maxPrice as X-Max-Price and never in the query', async () => {
+  it('sends no price cap: maxPrice and max_price from older code are left out', async () => {
     api.handle(() => ({ body: itemBody({ id: '1' }) }));
-    await client().x.posts.get({ id: '1850000000000000000', maxPrice: '0.05' });
-    await client().x.posts.get({ url: 'https://x.com/a/status/1', maxPrice: 0.0003 });
-    expect(api.seen[0]!.headers['x-max-price']).toBe('0.05');
-    expect(api.seen[0]!.query.has('maxPrice')).toBe(false);
-    expect(api.seen[1]!.headers['x-max-price']).toBe('0.0003');
+    await client().call('x.get.post', { id: '1850000000000000000', maxPrice: '0.05', max_price: '0.05' });
+    const req = api.seen[0]!;
+    expect(req.headers['x-max-price']).toBeUndefined();
+    expect(Object.fromEntries(req.query)).toEqual({ id: '1850000000000000000' });
   });
 
-  it('refuses a malformed maxPrice, view or fields before sending anything', async () => {
+  it('keeps the ids endpoints had before: methods, call() and pages() by an alias go to the public path', async () => {
+    api.handle(() => ({ body: pageBody([{ id: '1' }]) }));
     const ok = client();
-    await expect(ok.x.posts.get({ id: '1', maxPrice: '5 dollars' })).rejects.toThrow(TypeError);
-    await expect(ok.x.posts.get({ id: '1', maxPrice: '123456789' })).rejects.toThrow(/7 digits/);
-    await expect(ok.call('x.posts.get', { id: '1', view: 'huge' })).rejects.toThrow(/view must be/);
-    await expect(ok.x.posts.get({ id: '1', fields: ['metrics likes'] })).rejects.toThrow(/dotted names/);
+    await ok.douyin.videos.search({ query: 'x' });
+    await ok.call('douyin.videos.search', { query: 'x' });
+    for await (const page of ok.pages('douyin.videos.search', { query: 'x' }, { maxPages: 1 })) expect(page.items).toHaveLength(1);
+    expect(api.seen.map((s) => [s.method, s.path])).toEqual(Array(3).fill(['GET', '/v1/douyin/search/videos']));
+    expect(ALIASES['douyin.videos.search']).toBe('douyin.search.videos');
+    expect(endpoint('douyin.videos.search')).toBe(endpoint('douyin.search.videos'));
+    expect(endpoint('douyin.search.videos')?.id).toBe('douyin.search.videos');
+  });
+
+  it('sends a batch by an alias as POST to the public path', async () => {
+    api.handle(() => ({ body: batchBody([{ id: '1' }], []) }));
+    await client().x.users.get({ ids: ['1', '2'] });
+    expect([api.seen[0]!.method, api.seen[0]!.path, api.seen[0]!.body]).toEqual(['POST', '/v1/x/get/user', { ids: ['1', '2'] }]);
+  });
+
+  it('calls a method that has methods under it: google.search and google.search.advertisers', async () => {
+    api.handle((req) => ({ body: req.path === '/v1/google/search' ? itemBody({ id: '1' }) : pageBody([]) }));
+    const ok = client();
+    await ok.google.search({ query: 'x' });
+    await ok.google.search.advertisers({ query: 'x' });
+    await ok.pinterest.keywords.related({ query: 'x' });
+    await ok.pinterest.keywords.related.history({ query: 'x' });
+    expect(api.seen.map((s) => s.path)).toEqual([
+      '/v1/google/search', '/v1/google/search/advertisers', '/v1/pinterest/related/keywords', '/v1/pinterest/history/related_keywords',
+    ]);
+  });
+
+  it('refuses a malformed view or fields before sending anything', async () => {
+    const ok = client();
+    await expect(ok.call('x.get.post', { id: '1', view: 'huge' })).rejects.toThrow(/view must be/);
+    await expect(ok.x.get.post({ id: '1', fields: ['metrics likes'] })).rejects.toThrow(/dotted names/);
     expect(api.seen).toHaveLength(0);
   });
 
   it('sends the batch form as POST with a JSON body and returns items and missing', async () => {
     api.handle(() => ({ body: batchBody([{ id: '1' }], [{ id: 'missing', reason: 'not_found' }]) }));
-    const batch = await client().x.users.get({ ids: ['1', 'missing'], fields: 'id,name' });
+    const batch = await client().x.get.user({ ids: ['1', 'missing'], fields: 'id,name' });
     const req = api.seen[0]!;
     expect(req.method).toBe('POST');
-    expect(req.path).toBe('/v1/x/users/get');
+    expect(req.path).toBe('/v1/x/get/user');
     expect(req.body).toEqual({ ids: ['1', 'missing'], fields: ['id', 'name'] });
     expect(req.headers['content-type']).toBe('application/json');
     expect(batch.kind).toBe('batch');
@@ -74,7 +101,7 @@ describe('requests', () => {
 
   it('keeps the single form of a batch endpoint a GET', async () => {
     api.handle(() => ({ body: itemBody({ id: '1', name: 'OpenAI' }) }));
-    const one = await client().x.users.get({ username: 'openai' });
+    const one = await client().x.get.user({ username: 'openai' });
     expect(api.seen[0]!.method).toBe('GET');
     expect(one.kind).toBe('item');
     expect(one.item.name).toBe('OpenAI');
@@ -90,7 +117,7 @@ describe('requests', () => {
 
   it('reuses a given idempotency key', async () => {
     api.handle(() => ({ body: itemBody({ id: '1' }, { replayed: true, amount: '0' }) }));
-    const res = await client().x.posts.get({ id: '1' }, { idempotencyKey: 'job-7-post-1' });
+    const res = await client().x.get.post({ id: '1' }, { idempotencyKey: 'job-7-post-1' });
     expect(api.seen[0]!.headers['idempotency-key']).toBe('job-7-post-1');
     expect(res.replayed).toBe(true);
     expect(res.cost).toBe('0');
@@ -131,7 +158,7 @@ describe('free routes', () => {
 describe('errors', () => {
   it('carries every field of the error body', async () => {
     api.handle(() => errorReply('invalid_params', { param: 'sort', problems: ['sort must be one of: relevance, latest'] }));
-    const err = await client().douyin.videos.search({ query: 'x' }).catch((e: unknown) => e);
+    const err = await client().douyin.search.videos({ query: 'x' }).catch((e: unknown) => e);
     expect(err).toBeInstanceOf(OkDataError);
     const e = err as OkDataError;
     expect(e.code).toBe('invalid_params');
@@ -150,7 +177,7 @@ describe('errors', () => {
 
   it('reports a charged not_found with its amount, without retrying', async () => {
     api.handle(() => ({ status: 404, body: { ...errorReply('not_found').body, charged: true, amount: '0.002' } }));
-    const e = (await client().x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client().x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e.charged).toBe(true);
     expect(e.amount).toBe('0.002');
     expect(api.seen).toHaveLength(1);
@@ -158,7 +185,7 @@ describe('errors', () => {
 
   it('turns a non-okdata answer into bad_response', async () => {
     api.handle(() => ({ status: 403, text: '<html>blocked</html>' }));
-    const e = (await client().x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client().x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e.code).toBe('bad_response');
     expect(e.status).toBe(403);
     expect(e.retry).toBe('no');
@@ -177,7 +204,7 @@ describe('errors', () => {
 describe('retries', () => {
   it('retries retry=yes with the same Idempotency-Key and succeeds', async () => {
     api.handle((_req, n) => (n < 2 ? errorReply('fetch_failed') : { body: itemBody({ id: '1' }) }));
-    const res = await client().x.posts.get({ id: '1' });
+    const res = await client().x.get.post({ id: '1' });
     expect(res.item).toEqual({ id: '1' });
     expect(api.seen).toHaveLength(3);
     expect(new Set(api.seen.map((s) => s.headers['idempotency-key'])).size).toBe(1);
@@ -186,7 +213,7 @@ describe('retries', () => {
 
   it('stops after maxRetries and throws the last error', async () => {
     api.handle(() => errorReply('busy'));
-    const e = (await client({ maxRetries: 1 }).x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client({ maxRetries: 1 }).x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e.code).toBe('busy');
     expect(e.charged).toBe(false);
     expect(api.seen).toHaveLength(2);
@@ -194,17 +221,17 @@ describe('retries', () => {
 
   it('waits retry_after_seconds, and throws when the wait is longer than allowed', async () => {
     api.handle((_req, n) => (n === 0 ? errorReply('rate_limited', { retry_after_seconds: 2, reason: 'rate' }) : { body: itemBody({ id: '1' }) }));
-    await client().x.posts.get({ id: '1' });
+    await client().x.get.post({ id: '1' });
     expect(slept).toEqual([2000]);
     api.handle(() => errorReply('cost_cap_exceeded', { retry_after_seconds: 36_000 }));
-    const e = (await client().x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client().x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e.code).toBe('cost_cap_exceeded');
     expect(e.retryAfterSeconds).toBe(36_000);
   });
 
   it('never retries retry=no', async () => {
     api.handle(() => errorReply('unauthorized', { reason: 'key_disabled' }));
-    const e = (await client().x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client().x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e.code).toBe('unauthorized');
     expect(e.reason).toBe('key_disabled');
     expect(api.seen).toHaveLength(1);
@@ -212,20 +239,20 @@ describe('retries', () => {
 
   it('tries retry=once one more time only', async () => {
     api.handle(() => ({ status: 502, body: { ...errorReply('fetch_failed').body, retry: 'once' } }));
-    await client({ maxRetries: 5 }).x.posts.get({ id: '1' }).catch(() => undefined);
+    await client({ maxRetries: 5 }).x.get.post({ id: '1' }).catch(() => undefined);
     expect(api.seen).toHaveLength(2);
   });
 
   it('resends call_in_progress and settlement_unknown with the same key', async () => {
     api.handle((_req, n) => (n === 0 ? errorReply('settlement_unknown') : n === 1 ? errorReply('call_in_progress', { retry_after_seconds: 1 }) : { body: itemBody({ id: '1' }, { replayed: true, amount: '0' }) }));
-    const res = await client().x.posts.get({ id: '1' });
+    const res = await client().x.get.post({ id: '1' });
     expect(res.replayed).toBe(true);
     expect(new Set(api.seen.map((s) => s.headers['idempotency-key'])).size).toBe(1);
   });
 
   it('marks the charge unknown when an earlier attempt may have run', async () => {
     api.handle((_req, n) => (n === 0 ? { destroy: true } : errorReply('fetch_failed')));
-    const e = (await client({ maxRetries: 1 }).x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client({ maxRetries: 1 }).x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e.code).toBe('fetch_failed');
     expect(e.charged).toBeNull();
     expect(e.idempotencyKey).toBe(api.seen[0]!.headers['idempotency-key']);
@@ -233,7 +260,7 @@ describe('retries', () => {
 
   it('retries a dropped connection, then reports connection_error with charged unknown', async () => {
     api.handle(() => ({ destroy: true }));
-    const e = (await client({ maxRetries: 2 }).x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client({ maxRetries: 2 }).x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e).toBeInstanceOf(OkDataConnectionError);
     expect(e.code).toBe('connection_error');
     expect(e.charged).toBeNull();
@@ -242,7 +269,7 @@ describe('retries', () => {
 
   it('gives up on a slow answer with client_timeout', async () => {
     api.handle(() => ({ delayMs: 300, body: itemBody({ id: '1' }) }));
-    const e = (await client({ maxRetries: 0, timeoutMs: 50 }).x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client({ maxRetries: 0, timeoutMs: 50 }).x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e.code).toBe('client_timeout');
     expect(e.retry).toBe('same_key');
   });
@@ -251,22 +278,22 @@ describe('retries', () => {
     api.handle(() => ({ delayMs: 300, body: itemBody({ id: '1' }) }));
     const ctl = new AbortController();
     setTimeout(() => ctl.abort(), 20);
-    await expect(client().x.posts.get({ id: '1' }, { signal: ctl.signal })).rejects.toThrow(/abort/i);
+    await expect(client().x.get.post({ id: '1' }, { signal: ctl.signal })).rejects.toThrow(/abort/i);
     expect(api.seen).toHaveLength(1);
   });
 
   it('resends a garbled 200 with the same key (it may have run), and marks the charge unknown if it stays garbled', async () => {
     api.handle((_req, n) => (n === 0 ? { status: 200, text: '{"code":"ok","data":' } : { body: itemBody({ id: '1' }, { replayed: true, amount: '0' }) }));
-    expect((await client().x.posts.get({ id: '1' })).replayed).toBe(true);
+    expect((await client().x.get.post({ id: '1' })).replayed).toBe(true);
     expect(new Set(api.seen.map((s) => s.headers['idempotency-key'])).size).toBe(1);
     api.handle(() => ({ status: 200, text: 'truncated' }));
-    const e = (await client({ maxRetries: 1 }).x.posts.get({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
+    const e = (await client({ maxRetries: 1 }).x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect([e.code, e.charged, e.retry]).toEqual(['bad_response', null, 'same_key']);
   });
 
   it('retries a 502 proxy page as bad_response', async () => {
     api.handle((_req, n) => (n === 0 ? { status: 502, text: 'Bad Gateway' } : { body: itemBody({ id: '1' }) }));
-    const res = await client().x.posts.get({ id: '1' });
+    const res = await client().x.get.post({ id: '1' });
     expect(res.item).toEqual({ id: '1' });
     expect(api.seen).toHaveLength(2);
   });

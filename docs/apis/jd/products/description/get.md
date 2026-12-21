@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/jd/products/description/get/
 
 - **Endpoint**: `GET /v1/jd/products/description/get`
 - **ID**: `jd.products.description.get`
-- **Price**: $0.043 per call
+- **Price**: $0.06 per call
 - **Returns**: one ProductMedia object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research
 
 ## Price
 
-One call costs $0.043 and returns one product_media. 1,000 lookups cost $43.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one product_media. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -120,9 +120,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "jd.products.description.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.043",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.957"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -140,7 +140,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the JD.com product description API cost?
 
-One call costs $0.043 and returns one product_media. 1,000 lookups cost $43.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one product_media. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a JD.com account, cookies or a QR login?
 
@@ -156,7 +156,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More JD.com endpoints
 
-- [JD.com product search](https://okdata.online/apis/jd/products/search/): $0.043 per call · about 48 products per page
-- [JD.com product details](https://okdata.online/apis/jd/products/get/): $0.115 per call
-- [JD.com price](https://okdata.online/apis/jd/products/prices/get/): $0.429 per call · about 1 products per page
-- [JD.com shop products](https://okdata.online/apis/jd/shops/products/list/): $0.058 per call · about 24 products per page
+- [JD.com product search](https://okdata.online/apis/jd/products/search/): $0.06 per call · about 48 products per page
+- [JD.com product details](https://okdata.online/apis/jd/products/get/): $0.15 per call
+- [JD.com price](https://okdata.online/apis/jd/products/prices/get/): $0.48 per call · about 1 products per page
+- [JD.com shop products](https://okdata.online/apis/jd/shops/products/list/): $0.075 per call · about 24 products per page
+- [JD.com trending searches](https://okdata.online/apis/jd/trends/list/): $0.007 per call · about 14 board entries per page
+- [JD.com categories](https://okdata.online/apis/jd/categories/list/): $0.007 per call · about 233 results per page

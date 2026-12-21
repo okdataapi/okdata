@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/github/repos/issues/list/
 
 - **Endpoint**: `GET /v1/github/repos/issues/list`
 - **ID**: `github.repos.issues.list`
-- **Price**: $0.002 per call · about 30 posts per page
+- **Price**: $0.0025 per call · about 30 posts per page
 - **Returns**: a page of about 30 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Word of mouth, Competitor monitoring
 
 ## Price
 
-One call costs $0.002 and returns one page of about 30 posts. Collecting 1,000 posts takes about 34 calls, $0.068 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 30 posts. Collecting 1,000 posts takes about 34 calls, $0.085 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -164,9 +164,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "github.repos.issues.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -188,11 +188,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the GitHub repository issues and pull requests API cost?
 
-One call costs $0.002 and returns one page of about 30 posts. Collecting 1,000 posts takes about 34 calls, $0.068 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 30 posts. Collecting 1,000 posts takes about 34 calls, $0.085 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a GitHub account, cookies or a QR login?
 
@@ -208,8 +208,8 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More GitHub endpoints
 
-- [GitHub repository details](https://okdata.online/apis/github/repos/get/): $0.002 per call
-- [GitHub account repositories](https://okdata.online/apis/github/users/repos/list/): $0.002 per call · about 30 posts per page
-- [GitHub trending repositories](https://okdata.online/apis/github/repos/trending/): $0.002 per call · about 25 posts per page
-- [GitHub issue search](https://okdata.online/apis/github/issues/search/): $0.004 per call · about 30 posts per page
-- [GitHub issue comments](https://okdata.online/apis/github/issues/comments/list/): $0.002 per call · about 30 comments per page
+- [GitHub repository details](https://okdata.online/apis/github/repos/get/): $0.0025 per call
+- [GitHub account repositories](https://okdata.online/apis/github/users/repos/list/): $0.0025 per call · about 30 posts per page
+- [GitHub trending repositories](https://okdata.online/apis/github/repos/trending/): $0.0025 per call · about 25 posts per page
+- [GitHub issue search](https://okdata.online/apis/github/issues/search/): $0.005 per call · about 30 posts per page
+- [GitHub issue comments](https://okdata.online/apis/github/issues/comments/list/): $0.0025 per call · about 30 comments per page

@@ -6,8 +6,6 @@ from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from typing import Union
 
 _USD = re.compile(r"\d{1,12}(\.\d{1,6})?")
-MAX_PRICE = re.compile(r"\d{1,7}(\.\d{1,6})?")
-"""What X-Max-Price accepts: up to 7 digits, then up to 6 decimals."""
 _MICRO = Decimal("0.000001")
 
 
@@ -34,11 +32,3 @@ def text(amount: Decimal) -> str:
     normalized = amount.quantize(_MICRO, rounding=ROUND_HALF_UP).normalize()
     out = format(normalized, "f")
     return out if out != "-0" else "0"
-
-
-def max_price_header(value: Union[str, Decimal, int, float]) -> str:
-    """The price cap as X-Max-Price wants it."""
-    out = text(usd(value, "max_price"))
-    if not MAX_PRICE.fullmatch(out):
-        raise ValueError("max_price must be at most 7 digits before the point, like '0.05'")
-    return out

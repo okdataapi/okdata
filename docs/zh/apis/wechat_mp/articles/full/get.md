@@ -1,19 +1,19 @@
 # 公众号文章详情（含阅读数） API
 
-> 按文章长链接一次取文章和数据：标题、全文、HTML（ext.html）、公众号、发布时间、封面和图片，以及阅读、点赞、在看、分享、收藏和评论数。相当于 wechat_mp.articles.get 加 wechat_mp.articles.metrics 一次拿到。
+> 按文章长链接一次取文章和数据：标题、全文、HTML（ext.html）、公众号、发布时间、封面和图片，以及阅读、点赞、在看（view=full 时见 ext.recommends）、分享、收藏和评论数。相当于 wechat_mp.articles.get 加 wechat_mp.articles.metrics 一次拿到。
 
 网页版：https://okdata.online/zh/apis/wechat_mp/articles/full/get/
 
-- **接口**：`GET /v1/wechat_mp/articles/full/get`
-- **ID**：`wechat_mp.articles.full.get`
-- **价格**：$0.058/次
+- **接口**：`GET /v1/wechat_mp/get/article_full`
+- **ID**：`wechat_mp.get.article_full`
+- **价格**：$0.075/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研、竞品监控
 
 ## 价格
 
-每次调用 $0.058，返回一个结果。查 1,000 次共 $58.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一个结果。查 1,000 次共 $75.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -49,7 +49,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/wechat_mp/articles/full/get" \
+curl -G "https://api.okdata.online/v1/wechat_mp/get/article_full" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'url=https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec'
 ```
@@ -61,7 +61,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/wechat_mp/articles/full/get",
+    "https://api.okdata.online/v1/wechat_mp/get/article_full",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec"},
     timeout=60,
@@ -78,7 +78,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/wechat_mp/articles/full/get');
+const url = new URL('https://api.okdata.online/v1/wechat_mp/get/article_full');
 url.searchParams.set('url', "https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec");
 
 const res = await fetch(url, {
@@ -100,7 +100,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "wechat_mp.articles.full.get",
+    "capability": "wechat_mp.get.article_full",
     "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec"
   }
 }
@@ -147,12 +147,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "wechat_mp.articles.full.get",
+    "capability": "wechat_mp.get.article_full",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {
       "metrics.comments": "platform",
@@ -175,7 +175,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 公众号文章详情（含阅读数）接口多少钱？
 
-每次调用 $0.058，返回一个结果。查 1,000 次共 $58.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一个结果。查 1,000 次共 $75.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -195,16 +195,16 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 微信公众号的其他接口
 
-- [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/)：$0.058/条 · 每次最多 $0.58
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：$0.02/次 · 每页约 10 篇文章
-- [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)：$0.02/次
-- [公众号资料](https://okdata.online/zh/apis/wechat_mp/accounts/get/)：$0.02/次
-- [公众号文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)：$0.03/次 · 每页约 20 条评论
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.03/次
-- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.03/次 · 每页约 3 条评论
-- [公众号主体信息](https://okdata.online/zh/apis/wechat_mp/accounts/owner/get/)：$0.15/次
-- [互选公众号达人搜索](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/search/)：$0.143/次 · 每页约 30 位达人
-- [互选公众号达人详情](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/get/)：$0.086/次
-- [互选公众号文章](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/articles/list/)：$0.143/次 · 每页约 20 篇文章
-- [互选公众号文章详情](https://okdata.online/zh/apis/wechat_mp/huxuan/articles/get/)：$0.086/次
-- [公众号热门文章榜](https://okdata.online/zh/apis/wechat_mp/articles/trending/)：$0.058/次 · 每页约 50 篇文章
+- [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/)：$0.064/条 · 每次最多 $0.64
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：$0.022/次 · 每页约 10 篇文章
+- [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)：$0.022/次
+- [公众号资料](https://okdata.online/zh/apis/wechat_mp/accounts/get/)：$0.022/次
+- [公众号文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)：$0.035/次 · 每页约 20 条评论
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：$0.035/次
+- [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/)：$0.035/次 · 每页约 3 条评论
+- [公众号主体信息](https://okdata.online/zh/apis/wechat_mp/accounts/owner/get/)：$0.19/次
+- [互选公众号达人搜索](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/search/)：$0.19/次 · 每页约 30 位达人
+- [互选公众号达人详情](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/get/)：$0.095/次
+- [互选公众号文章](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/articles/list/)：$0.19/次 · 每页约 20 篇文章
+- [互选公众号文章详情](https://okdata.online/zh/apis/wechat_mp/huxuan/articles/get/)：$0.095/次
+- [公众号热门文章榜](https://okdata.online/zh/apis/wechat_mp/articles/trending/)：$0.075/次 · 每页约 50 篇文章

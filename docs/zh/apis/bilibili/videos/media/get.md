@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/bilibili/videos/media/get/
 
-- **接口**：`GET /v1/bilibili/videos/media/get`
-- **ID**：`bilibili.videos.media.get`
-- **价格**：$0.004/次
+- **接口**：`GET /v1/bilibili/get/video_media`
+- **ID**：`bilibili.get.video_media`
+- **价格**：$0.005/次
 - **返回**：一个 PostMedia 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研
 
 ## 价格
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -48,7 +48,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/bilibili/videos/media/get" \
+curl -G "https://api.okdata.online/v1/bilibili/get/video_media" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=BV1hR4y1b7Bs'
 ```
@@ -60,7 +60,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/bilibili/videos/media/get",
+    "https://api.okdata.online/v1/bilibili/get/video_media",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "BV1hR4y1b7Bs"},
     timeout=60,
@@ -77,7 +77,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/bilibili/videos/media/get');
+const url = new URL('https://api.okdata.online/v1/bilibili/get/video_media');
 url.searchParams.set('id', "BV1hR4y1b7Bs");
 
 const res = await fetch(url, {
@@ -99,7 +99,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "bilibili.videos.media.get",
+    "capability": "bilibili.get.video_media",
     "id": "BV1hR4y1b7Bs"
   }
 }
@@ -140,12 +140,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "bilibili.videos.media.get",
+    "capability": "bilibili.get.video_media",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -163,7 +163,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### B站视频音频流地址接口多少钱？
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -183,22 +183,30 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## B站的其他接口
 
-- [B站视频搜索](https://okdata.online/zh/apis/bilibili/videos/search/)：$0.002/次 · 每页约 20 条视频
-- [B站视频详情](https://okdata.online/zh/apis/bilibili/videos/get/)：$0.002/次
-- [B站视频评论](https://okdata.online/zh/apis/bilibili/videos/comments/list/)：$0.002/次 · 每页约 20 条评论
-- [B站热搜榜](https://okdata.online/zh/apis/bilibili/trends/list/)：$0.002/次 · 每页约 50 条榜单
-- [B站用户资料](https://okdata.online/zh/apis/bilibili/users/get/)：$0.002/次
-- [B站用户投稿](https://okdata.online/zh/apis/bilibili/users/videos/list/)：$0.002/次 · 每页约 30 条视频
-- [B站评论回复](https://okdata.online/zh/apis/bilibili/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
-- [B站综合热门](https://okdata.online/zh/apis/bilibili/videos/trending/)：$0.002/次 · 每页约 20 条视频
-- [B 站花火 UP 主搜索](https://okdata.online/zh/apis/bilibili/huahuo/creators/search/)：$0.024/次 · 每页约 20 位达人
-- [B 站花火 UP 主商业资料](https://okdata.online/zh/apis/bilibili/huahuo/creators/get/)：$0.012/次
-- [B 站花火 UP 主粉丝趋势](https://okdata.online/zh/apis/bilibili/huahuo/creators/followers/history/)：$0.012/次
-- [B 站花火相似 UP 主](https://okdata.online/zh/apis/bilibili/huahuo/creators/similar/)：$0.012/次 · 每页约 20 位达人
-- [B 站花火 UP 主榜单](https://okdata.online/zh/apis/bilibili/huahuo/creators/rankings/)：$0.012/次 · 每页约 50 位达人
-- [B站直播间信息](https://okdata.online/zh/apis/bilibili/live/rooms/get/)：$0.002/次
-- [B站用户开播状态](https://okdata.online/zh/apis/bilibili/live/users/get/)：$0.002/次
-- [B站弹幕](https://okdata.online/zh/apis/bilibili/videos/danmaku/list/)：$0.058/次 · 每页约 20 条结果
-- [B站视频字幕](https://okdata.online/zh/apis/bilibili/videos/transcript/get/)：$0.004/次
-- [B站视频语音转文字](https://okdata.online/zh/apis/bilibili/videos/asr/get/)：$0.046/次
-- [B站用户搜索](https://okdata.online/zh/apis/bilibili/users/search/)：$0.002/次 · 每页约 20 个账号
+- [B站视频搜索](https://okdata.online/zh/apis/bilibili/videos/search/)：$0.0025/次 · 每页约 20 条视频
+- [B站视频详情](https://okdata.online/zh/apis/bilibili/videos/get/)：$0.0025/次
+- [B站视频评论](https://okdata.online/zh/apis/bilibili/videos/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [B站动态详情](https://okdata.online/zh/apis/bilibili/dynamics/get/)：$0.0025/次
+- [B站动态评论](https://okdata.online/zh/apis/bilibili/dynamics/comments/list/)：$0.0035/次 · 每页约 20 条评论
+- [B站热搜榜](https://okdata.online/zh/apis/bilibili/trends/list/)：$0.0025/次 · 每页约 50 条榜单
+- [B站用户资料](https://okdata.online/zh/apis/bilibili/users/get/)：$0.0025/次
+- [B站用户投稿](https://okdata.online/zh/apis/bilibili/users/videos/list/)：$0.0025/次 · 每页约 30 条视频
+- [B站评论回复](https://okdata.online/zh/apis/bilibili/comments/replies/list/)：$0.0025/次 · 每页约 20 条评论
+- [B站综合热门](https://okdata.online/zh/apis/bilibili/videos/trending/)：$0.0025/次 · 每页约 20 条视频
+- [B 站花火 UP 主搜索](https://okdata.online/zh/apis/bilibili/huahuo/creators/search/)：$0.028/次 · 每页约 20 位达人
+- [B 站花火 UP 主商业资料](https://okdata.online/zh/apis/bilibili/huahuo/creators/get/)：$0.016/次
+- [B 站花火 UP 主粉丝趋势](https://okdata.online/zh/apis/bilibili/huahuo/creators/followers/history/)：$0.016/次
+- [B 站花火相似 UP 主](https://okdata.online/zh/apis/bilibili/huahuo/creators/similar/)：$0.016/次 · 每页约 20 位达人
+- [B 站花火 UP 主榜单](https://okdata.online/zh/apis/bilibili/huahuo/creators/rankings/)：$0.016/次 · 每页约 50 位达人
+- [B站直播间信息](https://okdata.online/zh/apis/bilibili/live/rooms/get/)：$0.0025/次
+- [B站用户开播状态](https://okdata.online/zh/apis/bilibili/live/users/get/)：$0.0025/次
+- [B站弹幕](https://okdata.online/zh/apis/bilibili/videos/danmaku/list/)：$0.075/次
+- [B站视频字幕](https://okdata.online/zh/apis/bilibili/videos/transcript/get/)：$0.005/次
+- [B站视频语音转文字](https://okdata.online/zh/apis/bilibili/videos/asr/get/)：$0.06/次
+- [B站用户搜索](https://okdata.online/zh/apis/bilibili/users/search/)：$0.0025/次 · 每页约 20 个账号
+- [B站相关推荐视频](https://okdata.online/zh/apis/bilibili/videos/related/list/)：$0.06/次 · 每页约 40 条帖子
+- [B站每周必看](https://okdata.online/zh/apis/bilibili/videos/weekly/list/)：$0.06/次 · 每页约 50 条帖子
+- [B站入站必刷](https://okdata.online/zh/apis/bilibili/videos/classics/list/)：$0.06/次 · 每页约 100 条帖子
+- [B站 UP 主合集](https://okdata.online/zh/apis/bilibili/users/collections/list/)：$0.06/次 · 每页约 20 条结果
+- [B站合集视频](https://okdata.online/zh/apis/bilibili/collections/videos/list/)：$0.06/次 · 每页约 30 条视频
+- [B站动态评论回复](https://okdata.online/zh/apis/bilibili/dynamics/comments/replies/list/)：$0.035/次 · 每页约 20 条评论

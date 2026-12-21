@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/xigua/users/get/
 
 - **Endpoint**: `GET /v1/xigua/users/get`
 - **ID**: `xigua.users.get`
-- **Price**: $0.002 per call
+- **Price**: $0.0025 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-One call costs $0.002 and returns one account. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one account. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -138,9 +138,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "xigua.users.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -158,7 +158,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xigua Video creator profile API cost?
 
-One call costs $0.002 and returns one account. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one account. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -178,8 +178,8 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Xigua Video endpoints
 
-- [Xigua Video search](https://okdata.online/apis/xigua/videos/search/): $0.002 per call · about 10 videos per page
-- [Xigua Video detail](https://okdata.online/apis/xigua/videos/get/): $0.004 per call
-- [Xigua Video comments](https://okdata.online/apis/xigua/videos/comments/list/): $0.002 per call · about 20 comments per page
-- [Xigua Video creator videos](https://okdata.online/apis/xigua/users/videos/list/): $0.002 per call · about 30 videos per page
-- [Xigua video transcript](https://okdata.online/apis/xigua/videos/transcript/get/): $0.044 per call
+- [Xigua Video search](https://okdata.online/apis/xigua/videos/search/): $0.0025 per call · about 10 videos per page
+- [Xigua Video detail](https://okdata.online/apis/xigua/videos/get/): $0.005 per call
+- [Xigua Video comments](https://okdata.online/apis/xigua/videos/comments/list/): $0.0025 per call · about 20 comments per page
+- [Xigua Video creator videos](https://okdata.online/apis/xigua/users/videos/list/): $0.0025 per call · about 30 videos per page
+- [Xigua video transcript](https://okdata.online/apis/xigua/videos/transcript/get/): $0.06 per call

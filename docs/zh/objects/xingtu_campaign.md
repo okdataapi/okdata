@@ -22,4 +22,5 @@
 
 ## 返回 XingtuCampaign 的接口
 
-- [抖音星图营销活动日历](https://okdata.online/zh/apis/douyin/xingtu/campaigns/list/) (`douyin.xingtu.campaigns.list`): $0.004/次 · 每页约 40 条结果
+- [抖音星图营销活动日历](https://okdata.online/zh/apis/douyin/xingtu/campaigns/list/) (`douyin.list.xingtu_campaigns`): $0.005/次 · 每页约 40 条结果
+- [抖音星图营销活动详情](https://okdata.online/zh/apis/douyin/xingtu/campaigns/get/) (`douyin.get.xingtu_campaign`): $0.0025/次

@@ -35,10 +35,17 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Ad
 
-- [Meta Ad Library search](https://okdata.online/apis/meta/ads/search/) (`meta.ads.search`): $0.004 per call · about 30 ads per page
-- [Meta Ad Library ad detail](https://okdata.online/apis/meta/ads/get/) (`meta.ads.get`): $0.004 per call
-- [Meta advertiser ads](https://okdata.online/apis/meta/advertisers/ads/list/) (`meta.advertisers.ads.list`): $0.004 per call · about 30 ads per page
-- [Google advertiser ads](https://okdata.online/apis/google/advertisers/ads/list/) (`google.advertisers.ads.list`): $0.004 per call · about 40 ads per page
-- [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/) (`tiktok.ads.search`): $0.004 per call · about 12 ads per page
-- [TikTok Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/) (`tiktok.creative_center.ads.search`): $0.002 per call · about 20 ads per page
-- [TikTok Creative Center top ad](https://okdata.online/apis/tiktok/creative_center/ads/get/) (`tiktok.creative_center.ads.get`): $0.002 per call
+- [Meta Ad Library search](https://okdata.online/apis/meta/ads/search/) (`meta.search.ads`): $0.005 per call · about 30 ads per page
+- [Meta Ad Library ad detail](https://okdata.online/apis/meta/ads/get/) (`meta.get.ad`): $0.005 per call
+- [Meta advertiser ads](https://okdata.online/apis/meta/advertisers/ads/list/) (`meta.list.advertiser_ads`): $0.005 per call · about 30 ads per page
+- [Google advertiser ads](https://okdata.online/apis/google/advertisers/ads/list/) (`google.list.advertiser_ads`): $0.005 per call · about 40 ads per page
+- [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/) (`tiktok.search.ads`): $0.005 per call · about 12 ads per page
+- [TikTok Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/) (`tiktok.search.creative_center_ads`): $0.0025 per call · about 20 ads per page
+- [TikTok Creative Center top ad](https://okdata.online/apis/tiktok/creative_center/ads/get/) (`tiktok.get.creative_center_ad`): $0.0025 per call
+- [Google ad detail](https://okdata.online/apis/google/ads/get/) (`google.get.ad`): $0.005 per call
+- [LinkedIn Ad Library search](https://okdata.online/apis/linkedin/ads/search/) (`linkedin.search.ads`): $0.005 per call · about 24 ads per page
+- [LinkedIn ad detail](https://okdata.online/apis/linkedin/ads/get/) (`linkedin.get.ad`): $0.005 per call
+- [TikTok Ads Library ad detail](https://okdata.online/apis/tiktok/ads/get/) (`tiktok.get.ad`): $0.005 per call
+- [Google removed ads](https://okdata.online/apis/google/ads/removed/list/) (`google.list.removed_ads`): $0.19 per call · about 100 ads per page
+- [Google removed ad detail](https://okdata.online/apis/google/ads/removed/get/) (`google.get.removed_ad`): $0.035 per call
+- [Google election ads](https://okdata.online/apis/google/ads/political/list/) (`google.list.political_ads`): $0.016 per call · about 100 ads per page

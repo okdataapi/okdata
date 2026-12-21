@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/imdb/titles/credits/get/
 
 - **Endpoint**: `GET /v1/imdb/titles/credits/get`
 - **ID**: `imdb.titles.credits.get`
-- **Price**: $0.015 per call
+- **Price**: $0.022 per call
 - **Returns**: one MediaTitle object (`data.item`)
 - **Status**: preview
 - **Good for**: Content research
 
 ## Price
 
-One call costs $0.015 and returns one media_title. 1,000 lookups cost $15.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one media_title. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -158,9 +158,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "imdb.titles.credits.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.015",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.985"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -178,7 +178,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the IMDb top cast and crew API cost?
 
-One call costs $0.015 and returns one media_title. 1,000 lookups cost $15.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one media_title. 1,000 lookups cost $22.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a IMDb account, cookies or a QR login?
 
@@ -194,20 +194,19 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More IMDb endpoints
 
-- [IMDb title details](https://okdata.online/apis/imdb/titles/get/): $0.015 per call
-- [IMDb title basics](https://okdata.online/apis/imdb/titles/base/get/): $0.015 per call
-- [IMDb extended details](https://okdata.online/apis/imdb/titles/extended/get/): $0.015 per call
-- [IMDb title overview](https://okdata.online/apis/imdb/titles/overview/get/): $0.015 per call
-- [IMDb plot](https://okdata.online/apis/imdb/titles/plot/get/): $0.015 per call
-- [IMDb "Did you know"](https://okdata.online/apis/imdb/titles/trivia/get/): $0.015 per call
-- [IMDb critic reviews summary](https://okdata.online/apis/imdb/titles/critics/get/): $0.015 per call
-- [IMDb awards summary](https://okdata.online/apis/imdb/titles/awards/get/): $0.015 per call
-- [IMDb user reviews summary](https://okdata.online/apis/imdb/titles/user_reviews/get/): $0.015 per call
-- [IMDb box office](https://okdata.online/apis/imdb/titles/box_office/get/): $0.015 per call
-- [IMDb release expectation](https://okdata.online/apis/imdb/titles/release/get/): $0.015 per call
-- [IMDb countries of origin](https://okdata.online/apis/imdb/titles/countries/get/): $0.015 per call
-- [IMDb contribution questions](https://okdata.online/apis/imdb/titles/contribution_questions/get/): $0.015 per call
-- [IMDb "More like this"](https://okdata.online/apis/imdb/titles/similar/list/): $0.015 per call · about 12 results per page
-- [IMDb Top 250](https://okdata.online/apis/imdb/charts/titles/list/): $0.015 per call · about 250 results per page
-- [IMDb streaming picks](https://okdata.online/apis/imdb/streaming/titles/list/): $0.015 per call · about 20 results per page
-- [IMDb news](https://okdata.online/apis/imdb/news/list/): $0.015 per call · about 20 posts per page
+- [IMDb title details](https://okdata.online/apis/imdb/titles/get/): $0.022 per call
+- [IMDb title basics](https://okdata.online/apis/imdb/titles/base/get/): $0.022 per call
+- [IMDb extended details](https://okdata.online/apis/imdb/titles/extended/get/): $0.022 per call
+- [IMDb title overview](https://okdata.online/apis/imdb/titles/overview/get/): $0.022 per call
+- [IMDb plot](https://okdata.online/apis/imdb/titles/plot/get/): $0.022 per call
+- [IMDb "Did you know"](https://okdata.online/apis/imdb/titles/trivia/get/): $0.022 per call
+- [IMDb critic reviews summary](https://okdata.online/apis/imdb/titles/critics/get/): $0.022 per call
+- [IMDb awards summary](https://okdata.online/apis/imdb/titles/awards/get/): $0.022 per call
+- [IMDb user reviews summary](https://okdata.online/apis/imdb/titles/user_reviews/get/): $0.022 per call
+- [IMDb box office](https://okdata.online/apis/imdb/titles/box_office/get/): $0.022 per call
+- [IMDb release expectation](https://okdata.online/apis/imdb/titles/release/get/): $0.022 per call
+- [IMDb countries of origin](https://okdata.online/apis/imdb/titles/countries/get/): $0.022 per call
+- [IMDb "More like this"](https://okdata.online/apis/imdb/titles/similar/list/): $0.022 per call · about 12 results per page
+- [IMDb Top 250](https://okdata.online/apis/imdb/charts/titles/list/): $0.022 per call · about 250 results per page
+- [IMDb streaming picks](https://okdata.online/apis/imdb/streaming/titles/list/): $0.022 per call · about 20 results per page
+- [IMDb news](https://okdata.online/apis/imdb/news/list/): $0.022 per call · about 20 posts per page

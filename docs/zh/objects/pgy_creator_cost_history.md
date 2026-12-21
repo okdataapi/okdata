@@ -39,4 +39,4 @@
 
 ## 返回 PgyCreatorCostHistory 的接口
 
-- [小红书蒲公英达人核心数据趋势](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/costs/history/) (`xiaohongshu.pgy.creators.costs.history`): $0.04/次
+- [小红书蒲公英达人核心数据趋势](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/costs/history/) (`xiaohongshu.history.pgy_creator_cost`): $0.045/次

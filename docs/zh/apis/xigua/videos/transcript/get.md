@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/xigua/videos/transcript/get`
 - **ID**：`xigua.videos.transcript.get`
-- **价格**：$0.044/次
+- **价格**：$0.06/次
 - **返回**：一个 Transcript 对象（`data.item`）
 - **状态**：预览
 - **适合**：视频转文字、内容调研
 
 ## 价格
 
-每次调用 $0.044，返回一个结果。查 1,000 次共 $44.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一个结果。查 1,000 次共 $60.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -129,9 +129,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "xigua.videos.transcript.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.044",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.956"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 西瓜视频转文字接口多少钱？
 
-每次调用 $0.044，返回一个结果。查 1,000 次共 $44.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一个结果。查 1,000 次共 $60.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -169,8 +169,8 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 西瓜视频的其他接口
 
-- [西瓜视频搜索](https://okdata.online/zh/apis/xigua/videos/search/)：$0.002/次 · 每页约 10 条视频
-- [西瓜视频详情](https://okdata.online/zh/apis/xigua/videos/get/)：$0.004/次
-- [西瓜视频评论](https://okdata.online/zh/apis/xigua/videos/comments/list/)：$0.002/次 · 每页约 20 条评论
-- [西瓜视频创作者资料](https://okdata.online/zh/apis/xigua/users/get/)：$0.002/次
-- [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list/)：$0.002/次 · 每页约 30 条视频
+- [西瓜视频搜索](https://okdata.online/zh/apis/xigua/videos/search/)：$0.0025/次 · 每页约 10 条视频
+- [西瓜视频详情](https://okdata.online/zh/apis/xigua/videos/get/)：$0.005/次
+- [西瓜视频评论](https://okdata.online/zh/apis/xigua/videos/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [西瓜视频创作者资料](https://okdata.online/zh/apis/xigua/users/get/)：$0.0025/次
+- [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list/)：$0.0025/次 · 每页约 30 条视频

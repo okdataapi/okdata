@@ -30,13 +30,23 @@
 
 ## 返回 Place 的接口
 
-- [Google 地图商户搜索](https://okdata.online/zh/apis/google/maps/places/search/) (`google.maps.places.search`): $0.005/次 · 每页约 20 条结果
-- [Yelp 商家搜索](https://okdata.online/zh/apis/yelp/places/search/) (`yelp.places.search`): $0.003/次 · 每页约 10 条结果
-- [Yelp 商家详情](https://okdata.online/zh/apis/yelp/places/get/) (`yelp.places.get`): $0.003/次
-- [Tripadvisor 搜索](https://okdata.online/zh/apis/tripadvisor/places/search/) (`tripadvisor.places.search`): $0.003/次 · 每页约 10 条结果
-- [Tripadvisor 详情](https://okdata.online/zh/apis/tripadvisor/places/get/) (`tripadvisor.places.get`): $0.003/次
-- [Booking.com 酒店搜索](https://okdata.online/zh/apis/booking/hotels/search/) (`booking.hotels.search`): $0.003/次 · 每页约 10 条结果
-- [Booking.com 酒店详情](https://okdata.online/zh/apis/booking/hotels/get/) (`booking.hotels.get`): $0.003/次
-- [Airbnb 房源搜索](https://okdata.online/zh/apis/airbnb/listings/search/) (`airbnb.listings.search`): $0.003/次 · 每页约 20 条结果
-- [Airbnb 房源详情](https://okdata.online/zh/apis/airbnb/listings/get/) (`airbnb.listings.get`): $0.003/次
-- [Google 地图地点详情](https://okdata.online/zh/apis/google/maps/places/get/) (`google.maps.places.get`): $0.003/次
+- [Google 地图商户搜索](https://okdata.online/zh/apis/google/maps/places/search/) (`google.maps.places.search`): $0.007/次 · 每页约 20 条结果
+- [Yelp 商家搜索](https://okdata.online/zh/apis/yelp/places/search/) (`yelp.places.search`): $0.0035/次 · 每页约 10 条结果
+- [Tripadvisor 搜索](https://okdata.online/zh/apis/tripadvisor/places/search/) (`tripadvisor.places.search`): $0.0035/次 · 每页约 10 条结果
+- [Tripadvisor 详情](https://okdata.online/zh/apis/tripadvisor/places/get/) (`tripadvisor.places.get`): $0.0035/次
+- [Booking.com 酒店搜索](https://okdata.online/zh/apis/booking/hotels/search/) (`booking.hotels.search`): $0.0035/次 · 每页约 10 条结果
+- [Booking.com 酒店详情](https://okdata.online/zh/apis/booking/hotels/get/) (`booking.hotels.get`): $0.0035/次
+- [Airbnb 房源详情](https://okdata.online/zh/apis/airbnb/listings/get/) (`airbnb.listings.get`): $0.0035/次
+- [Google 地图地点详情](https://okdata.online/zh/apis/google/maps/places/get/) (`google.maps.places.get`): $0.0035/次
+- [Instagram 地点详情](https://okdata.online/zh/apis/instagram/locations/get/) (`instagram.get.location`): $0.0025/次
+- [猫眼影片的放映影院](https://okdata.online/zh/apis/maoyan/movies/cinemas/list/) (`maoyan.list.movie_cinemas`): $0.06/次 · 每页约 100 条结果
+- [猫眼城市影院列表](https://okdata.online/zh/apis/maoyan/cinemas/list/) (`maoyan.list.cinemas`): $0.06/次 · 每页约 100 条结果
+- [猫眼影院场次和票价](https://okdata.online/zh/apis/maoyan/cinemas/get/) (`maoyan.get.cinema`): $0.035/次
+- [大众点评店铺详情](https://okdata.online/zh/apis/dianping/shops/get/) (`dianping.get.shop`): $0.007/次
+- [大众点评必吃榜](https://okdata.online/zh/apis/dianping/must_eat/shops/list/) (`dianping.list.must_eat_shops`): $0.06/次 · 每页约 157 条结果
+- [大众点评必玩榜](https://okdata.online/zh/apis/dianping/must_play/places/list/) (`dianping.list.must_play_places`): $0.06/次 · 每页约 101 条结果
+- [大众点评必住榜](https://okdata.online/zh/apis/dianping/must_stay/hotels/list/) (`dianping.list.must_stay_hotels`): $0.06/次 · 每页约 47 条结果
+- [大众点评热门榜](https://okdata.online/zh/apis/dianping/rankings/shops/list/) (`dianping.list.ranking_shops`): $0.06/次 · 每页约 18 条结果
+- [美团店铺详情](https://okdata.online/zh/apis/meituan/shops/get/) (`meituan.get.shop`): $0.035/次
+- [美团必吃榜](https://okdata.online/zh/apis/meituan/must_eat/shops/list/) (`meituan.list.must_eat_shops`): $0.06/次 · 每页约 85 条结果
+- [美团必玩榜](https://okdata.online/zh/apis/meituan/must_play/places/list/) (`meituan.list.must_play_places`): $0.06/次 · 每页约 56 条结果

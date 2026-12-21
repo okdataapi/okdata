@@ -91,7 +91,7 @@ class MockApi:
         self._server.server_close()
 
 
-def _meta(capability: str = "douyin.videos.search", amount: str = "0.02", balance: str = "9.98", status: str = "complete",
+def _meta(capability: str = "douyin.search.videos", amount: str = "0.02", balance: str = "9.98", status: str = "complete",
           replayed: bool = False, covers_next: Optional[bool] = None) -> Dict[str, Any]:
     billing: Dict[str, Any] = {"amount": amount, "currency": "USD", "balance_after": balance}
     if covers_next is False:

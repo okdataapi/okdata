@@ -45,4 +45,4 @@
 
 ## 返回 PgyNote 的接口
 
-- [小红书蒲公英笔记数据](https://okdata.online/zh/apis/xiaohongshu/pgy/notes/get/) (`xiaohongshu.pgy.notes.get`): $0.04/次
+- [小红书蒲公英笔记数据](https://okdata.online/zh/apis/xiaohongshu/pgy/notes/get/) (`xiaohongshu.get.pgy_note`): $0.045/次

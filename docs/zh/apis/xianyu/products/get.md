@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/xianyu/products/get`
 - **ID**：`xianyu.products.get`
-- **价格**：$0.029/次
+- **价格**：$0.035/次
 - **返回**：一个 Product 对象（`data.item`）
 - **状态**：预览
 - **适合**：选品定价
 
 ## 价格
 
-每次调用 $0.029，返回一个结果。查 1,000 次共 $29.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一个结果。查 1,000 次共 $35.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -142,9 +142,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "xianyu.products.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -162,7 +162,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 闲鱼商品详情接口多少钱？
 
-每次调用 $0.029，返回一个结果。查 1,000 次共 $29.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一个结果。查 1,000 次共 $35.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要闲鱼账号、Cookie 或扫码登录吗？
 
@@ -178,4 +178,6 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 闲鱼的其他接口
 
-- [闲鱼商品搜索](https://okdata.online/zh/apis/xianyu/products/search/)：$0.029/次 · 每页约 10 个商品
+- [闲鱼商品搜索](https://okdata.online/zh/apis/xianyu/products/search/)：$0.035/次 · 每页约 10 个商品
+- [闲鱼首页推荐](https://okdata.online/zh/apis/xianyu/home/products/list/)：$0.005/次 · 每页约 20 个商品
+- [闲鱼首页频道](https://okdata.online/zh/apis/xianyu/channels/products/list/)：$0.06/次 · 每页约 30 个商品

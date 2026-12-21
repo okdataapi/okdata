@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/iqiyi/videos/search/
 
 - **Endpoint**: `GET /v1/iqiyi/videos/search`
 - **ID**: `iqiyi.videos.search`
-- **Price**: $0.003 per call · about 20 videos per page
+- **Price**: $0.0035 per call · about 20 videos per page
 - **Returns**: a page of about 20 videos (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research
 
 ## Price
 
-One call costs $0.003 and returns one page of about 20 videos. Collecting 1,000 videos takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 videos. Collecting 1,000 videos takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -159,9 +159,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "iqiyi.videos.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {
       "metrics.shares": "platform",
@@ -182,11 +182,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the iQiyi video search API cost?
 
-One call costs $0.003 and returns one page of about 20 videos. Collecting 1,000 videos takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 videos. Collecting 1,000 videos takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a iQiyi account, cookies or a QR login?
 

@@ -14,7 +14,9 @@ The same shape on every platform. A field a platform does not have is null, and 
 | `thumbnail_url` | string \| null | Google's small copy of it. |
 | `page_url` | string \| null | The page the image is on. |
 | `source` | string \| null | The site, by domain. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Endpoints that return a ImageResult
 
-- [Google Images search](https://okdata.online/apis/google/images/search/) (`google.images.search`): $0.01 per call · about 20 results per page
+- [Google Images search](https://okdata.online/apis/google/images/search/) (`google.images.search`): $0.012 per call · about 20 results per page
+- [Meituan shop photos](https://okdata.online/apis/meituan/shops/photos/list/) (`meituan.list.shop_photos`): $0.035 per call · about 72 results per page

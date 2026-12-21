@@ -4,12 +4,12 @@
 
 Canonical page: https://okdata.online/apis/twitch/
 
-2 endpoints, $0.004 per call. Region: Global. No Twitch login or cookies needed.
+2 endpoints, $0.005 per call. Region: Global. No Twitch login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [Twitch clip detail](https://okdata.online/apis/twitch/clips/get/) | `twitch.clips.get` | Post | $0.004 per call |
-| [Twitch streamer live status](https://okdata.online/apis/twitch/live/users/get/) | `twitch.live.users.get` | LiveRoom | $0.004 per call |
+| [Twitch clip detail](https://okdata.online/apis/twitch/clips/get/) | `twitch.clips.get` | Post | $0.005 per call |
+| [Twitch streamer live status](https://okdata.online/apis/twitch/live/users/get/) | `twitch.live.users.get` | LiveRoom | $0.005 per call |
 
 ## Good for
 

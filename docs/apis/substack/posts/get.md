@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/substack/posts/get/
 
 - **Endpoint**: `GET /v1/substack/posts/get`
 - **ID**: `substack.posts.get`
-- **Price**: $0.003 per call
+- **Price**: $0.0035 per call
 - **Returns**: one Post object (`data.item`)
 - **Status**: preview
 - **Good for**: Content research
 
 ## Price
 
-One call costs $0.003 and returns one post. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one post. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -150,9 +150,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "substack.posts.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -174,7 +174,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Substack post details API cost?
 
-One call costs $0.003 and returns one post. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one post. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -194,7 +194,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Substack endpoints
 
-- [Substack newsletter search](https://okdata.online/apis/substack/publications/search/): $0.003 per call · about 10 accounts per page
-- [Substack newsletter profile](https://okdata.online/apis/substack/publications/get/): $0.003 per call
-- [Substack newsletter posts](https://okdata.online/apis/substack/publications/posts/list/): $0.003 per call · about 10 posts per page
-- [Substack post comments](https://okdata.online/apis/substack/posts/comments/list/): $0.003 per call · about 20 comments per page
+- [Substack newsletter search](https://okdata.online/apis/substack/publications/search/): $0.0035 per call · about 10 accounts per page
+- [Substack newsletter profile](https://okdata.online/apis/substack/publications/get/): $0.0035 per call
+- [Substack newsletter posts](https://okdata.online/apis/substack/publications/posts/list/): $0.0035 per call · about 10 posts per page
+- [Substack post search](https://okdata.online/apis/substack/posts/search/): $0.005 per call · about 12 posts per page

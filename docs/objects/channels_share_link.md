@@ -14,4 +14,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a ChannelsShareLink
 
-- [WeChat Channels video share link](https://okdata.online/apis/wechat_channels/videos/share_link/get/) (`wechat_channels.videos.share_link.get`): $0.02 per call
+- [WeChat Channels video share link](https://okdata.online/apis/wechat_channels/videos/share_link/get/) (`wechat_channels.get.video_share_link`): $0.022 per call

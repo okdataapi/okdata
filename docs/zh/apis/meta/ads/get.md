@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/meta/ads/get/
 
-- **接口**：`GET /v1/meta/ads/get`
-- **ID**：`meta.ads.get`
-- **价格**：$0.004/次
+- **接口**：`GET /v1/meta/get/ad`
+- **ID**：`meta.get.ad`
+- **价格**：$0.005/次
 - **返回**：一个 Ad 对象（`data.item`）
 - **状态**：预览
 - **适合**：广告情报、竞品监控
 
 ## 价格
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -55,7 +55,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/meta/ads/get" \
+curl -G "https://api.okdata.online/v1/meta/get/ad" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=744979408183770'
 ```
@@ -67,7 +67,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/meta/ads/get",
+    "https://api.okdata.online/v1/meta/get/ad",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "744979408183770"},
     timeout=60,
@@ -84,7 +84,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/meta/ads/get');
+const url = new URL('https://api.okdata.online/v1/meta/get/ad');
 url.searchParams.set('id', "744979408183770");
 
 const res = await fetch(url, {
@@ -106,7 +106,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "meta.ads.get",
+    "capability": "meta.get.ad",
     "id": "744979408183770"
   }
 }
@@ -152,12 +152,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "meta.ads.get",
+    "capability": "meta.get.ad",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -175,7 +175,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Meta 广告详情接口多少钱？
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -195,5 +195,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Meta 广告库的其他接口
 
-- [Meta 广告库搜索](https://okdata.online/zh/apis/meta/ads/search/)：$0.004/次 · 每页约 30 条广告
-- [Meta 广告主的广告](https://okdata.online/zh/apis/meta/advertisers/ads/list/)：$0.004/次 · 每页约 30 条广告
+- [Meta 广告库搜索](https://okdata.online/zh/apis/meta/ads/search/)：$0.005/次 · 每页约 30 条广告
+- [Meta 广告主的广告](https://okdata.online/zh/apis/meta/advertisers/ads/list/)：$0.005/次 · 每页约 30 条广告
+- [Meta 广告主搜索](https://okdata.online/zh/apis/meta/advertisers/search/)：$0.005/次 · 每页约 15 个广告主
+- [Meta 广告视频字幕](https://okdata.online/zh/apis/meta/ads/transcript/get/)：$0.005/次

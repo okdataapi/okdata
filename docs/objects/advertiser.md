@@ -17,4 +17,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Advertiser
 
-- [Google Ads Transparency advertiser search](https://okdata.online/apis/google/advertisers/search/) (`google.advertisers.search`): $0.004 per call · about 10 advertisers per page
+- [Google Ads Transparency advertiser search](https://okdata.online/apis/google/advertisers/search/) (`google.search.advertisers`): $0.005 per call · about 10 advertisers per page
+- [Meta advertiser search](https://okdata.online/apis/meta/advertisers/search/) (`meta.search.advertisers`): $0.005 per call · about 15 advertisers per page
+- [Google top election advertisers](https://okdata.online/apis/google/advertisers/political/list/) (`google.list.political_advertisers`): $0.012 per call · about 100 advertisers per page
+- [Google advertiser profile](https://okdata.online/apis/google/advertisers/get/) (`google.get.advertiser`): $0.0035 per call

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/youku/users/get/
 
 - **Endpoint**: `GET /v1/youku/users/get`
 - **ID**: `youku.users.get`
-- **Price**: $0.029 per call
+- **Price**: $0.035 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery
 
 ## Price
 
-One call costs $0.029 and returns one account. 1,000 lookups cost $29.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one account. 1,000 lookups cost $35.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -136,9 +136,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "youku.users.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -156,7 +156,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Youku creator account API cost?
 
-One call costs $0.029 and returns one account. 1,000 lookups cost $29.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.035 and returns one account. 1,000 lookups cost $35.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Youku account, cookies or a QR login?
 
@@ -172,5 +172,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Youku endpoints
 
-- [Youku video search](https://okdata.online/apis/youku/videos/search/): $0.029 per call · about 30 videos per page
-- [Youku video details](https://okdata.online/apis/youku/videos/get/): $0.029 per call
+- [Youku video search](https://okdata.online/apis/youku/videos/search/): $0.035 per call · about 30 videos per page
+- [Youku video details](https://okdata.online/apis/youku/videos/get/): $0.035 per call

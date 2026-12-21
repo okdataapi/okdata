@@ -1,7 +1,7 @@
 # okdata for TypeScript
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 529 endpoints on 69
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 825 endpoints on 98
 platforms behind one key, as typed TypeScript methods, plain HTTP, or a remote MCP server for Claude, Cursor
 and Codex. You need no platform accounts, cookies or QR logins.
 Every endpoint is a typed method generated from the okdata catalog, with its price in its doc comment.
@@ -19,18 +19,22 @@ No key yet? Sign up at [okdata.online](https://okdata.online/signup/?src=npm-okd
 
 ## What you can read
 
+<!-- okdata:prices:start -->
+
 | Platform | For example | Per call or item |
 |---|---|---|
-| TikTok | video search, comments, accounts, transcripts, TikTok Shop products, Creative Center ads | from $0.002 |
-| YouTube, Instagram, Reddit, Telegram | search, posts, comments, channels and accounts, transcripts | from $0.002 |
-| X (Twitter) | post search, replies, quotes, accounts, followers, lists, communities | from $0.0001 |
-| Meta and Google ad libraries | ads by keyword or advertiser | from $0.004 |
-| Xiaohongshu / RedNote (小红书) | note search, notes, comments, creators, PGY (蒲公英) creators, shop products and reviews | from $0.02 |
-| Douyin (抖音) | video search, comments and replies, plays and likes, the hot list, Xingtu (星图) creators with rates and audience | from $0.002 |
-| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.015 |
-| Weibo (微博) | the hot search list, post search, comments, accounts | from $0.002 |
-| Bilibili (B站) | video search, comments, uploader videos, the popular board | from $0.002 |
-| Kuaishou (快手) | video search, comments, accounts, the hot list | from $0.002 |
+| TikTok | video search, comments, accounts, transcripts, TikTok Shop products, Creative Center ads | from $0.0025 |
+| YouTube, Instagram, Reddit, Telegram | search, posts, comments, channels and accounts, transcripts | from $0.0025 |
+| X (Twitter) | post search, replies, quotes, accounts, lists, communities | from $0.00033 |
+| Meta and Google ad libraries | ads by keyword or advertiser | from $0.0035 |
+| Xiaohongshu / RedNote (小红书) | note search, notes, comments, creators, PGY (蒲公英) creators, shop products and reviews | from $0.016 |
+| Douyin (抖音) | video search, comments and replies, plays and likes, the hot list, Xingtu (星图) creators with rates and audience | from $0.0025 |
+| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.022 |
+| Weibo (微博) | the hot search list, post search, comments, accounts | from $0.0025 |
+| Bilibili (B站) | video search, comments, uploader videos, the popular board | from $0.0025 |
+| Kuaishou (快手) | video search, comments, accounts, the hot list | from $0.0025 |
+
+<!-- okdata:prices:end -->
 
 Every endpoint with its parameters, fields and price: [okdata.online/apis](https://okdata.online/apis/?src=npm-okdata-sdk)
 (中文：[接口列表](https://okdata.online/zh/apis/?src=npm-okdata-sdk)).
@@ -54,7 +58,7 @@ instead. The agent looks up an endpoint and its price for free; only the data ca
 
 ## 中文
 
-okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 69 个平台、529 个接口；新 key 自带 $0.20 试用额度。
+okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 98 个平台、825 个接口；新 key 自带 $0.20 试用额度。
 
 一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、
@@ -108,7 +112,7 @@ The Playground's TypeScript tab shows the raw `fetch`; with the SDK the same cal
 import { OkData } from '@okdata/sdk';
 
 const ok = new OkData(); // reads OKDATA_API_KEY; new OkData({ apiKey: 'okd_...' }) works too
-const page = await ok.douyin.videos.search({ query: '露营装备', sort: 'latest' });
+const page = await ok.douyin.search.videos({ query: '露营装备', sort: 'latest' });
 for (const row of page.items) console.log(row.id, row.metrics.likes, row.text.slice(0, 60));
 console.log('cost: $' + page.cost);
 ```
@@ -117,7 +121,7 @@ Parameters are flat and named as in the API (`query`, `id`, `url`, `cursor`, ...
 catalog: required ones are required, enums are unions, "id or url" is exactly one of the two. Every
 method also takes `view` (`compact` | `standard` | `full`, same price) and `fields` (`['id', 'text']` or
 `'id,text'`). The second argument takes `{ idempotencyKey, signal, timeoutMs }`. Any endpoint
-also works by id, typed: `ok.call('weibo.trends.list', {})`; ids newer than your SDK version work too.
+also works by id, typed: `ok.call('weibo.list.trends', {})`; ids newer than your SDK version work too.
 
 What comes back: a `Page` (list endpoints: `items`, `nextCursor`, `hasMore`), an `Item` (one object:
 `item`) or a `Batch` (`ids: [...]` on endpoints that take a list: `items`, `missing`). Each has
@@ -128,11 +132,11 @@ optional.
 ## Paging within a budget
 
 ```ts
-for await (const page of ok.pages('douyin.videos.comments.list', { id: '7301234567890123456' }, { maxPages: 5, maxSpend: '0.01' })) {
+for await (const page of ok.pages('douyin.list.video_comments', { id: '7301234567890123456' }, { maxPages: 5, maxSpend: '0.01' })) {
   console.log(page.items.length, page.cost);
 }
 
-const items = ok.items('x.posts.search', { query: 'claude code' }, { maxItems: 200, maxSpend: '0.05' });
+const items = ok.items('x.search.posts', { query: 'claude code' }, { maxItems: 200, maxSpend: '0.05' });
 for await (const post of items) console.log(post.text);
 console.log(items.spent, items.stopReason); // '0.03', 'max_items' | 'max_spend' | 'end' | 'balance' | 'max_pages'
 ```
@@ -155,7 +159,7 @@ per attempt.
 import { OkDataError } from '@okdata/sdk';
 
 try {
-  await ok.x.posts.get({ id: '1850000000000000000' });
+  await ok.x.get.post({ id: '1850000000000000000' });
 } catch (err) {
   if (!(err instanceof OkDataError)) throw err;
   err.code; err.charged; err.retry; err.requestId; // branch on code, never on message

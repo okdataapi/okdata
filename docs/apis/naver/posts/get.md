@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/naver/posts/get/
 
 - **Endpoint**: `GET /v1/naver/posts/get`
 - **ID**: `naver.posts.get`
-- **Price**: $0.003 per call
+- **Price**: $0.0035 per call
 - **Returns**: one Post object (`data.item`)
 - **Status**: preview
 - **Good for**: Content research, Word of mouth
 
 ## Price
 
-One call costs $0.003 and returns one post. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one post. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -152,9 +152,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "naver.posts.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -177,7 +177,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Naver blog post details API cost?
 
-One call costs $0.003 and returns one post. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one post. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -197,5 +197,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Naver endpoints
 
-- [Naver blog search](https://okdata.online/apis/naver/posts/search/): $0.003 per call · about 10 posts per page
-- [Naver blog post comments](https://okdata.online/apis/naver/posts/comments/list/): $0.042 per call · about 20 comments per page
+- [Naver blog search](https://okdata.online/apis/naver/posts/search/): $0.0035 per call · about 10 posts per page
+- [Naver blog post comments](https://okdata.online/apis/naver/posts/comments/list/): $0.06 per call · about 20 comments per page

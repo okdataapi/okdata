@@ -24,7 +24,6 @@
 | code | HTTP | 扣费 | 重试 | 含义 | 怎么办 |
 |---|---|---|---|---|---|
 | `invalid_params` | 400 | 否 | 修正后重试 | 参数缺失、类型或取值不对，或者请求方法不对。problems 列出每一处问题，param 是第一个出错的参数。 | 按 problems 改好再发。 |
-| `max_price_exceeded` | 400 | 否 | 修正后重试 | 这次调用最多可能花的钱（required）超过了 X-Max-Price（或 max_price），所以没有执行。 | 把上限调到 required 以上、少要一些条目，或者不设上限。 |
 | `cursor_invalid` | 400 | 否 | 不要重试 | 这个 cursor 不是我们发出的，或者是发给别的账户的。 | 把 page.next_cursor 原样传回，或者不带 cursor 从头开始。 |
 | `cursor_mismatch` | 400 | 否 | 修正后重试 | cursor 发到了别的接口，或者参数和它所在那一页不一样（view 和 fields 可以变）。 | 用它所在那一页的接口和参数重新发。 |
 | `unauthorized` | 401 | 否 | 不要重试 | Key 缺失、格式不对、已撤销、已停用或已过期（知道原因时 reason 会写明）。 | 带上 Authorization: Bearer <key>，用有效的 key；next_step 写了去哪里拿。 |

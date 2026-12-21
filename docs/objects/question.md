@@ -19,4 +19,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Question
 
-- [Taobao product Q&A](https://okdata.online/apis/taobao/products/questions/list/) (`taobao.products.questions.list`): $0.043 per call · about 10 results per page
+- [Taobao product Q&A](https://okdata.online/apis/taobao/products/questions/list/) (`taobao.products.questions.list`): $0.06 per call · about 10 results per page

@@ -4,13 +4,13 @@
 
 网页版：https://okdata.online/zh/apis/soundcloud/
 
-3 个接口，每次 $0.003。地区：海外。不需要SoundCloud账号或 Cookie。
+3 个接口，每次 $0.0035。地区：海外。不需要SoundCloud账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [SoundCloud 音轨搜索](https://okdata.online/zh/apis/soundcloud/tracks/search/) | `soundcloud.tracks.search` | Music[] | $0.003/次 · 每页约 20 条结果 |
-| [SoundCloud 音轨详情](https://okdata.online/zh/apis/soundcloud/tracks/get/) | `soundcloud.tracks.get` | Music | $0.003/次 |
-| [SoundCloud 创作者资料](https://okdata.online/zh/apis/soundcloud/users/get/) | `soundcloud.users.get` | Account | $0.003/次 |
+| [SoundCloud 音轨搜索](https://okdata.online/zh/apis/soundcloud/tracks/search/) | `soundcloud.tracks.search` | Music[] | $0.0035/次 · 每页约 20 条结果 |
+| [SoundCloud 音轨详情](https://okdata.online/zh/apis/soundcloud/tracks/get/) | `soundcloud.tracks.get` | Music | $0.0035/次 |
+| [SoundCloud 创作者资料](https://okdata.online/zh/apis/soundcloud/users/get/) | `soundcloud.users.get` | Account | $0.0035/次 |
 
 ## 适合做什么
 

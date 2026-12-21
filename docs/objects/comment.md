@@ -32,39 +32,48 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Comment
 
-- [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) (`douyin.videos.comments.list`): $0.002 per call · about 20 comments per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) (`xiaohongshu.notes.comments.list`): $0.035 per call · about 10 comments per page
-- [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/) (`bilibili.videos.comments.list`): $0.002 per call · about 20 comments per page
-- [TikTok video comments](https://okdata.online/apis/tiktok/videos/comments/list/) (`tiktok.videos.comments.list`): $0.002 per call · about 50 comments per page
-- [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/) (`youtube.videos.comments.list`): $0.002 per call · about 20 comments per page
-- [Instagram post comments](https://okdata.online/apis/instagram/posts/comments/list/) (`instagram.posts.comments.list`): $0.004 per call · about 15 comments per page
-- [Instagram comment replies](https://okdata.online/apis/instagram/comments/replies/list/) (`instagram.comments.replies.list`): $0.004 per call · about 15 comments per page
-- [Reddit post comments](https://okdata.online/apis/reddit/posts/comments/list/) (`reddit.posts.comments.list`): $0.002 per call · about 10 comments per page
-- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/) (`kuaishou.videos.comments.list`): $0.002 per call · about 10 comments per page
-- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/) (`kuaishou.comments.replies.list`): $0.002 per call · about 20 comments per page
-- [Zhihu answer comments](https://okdata.online/apis/zhihu/answers/comments/list/) (`zhihu.answers.comments.list`): $0.002 per call · about 10 comments per page
-- [Zhihu comment replies](https://okdata.online/apis/zhihu/comments/replies/list/) (`zhihu.comments.replies.list`): $0.002 per call · about 20 comments per page
-- [WeChat Channels video comments](https://okdata.online/apis/wechat_channels/videos/comments/list/) (`wechat_channels.videos.comments.list`): $0.015 per call · about 25 comments per page
-- [WeChat Channels comment replies](https://okdata.online/apis/wechat_channels/comments/replies/list/) (`wechat_channels.comments.replies.list`): $0.015 per call · about 20 comments per page
-- [Douyin comment replies](https://okdata.online/apis/douyin/comments/replies/list/) (`douyin.comments.replies.list`): $0.002 per call · about 20 comments per page
-- [Xiaohongshu comment replies](https://okdata.online/apis/xiaohongshu/comments/replies/list/) (`xiaohongshu.comments.replies.list`): $0.03 per call · about 5 comments per page
-- [Weibo post comments](https://okdata.online/apis/weibo/posts/comments/list/) (`weibo.posts.comments.list`): $0.002 per call · about 20 comments per page
-- [Weibo comment replies](https://okdata.online/apis/weibo/comments/replies/list/) (`weibo.comments.replies.list`): $0.002 per call · about 20 comments per page
-- [Bilibili comment replies](https://okdata.online/apis/bilibili/comments/replies/list/) (`bilibili.comments.replies.list`): $0.002 per call · about 20 comments per page
-- [Official Account article comments](https://okdata.online/apis/wechat_mp/articles/comments/list/) (`wechat_mp.articles.comments.list`): $0.03 per call · about 20 comments per page
-- [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/) (`wechat_mp.comments.replies.list`): $0.03 per call · about 3 comments per page
-- [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/) (`youtube.comments.replies.list`): $0.002 per call · about 10 comments per page
-- [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/) (`tiktok.comments.replies.list`): $0.002 per call · about 20 comments per page
-- [Facebook post comments](https://okdata.online/apis/facebook/posts/comments/list/) (`facebook.posts.comments.list`): $0.058 per call · about 10 comments per page
-- [Facebook comment replies](https://okdata.online/apis/facebook/comments/replies/list/) (`facebook.comments.replies.list`): $0.058 per call · about 10 comments per page
-- [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/) (`pipixia.posts.comments.list`): $0.002 per call · about 20 comments per page
-- [Toutiao comments](https://okdata.online/apis/toutiao/posts/comments/list/) (`toutiao.posts.comments.list`): $0.002 per call · about 20 comments per page
-- [Xigua Video comments](https://okdata.online/apis/xigua/videos/comments/list/) (`xigua.videos.comments.list`): $0.002 per call · about 20 comments per page
-- [Bluesky post replies](https://okdata.online/apis/bluesky/posts/comments/list/) (`bluesky.posts.comments.list`): $0.001 per call · about 200 comments per page
-- [Lemon8 post comments](https://okdata.online/apis/lemon8/posts/comments/list/) (`lemon8.posts.comments.list`): $0.004 per call · about 20 comments per page
-- [Threads post replies](https://okdata.online/apis/threads/posts/comments/list/) (`threads.posts.comments.list`): $0.004 per call · about 20 comments per page
-- [GitHub issue comments](https://okdata.online/apis/github/issues/comments/list/) (`github.issues.comments.list`): $0.002 per call · about 30 comments per page
-- [Dailymotion video comments](https://okdata.online/apis/dailymotion/videos/comments/list/) (`dailymotion.videos.comments.list`): $0.003 per call · about 20 comments per page
-- [Substack post comments](https://okdata.online/apis/substack/posts/comments/list/) (`substack.posts.comments.list`): $0.003 per call · about 20 comments per page
-- [Naver blog post comments](https://okdata.online/apis/naver/posts/comments/list/) (`naver.posts.comments.list`): $0.042 per call · about 20 comments per page
-- [LinkedIn post comments](https://okdata.online/apis/linkedin/posts/comments/list/) (`linkedin.posts.comments.list`): $0.10 per call · about 10 comments per page
+- [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) (`douyin.list.video_comments`): $0.0025 per call · about 20 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) (`xiaohongshu.list.note_comments`): $0.045 per call · about 10 comments per page
+- [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/) (`bilibili.list.video_comments`): $0.0025 per call · about 20 comments per page
+- [Bilibili dynamic comments](https://okdata.online/apis/bilibili/dynamics/comments/list/) (`bilibili.list.dynamic_comments`): $0.0035 per call · about 20 comments per page
+- [TikTok video comments](https://okdata.online/apis/tiktok/videos/comments/list/) (`tiktok.list.video_comments`): $0.0025 per call · about 50 comments per page
+- [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/) (`youtube.list.video_comments`): $0.0025 per call · about 20 comments per page
+- [Instagram post comments](https://okdata.online/apis/instagram/posts/comments/list/) (`instagram.list.post_comments`): $0.005 per call · about 15 comments per page
+- [Instagram comment replies](https://okdata.online/apis/instagram/comments/replies/list/) (`instagram.list.comment_replies`): $0.005 per call · about 15 comments per page
+- [Reddit post comments](https://okdata.online/apis/reddit/posts/comments/list/) (`reddit.list.post_comments`): $0.0025 per call · about 10 comments per page
+- [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/) (`kuaishou.list.video_comments`): $0.0025 per call · about 20 comments per page
+- [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/) (`kuaishou.list.comment_replies`): $0.0025 per call · about 20 comments per page
+- [Zhihu answer comments](https://okdata.online/apis/zhihu/answers/comments/list/) (`zhihu.list.answer_comments`): $0.0025 per call · about 10 comments per page
+- [WeChat Channels video comments](https://okdata.online/apis/wechat_channels/videos/comments/list/) (`wechat_channels.list.video_comments`): $0.022 per call · about 25 comments per page
+- [WeChat Channels comment replies](https://okdata.online/apis/wechat_channels/comments/replies/list/) (`wechat_channels.list.comment_replies`): $0.022 per call · about 20 comments per page
+- [Douyin comment replies](https://okdata.online/apis/douyin/comments/replies/list/) (`douyin.list.comment_replies`): $0.0025 per call · about 20 comments per page
+- [Xiaohongshu comment replies](https://okdata.online/apis/xiaohongshu/comments/replies/list/) (`xiaohongshu.list.comment_replies`): $0.035 per call · about 5 comments per page
+- [Weibo post comments](https://okdata.online/apis/weibo/posts/comments/list/) (`weibo.list.post_comments`): $0.0025 per call · about 20 comments per page
+- [Weibo comment replies](https://okdata.online/apis/weibo/comments/replies/list/) (`weibo.list.comment_replies`): $0.0025 per call · about 20 comments per page
+- [Bilibili comment replies](https://okdata.online/apis/bilibili/comments/replies/list/) (`bilibili.list.comment_replies`): $0.0025 per call · about 20 comments per page
+- [Official Account article comments](https://okdata.online/apis/wechat_mp/articles/comments/list/) (`wechat_mp.list.article_comments`): $0.035 per call · about 20 comments per page
+- [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/) (`wechat_mp.list.comment_replies`): $0.035 per call · about 3 comments per page
+- [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/) (`youtube.list.comment_replies`): $0.0025 per call · about 10 comments per page
+- [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/) (`tiktok.list.comment_replies`): $0.0025 per call · about 20 comments per page
+- [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/) (`pipixia.posts.comments.list`): $0.0025 per call · about 20 comments per page
+- [Hongguo episode comments](https://okdata.online/apis/hongguo/episodes/comments/list/) (`hongguo.list.episode_comments`): $0.016 per call · about 20 comments per page
+- [Hongguo community comments](https://okdata.online/apis/hongguo/community/posts/comments/list/) (`hongguo.list.community_post_comments`): $0.035 per call · about 10 comments per page
+- [Hongguo community comment replies](https://okdata.online/apis/hongguo/community/comments/replies/list/) (`hongguo.list.community_comment_replies`): $0.035 per call · about 10 comments per page
+- [Toutiao comments](https://okdata.online/apis/toutiao/posts/comments/list/) (`toutiao.posts.comments.list`): $0.0025 per call · about 20 comments per page
+- [Xigua Video comments](https://okdata.online/apis/xigua/videos/comments/list/) (`xigua.videos.comments.list`): $0.0025 per call · about 20 comments per page
+- [Bluesky post replies](https://okdata.online/apis/bluesky/posts/comments/list/) (`bluesky.posts.comments.list`): $0.0025 per call · about 200 comments per page
+- [Lemon8 post comments](https://okdata.online/apis/lemon8/posts/comments/list/) (`lemon8.posts.comments.list`): $0.005 per call · about 20 comments per page
+- [Threads post replies](https://okdata.online/apis/threads/posts/comments/list/) (`threads.posts.comments.list`): $0.005 per call · about 20 comments per page
+- [GitHub issue comments](https://okdata.online/apis/github/issues/comments/list/) (`github.issues.comments.list`): $0.0025 per call · about 30 comments per page
+- [Naver blog post comments](https://okdata.online/apis/naver/posts/comments/list/) (`naver.posts.comments.list`): $0.06 per call · about 20 comments per page
+- [LinkedIn post comments](https://okdata.online/apis/linkedin/posts/comments/list/) (`linkedin.list.post_comments`): $0.12 per call · about 10 comments per page
+- [Reddit user comments](https://okdata.online/apis/reddit/users/comments/list/) (`reddit.list.user_comments`): $0.0025 per call · about 25 comments per page
+- [Hacker News story comments](https://okdata.online/apis/hackernews/stories/comments/list/) (`hackernews.list.story_comments`): $0.035 per call · about 100 comments per page
+- [Discourse forum topic posts](https://okdata.online/apis/discourse/topics/posts/list/) (`discourse.list.topic_posts`): $0.007 per call · about 20 comments per page
+- [Hupu thread replies](https://okdata.online/apis/hupu/threads/replies/list/) (`hupu.list.thread_replies`): $0.06 per call · about 20 comments per page
+- [Bilibili dynamic comment replies](https://okdata.online/apis/bilibili/dynamics/comments/replies/list/) (`bilibili.list.dynamic_comment_replies`): $0.035 per call · about 20 comments per page
+- [Toutiao comment replies](https://okdata.online/apis/toutiao/comments/replies/list/) (`toutiao.list.comment_replies`): $0.035 per call · about 20 comments per page
+- [Juejin article comments](https://okdata.online/apis/juejin/articles/comments/list/) (`juejin.list.article_comments`): $0.035 per call · about 10 comments per page
+- [Pinterest pin comments](https://okdata.online/apis/pinterest/pins/comments/list/) (`pinterest.list.pin_comments`): $0.035 per call · about 20 comments per page
+- [Pinterest comment replies](https://okdata.online/apis/pinterest/comments/replies/list/) (`pinterest.list.comment_replies`): $0.075 per call · about 20 comments per page
+- [Lobsters story comments](https://okdata.online/apis/lobsters/stories/comments/list/) (`lobsters.list.story_comments`): $0.0025 per call · about 50 comments per page

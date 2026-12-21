@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/g2/products/reviews/list/
 
 - **Endpoint**: `GET /v1/g2/products/reviews/list`
 - **ID**: `g2.products.reviews.list`
-- **Price**: $0.003 per call · about 20 reviews per page
+- **Price**: $0.0035 per call · about 20 reviews per page
 - **Returns**: a page of about 20 reviews (`data.items`, Review objects)
 - **Status**: preview
 - **Good for**: Word of mouth, Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -43,6 +43,7 @@ Each item is a [Review](https://okdata.online/docs/objects/review/).
 | `images` | string[] \| null | Photos attached to the review. |
 | `likes` | integer \| null | Likes on the review. |
 | `verified_purchase` | boolean \| null | Whether the shop marks it as a verified purchase. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Request examples
 
@@ -147,9 +148,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "g2.products.reviews.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -167,11 +168,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the G2 software reviews API cost?
 
-One call costs $0.003 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $0.15 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $0.175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a G2 account, cookies or a QR login?
 
@@ -187,5 +188,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More G2 endpoints
 
-- [G2 software search](https://okdata.online/apis/g2/products/search/): $0.003 per call · about 10 products per page
-- [G2 software profile](https://okdata.online/apis/g2/products/get/): $0.003 per call
+- [G2 software search](https://okdata.online/apis/g2/products/search/): $0.0035 per call · about 10 products per page
+- [G2 software profile](https://okdata.online/apis/g2/products/get/): $0.0035 per call

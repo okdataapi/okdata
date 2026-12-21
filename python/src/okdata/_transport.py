@@ -27,7 +27,6 @@ class Send:
     query: Sequence[Tuple[str, str]] = ()
     body: Optional[Dict[str, Any]] = None
     idempotency_key: Optional[str] = None
-    max_price: Optional[str] = None
     auth: bool = True
     """False: send no Authorization header (the free catalog routes, the CLI link)."""
     timeout: Optional[float] = None
@@ -39,8 +38,6 @@ def _headers(cfg: Config, req: Send) -> Dict[str, str]:
         headers["Authorization"] = f"Bearer {cfg.api_key}"
     if req.idempotency_key:
         headers["Idempotency-Key"] = req.idempotency_key
-    if req.max_price is not None:
-        headers["X-Max-Price"] = req.max_price
     return headers
 
 

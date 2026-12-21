@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/baidu/index/keywords/history`
 - **ID**：`baidu.index.keywords.history`
-- **价格**：$0.06/次
+- **价格**：$0.075/次
 - **返回**：一个 KeywordHistory 对象（`data.item`）
 - **状态**：预览
 - **适合**：热点研究
 
 ## 价格
 
-每次调用 $0.06，返回一个结果。查 1,000 次共 $60.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一个结果。查 1,000 次共 $75.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -134,9 +134,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "baidu.index.keywords.history",
     "result_status": "complete",
     "billing": {
-      "amount": "0.06",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.94"
+      "balance_after": "9.925"
     },
     "unavailable": {},
     "cached": false,
@@ -148,13 +148,13 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 错误
 
-所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费；这个接口的 not_found 至少收 $0.06。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
+所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费；这个接口的 not_found 至少收 $0.075。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
 
 ## 常见问题
 
 ### 百度指数关键词搜索指数接口多少钱？
 
-每次调用 $0.06，返回一个结果。查 1,000 次共 $60.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一个结果。查 1,000 次共 $75.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要百度账号、Cookie 或扫码登录吗？
 
@@ -170,5 +170,6 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 百度的其他接口
 
-- [百度贴吧热议榜](https://okdata.online/zh/apis/baidu/tieba/trends/list/)：$0.03/次 · 每页约 30 条榜单
-- [百度热搜](https://okdata.online/zh/apis/baidu/trends/list/)：$0.002/次 · 每页约 50 条榜单
+- [百度贴吧热议榜](https://okdata.online/zh/apis/baidu/tieba/trends/list/)：$0.035/次 · 每页约 30 条榜单
+- [百度收录量查询](https://okdata.online/zh/apis/baidu/get/site_index/)：$0.005/次
+- [百度热搜](https://okdata.online/zh/apis/baidu/trends/list/)：$0.0025/次 · 每页约 50 条榜单

@@ -6,20 +6,21 @@
 
 - **接口**：`GET /v1/douyin_shop/products/reviews/list`
 - **ID**：`douyin_shop.products.reviews.list`
-- **价格**：$0.052/次 · 每页约 20 条评价
+- **价格**：$0.06/次 · 每页约 20 条评价
 - **返回**：一页约 20 条评价（`data.items`，Review 对象）
 - **状态**：预览
 - **适合**：口碑分析、选品定价
 
 ## 价格
 
-每次调用 $0.052，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $2.60。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $3.00。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
 | `id` | string | 是 |  | 抖音电商商品 ID：haohuo.jinritemai.com 链接里 id= 后面的数字。（例：`3750620912119054828`） |
+| `sort` | string: latest / default | 否 |  | 从新到旧（默认），或抖音电商默认排序。 |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
@@ -43,6 +44,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `images` | string[] \| null | 晒图地址。 |
 | `likes` | integer \| null | 评价的点赞数。 |
 | `verified_purchase` | boolean \| null | 商城是否标为已验证购买。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 请求示例
 
@@ -147,9 +149,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "douyin_shop.products.reviews.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.052",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.948"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -167,11 +169,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 抖音电商商品评价接口多少钱？
 
-每次调用 $0.052，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $2.60。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $3.00。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.052 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.06 的调用。
 
 ### 需要抖音电商账号、Cookie 或扫码登录吗？
 
@@ -187,7 +189,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 抖音电商的其他接口
 
-- [抖音电商商品搜索](https://okdata.online/zh/apis/douyin_shop/products/search/)：$0.072/次 · 每页约 30 个商品
-- [抖音电商商品详情](https://okdata.online/zh/apis/douyin_shop/products/get/)：$0.052/次
-- [抖音电商店铺商品](https://okdata.online/zh/apis/douyin_shop/shops/products/list/)：$0.058/次 · 每页约 10 个商品
-- [抖音电商商品规格](https://okdata.online/zh/apis/douyin_shop/products/skus/list/)：$0.072/次 · 每页约 8 条结果
+- [抖音电商商品搜索](https://okdata.online/zh/apis/douyin_shop/products/search/)：$0.095/次 · 每页约 30 个商品
+- [抖音电商商品详情](https://okdata.online/zh/apis/douyin_shop/products/get/)：$0.06/次
+- [抖音电商店铺商品](https://okdata.online/zh/apis/douyin_shop/shops/products/list/)：$0.075/次 · 每页约 10 个商品
+- [抖音电商商品规格](https://okdata.online/zh/apis/douyin_shop/products/skus/list/)：$0.095/次 · 每页约 8 条结果

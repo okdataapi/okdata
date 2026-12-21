@@ -27,4 +27,4 @@
 
 ## 返回 BrandMetrics 的接口
 
-- [抖音巨量算数品牌指数对比](https://okdata.online/zh/apis/douyin/index/brands/metrics/) (`douyin.index.brands.metrics`): $0.002/次
+- [抖音巨量算数品牌指数对比](https://okdata.online/zh/apis/douyin/index/brands/metrics/) (`douyin.metrics.index_brand`): $0.0025/次

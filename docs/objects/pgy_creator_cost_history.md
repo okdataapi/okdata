@@ -39,4 +39,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a PgyCreatorCostHistory
 
-- [Xiaohongshu PGY creator core figures history](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/history/) (`xiaohongshu.pgy.creators.costs.history`): $0.04 per call
+- [Xiaohongshu PGY creator core figures history](https://okdata.online/apis/xiaohongshu/pgy/creators/costs/history/) (`xiaohongshu.history.pgy_creator_cost`): $0.045 per call

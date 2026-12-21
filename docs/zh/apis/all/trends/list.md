@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/all/trends/list`
 - **ID**：`all.trends.list`
-- **价格**：$0.03/次 · 每页约 400 条榜单
+- **价格**：$0.035/次 · 每页约 400 条榜单
 - **返回**：一页约 400 条榜单（`data.items`，Trend 对象）
 - **状态**：预览
 - **适合**：热点研究
 
 ## 价格
 
-每次调用 $0.03，返回一页，约 400 条榜单。抓 1,000 条榜单大约要 3 次调用，合计 $0.09。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 400 条榜单。抓 1,000 条榜单大约要 3 次调用，合计 $0.105。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -130,9 +130,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "all.trends.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.03",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.97"
+      "balance_after": "9.965"
     },
     "unavailable": {},
     "cached": false,
@@ -150,11 +150,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 全网热榜接口多少钱？
 
-每次调用 $0.03，返回一页，约 400 条榜单。抓 1,000 条榜单大约要 3 次调用，合计 $0.09。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 400 条榜单。抓 1,000 条榜单大约要 3 次调用，合计 $0.105。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.03 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.035 的调用。
 
 ### 需要全网账号、Cookie 或扫码登录吗？
 
@@ -167,3 +167,7 @@ console.log('cost: $' + body.meta.billing.amount);
 ### 全网不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## 全网的其他接口
+
+- [文案违禁词检测](https://okdata.online/zh/apis/all/texts/check/)：$0.028/次

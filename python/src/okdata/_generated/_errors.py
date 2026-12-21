@@ -3,12 +3,11 @@ from __future__ import annotations
 
 from typing import Dict, Optional, Tuple
 
-ERROR_CODES: Tuple[str, ...] = ("invalid_params", "max_price_exceeded", "cursor_invalid", "cursor_mismatch", "unauthorized", "insufficient_balance", "key_budget_exceeded", "account_suspended", "key_scope_denied", "unknown_endpoint", "not_found", "result_not_found", "idempotency_conflict", "call_in_progress", "cursor_expired", "result_expired", "rate_limited", "cost_cap_exceeded", "uncharged_cost_limit", "settlement_unknown", "internal_error", "fetch_failed", "cursor_unavailable", "busy", "capability_paused", "timeout")
+ERROR_CODES: Tuple[str, ...] = ("invalid_params", "cursor_invalid", "cursor_mismatch", "unauthorized", "insufficient_balance", "key_budget_exceeded", "account_suspended", "key_scope_denied", "unknown_endpoint", "not_found", "result_not_found", "idempotency_conflict", "call_in_progress", "cursor_expired", "result_expired", "rate_limited", "cost_cap_exceeded", "uncharged_cost_limit", "settlement_unknown", "internal_error", "fetch_failed", "cursor_unavailable", "busy", "capability_paused", "timeout")
 
 # code: (HTTP status, charged (None: not known yet), retry advice)
 ERRORS: Dict[str, Tuple[int, Optional[bool], str]] = {
     "invalid_params": (400, False, "after_fix"),
-    "max_price_exceeded": (400, False, "after_fix"),
     "cursor_invalid": (400, False, "no"),
     "cursor_mismatch": (400, False, "after_fix"),
     "unauthorized": (401, False, "no"),

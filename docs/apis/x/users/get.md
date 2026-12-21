@@ -1,19 +1,19 @@
 # X account profile API
 
-> An account by handle or numeric ID, or up to 100 accounts by ID in one call: followers, following, post count, bio and verification. IDs that find no account are listed under data.missing and not charged; a batch that finds none costs one account.
+> An account by handle or numeric ID, or up to 100 accounts by ID in one call: followers, following, post count, bio and verification. A batch gives each account its handle, name, verification, picture and join date; ask by handle or a single ID for the counts and bio. IDs that find no account are listed under data.missing and not charged; a batch that finds none costs one account.
 
 Canonical page: https://okdata.online/apis/x/users/get/
 
-- **Endpoint**: `GET /v1/x/users/get`
-- **ID**: `x.users.get`
-- **Price**: $0.0004 per account · at most $0.04 per call
+- **Endpoint**: `GET /v1/x/get/user`
+- **ID**: `x.get.user`
+- **Price**: $0.0025 per account · at most $0.25 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-You pay $0.0004 for each of the accounts a call returns, at least one and at most $0.04 per call (100 accounts). 1,000 accounts cost $0.40. When the platform answers with nothing, says not found or fails, the call is billed as one item; calls stopped before reaching the platform are free.
+You pay $0.0025 for each of the accounts a call returns, at least one and at most $0.25 per call (100 accounts). 1,000 accounts cost $2.50. When the platform answers with nothing, says not found or fails, the call is billed as one item; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -51,7 +51,7 @@ Each item is a [Account](https://okdata.online/docs/objects/account/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/x/users/get" \
+curl -G "https://api.okdata.online/v1/x/get/user" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=4398626122'
 ```
@@ -63,7 +63,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/x/users/get",
+    "https://api.okdata.online/v1/x/get/user",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "4398626122"},
     timeout=60,
@@ -80,7 +80,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/x/users/get');
+const url = new URL('https://api.okdata.online/v1/x/get/user');
 url.searchParams.set('id', "4398626122");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "x.users.get",
+    "capability": "x.get.user",
     "id": "4398626122"
   }
 }
@@ -135,12 +135,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "x.users.get",
+    "capability": "x.get.user",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0004",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.9996"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -158,7 +158,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the X account profile API cost?
 
-You pay $0.0004 for each of the accounts a call returns, at least one and at most $0.04 per call (100 accounts). 1,000 accounts cost $0.40. When the platform answers with nothing, says not found or fails, the call is billed as one item; calls stopped before reaching the platform are free.
+You pay $0.0025 for each of the accounts a call returns, at least one and at most $0.25 per call (100 accounts). 1,000 accounts cost $2.50. When the platform answers with nothing, says not found or fails, the call is billed as one item; calls stopped before reaching the platform are free.
 
 ### Do I need a X (Twitter) account, cookies or a QR login?
 
@@ -174,25 +174,22 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More X (Twitter) endpoints
 
-- [X post detail](https://okdata.online/apis/x/posts/get/): $0.0003 per call
-- [X post search](https://okdata.online/apis/x/posts/search/): $0.002 per call · about 20 posts per page
-- [X account posts](https://okdata.online/apis/x/users/posts/list/): $0.002 per call · about 20 posts per page
-- [X trending topics](https://okdata.online/apis/x/trends/list/): $0.009 per call · about 30 board entries per page
-- [X post replies](https://okdata.online/apis/x/posts/replies/list/): $0.002 per call · about 35 posts per page
-- [X post quotes](https://okdata.online/apis/x/posts/quotes/list/): $0.0003 per post · at most $0.006 per call
-- [X post retweeters](https://okdata.online/apis/x/posts/retweeters/list/): $0.002 per call · about 100 accounts per page
-- [X article](https://okdata.online/apis/x/posts/article/get/): $0.002 per call
-- [X thread](https://okdata.online/apis/x/threads/posts/list/): $0.0003 per post · at most $0.015 per call
-- [X account search](https://okdata.online/apis/x/users/search/): $0.0004 per account · at most $0.008 per call
-- [X account followers](https://okdata.online/apis/x/users/followers/list/): $0.0001 per account · at most $0.02 per call
-- [X account following](https://okdata.online/apis/x/users/following/list/): $0.0001 per account · at most $0.02 per call
-- [X account mentions](https://okdata.online/apis/x/users/mentions/list/): $0.0003 per post · at most $0.006 per call
-- [X list posts](https://okdata.online/apis/x/lists/posts/list/): $0.002 per call · about 100 posts per page
-- [X list members](https://okdata.online/apis/x/lists/members/list/): $0.0004 per account · at most $0.008 per call
-- [X list followers](https://okdata.online/apis/x/lists/followers/list/): $0.0004 per account · at most $0.008 per call
-- [X community profile](https://okdata.online/apis/x/communities/get/): $0.0004 per call
-- [X community posts](https://okdata.online/apis/x/communities/posts/list/): $0.0003 per post · at most $0.006 per call
-- [X community members](https://okdata.online/apis/x/communities/members/list/): $0.0004 per account · at most $0.008 per call
-- [X video transcript](https://okdata.online/apis/x/posts/transcript/get/): $0.042 per call
-- [X account media posts](https://okdata.online/apis/x/users/media/list/): $0.002 per call · about 20 posts per page
-- [X account replies](https://okdata.online/apis/x/users/replies/list/): $0.002 per call · about 20 posts per page
+- [X post detail](https://okdata.online/apis/x/posts/get/): $0.0025 per call
+- [X post search](https://okdata.online/apis/x/posts/search/): $0.006 per call · about 20 posts per page
+- [X account posts](https://okdata.online/apis/x/users/posts/list/): $0.0025 per call · about 20 posts per page
+- [X trending topics](https://okdata.online/apis/x/trends/list/): $0.012 per call · about 30 board entries per page
+- [X post replies](https://okdata.online/apis/x/posts/replies/list/): $0.0035 per call · about 35 posts per page
+- [X post quotes](https://okdata.online/apis/x/posts/quotes/list/): $0.00033 per post · at most $0.0066 per call
+- [X article](https://okdata.online/apis/x/posts/article/get/): $0.0025 per call
+- [X thread](https://okdata.online/apis/x/threads/posts/list/): $0.005 per call · about 100 posts per page
+- [X account search](https://okdata.online/apis/x/users/search/): $0.00044 per account · at most $0.0088 per call
+- [X account mentions](https://okdata.online/apis/x/users/mentions/list/): $0.00033 per post · at most $0.0066 per call
+- [X list posts](https://okdata.online/apis/x/lists/posts/list/): $0.0035 per call · about 100 posts per page
+- [X community profile](https://okdata.online/apis/x/communities/get/): $0.0025 per call
+- [X community posts](https://okdata.online/apis/x/communities/posts/list/): $0.00033 per post · at most $0.0066 per call
+- [X community search](https://okdata.online/apis/x/communities/search/): $0.0025 per call · about 20 results per page
+- [X account reposts](https://okdata.online/apis/x/users/reposts/list/): $0.0025 per call · about 20 posts per page
+- [X account live status](https://okdata.online/apis/x/live/users/get/): $0.0025 per call
+- [X video transcript](https://okdata.online/apis/x/posts/transcript/get/): $0.06 per call
+- [X account media posts](https://okdata.online/apis/x/users/media/list/): $0.0035 per call · about 20 posts per page
+- [X account replies](https://okdata.online/apis/x/users/replies/list/): $0.0035 per call · about 20 posts per page

@@ -1,12 +1,17 @@
 // The published catalog and error table: docs/catalog.json and docs/errors.json in this repository,
-// the same data GET /v1/catalog and GET /v1/catalog/errors answer. The generated code must cover
-// exactly these. (In the okdata monorepo the tests read the catalog package itself.)
+// the same data GET /v1/catalog and GET /v1/catalog/errors answer (paused as it was when this repository
+// was last synced). The generated code must cover exactly these. (In the okdata monorepo the tests read the catalog package itself.)
 import { readFileSync } from 'node:fs';
 import type { ErrorCode, RetryAdvice } from '../src/index.js';
 
 /** The fields the tests read; docs/catalog.json has many more. */
 export interface PublishedEndpoint {
+  /** The public id, the one to call. */
   id: string;
+  /** Not in the published catalog (id is the public id); here so code written for both reads it. */
+  publicId?: string;
+  /** Ids it had before; they still answer. */
+  previousIds?: string[];
   platform: string;
   path: string;
   unit: 'call' | 'item';

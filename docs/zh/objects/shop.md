@@ -20,11 +20,23 @@
 
 ## 返回 Shop 的接口
 
-- [1688 找工厂](https://okdata.online/zh/apis/alibaba_1688/factories/search/) (`alibaba_1688.factories.search`): $0.029/次 · 每页约 20 条结果
-- [1688 供应商资料](https://okdata.online/zh/apis/alibaba_1688/shops/get/) (`alibaba_1688.shops.get`): $0.029/次
-- [淘宝店铺信息](https://okdata.online/zh/apis/taobao/shops/get/) (`taobao.shops.get`): $0.086/次
-- [Shopee 店铺资料](https://okdata.online/zh/apis/shopee/shops/get/) (`shopee.shops.get`): $0.0012/次
-- [Trustpilot 企业评分](https://okdata.online/zh/apis/trustpilot/companies/get/) (`trustpilot.companies.get`): $0.003/次
-- [Etsy 店铺资料](https://okdata.online/zh/apis/etsy/shops/get/) (`etsy.shops.get`): $0.003/次
-- [Glassdoor 企业搜索](https://okdata.online/zh/apis/glassdoor/companies/search/) (`glassdoor.companies.search`): $0.003/次 · 每页约 10 条结果
-- [Glassdoor 企业资料](https://okdata.online/zh/apis/glassdoor/companies/get/) (`glassdoor.companies.get`): $0.003/次
+- [TikTok Shop 店铺链接转店铺 ID](https://okdata.online/zh/apis/tiktok/shop/sellers/resolve/) (`tiktok.resolve.shop_seller`): $0.0025/次
+- [1688 找工厂](https://okdata.online/zh/apis/alibaba_1688/factories/search/) (`alibaba_1688.factories.search`): $0.035/次 · 每页约 20 条结果
+- [1688 供应商资料](https://okdata.online/zh/apis/alibaba_1688/shops/get/) (`alibaba_1688.shops.get`): $0.035/次
+- [淘宝店铺信息](https://okdata.online/zh/apis/taobao/shops/get/) (`taobao.shops.get`): $0.095/次
+- [1688 珠峰榜商家排行](https://okdata.online/zh/apis/alibaba_1688/shops/rankings/list/) (`alibaba_1688.list.shop_rankings`): $0.06/次 · 每页约 50 条结果
+- [1688 工厂档案](https://okdata.online/zh/apis/alibaba_1688/factories/get/) (`alibaba_1688.get.factory`): $0.0035/次
+- [1688 金牌制造工厂](https://okdata.online/zh/apis/alibaba_1688/factories/gold/list/) (`alibaba_1688.list.gold_factories`): $0.06/次 · 每页约 20 条结果
+- [1688 工厂排行榜](https://okdata.online/zh/apis/alibaba_1688/factories/rankings/list/) (`alibaba_1688.list.factory_rankings`): $0.06/次 · 每页约 20 条结果
+- [1688 找工厂推荐](https://okdata.online/zh/apis/alibaba_1688/factories/recommended/list/) (`alibaba_1688.list.recommended_factories`): $0.06/次 · 每页约 20 条结果
+- [1688 相似工厂](https://okdata.online/zh/apis/alibaba_1688/factories/similar/list/) (`alibaba_1688.related.factories`): $0.06/次 · 每页约 15 条结果
+- [1688 必采好店榜](https://okdata.online/zh/apis/alibaba_1688/shops/picks/list/) (`alibaba_1688.list.must_buy_shops`): $0.06/次 · 每页约 12 条结果
+- [Trustpilot 企业评分](https://okdata.online/zh/apis/trustpilot/companies/get/) (`trustpilot.companies.get`): $0.0035/次
+- [Etsy 店铺资料](https://okdata.online/zh/apis/etsy/shops/get/) (`etsy.shops.get`): $0.0035/次
+- [Glassdoor 企业搜索](https://okdata.online/zh/apis/glassdoor/companies/search/) (`glassdoor.companies.search`): $0.0035/次 · 每页约 10 条结果
+- [Glassdoor 企业资料](https://okdata.online/zh/apis/glassdoor/companies/get/) (`glassdoor.companies.get`): $0.0035/次
+- [Pinterest 商家认证](https://okdata.online/zh/apis/pinterest/merchants/get/) (`pinterest.get.merchant`): $0.012/次
+- [阿里巴巴国际站供应商搜索](https://okdata.online/zh/apis/alibaba_intl/suppliers/search/) (`alibaba_intl.search.suppliers`): $0.035/次 · 每页约 20 条结果
+- [阿里巴巴国际站类目供应商排行](https://okdata.online/zh/apis/alibaba_intl/suppliers/top/list/) (`alibaba_intl.list.top_suppliers`): $0.06/次 · 每页约 20 条结果
+- [阿里巴巴国际站供应商详情](https://okdata.online/zh/apis/alibaba_intl/suppliers/get/) (`alibaba_intl.get.supplier`): $0.0025/次
+- [拼多多店铺详情](https://okdata.online/zh/apis/pinduoduo/shops/get/) (`pinduoduo.get.shop`): $0.012/次

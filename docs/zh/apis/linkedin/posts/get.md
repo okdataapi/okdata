@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/linkedin/posts/get/
 
-- **接口**：`GET /v1/linkedin/posts/get`
-- **ID**：`linkedin.posts.get`
-- **价格**：$0.016/次
+- **接口**：`GET /v1/linkedin/get/post`
+- **ID**：`linkedin.get.post`
+- **价格**：$0.022/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：预览
 - **适合**：内容调研、竞品监控
 
 ## 价格
 
-每次调用 $0.016，返回一个结果。查 1,000 次共 $16.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一个结果。查 1,000 次共 $22.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -51,7 +51,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/linkedin/posts/get" \
+curl -G "https://api.okdata.online/v1/linkedin/get/post" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=7531891774206676992'
 ```
@@ -63,7 +63,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/linkedin/posts/get",
+    "https://api.okdata.online/v1/linkedin/get/post",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "7531891774206676992"},
     timeout=60,
@@ -80,7 +80,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/linkedin/posts/get');
+const url = new URL('https://api.okdata.online/v1/linkedin/get/post');
 url.searchParams.set('id', "7531891774206676992");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "linkedin.posts.get",
+    "capability": "linkedin.get.post",
     "id": "7531891774206676992"
   }
 }
@@ -149,12 +149,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "linkedin.posts.get",
+    "capability": "linkedin.get.post",
     "result_status": "complete",
     "billing": {
-      "amount": "0.016",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.984"
+      "balance_after": "9.978"
     },
     "unavailable": {
       "metrics.views": "platform",
@@ -175,7 +175,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### LinkedIn 帖子详情接口多少钱？
 
-每次调用 $0.016，返回一个结果。查 1,000 次共 $16.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一个结果。查 1,000 次共 $22.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -195,10 +195,15 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## LinkedIn的其他接口
 
-- [LinkedIn 职位搜索](https://okdata.online/zh/apis/linkedin/jobs/search/)：$0.058/次 · 每页约 10 条结果
-- [LinkedIn 职位详情](https://okdata.online/zh/apis/linkedin/jobs/get/)：$0.058/次
-- [LinkedIn 公司主页](https://okdata.online/zh/apis/linkedin/companies/get/)：$0.058/次
-- [LinkedIn 公司职位](https://okdata.online/zh/apis/linkedin/companies/jobs/list/)：$0.058/次 · 每页约 10 条结果
-- [LinkedIn 公司动态](https://okdata.online/zh/apis/linkedin/companies/posts/list/)：$0.10/次 · 每页约 10 条帖子
-- [LinkedIn 帖子搜索](https://okdata.online/zh/apis/linkedin/posts/search/)：$0.004/次 · 每页约 10 条帖子
-- [LinkedIn 帖子评论](https://okdata.online/zh/apis/linkedin/posts/comments/list/)：$0.10/次 · 每页约 10 条评论
+- [LinkedIn 职位搜索](https://okdata.online/zh/apis/linkedin/jobs/search/)：$0.075/次 · 每页约 10 条结果
+- [LinkedIn 职位详情](https://okdata.online/zh/apis/linkedin/jobs/get/)：$0.075/次
+- [LinkedIn 公司主页](https://okdata.online/zh/apis/linkedin/companies/get/)：$0.075/次
+- [LinkedIn 公司搜索](https://okdata.online/zh/apis/linkedin/companies/search/)：$0.009/次 · 每页约 10 个账号
+- [LinkedIn 公司职位](https://okdata.online/zh/apis/linkedin/companies/jobs/list/)：$0.075/次 · 每页约 10 条结果
+- [LinkedIn 公司动态](https://okdata.online/zh/apis/linkedin/companies/posts/list/)：$0.12/次 · 每页约 10 条帖子
+- [LinkedIn 帖子搜索](https://okdata.online/zh/apis/linkedin/posts/search/)：$0.005/次 · 每页约 10 条帖子
+- [LinkedIn 帖子评论](https://okdata.online/zh/apis/linkedin/posts/comments/list/)：$0.12/次 · 每页约 10 条评论
+- [LinkedIn 广告库搜索](https://okdata.online/zh/apis/linkedin/ads/search/)：$0.005/次 · 每页约 24 条广告
+- [LinkedIn 广告详情](https://okdata.online/zh/apis/linkedin/ads/get/)：$0.005/次
+- [LinkedIn 视频字幕](https://okdata.online/zh/apis/linkedin/posts/transcript/get/)：$0.005/次
+- [LinkedIn 个人帖子](https://okdata.online/zh/apis/linkedin/users/posts/list/)：$0.12/次 · 每页约 20 条帖子

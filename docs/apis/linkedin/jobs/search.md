@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/linkedin/jobs/search/
 
-- **Endpoint**: `GET /v1/linkedin/jobs/search`
-- **ID**: `linkedin.jobs.search`
-- **Price**: $0.058 per call · about 10 results per page
+- **Endpoint**: `GET /v1/linkedin/search/jobs`
+- **ID**: `linkedin.search.jobs`
+- **Price**: $0.075 per call · about 10 results per page
 - **Returns**: a page of about 10 results (`data.items`, Job objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring
 
 ## Price
 
-One call costs $0.058 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $5.80 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $7.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -61,7 +61,7 @@ Each item is a [Job](https://okdata.online/docs/objects/job/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/linkedin/jobs/search" \
+curl -G "https://api.okdata.online/v1/linkedin/search/jobs" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=data engineer'
 ```
@@ -73,7 +73,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/linkedin/jobs/search",
+    "https://api.okdata.online/v1/linkedin/search/jobs",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "data engineer"},
     timeout=60,
@@ -90,7 +90,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/linkedin/jobs/search');
+const url = new URL('https://api.okdata.online/v1/linkedin/search/jobs');
 url.searchParams.set('query', "data engineer");
 
 const res = await fetch(url, {
@@ -113,7 +113,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "linkedin.jobs.search",
+    "capability": "linkedin.search.jobs",
     "query": "data engineer"
   }
 }
@@ -161,12 +161,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "linkedin.jobs.search",
+    "capability": "linkedin.search.jobs",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {},
     "cached": false,
@@ -184,11 +184,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the LinkedIn job search API cost?
 
-One call costs $0.058 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $5.80 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $7.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.058.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.075.
 
 ### Do I need a LinkedIn account, cookies or a QR login?
 
@@ -204,10 +204,15 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More LinkedIn endpoints
 
-- [LinkedIn job details](https://okdata.online/apis/linkedin/jobs/get/): $0.058 per call
-- [LinkedIn company page](https://okdata.online/apis/linkedin/companies/get/): $0.058 per call
-- [LinkedIn company jobs](https://okdata.online/apis/linkedin/companies/jobs/list/): $0.058 per call · about 10 results per page
-- [LinkedIn company posts](https://okdata.online/apis/linkedin/companies/posts/list/): $0.10 per call · about 10 posts per page
-- [LinkedIn post detail](https://okdata.online/apis/linkedin/posts/get/): $0.016 per call
-- [LinkedIn post search](https://okdata.online/apis/linkedin/posts/search/): $0.004 per call · about 10 posts per page
-- [LinkedIn post comments](https://okdata.online/apis/linkedin/posts/comments/list/): $0.10 per call · about 10 comments per page
+- [LinkedIn job details](https://okdata.online/apis/linkedin/jobs/get/): $0.075 per call
+- [LinkedIn company page](https://okdata.online/apis/linkedin/companies/get/): $0.075 per call
+- [LinkedIn company search](https://okdata.online/apis/linkedin/companies/search/): $0.009 per call · about 10 accounts per page
+- [LinkedIn company jobs](https://okdata.online/apis/linkedin/companies/jobs/list/): $0.075 per call · about 10 results per page
+- [LinkedIn company posts](https://okdata.online/apis/linkedin/companies/posts/list/): $0.12 per call · about 10 posts per page
+- [LinkedIn post detail](https://okdata.online/apis/linkedin/posts/get/): $0.022 per call
+- [LinkedIn post search](https://okdata.online/apis/linkedin/posts/search/): $0.005 per call · about 10 posts per page
+- [LinkedIn post comments](https://okdata.online/apis/linkedin/posts/comments/list/): $0.12 per call · about 10 comments per page
+- [LinkedIn Ad Library search](https://okdata.online/apis/linkedin/ads/search/): $0.005 per call · about 24 ads per page
+- [LinkedIn ad detail](https://okdata.online/apis/linkedin/ads/get/): $0.005 per call
+- [LinkedIn video transcript](https://okdata.online/apis/linkedin/posts/transcript/get/): $0.005 per call
+- [LinkedIn member posts](https://okdata.online/apis/linkedin/users/posts/list/): $0.12 per call · about 20 posts per page

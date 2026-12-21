@@ -28,4 +28,4 @@
 
 ## 返回 XingtuCreatorScores 的接口
 
-- [抖音星图达人星图指数](https://okdata.online/zh/apis/douyin/xingtu/creators/scores/get/) (`douyin.xingtu.creators.scores.get`): $0.008/次
+- [抖音星图达人星图指数](https://okdata.online/zh/apis/douyin/xingtu/creators/scores/get/) (`douyin.get.xingtu_creator_score`): $0.009/次

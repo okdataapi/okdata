@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/bilibili/huahuo/creators/followers/hi
 
 - **Endpoint**: `GET /v1/bilibili/huahuo/creators/followers/history`
 - **ID**: `bilibili.huahuo.creators.followers.history`
-- **Price**: $0.012 per call
+- **Price**: $0.016 per call
 - **Returns**: one FollowerHistory object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-One call costs $0.012 and returns one follower_history. 1,000 lookups cost $12.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.016 and returns one follower_history. 1,000 lookups cost $16.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -129,9 +129,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "bilibili.huahuo.creators.followers.history",
     "result_status": "complete",
     "billing": {
-      "amount": "0.012",
+      "amount": "0.016",
       "currency": "USD",
-      "balance_after": "9.988"
+      "balance_after": "9.984"
     },
     "unavailable": {},
     "cached": false,
@@ -143,13 +143,13 @@ Or ask an agent that has the MCP server connected:
 
 ## Errors
 
-Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged; not_found here costs at least $0.012. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged; not_found here costs at least $0.016. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
 
 ## Questions
 
 ### How much does the Bilibili Huahuo follower history API cost?
 
-One call costs $0.012 and returns one follower_history. 1,000 lookups cost $12.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.016 and returns one follower_history. 1,000 lookups cost $16.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Bilibili account, cookies or a QR login?
 
@@ -165,22 +165,30 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Bilibili endpoints
 
-- [Bilibili video search](https://okdata.online/apis/bilibili/videos/search/): $0.002 per call · about 20 videos per page
-- [Bilibili video detail](https://okdata.online/apis/bilibili/videos/get/): $0.002 per call
-- [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/): $0.002 per call · about 20 comments per page
-- [Bilibili hot searches](https://okdata.online/apis/bilibili/trends/list/): $0.002 per call · about 50 board entries per page
-- [Bilibili account profile](https://okdata.online/apis/bilibili/users/get/): $0.002 per call
-- [Bilibili account videos](https://okdata.online/apis/bilibili/users/videos/list/): $0.002 per call · about 30 videos per page
-- [Bilibili comment replies](https://okdata.online/apis/bilibili/comments/replies/list/): $0.002 per call · about 20 comments per page
-- [Bilibili popular videos](https://okdata.online/apis/bilibili/videos/trending/): $0.002 per call · about 20 videos per page
-- [Bilibili Huahuo creator search](https://okdata.online/apis/bilibili/huahuo/creators/search/): $0.024 per call · about 20 creators per page
-- [Bilibili Huahuo creator profile](https://okdata.online/apis/bilibili/huahuo/creators/get/): $0.012 per call
-- [Bilibili Huahuo similar creators](https://okdata.online/apis/bilibili/huahuo/creators/similar/): $0.012 per call · about 20 creators per page
-- [Bilibili Huahuo creator rankings](https://okdata.online/apis/bilibili/huahuo/creators/rankings/): $0.012 per call · about 50 creators per page
-- [Bilibili live room](https://okdata.online/apis/bilibili/live/rooms/get/): $0.002 per call
-- [Bilibili account live status](https://okdata.online/apis/bilibili/live/users/get/): $0.002 per call
-- [Bilibili danmaku](https://okdata.online/apis/bilibili/videos/danmaku/list/): $0.058 per call · about 20 results per page
-- [Bilibili video subtitles](https://okdata.online/apis/bilibili/videos/transcript/get/): $0.004 per call
-- [Bilibili video speech to text](https://okdata.online/apis/bilibili/videos/asr/get/): $0.046 per call
-- [Bilibili account search](https://okdata.online/apis/bilibili/users/search/): $0.002 per call · about 20 accounts per page
-- [Bilibili video and audio tracks](https://okdata.online/apis/bilibili/videos/media/get/): $0.004 per call
+- [Bilibili video search](https://okdata.online/apis/bilibili/videos/search/): $0.0025 per call · about 20 videos per page
+- [Bilibili video detail](https://okdata.online/apis/bilibili/videos/get/): $0.0025 per call
+- [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/): $0.0025 per call · about 20 comments per page
+- [Bilibili dynamic detail](https://okdata.online/apis/bilibili/dynamics/get/): $0.0025 per call
+- [Bilibili dynamic comments](https://okdata.online/apis/bilibili/dynamics/comments/list/): $0.0035 per call · about 20 comments per page
+- [Bilibili hot searches](https://okdata.online/apis/bilibili/trends/list/): $0.0025 per call · about 50 board entries per page
+- [Bilibili account profile](https://okdata.online/apis/bilibili/users/get/): $0.0025 per call
+- [Bilibili account videos](https://okdata.online/apis/bilibili/users/videos/list/): $0.0025 per call · about 30 videos per page
+- [Bilibili comment replies](https://okdata.online/apis/bilibili/comments/replies/list/): $0.0025 per call · about 20 comments per page
+- [Bilibili popular videos](https://okdata.online/apis/bilibili/videos/trending/): $0.0025 per call · about 20 videos per page
+- [Bilibili Huahuo creator search](https://okdata.online/apis/bilibili/huahuo/creators/search/): $0.028 per call · about 20 creators per page
+- [Bilibili Huahuo creator profile](https://okdata.online/apis/bilibili/huahuo/creators/get/): $0.016 per call
+- [Bilibili Huahuo similar creators](https://okdata.online/apis/bilibili/huahuo/creators/similar/): $0.016 per call · about 20 creators per page
+- [Bilibili Huahuo creator rankings](https://okdata.online/apis/bilibili/huahuo/creators/rankings/): $0.016 per call · about 50 creators per page
+- [Bilibili live room](https://okdata.online/apis/bilibili/live/rooms/get/): $0.0025 per call
+- [Bilibili account live status](https://okdata.online/apis/bilibili/live/users/get/): $0.0025 per call
+- [Bilibili danmaku](https://okdata.online/apis/bilibili/videos/danmaku/list/): $0.075 per call
+- [Bilibili video subtitles](https://okdata.online/apis/bilibili/videos/transcript/get/): $0.005 per call
+- [Bilibili video speech to text](https://okdata.online/apis/bilibili/videos/asr/get/): $0.06 per call
+- [Bilibili account search](https://okdata.online/apis/bilibili/users/search/): $0.0025 per call · about 20 accounts per page
+- [Bilibili video and audio tracks](https://okdata.online/apis/bilibili/videos/media/get/): $0.005 per call
+- [Bilibili related videos](https://okdata.online/apis/bilibili/videos/related/list/): $0.06 per call · about 40 posts per page
+- [Bilibili weekly must-watch](https://okdata.online/apis/bilibili/videos/weekly/list/): $0.06 per call · about 50 posts per page
+- [Bilibili must-see classics](https://okdata.online/apis/bilibili/videos/classics/list/): $0.06 per call · about 100 posts per page
+- [Bilibili account collections](https://okdata.online/apis/bilibili/users/collections/list/): $0.06 per call · about 20 results per page
+- [Bilibili collection videos](https://okdata.online/apis/bilibili/collections/videos/list/): $0.06 per call · about 30 videos per page
+- [Bilibili dynamic comment replies](https://okdata.online/apis/bilibili/dynamics/comments/replies/list/): $0.035 per call · about 20 comments per page

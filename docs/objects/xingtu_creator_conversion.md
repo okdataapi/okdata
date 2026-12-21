@@ -32,4 +32,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a XingtuCreatorConversion
 
-- [Douyin Xingtu creator conversion](https://okdata.online/apis/douyin/xingtu/creators/conversion/get/) (`douyin.xingtu.creators.conversion.get`): $0.004 per call
+- [Douyin Xingtu creator conversion](https://okdata.online/apis/douyin/xingtu/creators/conversion/get/) (`douyin.get.xingtu_creator_conversion`): $0.005 per call

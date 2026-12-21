@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/shopee/trends/list/
 
 - **Endpoint**: `GET /v1/shopee/trends/list`
 - **ID**: `shopee.trends.list`
-- **Price**: $0.0012 per call · about 35 board entries per page
+- **Price**: $0.0025 per call · about 35 board entries per page
 - **Returns**: a page of about 35 board entries (`data.items`, Trend objects)
 - **Status**: preview
 - **Good for**: Trend research, Product research
 
 ## Price
 
-One call costs $0.0012 and returns one page of about 35 board entries. Collecting 1,000 board entries takes about 29 calls, $0.0348 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 35 board entries. Collecting 1,000 board entries takes about 29 calls, $0.0725 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -128,9 +128,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "shopee.trends.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0012",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.9988"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -148,11 +148,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Shopee trending searches API cost?
 
-One call costs $0.0012 and returns one page of about 35 board entries. Collecting 1,000 board entries takes about 29 calls, $0.0348 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 35 board entries. Collecting 1,000 board entries takes about 29 calls, $0.0725 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0012.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Shopee account, cookies or a QR login?
 
@@ -165,11 +165,3 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if Shopee does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
-
-## More Shopee endpoints
-
-- [Shopee product search](https://okdata.online/apis/shopee/products/search/): $0.013 per call · about 20 products per page
-- [Shopee product details](https://okdata.online/apis/shopee/products/get/): $0.003 per call
-- [Shopee product reviews](https://okdata.online/apis/shopee/products/reviews/list/): $0.027 per call · about 20 reviews per page
-- [Shopee shop profile](https://okdata.online/apis/shopee/shops/get/): $0.0012 per call
-- [Shopee shop products](https://okdata.online/apis/shopee/shops/products/list/): $0.003 per call · about 20 products per page

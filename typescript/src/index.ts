@@ -4,7 +4,7 @@ export { OkDataError, OkDataConnectionError, isOkDataError, type ClientErrorCode
 export { Pager, ItemPager, type PageOptions, type StopReason } from './paging.js';
 export { fromMicros, toMicros } from './money.js';
 export { VERSION } from './version.js';
-export { CATALOG_REVISION, PRICE_BOOK, ENDPOINTS, type EndpointId, type EndpointTypes, type ListEndpointId } from './generated/endpoints.js';
+export { ALIASES, CATALOG_REVISION, PRICE_BOOK, ENDPOINTS, type EndpointId, type EndpointTypes, type ListEndpointId } from './generated/endpoints.js';
 export { ERROR_CODES, ERRORS, type ErrorCode, type RetryAdvice } from './generated/errors.js';
 export type * from './generated/models.js';
 export type * from './generated/params.js';

@@ -14,4 +14,4 @@
 
 ## 返回 ChannelsShareLink 的接口
 
-- [视频号作品分享链接](https://okdata.online/zh/apis/wechat_channels/videos/share_link/get/) (`wechat_channels.videos.share_link.get`): $0.02/次
+- [视频号作品分享链接](https://okdata.online/zh/apis/wechat_channels/videos/share_link/get/) (`wechat_channels.get.video_share_link`): $0.022/次

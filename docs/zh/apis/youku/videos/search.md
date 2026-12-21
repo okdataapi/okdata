@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/youku/videos/search`
 - **ID**：`youku.videos.search`
-- **价格**：$0.029/次 · 每页约 30 条视频
+- **价格**：$0.035/次 · 每页约 30 条视频
 - **返回**：一页约 30 条视频（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：内容调研
 
 ## 价格
 
-每次调用 $0.029，返回一页，约 30 条视频。抓 1,000 条视频大约要 34 次调用，合计 $0.986。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 30 条视频。抓 1,000 条视频大约要 34 次调用，合计 $1.19。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -162,9 +162,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "youku.videos.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.029",
+      "amount": "0.035",
       "currency": "USD",
-      "balance_after": "9.971"
+      "balance_after": "9.965"
     },
     "unavailable": {
       "metrics.reposts": "platform"
@@ -184,11 +184,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 优酷视频搜索接口多少钱？
 
-每次调用 $0.029，返回一页，约 30 条视频。抓 1,000 条视频大约要 34 次调用，合计 $0.986。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 30 条视频。抓 1,000 条视频大约要 34 次调用，合计 $1.19。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.029 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.035 的调用。
 
 ### 需要优酷账号、Cookie 或扫码登录吗？
 
@@ -204,5 +204,5 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 优酷的其他接口
 
-- [优酷视频详情](https://okdata.online/zh/apis/youku/videos/get/)：$0.029/次
-- [优酷创作者账号](https://okdata.online/zh/apis/youku/users/get/)：$0.029/次
+- [优酷视频详情](https://okdata.online/zh/apis/youku/videos/get/)：$0.035/次
+- [优酷创作者账号](https://okdata.online/zh/apis/youku/users/get/)：$0.035/次

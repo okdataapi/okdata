@@ -1,7 +1,7 @@
 # okdata for Python
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 500+ endpoints on 69
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 825 endpoints on 98
 platforms behind one key, as typed Python methods, plain HTTP, or a remote MCP server for Claude, Cursor
 and Codex. You need no platform accounts, cookies or QR logins.
 Every endpoint is a typed method generated from the okdata catalog, with its price in its docstring.
@@ -19,18 +19,22 @@ No key yet? Sign up at [okdata.online](https://okdata.online/signup/?src=pypi-ok
 
 ## What you can read
 
+<!-- okdata:prices:start -->
+
 | Platform | For example | Per call or item |
 |---|---|---|
-| TikTok | video search, comments, accounts, transcripts, TikTok Shop products, Creative Center ads | from $0.002 |
-| YouTube, Instagram, Reddit, Telegram | search, posts, comments, channels and accounts, transcripts | from $0.002 |
-| X (Twitter) | post search, replies, quotes, accounts, followers, lists, communities | from $0.0001 |
-| Meta and Google ad libraries | ads by keyword or advertiser | from $0.004 |
-| Xiaohongshu / RedNote (小红书) | note search, notes, comments, creators, PGY (蒲公英) creators, shop products and reviews | from $0.02 |
-| Douyin (抖音) | video search, comments and replies, plays and likes, the hot list, Xingtu (星图) creators with rates and audience | from $0.002 |
-| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.015 |
-| Weibo (微博) | the hot search list, post search, comments, accounts | from $0.002 |
-| Bilibili (B站) | video search, comments, uploader videos, the popular board | from $0.002 |
-| Kuaishou (快手) | video search, comments, accounts, the hot list | from $0.002 |
+| TikTok | video search, comments, accounts, transcripts, TikTok Shop products, Creative Center ads | from $0.0025 |
+| YouTube, Instagram, Reddit, Telegram | search, posts, comments, channels and accounts, transcripts | from $0.0025 |
+| X (Twitter) | post search, replies, quotes, accounts, lists, communities | from $0.00033 |
+| Meta and Google ad libraries | ads by keyword or advertiser | from $0.0035 |
+| Xiaohongshu / RedNote (小红书) | note search, notes, comments, creators, PGY (蒲公英) creators, shop products and reviews | from $0.016 |
+| Douyin (抖音) | video search, comments and replies, plays and likes, the hot list, Xingtu (星图) creators with rates and audience | from $0.0025 |
+| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.022 |
+| Weibo (微博) | the hot search list, post search, comments, accounts | from $0.0025 |
+| Bilibili (B站) | video search, comments, uploader videos, the popular board | from $0.0025 |
+| Kuaishou (快手) | video search, comments, accounts, the hot list | from $0.0025 |
+
+<!-- okdata:prices:end -->
 
 Every endpoint with its parameters, fields and price: [okdata.online/apis](https://okdata.online/apis/?src=pypi-okdata)
 (中文：[接口列表](https://okdata.online/zh/apis/?src=pypi-okdata)).
@@ -107,7 +111,7 @@ The Playground's Python tab shows the raw HTTP request; with the SDK the same ca
 from okdata import OkData
 
 ok = OkData()  # reads OKDATA_API_KEY; OkData("okd_...") works too
-page = ok.douyin.videos.search(query="露营装备", sort="latest")
+page = ok.douyin.search.videos(query="露营装备", sort="latest")
 for row in page.items:
     print(row["id"], row["metrics"]["likes"], row["text"][:60])
 print("cost: $" + page.cost)
@@ -116,7 +120,7 @@ print("cost: $" + page.cost)
 Parameters are flat and named as in the API (`query`, `id`, `url`, `cursor`, ...). Every method also
 takes `view` (`brief` | `compact` | `standard` | `full`, same price), `fields` (`["id", "text"]` or `"id,text"`),
 `idempotency_key` and `timeout`. Any endpoint also works by id:
-`ok.call("weibo.trends.list")`, including ids newer than your SDK version.
+`ok.call("weibo.list.trends")`, including ids newer than your SDK version.
 
 What comes back: `Page` (list endpoints: `items`, `next_cursor`, `has_more`), `Item` (one object:
 `item`) or `Batch` (`ids=[...]` on endpoints that take a list: `items`, `missing`). Each has `cost`,
@@ -126,10 +130,10 @@ Items are plain dicts, typed as `TypedDict`s (`Post`, `Account`, `Comment`, ...)
 ## Paging within a budget
 
 ```python
-for page in ok.pages("douyin.videos.comments.list", id="7301234567890123456", max_pages=5, max_spend="0.01"):
+for page in ok.pages("douyin.list.video_comments", id="7301234567890123456", max_pages=5, max_spend="0.01"):
     ...
 
-items = ok.items("x.posts.search", query="claude code", max_items=200, max_spend="0.05")
+items = ok.items("x.search.posts", query="claude code", max_items=200, max_spend="0.05")
 rows = list(items)
 print(items.spent, items.stop_reason)   # "0.03", "max_items" | "max_spend" | "end" | "balance" | "max_pages"
 ```
@@ -152,7 +156,7 @@ seconds per attempt.
 from okdata import OkDataError
 
 try:
-    ok.x.posts.get(id="1850000000000000000")
+    ok.x.get.post(id="1850000000000000000")
 except OkDataError as err:
     err.code, err.charged, err.retry, err.request_id   # branch on code, never on message
     err.message, err.message_zh, err.problems, err.param, err.reason, err.retry_after_seconds
@@ -174,8 +178,8 @@ from okdata import AsyncOkData
 
 async def main():
     async with AsyncOkData() as ok:
-        page = await ok.weibo.trends.list()
-        async for row in ok.items("douyin.videos.search", query="露营装备", max_spend="0.1"):
+        page = await ok.weibo.list.trends()
+        async for row in ok.items("douyin.search.videos", query="露营装备", max_spend="0.1"):
             print(row["id"])
 
 asyncio.run(main())

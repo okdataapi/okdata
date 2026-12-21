@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/glassdoor/companies/search/
 
 - **Endpoint**: `GET /v1/glassdoor/companies/search`
 - **ID**: `glassdoor.companies.search`
-- **Price**: $0.003 per call · about 10 results per page
+- **Price**: $0.0035 per call · about 10 results per page
 - **Returns**: a page of about 10 results (`data.items`, Shop objects)
 - **Status**: preview
 - **Good for**: Competitor monitoring, Word of mouth
 
 ## Price
 
-One call costs $0.003 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $0.30 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $0.35 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -144,9 +144,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "glassdoor.companies.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -164,11 +164,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Glassdoor company search API cost?
 
-One call costs $0.003 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $0.30 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one page of about 10 results. Collecting 1,000 results takes about 100 calls, $0.35 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.003.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0035.
 
 ### Do I need a Glassdoor account, cookies or a QR login?
 
@@ -184,7 +184,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Glassdoor endpoints
 
-- [Glassdoor company profile](https://okdata.online/apis/glassdoor/companies/get/): $0.003 per call
-- [Glassdoor employee reviews](https://okdata.online/apis/glassdoor/companies/reviews/list/): $0.003 per call · about 20 reviews per page
-- [Glassdoor salaries by job title](https://okdata.online/apis/glassdoor/companies/salaries/list/): $0.003 per call · about 20 results per page
-- [Glassdoor company job openings](https://okdata.online/apis/glassdoor/companies/jobs/list/): $0.003 per call · about 20 results per page
+- [Glassdoor company profile](https://okdata.online/apis/glassdoor/companies/get/): $0.0035 per call
+- [Glassdoor employee reviews](https://okdata.online/apis/glassdoor/companies/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Glassdoor salaries by job title](https://okdata.online/apis/glassdoor/companies/salaries/list/): $0.0035 per call · about 20 results per page
+- [Glassdoor company job openings](https://okdata.online/apis/glassdoor/companies/jobs/list/): $0.0035 per call · about 20 results per page

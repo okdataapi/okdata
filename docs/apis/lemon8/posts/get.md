@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/lemon8/posts/get/
 
 - **Endpoint**: `GET /v1/lemon8/posts/get`
 - **ID**: `lemon8.posts.get`
-- **Price**: $0.002 per call
+- **Price**: $0.0025 per call
 - **Returns**: one Post object (`data.item`)
 - **Status**: preview
 - **Good for**: Content research, Competitor monitoring
 
 ## Price
 
-One call costs $0.002 and returns one post. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one post. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -152,9 +152,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "lemon8.posts.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.reposts": "platform"
@@ -174,7 +174,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Lemon8 post detail API cost?
 
-One call costs $0.002 and returns one post. 1,000 lookups cost $2.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one post. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -194,7 +194,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Lemon8 endpoints
 
-- [Lemon8 post search](https://okdata.online/apis/lemon8/posts/search/): $0.002 per call · about 20 posts per page
-- [Lemon8 post comments](https://okdata.online/apis/lemon8/posts/comments/list/): $0.004 per call · about 20 comments per page
-- [Lemon8 hot searches](https://okdata.online/apis/lemon8/trends/list/): $0.002 per call · about 10 board entries per page
-- [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/): $0.002 per call
+- [Lemon8 post search](https://okdata.online/apis/lemon8/posts/search/): $0.0025 per call · about 8 posts per page
+- [Lemon8 post comments](https://okdata.online/apis/lemon8/posts/comments/list/): $0.005 per call · about 20 comments per page
+- [Lemon8 hot searches](https://okdata.online/apis/lemon8/trends/list/): $0.0025 per call · about 10 board entries per page
+- [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/): $0.0025 per call

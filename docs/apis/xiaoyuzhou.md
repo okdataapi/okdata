@@ -4,11 +4,11 @@
 
 Canonical page: https://okdata.online/apis/xiaoyuzhou/
 
-1 endpoint, $0.014 per call. Region: Mainland China. No Xiaoyuzhou (小宇宙) login or cookies needed.
+1 endpoint, $0.016 per call. Region: Mainland China. No Xiaoyuzhou (小宇宙) login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [Xiaoyuzhou episode transcript](https://okdata.online/apis/xiaoyuzhou/episodes/transcript/get/) | `xiaoyuzhou.episodes.transcript.get` | Transcript | $0.014 per call |
+| [Xiaoyuzhou episode transcript](https://okdata.online/apis/xiaoyuzhou/episodes/transcript/get/) | `xiaoyuzhou.episodes.transcript.get` | Transcript | $0.016 per call |
 
 ## Good for
 

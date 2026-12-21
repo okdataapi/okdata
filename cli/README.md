@@ -1,7 +1,7 @@
 # okdata command line
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 529 endpoints on 69
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 825 endpoints on 98
 platforms behind one key. This command finds and calls them from a terminal or an agent's shell, logs in
 with a browser link, checks your balance, and sets up the okdata MCP server in Claude Code, Cursor or Codex.
 You need no platform accounts, cookies or QR logins.
@@ -11,7 +11,7 @@ You need no platform accounts, cookies or QR logins.
 
 ```sh
 npx okdata login                     # or: npm install -g okdata
-npx okdata call douyin.videos.search 'query=露营装备' 'sort=latest'
+npx okdata call douyin.search.videos 'query=露营装备' 'sort=latest'
 ```
 
 That second line is what the console Playground's 命令行 tab prints for a request: the endpoint id,
@@ -23,18 +23,22 @@ No account yet? Sign up at [okdata.online](https://okdata.online/signup/?src=npm
 
 ## What you can read
 
+<!-- okdata:prices:start -->
+
 | Platform | For example | Per call or item |
 |---|---|---|
-| TikTok | video search, comments, accounts, transcripts, TikTok Shop products, Creative Center ads | from $0.002 |
-| YouTube, Instagram, Reddit, Telegram | search, posts, comments, channels and accounts, transcripts | from $0.002 |
-| X (Twitter) | post search, replies, quotes, accounts, followers, lists, communities | from $0.0001 |
-| Meta and Google ad libraries | ads by keyword or advertiser | from $0.004 |
-| Xiaohongshu / RedNote (小红书) | note search, notes, comments, creators, PGY (蒲公英) creators, shop products and reviews | from $0.02 |
-| Douyin (抖音) | video search, comments and replies, plays and likes, the hot list, Xingtu (星图) creators with rates and audience | from $0.002 |
-| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.015 |
-| Weibo (微博) | the hot search list, post search, comments, accounts | from $0.002 |
-| Bilibili (B站) | video search, comments, uploader videos, the popular board | from $0.002 |
-| Kuaishou (快手) | video search, comments, accounts, the hot list | from $0.002 |
+| TikTok | video search, comments, accounts, transcripts, TikTok Shop products, Creative Center ads | from $0.0025 |
+| YouTube, Instagram, Reddit, Telegram | search, posts, comments, channels and accounts, transcripts | from $0.0025 |
+| X (Twitter) | post search, replies, quotes, accounts, lists, communities | from $0.00033 |
+| Meta and Google ad libraries | ads by keyword or advertiser | from $0.0035 |
+| Xiaohongshu / RedNote (小红书) | note search, notes, comments, creators, PGY (蒲公英) creators, shop products and reviews | from $0.016 |
+| Douyin (抖音) | video search, comments and replies, plays and likes, the hot list, Xingtu (星图) creators with rates and audience | from $0.0025 |
+| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.022 |
+| Weibo (微博) | the hot search list, post search, comments, accounts | from $0.0025 |
+| Bilibili (B站) | video search, comments, uploader videos, the popular board | from $0.0025 |
+| Kuaishou (快手) | video search, comments, accounts, the hot list | from $0.0025 |
+
+<!-- okdata:prices:end -->
 
 Every endpoint with its parameters, fields and price: [okdata.online/apis](https://okdata.online/apis/?src=npm-okdata)
 (中文：[接口列表](https://okdata.online/zh/apis/?src=npm-okdata)), or `npx okdata find <words>` (free, no key).
@@ -52,7 +56,7 @@ instead. The agent looks up an endpoint and its price for free; only the data ca
 
 ## 中文
 
-okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 69 个平台、529 个接口；新 key 自带 $0.20 试用额度。
+okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 98 个平台、825 个接口；新 key 自带 $0.20 试用额度。
 
 一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、
@@ -119,8 +123,8 @@ A plan for `run`:
 
 ```json
 { "steps": [
-  { "capability": "douyin.videos.search", "params": { "query": "露营装备" }, "pages": 2 },
-  { "capability": "x.posts.get", "params": { "id": "1850000000000000000" } }
+  { "capability": "douyin.search.videos", "params": { "query": "露营装备" }, "pages": 2 },
+  { "capability": "x.get.post", "params": { "id": "1850000000000000000" } }
 ] }
 ```
 

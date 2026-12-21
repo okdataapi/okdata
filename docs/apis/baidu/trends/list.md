@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/baidu/trends/list/
 
 - **Endpoint**: `GET /v1/baidu/trends/list`
 - **ID**: `baidu.trends.list`
-- **Price**: $0.002 per call · about 50 board entries per page
+- **Price**: $0.0025 per call · about 50 board entries per page
 - **Returns**: a page of about 50 board entries (`data.items`, Trend objects)
 - **Status**: preview
 - **Good for**: Trend research
 
 ## Price
 
-One call costs $0.002 and returns one page of about 50 board entries. Collecting 1,000 board entries takes about 20 calls, $0.04 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 50 board entries. Collecting 1,000 board entries takes about 20 calls, $0.05 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -128,9 +128,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "baidu.trends.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -148,11 +148,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Baidu hot search API cost?
 
-One call costs $0.002 and returns one page of about 50 board entries. Collecting 1,000 board entries takes about 20 calls, $0.04 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 50 board entries. Collecting 1,000 board entries takes about 20 calls, $0.05 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Baidu account, cookies or a QR login?
 
@@ -168,5 +168,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Baidu endpoints
 
-- [Baidu Index: keyword search index](https://okdata.online/apis/baidu/index/keywords/history/): $0.06 per call
-- [Baidu Tieba hot list](https://okdata.online/apis/baidu/tieba/trends/list/): $0.03 per call · about 30 board entries per page
+- [Baidu Index: keyword search index](https://okdata.online/apis/baidu/index/keywords/history/): $0.075 per call
+- [Baidu Tieba hot list](https://okdata.online/apis/baidu/tieba/trends/list/): $0.035 per call · about 30 board entries per page
+- [Baidu index count for a domain](https://okdata.online/apis/baidu/get/site_index/): $0.005 per call

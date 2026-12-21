@@ -1,6 +1,5 @@
 // pages() and items(): follow page.next_cursor with the same parameters, and stop before the next
 // call could take the total past maxSpend (counted from meta.billing.amount of the pages so far).
-import { OkDataError } from './errors.js';
 import { fromMicros, toMicros, usdText } from './money.js';
 import type { AnyResult, CallOptions, EndpointInfo, Page } from './types.js';
 
@@ -37,7 +36,6 @@ export class Pager<T> implements AsyncIterable<Page<T>> {
   #started = false;
   readonly #maxPages: number | undefined;
   readonly #maxSpend: bigint | null;
-  readonly #userCap: bigint | null;
 
   constructor(
     private readonly id: string,
@@ -48,8 +46,6 @@ export class Pager<T> implements AsyncIterable<Page<T>> {
   ) {
     this.#maxPages = positive(options.maxPages, 'maxPages');
     this.#maxSpend = options.maxSpend === undefined ? null : toMicros(usdText(options.maxSpend, 'maxSpend'));
-    const cap = params.maxPrice ?? params.max_price;
-    this.#userCap = cap === undefined || cap === null ? null : toMicros(usdText(cap as string | number, 'maxPrice'));
     if (info && !info.list) throw new TypeError(`${id} returns one object, not pages`);
   }
 
@@ -74,16 +70,7 @@ export class Pager<T> implements AsyncIterable<Page<T>> {
       if (this.#maxPages !== undefined && this.#calls >= this.#maxPages) return this.#stop('max_pages');
       const left = this.#maxSpend === null ? null : this.#maxSpend - this.#spent;
       if (left !== null && this.#worstNext() > left) return this.#stop('max_spend');
-      const capped = left !== null && (this.#userCap === null || left < this.#userCap);
-      const callParams = capped ? { ...params, max_price: undefined, maxPrice: fromMicros(left) } : params;
-      let page: AnyResult;
-      try {
-        page = await this.callFn(callParams, { signal: this.options.signal, timeoutMs: this.options.timeoutMs });
-      } catch (err) {
-        // Our own cap refused a page the catalog priced lower than the server does: that is the budget.
-        if (capped && err instanceof OkDataError && err.code === 'max_price_exceeded') return this.#stop('max_spend');
-        throw err;
-      }
+      const page: AnyResult = await this.callFn(params, { signal: this.options.signal, timeoutMs: this.options.timeoutMs });
       if (page.kind !== 'page') throw new TypeError(`${this.id} answered with one object, not a page`);
       this.#calls += 1;
       this.#spent += toMicros(page.cost || '0');

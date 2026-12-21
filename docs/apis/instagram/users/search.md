@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/instagram/users/search/
 
-- **Endpoint**: `GET /v1/instagram/users/search`
-- **ID**: `instagram.users.search`
-- **Price**: $0.002 per call · about 20 accounts per page
+- **Endpoint**: `GET /v1/instagram/search/users`
+- **ID**: `instagram.search.users`
+- **Price**: $0.0025 per call · about 20 accounts per page
 - **Returns**: a page of about 20 accounts (`data.items`, Account objects)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-One call costs $0.002 and returns one page of about 20 accounts. Collecting 1,000 accounts takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 accounts. Collecting 1,000 accounts takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -50,7 +50,7 @@ Each item is a [Account](https://okdata.online/docs/objects/account/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/instagram/users/search" \
+curl -G "https://api.okdata.online/v1/instagram/search/users" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=nike'
 ```
@@ -62,7 +62,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/instagram/users/search",
+    "https://api.okdata.online/v1/instagram/search/users",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "nike"},
     timeout=60,
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/instagram/users/search');
+const url = new URL('https://api.okdata.online/v1/instagram/search/users');
 url.searchParams.set('query', "nike");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "instagram.users.search",
+    "capability": "instagram.search.users",
     "query": "nike"
   }
 }
@@ -143,12 +143,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "instagram.users.search",
+    "capability": "instagram.search.users",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -166,11 +166,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Instagram account search API cost?
 
-One call costs $0.002 and returns one page of about 20 accounts. Collecting 1,000 accounts takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 accounts. Collecting 1,000 accounts takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Instagram account, cookies or a QR login?
 
@@ -186,14 +186,18 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Instagram endpoints
 
-- [Instagram account profile](https://okdata.online/apis/instagram/users/get/): $0.004 per call
-- [Instagram account posts](https://okdata.online/apis/instagram/users/posts/list/): $0.004 per call · about 12 posts per page
-- [Instagram post detail](https://okdata.online/apis/instagram/posts/get/): $0.004 per call
-- [Instagram post comments](https://okdata.online/apis/instagram/posts/comments/list/): $0.004 per call · about 15 comments per page
-- [Instagram comment replies](https://okdata.online/apis/instagram/comments/replies/list/): $0.004 per call · about 15 comments per page
-- [Instagram hashtag posts](https://okdata.online/apis/instagram/hashtags/posts/list/): $0.004 per call · about 10 posts per page
-- [Instagram reel transcript](https://okdata.online/apis/instagram/posts/transcript/get/): $0.004 per call
-- [Instagram post and reel files](https://okdata.online/apis/instagram/posts/media/get/): $0.004 per call
-- [Instagram Reels search](https://okdata.online/apis/instagram/reels/search/): $0.016 per call · about 20 posts per page
-- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/): $0.0013 per call · about 5 results per page
-- [Instagram posts at a place](https://okdata.online/apis/instagram/locations/posts/list/): $0.0013 per call · about 12 posts per page
+- [Instagram account profile](https://okdata.online/apis/instagram/users/get/): $0.005 per call
+- [Instagram account posts](https://okdata.online/apis/instagram/users/posts/list/): $0.005 per call · about 12 posts per page
+- [Instagram post detail](https://okdata.online/apis/instagram/posts/get/): $0.005 per call
+- [Instagram post comments](https://okdata.online/apis/instagram/posts/comments/list/): $0.005 per call · about 15 comments per page
+- [Instagram comment replies](https://okdata.online/apis/instagram/comments/replies/list/): $0.005 per call · about 15 comments per page
+- [Instagram hashtag posts](https://okdata.online/apis/instagram/hashtags/posts/list/): $0.005 per call · about 10 posts per page
+- [Instagram reel transcript](https://okdata.online/apis/instagram/posts/transcript/get/): $0.005 per call
+- [Instagram post and reel files](https://okdata.online/apis/instagram/posts/media/get/): $0.005 per call
+- [Instagram Reels search](https://okdata.online/apis/instagram/reels/search/): $0.022 per call · about 20 posts per page
+- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/): $0.0025 per call · about 5 results per page
+- [Instagram posts at a place](https://okdata.online/apis/instagram/locations/posts/list/): $0.0025 per call · about 12 posts per page
+- [Instagram place detail](https://okdata.online/apis/instagram/locations/get/): $0.0025 per call
+- [Instagram related accounts](https://okdata.online/apis/instagram/users/related/): $0.005 per call · about 80 accounts per page
+- [Instagram account stories](https://okdata.online/apis/instagram/users/stories/list/): $0.005 per call · about 10 posts per page
+- [Instagram posts tagging an account](https://okdata.online/apis/instagram/users/tagged_posts/list/): $0.005 per call · about 20 posts per page

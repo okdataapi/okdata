@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/spotify/tracks/get/
 
 - **Endpoint**: `GET /v1/spotify/tracks/get`
 - **ID**: `spotify.tracks.get`
-- **Price**: $0.003 per call
+- **Price**: $0.0035 per call
 - **Returns**: one Music object (`data.item`)
 - **Status**: preview
 - **Good for**: Content research, Competitor monitoring
 
 ## Price
 
-One call costs $0.003 and returns one music. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one music. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -134,9 +134,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "spotify.tracks.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.003",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.997"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -154,7 +154,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Spotify track details API cost?
 
-One call costs $0.003 and returns one music. 1,000 lookups cost $3.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0035 and returns one music. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -174,5 +174,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Spotify endpoints
 
-- [Spotify track search](https://okdata.online/apis/spotify/tracks/search/): $0.003 per call · about 20 results per page
-- [Spotify artist profile](https://okdata.online/apis/spotify/artists/get/): $0.003 per call
+- [Spotify track search](https://okdata.online/apis/spotify/tracks/search/): $0.0035 per call · about 20 results per page
+- [Spotify song lyrics](https://okdata.online/apis/spotify/tracks/lyrics/get/): $0.0025 per call
+- [Spotify artist profile](https://okdata.online/apis/spotify/artists/get/): $0.0035 per call
+- [Spotify artist albums](https://okdata.online/apis/spotify/artists/albums/list/): $0.0035 per call · about 50 results per page
+- [Spotify podcast show](https://okdata.online/apis/spotify/shows/get/): $0.0025 per call
+- [Spotify podcast episodes](https://okdata.online/apis/spotify/shows/episodes/list/): $0.0025 per call · about 50 posts per page

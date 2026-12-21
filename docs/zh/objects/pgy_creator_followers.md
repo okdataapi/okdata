@@ -28,4 +28,4 @@
 
 ## 返回 PgyCreatorFollowers 的接口
 
-- [小红书蒲公英达人粉丝概览](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/followers/metrics/) (`xiaohongshu.pgy.creators.followers.metrics`): $0.04/次
+- [小红书蒲公英达人粉丝概览](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/followers/metrics/) (`xiaohongshu.metrics.pgy_creator_follower`): $0.045/次

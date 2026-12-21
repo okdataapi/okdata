@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/telegram/channels/messages/search/
 
 - **Endpoint**: `GET /v1/telegram/channels/messages/search`
 - **ID**: `telegram.channels.messages.search`
-- **Price**: $0.0013 per call · about 20 posts per page
+- **Price**: $0.0025 per call · about 20 posts per page
 - **Returns**: a page of about 20 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research, Competitor monitoring
 
 ## Price
 
-One call costs $0.0013 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.065 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -164,9 +164,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "telegram.channels.messages.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0013",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.9987"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.likes": "platform",
@@ -189,11 +189,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Telegram search in a channel API cost?
 
-One call costs $0.0013 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.065 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0013.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Telegram account, cookies or a QR login?
 
@@ -209,6 +209,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Telegram endpoints
 
-- [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/): $0.002 per call
-- [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.002 per call · about 20 posts per page
-- [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.002 per call
+- [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/): $0.0025 per call
+- [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.0025 per call · about 20 posts per page
+- [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.0025 per call

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/facebook/posts/search/
 
 - **Endpoint**: `GET /v1/facebook/posts/search`
 - **ID**: `facebook.posts.search`
-- **Price**: $0.058 per call · about 10 posts per page
+- **Price**: $0.075 per call · about 10 posts per page
 - **Returns**: a page of about 10 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research, Word of mouth
 
 ## Price
 
-One call costs $0.058 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $5.80 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $7.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -164,9 +164,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "facebook.posts.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {
       "metrics.favorites": "platform"
@@ -186,11 +186,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Facebook post search API cost?
 
-One call costs $0.058 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $5.80 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.075 and returns one page of about 10 posts. Collecting 1,000 posts takes about 100 calls, $7.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.058.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.075.
 
 ### Do I need a Facebook account, cookies or a QR login?
 
@@ -206,8 +206,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Facebook endpoints
 
-- [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/): $0.058 per call
-- [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/): $0.058 per call · about 3 posts per page
-- [Facebook post comments](https://okdata.online/apis/facebook/posts/comments/list/): $0.058 per call · about 10 comments per page
-- [Facebook comment replies](https://okdata.online/apis/facebook/comments/replies/list/): $0.058 per call · about 10 comments per page
-- [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/): $0.004 per call
+- [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/): $0.075 per call
+- [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/): $0.075 per call · about 3 posts per page
+- [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/): $0.005 per call
+- [Facebook group posts](https://okdata.online/apis/facebook/groups/posts/list/): $0.005 per call · about 5 posts per page
+- [Facebook page reels](https://okdata.online/apis/facebook/pages/reels/list/): $0.005 per call · about 10 posts per page
+- [Facebook post detail](https://okdata.online/apis/facebook/posts/get/): $0.005 per call

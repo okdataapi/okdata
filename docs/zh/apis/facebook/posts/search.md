@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/facebook/posts/search`
 - **ID**：`facebook.posts.search`
-- **价格**：$0.058/次 · 每页约 10 条帖子
+- **价格**：$0.075/次 · 每页约 10 条帖子
 - **返回**：一页约 10 条帖子（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：内容调研、口碑分析
 
 ## 价格
 
-每次调用 $0.058，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $5.80。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $7.50。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -164,9 +164,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "facebook.posts.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.058",
+      "amount": "0.075",
       "currency": "USD",
-      "balance_after": "9.942"
+      "balance_after": "9.925"
     },
     "unavailable": {
       "metrics.favorites": "platform"
@@ -186,11 +186,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Facebook 帖子搜索接口多少钱？
 
-每次调用 $0.058，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $5.80。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.075，返回一页，约 10 条帖子。抓 1,000 条帖子大约要 100 次调用，合计 $7.50。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.058 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.075 的调用。
 
 ### 需要Facebook账号、Cookie 或扫码登录吗？
 
@@ -206,8 +206,9 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Facebook的其他接口
 
-- [Facebook 主页 ID 查询](https://okdata.online/zh/apis/facebook/pages/get/)：$0.058/次
-- [Facebook 主页帖子](https://okdata.online/zh/apis/facebook/pages/posts/list/)：$0.058/次 · 每页约 3 条帖子
-- [Facebook 帖子评论](https://okdata.online/zh/apis/facebook/posts/comments/list/)：$0.058/次 · 每页约 10 条评论
-- [Facebook 评论回复](https://okdata.online/zh/apis/facebook/comments/replies/list/)：$0.058/次 · 每页约 10 条评论
-- [Facebook 视频字幕](https://okdata.online/zh/apis/facebook/videos/transcript/get/)：$0.004/次
+- [Facebook 主页 ID 查询](https://okdata.online/zh/apis/facebook/pages/get/)：$0.075/次
+- [Facebook 主页帖子](https://okdata.online/zh/apis/facebook/pages/posts/list/)：$0.075/次 · 每页约 3 条帖子
+- [Facebook 视频字幕](https://okdata.online/zh/apis/facebook/videos/transcript/get/)：$0.005/次
+- [Facebook 小组帖子](https://okdata.online/zh/apis/facebook/groups/posts/list/)：$0.005/次 · 每页约 5 条帖子
+- [Facebook 主页 Reels](https://okdata.online/zh/apis/facebook/pages/reels/list/)：$0.005/次 · 每页约 10 条帖子
+- [Facebook 帖子详情](https://okdata.online/zh/apis/facebook/posts/get/)：$0.005/次

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/app_store/apps/get/
 
 - **Endpoint**: `GET /v1/app_store/apps/get`
 - **ID**: `app_store.apps.get`
-- **Price**: $0.001 per call
+- **Price**: $0.0025 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.001 and returns one product. 1,000 lookups cost $1.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one product. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -145,9 +145,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "app_store.apps.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.001",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.999"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -165,7 +165,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the App Store app details API cost?
 
-One call costs $0.001 and returns one product. 1,000 lookups cost $1.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one product. 1,000 lookups cost $2.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -185,4 +185,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More App Store endpoints
 
-- [App Store reviews](https://okdata.online/apis/app_store/apps/reviews/list/): $0.001 per call · about 50 reviews per page
+- [App Store reviews](https://okdata.online/apis/app_store/apps/reviews/list/): $0.0025 per call · about 50 reviews per page

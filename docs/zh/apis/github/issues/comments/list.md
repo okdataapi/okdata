@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/github/issues/comments/list`
 - **ID**：`github.issues.comments.list`
-- **价格**：$0.002/次 · 每页约 30 条评论
+- **价格**：$0.0025/次 · 每页约 30 条评论
 - **返回**：一页约 30 条评论（`data.items`，Comment 对象）
 - **状态**：预览
 - **适合**：口碑分析
 
 ## 价格
 
-每次调用 $0.002，返回一页，约 30 条评论。抓 1,000 条评论大约要 34 次调用，合计 $0.068。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 30 条评论。抓 1,000 条评论大约要 34 次调用，合计 $0.085。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -149,9 +149,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "github.issues.comments.list",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -169,11 +169,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### GitHub Issue 评论接口多少钱？
 
-每次调用 $0.002，返回一页，约 30 条评论。抓 1,000 条评论大约要 34 次调用，合计 $0.068。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一页，约 30 条评论。抓 1,000 条评论大约要 34 次调用，合计 $0.085。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.002 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.0025 的调用。
 
 ### 需要GitHub账号、Cookie 或扫码登录吗？
 
@@ -189,8 +189,8 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## GitHub的其他接口
 
-- [GitHub 仓库详情](https://okdata.online/zh/apis/github/repos/get/)：$0.002/次
-- [GitHub 账号的仓库](https://okdata.online/zh/apis/github/users/repos/list/)：$0.002/次 · 每页约 30 条帖子
-- [GitHub 热门仓库](https://okdata.online/zh/apis/github/repos/trending/)：$0.002/次 · 每页约 25 条帖子
-- [GitHub 仓库的 Issue 和 PR](https://okdata.online/zh/apis/github/repos/issues/list/)：$0.002/次 · 每页约 30 条帖子
-- [GitHub Issue 搜索](https://okdata.online/zh/apis/github/issues/search/)：$0.004/次 · 每页约 30 条帖子
+- [GitHub 仓库详情](https://okdata.online/zh/apis/github/repos/get/)：$0.0025/次
+- [GitHub 账号的仓库](https://okdata.online/zh/apis/github/users/repos/list/)：$0.0025/次 · 每页约 30 条帖子
+- [GitHub 热门仓库](https://okdata.online/zh/apis/github/repos/trending/)：$0.0025/次 · 每页约 25 条帖子
+- [GitHub 仓库的 Issue 和 PR](https://okdata.online/zh/apis/github/repos/issues/list/)：$0.0025/次 · 每页约 30 条帖子
+- [GitHub Issue 搜索](https://okdata.online/zh/apis/github/issues/search/)：$0.005/次 · 每页约 30 条帖子

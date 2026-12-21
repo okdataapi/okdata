@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/xiaoyuzhou/episodes/transcript/get/
 
 - **Endpoint**: `GET /v1/xiaoyuzhou/episodes/transcript/get`
 - **ID**: `xiaoyuzhou.episodes.transcript.get`
-- **Price**: $0.014 per call
+- **Price**: $0.016 per call
 - **Returns**: one Transcript object (`data.item`)
 - **Status**: preview
 - **Good for**: Transcripts, Content research
 
 ## Price
 
-One call costs $0.014 and returns one transcript. 1,000 lookups cost $14.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.016 and returns one transcript. 1,000 lookups cost $16.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -129,9 +129,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "xiaoyuzhou.episodes.transcript.get",
     "result_status": "complete",
     "billing": {
-      "amount": "0.014",
+      "amount": "0.016",
       "currency": "USD",
-      "balance_after": "9.986"
+      "balance_after": "9.984"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xiaoyuzhou episode transcript API cost?
 
-One call costs $0.014 and returns one transcript. 1,000 lookups cost $14.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.016 and returns one transcript. 1,000 lookups cost $16.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 

@@ -4,11 +4,11 @@
 
 网页版：https://okdata.online/zh/apis/xiaoyuzhou/
 
-1 个接口，每次 $0.014。地区：中国大陆。不需要小宇宙账号或 Cookie。
+1 个接口，每次 $0.016。地区：中国大陆。不需要小宇宙账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [小宇宙单集转文字](https://okdata.online/zh/apis/xiaoyuzhou/episodes/transcript/get/) | `xiaoyuzhou.episodes.transcript.get` | Transcript | $0.014/次 |
+| [小宇宙单集转文字](https://okdata.online/zh/apis/xiaoyuzhou/episodes/transcript/get/) | `xiaoyuzhou.episodes.transcript.get` | Transcript | $0.016/次 |
 
 ## 适合做什么
 

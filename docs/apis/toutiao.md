@@ -4,22 +4,24 @@
 
 Canonical page: https://okdata.online/apis/toutiao/
 
-6 endpoints, $0.002 to $0.044 per call. Region: Mainland China. No Toutiao login or cookies needed.
+8 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Toutiao login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [Toutiao article](https://okdata.online/apis/toutiao/articles/get/) | `toutiao.articles.get` | Post | $0.002 per call |
-| [Toutiao video](https://okdata.online/apis/toutiao/videos/get/) | `toutiao.videos.get` | Post | $0.002 per call |
-| [Toutiao comments](https://okdata.online/apis/toutiao/posts/comments/list/) | `toutiao.posts.comments.list` | Comment[] | $0.002 per call · about 20 comments per page |
-| [Toutiao account profile](https://okdata.online/apis/toutiao/users/get/) | `toutiao.users.get` | Account | $0.002 per call |
-| [Toutiao hot board](https://okdata.online/apis/toutiao/trends/list/) | `toutiao.trends.list` | Trend[] | $0.002 per call · about 50 board entries per page |
-| [Toutiao video transcript](https://okdata.online/apis/toutiao/videos/transcript/get/) | `toutiao.videos.transcript.get` | Transcript | $0.044 per call |
+| [Toutiao creator search on Xingtu](https://okdata.online/apis/toutiao/xingtu/creators/search/) | `toutiao.search.xingtu_creators` | Creator[] | $0.0035 per call · about 20 creators per page |
+| [Toutiao article](https://okdata.online/apis/toutiao/articles/get/) | `toutiao.articles.get` | Post | $0.0025 per call |
+| [Toutiao video](https://okdata.online/apis/toutiao/videos/get/) | `toutiao.videos.get` | Post | $0.0025 per call |
+| [Toutiao comments](https://okdata.online/apis/toutiao/posts/comments/list/) | `toutiao.posts.comments.list` | Comment[] | $0.0025 per call · about 20 comments per page |
+| [Toutiao account profile](https://okdata.online/apis/toutiao/users/get/) | `toutiao.users.get` | Account | $0.0025 per call |
+| [Toutiao hot board](https://okdata.online/apis/toutiao/trends/list/) | `toutiao.trends.list` | Trend[] | $0.0025 per call · about 50 board entries per page |
+| [Toutiao video transcript](https://okdata.online/apis/toutiao/videos/transcript/get/) | `toutiao.videos.transcript.get` | Transcript | $0.06 per call |
+| [Toutiao comment replies](https://okdata.online/apis/toutiao/comments/replies/list/) | `toutiao.list.comment_replies` | Comment[] | $0.035 per call · about 20 comments per page |
 
 ## Good for
 
+- Creator discovery: `toutiao.search.xingtu_creators`, `toutiao.users.get`
 - Content research: `toutiao.articles.get`, `toutiao.videos.get`, `toutiao.videos.transcript.get`
 - Competitor monitoring: `toutiao.articles.get`, `toutiao.videos.get`, `toutiao.users.get`
-- Word of mouth: `toutiao.posts.comments.list`
-- Creator discovery: `toutiao.users.get`
+- Word of mouth: `toutiao.posts.comments.list`, `toutiao.list.comment_replies`
 - Trend research: `toutiao.trends.list`
 - Transcripts: `toutiao.videos.transcript.get`

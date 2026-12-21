@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/reddit/posts/transcript/get/
 
-- **接口**：`GET /v1/reddit/posts/transcript/get`
-- **ID**：`reddit.posts.transcript.get`
-- **价格**：$0.004/次
+- **接口**：`GET /v1/reddit/get/post_transcript`
+- **ID**：`reddit.get.post_transcript`
+- **价格**：$0.005/次
 - **返回**：一个 Transcript 对象（`data.item`）
 - **状态**：预览
 - **适合**：视频转文字、内容调研
 
 ## 价格
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -43,7 +43,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/reddit/posts/transcript/get" \
+curl -G "https://api.okdata.online/v1/reddit/get/post_transcript" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=t3_1nnrvkr'
 ```
@@ -55,7 +55,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/reddit/posts/transcript/get",
+    "https://api.okdata.online/v1/reddit/get/post_transcript",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "t3_1nnrvkr"},
     timeout=60,
@@ -72,7 +72,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/reddit/posts/transcript/get');
+const url = new URL('https://api.okdata.online/v1/reddit/get/post_transcript');
 url.searchParams.set('id', "t3_1nnrvkr");
 
 const res = await fetch(url, {
@@ -94,7 +94,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "reddit.posts.transcript.get",
+    "capability": "reddit.get.post_transcript",
     "id": "t3_1nnrvkr"
   }
 }
@@ -126,12 +126,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "reddit.posts.transcript.get",
+    "capability": "reddit.get.post_transcript",
     "result_status": "complete",
     "billing": {
-      "amount": "0.004",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.996"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -149,7 +149,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Reddit 视频字幕接口多少钱？
 
-每次调用 $0.004，返回一个结果。查 1,000 次共 $4.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.005，返回一个结果。查 1,000 次共 $5.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -169,13 +169,15 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Reddit的其他接口
 
-- [Reddit 帖子搜索](https://okdata.online/zh/apis/reddit/posts/search/)：$0.004/次 · 每页约 25 条帖子
-- [Reddit 帖子详情](https://okdata.online/zh/apis/reddit/posts/get/)：$0.002/次
-- [Reddit 帖子评论](https://okdata.online/zh/apis/reddit/posts/comments/list/)：$0.002/次 · 每页约 10 条评论
-- [Reddit 热门帖子](https://okdata.online/zh/apis/reddit/popular/posts/list/)：$0.002/次 · 每页约 10 条帖子
-- [Reddit 社区帖子](https://okdata.online/zh/apis/reddit/subreddits/posts/list/)：$0.004/次 · 每页约 25 条帖子
-- [Reddit 社区资料](https://okdata.online/zh/apis/reddit/subreddits/get/)：$0.002/次
-- [Reddit 趋势搜索](https://okdata.online/zh/apis/reddit/trends/list/)：$0.002/次 · 每页约 6 条榜单
-- [Reddit 用户资料](https://okdata.online/zh/apis/reddit/users/get/)：$0.002/次
-- [Reddit 用户帖子](https://okdata.online/zh/apis/reddit/users/posts/list/)：$0.002/次 · 每页约 25 条帖子
-- [Reddit 用户活跃社区](https://okdata.online/zh/apis/reddit/users/subreddits/list/)：$0.002/次 · 每页约 30 个账号
+- [Reddit 帖子搜索](https://okdata.online/zh/apis/reddit/posts/search/)：$0.005/次 · 每页约 25 条帖子
+- [Reddit 帖子详情](https://okdata.online/zh/apis/reddit/posts/get/)：$0.0025/次
+- [Reddit 帖子评论](https://okdata.online/zh/apis/reddit/posts/comments/list/)：$0.0025/次 · 每页约 10 条评论
+- [Reddit 热门帖子](https://okdata.online/zh/apis/reddit/popular/posts/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Reddit 社区帖子](https://okdata.online/zh/apis/reddit/subreddits/posts/list/)：$0.005/次 · 每页约 25 条帖子
+- [Reddit 社区资料](https://okdata.online/zh/apis/reddit/subreddits/get/)：$0.0025/次
+- [Reddit 趋势搜索](https://okdata.online/zh/apis/reddit/trends/list/)：$0.0025/次 · 每页约 6 条榜单
+- [Reddit 用户资料](https://okdata.online/zh/apis/reddit/users/get/)：$0.0025/次
+- [Reddit 用户帖子](https://okdata.online/zh/apis/reddit/users/posts/list/)：$0.0025/次 · 每页约 25 条帖子
+- [Reddit 用户活跃社区](https://okdata.online/zh/apis/reddit/users/subreddits/list/)：$0.0025/次 · 每页约 30 个账号
+- [Reddit 社区内搜索](https://okdata.online/zh/apis/reddit/subreddits/posts/search/)：$0.005/次 · 每页约 10 条帖子
+- [Reddit 用户评论](https://okdata.online/zh/apis/reddit/users/comments/list/)：$0.0025/次 · 每页约 25 条评论

@@ -22,4 +22,4 @@
 
 ## 返回 XingtuCreatorContentMix 的接口
 
-- [抖音星图达人内容分布](https://okdata.online/zh/apis/douyin/xingtu/creators/content_mix/get/) (`douyin.xingtu.creators.content_mix.get`): $0.004/次
+- [抖音星图达人内容分布](https://okdata.online/zh/apis/douyin/xingtu/creators/content_mix/get/) (`douyin.get.xingtu_creator_content_mix`): $0.005/次

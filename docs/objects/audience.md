@@ -32,6 +32,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a Audience
 
-- [Douyin index: account followers](https://okdata.online/apis/douyin/index/creators/audience/get/) (`douyin.index.creators.audience.get`): $0.002 per call
-- [Douyin Xingtu creator audience](https://okdata.online/apis/douyin/xingtu/creators/audience/get/) (`douyin.xingtu.creators.audience.get`): $0.004 per call
-- [Xiaohongshu PGY creator audience](https://okdata.online/apis/xiaohongshu/pgy/creators/audience/get/) (`xiaohongshu.pgy.creators.audience.get`): $0.04 per call
+- [Douyin index: account followers](https://okdata.online/apis/douyin/index/creators/audience/get/) (`douyin.get.index_creator_audience`): $0.0025 per call
+- [Douyin Xingtu creator audience](https://okdata.online/apis/douyin/xingtu/creators/audience/get/) (`douyin.get.xingtu_creator_audience`): $0.005 per call
+- [Xiaohongshu PGY creator audience](https://okdata.online/apis/xiaohongshu/pgy/creators/audience/get/) (`xiaohongshu.get.pgy_creator_audience`): $0.045 per call

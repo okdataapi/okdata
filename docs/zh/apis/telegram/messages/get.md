@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/telegram/messages/get/
 
-- **接口**：`GET /v1/telegram/messages/get`
-- **ID**：`telegram.messages.get`
-- **价格**：$0.002/次
+- **接口**：`GET /v1/telegram/get/message`
+- **ID**：`telegram.get.message`
+- **价格**：$0.0025/次
 - **返回**：一个 Post 对象（`data.item`）
 - **状态**：稳定
 - **适合**：内容调研
 
 ## 价格
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一个结果。查 1,000 次共 $2.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -51,7 +51,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/telegram/messages/get" \
+curl -G "https://api.okdata.online/v1/telegram/get/message" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=telegram/401'
 ```
@@ -63,7 +63,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/telegram/messages/get",
+    "https://api.okdata.online/v1/telegram/get/message",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "telegram/401"},
     timeout=60,
@@ -80,7 +80,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/telegram/messages/get');
+const url = new URL('https://api.okdata.online/v1/telegram/get/message');
 url.searchParams.set('id', "telegram/401");
 
 const res = await fetch(url, {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "telegram.messages.get",
+    "capability": "telegram.get.message",
     "id": "telegram/401"
   }
 }
@@ -149,12 +149,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "telegram.messages.get",
+    "capability": "telegram.get.message",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {
       "metrics.likes": "platform",
@@ -177,7 +177,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### Telegram 单条消息接口多少钱？
 
-每次调用 $0.002，返回一个结果。查 1,000 次共 $2.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.0025，返回一个结果。查 1,000 次共 $2.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 可以直接传分享链接吗？
 
@@ -197,6 +197,6 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Telegram的其他接口
 
-- [Telegram 频道资料](https://okdata.online/zh/apis/telegram/channels/get/)：$0.002/次
-- [Telegram 频道消息](https://okdata.online/zh/apis/telegram/channels/messages/list/)：$0.002/次 · 每页约 20 条帖子
-- [Telegram 频道内搜索](https://okdata.online/zh/apis/telegram/channels/messages/search/)：$0.0013/次 · 每页约 20 条帖子
+- [Telegram 频道资料](https://okdata.online/zh/apis/telegram/channels/get/)：$0.0025/次
+- [Telegram 频道消息](https://okdata.online/zh/apis/telegram/channels/messages/list/)：$0.0025/次 · 每页约 20 条帖子
+- [Telegram 频道内搜索](https://okdata.online/zh/apis/telegram/channels/messages/search/)：$0.0025/次 · 每页约 20 条帖子

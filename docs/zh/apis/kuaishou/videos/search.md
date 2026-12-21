@@ -4,16 +4,16 @@
 
 网页版：https://okdata.online/zh/apis/kuaishou/videos/search/
 
-- **接口**：`GET /v1/kuaishou/videos/search`
-- **ID**：`kuaishou.videos.search`
-- **价格**：$0.02/次 · 每页约 10 条视频
+- **接口**：`GET /v1/kuaishou/search/videos`
+- **ID**：`kuaishou.search.videos`
+- **价格**：$0.022/次 · 每页约 10 条视频
 - **返回**：一页约 10 条视频（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：内容调研、竞品监控
 
 ## 价格
 
-每次调用 $0.02，返回一页，约 10 条视频。抓 1,000 条视频大约要 100 次调用，合计 $2.00。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 10 条视频。抓 1,000 条视频大约要 100 次调用，合计 $2.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -21,7 +21,7 @@
 |---|---|---|---|---|
 | `query` | string | 是 |  | 关键词，和在平台搜索框里输入的一样。（例：`露营装备`） |
 | `sort` | string: relevance / latest / popular | 否 | `relevance` | 排序方式。 |
-| `published_within` | string: day / week / month | 否 |  | 只要最近一天、一周或一个月内发布的。 |
+| `published_within` | string: day / week / month | 否 |  | 只要最近 24 小时、7 天或 30 天内发布的。 |
 | `duration` | string: under_1_min / 1_to_5_min / over_5_min | 否 |  | 只要这个时长档的视频。 |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
@@ -53,7 +53,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/kuaishou/videos/search" \
+curl -G "https://api.okdata.online/v1/kuaishou/search/videos" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'query=露营装备'
 ```
@@ -65,7 +65,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/kuaishou/videos/search",
+    "https://api.okdata.online/v1/kuaishou/search/videos",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "露营装备"},
     timeout=60,
@@ -82,7 +82,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/kuaishou/videos/search');
+const url = new URL('https://api.okdata.online/v1/kuaishou/search/videos');
 url.searchParams.set('query', "露营装备");
 
 const res = await fetch(url, {
@@ -105,7 +105,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "kuaishou.videos.search",
+    "capability": "kuaishou.search.videos",
     "query": "露营装备"
   }
 }
@@ -163,12 +163,12 @@ console.log('cost: $' + body.meta.billing.amount);
   },
   "warnings": [],
   "meta": {
-    "capability": "kuaishou.videos.search",
+    "capability": "kuaishou.search.videos",
     "result_status": "complete",
     "billing": {
-      "amount": "0.02",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.98"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -186,11 +186,11 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 快手视频搜索接口多少钱？
 
-每次调用 $0.02，返回一页，约 10 条视频。抓 1,000 条视频大约要 100 次调用，合计 $2.00。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 10 条视频。抓 1,000 条视频大约要 100 次调用，合计 $2.20。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
-把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.02 的调用。
+把返回里的 page.next_cursor 原样作为 cursor 参数传回去。page.has_more 为 false 时就没有下一页了。每一页都是一次 $0.022 的调用。
 
 ### 需要快手账号、Cookie 或扫码登录吗？
 
@@ -206,18 +206,18 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 快手的其他接口
 
-- [快手作品详情](https://okdata.online/zh/apis/kuaishou/videos/get/)：$0.002/次
-- [快手作品评论](https://okdata.online/zh/apis/kuaishou/videos/comments/list/)：$0.002/次 · 每页约 10 条评论
-- [快手评论回复](https://okdata.online/zh/apis/kuaishou/comments/replies/list/)：$0.002/次 · 每页约 20 条评论
-- [快手账号信息](https://okdata.online/zh/apis/kuaishou/users/get/)：$0.02/次
-- [快手账号搜索](https://okdata.online/zh/apis/kuaishou/users/search/)：$0.02/次 · 每页约 20 个账号
-- [快手账号作品](https://okdata.online/zh/apis/kuaishou/users/videos/list/)：$0.02/次 · 每页约 20 条视频
-- [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/)：$0.002/次 · 每页约 51 条榜单
-- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/)：$0.002/次
-- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/)：$0.002/次 · 每页约 50 条结果
-- [快手购物榜热销商品](https://okdata.online/zh/apis/kuaishou/live/products/trending/)：$0.002/次 · 每页约 50 个商品
-- [快手视频转文字](https://okdata.online/zh/apis/kuaishou/videos/transcript/get/)：$0.044/次
-- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/)：$0.002/次
-- [快手分类热榜](https://okdata.online/zh/apis/kuaishou/hotspots/list/)：$0.002/次 · 每页约 50 条榜单
-- [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/)：$0.002/次 · 每页约 50 条榜单
-- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/)：$0.002/次 · 每页约 25 条结果
+- [快手作品详情](https://okdata.online/zh/apis/kuaishou/videos/get/)：$0.0025/次
+- [快手作品评论](https://okdata.online/zh/apis/kuaishou/videos/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [快手评论回复](https://okdata.online/zh/apis/kuaishou/comments/replies/list/)：$0.0025/次 · 每页约 20 条评论
+- [快手账号信息](https://okdata.online/zh/apis/kuaishou/users/get/)：$0.022/次
+- [快手账号搜索](https://okdata.online/zh/apis/kuaishou/users/search/)：$0.022/次 · 每页约 20 个账号
+- [快手账号作品](https://okdata.online/zh/apis/kuaishou/users/videos/list/)：$0.022/次 · 每页约 20 条视频
+- [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/)：$0.0025/次 · 每页约 51 条榜单
+- [快手账号开播状态](https://okdata.online/zh/apis/kuaishou/live/users/get/)：$0.0025/次
+- [快手直播榜](https://okdata.online/zh/apis/kuaishou/live/rooms/trending/)：$0.0025/次 · 每页约 50 条结果
+- [快手购物榜热销商品](https://okdata.online/zh/apis/kuaishou/live/products/trending/)：$0.0025/次 · 每页约 50 个商品
+- [快手视频转文字](https://okdata.online/zh/apis/kuaishou/videos/transcript/get/)：$0.06/次
+- [快手视频文件地址](https://okdata.online/zh/apis/kuaishou/videos/media/get/)：$0.0025/次
+- [快手分类热榜](https://okdata.online/zh/apis/kuaishou/hotspots/list/)：$0.0025/次 · 每页约 50 条榜单
+- [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/)：$0.0025/次 · 每页约 50 条榜单
+- [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/)：$0.0025/次 · 每页约 25 条结果

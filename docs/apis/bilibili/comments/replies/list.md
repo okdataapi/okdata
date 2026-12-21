@@ -4,16 +4,16 @@
 
 Canonical page: https://okdata.online/apis/bilibili/comments/replies/list/
 
-- **Endpoint**: `GET /v1/bilibili/comments/replies/list`
-- **ID**: `bilibili.comments.replies.list`
-- **Price**: $0.002 per call · about 20 comments per page
+- **Endpoint**: `GET /v1/bilibili/list/comment_replies`
+- **ID**: `bilibili.list.comment_replies`
+- **Price**: $0.0025 per call · about 20 comments per page
 - **Returns**: a page of about 20 comments (`data.items`, Comment objects)
 - **Status**: preview
 - **Good for**: Word of mouth
 
 ## Price
 
-One call costs $0.002 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -49,7 +49,7 @@ Each item is a [Comment](https://okdata.online/docs/objects/comment/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/bilibili/comments/replies/list" \
+curl -G "https://api.okdata.online/v1/bilibili/list/comment_replies" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
   --data-urlencode 'id=318757099585' \
   --data-urlencode 'post_id=BV1Gxx76zEvX'
@@ -62,7 +62,7 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/bilibili/comments/replies/list",
+    "https://api.okdata.online/v1/bilibili/list/comment_replies",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "318757099585", "post_id": "BV1Gxx76zEvX"},
     timeout=60,
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/bilibili/comments/replies/list');
+const url = new URL('https://api.okdata.online/v1/bilibili/list/comment_replies');
 url.searchParams.set('id', "318757099585");
 url.searchParams.set('post_id', "BV1Gxx76zEvX");
 
@@ -103,7 +103,7 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "bilibili.comments.replies.list",
+    "capability": "bilibili.list.comment_replies",
     "id": "318757099585",
     "post_id": "BV1Gxx76zEvX"
   }
@@ -150,12 +150,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "bilibili.comments.replies.list",
+    "capability": "bilibili.list.comment_replies",
     "result_status": "complete",
     "billing": {
-      "amount": "0.002",
+      "amount": "0.0025",
       "currency": "USD",
-      "balance_after": "9.998"
+      "balance_after": "9.9975"
     },
     "unavailable": {},
     "cached": false,
@@ -173,11 +173,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Bilibili comment replies API cost?
 
-One call costs $0.002 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 20 comments. Collecting 1,000 comments takes about 50 calls, $0.125 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.002.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
 
 ### Do I need a Bilibili account, cookies or a QR login?
 
@@ -193,22 +193,30 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More Bilibili endpoints
 
-- [Bilibili video search](https://okdata.online/apis/bilibili/videos/search/): $0.002 per call · about 20 videos per page
-- [Bilibili video detail](https://okdata.online/apis/bilibili/videos/get/): $0.002 per call
-- [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/): $0.002 per call · about 20 comments per page
-- [Bilibili hot searches](https://okdata.online/apis/bilibili/trends/list/): $0.002 per call · about 50 board entries per page
-- [Bilibili account profile](https://okdata.online/apis/bilibili/users/get/): $0.002 per call
-- [Bilibili account videos](https://okdata.online/apis/bilibili/users/videos/list/): $0.002 per call · about 30 videos per page
-- [Bilibili popular videos](https://okdata.online/apis/bilibili/videos/trending/): $0.002 per call · about 20 videos per page
-- [Bilibili Huahuo creator search](https://okdata.online/apis/bilibili/huahuo/creators/search/): $0.024 per call · about 20 creators per page
-- [Bilibili Huahuo creator profile](https://okdata.online/apis/bilibili/huahuo/creators/get/): $0.012 per call
-- [Bilibili Huahuo follower history](https://okdata.online/apis/bilibili/huahuo/creators/followers/history/): $0.012 per call
-- [Bilibili Huahuo similar creators](https://okdata.online/apis/bilibili/huahuo/creators/similar/): $0.012 per call · about 20 creators per page
-- [Bilibili Huahuo creator rankings](https://okdata.online/apis/bilibili/huahuo/creators/rankings/): $0.012 per call · about 50 creators per page
-- [Bilibili live room](https://okdata.online/apis/bilibili/live/rooms/get/): $0.002 per call
-- [Bilibili account live status](https://okdata.online/apis/bilibili/live/users/get/): $0.002 per call
-- [Bilibili danmaku](https://okdata.online/apis/bilibili/videos/danmaku/list/): $0.058 per call · about 20 results per page
-- [Bilibili video subtitles](https://okdata.online/apis/bilibili/videos/transcript/get/): $0.004 per call
-- [Bilibili video speech to text](https://okdata.online/apis/bilibili/videos/asr/get/): $0.046 per call
-- [Bilibili account search](https://okdata.online/apis/bilibili/users/search/): $0.002 per call · about 20 accounts per page
-- [Bilibili video and audio tracks](https://okdata.online/apis/bilibili/videos/media/get/): $0.004 per call
+- [Bilibili video search](https://okdata.online/apis/bilibili/videos/search/): $0.0025 per call · about 20 videos per page
+- [Bilibili video detail](https://okdata.online/apis/bilibili/videos/get/): $0.0025 per call
+- [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/): $0.0025 per call · about 20 comments per page
+- [Bilibili dynamic detail](https://okdata.online/apis/bilibili/dynamics/get/): $0.0025 per call
+- [Bilibili dynamic comments](https://okdata.online/apis/bilibili/dynamics/comments/list/): $0.0035 per call · about 20 comments per page
+- [Bilibili hot searches](https://okdata.online/apis/bilibili/trends/list/): $0.0025 per call · about 50 board entries per page
+- [Bilibili account profile](https://okdata.online/apis/bilibili/users/get/): $0.0025 per call
+- [Bilibili account videos](https://okdata.online/apis/bilibili/users/videos/list/): $0.0025 per call · about 30 videos per page
+- [Bilibili popular videos](https://okdata.online/apis/bilibili/videos/trending/): $0.0025 per call · about 20 videos per page
+- [Bilibili Huahuo creator search](https://okdata.online/apis/bilibili/huahuo/creators/search/): $0.028 per call · about 20 creators per page
+- [Bilibili Huahuo creator profile](https://okdata.online/apis/bilibili/huahuo/creators/get/): $0.016 per call
+- [Bilibili Huahuo follower history](https://okdata.online/apis/bilibili/huahuo/creators/followers/history/): $0.016 per call
+- [Bilibili Huahuo similar creators](https://okdata.online/apis/bilibili/huahuo/creators/similar/): $0.016 per call · about 20 creators per page
+- [Bilibili Huahuo creator rankings](https://okdata.online/apis/bilibili/huahuo/creators/rankings/): $0.016 per call · about 50 creators per page
+- [Bilibili live room](https://okdata.online/apis/bilibili/live/rooms/get/): $0.0025 per call
+- [Bilibili account live status](https://okdata.online/apis/bilibili/live/users/get/): $0.0025 per call
+- [Bilibili danmaku](https://okdata.online/apis/bilibili/videos/danmaku/list/): $0.075 per call
+- [Bilibili video subtitles](https://okdata.online/apis/bilibili/videos/transcript/get/): $0.005 per call
+- [Bilibili video speech to text](https://okdata.online/apis/bilibili/videos/asr/get/): $0.06 per call
+- [Bilibili account search](https://okdata.online/apis/bilibili/users/search/): $0.0025 per call · about 20 accounts per page
+- [Bilibili video and audio tracks](https://okdata.online/apis/bilibili/videos/media/get/): $0.005 per call
+- [Bilibili related videos](https://okdata.online/apis/bilibili/videos/related/list/): $0.06 per call · about 40 posts per page
+- [Bilibili weekly must-watch](https://okdata.online/apis/bilibili/videos/weekly/list/): $0.06 per call · about 50 posts per page
+- [Bilibili must-see classics](https://okdata.online/apis/bilibili/videos/classics/list/): $0.06 per call · about 100 posts per page
+- [Bilibili account collections](https://okdata.online/apis/bilibili/users/collections/list/): $0.06 per call · about 20 results per page
+- [Bilibili collection videos](https://okdata.online/apis/bilibili/collections/videos/list/): $0.06 per call · about 30 videos per page
+- [Bilibili dynamic comment replies](https://okdata.online/apis/bilibili/dynamics/comments/replies/list/): $0.035 per call · about 20 comments per page
