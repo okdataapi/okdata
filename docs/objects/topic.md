@@ -31,7 +31,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Zhihu topic search](https://okdata.online/apis/zhihu/topics/search/) (`zhihu.search.topics`): $0.0025 per call · about 20 results per page
 - [Douyin trending hashtags](https://okdata.online/apis/douyin/hashtags/trending/) (`douyin.hashtags.trending`): $0.0025 per call · about 20 results per page
 - [TikTok hashtag search](https://okdata.online/apis/tiktok/hashtags/search/) (`tiktok.hashtags.search`): $0.0025 per call · about 20 results per page
-- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.0025 per call · about 5 results per page
+- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.005 per call · about 55 results per page
 - [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/) (`lemon8.topics.get`): $0.0025 per call
 - [Pinterest Today](https://okdata.online/apis/pinterest/today/articles/list/) (`pinterest.list.today_articles`): $0.06 per call · about 10 articles per page
 - [Pinterest featured boards](https://okdata.online/apis/pinterest/boards/featured/list/) (`pinterest.list.featured_boards`): $0.06 per call · about 10 results per page
@@ -48,3 +48,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Lobsters tags](https://okdata.online/apis/lobsters/tags/list/) (`lobsters.list.tags`): $0.007 per call · about 120 results per page
 - [Douyin hashtag detail](https://okdata.online/apis/douyin/hashtags/get/) (`douyin.get.hashtag`): $0.0025 per call
 - [Hashtags a Douyin account's fans watch](https://okdata.online/apis/douyin/users/fans/interest_topics/list/) (`douyin.list.user_fan_interest_topics`): $0.0025 per call · about 20 results per page
+- [Douyin index: hot topic detail](https://okdata.online/apis/douyin/index/hotspots/get/) (`douyin.get.index_hotspot`): $0.0025 per call

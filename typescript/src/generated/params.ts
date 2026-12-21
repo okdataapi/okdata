@@ -2678,9 +2678,9 @@ export type FacebookListPostCommentsParams = CommonParams & {
 
 /** Parameters of Facebook comment replies (`facebook.comments.replies.list`). */
 export type FacebookCommentsRepliesListParams = CommonParams & {
-  /** The numeric post ID, as given to facebook.posts.comments.list. Example: `30295784360008218`. */
+  /** The numeric post ID. Example: `30295784360008218`. */
   post_id: string;
-  /** The comment ID: id of a comment from facebook.posts.comments.list. Example: `Y29tbWVudDoxMTI1MDU0NjgzNDgzNjI3XzEyMzQ=`. */
+  /** The comment ID. Example: `Y29tbWVudDoxMTI1MDU0NjgzNDgzNjI3XzEyMzQ=`. */
   id: string;
   /** ext.expansion_token of the comment. Example: `MTpBUUhSWg==`. */
   expansion_token: string;
@@ -7209,6 +7209,56 @@ export type DouyinListUserFanInterestSearchesParams = CommonParams & {
   id: string;
 };
 
+/** Parameters of Douyin video stats by day (`douyin.history.video`). */
+export type DouyinHistoryVideoParams = CommonParams & {
+  /** The video ID (digits). Example: `7717178902385846710`. */
+  id: string;
+};
+
+/** Parameters of Douyin index: a video (`douyin.history.video_index`). */
+export type DouyinHistoryVideoIndexParams = CommonParams & {
+  /** The video ID (digits). Example: `7720993152772951306`. */
+  id: string;
+  /** The first day wanted, as an ISO date or time: the China-time (UTC+8) calendar day it falls on. Example: `2026-12-15T00:00:00Z`. */
+  since: string;
+  /** The last day wanted, read the same way. The index publishes a day or two late, so the latest days may be missing or have a null index. Example: `2026-12-21T00:00:00Z`. */
+  until: string;
+};
+
+/** Parameters of Douyin index: hot keywords and topics by vertical (`douyin.trending.index_vertical`). */
+export type DouyinTrendingIndexVerticalParams = CommonParams & {
+  /** The content vertical: food (the default), travel, games, fashion, cars, tech, finance, education and the others listed. Default `food`. */
+  vertical?: 'food' | 'skits' | 'celebrities' | 'variety_shows' | 'movies' | 'tv_series' | 'music' | 'anime' | 'games' | 'society' | 'charity' | 'casual' | 'dance' | 'animals' | 'rural' | 'tech' | 'finance' | 'mother_baby' | 'parenting' | 'home' | 'law' | 'health' | 'science' | 'relationships' | 'culture' | 'workplace' | 'education' | 'photography' | 'travel' | 'fashion' | 'art' | 'sports' | 'leisure' | 'cars' | 'daily_life';
+  /** What to rank: keywords (the default), topics by index, or topics by how fast they rise. Default `keywords`. */
+  board?: 'keywords' | 'topics' | 'rising_topics';
+  /** Over how many days: 3 (the default), 1, or 7 (a Monday-to-Sunday week). Default `3d`. */
+  period?: '3d' | '1d' | '7d';
+  /** The last day wanted, as an ISO date or time (China time); for 7d, the week ending on the Sunday on or before it. Leave it out for the latest the guide surely has. Example: `2026-12-13T00:00:00Z`. */
+  until?: string;
+};
+
+/** Parameters of Douyin index: hot topic detail (`douyin.get.index_hotspot`). */
+export type DouyinGetIndexHotspotParams = CommonParams & {
+  /** The hot topic, exactly as the hotspot list names it. Example: `送一杯奶茶给2026收个官`. */
+  name: string;
+};
+
+/** Parameters of Douyin short-drama board (`douyin.trending.series`). */
+export type DouyinTrendingSeriesParams = CommonParams & {
+  /** Which genre: hot (the overall board, the default), sweet_romance, comedy, uplifting, growth, suspense, family, urban, fantasy, xuanhuan, workplace, youth, costume, action, comeback or other. Default `hot`. */
+  genre?: 'hot' | 'sweet_romance' | 'comedy' | 'uplifting' | 'growth' | 'suspense' | 'family' | 'urban' | 'fantasy' | 'xuanhuan' | 'workplace' | 'youth' | 'costume' | 'action' | 'comeback' | 'other';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin hot boards over the last hours (`douyin.history.hotspots`). */
+export type DouyinHistoryHotspotsParams = CommonParams & {
+  /** Which board: the main board (total, the default), entertainment, society or challenges. Default `total`. */
+  board?: 'total' | 'entertainment' | 'society' | 'challenges';
+  /** How many hours back to look, from 1 to 168 (a week); 24 by default. Default `24`. Example: `24`. */
+  hours?: number;
+};
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -8852,3 +8902,21 @@ export type DouyinUsersFansInterestAccountsListParams = DouyinListUserFanInteres
 
 /** @deprecated The previous name of DouyinListUserFanInterestSearchesParams (`douyin.users.fans.interest_searches.list` is now `douyin.list.user_fan_interest_searches`). */
 export type DouyinUsersFansInterestSearchesListParams = DouyinListUserFanInterestSearchesParams;
+
+/** @deprecated The previous name of DouyinHistoryVideoParams (`douyin.videos.history` is now `douyin.history.video`). */
+export type DouyinVideosHistoryParams = DouyinHistoryVideoParams;
+
+/** @deprecated The previous name of DouyinHistoryVideoIndexParams (`douyin.videos.index` is now `douyin.history.video_index`). */
+export type DouyinVideosIndexParams = DouyinHistoryVideoIndexParams;
+
+/** @deprecated The previous name of DouyinTrendingIndexVerticalParams (`douyin.index.verticals.trending` is now `douyin.trending.index_vertical`). */
+export type DouyinIndexVerticalsTrendingParams = DouyinTrendingIndexVerticalParams;
+
+/** @deprecated The previous name of DouyinGetIndexHotspotParams (`douyin.index.hotspots.get` is now `douyin.get.index_hotspot`). */
+export type DouyinIndexHotspotsGetParams = DouyinGetIndexHotspotParams;
+
+/** @deprecated The previous name of DouyinTrendingSeriesParams (`douyin.series.trending` is now `douyin.trending.series`). */
+export type DouyinSeriesTrendingParams = DouyinTrendingSeriesParams;
+
+/** @deprecated The previous name of DouyinHistoryHotspotsParams (`douyin.hotspots.history` is now `douyin.history.hotspots`). */
+export type DouyinHotspotsHistoryParams = DouyinHistoryHotspotsParams;

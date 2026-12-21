@@ -17,6 +17,14 @@ function paramLine(p: CatalogParam, zh: boolean): string {
   return `  ${p.name.padEnd(18)} ${bits.join(', ')}\n  ${''.padEnd(18)} ${zh ? p.description.zh : p.description.en}`;
 }
 
+/** The view line, from the endpoint's view param: the values it takes and the default it answers with. */
+function viewLine(e: CatalogEndpoint): string {
+  const view = e.params.find((p) => p.name === 'view');
+  const values = view?.enum?.join(' | ') ?? 'brief | compact | standard | full';
+  const dflt = view?.default !== undefined ? `default ${String(view.default)}` : "left out, the endpoint's default";
+  return `  ${'view'.padEnd(18)} ${values}, ${dflt}; same price`;
+}
+
 function chargesLine(e: CatalogEndpoint): string {
   const parts = [priceLine(e)];
   if (e.list && e.chargeWhenEmpty !== e.price) parts.push(`empty answer $${e.chargeWhenEmpty}`);
@@ -47,7 +55,7 @@ export async function showCommand(ctx: Context, argv: readonly string[], zh: boo
     '',
     'Parameters:',
     ...own.map((p) => paramLine(p, zh)),
-    '  view               compact | standard (default) | full; same price',
+    viewLine(e),
     '  fields             comma-separated paths to keep, e.g. id,text,metrics.likes',
     '',
     `Example: ${callLine(e)}`,

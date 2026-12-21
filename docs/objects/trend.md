@@ -20,7 +20,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Xiaohongshu hot topics](https://okdata.online/apis/xiaohongshu/trends/list/) (`xiaohongshu.list.trends`): $0.035 per call · about 20 board entries per page
 - [Bilibili hot searches](https://okdata.online/apis/bilibili/trends/list/) (`bilibili.list.trends`): $0.0025 per call · about 50 board entries per page
 - [Weibo hot search](https://okdata.online/apis/weibo/trends/list/) (`weibo.list.trends`): $0.0025 per call · about 50 board entries per page
-- [X trending topics](https://okdata.online/apis/x/trends/list/) (`x.list.trends`): $0.012 per call · about 30 board entries per page
 - [Reddit trending searches](https://okdata.online/apis/reddit/trends/list/) (`reddit.list.trends`): $0.0025 per call · about 6 board entries per page
 - [Kuaishou hot list](https://okdata.online/apis/kuaishou/trends/list/) (`kuaishou.list.trends`): $0.0025 per call · about 51 board entries per page
 - [Zhihu hot list](https://okdata.online/apis/zhihu/trends/list/) (`zhihu.list.trends`): $0.0025 per call · about 30 board entries per page
@@ -51,3 +50,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Douyin trending effects](https://okdata.online/apis/douyin/props/trending/) (`douyin.trending.props`): $0.0025 per call · about 20 board entries per page
 - [Douyin brand boards](https://okdata.online/apis/douyin/brands/trending/) (`douyin.trending.brands`): $0.0025 per call · about 30 board entries per page
 - [What a Douyin account's fans search](https://okdata.online/apis/douyin/users/fans/interest_searches/list/) (`douyin.list.user_fan_interest_searches`): $0.0025 per call · about 100 board entries per page
+- [Douyin index: hot keywords and topics by vertical](https://okdata.online/apis/douyin/index/verticals/trending/) (`douyin.trending.index_vertical`): $0.0025 per call · about 50 board entries per page
+- [Douyin hot boards over the last hours](https://okdata.online/apis/douyin/hotspots/history/) (`douyin.history.hotspots`): $0.0025 per call · about 150 board entries per page

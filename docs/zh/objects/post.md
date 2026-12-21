@@ -290,3 +290,5 @@
 - [TikTok 视频逐日数据](https://okdata.online/zh/apis/tiktok/videos/metrics/) (`tiktok.metrics.video`): $0.0025/次
 - [TikTok 视频刷量检测](https://okdata.online/zh/apis/tiktok/videos/fake_views/get/) (`tiktok.get.video_fake_views`): $0.022/次
 - [抖音推荐视频](https://okdata.online/zh/apis/douyin/videos/recommended/list/) (`douyin.list.recommended_videos`): $0.0025/次 · 每页约 16 条帖子
+- [抖音视频逐日数据](https://okdata.online/zh/apis/douyin/videos/history/) (`douyin.history.video`): $0.007/次
+- [抖音巨量算数视频数据](https://okdata.online/zh/apis/douyin/videos/index/) (`douyin.history.video_index`): $0.0025/次

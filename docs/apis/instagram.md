@@ -18,7 +18,7 @@ Canonical page: https://okdata.online/apis/instagram/
 | [Instagram account search](https://okdata.online/apis/instagram/users/search/) | `instagram.search.users` | Account[] | $0.0025 per call · about 20 accounts per page |
 | [Instagram post and reel files](https://okdata.online/apis/instagram/posts/media/get/) | `instagram.get.post_media` | PostMedia | $0.005 per call |
 | [Instagram Reels search](https://okdata.online/apis/instagram/reels/search/) | `instagram.search.reels` | Post[] | $0.022 per call · about 20 posts per page |
-| [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/) | `instagram.hashtags.search` | Topic[] | $0.0025 per call · about 5 results per page |
+| [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/) | `instagram.hashtags.search` | Topic[] | $0.005 per call · about 55 results per page |
 | [Instagram posts at a place](https://okdata.online/apis/instagram/locations/posts/list/) | `instagram.list.location_posts` | Post[] | $0.0025 per call · about 12 posts per page |
 | [Instagram place detail](https://okdata.online/apis/instagram/locations/get/) | `instagram.get.location` | Place | $0.0025 per call |
 | [Instagram related accounts](https://okdata.online/apis/instagram/users/related/) | `instagram.related.users` | Account[] | $0.005 per call · about 80 accounts per page |

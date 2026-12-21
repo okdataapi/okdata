@@ -234,3 +234,9 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音巨量算数相似达人](https://okdata.online/zh/apis/douyin/index/creators/similar/)：$0.0035/次 · 每页约 20 位达人
 - [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list/)：$0.0025/次 · 每页约 20 条结果
 - [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list/)：$0.0025/次 · 每页约 100 条榜单
+- [抖音视频逐日数据](https://okdata.online/zh/apis/douyin/videos/history/)：$0.007/次
+- [抖音巨量算数视频数据](https://okdata.online/zh/apis/douyin/videos/index/)：$0.0025/次
+- [抖音巨量算数垂类热词和热门话题](https://okdata.online/zh/apis/douyin/index/verticals/trending/)：$0.0025/次 · 每页约 50 条榜单
+- [抖音巨量算数热点详情](https://okdata.online/zh/apis/douyin/index/hotspots/get/)：$0.0025/次
+- [抖音短剧榜](https://okdata.online/zh/apis/douyin/series/trending/)：$0.0025/次 · 每页约 16 条结果
+- [抖音热榜历史](https://okdata.online/zh/apis/douyin/hotspots/history/)：$0.0025/次 · 每页约 150 条榜单

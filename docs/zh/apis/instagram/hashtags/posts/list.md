@@ -218,7 +218,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Instagram 账号搜索](https://okdata.online/zh/apis/instagram/users/search/)：$0.0025/次 · 每页约 20 个账号
 - [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get/)：$0.005/次
 - [Instagram Reels 搜索](https://okdata.online/zh/apis/instagram/reels/search/)：$0.022/次 · 每页约 20 条帖子
-- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/)：$0.0025/次 · 每页约 5 条结果
+- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/)：$0.005/次 · 每页约 55 条结果
 - [Instagram 地点帖子](https://okdata.online/zh/apis/instagram/locations/posts/list/)：$0.0025/次 · 每页约 12 条帖子
 - [Instagram 地点详情](https://okdata.online/zh/apis/instagram/locations/get/)：$0.0025/次
 - [Instagram 相似账号](https://okdata.online/zh/apis/instagram/users/related/)：$0.005/次 · 每页约 80 个账号

@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-836 endpoints on 98 platforms take calls today, catalog revision 631c86ad0b9629a6, price book 2755f11a98d7b322. The 37 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+841 endpoints on 98 platforms take calls today, catalog revision e277697c17f60c1f, price book 3b82761a17d33796. The 38 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -104,7 +104,7 @@
 | [Instagram account search](apis/instagram/users/search.md) | `instagram.search.users` | $0.0025 per call · about 20 accounts per page |
 | [Instagram post and reel files](apis/instagram/posts/media/get.md) | `instagram.get.post_media` | $0.005 per call |
 | [Instagram Reels search](apis/instagram/reels/search.md) | `instagram.search.reels` | $0.022 per call · about 20 posts per page |
-| [Instagram hashtag search](apis/instagram/hashtags/search.md) | `instagram.hashtags.search` | $0.0025 per call · about 5 results per page |
+| [Instagram hashtag search](apis/instagram/hashtags/search.md) | `instagram.hashtags.search` | $0.005 per call · about 55 results per page |
 | [Instagram posts at a place](apis/instagram/locations/posts/list.md) | `instagram.list.location_posts` | $0.0025 per call · about 12 posts per page |
 | [Instagram place detail](apis/instagram/locations/get.md) | `instagram.get.location` | $0.0025 per call |
 | [Instagram related accounts](apis/instagram/users/related.md) | `instagram.related.users` | $0.005 per call · about 80 accounts per page |
@@ -119,7 +119,6 @@
 | [X post search](apis/x/posts/search.md) | `x.search.posts` | $0.006 per call · about 20 posts per page |
 | [X account profile](apis/x/users/get.md) | `x.get.user` | $0.0025 per account · at most $0.25 per call |
 | [X account posts](apis/x/users/posts/list.md) | `x.list.user_posts` | $0.0025 per call · about 20 posts per page |
-| [X trending topics](apis/x/trends/list.md) | `x.list.trends` | $0.012 per call · about 30 board entries per page |
 | [X post replies](apis/x/posts/replies/list.md) | `x.list.post_replies` | $0.0035 per call · about 35 posts per page |
 | [X post quotes](apis/x/posts/quotes/list.md) | `x.list.post_quotes` | $0.00033 per post · at most $0.0066 per call |
 | [X article](apis/x/posts/article/get.md) | `x.get.post_article` | $0.0025 per call |
@@ -274,6 +273,12 @@
 | [Douyin index: creators like this one](apis/douyin/index/creators/similar.md) | `douyin.related.index_creators` | $0.0035 per call · about 20 creators per page |
 | [Hashtags a Douyin account's fans watch](apis/douyin/users/fans/interest_topics/list.md) | `douyin.list.user_fan_interest_topics` | $0.0025 per call · about 20 results per page |
 | [What a Douyin account's fans search](apis/douyin/users/fans/interest_searches/list.md) | `douyin.list.user_fan_interest_searches` | $0.0025 per call · about 100 board entries per page |
+| [Douyin video stats by day](apis/douyin/videos/history.md) | `douyin.history.video` | $0.007 per call |
+| [Douyin index: a video](apis/douyin/videos/index.md) | `douyin.history.video_index` | $0.0025 per call |
+| [Douyin index: hot keywords and topics by vertical](apis/douyin/index/verticals/trending.md) | `douyin.trending.index_vertical` | $0.0025 per call · about 50 board entries per page |
+| [Douyin index: hot topic detail](apis/douyin/index/hotspots/get.md) | `douyin.get.index_hotspot` | $0.0025 per call |
+| [Douyin short-drama board](apis/douyin/series/trending.md) | `douyin.trending.series` | $0.0025 per call · about 16 results per page |
+| [Douyin hot boards over the last hours](apis/douyin/hotspots/history.md) | `douyin.history.hotspots` | $0.0025 per call · about 150 board entries per page |
 
 **Xiaohongshu (RedNote)**
 
@@ -1425,6 +1430,12 @@
 | [抖音巨量算数相似达人](zh/apis/douyin/index/creators/similar.md) | `douyin.related.index_creators` | $0.0035/次 · 每页约 20 位达人 |
 | [抖音账号粉丝爱看的话题](zh/apis/douyin/users/fans/interest_topics/list.md) | `douyin.list.user_fan_interest_topics` | $0.0025/次 · 每页约 20 条结果 |
 | [抖音账号粉丝搜索的词](zh/apis/douyin/users/fans/interest_searches/list.md) | `douyin.list.user_fan_interest_searches` | $0.0025/次 · 每页约 100 条榜单 |
+| [抖音视频逐日数据](zh/apis/douyin/videos/history.md) | `douyin.history.video` | $0.007/次 |
+| [抖音巨量算数视频数据](zh/apis/douyin/videos/index.md) | `douyin.history.video_index` | $0.0025/次 |
+| [抖音巨量算数垂类热词和热门话题](zh/apis/douyin/index/verticals/trending.md) | `douyin.trending.index_vertical` | $0.0025/次 · 每页约 50 条榜单 |
+| [抖音巨量算数热点详情](zh/apis/douyin/index/hotspots/get.md) | `douyin.get.index_hotspot` | $0.0025/次 |
+| [抖音短剧榜](zh/apis/douyin/series/trending.md) | `douyin.trending.series` | $0.0025/次 · 每页约 16 条结果 |
+| [抖音热榜历史](zh/apis/douyin/hotspots/history.md) | `douyin.history.hotspots` | $0.0025/次 · 每页约 150 条榜单 |
 
 **小红书**
 
@@ -1601,7 +1612,6 @@
 | [X 帖子搜索](zh/apis/x/posts/search.md) | `x.search.posts` | $0.006/次 · 每页约 20 条帖子 |
 | [X 账号信息](zh/apis/x/users/get.md) | `x.get.user` | $0.0025/条 · 每次最多 $0.25 |
 | [X 账号帖子列表](zh/apis/x/users/posts/list.md) | `x.list.user_posts` | $0.0025/次 · 每页约 20 条帖子 |
-| [X 趋势](zh/apis/x/trends/list.md) | `x.list.trends` | $0.012/次 · 每页约 30 条榜单 |
 | [X 帖子回复](zh/apis/x/posts/replies/list.md) | `x.list.post_replies` | $0.0035/次 · 每页约 35 条帖子 |
 | [X 帖子引用](zh/apis/x/posts/quotes/list.md) | `x.list.post_quotes` | $0.00033/条 · 每次最多 $0.0066 |
 | [X 长文](zh/apis/x/posts/article/get.md) | `x.get.post_article` | $0.0025/次 |
@@ -1688,7 +1698,7 @@
 | [Instagram 账号搜索](zh/apis/instagram/users/search.md) | `instagram.search.users` | $0.0025/次 · 每页约 20 个账号 |
 | [Instagram 帖子/Reel 文件地址](zh/apis/instagram/posts/media/get.md) | `instagram.get.post_media` | $0.005/次 |
 | [Instagram Reels 搜索](zh/apis/instagram/reels/search.md) | `instagram.search.reels` | $0.022/次 · 每页约 20 条帖子 |
-| [Instagram 话题搜索](zh/apis/instagram/hashtags/search.md) | `instagram.hashtags.search` | $0.0025/次 · 每页约 5 条结果 |
+| [Instagram 话题搜索](zh/apis/instagram/hashtags/search.md) | `instagram.hashtags.search` | $0.005/次 · 每页约 55 条结果 |
 | [Instagram 地点帖子](zh/apis/instagram/locations/posts/list.md) | `instagram.list.location_posts` | $0.0025/次 · 每页约 12 条帖子 |
 | [Instagram 地点详情](zh/apis/instagram/locations/get.md) | `instagram.get.location` | $0.0025/次 |
 | [Instagram 相似账号](zh/apis/instagram/users/related.md) | `instagram.related.users` | $0.005/次 · 每页约 80 个账号 |

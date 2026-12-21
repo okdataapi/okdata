@@ -1,8 +1,8 @@
 # okdata：全部接口
 
-> 全部 836 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 841 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
-接口目录 631c86ad0b9629a6，价目表 2755f11a98d7b322。 English: https://okdata.online/llms-full.txt
+接口目录 e277697c17f60c1f，价目表 3b82761a17d33796。 English: https://okdata.online/llms-full.txt
 
 ## 抖音
 
@@ -77,6 +77,12 @@
 - [抖音巨量算数相似达人](https://okdata.online/zh/apis/douyin/index/creators/similar.md) `GET /v1/douyin/related/index_creators` $0.0035/次 · 每页约 20 位达人。按抖音数字 uid 取巨量算数给出的相似达人，最多 20 位，最像的在前：昵称、头像、账号 ID（sec_uid）和主页链接、抖音号、粉丝数和内容类目，获赞和作品数在 ext 里。
 - [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list.md) `GET /v1/douyin/list/user_fan_interest_topics` $0.0025/次 · 每页约 20 条结果。取一个抖音账号的粉丝近 3 天最爱看的话题，取自抖音热点宝的粉丝画像：20 个话题，带话题 ID、名称、总播放和投稿数，ext 里有平均每条播放、封面和创建时间。是整个粉丝群体的统计，不列出、也不含任何粉丝。
 - [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list.md) `GET /v1/douyin/list/user_fan_interest_searches` $0.0025/次 · 每页约 100 条榜单。取一个抖音账号的粉丝近 3 天在抖音上搜得最多的词，取自热点宝的粉丝画像：最多 100 个搜索词，每个带热度。是整个粉丝群体的统计，不列出、也不含任何粉丝。
+- [抖音视频逐日数据](https://okdata.online/zh/apis/douyin/videos/history.md) `GET /v1/douyin/history/video` $0.007/次。按视频 ID 取一条抖音视频发布后前 30 天每天新增的数据（较新的视频取到报告已有的最近一天，通常是一两天前），取自巨量星图的视频报告：ext.days 里是每天的播放、有效播放、点赞、评论、分享、收藏和互动数（点赞、评论、分享之和），当天的互动率和完播率（小数），以及热度值。每天的数是当天新增的，当天有评论被删时评论数会是负数。published_at 是视频上传时间，由视频 ID 推出。不含视频的累计总数，总数用 douyin.videos.get 或 douyin.videos.metrics 取。
+- [抖音巨量算数视频数据](https://okdata.online/zh/apis/douyin/videos/index.md) `GET /v1/douyin/history/video_index` $0.0025/次。按视频 ID 和起止日期（最多 30 天）取一条抖音视频在巨量算数的数据：ext.days 是每天的指数、点赞、评论和分享，ext.totals 是这几天的合计，ext.compare 是它所在类目的视频、同一作者的视频和同样时长的视频中，这几项的最高值和平均值。指数是平台算出的分，不是次数。只有指数收录的视频（热门视频）有数据；视频在这几天没有任何数据时返回 not_found。指数晚两三天才出，还没出的日期为 null。published_at 是视频上传时间，由视频 ID 推出。
+- [抖音巨量算数垂类热词和热门话题](https://okdata.online/zh/apis/douyin/index/verticals/trending.md) `GET /v1/douyin/trending/index_vertical` $0.0025/次 · 每页约 50 条榜单。取巨量算数创作指南里一个内容垂类（美食、旅行、游戏等）近 1 天、3 天或 7 天最热的 50 个关键词或话题：关键词带指数和搜索指数；话题可按指数或飙升速度排，带指数、创作指南给出的视频数、播放量和点赞数，以及排名前五的视频（ext）。指数是平台算出的分，不是次数。日期按中国时间。按天的数据大约两天后才有，按周（周一到周日）的大约一周后才有，所以默认取它肯定已有的最近几天或最近一周；要更早的用 until。
+- [抖音巨量算数热点详情](https://okdata.online/zh/apis/douyin/index/hotspots/get.md) `GET /v1/douyin/get/index_hotspot` $0.0025/次。按热点名称取巨量算数热点榜上的一个热点，名称用 douyin.index.trends.list（board 取 topics 或 rising）给出的：ext 里有它现在和最近几个小时的指数（index_trend）、热门视频及其点赞数和评论数、发过相关视频的创作者按点赞、粉丝和评论的排名，以及关注它的人在省份、城市、性别和年龄上的占比（群体统计）。
+- [抖音短剧榜](https://okdata.online/zh/apis/douyin/series/trending.md) `GET /v1/douyin/trending/series` $0.0025/次 · 每页约 16 条结果。抖音短剧频道的榜单，可看全部或按题材，每页 16 部：每部的 ID、名称、简介、封面、已更新集数和总集数、播放量、收藏数、状态、发布它的账号和创建时间。每部的剧集用 douyin.series.videos.list 取。
+- [抖音热榜历史](https://okdata.online/zh/apis/douyin/hotspots/history.md) `GET /v1/douyin/history/hotspots` $0.0025/次 · 每页约 150 条榜单。取抖音一个热榜（热榜总榜、娱乐榜、社会榜或挑战榜）最近 1 到 168 小时内上过榜的所有话题，按峰值热度排：每个带峰值热度，ext 里是最高排名、第一次和最后一次在榜的时间、出现在多少次榜单快照里，以及现在是否还在榜。榜单当前的样子用 douyin.hotspots.list 取。
 
 ## 小红书
 
@@ -241,7 +247,6 @@
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search.md) `GET /v1/x/search/posts` $0.006/次 · 每页约 20 条帖子。按查询词搜帖子（支持 X 的搜索语法），可按最新或热门。
 - [X 账号信息](https://okdata.online/zh/apis/x/users/get.md) `GET /v1/x/get/user` $0.0025/条 · 每次最多 $0.25。按用户名或数字 ID 取一个账号，或一次按 ID 取最多 100 个：粉丝、关注、发帖数、简介和认证。批量查时每个账号给用户名、名称、认证、头像和注册时间，粉丝等数字和简介要按用户名或单个 ID 查。没找到的 ID 列在 data.missing 里，不收费；一个都没找到时按 1 个收费。
 - [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list.md) `GET /v1/x/list/user_posts` $0.0025/次 · 每页约 20 条帖子。账号发布的帖子，从新到旧。
-- [X 趋势](https://okdata.online/zh/apis/x/trends/list.md) `GET /v1/x/list/trends` $0.012/次 · 每页约 30 条榜单。全球或某个国家的趋势话题。
 - [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list.md) `GET /v1/x/list/post_replies` $0.0035/次 · 每页约 35 条帖子。一条帖子下面的回复，按 X 自己的相关度排，每页约 35 条。X 的回复本身就是帖子，所以按帖子返回：正文、作者、发布时间、浏览、点赞和它自己的回复数。
 - [X 帖子引用](https://okdata.online/zh/apis/x/posts/quotes/list.md) `GET /v1/x/list/post_quotes` $0.00033/条 · 每次最多 $0.0066。引用了某条帖子的帖子，按最新或最热排，每页 20 条：别人加了什么话、是谁、传播得怎样。
 - [X 长文](https://okdata.online/zh/apis/x/posts/article/get.md) `GET /v1/x/get/post_article` $0.0025/次。按帖子 ID 取它所附的 X 长文（Article）：标题、全文、作者、发布时间、浏览、点赞和回复。
@@ -320,7 +325,7 @@
 - [Instagram 账号搜索](https://okdata.online/zh/apis/instagram/users/search.md) `GET /v1/instagram/search/users` $0.0025/次 · 每页约 20 个账号。按关键词找 Instagram 账号，一次约 20 个，没有下一页：用户名、名称、头像、认证和是否私密。
 - [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get.md) `GET /v1/instagram/get/post_media` $0.005/次。按短码或链接取 Instagram 帖子或 Reel 的下载地址：视频文件（有多个版本时都给），轮播帖每张图的原图，以及封面和时长。链接会过期，多数几小时内失效，请拿到后尽快下载。
 - [Instagram Reels 搜索](https://okdata.online/zh/apis/instagram/reels/search.md) `GET /v1/instagram/search/reels` $0.022/次 · 每页约 20 条帖子。按关键词搜 Instagram Reels，约 20 条：文案、播放、点赞、评论、时长、发布时间，以及账号和认证标志。
-- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search.md) `GET /v1/instagram/hashtags/search` $0.0025/次 · 每页约 5 条结果。按关键词搜 Instagram 话题标签，按相关度给出最接近的几个：名称、链接和帖子数。用名称调 instagram.hashtags.posts.list 取话题下的帖子。
+- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search.md) `GET /v1/instagram/hashtags/search` $0.005/次 · 每页约 55 条结果。按关键词搜 Instagram 话题标签，按相关度最多给出 55 个：名称、链接和帖子数。用名称调 instagram.hashtags.posts.list 取话题下的帖子。
 - [Instagram 地点帖子](https://okdata.online/zh/apis/instagram/locations/posts/list.md) `GET /v1/instagram/list/location_posts` $0.0025/次 · 每页约 12 条帖子。标记在某个地点的 Instagram 公开帖子，从新到旧，每页约 12 条：文案、图片或视频、点赞、评论、发布时间和地点名。地点 ID 是 instagram.com/explore/locations/ 链接里的数字。
 - [Instagram 地点详情](https://okdata.online/zh/apis/instagram/locations/get.md) `GET /v1/instagram/get/location` $0.0025/次。按地点 ID 取一个 Instagram 地点：名称、类别、地址、城市、电话、坐标，以及标记在这里的帖子数。
 - [Instagram 相似账号](https://okdata.online/zh/apis/instagram/users/related.md) `GET /v1/instagram/related/users` $0.005/次 · 每页约 80 个账号。Instagram 认为与某个公开账号相似的推荐账号，最多约 80 个：用户名、名称、头像和认证。私密账号不返回。

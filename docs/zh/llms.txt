@@ -1,8 +1,8 @@
 # okdata
 
-> 给 AI 智能体和代码用的公开社媒与内容数据：98 个平台共 836 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
+> 给 AI 智能体和代码用的公开社媒与内容数据：98 个平台共 841 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
 
-接口目录 631c86ad0b9629a6，价目表 2755f11a98d7b322。 English: https://okdata.online/llms.txt
+接口目录 e277697c17f60c1f，价目表 3b82761a17d33796。 English: https://okdata.online/llms.txt
 
 ## 调用方式
 
@@ -28,7 +28,7 @@
 - [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？19 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-comment-analysis`。
 - [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？20 个平台；例：2 次调用，最多 $0.005。技能 `okdata-competitor-monitoring`。
 - [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？27 个平台；例：3 次调用，最多 $0.027。技能 `okdata-brand-mentions`。
-- [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？21 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-trending-topics`。
+- [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？20 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-trending-topics`。
 - [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？15 个平台；例：2 次调用，最多 $0.005。技能 `okdata-account-audit`。
 - [爆款拆解](https://okdata.online/zh/skills/viral.md)：这条为什么能火？31 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-viral-post-breakdown`。
 - [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？22 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-influencer-search`。
@@ -60,13 +60,13 @@
 
 每个平台的 Markdown 列出接口、参数和价格，并链接到完整说明。每个平台也有技能包，名为 `okdata-<平台>`（`_` 换成 `-`），如 https://okdata.online/.well-known/agent-skills/okdata-douyin/SKILL.md。
 
-- [抖音](https://okdata.online/zh/apis/douyin.md) `douyin` (71)
+- [抖音](https://okdata.online/zh/apis/douyin.md) `douyin` (77)
 - [小红书](https://okdata.online/zh/apis/xiaohongshu.md) `xiaohongshu` (36)
 - [微信公众号](https://okdata.online/zh/apis/wechat_mp.md) `wechat_mp` (14)
 - [B站](https://okdata.online/zh/apis/bilibili.md) `bilibili` (28)
 - [微博](https://okdata.online/zh/apis/weibo.md) `weibo` (16)
 - [TikTok](https://okdata.online/zh/apis/tiktok.md) `tiktok` (48)
-- [X（推特）](https://okdata.online/zh/apis/x.md) `x` (20)
+- [X（推特）](https://okdata.online/zh/apis/x.md) `x` (19)
 - [YouTube](https://okdata.online/zh/apis/youtube.md) `youtube` (15)
 - [Google](https://okdata.online/zh/apis/google.md) `google` (21)
 - [Instagram](https://okdata.online/zh/apis/instagram.md) `instagram` (16)

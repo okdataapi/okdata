@@ -1,8 +1,8 @@
 {
-  "revision": "631c86ad0b9629a6",
-  "priceBook": "2755f11a98d7b322",
+  "revision": "e277697c17f60c1f",
+  "priceBook": "3b82761a17d33796",
   "prices": {
-    "version": "2755f11a98d7b322",
+    "version": "3b82761a17d33796",
     "effectiveAt": null,
     "currency": "USD"
   },
@@ -4736,7 +4736,7 @@
       "oneOf": [],
       "cursorTtlSeconds": 86400,
       "snapshotSeconds": 600,
-      "paused": false,
+      "paused": true,
       "id": "x.list.trends",
       "platform": "x",
       "object": "trend",
@@ -35189,8 +35189,8 @@
         "zh": "Facebook 帖子评论"
       },
       "summary": {
-        "en": "Comments under a public Facebook post: text, time, reactions and reply count. Commenters are not named. ext.expansion_token is what facebook.comments.replies.list takes.",
-        "zh": "Facebook 公开帖子下的评论：内容、时间、心情数和回复数，不含评论者信息。ext.expansion_token 用于 facebook.comments.replies.list。"
+        "en": "Comments under a public Facebook post: text, time, reactions and reply count. Commenters are not named.",
+        "zh": "Facebook 公开帖子下的评论：内容、时间、心情数和回复数，不含评论者信息。"
       },
       "params": [
         {
@@ -35301,8 +35301,8 @@
           "required": true,
           "example": "30295784360008218",
           "description": {
-            "en": "The numeric post ID, as given to facebook.posts.comments.list.",
-            "zh": "帖子数字 ID，和传给 facebook.posts.comments.list 的一样。"
+            "en": "The numeric post ID.",
+            "zh": "帖子数字 ID。"
           }
         },
         {
@@ -35311,8 +35311,8 @@
           "required": true,
           "example": "Y29tbWVudDoxMTI1MDU0NjgzNDgzNjI3XzEyMzQ=",
           "description": {
-            "en": "The comment ID: id of a comment from facebook.posts.comments.list.",
-            "zh": "评论 ID：facebook.posts.comments.list 里评论的 id。"
+            "en": "The comment ID.",
+            "zh": "评论 ID。"
           }
         },
         {
@@ -68789,9 +68789,9 @@
       "post": false,
       "batchMax": null,
       "status": "preview",
-      "maxCharge": "0.0025",
+      "maxCharge": "0.005",
       "minimum": null,
-      "chargeWhenEmpty": "0.0025",
+      "chargeWhenEmpty": "0.005",
       "chargeWhenNotFound": "0",
       "short": {
         "en": "Instagram hashtag search",
@@ -68820,16 +68820,16 @@
       "platform": "instagram",
       "object": "topic",
       "list": true,
-      "pageSize": 5,
+      "pageSize": 55,
       "unit": "call",
-      "price": "0.0025",
+      "price": "0.005",
       "title": {
         "en": "Instagram hashtag search",
         "zh": "Instagram 话题搜索"
       },
       "summary": {
-        "en": "Instagram hashtags matching a keyword, the closest few in rank order: name, link and post count. Use the name with instagram.hashtags.posts.list for its posts.",
-        "zh": "按关键词搜 Instagram 话题标签，按相关度给出最接近的几个：名称、链接和帖子数。用名称调 instagram.hashtags.posts.list 取话题下的帖子。"
+        "en": "Instagram hashtags matching a keyword, up to 55 in rank order: name, link and post count. Use the name with instagram.hashtags.posts.list for its posts.",
+        "zh": "按关键词搜 Instagram 话题标签，按相关度最多给出 55 个：名称、链接和帖子数。用名称调 instagram.hashtags.posts.list 取话题下的帖子。"
       },
       "params": [
         {
@@ -96180,6 +96180,731 @@
         "douyin.users.fans.interest_searches.list"
       ],
       "path": "/v1/douyin/list/user_fan_interest_searches"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.007",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0.007",
+      "short": {
+        "en": "Douyin video stats by day",
+        "zh": "抖音视频逐日数据"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin video analytics",
+          "douyin daily views",
+          "douyin video performance by day"
+        ],
+        "zh": [
+          "抖音视频数据分析",
+          "抖音视频每日播放",
+          "抖音作品数据趋势"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.history.video",
+      "platform": "douyin",
+      "object": "post",
+      "list": false,
+      "unit": "call",
+      "price": "0.007",
+      "title": {
+        "en": "Douyin video stats by day",
+        "zh": "抖音视频逐日数据"
+      },
+      "summary": {
+        "en": "What a Douyin video gained on each of its first 30 days after posting (a newer one: each day up to the latest the report has, a day or two back), by video ID, from the video report of 巨量星图 (Douyin's creator marketplace): under ext.days the views, valid views, likes, comments, shares, saves and interactions (likes, comments and shares together) of each day, that day's interaction and completion rates (as fractions) and its heat. A day's counts are what it added, so comments can be negative on a day some were deleted. published_at is when the video was uploaded, read from its ID. The video's totals are not included: douyin.videos.get and douyin.videos.metrics give them.",
+        "zh": "按视频 ID 取一条抖音视频发布后前 30 天每天新增的数据（较新的视频取到报告已有的最近一天，通常是一两天前），取自巨量星图的视频报告：ext.days 里是每天的播放、有效播放、点赞、评论、分享、收藏和互动数（点赞、评论、分享之和），当天的互动率和完播率（小数），以及热度值。每天的数是当天新增的，当天有评论被删时评论数会是负数。published_at 是视频上传时间，由视频 ID 推出。不含视频的累计总数，总数用 douyin.videos.get 或 douyin.videos.metrics 取。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "7717178902385846710",
+          "description": {
+            "en": "The video ID (digits).",
+            "zh": "视频 ID（一串数字）。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.videos.history"
+      ],
+      "path": "/v1/douyin/history/video"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0.0025",
+      "short": {
+        "en": "Douyin index: a video",
+        "zh": "抖音巨量算数视频数据"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin video index",
+          "douyin video trend index",
+          "douyin video benchmark"
+        ],
+        "zh": [
+          "抖音视频指数",
+          "巨量算数视频分析",
+          "抖音视频对比分析"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.history.video_index",
+      "platform": "douyin",
+      "object": "post",
+      "list": false,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin index: a video",
+        "zh": "抖音巨量算数视频数据"
+      },
+      "summary": {
+        "en": "A Douyin video on 巨量算数 (the Douyin index) over up to 30 days, by video ID: under ext.days its index, likes, comments and shares on each day, under ext.totals their sums over the days, and under ext.compare the highest and the average of each among videos in its category, its author's videos and videos as long as it. An index is the platform’s score, not a count. Only videos the index tracks (popular ones) have figures; for a video and days it has none for, the answer is not_found. The index publishes two or three days late, and days not out yet are null. published_at is when the video was uploaded, read from its ID.",
+        "zh": "按视频 ID 和起止日期（最多 30 天）取一条抖音视频在巨量算数的数据：ext.days 是每天的指数、点赞、评论和分享，ext.totals 是这几天的合计，ext.compare 是它所在类目的视频、同一作者的视频和同样时长的视频中，这几项的最高值和平均值。指数是平台算出的分，不是次数。只有指数收录的视频（热门视频）有数据；视频在这几天没有任何数据时返回 not_found。指数晚两三天才出，还没出的日期为 null。published_at 是视频上传时间，由视频 ID 推出。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "7720993152772951306",
+          "description": {
+            "en": "The video ID (digits).",
+            "zh": "视频 ID（一串数字）。"
+          }
+        },
+        {
+          "name": "since",
+          "type": "string",
+          "required": true,
+          "example": "2026-12-15T00:00:00Z",
+          "description": {
+            "en": "The first day wanted, as an ISO date or time: the China-time (UTC+8) calendar day it falls on.",
+            "zh": "从哪一天起（含），写 ISO 日期或时间：取它所在的中国时间（UTC+8）自然日。"
+          }
+        },
+        {
+          "name": "until",
+          "type": "string",
+          "required": true,
+          "example": "2026-12-21T00:00:00Z",
+          "description": {
+            "en": "The last day wanted, read the same way. The index publishes a day or two late, so the latest days may be missing or have a null index.",
+            "zh": "到哪一天止（含），取法同上。指数通常晚一到两天出，最近几天可能没有或指数为 null。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.videos.index"
+      ],
+      "path": "/v1/douyin/history/video_index"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin index: hot keywords and topics by vertical",
+        "zh": "抖音巨量算数垂类热词和热门话题"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin hot keywords by category",
+          "douyin creation guide",
+          "douyin vertical trending topics"
+        ],
+        "zh": [
+          "抖音创作指南",
+          "抖音垂类热词",
+          "抖音垂类热门话题",
+          "巨量算数创作热点"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": 600,
+      "paused": false,
+      "id": "douyin.trending.index_vertical",
+      "platform": "douyin",
+      "object": "trend",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin index: hot keywords and topics by vertical",
+        "zh": "抖音巨量算数垂类热词和热门话题"
+      },
+      "summary": {
+        "en": "The 50 hottest keywords or topics of one content vertical (food, travel, games and so on) over the last 1, 3 or 7 days, from the creation guide (创作指南) of 巨量算数 (the Douyin index): keywords with their index and search index; topics, by index or by how fast they rise, with their index, the videos, views and likes the guide gives for them and their top five videos (ext). An index is the platform’s score, not a count. Days are China time. The guide has a day's figures about two days later and a week's (Monday to Sunday) about a week later, so by default the answer covers the latest days or week it surely has; until asks for earlier ones.",
+        "zh": "取巨量算数创作指南里一个内容垂类（美食、旅行、游戏等）近 1 天、3 天或 7 天最热的 50 个关键词或话题：关键词带指数和搜索指数；话题可按指数或飙升速度排，带指数、创作指南给出的视频数、播放量和点赞数，以及排名前五的视频（ext）。指数是平台算出的分，不是次数。日期按中国时间。按天的数据大约两天后才有，按周（周一到周日）的大约一周后才有，所以默认取它肯定已有的最近几天或最近一周；要更早的用 until。"
+      },
+      "params": [
+        {
+          "name": "vertical",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "food",
+            "skits",
+            "celebrities",
+            "variety_shows",
+            "movies",
+            "tv_series",
+            "music",
+            "anime",
+            "games",
+            "society",
+            "charity",
+            "casual",
+            "dance",
+            "animals",
+            "rural",
+            "tech",
+            "finance",
+            "mother_baby",
+            "parenting",
+            "home",
+            "law",
+            "health",
+            "science",
+            "relationships",
+            "culture",
+            "workplace",
+            "education",
+            "photography",
+            "travel",
+            "fashion",
+            "art",
+            "sports",
+            "leisure",
+            "cars",
+            "daily_life"
+          ],
+          "default": "food",
+          "description": {
+            "en": "The content vertical: food (the default), travel, games, fashion, cars, tech, finance, education and the others listed.",
+            "zh": "内容垂类：food（美食，默认）、travel（旅行）、games（游戏）、fashion（时尚）、cars（汽车）、tech（科技）、finance（财经）、education（教育校园）等，见可选值。"
+          }
+        },
+        {
+          "name": "board",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "keywords",
+            "topics",
+            "rising_topics"
+          ],
+          "default": "keywords",
+          "description": {
+            "en": "What to rank: keywords (the default), topics by index, or topics by how fast they rise.",
+            "zh": "排什么：关键词（默认）、按指数排的话题，或按飙升速度排的话题。"
+          }
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "3d",
+            "1d",
+            "7d"
+          ],
+          "default": "3d",
+          "description": {
+            "en": "Over how many days: 3 (the default), 1, or 7 (a Monday-to-Sunday week).",
+            "zh": "统计几天：3 天（默认）、1 天，或 7 天（周一到周日的一周）。"
+          }
+        },
+        {
+          "name": "until",
+          "type": "string",
+          "required": false,
+          "example": "2026-12-13T00:00:00Z",
+          "description": {
+            "en": "The last day wanted, as an ISO date or time (China time); for 7d, the week ending on the Sunday on or before it. Leave it out for the latest the guide surely has.",
+            "zh": "统计到哪一天（含），写 ISO 日期或时间（按中国时间）；7d 时取它当天或之前最近一个周日结束的那一周。不填就取创作指南肯定已有的最新数据。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "douyin.index.verticals.trending"
+      ],
+      "path": "/v1/douyin/trending/index_vertical"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0.0025",
+      "short": {
+        "en": "Douyin index: hot topic detail",
+        "zh": "抖音巨量算数热点详情"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin hot topic analysis",
+          "douyin trending topic detail"
+        ],
+        "zh": [
+          "抖音热点详情",
+          "巨量算数热点分析",
+          "抖音热点人群画像"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.get.index_hotspot",
+      "platform": "douyin",
+      "object": "topic",
+      "list": false,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin index: hot topic detail",
+        "zh": "抖音巨量算数热点详情"
+      },
+      "summary": {
+        "en": "One hot topic on 巨量算数's hotspot list (the Douyin index), by its name as douyin.index.trends.list gives it (board topics or rising): under ext its index now and through the last hours (index_trend), its top videos with their likes and comments, the creators who posted about it ranked by likes, followers and comments, and the share of its audience by province, city, gender and age (an aggregate).",
+        "zh": "按热点名称取巨量算数热点榜上的一个热点，名称用 douyin.index.trends.list（board 取 topics 或 rising）给出的：ext 里有它现在和最近几个小时的指数（index_trend）、热门视频及其点赞数和评论数、发过相关视频的创作者按点赞、粉丝和评论的排名，以及关注它的人在省份、城市、性别和年龄上的占比（群体统计）。"
+      },
+      "params": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "example": "送一杯奶茶给2026收个官",
+          "description": {
+            "en": "The hot topic, exactly as the hotspot list names it.",
+            "zh": "热点名称，要和热点榜上的写法完全一致。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "creator-discovery"
+      ],
+      "previousIds": [
+        "douyin.index.hotspots.get"
+      ],
+      "path": "/v1/douyin/get/index_hotspot"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin short-drama board",
+        "zh": "抖音短剧榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin short drama ranking",
+          "douyin playlet chart",
+          "trending short dramas china"
+        ],
+        "zh": [
+          "抖音短剧榜",
+          "抖音热门短剧",
+          "短剧排行"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.trending.series",
+      "platform": "douyin",
+      "object": "channels_collection",
+      "list": true,
+      "pageSize": 16,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin short-drama board",
+        "zh": "抖音短剧榜"
+      },
+      "summary": {
+        "en": "Douyin's short-drama (短剧) board, overall or by genre, 16 dramas a page: each drama's ID, name, description, cover, episodes so far and in total, plays, saves, status, the account that publishes it and when it was created. douyin.series.videos.list gives a drama's episodes.",
+        "zh": "抖音短剧频道的榜单，可看全部或按题材，每页 16 部：每部的 ID、名称、简介、封面、已更新集数和总集数、播放量、收藏数、状态、发布它的账号和创建时间。每部的剧集用 douyin.series.videos.list 取。"
+      },
+      "params": [
+        {
+          "name": "genre",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "hot",
+            "sweet_romance",
+            "comedy",
+            "uplifting",
+            "growth",
+            "suspense",
+            "family",
+            "urban",
+            "fantasy",
+            "xuanhuan",
+            "workplace",
+            "youth",
+            "costume",
+            "action",
+            "comeback",
+            "other"
+          ],
+          "default": "hot",
+          "description": {
+            "en": "Which genre: hot (the overall board, the default), sweet_romance, comedy, uplifting, growth, suspense, family, urban, fantasy, xuanhuan, workplace, youth, costume, action, comeback or other.",
+            "zh": "哪个题材：hot（总榜，默认）、sweet_romance（甜宠）、comedy（搞笑）、uplifting（正能量）、growth（成长）、suspense（悬疑）、family（家庭）、urban（都市）、fantasy（奇幻）、xuanhuan（玄幻）、workplace（职场）、youth（青春）、costume（古装）、action（动作）、comeback（逆袭）或 other（其他）。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "douyin.series.trending"
+      ],
+      "path": "/v1/douyin/trending/series"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin hot boards over the last hours",
+        "zh": "抖音热榜历史"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin trending history",
+          "douyin hot search history",
+          "what trended on douyin this week"
+        ],
+        "zh": [
+          "抖音热榜历史",
+          "抖音热搜历史",
+          "抖音历史热点"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": 600,
+      "paused": false,
+      "id": "douyin.history.hotspots",
+      "platform": "douyin",
+      "object": "trend",
+      "list": true,
+      "pageSize": 150,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Douyin hot boards over the last hours",
+        "zh": "抖音热榜历史"
+      },
+      "summary": {
+        "en": "Everything that was on one of Douyin's hot boards (the main board, entertainment, society or challenges) over the last 1 to 168 hours, by peak heat: each topic with its peak heat and, in ext, its best rank, when it was first and last seen on the board, how many snapshots of the board it was in, and whether it is on the board now. douyin.hotspots.list gives a board as it is now.",
+        "zh": "取抖音一个热榜（热榜总榜、娱乐榜、社会榜或挑战榜）最近 1 到 168 小时内上过榜的所有话题，按峰值热度排：每个带峰值热度，ext 里是最高排名、第一次和最后一次在榜的时间、出现在多少次榜单快照里，以及现在是否还在榜。榜单当前的样子用 douyin.hotspots.list 取。"
+      },
+      "params": [
+        {
+          "name": "board",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "total",
+            "entertainment",
+            "society",
+            "challenges"
+          ],
+          "default": "total",
+          "description": {
+            "en": "Which board: the main board (total, the default), entertainment, society or challenges.",
+            "zh": "哪个榜：热榜总榜（total，默认）、娱乐榜（entertainment）、社会榜（society）或挑战榜（challenges）。"
+          }
+        },
+        {
+          "name": "hours",
+          "type": "integer",
+          "required": false,
+          "default": 24,
+          "example": 24,
+          "description": {
+            "en": "How many hours back to look, from 1 to 168 (a week); 24 by default.",
+            "zh": "往回看多少小时，1 到 168（一周），默认 24。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research"
+      ],
+      "previousIds": [
+        "douyin.hotspots.history"
+      ],
+      "path": "/v1/douyin/history/hotspots"
     }
   ]
 }

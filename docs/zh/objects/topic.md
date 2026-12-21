@@ -31,7 +31,7 @@
 - [知乎话题搜索](https://okdata.online/zh/apis/zhihu/topics/search/) (`zhihu.search.topics`): $0.0025/次 · 每页约 20 条结果
 - [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending/) (`douyin.hashtags.trending`): $0.0025/次 · 每页约 20 条结果
 - [TikTok 话题搜索](https://okdata.online/zh/apis/tiktok/hashtags/search/) (`tiktok.hashtags.search`): $0.0025/次 · 每页约 20 条结果
-- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.0025/次 · 每页约 5 条结果
+- [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/) (`instagram.hashtags.search`): $0.005/次 · 每页约 55 条结果
 - [Lemon8 话题](https://okdata.online/zh/apis/lemon8/topics/get/) (`lemon8.topics.get`): $0.0025/次
 - [Pinterest 今日灵感](https://okdata.online/zh/apis/pinterest/today/articles/list/) (`pinterest.list.today_articles`): $0.06/次 · 每页约 10 篇文章
 - [Pinterest 精选画板](https://okdata.online/zh/apis/pinterest/boards/featured/list/) (`pinterest.list.featured_boards`): $0.06/次 · 每页约 10 条结果
@@ -48,3 +48,4 @@
 - [Lobsters 标签](https://okdata.online/zh/apis/lobsters/tags/list/) (`lobsters.list.tags`): $0.007/次 · 每页约 120 条结果
 - [抖音话题详情](https://okdata.online/zh/apis/douyin/hashtags/get/) (`douyin.get.hashtag`): $0.0025/次
 - [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list/) (`douyin.list.user_fan_interest_topics`): $0.0025/次 · 每页约 20 条结果
+- [抖音巨量算数热点详情](https://okdata.online/zh/apis/douyin/index/hotspots/get/) (`douyin.get.index_hotspot`): $0.0025/次

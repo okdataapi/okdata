@@ -18,7 +18,7 @@
 | [Instagram 账号搜索](https://okdata.online/zh/apis/instagram/users/search/) | `instagram.search.users` | Account[] | $0.0025/次 · 每页约 20 个账号 |
 | [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get/) | `instagram.get.post_media` | PostMedia | $0.005/次 |
 | [Instagram Reels 搜索](https://okdata.online/zh/apis/instagram/reels/search/) | `instagram.search.reels` | Post[] | $0.022/次 · 每页约 20 条帖子 |
-| [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/) | `instagram.hashtags.search` | Topic[] | $0.0025/次 · 每页约 5 条结果 |
+| [Instagram 话题搜索](https://okdata.online/zh/apis/instagram/hashtags/search/) | `instagram.hashtags.search` | Topic[] | $0.005/次 · 每页约 55 条结果 |
 | [Instagram 地点帖子](https://okdata.online/zh/apis/instagram/locations/posts/list/) | `instagram.list.location_posts` | Post[] | $0.0025/次 · 每页约 12 条帖子 |
 | [Instagram 地点详情](https://okdata.online/zh/apis/instagram/locations/get/) | `instagram.get.location` | Place | $0.0025/次 |
 | [Instagram 相似账号](https://okdata.online/zh/apis/instagram/users/related/) | `instagram.related.users` | Account[] | $0.005/次 · 每页约 80 个账号 |

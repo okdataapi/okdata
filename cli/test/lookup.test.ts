@@ -74,6 +74,13 @@ describe('okdata show', () => {
     expect(r.out).toContain('https://okdata.online/apis/douyin/videos/search/');
   });
 
+  it('names the views an endpoint takes and the one it answers with when none is given, from the catalog', async () => {
+    const viewLine = async (id: string) => (await box.run(['show', id])).out.split('\n').find((l) => /^\s+view\s/.test(l));
+    expect(await viewLine('douyin.search.videos')).toMatch(/view\s+brief \| compact \| standard \| full, default standard; same price$/);
+    expect(await viewLine('tiktok.metrics.video')).toMatch(/, default full; same price$/);
+    expect(await viewLine('pinduoduo.search.products')).toMatch(/, default full; same price$/);
+  });
+
   it('answers in Chinese with --lang zh, as JSON with --json, and refuses an unknown id', async () => {
     expect((await box.run(['show', 'douyin.search.videos', '--lang', 'zh'])).out).toContain('抖音视频搜索');
     expect(JSON.parse((await box.run(['show', 'x.get.post', '--json'])).out).id).toBe('x.get.post');

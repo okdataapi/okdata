@@ -8,6 +8,9 @@ const methodAt = (ok: OkData, id: string): unknown =>
 
 /** The id the API lists an endpoint by (in a published catalog.json that is already its id). */
 const publicId = (e: { id: string; publicId?: string }): string => e.publicId ?? e.id;
+/** The id its docs page lives at: the catalog's own id (in a published catalog.json, the first previous id). */
+const pageId = (e: { id: string; publicId?: string; previousIds?: string[] }): string =>
+  e.publicId !== undefined ? e.id : (e.previousIds?.[0] ?? e.id);
 
 describe('generated from the catalog', () => {
   it('covers every endpoint by its public id, with its path and price', () => {
@@ -30,6 +33,20 @@ describe('generated from the catalog', () => {
     const ok = new OkData({ apiKey: 'okd_x', baseUrl: 'http://127.0.0.1:9' });
     const ids = catalog.endpoints.flatMap((e) => [publicId(e), ...(e.previousIds ?? [])]);
     expect(ids.filter((id) => typeof methodAt(ok, id) !== 'function')).toEqual([]);
+  });
+
+  it("names in each method's doc the view its endpoint answers with when none is given, from the catalog", () => {
+    const lines = readFileSync(new URL('../src/generated/endpoints.ts', import.meta.url), 'utf8').split('\n').map((l) => l.trim());
+    const seeAt = new Map(lines.flatMap((l, i) => (l.startsWith('* @see ') ? [[l.slice(7), i] as const] : [])));
+    const views = new Set<unknown>();
+    for (const e of catalog.endpoints) {
+      const view = e.params.find((p) => p.name === 'view')?.default;
+      views.add(view);
+      const at = seeAt.get(`https://okdata.online/apis/${pageId(e).split('.').join('/')}/`);
+      expect(at, e.id).toBeDefined();
+      expect(lines[at! - 1], e.id).toBe(`* Default view: ${String(view)} (when view is left out).`);
+    }
+    expect([...views].sort()).toEqual(['full', 'standard']);
   });
 
   it('carries the error table', () => {

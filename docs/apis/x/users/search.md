@@ -190,7 +190,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [X post search](https://okdata.online/apis/x/posts/search/): $0.006 per call · about 20 posts per page
 - [X account profile](https://okdata.online/apis/x/users/get/): $0.0025 per account · at most $0.25 per call
 - [X account posts](https://okdata.online/apis/x/users/posts/list/): $0.0025 per call · about 20 posts per page
-- [X trending topics](https://okdata.online/apis/x/trends/list/): $0.012 per call · about 30 board entries per page
 - [X post replies](https://okdata.online/apis/x/posts/replies/list/): $0.0035 per call · about 35 posts per page
 - [X post quotes](https://okdata.online/apis/x/posts/quotes/list/): $0.00033 per post · at most $0.0066 per call
 - [X article](https://okdata.online/apis/x/posts/article/get/): $0.0025 per call

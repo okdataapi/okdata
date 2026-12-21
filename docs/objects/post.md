@@ -290,3 +290,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [TikTok video stats by day](https://okdata.online/apis/tiktok/videos/metrics/) (`tiktok.metrics.video`): $0.0025 per call
 - [TikTok fake view check](https://okdata.online/apis/tiktok/videos/fake_views/get/) (`tiktok.get.video_fake_views`): $0.022 per call
 - [Douyin recommended videos](https://okdata.online/apis/douyin/videos/recommended/list/) (`douyin.list.recommended_videos`): $0.0025 per call · about 16 posts per page
+- [Douyin video stats by day](https://okdata.online/apis/douyin/videos/history/) (`douyin.history.video`): $0.007 per call
+- [Douyin index: a video](https://okdata.online/apis/douyin/videos/index/) (`douyin.history.video_index`): $0.0025 per call

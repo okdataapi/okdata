@@ -1,19 +1,19 @@
 # Instagram hashtag search API
 
-> Instagram hashtags matching a keyword, the closest few in rank order: name, link and post count. Use the name with instagram.hashtags.posts.list for its posts.
+> Instagram hashtags matching a keyword, up to 55 in rank order: name, link and post count. Use the name with instagram.hashtags.posts.list for its posts.
 
 Canonical page: https://okdata.online/apis/instagram/hashtags/search/
 
 - **Endpoint**: `GET /v1/instagram/hashtags/search`
 - **ID**: `instagram.hashtags.search`
-- **Price**: $0.0025 per call · about 5 results per page
-- **Returns**: a page of about 5 results (`data.items`, Topic objects)
+- **Price**: $0.005 per call · about 55 results per page
+- **Returns**: a page of about 55 results (`data.items`, Topic objects)
 - **Status**: preview
 - **Good for**: Trend research, Content research
 
 ## Price
 
-One call costs $0.0025 and returns one page of about 5 results. Collecting 1,000 results takes about 200 calls, $0.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 55 results. Collecting 1,000 results takes about 19 calls, $0.095 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -136,9 +136,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "instagram.hashtags.search",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0025",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.9975"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -156,11 +156,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Instagram hashtag search API cost?
 
-One call costs $0.0025 and returns one page of about 5 results. Collecting 1,000 results takes about 200 calls, $0.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one page of about 55 results. Collecting 1,000 results takes about 19 calls, $0.095 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.0025.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.005.
 
 ### Do I need a Instagram account, cookies or a QR login?
 

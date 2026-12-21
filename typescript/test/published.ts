@@ -20,6 +20,8 @@ export interface PublishedEndpoint {
   list: boolean;
   post: boolean;
   paused: boolean;
+  /** Its parameters, with what the catalog documents for each (the view param's default is the view it answers with). */
+  params: { name: string; default?: unknown; enum?: string[] }[];
 }
 
 export interface PublishedError {

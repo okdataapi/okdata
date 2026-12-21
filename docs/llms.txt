@@ -1,8 +1,8 @@
 # okdata
 
-> Public social and content data for AI agents and code: 836 endpoints on 98 platforms behind one HTTP API and one MCP server, paid per call from $0.00033. No platform accounts, cookies or QR logins.
+> Public social and content data for AI agents and code: 841 endpoints on 98 platforms behind one HTTP API and one MCP server, paid per call from $0.00033. No platform accounts, cookies or QR logins.
 
-Catalog 631c86ad0b9629a6, price book 2755f11a98d7b322. 中文版：https://okdata.online/zh/llms.txt
+Catalog e277697c17f60c1f, price book 3b82761a17d33796. 中文版：https://okdata.online/zh/llms.txt
 
 ## Call it
 
@@ -28,7 +28,7 @@ Each is a few calls laid out as one table, with a SKILL.md an agent can install 
 - [Comments and word of mouth](https://okdata.online/skills/comments.md): What are people praising and complaining about under this post? 19 platforms; e.g. 3 calls ≤ $0.0075. Skill `okdata-comment-analysis`.
 - [Competitor account monitoring](https://okdata.online/skills/competitors.md): What did competitors post lately, and which post took off? 20 platforms; e.g. 2 calls ≤ $0.005. Skill `okdata-competitor-monitoring`.
 - [Brand and keyword mentions](https://okdata.online/skills/mentions.md): What are people saying about this brand or keyword on each platform? 27 platforms; e.g. 3 calls ≤ $0.027. Skill `okdata-brand-mentions`.
-- [Trends and topic ideas](https://okdata.online/skills/trends.md): What is trending right now? 21 platforms; e.g. 3 calls ≤ $0.0075. Skill `okdata-trending-topics`.
+- [Trends and topic ideas](https://okdata.online/skills/trends.md): What is trending right now? 20 platforms; e.g. 3 calls ≤ $0.0075. Skill `okdata-trending-topics`.
 - [Account check-up](https://okdata.online/skills/account-audit.md): How is this account doing? 15 platforms; e.g. 2 calls ≤ $0.005. Skill `okdata-account-audit`.
 - [Breaking down a hit](https://okdata.online/skills/viral.md): Why did this post take off? 31 platforms; e.g. 2 calls ≤ $0.0075. Skill `okdata-viral-post-breakdown`.
 - [Finding creators](https://okdata.online/skills/creators.md): Which accounts should we work with in this category? 22 platforms; e.g. 2 calls ≤ $0.0075. Skill `okdata-influencer-search`.
@@ -61,7 +61,7 @@ Each is a few calls laid out as one table, with a SKILL.md an agent can install 
 Each platform's Markdown lists its endpoints with parameters and prices and links each full contract. Each platform also has a skill named `okdata-<platform>` (`_` as `-`), e.g. https://okdata.online/.well-known/agent-skills/okdata-douyin/SKILL.md.
 
 - [Xiaohongshu (RedNote)](https://okdata.online/apis/xiaohongshu.md) `xiaohongshu` (36)
-- [Douyin](https://okdata.online/apis/douyin.md) `douyin` (71)
+- [Douyin](https://okdata.online/apis/douyin.md) `douyin` (77)
 - [WeChat Official Accounts](https://okdata.online/apis/wechat_mp.md) `wechat_mp` (14)
 - [WeChat Channels](https://okdata.online/apis/wechat_channels.md) `wechat_channels` (18)
 - [Weibo](https://okdata.online/apis/weibo.md) `weibo` (16)
@@ -84,7 +84,7 @@ Each platform's Markdown lists its endpoints with parameters and prices and link
 - [TikTok](https://okdata.online/apis/tiktok.md) `tiktok` (48)
 - [YouTube](https://okdata.online/apis/youtube.md) `youtube` (15)
 - [Instagram](https://okdata.online/apis/instagram.md) `instagram` (16)
-- [X (Twitter)](https://okdata.online/apis/x.md) `x` (20)
+- [X (Twitter)](https://okdata.online/apis/x.md) `x` (19)
 - [Reddit](https://okdata.online/apis/reddit.md) `reddit` (13)
 - [Amazon](https://okdata.online/apis/amazon.md) `amazon` (9)
 - [Alibaba.com](https://okdata.online/apis/alibaba_intl.md) `alibaba_intl` (18)

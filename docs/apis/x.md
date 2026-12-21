@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/x/
 
-20 endpoints, $0.00033 to $0.06 per call. Region: Global. No X (Twitter) login or cookies needed.
+19 endpoints, $0.00033 to $0.06 per call. Region: Global. No X (Twitter) login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -12,7 +12,6 @@ Canonical page: https://okdata.online/apis/x/
 | [X post search](https://okdata.online/apis/x/posts/search/) | `x.search.posts` | Post[] | $0.006 per call · about 20 posts per page |
 | [X account profile](https://okdata.online/apis/x/users/get/) | `x.get.user` | Account | $0.0025 per account · at most $0.25 per call |
 | [X account posts](https://okdata.online/apis/x/users/posts/list/) | `x.list.user_posts` | Post[] | $0.0025 per call · about 20 posts per page |
-| [X trending topics](https://okdata.online/apis/x/trends/list/) | `x.list.trends` | Trend[] | $0.012 per call · about 30 board entries per page |
 | [X post replies](https://okdata.online/apis/x/posts/replies/list/) | `x.list.post_replies` | Post[] | $0.0035 per call · about 35 posts per page |
 | [X post quotes](https://okdata.online/apis/x/posts/quotes/list/) | `x.list.post_quotes` | Post[] | $0.00033 per post · at most $0.0066 per call |
 | [X article](https://okdata.online/apis/x/posts/article/get/) | `x.get.post_article` | Post | $0.0025 per call |
@@ -34,6 +33,6 @@ Canonical page: https://okdata.online/apis/x/
 - Competitor monitoring: `x.get.post`, `x.get.user`, `x.list.user_posts`, `x.search.users`, `x.list.user_mentions`, `x.list.list_posts`, `x.list.user_reposts`, `x.get.user_live`, `x.users.media.list`, `x.users.replies.list`
 - Content research: `x.get.post`, `x.get.post_article`, `x.list.thread_posts`, `x.get.community`, `x.list.community_posts`, `x.search.communities`, `x.list.user_reposts`, `x.get.post_transcript`, `x.users.media.list`
 - Word of mouth: `x.search.posts`, `x.list.post_replies`, `x.list.post_quotes`, `x.list.user_mentions`, `x.list.community_posts`, `x.users.replies.list`
-- Trend research: `x.search.posts`, `x.list.trends`
+- Trend research: `x.search.posts`
 - Creator discovery: `x.get.user`, `x.search.users`, `x.search.communities`
 - Transcripts: `x.get.post_transcript`

@@ -5,8 +5,8 @@ from typing import Dict
 
 from .._types import EndpointInfo
 
-CATALOG_REVISION = "631c86ad0b9629a6"
-PRICE_BOOK = "2755f11a98d7b322"
+CATALOG_REVISION = "e277697c17f60c1f"
+PRICE_BOOK = "3b82761a17d33796"
 
 # public id: (id, path, list, post, batch_max, unit, price, max_charge, page_size, params, object, title, paused)
 ENDPOINTS: Dict[str, EndpointInfo] = {
@@ -42,7 +42,7 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "x.search.posts": EndpointInfo("x.search.posts", "/v1/x/search/posts", True, False, None, "call", "0.006", "0.006", 20, {"query": "string", "sort": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "X post search", False),
     "x.get.user": EndpointInfo("x.get.user", "/v1/x/get/user", False, True, 100, "item", "0.0025", "0.25", None, {"id": "string", "username": "string", "ids": "string[]", "view": "string", "fields": "string[]"}, "account", "X account profile", False),
     "x.list.user_posts": EndpointInfo("x.list.user_posts", "/v1/x/list/user_posts", True, False, None, "call", "0.0025", "0.0025", 20, {"username": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "X account posts", False),
-    "x.list.trends": EndpointInfo("x.list.trends", "/v1/x/list/trends", True, False, None, "call", "0.012", "0.012", 30, {"country": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "trend", "X trending topics", False),
+    "x.list.trends": EndpointInfo("x.list.trends", "/v1/x/list/trends", True, False, None, "call", "0.012", "0.012", 30, {"country": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "trend", "X trending topics", True),
     "youtube.search.videos": EndpointInfo("youtube.search.videos", "/v1/youtube/search/videos", True, False, None, "call", "0.005", "0.005", 20, {"query": "string", "sort": "string", "published_within": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "YouTube video search", False),
     "youtube.get.video": EndpointInfo("youtube.get.video", "/v1/youtube/get/video", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "post", "YouTube video detail", False),
     "youtube.list.video_comments": EndpointInfo("youtube.list.video_comments", "/v1/youtube/list/video_comments", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "sort": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "comment", "YouTube video comments", False),
@@ -634,7 +634,7 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "tiktok.list.music_videos": EndpointInfo("tiktok.list.music_videos", "/v1/tiktok/list/music_videos", True, False, None, "call", "0.0025", "0.0025", 15, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "TikTok videos using a sound", False),
     "tiktok.trends.keywords.list": EndpointInfo("tiktok.trends.keywords.list", "/v1/tiktok/trends/keywords/list", True, False, None, "call", "0.0025", "0.0025", 100, {"view": "string", "fields": "string[]"}, "trend", "TikTok trending searches", False),
     "instagram.search.reels": EndpointInfo("instagram.search.reels", "/v1/instagram/search/reels", True, False, None, "call", "0.022", "0.022", 20, {"query": "string", "view": "string", "fields": "string[]"}, "post", "Instagram Reels search", False),
-    "instagram.hashtags.search": EndpointInfo("instagram.hashtags.search", "/v1/instagram/hashtags/search", True, False, None, "call", "0.0025", "0.0025", 5, {"query": "string", "view": "string", "fields": "string[]"}, "topic", "Instagram hashtag search", False),
+    "instagram.hashtags.search": EndpointInfo("instagram.hashtags.search", "/v1/instagram/hashtags/search", True, False, None, "call", "0.005", "0.005", 55, {"query": "string", "view": "string", "fields": "string[]"}, "topic", "Instagram hashtag search", False),
     "instagram.list.location_posts": EndpointInfo("instagram.list.location_posts", "/v1/instagram/list/location_posts", True, False, None, "call", "0.0025", "0.0025", 12, {"id": "string", "sort": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "Instagram posts at a place", False),
     "youtube.shorts.search": EndpointInfo("youtube.shorts.search", "/v1/youtube/shorts/search", True, False, None, "call", "0.0025", "0.0025", 50, {"query": "string", "sort": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "YouTube Shorts search", False),
     "youtube.channels.playlists.list": EndpointInfo("youtube.channels.playlists.list", "/v1/youtube/channels/playlists/list", True, False, None, "call", "0.0025", "0.0025", 30, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "channels_collection", "YouTube channel playlists", False),
@@ -884,6 +884,12 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "douyin.list.user_fan_interest_topics": EndpointInfo("douyin.list.user_fan_interest_topics", "/v1/douyin/list/user_fan_interest_topics", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "view": "string", "fields": "string[]"}, "topic", "Hashtags a Douyin account's fans watch", False),
     "douyin.list.user_fan_interest_accounts": EndpointInfo("douyin.list.user_fan_interest_accounts", "/v1/douyin/list/user_fan_interest_accounts", True, False, None, "call", "0.0025", "0.0025", 20, {"id": "string", "view": "string", "fields": "string[]"}, "account", "Accounts a Douyin account's fans also follow", False),
     "douyin.list.user_fan_interest_searches": EndpointInfo("douyin.list.user_fan_interest_searches", "/v1/douyin/list/user_fan_interest_searches", True, False, None, "call", "0.0025", "0.0025", 100, {"id": "string", "view": "string", "fields": "string[]"}, "trend", "What a Douyin account's fans search", False),
+    "douyin.history.video": EndpointInfo("douyin.history.video", "/v1/douyin/history/video", False, False, None, "call", "0.007", "0.007", None, {"id": "string", "view": "string", "fields": "string[]"}, "post", "Douyin video stats by day", False),
+    "douyin.history.video_index": EndpointInfo("douyin.history.video_index", "/v1/douyin/history/video_index", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "since": "string", "until": "string", "view": "string", "fields": "string[]"}, "post", "Douyin index: a video", False),
+    "douyin.trending.index_vertical": EndpointInfo("douyin.trending.index_vertical", "/v1/douyin/trending/index_vertical", True, False, None, "call", "0.0025", "0.0025", 50, {"vertical": "string", "board": "string", "period": "string", "until": "string", "view": "string", "fields": "string[]"}, "trend", "Douyin index: hot keywords and topics by vertical", False),
+    "douyin.get.index_hotspot": EndpointInfo("douyin.get.index_hotspot", "/v1/douyin/get/index_hotspot", False, False, None, "call", "0.0025", "0.0025", None, {"name": "string", "view": "string", "fields": "string[]"}, "topic", "Douyin index: hot topic detail", False),
+    "douyin.trending.series": EndpointInfo("douyin.trending.series", "/v1/douyin/trending/series", True, False, None, "call", "0.0025", "0.0025", 16, {"genre": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "channels_collection", "Douyin short-drama board", False),
+    "douyin.history.hotspots": EndpointInfo("douyin.history.hotspots", "/v1/douyin/history/hotspots", True, False, None, "call", "0.0025", "0.0025", 150, {"board": "string", "hours": "integer", "view": "string", "fields": "string[]"}, "trend", "Douyin hot boards over the last hours", False),
 }
 
 # Ids endpoints had before their public ids, each with the public id it is now; they keep working.
@@ -1436,4 +1442,10 @@ ALIASES: Dict[str, str] = {
     "douyin.users.fans.interest_topics.list": "douyin.list.user_fan_interest_topics",
     "douyin.users.fans.interest_accounts.list": "douyin.list.user_fan_interest_accounts",
     "douyin.users.fans.interest_searches.list": "douyin.list.user_fan_interest_searches",
+    "douyin.videos.history": "douyin.history.video",
+    "douyin.videos.index": "douyin.history.video_index",
+    "douyin.index.verticals.trending": "douyin.trending.index_vertical",
+    "douyin.index.hotspots.get": "douyin.get.index_hotspot",
+    "douyin.series.trending": "douyin.trending.series",
+    "douyin.hotspots.history": "douyin.history.hotspots",
 }

@@ -20,7 +20,6 @@
 - [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list/) (`xiaohongshu.list.trends`): $0.035/次 · 每页约 20 条榜单
 - [B站热搜榜](https://okdata.online/zh/apis/bilibili/trends/list/) (`bilibili.list.trends`): $0.0025/次 · 每页约 50 条榜单
 - [微博热搜](https://okdata.online/zh/apis/weibo/trends/list/) (`weibo.list.trends`): $0.0025/次 · 每页约 50 条榜单
-- [X 趋势](https://okdata.online/zh/apis/x/trends/list/) (`x.list.trends`): $0.012/次 · 每页约 30 条榜单
 - [Reddit 趋势搜索](https://okdata.online/zh/apis/reddit/trends/list/) (`reddit.list.trends`): $0.0025/次 · 每页约 6 条榜单
 - [快手热榜](https://okdata.online/zh/apis/kuaishou/trends/list/) (`kuaishou.list.trends`): $0.0025/次 · 每页约 51 条榜单
 - [知乎热榜](https://okdata.online/zh/apis/zhihu/trends/list/) (`zhihu.list.trends`): $0.0025/次 · 每页约 30 条榜单
@@ -51,3 +50,5 @@
 - [抖音热门道具榜](https://okdata.online/zh/apis/douyin/props/trending/) (`douyin.trending.props`): $0.0025/次 · 每页约 20 条榜单
 - [抖音品牌热榜](https://okdata.online/zh/apis/douyin/brands/trending/) (`douyin.trending.brands`): $0.0025/次 · 每页约 30 条榜单
 - [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list/) (`douyin.list.user_fan_interest_searches`): $0.0025/次 · 每页约 100 条榜单
+- [抖音巨量算数垂类热词和热门话题](https://okdata.online/zh/apis/douyin/index/verticals/trending/) (`douyin.trending.index_vertical`): $0.0025/次 · 每页约 50 条榜单
+- [抖音热榜历史](https://okdata.online/zh/apis/douyin/hotspots/history/) (`douyin.history.hotspots`): $0.0025/次 · 每页约 150 条榜单

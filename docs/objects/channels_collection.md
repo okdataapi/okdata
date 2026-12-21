@@ -34,3 +34,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Zhihu user collections](https://okdata.online/apis/zhihu/users/collections/list/) (`zhihu.list.user_collections`): $0.06 per call · about 20 results per page
 - [Douyin account's short dramas](https://okdata.online/apis/douyin/users/series/list/) (`douyin.list.user_series`): $0.0025 per call · about 20 results per page
 - [Douyin account's collections](https://okdata.online/apis/douyin/users/mixes/list/) (`douyin.list.user_mixes`): $0.0025 per call · about 20 results per page
+- [Douyin short-drama board](https://okdata.online/apis/douyin/series/trending/) (`douyin.trending.series`): $0.0025 per call · about 16 results per page

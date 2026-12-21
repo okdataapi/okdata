@@ -201,7 +201,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Instagram account search](https://okdata.online/apis/instagram/users/search/): $0.0025 per call · about 20 accounts per page
 - [Instagram post and reel files](https://okdata.online/apis/instagram/posts/media/get/): $0.005 per call
 - [Instagram Reels search](https://okdata.online/apis/instagram/reels/search/): $0.022 per call · about 20 posts per page
-- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/): $0.0025 per call · about 5 results per page
+- [Instagram hashtag search](https://okdata.online/apis/instagram/hashtags/search/): $0.005 per call · about 55 results per page
 - [Instagram posts at a place](https://okdata.online/apis/instagram/locations/posts/list/): $0.0025 per call · about 12 posts per page
 - [Instagram related accounts](https://okdata.online/apis/instagram/users/related/): $0.005 per call · about 80 accounts per page
 - [Instagram account stories](https://okdata.online/apis/instagram/users/stories/list/): $0.005 per call · about 10 posts per page

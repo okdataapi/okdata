@@ -35,6 +35,16 @@ def test_every_endpoint_has_a_sync_and_an_async_method() -> None:
     asyncio.run(aok.aclose())
 
 
+def test_each_method_names_the_view_its_endpoint_answers_with_when_none_is_given() -> None:
+    ok = OkData("okd_x", base_url="http://127.0.0.1:9")
+    aok = AsyncOkData("okd_x", base_url="http://127.0.0.1:9")
+    line = "Default view: {} (when view is left out)."
+    for client in (ok, aok):
+        assert line.format("full") in (client.tiktok.metrics.video.__doc__ or "")  # one of a few endpoints
+        assert line.format("full") in (client.pinduoduo.search.products.__doc__ or "")  # products
+        assert line.format("standard") in (client.douyin.search.videos.__doc__ or "")
+
+
 def test_table_has_paths_prices_and_the_error_codes() -> None:
     info = ENDPOINTS["douyin.search.videos"]
     assert (info.path, info.list, info.unit) == ("/v1/douyin/search/videos", True, "call")

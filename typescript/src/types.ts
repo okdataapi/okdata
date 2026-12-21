@@ -1,14 +1,17 @@
 // Shapes shared by the client, the pager and the generated endpoint methods (src/generated/).
 
-/** How much of each object comes back. Same price for all three. */
-export type View = 'compact' | 'standard' | 'full';
+/** How much of each object comes back. Same price for every view. */
+export type View = 'brief' | 'compact' | 'standard' | 'full';
 
 /** Wire types of endpoint parameters, as the catalog names them. */
 export type ParamType = 'string' | 'integer' | 'boolean' | 'string[]';
 
 /** Parameters every endpoint takes, next to its own. */
 export interface CommonParams {
-  /** compact (shortest; long text cut at 500 characters), standard (default) or full (adds `ext`). */
+  /**
+   * brief (fewest fields, text cut at 100 characters), compact (long text cut at 500 characters), standard or
+   * full (adds `ext`). Left out, the endpoint's default: each method's doc names it.
+   */
   view?: View;
   /** Keep only these dotted paths, e.g. ['id', 'text', 'metrics.likes'] or 'id,text,metrics.likes'. */
   fields?: string | readonly string[];

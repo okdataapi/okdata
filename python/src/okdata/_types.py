@@ -8,7 +8,7 @@ from typing import Any, Dict, Generic, List, Literal, Mapping, Optional, Sequenc
 T = TypeVar("T")
 
 View = Literal["brief", "compact", "standard", "full"]
-"""brief (fewest fields, text cut at 100 characters), compact (long text cut at 500 characters), standard (default) or full (adds ``ext``)."""
+"""brief (fewest fields, text cut at 100 characters), compact (long text cut at 500 characters), standard or full (adds ``ext``). Left out, the endpoint's default: each method's docstring names it."""
 
 Fields = Union[str, Sequence[str]]
 """Dotted paths to keep: ``["id", "metrics.likes"]`` or ``"id,metrics.likes"``."""

@@ -187,7 +187,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/)：$0.006/次 · 每页约 20 条帖子
 - [X 账号信息](https://okdata.online/zh/apis/x/users/get/)：$0.0025/条 · 每次最多 $0.25
 - [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/)：$0.0025/次 · 每页约 20 条帖子
-- [X 趋势](https://okdata.online/zh/apis/x/trends/list/)：$0.012/次 · 每页约 30 条榜单
 - [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list/)：$0.0035/次 · 每页约 35 条帖子
 - [X 帖子引用](https://okdata.online/zh/apis/x/posts/quotes/list/)：$0.00033/条 · 每次最多 $0.0066
 - [X 长文](https://okdata.online/zh/apis/x/posts/article/get/)：$0.0025/次
