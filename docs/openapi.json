@@ -9,7 +9,7 @@
       "currency": "USD"
     },
     "summary": "Public social data from 98 platforms, paid per call.",
-    "description": "914 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book 78bdfa7d91445421.",
+    "description": "915 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book 78bdfa7d91445421.",
     "contact": {
       "name": "okdata",
       "url": "https://okdata.online"
@@ -186307,6 +186307,198 @@
             "抖音粉丝兴趣话题",
             "粉丝爱看的话题",
             "抖音粉丝画像话题"
+          ]
+        },
+        "x-category": "social",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": null,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/douyin/list/user_fan_interest_accounts": {
+      "get": {
+        "operationId": "douyin_list_user_fan_interest_accounts",
+        "summary": "Accounts a Douyin account's fans also follow",
+        "description": "The accounts a Douyin account's fans also follow most, as Douyin's 热点宝 reads its audience: 20 accounts with ID (sec_uid), name, avatar, followers, likes and videos, and in ext the followers and likes they gained lately. An aggregate of the whole audience; no fan is named or listed.\n\nPrice: $0.0025 per call. 1,000 items take about 50 calls: $0.125. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "douyin"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": true,
+            "description": "The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link.",
+            "schema": {
+              "type": "string",
+              "description": "The account ID: the sec_uid (starts with MS4wLjAB), as douyin.users.get takes it, or the part after douyin.com/user/ in a profile link.",
+              "examples": [
+                "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"
+              ]
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "standard"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of account objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AccountListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "id": "MS4wLjABAAAAq8Xw2mKpT0",
+                        "url": "https://www.douyin.com/user/MS4wLjABAAAAq8Xw2mKpT0",
+                        "username": "qingzhuang_tubu",
+                        "name": "轻装徒步",
+                        "bio": "轻装，走远路。周更露营和徒步装备。",
+                        "avatar_url": "https://cdn.example.com/avatar/trailkit.jpg",
+                        "verified": true,
+                        "followers": 182300,
+                        "following": 312,
+                        "posts": 486,
+                        "likes": 2310000
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": null,
+                    "cursor_expires_at": null,
+                    "has_more": false,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "douyin.list.user_fan_interest_accounts",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.0025",
+                      "currency": "USD",
+                      "balance_after": "9.9975"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/douyin/users/fans/interest_accounts/list/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.0025",
+          "max_per_call": "0.0025",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.0025",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Accounts a Douyin account's fans also follow",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "douyin audience overlap",
+            "douyin fans also follow"
+          ],
+          "zh": [
+            "抖音粉丝还关注",
+            "粉丝重合账号",
+            "抖音粉丝画像账号"
           ]
         },
         "x-category": "social",

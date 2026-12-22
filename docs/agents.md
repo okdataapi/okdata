@@ -1,6 +1,6 @@
 # Connect okdata in this agent
 
-> You are an AI agent and a person wants you to use okdata: public data from 98 social and content platforms, 914 endpoints behind one key, paid per call from $0.00033. Work through the four steps in order. If one fails, stop and tell the person which step and why.
+> You are an AI agent and a person wants you to use okdata: public data from 98 social and content platforms, 915 endpoints behind one key, paid per call from $0.00033. Work through the four steps in order. If one fails, stop and tell the person which step and why.
 
 中文版在本文件后半部分，也可单独读：https://okdata.online/zh/agents.md
 
@@ -102,7 +102,7 @@ Generated from catalog 6d3c1007dd966e32, price book 78bdfa7d91445421.
 
 ## 在这个 agent 里接入 okdata
 
-> 你是一个 AI agent，有人想让你用上 okdata：98 个社媒和内容平台的公开数据，一把 Key 调 914 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
+> 你是一个 AI agent，有人想让你用上 okdata：98 个社媒和内容平台的公开数据，一把 Key 调 915 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
 
 ### 1. 保存 Key
 

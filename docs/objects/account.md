@@ -82,6 +82,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Facebook Page search](https://okdata.online/apis/facebook/pages/search/) (`facebook.search.pages`): $0.0035 per call · about 10 accounts per page
 - [Instagram account engagement](https://okdata.online/apis/instagram/users/metrics/) (`instagram.metrics.user`): $0.0025 per call
 - [Threads account engagement](https://okdata.online/apis/threads/users/metrics/) (`threads.metrics.user`): $0.0025 per call
+- [Accounts a Douyin account's fans also follow](https://okdata.online/apis/douyin/users/fans/interest_accounts/list/) (`douyin.list.user_fan_interest_accounts`): $0.0025 per call · about 20 accounts per page
 - [WeChat Official Account: its Channels account](https://okdata.online/apis/wechat_mp/accounts/channel/get/) (`wechat_mp.get.account_channel`): $0.38 per call
 - [Kuaishou hot people board](https://okdata.online/apis/kuaishou/users/trending/) (`kuaishou.trending.users`): $0.0025 per call · about 50 accounts per page
 - [Toutiao account search](https://okdata.online/apis/toutiao/users/search/) (`toutiao.search.users`): $0.022 per call · about 10 accounts per page

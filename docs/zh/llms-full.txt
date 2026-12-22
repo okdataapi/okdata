@@ -1,6 +1,6 @@
 # okdata：全部接口
 
-> 全部 914 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 915 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
 接口目录 6d3c1007dd966e32，价目表 78bdfa7d91445421。 English: https://okdata.online/llms-full.txt
 
@@ -76,6 +76,7 @@
 - [抖音推荐视频](https://okdata.online/zh/apis/douyin/videos/recommended/list.md) `GET /v1/douyin/list/recommended_videos` $0.0025/次 · 每页约 16 条帖子。抖音网页版首页或某个频道（美食、音乐、二次元、游戏、知识）推荐的视频，每翻一页换一批：文案、作者、点赞、评论、分享、收藏和发布时间。推荐不针对个人，是抖音给未登录访客看的内容。
 - [抖音巨量算数相似达人](https://okdata.online/zh/apis/douyin/index/creators/similar.md) `GET /v1/douyin/related/index_creators` $0.0035/次 · 每页约 20 位达人。按抖音数字 uid 取巨量算数给出的相似达人，最多 20 位，最像的在前：昵称、头像、账号 ID（sec_uid）和主页链接、抖音号、粉丝数和内容类目，获赞和作品数在 ext 里。
 - [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list.md) `GET /v1/douyin/list/user_fan_interest_topics` $0.0025/次 · 每页约 20 条结果。取一个抖音账号的粉丝近 3 天最爱看的话题，取自抖音热点宝的粉丝画像：20 个话题，带话题 ID、名称、总播放和投稿数，ext 里有平均每条播放、封面和创建时间。是整个粉丝群体的统计，不列出、也不含任何粉丝。
+- [抖音账号粉丝还关注的账号](https://okdata.online/zh/apis/douyin/users/fans/interest_accounts/list.md) `GET /v1/douyin/list/user_fan_interest_accounts` $0.0025/次 · 每页约 20 个账号。取一个抖音账号的粉丝还关注最多的账号，取自抖音热点宝的粉丝画像：20 个账号，带账号 ID（sec_uid）、昵称、头像、粉丝数、获赞数和作品数，ext 里有近期新增粉丝和新增点赞。是整个粉丝群体的统计，不列出、也不含任何粉丝。
 - [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list.md) `GET /v1/douyin/list/user_fan_interest_searches` $0.0025/次 · 每页约 100 条榜单。取一个抖音账号的粉丝近 3 天在抖音上搜得最多的词，取自热点宝的粉丝画像：最多 100 个搜索词，每个带热度。是整个粉丝群体的统计，不列出、也不含任何粉丝。
 - [抖音视频逐日数据](https://okdata.online/zh/apis/douyin/videos/history.md) `GET /v1/douyin/history/video` $0.007/次。按视频 ID 取一条抖音视频发布后前 30 天每天新增的数据（较新的视频取到报告已有的最近一天，通常是一两天前），取自巨量星图的视频报告：ext.days 里是每天的播放、有效播放、点赞、评论、分享、收藏和互动数（点赞、评论、分享之和），当天的互动率和完播率（小数），以及热度值。每天的数是当天新增的，当天有评论被删时评论数会是负数。published_at 是视频上传时间，由视频 ID 推出。不含视频的累计总数，总数用 douyin.videos.get 或 douyin.videos.metrics 取。
 - [抖音巨量算数视频数据](https://okdata.online/zh/apis/douyin/videos/index.md) `GET /v1/douyin/history/video_index` $0.0025/次。按视频 ID 和起止日期（最多 30 天）取一条抖音视频在巨量算数的数据：ext.days 是每天的指数、点赞、评论和分享，ext.totals 是这几天的合计，ext.compare 是它所在类目的视频、同一作者的视频和同样时长的视频中，这几项的最高值和平均值。指数是平台算出的分，不是次数。只有指数收录的视频（热门视频）有数据；视频在这几天没有任何数据时返回 not_found。指数晚两三天才出，还没出的日期为 null。published_at 是视频上传时间，由视频 ID 推出。

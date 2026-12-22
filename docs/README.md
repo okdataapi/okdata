@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-914 endpoints on 98 platforms take calls today, catalog revision 6d3c1007dd966e32, price book 78bdfa7d91445421. The 28 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+915 endpoints on 98 platforms take calls today, catalog revision 6d3c1007dd966e32, price book 78bdfa7d91445421. The 28 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -302,6 +302,7 @@
 | [Douyin recommended videos](apis/douyin/videos/recommended/list.md) | `douyin.list.recommended_videos` | $0.0025 per call · about 16 posts per page |
 | [Douyin index: creators like this one](apis/douyin/index/creators/similar.md) | `douyin.related.index_creators` | $0.0035 per call · about 20 creators per page |
 | [Hashtags a Douyin account's fans watch](apis/douyin/users/fans/interest_topics/list.md) | `douyin.list.user_fan_interest_topics` | $0.0025 per call · about 20 results per page |
+| [Accounts a Douyin account's fans also follow](apis/douyin/users/fans/interest_accounts/list.md) | `douyin.list.user_fan_interest_accounts` | $0.0025 per call · about 20 accounts per page |
 | [What a Douyin account's fans search](apis/douyin/users/fans/interest_searches/list.md) | `douyin.list.user_fan_interest_searches` | $0.0025 per call · about 100 board entries per page |
 | [Douyin video stats by day](apis/douyin/videos/history.md) | `douyin.history.video` | $0.007 per call |
 | [Douyin index: a video](apis/douyin/videos/index.md) | `douyin.history.video_index` | $0.0025 per call |
@@ -1502,6 +1503,7 @@
 | [抖音推荐视频](zh/apis/douyin/videos/recommended/list.md) | `douyin.list.recommended_videos` | $0.0025/次 · 每页约 16 条帖子 |
 | [抖音巨量算数相似达人](zh/apis/douyin/index/creators/similar.md) | `douyin.related.index_creators` | $0.0035/次 · 每页约 20 位达人 |
 | [抖音账号粉丝爱看的话题](zh/apis/douyin/users/fans/interest_topics/list.md) | `douyin.list.user_fan_interest_topics` | $0.0025/次 · 每页约 20 条结果 |
+| [抖音账号粉丝还关注的账号](zh/apis/douyin/users/fans/interest_accounts/list.md) | `douyin.list.user_fan_interest_accounts` | $0.0025/次 · 每页约 20 个账号 |
 | [抖音账号粉丝搜索的词](zh/apis/douyin/users/fans/interest_searches/list.md) | `douyin.list.user_fan_interest_searches` | $0.0025/次 · 每页约 100 条榜单 |
 | [抖音视频逐日数据](zh/apis/douyin/videos/history.md) | `douyin.history.video` | $0.007/次 |
 | [抖音巨量算数视频数据](zh/apis/douyin/videos/index.md) | `douyin.history.video_index` | $0.0025/次 |

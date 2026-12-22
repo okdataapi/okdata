@@ -272,6 +272,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin account's collections](https://okdata.online/apis/douyin/users/mixes/list/): $0.0025 per call · about 20 results per page
 - [Douyin recommended videos](https://okdata.online/apis/douyin/videos/recommended/list/): $0.0025 per call · about 16 posts per page
 - [Hashtags a Douyin account's fans watch](https://okdata.online/apis/douyin/users/fans/interest_topics/list/): $0.0025 per call · about 20 results per page
+- [Accounts a Douyin account's fans also follow](https://okdata.online/apis/douyin/users/fans/interest_accounts/list/): $0.0025 per call · about 20 accounts per page
 - [What a Douyin account's fans search](https://okdata.online/apis/douyin/users/fans/interest_searches/list/): $0.0025 per call · about 100 board entries per page
 - [Douyin video stats by day](https://okdata.online/apis/douyin/videos/history/): $0.007 per call
 - [Douyin index: a video](https://okdata.online/apis/douyin/videos/index/): $0.0025 per call

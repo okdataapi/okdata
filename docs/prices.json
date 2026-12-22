@@ -13950,6 +13950,22 @@
       "status": "preview"
     },
     {
+      "id": "douyin.list.user_fan_interest_accounts",
+      "platform": "douyin",
+      "method": "GET",
+      "path": "/v1/douyin/list/user_fan_interest_accounts",
+      "unit": "call",
+      "price": "0.0025",
+      "max_charge": "0.0025",
+      "page_size": 20,
+      "minimum": null,
+      "charge_when_empty": "0.0025",
+      "charge_when_not_found": "0",
+      "batch_max": null,
+      "per_1000_items": "0.125",
+      "status": "preview"
+    },
+    {
       "id": "douyin.list.user_fan_interest_searches",
       "platform": "douyin",
       "method": "GET",

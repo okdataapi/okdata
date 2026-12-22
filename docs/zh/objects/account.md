@@ -82,6 +82,7 @@
 - [Facebook 公共主页搜索](https://okdata.online/zh/apis/facebook/pages/search/) (`facebook.search.pages`): $0.0035/次 · 每页约 10 个账号
 - [Instagram 账号互动数据](https://okdata.online/zh/apis/instagram/users/metrics/) (`instagram.metrics.user`): $0.0025/次
 - [Threads 账号互动数据](https://okdata.online/zh/apis/threads/users/metrics/) (`threads.metrics.user`): $0.0025/次
+- [抖音账号粉丝还关注的账号](https://okdata.online/zh/apis/douyin/users/fans/interest_accounts/list/) (`douyin.list.user_fan_interest_accounts`): $0.0025/次 · 每页约 20 个账号
 - [公众号绑定的视频号](https://okdata.online/zh/apis/wechat_mp/accounts/channel/get/) (`wechat_mp.get.account_channel`): $0.38/次
 - [快手热搜人物榜](https://okdata.online/zh/apis/kuaishou/users/trending/) (`kuaishou.trending.users`): $0.0025/次 · 每页约 50 个账号
 - [头条号搜索](https://okdata.online/zh/apis/toutiao/users/search/) (`toutiao.search.users`): $0.022/次 · 每页约 10 个账号

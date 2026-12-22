@@ -277,6 +277,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音推荐视频](https://okdata.online/zh/apis/douyin/videos/recommended/list/)：$0.0025/次 · 每页约 16 条帖子
 - [抖音巨量算数相似达人](https://okdata.online/zh/apis/douyin/index/creators/similar/)：$0.0035/次 · 每页约 20 位达人
 - [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list/)：$0.0025/次 · 每页约 20 条结果
+- [抖音账号粉丝还关注的账号](https://okdata.online/zh/apis/douyin/users/fans/interest_accounts/list/)：$0.0025/次 · 每页约 20 个账号
 - [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list/)：$0.0025/次 · 每页约 100 条榜单
 - [抖音视频逐日数据](https://okdata.online/zh/apis/douyin/videos/history/)：$0.007/次
 - [抖音巨量算数视频数据](https://okdata.online/zh/apis/douyin/videos/index/)：$0.0025/次
