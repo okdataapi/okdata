@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/x/
 
-19 个接口，每次 $0.00033 到 $0.06。地区：海外。不需要X（推特）账号或 Cookie。
+20 个接口，每次 $0.00033 到 $0.06。地区：海外。不需要X（推特）账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -27,11 +27,12 @@
 | [X 视频转文字](https://okdata.online/zh/apis/x/posts/transcript/get/) | `x.get.post_transcript` | Transcript | $0.06/次 |
 | [X 账号媒体帖子](https://okdata.online/zh/apis/x/users/media/list/) | `x.users.media.list` | Post[] | $0.0035/次 · 每页约 20 条帖子 |
 | [X 账号回复](https://okdata.online/zh/apis/x/users/replies/list/) | `x.users.replies.list` | Post[] | $0.0035/次 · 每页约 20 条帖子 |
+| [X 列表资料](https://okdata.online/zh/apis/x/lists/get/) | `x.get.list` | Community | $0.035/次 |
 
 ## 适合做什么
 
-- 竞品监控: `x.get.post`, `x.get.user`, `x.list.user_posts`, `x.search.users`, `x.list.user_mentions`, `x.list.list_posts`, `x.list.user_reposts`, `x.get.user_live`, `x.users.media.list`, `x.users.replies.list`
-- 内容调研: `x.get.post`, `x.get.post_article`, `x.list.thread_posts`, `x.get.community`, `x.list.community_posts`, `x.search.communities`, `x.list.user_reposts`, `x.get.post_transcript`, `x.users.media.list`
+- 竞品监控: `x.get.post`, `x.get.user`, `x.list.user_posts`, `x.search.users`, `x.list.user_mentions`, `x.list.list_posts`, `x.list.user_reposts`, `x.get.user_live`, `x.users.media.list`, `x.users.replies.list`, `x.get.list`
+- 内容调研: `x.get.post`, `x.get.post_article`, `x.list.thread_posts`, `x.get.community`, `x.list.community_posts`, `x.search.communities`, `x.list.user_reposts`, `x.get.post_transcript`, `x.users.media.list`, `x.get.list`
 - 口碑分析: `x.search.posts`, `x.list.post_replies`, `x.list.post_quotes`, `x.list.user_mentions`, `x.list.community_posts`, `x.users.replies.list`
 - 热点研究: `x.search.posts`
 - 找博主: `x.get.user`, `x.search.users`, `x.search.communities`

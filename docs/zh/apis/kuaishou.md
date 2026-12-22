@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/kuaishou/
 
-16 个接口，每次 $0.0025 到 $0.06。地区：中国大陆。不需要快手账号或 Cookie。
+18 个接口，每次 $0.0025 到 $0.06。地区：中国大陆。不需要快手账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -24,13 +24,15 @@
 | [快手分类热榜](https://okdata.online/zh/apis/kuaishou/hotspots/list/) | `kuaishou.hotspots.list` | Trend[] | $0.0025/次 · 每页约 50 条榜单 |
 | [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/) | `kuaishou.brands.trending` | Trend[] | $0.0025/次 · 每页约 50 条榜单 |
 | [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/) | `kuaishou.music.trending` | Music[] | $0.0025/次 · 每页约 25 条结果 |
+| [快手直播搜索](https://okdata.online/zh/apis/kuaishou/live/search/) | `kuaishou.search.live_rooms` | LiveRoom[] | $0.022/次 · 每页约 10 条结果 |
+| [快手热搜人物榜](https://okdata.online/zh/apis/kuaishou/users/trending/) | `kuaishou.trending.users` | Account[] | $0.0025/次 · 每页约 50 个账号 |
 
 ## 适合做什么
 
 - 内容调研: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.video_transcript`, `kuaishou.get.video_media`, `kuaishou.music.trending`
-- 竞品监控: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.list.user_videos`, `kuaishou.live.users.get`, `kuaishou.brands.trending`
+- 竞品监控: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.list.user_videos`, `kuaishou.live.users.get`, `kuaishou.brands.trending`, `kuaishou.search.live_rooms`
 - 口碑分析: `kuaishou.list.video_comments`, `kuaishou.list.comment_replies`
-- 找博主: `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.live.rooms.trending`
-- 热点研究: `kuaishou.list.trends`, `kuaishou.live.rooms.trending`, `kuaishou.live.products.trending`, `kuaishou.hotspots.list`, `kuaishou.brands.trending`, `kuaishou.music.trending`
+- 找博主: `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.live.rooms.trending`, `kuaishou.search.live_rooms`, `kuaishou.trending.users`
+- 热点研究: `kuaishou.list.trends`, `kuaishou.live.rooms.trending`, `kuaishou.live.products.trending`, `kuaishou.hotspots.list`, `kuaishou.brands.trending`, `kuaishou.music.trending`, `kuaishou.trending.users`
 - 选品定价: `kuaishou.live.products.trending`
 - 视频转文字: `kuaishou.get.video_transcript`

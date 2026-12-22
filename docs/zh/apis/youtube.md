@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/youtube/
 
-15 个接口，每次 $0.0025 到 $0.005。地区：海外。不需要YouTube账号或 Cookie。
+19 个接口，每次 $0.0025 到 $0.005。地区：海外。不需要YouTube账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -23,12 +23,16 @@
 | [YouTube 播放列表视频](https://okdata.online/zh/apis/youtube/playlists/videos/list/) | `youtube.playlists.videos.list` | Post[] | $0.0025/次 · 每页约 100 条视频 |
 | [YouTube 相关视频](https://okdata.online/zh/apis/youtube/videos/related/list/) | `youtube.videos.related.list` | Post[] | $0.0025/次 · 每页约 20 条帖子 |
 | [YouTube 搜索联想词](https://okdata.online/zh/apis/youtube/suggestions/list/) | `youtube.suggestions.list` | Trend[] | $0.0025/次 · 每页约 14 条榜单 |
+| [YouTube 频道直播](https://okdata.online/zh/apis/youtube/channels/lives/list/) | `youtube.list.channel_lives` | Post[] | $0.0025/次 · 每页约 30 条帖子 |
+| [YouTube 频道帖子评论](https://okdata.online/zh/apis/youtube/posts/comments/list/) | `youtube.list.post_comments` | Comment[] | $0.0025/次 · 每页约 20 条评论 |
+| [YouTube 频道帖子评论回复](https://okdata.online/zh/apis/youtube/posts/comments/replies/list/) | `youtube.list.post_comment_replies` | Comment[] | $0.0025/次 · 每页约 10 条评论 |
+| [YouTube 推荐 Shorts](https://okdata.online/zh/apis/youtube/shorts/recommended/list/) | `youtube.list.recommended_shorts` | Post[] | $0.0025/次 · 每页约 10 条帖子 |
 
 ## 适合做什么
 
-- 内容调研: `youtube.search.videos`, `youtube.get.video_transcript`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.list.channel_videos`, `youtube.shorts.search`, `youtube.channels.playlists.list`, `youtube.playlists.videos.list`, `youtube.videos.related.list`, `youtube.suggestions.list`
-- 竞品监控: `youtube.get.video`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.get.channel`, `youtube.search.channels`, `youtube.list.channel_videos`, `youtube.channels.playlists.list`, `youtube.videos.related.list`
-- 口碑分析: `youtube.list.video_comments`, `youtube.list.comment_replies`
+- 内容调研: `youtube.search.videos`, `youtube.get.video_transcript`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.list.channel_videos`, `youtube.shorts.search`, `youtube.channels.playlists.list`, `youtube.playlists.videos.list`, `youtube.videos.related.list`, `youtube.suggestions.list`, `youtube.list.channel_lives`, `youtube.list.recommended_shorts`
+- 竞品监控: `youtube.get.video`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.get.channel`, `youtube.search.channels`, `youtube.list.channel_videos`, `youtube.channels.playlists.list`, `youtube.videos.related.list`, `youtube.list.channel_lives`
+- 口碑分析: `youtube.list.video_comments`, `youtube.list.comment_replies`, `youtube.list.post_comments`, `youtube.list.post_comment_replies`
 - 视频转文字: `youtube.get.video_transcript`
 - 找博主: `youtube.get.channel`, `youtube.search.channels`
-- 热点研究: `youtube.shorts.search`, `youtube.suggestions.list`
+- 热点研究: `youtube.shorts.search`, `youtube.suggestions.list`, `youtube.list.recommended_shorts`

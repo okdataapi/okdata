@@ -1,7 +1,7 @@
 # okdata: social data API for AI agents and code
 
 Public data from TikTok, YouTube, Instagram, X, Reddit, Amazon, RedNote (Xiaohongshu), Douyin, WeChat and more for AI
-agents and code: 841 endpoints on 98 platforms, one key, pay per call, no platform accounts or cookies.
+agents and code: 914 endpoints on 98 platforms, one key, pay per call, no platform accounts or cookies.
 
 [Website](https://okdata.online/?src=gh-okdata) · [Get a key with free trial credit](https://okdata.online/signup/?src=gh-okdata) · [Remote MCP](https://okdata.online/mcp/?src=gh-okdata) · [Prices](https://okdata.online/pricing/?src=gh-okdata)
 
@@ -14,7 +14,7 @@ agents and code: 841 endpoints on 98 platforms, one key, pay per call, no platfo
 [okdata](https://okdata.online/?src=gh-okdata) reads public data from TikTok, YouTube, Instagram, X, Reddit, Amazon, Bluesky, Telegram,
 the Meta and Google ad libraries, Xiaohongshu (RedNote), Douyin, WeChat (Official Accounts, Channels and Search), Kuaishou,
 Bilibili, Weibo and Zhihu: posts, accounts, comments, hot lists, transcripts, creators and ads.
-841 endpoints on 98 platforms, one key, one response shape. You pay per call or per item returned, from $0.00033,
+914 endpoints on 98 platforms, one key, one response shape. You pay per call or per item returned, from $0.00033,
 with no subscription; the balance never expires. No platform accounts, cookies or QR logins on your side.
 
 This repository holds the source of the two SDKs and the command line, and the documents agents read (one
@@ -157,36 +157,36 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 <!-- okdata:platforms:en:start -->
 | Platform | Endpoints | Price per call or item | What you get |
 |---|---|---|---|
-| [TikTok](docs/apis/tiktok.md) | 48 | $0.0025–$0.06 | Videos, accounts, comments and LIVE worldwide. |
-| [YouTube](docs/apis/youtube.md) | 15 | $0.0025–$0.005 | Videos, comments and transcripts. |
-| [Instagram](docs/apis/instagram.md) | 16 | $0.0025–$0.022 | Profiles, posts and reels, comments, hashtags and what a reel says. |
-| [X (Twitter)](docs/apis/x.md) | 19 | $0.00033–$0.06 | Posts, accounts, search and trends. |
-| [Reddit](docs/apis/reddit.md) | 13 | $0.0025–$0.005 | Posts, comments, communities, people and what is trending. |
+| [TikTok](docs/apis/tiktok.md) | 55 | $0.0025–$0.06 | Videos, accounts, comments and LIVE worldwide. |
+| [YouTube](docs/apis/youtube.md) | 19 | $0.0025–$0.005 | Videos, comments and transcripts. |
+| [Instagram](docs/apis/instagram.md) | 28 | $0.0025–$0.022 | Profiles, posts and reels, comments, hashtags and what a reel says. |
+| [X (Twitter)](docs/apis/x.md) | 20 | $0.00033–$0.06 | Posts, accounts, search and trends. |
+| [Reddit](docs/apis/reddit.md) | 19 | $0.0025–$0.005 | Posts, comments, communities, people and what is trending. |
 | [Meta Ad Library](docs/apis/meta.md) | 5 | $0.005 | Ads running on Facebook and Instagram, by keyword or advertiser. |
 | [Google](docs/apis/google.md) | 21 | $0.0035–$0.19 | Web search results, News, Images, Shopping and Maps places, and advertisers and their ads in the Ads Transparency Center. |
 | [Telegram](docs/apis/telegram.md) | 4 | $0.0025 | Public channels and their messages. |
 | [Douyin](docs/apis/douyin.md) | 77 | $0.0025–$0.06 | China’s TikTok: videos, accounts, comments, live rooms and the hot search board. |
-| [Xiaohongshu (RedNote)](docs/apis/xiaohongshu.md) | 36 | $0.016–$0.095 | Lifestyle notes, creators and what people search for. |
-| [WeChat Official Accounts](docs/apis/wechat_mp.md) | 14 | $0.022–$0.19 | Official Account articles and history, without a QR login. |
-| [Bilibili](docs/apis/bilibili.md) | 28 | $0.0025–$0.075 | Videos, comments, live rooms and the popular board. |
-| [Weibo](docs/apis/weibo.md) | 16 | $0.0025–$0.06 | Posts, accounts and the hot search list. |
-| [Kuaishou](docs/apis/kuaishou.md) | 16 | $0.0025–$0.06 | Videos, accounts, comments, live rooms and the hot list. |
-| [Zhihu](docs/apis/zhihu.md) | 21 | $0.0025–$0.06 | Questions and answers, articles, columns, people and the hot list. |
-| [WeChat Channels](docs/apis/wechat_channels.md) | 18 | $0.022–$0.19 | Channels videos, accounts, comments, live rooms and replays, without a QR login. |
+| [Xiaohongshu (RedNote)](docs/apis/xiaohongshu.md) | 40 | $0.016–$0.19 | Lifestyle notes, creators and what people search for. |
+| [WeChat Official Accounts](docs/apis/wechat_mp.md) | 15 | $0.022–$0.38 | Official Account articles and history, without a QR login. |
+| [Bilibili](docs/apis/bilibili.md) | 39 | $0.0025–$0.075 | Videos, comments, live rooms and the popular board. |
+| [Weibo](docs/apis/weibo.md) | 19 | $0.0025–$0.06 | Posts, accounts and the hot search list. |
+| [Kuaishou](docs/apis/kuaishou.md) | 18 | $0.0025–$0.06 | Videos, accounts, comments, live rooms and the hot list. |
+| [Zhihu](docs/apis/zhihu.md) | 26 | $0.0025–$0.06 | Questions and answers, articles, columns, people and the hot list. |
+| [WeChat Channels](docs/apis/wechat_channels.md) | 19 | $0.022–$0.19 | Channels videos, accounts, comments, live rooms and replays, without a QR login. |
 | [WeChat Search](docs/apis/wechat.md) | 5 | $0.022–$0.19 | WeChat Search across Official Account articles, Channels videos and mini programs. |
-| [Facebook](docs/apis/facebook.md) | 7 | $0.005–$0.075 | Public posts by keyword, a page's posts, and the comments and replies under a post. |
+| [Facebook](docs/apis/facebook.md) | 13 | $0.0025–$0.075 | Public posts by keyword, a page's posts, and the comments and replies under a post. |
 | [LinkedIn](docs/apis/linkedin.md) | 13 | $0.005–$0.12 | Job postings by keyword or company, company pages and their posts, and single public posts. |
-| [Threads](docs/apis/threads.md) | 8 | $0.0025–$0.005 | Top posts by keyword, single posts, an account's latest posts and the replies under a post. |
+| [Threads](docs/apis/threads.md) | 9 | $0.0025–$0.005 | Top posts by keyword, single posts, an account's latest posts and the replies under a post. |
 | [Pinterest](docs/apis/pinterest.md) | 40 | $0.0025–$0.095 | Visual ideas people save: pin search, a pin with its saves and the link it points to, and the pins on a board. |
 | [Flickr](docs/apis/flickr.md) | 3 | $0.005 | The photo-sharing community of photographers worldwide: photo search, a photo with its views, faves, tags and license, and an account's public photos. |
 | [Amazon](docs/apis/amazon.md) | 9 | $0.016–$0.035 | Product search, details, reviews and Best Sellers lists, in 22 Amazon stores. |
 | [AliExpress](docs/apis/aliexpress.md) | 2 | $0.0025 | Product search and buyer reviews, priced in US dollars. |
 | [Taobao & Tmall](docs/apis/taobao.md) | 8 | $0.035–$0.095 | Product search, details with SKUs, buyer reviews and a shop's products. |
-| [1688](docs/apis/alibaba_1688.md) | 41 | $0.0035–$0.06 | China's wholesale marketplace: offers, tiered prices, suppliers and buyer reviews. |
+| [1688](docs/apis/alibaba_1688.md) | 42 | $0.0035–$0.06 | China's wholesale marketplace: offers, tiered prices, suppliers and buyer reviews. |
 | [Xianyu (Goofish)](docs/apis/xianyu.md) | 4 | $0.005–$0.06 | Second-hand listings: search, asking prices and sellers. |
-| [JD.com](docs/apis/jd.md) | 7 | $0.007–$0.48 | Product search, details with variants, description images, prices and a shop's products. |
+| [JD.com](docs/apis/jd.md) | 11 | $0.005–$0.48 | Product search, details with variants, description images, prices and a shop's products. |
 | [Douyin Shop](docs/apis/douyin_shop.md) | 5 | $0.06–$0.095 | Affiliate-marketplace products with commission rates, sales, reviews and shops. |
-| [Toutiao](docs/apis/toutiao.md) | 8 | $0.0025–$0.06 | China’s news-feed app: full article text, videos, comments and creator accounts. |
+| [Toutiao](docs/apis/toutiao.md) | 12 | $0.0025–$0.06 | China’s news-feed app: full article text, videos, comments and creator accounts. |
 | [Xigua Video](docs/apis/xigua.md) | 6 | $0.0025–$0.06 | Longer videos from China: search, video stats, comments, creators and their uploads. |
 | [Baidu](docs/apis/baidu.md) | 4 | $0.0025–$0.075 | Baidu’s hot search: what China is searching for right now, with heat. |
 | [Bluesky](docs/apis/bluesky.md) | 5 | $0.0025 | The open social network: profiles, what an account posts, the replies under a post, and account search. |
@@ -293,7 +293,7 @@ Questions and bugs: open an issue. MIT licence. okdata is not affiliated with an
 
 [okdata](https://okdata.online/zh/?src=gh-okdata) 是给 AI 智能体和代码用的社媒数据接口：抖音、小红书、微信（公众号、视频号、搜一搜）、
 快手、B站、微博、知乎、TikTok、X、YouTube、Instagram、Reddit、Telegram，以及 Meta 和 Google 的广告库，
-能查公开的内容、账号、评论、热榜、字幕、达人和广告。98 个平台、841 个接口，一个 key，同一种返回结构。
+能查公开的内容、账号、评论、热榜、字幕、达人和广告。98 个平台、914 个接口，一个 key，同一种返回结构。
 按次或按返回条数付费，最低 $0.00033，不用订阅，余额不过期。你这边不需要平台账号、Cookie，也不用扫码。
 
 这个仓库放的是两个 SDK 和命令行工具的源码，以及给智能体读的文档（每个接口一页中英文 Markdown、`llms.txt`、
@@ -376,35 +376,35 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 | 平台 | 接口数 | 单价 | 能查什么 |
 |---|---|---|---|
 | [抖音](docs/zh/apis/douyin.md) | 77 | $0.0025–$0.06 | 视频、账号、评论、直播和热搜榜。 |
-| [小红书](docs/zh/apis/xiaohongshu.md) | 36 | $0.016–$0.095 | 笔记、博主和大家在搜什么。 |
-| [微信公众号](docs/zh/apis/wechat_mp.md) | 14 | $0.022–$0.19 | 公众号文章和历史文章，不用扫码。 |
-| [B站](docs/zh/apis/bilibili.md) | 28 | $0.0025–$0.075 | 视频、评论、直播和热门榜。 |
-| [微博](docs/zh/apis/weibo.md) | 16 | $0.0025–$0.06 | 微博、账号和热搜。 |
-| [TikTok](docs/zh/apis/tiktok.md) | 48 | $0.0025–$0.06 | 全球的视频、账号、评论和直播。 |
-| [X（推特）](docs/zh/apis/x.md) | 19 | $0.00033–$0.06 | 帖子、账号、搜索和趋势。 |
-| [YouTube](docs/zh/apis/youtube.md) | 15 | $0.0025–$0.005 | 视频、评论和字幕。 |
+| [小红书](docs/zh/apis/xiaohongshu.md) | 40 | $0.016–$0.19 | 笔记、博主和大家在搜什么。 |
+| [微信公众号](docs/zh/apis/wechat_mp.md) | 15 | $0.022–$0.38 | 公众号文章和历史文章，不用扫码。 |
+| [B站](docs/zh/apis/bilibili.md) | 39 | $0.0025–$0.075 | 视频、评论、直播和热门榜。 |
+| [微博](docs/zh/apis/weibo.md) | 19 | $0.0025–$0.06 | 微博、账号和热搜。 |
+| [TikTok](docs/zh/apis/tiktok.md) | 55 | $0.0025–$0.06 | 全球的视频、账号、评论和直播。 |
+| [X（推特）](docs/zh/apis/x.md) | 20 | $0.00033–$0.06 | 帖子、账号、搜索和趋势。 |
+| [YouTube](docs/zh/apis/youtube.md) | 19 | $0.0025–$0.005 | 视频、评论和字幕。 |
 | [Meta 广告库](docs/zh/apis/meta.md) | 5 | $0.005 | Facebook 和 Instagram 上在投的广告，按关键词或广告主查。 |
 | [Google](docs/zh/apis/google.md) | 21 | $0.0035–$0.19 | 网页搜索结果、新闻、图片、购物和地图商户，以及广告透明中心里的广告主和广告。 |
-| [Instagram](docs/zh/apis/instagram.md) | 16 | $0.0025–$0.022 | 账号、帖子和 Reels、评论、话题，以及 Reel 里说了什么。 |
-| [Reddit](docs/zh/apis/reddit.md) | 13 | $0.0025–$0.005 | 帖子、评论、社区、用户和正在热的内容。 |
-| [快手](docs/zh/apis/kuaishou.md) | 16 | $0.0025–$0.06 | 视频、账号、评论、直播和热榜。 |
-| [知乎](docs/zh/apis/zhihu.md) | 21 | $0.0025–$0.06 | 问题和回答、文章、专栏、用户和热榜。 |
-| [微信视频号](docs/zh/apis/wechat_channels.md) | 18 | $0.022–$0.19 | 视频号的视频、账号、评论、直播和回放，不用扫码。 |
+| [Instagram](docs/zh/apis/instagram.md) | 28 | $0.0025–$0.022 | 账号、帖子和 Reels、评论、话题，以及 Reel 里说了什么。 |
+| [Reddit](docs/zh/apis/reddit.md) | 19 | $0.0025–$0.005 | 帖子、评论、社区、用户和正在热的内容。 |
+| [快手](docs/zh/apis/kuaishou.md) | 18 | $0.0025–$0.06 | 视频、账号、评论、直播和热榜。 |
+| [知乎](docs/zh/apis/zhihu.md) | 26 | $0.0025–$0.06 | 问题和回答、文章、专栏、用户和热榜。 |
+| [微信视频号](docs/zh/apis/wechat_channels.md) | 19 | $0.022–$0.19 | 视频号的视频、账号、评论、直播和回放，不用扫码。 |
 | [微信搜一搜](docs/zh/apis/wechat.md) | 5 | $0.022–$0.19 | 微信搜一搜：公众号文章、视频号视频和小程序。 |
-| [Facebook](docs/zh/apis/facebook.md) | 7 | $0.005–$0.075 | 按关键词搜公开帖子、主页帖子，以及帖子下的评论和回复。 |
+| [Facebook](docs/zh/apis/facebook.md) | 13 | $0.0025–$0.075 | 按关键词搜公开帖子、主页帖子，以及帖子下的评论和回复。 |
 | [LinkedIn](docs/zh/apis/linkedin.md) | 13 | $0.005–$0.12 | 按关键词或公司查招聘职位，公司主页和公司动态，以及单条公开帖子。 |
-| [Threads](docs/zh/apis/threads.md) | 8 | $0.0025–$0.005 | 按关键词搜热门帖子、单条帖子、账号最新帖子和帖子下的回复。 |
+| [Threads](docs/zh/apis/threads.md) | 9 | $0.0025–$0.005 | 按关键词搜热门帖子、单条帖子、账号最新帖子和帖子下的回复。 |
 | [Telegram](docs/zh/apis/telegram.md) | 4 | $0.0025 | 公开频道和频道消息。 |
 | [Pinterest](docs/zh/apis/pinterest.md) | 40 | $0.0025–$0.095 | 大家收藏灵感图片的平台：Pin 搜索、带收藏数和外链的 Pin 详情，以及画板里的 Pin。 |
 | [Flickr](docs/zh/apis/flickr.md) | 3 | $0.005 | 全球摄影爱好者的照片分享社区：照片搜索、带浏览数、收藏数、标签和版权协议的照片详情，以及账号公开发布的照片。 |
 | [亚马逊](docs/zh/apis/amazon.md) | 9 | $0.016–$0.035 | 22 个国家站点的商品搜索、详情、评论和畅销榜。 |
 | [速卖通](docs/zh/apis/aliexpress.md) | 2 | $0.0025 | 商品搜索和买家评价，价格以美元计。 |
 | [淘宝天猫](docs/zh/apis/taobao.md) | 8 | $0.035–$0.095 | 商品搜索、带 SKU 的详情、买家评价和店铺商品。 |
-| [1688](docs/zh/apis/alibaba_1688.md) | 41 | $0.0035–$0.06 | 批发货源：商品、阶梯价、供应商和采购商评价。 |
+| [1688](docs/zh/apis/alibaba_1688.md) | 42 | $0.0035–$0.06 | 批发货源：商品、阶梯价、供应商和采购商评价。 |
 | [闲鱼](docs/zh/apis/xianyu.md) | 4 | $0.005–$0.06 | 二手商品：搜索、标价和卖家。 |
-| [京东](docs/zh/apis/jd.md) | 7 | $0.007–$0.48 | 商品搜索、带规格的详情、详情图、查价和店铺商品。 |
+| [京东](docs/zh/apis/jd.md) | 11 | $0.005–$0.48 | 商品搜索、带规格的详情、详情图、查价和店铺商品。 |
 | [抖音电商](docs/zh/apis/douyin_shop.md) | 5 | $0.06–$0.095 | 精选联盟商品和佣金比例、销量、评价和店铺。 |
-| [今日头条](docs/zh/apis/toutiao.md) | 8 | $0.0025–$0.06 | 头条文章全文、视频、评论和头条号资料。 |
+| [今日头条](docs/zh/apis/toutiao.md) | 12 | $0.0025–$0.06 | 头条文章全文、视频、评论和头条号资料。 |
 | [西瓜视频](docs/zh/apis/xigua.md) | 6 | $0.0025–$0.06 | 西瓜视频的搜索、视频数据、评论、创作者资料和作品列表。 |
 | [百度](docs/zh/apis/baidu.md) | 4 | $0.0025–$0.075 | 百度热搜：全国网民当下在搜什么，带热度。 |
 | [Bluesky](docs/zh/apis/bluesky.md) | 5 | $0.0025 | Bluesky 上的公开账号、发帖和帖子下的回复，也能按关键词找人。 |

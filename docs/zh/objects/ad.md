@@ -49,3 +49,4 @@
 - [Google 下架广告](https://okdata.online/zh/apis/google/ads/removed/list/) (`google.list.removed_ads`): $0.19/次 · 每页约 100 条广告
 - [Google 下架广告详情](https://okdata.online/zh/apis/google/ads/removed/get/) (`google.get.removed_ad`): $0.035/次
 - [Google 选举广告](https://okdata.online/zh/apis/google/ads/political/list/) (`google.list.political_ads`): $0.016/次 · 每页约 100 条广告
+- [TikTok 热门广告逐秒分析](https://okdata.online/zh/apis/tiktok/creative_center/ads/metrics/) (`tiktok.metrics.creative_center_ad`): $0.0025/次

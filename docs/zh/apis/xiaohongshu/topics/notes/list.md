@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/xiaohongshu/list/topic_notes`
 - **ID**：`xiaohongshu.list.topic_notes`
-- **价格**：$0.035/次 · 每页约 16 篇笔记
-- **返回**：一页约 16 篇笔记（`data.items`，Post 对象）
+- **价格**：$0.035/次 · 每页约 10 篇笔记
+- **返回**：一页约 10 篇笔记（`data.items`，Post 对象）
 - **状态**：预览
 - **适合**：热点研究、内容调研
 
 ## 价格
 
-每次调用 $0.035，返回一页，约 16 篇笔记。抓 1,000 篇笔记大约要 63 次调用，合计 $2.205。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 10 篇笔记。抓 1,000 篇笔记大约要 100 次调用，合计 $3.50。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -189,7 +189,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 小红书话题笔记接口多少钱？
 
-每次调用 $0.035，返回一页，约 16 篇笔记。抓 1,000 篇笔记大约要 63 次调用，合计 $2.205。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.035，返回一页，约 10 篇笔记。抓 1,000 篇笔记大约要 100 次调用，合计 $3.50。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
@@ -244,3 +244,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [小红书视频画面文字](https://okdata.online/zh/apis/xiaohongshu/videos/screen_text/get/)：$0.06/次
 - [小红书图文笔记图片地址](https://okdata.online/zh/apis/xiaohongshu/notes/media/get/)：$0.06/次
 - [小红书视频笔记文件地址](https://okdata.online/zh/apis/xiaohongshu/videos/media/get/)：$0.06/次
+- [小红书首页推荐](https://okdata.online/zh/apis/xiaohongshu/home/notes/list/)：$0.022/次 · 每页约 20 篇笔记
+- [小红书蒲公英直播带货博主](https://okdata.online/zh/apis/xiaohongshu/pgy/live_creators/search/)：$0.045/次 · 每页约 20 位达人
+- [小红书问点点 AI 回答](https://okdata.online/zh/apis/xiaohongshu/ai_answers/get/)：$0.19/次
+- [小红书商城商品评价概览](https://okdata.online/zh/apis/xiaohongshu/shop/products/review_summary/get/)：$0.022/次

@@ -184,3 +184,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Reddit video transcript](https://okdata.online/apis/reddit/posts/transcript/get/): $0.005 per call
 - [Reddit search inside a community](https://okdata.online/apis/reddit/subreddits/posts/search/): $0.005 per call · about 10 posts per page
 - [Reddit user comments](https://okdata.online/apis/reddit/users/comments/list/): $0.0025 per call · about 25 comments per page
+- [Reddit comment replies](https://okdata.online/apis/reddit/comments/replies/list/): $0.0025 per call · about 10 comments per page
+- [Reddit News and Games feeds](https://okdata.online/apis/reddit/feeds/posts/list/): $0.0025 per call · about 25 posts per page
+- [Reddit community highlights](https://okdata.online/apis/reddit/subreddits/highlights/list/): $0.0025 per call · about 4 posts per page
+- [Reddit Explore topics](https://okdata.online/apis/reddit/topics/list/): $0.0025 per call · about 26 results per page
+- [Reddit communities in a topic](https://okdata.online/apis/reddit/topics/subreddits/list/): $0.0025 per call · about 100 accounts per page
+- [Reddit search suggestions](https://okdata.online/apis/reddit/suggestions/list/): $0.0025 per call · about 5 board entries per page

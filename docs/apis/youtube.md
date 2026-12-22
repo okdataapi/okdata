@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/youtube/
 
-15 endpoints, $0.0025 to $0.005 per call. Region: Global. No YouTube login or cookies needed.
+19 endpoints, $0.0025 to $0.005 per call. Region: Global. No YouTube login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -23,12 +23,16 @@ Canonical page: https://okdata.online/apis/youtube/
 | [YouTube playlist videos](https://okdata.online/apis/youtube/playlists/videos/list/) | `youtube.playlists.videos.list` | Post[] | $0.0025 per call · about 100 videos per page |
 | [YouTube related videos](https://okdata.online/apis/youtube/videos/related/list/) | `youtube.videos.related.list` | Post[] | $0.0025 per call · about 20 posts per page |
 | [YouTube search suggestions](https://okdata.online/apis/youtube/suggestions/list/) | `youtube.suggestions.list` | Trend[] | $0.0025 per call · about 14 board entries per page |
+| [YouTube channel live streams](https://okdata.online/apis/youtube/channels/lives/list/) | `youtube.list.channel_lives` | Post[] | $0.0025 per call · about 30 posts per page |
+| [YouTube channel post comments](https://okdata.online/apis/youtube/posts/comments/list/) | `youtube.list.post_comments` | Comment[] | $0.0025 per call · about 20 comments per page |
+| [YouTube channel post comment replies](https://okdata.online/apis/youtube/posts/comments/replies/list/) | `youtube.list.post_comment_replies` | Comment[] | $0.0025 per call · about 10 comments per page |
+| [YouTube recommended Shorts](https://okdata.online/apis/youtube/shorts/recommended/list/) | `youtube.list.recommended_shorts` | Post[] | $0.0025 per call · about 10 posts per page |
 
 ## Good for
 
-- Content research: `youtube.search.videos`, `youtube.get.video_transcript`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.list.channel_videos`, `youtube.shorts.search`, `youtube.channels.playlists.list`, `youtube.playlists.videos.list`, `youtube.videos.related.list`, `youtube.suggestions.list`
-- Competitor monitoring: `youtube.get.video`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.get.channel`, `youtube.search.channels`, `youtube.list.channel_videos`, `youtube.channels.playlists.list`, `youtube.videos.related.list`
-- Word of mouth: `youtube.list.video_comments`, `youtube.list.comment_replies`
+- Content research: `youtube.search.videos`, `youtube.get.video_transcript`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.list.channel_videos`, `youtube.shorts.search`, `youtube.channels.playlists.list`, `youtube.playlists.videos.list`, `youtube.videos.related.list`, `youtube.suggestions.list`, `youtube.list.channel_lives`, `youtube.list.recommended_shorts`
+- Competitor monitoring: `youtube.get.video`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.get.channel`, `youtube.search.channels`, `youtube.list.channel_videos`, `youtube.channels.playlists.list`, `youtube.videos.related.list`, `youtube.list.channel_lives`
+- Word of mouth: `youtube.list.video_comments`, `youtube.list.comment_replies`, `youtube.list.post_comments`, `youtube.list.post_comment_replies`
 - Transcripts: `youtube.get.video_transcript`
 - Creator discovery: `youtube.get.channel`, `youtube.search.channels`
-- Trend research: `youtube.shorts.search`, `youtube.suggestions.list`
+- Trend research: `youtube.shorts.search`, `youtube.suggestions.list`, `youtube.list.recommended_shorts`

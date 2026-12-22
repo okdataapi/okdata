@@ -35,3 +35,4 @@
 - [TikTok 音乐榜](https://okdata.online/zh/apis/tiktok/trends/music/list/) (`tiktok.trends.music.list`): $0.0025/次 · 每页约 10 条结果
 - [TikTok 音乐搜索](https://okdata.online/zh/apis/tiktok/music/search/) (`tiktok.music.search`): $0.0025/次 · 每页约 30 条结果
 - [TikTok 音乐详情](https://okdata.online/zh/apis/tiktok/music/get/) (`tiktok.get.music`): $0.0025/次
+- [Instagram 音乐搜索](https://okdata.online/zh/apis/instagram/music/search/) (`instagram.search.music`): $0.005/次 · 每页约 10 条结果

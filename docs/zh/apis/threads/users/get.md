@@ -179,3 +179,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Threads 账号搜索](https://okdata.online/zh/apis/threads/users/search/)：$0.005/次 · 每页约 20 个账号
 - [Threads 热门话题](https://okdata.online/zh/apis/threads/trends/list/)：$0.0025/次 · 每页约 15 条榜单
 - [Threads 话题帖子](https://okdata.online/zh/apis/threads/topics/posts/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Threads 账号互动数据](https://okdata.online/zh/apis/threads/users/metrics/)：$0.0025/次

@@ -78,3 +78,10 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pinterest account](https://okdata.online/apis/pinterest/users/get/) (`pinterest.get.user`): $0.0035 per call
 - [Pinterest account search](https://okdata.online/apis/pinterest/users/search/) (`pinterest.search.users`): $0.06 per call · about 50 accounts per page
 - [TikTok account milestones](https://okdata.online/apis/tiktok/users/milestones/get/) (`tiktok.history.user_milestones`): $0.0025 per call
+- [Reddit communities in a topic](https://okdata.online/apis/reddit/topics/subreddits/list/) (`reddit.list.topic_subreddits`): $0.0025 per call · about 100 accounts per page
+- [Facebook Page search](https://okdata.online/apis/facebook/pages/search/) (`facebook.search.pages`): $0.0035 per call · about 10 accounts per page
+- [Instagram account engagement](https://okdata.online/apis/instagram/users/metrics/) (`instagram.metrics.user`): $0.0025 per call
+- [Threads account engagement](https://okdata.online/apis/threads/users/metrics/) (`threads.metrics.user`): $0.0025 per call
+- [WeChat Official Account: its Channels account](https://okdata.online/apis/wechat_mp/accounts/channel/get/) (`wechat_mp.get.account_channel`): $0.38 per call
+- [Kuaishou hot people board](https://okdata.online/apis/kuaishou/users/trending/) (`kuaishou.trending.users`): $0.0025 per call · about 50 accounts per page
+- [Toutiao account search](https://okdata.online/apis/toutiao/users/search/) (`toutiao.search.users`): $0.022 per call · about 10 accounts per page

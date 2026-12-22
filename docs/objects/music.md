@@ -35,3 +35,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [TikTok music chart](https://okdata.online/apis/tiktok/trends/music/list/) (`tiktok.trends.music.list`): $0.0025 per call · about 10 results per page
 - [TikTok music search](https://okdata.online/apis/tiktok/music/search/) (`tiktok.music.search`): $0.0025 per call · about 30 results per page
 - [TikTok music detail](https://okdata.online/apis/tiktok/music/get/) (`tiktok.get.music`): $0.0025 per call
+- [Instagram music search](https://okdata.online/apis/instagram/music/search/) (`instagram.search.music`): $0.005 per call · about 10 results per page

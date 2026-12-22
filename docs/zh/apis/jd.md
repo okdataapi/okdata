@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/jd/
 
-7 个接口，每次 $0.007 到 $0.48。地区：中国大陆。不需要京东账号或 Cookie。
+11 个接口，每次 $0.005 到 $0.48。地区：中国大陆。不需要京东账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -15,9 +15,14 @@
 | [京东店铺商品](https://okdata.online/zh/apis/jd/shops/products/list/) | `jd.shops.products.list` | Product[] | $0.075/次 · 每页约 24 个商品 |
 | [京东热搜词](https://okdata.online/zh/apis/jd/trends/list/) | `jd.list.trends` | Trend[] | $0.007/次 · 每页约 14 条榜单 |
 | [京东商品类目](https://okdata.online/zh/apis/jd/categories/list/) | `jd.list.categories` | ProductCategory[] | $0.007/次 · 每页约 233 条结果 |
+| [京东店铺信息](https://okdata.online/zh/apis/jd/shops/get/) | `jd.get.shop` | Shop | $0.005/次 |
+| [京东商品问答](https://okdata.online/zh/apis/jd/products/questions/list/) | `jd.list.product_questions` | Comment[] | $0.005/次 · 每页约 10 条评论 |
+| [京东问题的全部回答](https://okdata.online/zh/apis/jd/questions/answers/list/) | `jd.list.question_answers` | Comment[] | $0.005/次 · 每页约 10 条评论 |
+| [京东商品评价概览](https://okdata.online/zh/apis/jd/products/review_summary/get/) | `jd.get.product_review_summary` | ReviewSummary | $0.035/次 |
 
 ## 适合做什么
 
-- 选品定价: `jd.products.search`, `jd.products.get`, `jd.products.description.get`, `jd.products.prices.get`, `jd.shops.products.list`, `jd.list.trends`, `jd.list.categories`
-- 竞品监控: `jd.products.search`, `jd.products.get`, `jd.products.prices.get`, `jd.shops.products.list`
+- 选品定价: `jd.products.search`, `jd.products.get`, `jd.products.description.get`, `jd.products.prices.get`, `jd.shops.products.list`, `jd.list.trends`, `jd.list.categories`, `jd.get.shop`, `jd.list.product_questions`, `jd.list.question_answers`, `jd.get.product_review_summary`
+- 竞品监控: `jd.products.search`, `jd.products.get`, `jd.products.prices.get`, `jd.shops.products.list`, `jd.get.shop`
 - 热点研究: `jd.list.trends`
+- 口碑分析: `jd.list.product_questions`, `jd.list.question_answers`, `jd.get.product_review_summary`

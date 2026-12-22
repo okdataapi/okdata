@@ -98,7 +98,7 @@
 - [抖音巨量算数关键词热门视频](https://okdata.online/zh/apis/douyin/index/videos/search/) (`douyin.search.index_videos`): $0.0025/次 · 每页约 20 条视频
 - [抖音星图视频数据报告](https://okdata.online/zh/apis/douyin/xingtu/videos/get/) (`douyin.get.xingtu_video`): $0.005/次
 - [小红书图片搜索](https://okdata.online/zh/apis/xiaohongshu/images/search/) (`xiaohongshu.search.images`): $0.022/次 · 每页约 20 条帖子
-- [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list/) (`xiaohongshu.list.topic_notes`): $0.035/次 · 每页约 16 篇笔记
+- [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list/) (`xiaohongshu.list.topic_notes`): $0.035/次 · 每页约 10 篇笔记
 - [小红书视频笔记详情（视频地址）](https://okdata.online/zh/apis/xiaohongshu/videos/get/) (`xiaohongshu.get.video`): $0.06/次
 - [小红书蒲公英内容广场热门笔记](https://okdata.online/zh/apis/xiaohongshu/pgy/notes/trending/) (`xiaohongshu.trending.pgy_notes`): $0.045/次 · 每页约 34 篇笔记
 - [微博详情](https://okdata.online/zh/apis/weibo/posts/get/) (`weibo.get.post`): $0.0025/次
@@ -289,6 +289,26 @@
 - [大众点评探店笔记](https://okdata.online/zh/apis/dianping/notes/get/) (`dianping.get.note`): $0.035/次
 - [TikTok 视频逐日数据](https://okdata.online/zh/apis/tiktok/videos/metrics/) (`tiktok.metrics.video`): $0.0025/次
 - [TikTok 视频刷量检测](https://okdata.online/zh/apis/tiktok/videos/fake_views/get/) (`tiktok.get.video_fake_views`): $0.022/次
+- [YouTube 频道直播](https://okdata.online/zh/apis/youtube/channels/lives/list/) (`youtube.list.channel_lives`): $0.0025/次 · 每页约 30 条帖子
+- [YouTube 推荐 Shorts](https://okdata.online/zh/apis/youtube/shorts/recommended/list/) (`youtube.list.recommended_shorts`): $0.0025/次 · 每页约 10 条帖子
+- [Reddit 新闻和游戏频道](https://okdata.online/zh/apis/reddit/feeds/posts/list/) (`reddit.list.feed_posts`): $0.0025/次 · 每页约 25 条帖子
+- [Reddit 社区置顶帖](https://okdata.online/zh/apis/reddit/subreddits/highlights/list/) (`reddit.list.subreddit_highlights`): $0.0025/次 · 每页约 4 条帖子
+- [Instagram 同音乐 Reels](https://okdata.online/zh/apis/instagram/music/reels/list/) (`instagram.list.audio_reels`): $0.0025/次 · 每页约 12 条帖子
+- [Instagram 推荐 Reels](https://okdata.online/zh/apis/instagram/reels/recommended/list/) (`instagram.list.recommended_reels`): $0.0025/次 · 每页约 10 条帖子
+- [Instagram 账号转发](https://okdata.online/zh/apis/instagram/users/reposts/list/) (`instagram.list.user_reposts`): $0.0025/次 · 每页约 12 条帖子
+- [Instagram 精选里的快拍](https://okdata.online/zh/apis/instagram/highlights/stories/list/) (`instagram.list.highlight_stories`): $0.0025/次 · 每页约 10 条帖子
+- [Instagram 探索页内容](https://okdata.online/zh/apis/instagram/explore/posts/list/) (`instagram.list.explore_posts`): $0.0025/次 · 每页约 12 条帖子
+- [TikTok 热门视频榜（美国）](https://okdata.online/zh/apis/tiktok/creative_center/videos/trending/) (`tiktok.trending.creative_center_videos`): $0.0025/次 · 每页约 50 条视频
 - [抖音推荐视频](https://okdata.online/zh/apis/douyin/videos/recommended/list/) (`douyin.list.recommended_videos`): $0.0025/次 · 每页约 16 条帖子
 - [抖音视频逐日数据](https://okdata.online/zh/apis/douyin/videos/history/) (`douyin.history.video`): $0.007/次
 - [抖音巨量算数视频数据](https://okdata.online/zh/apis/douyin/videos/index/) (`douyin.history.video_index`): $0.0025/次
+- [视频号号内搜索](https://okdata.online/zh/apis/wechat_channels/users/videos/search/) (`wechat_channels.search.user_videos`): $0.022/次 · 每页约 20 条视频
+- [B 站 UP 主动态](https://okdata.online/zh/apis/bilibili/users/dynamics/list/) (`bilibili.list.user_dynamics`): $0.0025/次 · 每页约 12 条帖子
+- [B 站花火视频榜](https://okdata.online/zh/apis/bilibili/huahuo/videos/trending/) (`bilibili.trending.huahuo_videos`): $0.016/次 · 每页约 15 条视频
+- [小红书首页推荐](https://okdata.online/zh/apis/xiaohongshu/home/notes/list/) (`xiaohongshu.list.home_notes`): $0.022/次 · 每页约 20 篇笔记
+- [微博账号内搜索](https://okdata.online/zh/apis/weibo/users/posts/search/) (`weibo.search.user_posts`): $0.0025/次 · 每页约 48 条帖子
+- [微博热门榜](https://okdata.online/zh/apis/weibo/posts/trending/) (`weibo.trending.posts`): $0.0025/次 · 每页约 20 条帖子
+- [微博用户文章](https://okdata.online/zh/apis/weibo/users/articles/list/) (`weibo.list.user_articles`): $0.0025/次 · 每页约 10 篇文章
+- [今日头条搜索](https://okdata.online/zh/apis/toutiao/posts/search/) (`toutiao.search.posts`): $0.022/次 · 每页约 10 条帖子
+- [头条号发布的内容](https://okdata.online/zh/apis/toutiao/users/posts/list/) (`toutiao.list.user_posts`): $0.0025/次 · 每页约 20 条帖子
+- [头条号内搜索](https://okdata.online/zh/apis/toutiao/users/posts/search/) (`toutiao.search.user_posts`): $0.0025/次 · 每页约 20 条帖子

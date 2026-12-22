@@ -223,3 +223,15 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Instagram 地点详情](https://okdata.online/zh/apis/instagram/locations/get/)：$0.0025/次
 - [Instagram 相似账号](https://okdata.online/zh/apis/instagram/users/related/)：$0.005/次 · 每页约 80 个账号
 - [Instagram 账号被标记的帖子](https://okdata.online/zh/apis/instagram/users/tagged_posts/list/)：$0.005/次 · 每页约 20 条帖子
+- [Instagram 同音乐 Reels](https://okdata.online/zh/apis/instagram/music/reels/list/)：$0.0025/次 · 每页约 12 条帖子
+- [Instagram 推荐 Reels](https://okdata.online/zh/apis/instagram/reels/recommended/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Instagram 账号转发](https://okdata.online/zh/apis/instagram/users/reposts/list/)：$0.0025/次 · 每页约 12 条帖子
+- [Instagram 精选快拍](https://okdata.online/zh/apis/instagram/users/highlights/list/)：$0.0035/次 · 每页约 10 条结果
+- [Instagram 精选里的快拍](https://okdata.online/zh/apis/instagram/highlights/stories/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Instagram 国家下的城市](https://okdata.online/zh/apis/instagram/cities/list/)：$0.0025/次 · 每页约 96 条结果
+- [Instagram 城市里的地点](https://okdata.online/zh/apis/instagram/cities/locations/list/)：$0.0025/次 · 每页约 96 条结果
+- [Instagram 附近的地点](https://okdata.online/zh/apis/instagram/locations/related/)：$0.0025/次 · 每页约 20 条结果
+- [Instagram 地点搜索](https://okdata.online/zh/apis/instagram/locations/search/)：$0.005/次 · 每页约 30 条结果
+- [Instagram 音乐搜索](https://okdata.online/zh/apis/instagram/music/search/)：$0.005/次 · 每页约 10 条结果
+- [Instagram 探索页内容](https://okdata.online/zh/apis/instagram/explore/posts/list/)：$0.0025/次 · 每页约 12 条帖子
+- [Instagram 账号互动数据](https://okdata.online/zh/apis/instagram/users/metrics/)：$0.0025/次

@@ -40,3 +40,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Alibaba.com top suppliers in a category](https://okdata.online/apis/alibaba_intl/suppliers/top/list/) (`alibaba_intl.list.top_suppliers`): $0.06 per call · about 20 results per page
 - [Alibaba.com supplier profile](https://okdata.online/apis/alibaba_intl/suppliers/get/) (`alibaba_intl.get.supplier`): $0.0025 per call
 - [Pinduoduo shop details](https://okdata.online/apis/pinduoduo/shops/get/) (`pinduoduo.get.shop`): $0.012 per call
+- [JD.com shop](https://okdata.online/apis/jd/shops/get/) (`jd.get.shop`): $0.005 per call

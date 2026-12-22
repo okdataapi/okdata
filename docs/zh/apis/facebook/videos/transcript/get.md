@@ -175,3 +175,9 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Facebook 小组帖子](https://okdata.online/zh/apis/facebook/groups/posts/list/)：$0.005/次 · 每页约 5 条帖子
 - [Facebook 主页 Reels](https://okdata.online/zh/apis/facebook/pages/reels/list/)：$0.005/次 · 每页约 10 条帖子
 - [Facebook 帖子详情](https://okdata.online/zh/apis/facebook/posts/get/)：$0.005/次
+- [Facebook 公共主页搜索](https://okdata.online/zh/apis/facebook/pages/search/)：$0.0035/次 · 每页约 10 个账号
+- [Facebook Marketplace 商品搜索](https://okdata.online/zh/apis/facebook/marketplace/items/search/)：$0.0035/次 · 每页约 20 个商品
+- [Facebook Marketplace 商品详情](https://okdata.online/zh/apis/facebook/marketplace/items/get/)：$0.0025/次
+- [Facebook 活动详情](https://okdata.online/zh/apis/facebook/events/get/)：$0.0025/次
+- [Facebook 活动搜索](https://okdata.online/zh/apis/facebook/events/search/)：$0.0025/次 · 每页约 10 条结果
+- [Facebook 主页活动](https://okdata.online/zh/apis/facebook/pages/events/list/)：$0.0025/次 · 每页约 8 条结果

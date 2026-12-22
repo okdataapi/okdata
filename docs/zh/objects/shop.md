@@ -40,3 +40,4 @@
 - [阿里巴巴国际站类目供应商排行](https://okdata.online/zh/apis/alibaba_intl/suppliers/top/list/) (`alibaba_intl.list.top_suppliers`): $0.06/次 · 每页约 20 条结果
 - [阿里巴巴国际站供应商详情](https://okdata.online/zh/apis/alibaba_intl/suppliers/get/) (`alibaba_intl.get.supplier`): $0.0025/次
 - [拼多多店铺详情](https://okdata.online/zh/apis/pinduoduo/shops/get/) (`pinduoduo.get.shop`): $0.012/次
+- [京东店铺信息](https://okdata.online/zh/apis/jd/shops/get/) (`jd.get.shop`): $0.005/次

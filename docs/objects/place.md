@@ -50,3 +50,8 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Meituan shop details](https://okdata.online/apis/meituan/shops/get/) (`meituan.get.shop`): $0.035 per call
 - [Meituan Must-Eat List](https://okdata.online/apis/meituan/must_eat/shops/list/) (`meituan.list.must_eat_shops`): $0.06 per call · about 85 results per page
 - [Meituan Must-Play List](https://okdata.online/apis/meituan/must_play/places/list/) (`meituan.list.must_play_places`): $0.06 per call · about 56 results per page
+- [Instagram cities in a country](https://okdata.online/apis/instagram/cities/list/) (`instagram.list.cities`): $0.0025 per call · about 96 results per page
+- [Instagram places in a city](https://okdata.online/apis/instagram/cities/locations/list/) (`instagram.list.city_locations`): $0.0025 per call · about 96 results per page
+- [Instagram places nearby](https://okdata.online/apis/instagram/locations/related/) (`instagram.related.locations`): $0.0025 per call · about 20 results per page
+- [Instagram place search](https://okdata.online/apis/instagram/locations/search/) (`instagram.search.locations`): $0.005 per call · about 30 results per page
+- [TikTok place search](https://okdata.online/apis/tiktok/places/search/) (`tiktok.search.places`): $0.0025 per call · about 20 results per page

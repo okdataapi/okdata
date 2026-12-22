@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douyin/hotspots/history/
 
 - **Endpoint**: `GET /v1/douyin/history/hotspots`
 - **ID**: `douyin.history.hotspots`
-- **Price**: $0.0025 per call · about 150 board entries per page
-- **Returns**: a page of about 150 board entries (`data.items`, Trend objects)
+- **Price**: $0.0025 per call · about 300 board entries per page
+- **Returns**: a page of about 300 board entries (`data.items`, Trend objects)
 - **Status**: preview
 - **Good for**: Trend research
 
 ## Price
 
-One call costs $0.0025 and returns one page of about 150 board entries. Collecting 1,000 board entries takes about 7 calls, $0.0175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 300 board entries. Collecting 1,000 board entries takes about 4 calls, $0.01 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -150,7 +150,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douyin hot boards over the last hours API cost?
 
-One call costs $0.0025 and returns one page of about 150 board entries. Collecting 1,000 board entries takes about 7 calls, $0.0175 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.0025 and returns one page of about 300 board entries. Collecting 1,000 board entries takes about 4 calls, $0.01 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 

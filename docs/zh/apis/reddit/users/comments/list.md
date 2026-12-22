@@ -202,3 +202,9 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Reddit 用户活跃社区](https://okdata.online/zh/apis/reddit/users/subreddits/list/)：$0.0025/次 · 每页约 30 个账号
 - [Reddit 视频字幕](https://okdata.online/zh/apis/reddit/posts/transcript/get/)：$0.005/次
 - [Reddit 社区内搜索](https://okdata.online/zh/apis/reddit/subreddits/posts/search/)：$0.005/次 · 每页约 10 条帖子
+- [Reddit 评论回复](https://okdata.online/zh/apis/reddit/comments/replies/list/)：$0.0025/次 · 每页约 10 条评论
+- [Reddit 新闻和游戏频道](https://okdata.online/zh/apis/reddit/feeds/posts/list/)：$0.0025/次 · 每页约 25 条帖子
+- [Reddit 社区置顶帖](https://okdata.online/zh/apis/reddit/subreddits/highlights/list/)：$0.0025/次 · 每页约 4 条帖子
+- [Reddit 探索分类](https://okdata.online/zh/apis/reddit/topics/list/)：$0.0025/次 · 每页约 26 条结果
+- [Reddit 分类下的社区](https://okdata.online/zh/apis/reddit/topics/subreddits/list/)：$0.0025/次 · 每页约 100 个账号
+- [Reddit 搜索联想词](https://okdata.online/zh/apis/reddit/suggestions/list/)：$0.0025/次 · 每页约 5 条榜单

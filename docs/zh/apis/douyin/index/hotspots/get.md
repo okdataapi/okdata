@@ -238,4 +238,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音巨量算数视频数据](https://okdata.online/zh/apis/douyin/videos/index/)：$0.0025/次
 - [抖音巨量算数垂类热词和热门话题](https://okdata.online/zh/apis/douyin/index/verticals/trending/)：$0.0025/次 · 每页约 50 条榜单
 - [抖音短剧榜](https://okdata.online/zh/apis/douyin/series/trending/)：$0.0025/次 · 每页约 16 条结果
-- [抖音热榜历史](https://okdata.online/zh/apis/douyin/hotspots/history/)：$0.0025/次 · 每页约 150 条榜单
+- [抖音热榜历史](https://okdata.online/zh/apis/douyin/hotspots/history/)：$0.0025/次 · 每页约 300 条榜单

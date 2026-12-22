@@ -50,3 +50,8 @@
 - [美团店铺详情](https://okdata.online/zh/apis/meituan/shops/get/) (`meituan.get.shop`): $0.035/次
 - [美团必吃榜](https://okdata.online/zh/apis/meituan/must_eat/shops/list/) (`meituan.list.must_eat_shops`): $0.06/次 · 每页约 85 条结果
 - [美团必玩榜](https://okdata.online/zh/apis/meituan/must_play/places/list/) (`meituan.list.must_play_places`): $0.06/次 · 每页约 56 条结果
+- [Instagram 国家下的城市](https://okdata.online/zh/apis/instagram/cities/list/) (`instagram.list.cities`): $0.0025/次 · 每页约 96 条结果
+- [Instagram 城市里的地点](https://okdata.online/zh/apis/instagram/cities/locations/list/) (`instagram.list.city_locations`): $0.0025/次 · 每页约 96 条结果
+- [Instagram 附近的地点](https://okdata.online/zh/apis/instagram/locations/related/) (`instagram.related.locations`): $0.0025/次 · 每页约 20 条结果
+- [Instagram 地点搜索](https://okdata.online/zh/apis/instagram/locations/search/) (`instagram.search.locations`): $0.005/次 · 每页约 30 条结果
+- [TikTok 地点搜索](https://okdata.online/zh/apis/tiktok/places/search/) (`tiktok.search.places`): $0.0025/次 · 每页约 20 条结果

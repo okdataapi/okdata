@@ -881,14 +881,6 @@ export type ZhihuSearchUsersParams = CommonParams & {
   cursor?: string;
 };
 
-/** Parameters of Zhihu user followers (`zhihu.list.user_followers`). */
-export type ZhihuListUserFollowersParams = CommonParams & {
-  /** The handle in the profile's link (url_token): what follows zhihu.com/people/. Example: `zhihuadmin`. */
-  username: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
 /** Parameters of Zhihu user answers (`zhihu.list.user_answers`). */
 export type ZhihuListUserAnswersParams = CommonParams & {
   /** The handle in the profile's link (url_token): what follows zhihu.com/people/. Example: `zhihuadmin`. */
@@ -1457,24 +1449,8 @@ export type WeiboListCommentRepliesParams = CommonParams & {
   cursor?: string;
 };
 
-/** Parameters of Weibo post likers (`weibo.list.post_likers`). */
-export type WeiboListPostLikersParams = CommonParams & ExactlyOne<{
-  /** The post ID (digits). Give id or url. Example: `5364174473401962`. */
-  id: string;
-  /** The post link as it is: weibo.com/<user>/… (digits or letters after it), m.weibo.cn/detail/… or m.weibo.cn/status/…. Example: `https://weibo.com/2803301701/RqVtdeh0m`. */
-  url: string;
-}>;
-
 /** Parameters of Weibo account posts (`weibo.list.user_posts`). */
 export type WeiboListUserPostsParams = CommonParams & {
-  /** The user ID (uid, digits): the number after weibo.com/u/ in a profile link. Example: `2803301701`. */
-  id: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
-/** Parameters of Weibo account followers (`weibo.list.user_followers`). */
-export type WeiboListUserFollowersParams = CommonParams & {
   /** The user ID (uid, digits): the number after weibo.com/u/ in a profile link. Example: `2803301701`. */
   id: string;
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
@@ -1790,17 +1766,6 @@ export type TiktokResolveShopSellerParams = CommonParams & {
   url: string;
 };
 
-/** Parameters of TikTok account followers (`tiktok.list.user_followers`). */
-export type TiktokListUserFollowersParams = CommonParams & {
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-} & ExactlyOne<{
-  /** The account ID instead of the handle: the digits in id from tiktok.users.get, or its ext.sec_uid (MS4w…). Saves the handle lookup. Give username or id. Example: `7664638705177150477`. */
-  id: string;
-  /** The TikTok handle, with or without @. Give username or id. Example: `nasa`. */
-  username: string;
-}>;
-
 /** Parameters of TikTok hashtag videos (`tiktok.list.hashtag_videos`). */
 export type TiktokListHashtagVideosParams = CommonParams & {
   /** The hashtag name, with or without #. Example: `nasa`. */
@@ -1901,14 +1866,6 @@ export type XListPostQuotesParams = CommonParams & {
   cursor?: string;
 };
 
-/** Parameters of X post retweeters (`x.list.post_retweeters`). */
-export type XListPostRetweetersParams = CommonParams & {
-  /** The post ID (the digits after /status/ in its link). Example: `2120216592395174382`. */
-  id: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
 /** Parameters of X article (`x.get.post_article`). */
 export type XGetPostArticleParams = CommonParams & {
   /** The ID of the post the article is attached to. Example: `1905545699552375179`. */
@@ -1929,22 +1886,6 @@ export type XSearchUsersParams = CommonParams & {
   cursor?: string;
 };
 
-/** Parameters of X account followers (`x.list.user_followers`). */
-export type XListUserFollowersParams = CommonParams & {
-  /** The X handle, with or without @. Example: `NASA`. */
-  username: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
-/** Parameters of X account following (`x.list.user_following`). */
-export type XListUserFollowingParams = CommonParams & {
-  /** The X handle, with or without @. Example: `WHO`. */
-  username: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
 /** Parameters of X account mentions (`x.list.user_mentions`). */
 export type XListUserMentionsParams = CommonParams & {
   /** The X handle, with or without @. Example: `NASA`. */
@@ -1961,20 +1902,6 @@ export type XListListPostsParams = CommonParams & {
   cursor?: string;
 };
 
-/** Parameters of X list members (`x.list.list_members`). */
-export type XListListMembersParams = CommonParams & {
-  /** The list ID (the digits after /i/lists/ in its link). Example: `84839422`. */
-  id: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
-/** Parameters of X list followers (`x.list.list_followers`). */
-export type XListListFollowersParams = CommonParams & {
-  /** The list ID (the digits after /i/lists/ in its link). Example: `84839422`. */
-  id: string;
-};
-
 /** Parameters of X community profile (`x.get.community`). */
 export type XGetCommunityParams = CommonParams & {
   /** The community ID (the digits after /i/communities/ in its link). Example: `1493446837214187523`. */
@@ -1983,14 +1910,6 @@ export type XGetCommunityParams = CommonParams & {
 
 /** Parameters of X community posts (`x.list.community_posts`). */
 export type XListCommunityPostsParams = CommonParams & {
-  /** The community ID (the digits after /i/communities/ in its link). Example: `1539231166569410560`. */
-  id: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
-};
-
-/** Parameters of X community members (`x.list.community_members`). */
-export type XListCommunityMembersParams = CommonParams & {
   /** The community ID (the digits after /i/communities/ in its link). Example: `1539231166569410560`. */
   id: string;
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
@@ -7125,6 +7044,308 @@ export type TiktokHistoryUserMilestonesParams = CommonParams & ExactlyOne<{
   username: string;
 }>;
 
+/** Parameters of YouTube channel live streams (`youtube.list.channel_lives`). */
+export type YoutubeListChannelLivesParams = CommonParams & {
+  /** Newest first (the default), most viewed first, or oldest first. Default `latest`. */
+  sort?: 'latest' | 'popular' | 'oldest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The channel ID, starting with UC. Give id or username. Example: `UCLA_DiR1FfKNvjuUpBHmylQ`. */
+  id: string;
+  /** The channel's handle, with or without @. Give id or username. Example: `NASA`. */
+  username: string;
+}>;
+
+/** Parameters of YouTube channel post comments (`youtube.list.post_comments`). */
+export type YoutubeListPostCommentsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The post ID, starting with Ug (what follows /post/ in its link). Give id or url. Example: `UgkxDRTI55llLra77lcc9dWfboRgxnmyP8yX`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.youtube.com/post/UgkxDRTI55llLra77lcc9dWfboRgxnmyP8yX`. */
+  url: string;
+}>;
+
+/** Parameters of YouTube channel post comment replies (`youtube.list.post_comment_replies`). */
+export type YoutubeListPostCommentRepliesParams = CommonParams & {
+  /** The channel post the comment is under (the Ug… ID in its youtube.com/post/ link). Give it with id. Example: `UgkxDRTI55llLra77lcc9dWfboRgxnmyP8yX`. */
+  post_id?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The comment ID, starting with Ug. Give id (with post_id) or url. Example: `UgyhoEfidHBFbENXLBV4AaABAg`. */
+  id: string;
+  /** The comment link (…/post/<post ID>?lc=<comment ID>). Example: `https://www.youtube.com/post/UgkxDRTI55llLra77lcc9dWfboRgxnmyP8yX?lc=UgyhoEfidHBFbENXLBV4AaABAg`. */
+  url: string;
+}>;
+
+/** Parameters of YouTube recommended Shorts (`youtube.list.recommended_shorts`). */
+export type YoutubeListRecommendedShortsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Reddit comment replies (`reddit.list.comment_replies`). */
+export type RedditListCommentRepliesParams = CommonParams & {
+  /** The post the comment is under, with or without the t3_ prefix. Give it with id. Example: `t3_1nnrvkr`. */
+  post_id?: string;
+} & ExactlyOne<{
+  /** The comment ID, with or without the t1_ prefix. Give id (with post_id) or url. Example: `t1_nfmqp2i`. */
+  id: string;
+  /** The comment link (…/comments/<post>/comment/<comment>/). Example: `https://www.reddit.com/r/nasa/comments/1nnrvkr/comment/nfmqp2i/`. */
+  url: string;
+}>;
+
+/** Parameters of Reddit News and Games feeds (`reddit.list.feed_posts`). */
+export type RedditListFeedPostsParams = CommonParams & {
+  /** Which feed: news (the default) or games. Default `news`. */
+  category?: 'news' | 'games';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Reddit community highlights (`reddit.list.subreddit_highlights`). */
+export type RedditListSubredditHighlightsParams = CommonParams & {
+  /** The community name, with or without r/. Example: `Python`. */
+  id: string;
+};
+
+/** Parameters of Reddit Explore topics (`reddit.list.topics`). */
+export type RedditListTopicsParams = CommonParams;
+
+/** Parameters of Reddit communities in a topic (`reddit.list.topic_subreddits`). */
+export type RedditListTopicSubredditsParams = CommonParams & {
+  /** The topic ID: id of a topic from reddit.topics.list (such as tx1_29m4k39), or most_visited. Example: `most_visited`. */
+  id: string;
+};
+
+/** Parameters of Reddit search suggestions (`reddit.list.suggestions`). */
+export type RedditListSuggestionsParams = CommonParams & {
+  /** The text typed so far; the first few letters are enough. Example: `iph`. */
+  query: string;
+};
+
+/** Parameters of Facebook Page search (`facebook.search.pages`). */
+export type FacebookSearchPagesParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `coffee roasters`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Facebook Marketplace search (`facebook.search.marketplace_items`). */
+export type FacebookSearchMarketplaceItemsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `bicycle`. */
+  query: string;
+  /** Marketplace's code for the city, as in facebook.com/marketplace/<code>/ (nyc, la, london, sydney…). New York when left out. Example: `nyc`. */
+  location?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Facebook Marketplace listing (`facebook.get.marketplace_item`). */
+export type FacebookGetMarketplaceItemParams = CommonParams & ExactlyOne<{
+  /** The listing ID (digits). Give id or url. Example: `1520379046694832`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.facebook.com/marketplace/item/1520379046694832/`. */
+  url: string;
+}>;
+
+/** Parameters of Instagram Reels using a track (`instagram.list.audio_reels`). */
+export type InstagramListAudioReelsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The audio ID (digits). Give id or url. Example: `28373637802328796`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.instagram.com/reels/audio/28373637802328796/`. */
+  url: string;
+}>;
+
+/** Parameters of Instagram recommended Reels (`instagram.list.recommended_reels`). */
+export type InstagramListRecommendedReelsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Instagram account reposts (`instagram.list.user_reposts`). */
+export type InstagramListUserRepostsParams = CommonParams & {
+  /** The handle, with or without @. Example: `natgeo`. */
+  username: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Instagram story highlights (`instagram.list.user_highlights`). */
+export type InstagramListUserHighlightsParams = CommonParams & {
+  /** The handle, with or without @. Example: `nasa`. */
+  username: string;
+};
+
+/** Parameters of Instagram stories in a highlight (`instagram.list.highlight_stories`). */
+export type InstagramListHighlightStoriesParams = CommonParams & ExactlyOne<{
+  /** The highlight ID (digits): id of a highlight from instagram.users.highlights.list. Give id or url. Example: `18418674406093901`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.instagram.com/stories/highlights/18418674406093901/`. */
+  url: string;
+}>;
+
+/** Parameters of Instagram cities in a country (`instagram.list.cities`). */
+export type InstagramListCitiesParams = CommonParams & {
+  /** A two-letter country code, such as US, JP or GB. Example: `US`. */
+  country: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Instagram places in a city (`instagram.list.city_locations`). */
+export type InstagramListCityLocationsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The city ID from instagram.list.cities: c and digits. Give id or url. Example: `c2728325`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.instagram.com/explore/locations/c2728325/midtowneast-united-states/`. */
+  url: string;
+}>;
+
+/** Parameters of Instagram places nearby (`instagram.related.locations`). */
+export type InstagramRelatedLocationsParams = CommonParams & ExactlyOne<{
+  /** The location ID (digits), as instagram.get.location takes it. Give id or url. Example: `212988663`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.instagram.com/explore/locations/212988663/`. */
+  url: string;
+}>;
+
+/** Parameters of Instagram place search (`instagram.search.locations`). */
+export type InstagramSearchLocationsParams = CommonParams & ExactlyOne<{
+  /** Words in the place name. Give query or coordinates. Example: `times square`. */
+  query: string;
+  /** A point as latitude,longitude (a Google Maps @latitude,longitude,zoom works too): the places around it. Give query or coordinates. Example: `40.7484,-73.9857`. */
+  coordinates: string;
+}>;
+
+/** Parameters of Instagram music search (`instagram.search.music`). */
+export type InstagramSearchMusicParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `love`. */
+  query: string;
+};
+
+/** Parameters of Instagram Explore posts (`instagram.list.explore_posts`). */
+export type InstagramListExplorePostsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Instagram account engagement (`instagram.metrics.user`). */
+export type InstagramMetricsUserParams = CommonParams & {
+  /** The handle, with or without @. Example: `nasa`. */
+  username: string;
+  /** How many of the account's latest posts to count, 3 to 60; 24 when left out. Default `24`. Example: `24`. */
+  limit?: number;
+};
+
+/** Parameters of Threads account engagement (`threads.metrics.user`). */
+export type ThreadsMetricsUserParams = CommonParams & {
+  /** The handle, with or without @, or the profile link. Example: `zuck`. */
+  username: string;
+  /** How many of the account's latest posts to count, 3 to 50; 20 when left out. Default `20`. Example: `20`. */
+  limit?: number;
+};
+
+/** Parameters of Facebook event (`facebook.get.event`). */
+export type FacebookGetEventParams = CommonParams & ExactlyOne<{
+  /** The event ID (digits). Give id or url. Example: `1427648265972246`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.facebook.com/events/1427648265972246/`. */
+  url: string;
+}>;
+
+/** Parameters of Facebook event search (`facebook.search.events`). */
+export type FacebookSearchEventsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `music festival`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Facebook Page events (`facebook.list.page_events`). */
+export type FacebookListPageEventsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The Page's numeric ID (from facebook.get.page, or author.id in search results) or its username. Give id or url. Example: `100064755308500`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.facebook.com/brickyardoldtown`. */
+  url: string;
+}>;
+
+/** Parameters of TikTok place search (`tiktok.search.places`). */
+export type TiktokSearchPlacesParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `Paris`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of TikTok top videos board (US) (`tiktok.trending.creative_center_videos`). */
+export type TiktokTrendingCreativeCenterVideosParams = CommonParams & {
+  /** The board: a day's (the default) or a week's. Default `day`. */
+  period?: 'day' | 'week';
+  /** Rank by views (the default), engagement rate or 6-second view rate. Default `views`. */
+  sort?: 'views' | 'engagement' | 'completion';
+  /** Only videos of one content category. Leave out for all. */
+  category?: 'animals' | 'beauty' | 'fashion' | 'entertainment' | 'games' | 'education' | 'sports' | 'talent' | 'family' | 'food' | 'vlog' | 'society' | 'lifestyle' | 'vehicles' | 'tech';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of TikTok trending hashtag figures (`tiktok.metrics.trending_hashtag`). */
+export type TiktokMetricsTrendingHashtagParams = CommonParams & {
+  /** The hashtag ID: ext.id of an entry from tiktok.trends.hashtags.list. Example: `1675997771258885`. */
+  id: string;
+  /** The country of the board the hashtag is on (two-letter code). US by default. Default `US`. */
+  country?: 'US' | 'GB' | 'CA' | 'AU' | 'DE' | 'FR' | 'IT' | 'ES' | 'JP' | 'KR' | 'TW' | 'ID' | 'MY' | 'PH' | 'SG' | 'TH' | 'VN' | 'BR' | 'MX' | 'AR' | 'CO' | 'TR' | 'SA' | 'AE' | 'EG' | 'IL' | 'ZA';
+  /** The period of the board the hashtag is on: 7 days (the default), 30 or 90. Default `7d`. */
+  period?: '7d' | '30d' | '90d';
+};
+
+/** Parameters of TikTok LIVE rooms by category (`tiktok.list.recommended_lives`). */
+export type TiktokListRecommendedLivesParams = CommonParams & {
+  /** A LIVE category as TikTok's LIVE page names it, such as Fortnite or Chats. Example: `Fortnite`. */
+  category: string;
+};
+
+/** Parameters of X list details (`x.get.list`). */
+export type XGetListParams = CommonParams & {
+  /** The list ID (the digits after /i/lists/ in its link). Example: `84839422`. */
+  id: string;
+};
+
+/** Parameters of TikTok Shop search suggestions (`tiktok.list.shop_search_suggestions`). */
+export type TiktokListShopSearchSuggestionsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `lip gloss`. */
+  query: string;
+  /** The shop country (two-letter code); US by default. Default `US`. */
+  country?: 'US' | 'SG' | 'MY' | 'PH' | 'TH' | 'VN' | 'ID' | 'JP' | 'MX';
+};
+
+/** Parameters of TikTok top ad second by second (`tiktok.metrics.creative_center_ad`). */
+export type TiktokMetricsCreativeCenterAdParams = CommonParams & {
+  /** The top ad ID: id of an entry from tiktok.creative_center.ads.search. Example: `7686210433094729735`. */
+  id: string;
+  /** The chart: retention (the default), ctr, cvr, clicks or conversions. Default `retention`. */
+  metric?: 'retention' | 'ctr' | 'cvr' | 'clicks' | 'conversions';
+};
+
+/** Parameters of TikTok video comment keywords (`tiktok.list.video_comment_keywords`). */
+export type TiktokListVideoCommentKeywordsParams = CommonParams & {
+  /** The video ID (the digits after /video/ in its link). Example: `7707300670386261262`. */
+  id: string;
+};
+
 /** Parameters of Douyin video comment keywords (`douyin.list.video_comment_keywords`). */
 export type DouyinListVideoCommentKeywordsParams = CommonParams & {
   /** The video ID (digits). Example: `7717178902385846710`. */
@@ -7257,6 +7478,275 @@ export type DouyinHistoryHotspotsParams = CommonParams & {
   board?: 'total' | 'entertainment' | 'society' | 'challenges';
   /** How many hours back to look, from 1 to 168 (a week); 24 by default. Default `24`. Example: `24`. */
   hours?: number;
+};
+
+/** Parameters of WeChat Official Account: its Channels account (`wechat_mp.get.account_channel`). */
+export type WechatMpGetAccountChannelParams = CommonParams & ExactlyOne<{
+  /** The Official Account's original ID (gh_…). Give id or url. Example: `gh_363b924965e9`. */
+  id: string;
+  /** A link to one of the account's articles, in place of id. Example: `https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667044935&idx=1&sn=05212d520417484f4402bdad73f527ec`. */
+  url: string;
+}>;
+
+/** Parameters of WeChat Channels: search one account's videos (`wechat_channels.search.user_videos`). */
+export type WechatChannelsSearchUserVideosParams = CommonParams & {
+  /** The Channels account ID (v2_…@finder). Example: `v2_060000231003b20faec8c6e4811dc1d4c602ee30b0771bbcf220c67926bb76ab7702ac335a53@finder`. */
+  id: string;
+  /** The words to look for in the account's videos. Example: `新闻`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili anime or series (`bilibili.get.bangumi`). */
+export type BilibiliGetBangumiParams = CommonParams & {
+  /** The season ID (ss34430 or 34430) or an episode ID (ep341309). Example: `ss34430`. */
+  id: string;
+};
+
+/** Parameters of Bilibili episode comments (`bilibili.list.episode_comments`). */
+export type BilibiliListEpisodeCommentsParams = CommonParams & {
+  /** The episode ID (ep341309 or 341309). Example: `ep341309`. */
+  id: string;
+  /** Most liked first (the default) or newest first. Default `popular`. */
+  sort?: 'popular' | 'latest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili account dynamics (`bilibili.list.user_dynamics`). */
+export type BilibiliListUserDynamicsParams = CommonParams & {
+  /** The account's UID (mid), as in space.bilibili.com/<mid>. Example: `546195`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili game page (`bilibili.get.game`). */
+export type BilibiliGetGameParams = CommonParams & {
+  /** The game ID in Bilibili's game center, as in biligame.com/detail/?id=<id>. Example: `105667`. */
+  id: string;
+};
+
+/** Parameters of Bilibili game rating (`bilibili.get.game_review_summary`). */
+export type BilibiliGetGameReviewSummaryParams = CommonParams & {
+  /** The game ID in Bilibili's game center, as in biligame.com/detail/?id=<id>. Example: `105667`. */
+  id: string;
+};
+
+/** Parameters of Bilibili game reviews (`bilibili.list.game_reviews`). */
+export type BilibiliListGameReviewsParams = CommonParams & {
+  /** The game ID in Bilibili's game center, as in biligame.com/detail/?id=<id>. Example: `105667`. */
+  id: string;
+  /** Order: the game center's default, most helpful, or newest. Default `default`. */
+  sort?: 'default' | 'helpful' | 'latest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili game review replies (`bilibili.list.game_review_replies`). */
+export type BilibiliListGameReviewRepliesParams = CommonParams & {
+  /** The review ID (CM…), as bilibili.list.game_reviews returns it. Example: `CM1306171096705404928`. */
+  id: string;
+  /** The ID of the game the review belongs to. Example: `105667`. */
+  post_id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili game search (`bilibili.search.games`). */
+export type BilibiliSearchGamesParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `原神`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili game boards (`bilibili.trending.games`). */
+export type BilibiliTrendingGamesParams = CommonParams & {
+  /** Which board: hot (the default), top rated, most pre-registered, new games, B-index or PC games. Default `hot`. */
+  board?: 'hot' | 'top_rated' | 'preregistration' | 'new' | 'b_index' | 'pc';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili Huahuo product board (`bilibili.trending.huahuo_products`). */
+export type BilibiliTrendingHuahuoProductsParams = CommonParams & {
+  /** The industry: electronics and appliances (the default) or one of its parts (phones, computers, digital accessories, large or small appliances), beauty and personal care, food and drink, apparel, home, or baby and pets. Default `electronics_appliances`. */
+  industry?: 'electronics_appliances' | 'phones' | 'computers' | 'digital_accessories' | 'large_appliances' | 'small_appliances' | 'beauty_personal_care' | 'food_drink' | 'apparel' | 'home' | 'baby_pets';
+};
+
+/** Parameters of Bilibili Huahuo video board (`bilibili.trending.huahuo_videos`). */
+export type BilibiliTrendingHuahuoVideosParams = CommonParams & {
+  /** The industry: all (the default), electronics and appliances, beauty, or cars. Default `all`. */
+  industry?: 'all' | 'electronics_appliances' | 'beauty' | 'cars';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Xiaohongshu home feed (`xiaohongshu.list.home_notes`). */
+export type XiaohongshuListHomeNotesParams = CommonParams & {
+  /** The feed: recommended (the default), or the fashion, food, makeup, movies and TV, K-pop, career, relationships, home, gaming, travel, fitness or video channel. Default `recommended`. */
+  channel?: 'recommended' | 'fashion' | 'food' | 'makeup' | 'movies_tv' | 'kpop' | 'career' | 'relationships' | 'home' | 'gaming' | 'travel' | 'fitness' | 'video';
+};
+
+/** Parameters of Xiaohongshu PGY live sellers (`xiaohongshu.search.pgy_live_creators`). */
+export type XiaohongshuSearchPgyLiveCreatorsParams = CommonParams & {
+  /** Part of a creator's name; leave out to list them all. Example: `穿搭`. */
+  query?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Xiaohongshu AI answer (`xiaohongshu.get.ai_answer`). */
+export type XiaohongshuGetAiAnswerParams = CommonParams & {
+  /** A question or keyword, as typed into Xiaohongshu search. Example: `冬天去哪里旅游`. */
+  query: string;
+};
+
+/** Parameters of Weibo search inside an account (`weibo.search.user_posts`). */
+export type WeiboSearchUserPostsParams = CommonParams & {
+  /** The user ID (uid, digits): the number after weibo.com/u/ in a profile link. Example: `2803301701`. */
+  id: string;
+  /** Keywords, as a person would type them into the platform search box. Example: `冬至`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Weibo hot posts board (`weibo.trending.posts`). */
+export type WeiboTrendingPostsParams = CommonParams & {
+  /** Which board: hourly (the default), yesterday, the day before, this week, men or women. Default `hour`. */
+  board?: 'hour' | 'yesterday' | 'day_before' | 'week' | 'male' | 'female';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Weibo account articles (`weibo.list.user_articles`). */
+export type WeiboListUserArticlesParams = CommonParams & {
+  /** The user ID (uid, digits): the number after weibo.com/u/ in a profile link. Example: `2803301701`. */
+  id: string;
+};
+
+/** Parameters of Zhihu column search (`zhihu.search.columns`). */
+export type ZhihuSearchColumnsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `读书`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Zhihu pin comments (`zhihu.list.pin_comments`). */
+export type ZhihuListPinCommentsParams = CommonParams & {
+  /** The pin ID (digits): the number after zhihu.com/pin/. Example: `2115764917496300965`. */
+  id: string;
+  /** Hottest first (the default) or newest first. */
+  sort?: 'hot' | 'latest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Zhihu question comments (`zhihu.list.question_comments`). */
+export type ZhihuListQuestionCommentsParams = CommonParams & {
+  /** The question ID (digits): the number after zhihu.com/question/. Example: `19550225`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Zhihu article comments (`zhihu.list.article_comments`). */
+export type ZhihuListArticleCommentsParams = CommonParams & {
+  /** The article ID (digits): the number after zhuanlan.zhihu.com/p/. Example: `521711978`. */
+  id: string;
+};
+
+/** Parameters of Zhihu AI answer (`zhihu.get.ai_answer`). */
+export type ZhihuGetAiAnswerParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `如何开始学习 Python`. */
+  query: string;
+};
+
+/** Parameters of Kuaishou live room search (`kuaishou.search.live_rooms`). */
+export type KuaishouSearchLiveRoomsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `美食`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Kuaishou hot people board (`kuaishou.trending.users`). */
+export type KuaishouTrendingUsersParams = CommonParams;
+
+/** Parameters of JD.com shop (`jd.get.shop`). */
+export type JdGetShopParams = CommonParams & {
+  /** The JD.com shop ID: shop.id in search results or product details, or the number in mall.jd.com/index-<id>.html. Example: `269027491`. */
+  id: string;
+};
+
+/** Parameters of JD.com product questions (`jd.list.product_questions`). */
+export type JdListProductQuestionsParams = CommonParams & {
+  /** The JD.com product ID: the number in item.jd.com/<id>.html. Example: `100270865468`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of JD.com answers to a question (`jd.list.question_answers`). */
+export type JdListQuestionAnswersParams = CommonParams & {
+  /** The question ID, as jd.list.product_questions returns it. Example: `167703467`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Toutiao search (`toutiao.search.posts`). */
+export type ToutiaoSearchPostsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `羽绒服`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Toutiao account search (`toutiao.search.users`). */
+export type ToutiaoSearchUsersParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `科技`. */
+  query: string;
+};
+
+/** Parameters of Toutiao account posts (`toutiao.list.user_posts`). */
+export type ToutiaoListUserPostsParams = CommonParams & {
+  /** The user ID: digits, from toutiao.com/c/user/<id>/ or a post's author.id; the token in a toutiao.com/c/user/token/… link (MS4w…) works too. Example: `51050126444`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Toutiao search inside an account (`toutiao.search.user_posts`). */
+export type ToutiaoSearchUserPostsParams = CommonParams & {
+  /** The user ID: digits, from toutiao.com/c/user/<id>/ or a post's author.id; the token in a toutiao.com/c/user/token/… link (MS4w…) works too. Example: `51050126444`. */
+  id: string;
+  /** Keywords, as a person would type them into the platform search box. Example: `冬至`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of 1688 product review summary (`alibaba_1688.get.product_review_summary`). */
+export type Alibaba1688GetProductReviewSummaryParams = CommonParams & {
+  /** The 1688 offer ID: the number in detail.1688.com/offer/<id>.html. Example: `1083411694147`. */
+  id: string;
+};
+
+/** Parameters of JD.com product review summary (`jd.get.product_review_summary`). */
+export type JdGetProductReviewSummaryParams = CommonParams & {
+  /** The JD.com product (SKU) ID: the number in an item.jd.com/<id>.html link. Example: `10239654878399`. */
+  id: string;
+};
+
+/** Parameters of Xiaohongshu shop product review summary (`xiaohongshu.get.shop_product_review_summary`). */
+export type XiaohongshuGetShopProductReviewSummaryParams = CommonParams & {
+  /** The product ID (24 hex characters), from the shop product search. Example: `6441fb9a6cd6140001acf7b4`. */
+  id: string;
 };
 
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
@@ -7532,9 +8022,6 @@ export type ZhihuUsersGetParams = ZhihuGetUserParams;
 /** @deprecated The previous name of ZhihuSearchUsersParams (`zhihu.users.search` is now `zhihu.search.users`). */
 export type ZhihuUsersSearchParams = ZhihuSearchUsersParams;
 
-/** @deprecated The previous name of ZhihuListUserFollowersParams (`zhihu.users.followers.list` is now `zhihu.list.user_followers`). */
-export type ZhihuUsersFollowersListParams = ZhihuListUserFollowersParams;
-
 /** @deprecated The previous name of ZhihuListUserAnswersParams (`zhihu.users.answers.list` is now `zhihu.list.user_answers`). */
 export type ZhihuUsersAnswersListParams = ZhihuListUserAnswersParams;
 
@@ -7739,14 +8226,8 @@ export type WeiboPostsCommentsListParams = WeiboListPostCommentsParams;
 /** @deprecated The previous name of WeiboListCommentRepliesParams (`weibo.comments.replies.list` is now `weibo.list.comment_replies`). */
 export type WeiboCommentsRepliesListParams = WeiboListCommentRepliesParams;
 
-/** @deprecated The previous name of WeiboListPostLikersParams (`weibo.posts.likers.list` is now `weibo.list.post_likers`). */
-export type WeiboPostsLikersListParams = WeiboListPostLikersParams;
-
 /** @deprecated The previous name of WeiboListUserPostsParams (`weibo.users.posts.list` is now `weibo.list.user_posts`). */
 export type WeiboUsersPostsListParams = WeiboListUserPostsParams;
-
-/** @deprecated The previous name of WeiboListUserFollowersParams (`weibo.users.followers.list` is now `weibo.list.user_followers`). */
-export type WeiboUsersFollowersListParams = WeiboListUserFollowersParams;
 
 /** @deprecated The previous name of WeiboSearchUsersParams (`weibo.users.search` is now `weibo.search.users`). */
 export type WeiboUsersSearchParams = WeiboSearchUsersParams;
@@ -7859,9 +8340,6 @@ export type TiktokShopSellersProductsListParams = TiktokListShopSellerProductsPa
 /** @deprecated The previous name of TiktokResolveShopSellerParams (`tiktok.shop.sellers.resolve` is now `tiktok.resolve.shop_seller`). */
 export type TiktokShopSellersResolveParams = TiktokResolveShopSellerParams;
 
-/** @deprecated The previous name of TiktokListUserFollowersParams (`tiktok.users.followers.list` is now `tiktok.list.user_followers`). */
-export type TiktokUsersFollowersListParams = TiktokListUserFollowersParams;
-
 /** @deprecated The previous name of TiktokListHashtagVideosParams (`tiktok.hashtags.videos.list` is now `tiktok.list.hashtag_videos`). */
 export type TiktokHashtagsVideosListParams = TiktokListHashtagVideosParams;
 
@@ -7901,9 +8379,6 @@ export type XPostsRepliesListParams = XListPostRepliesParams;
 /** @deprecated The previous name of XListPostQuotesParams (`x.posts.quotes.list` is now `x.list.post_quotes`). */
 export type XPostsQuotesListParams = XListPostQuotesParams;
 
-/** @deprecated The previous name of XListPostRetweetersParams (`x.posts.retweeters.list` is now `x.list.post_retweeters`). */
-export type XPostsRetweetersListParams = XListPostRetweetersParams;
-
 /** @deprecated The previous name of XGetPostArticleParams (`x.posts.article.get` is now `x.get.post_article`). */
 export type XPostsArticleGetParams = XGetPostArticleParams;
 
@@ -7913,32 +8388,17 @@ export type XThreadsPostsListParams = XListThreadPostsParams;
 /** @deprecated The previous name of XSearchUsersParams (`x.users.search` is now `x.search.users`). */
 export type XUsersSearchParams = XSearchUsersParams;
 
-/** @deprecated The previous name of XListUserFollowersParams (`x.users.followers.list` is now `x.list.user_followers`). */
-export type XUsersFollowersListParams = XListUserFollowersParams;
-
-/** @deprecated The previous name of XListUserFollowingParams (`x.users.following.list` is now `x.list.user_following`). */
-export type XUsersFollowingListParams = XListUserFollowingParams;
-
 /** @deprecated The previous name of XListUserMentionsParams (`x.users.mentions.list` is now `x.list.user_mentions`). */
 export type XUsersMentionsListParams = XListUserMentionsParams;
 
 /** @deprecated The previous name of XListListPostsParams (`x.lists.posts.list` is now `x.list.list_posts`). */
 export type XListsPostsListParams = XListListPostsParams;
 
-/** @deprecated The previous name of XListListMembersParams (`x.lists.members.list` is now `x.list.list_members`). */
-export type XListsMembersListParams = XListListMembersParams;
-
-/** @deprecated The previous name of XListListFollowersParams (`x.lists.followers.list` is now `x.list.list_followers`). */
-export type XListsFollowersListParams = XListListFollowersParams;
-
 /** @deprecated The previous name of XGetCommunityParams (`x.communities.get` is now `x.get.community`). */
 export type XCommunitiesGetParams = XGetCommunityParams;
 
 /** @deprecated The previous name of XListCommunityPostsParams (`x.communities.posts.list` is now `x.list.community_posts`). */
 export type XCommunitiesPostsListParams = XListCommunityPostsParams;
-
-/** @deprecated The previous name of XListCommunityMembersParams (`x.communities.members.list` is now `x.list.community_members`). */
-export type XCommunitiesMembersListParams = XListCommunityMembersParams;
 
 /** @deprecated The previous name of XSearchCommunitiesParams (`x.communities.search` is now `x.search.communities`). */
 export type XCommunitiesSearchParams = XSearchCommunitiesParams;
@@ -8867,6 +9327,117 @@ export type TiktokVideosFakeViewsGetParams = TiktokGetVideoFakeViewsParams;
 /** @deprecated The previous name of TiktokHistoryUserMilestonesParams (`tiktok.users.milestones.get` is now `tiktok.history.user_milestones`). */
 export type TiktokUsersMilestonesGetParams = TiktokHistoryUserMilestonesParams;
 
+/** @deprecated The previous name of YoutubeListChannelLivesParams (`youtube.channels.lives.list` is now `youtube.list.channel_lives`). */
+export type YoutubeChannelsLivesListParams = YoutubeListChannelLivesParams;
+
+/** @deprecated The previous name of YoutubeListPostCommentsParams (`youtube.posts.comments.list` is now `youtube.list.post_comments`). */
+export type YoutubePostsCommentsListParams = YoutubeListPostCommentsParams;
+
+/** @deprecated The previous name of YoutubeListPostCommentRepliesParams (`youtube.posts.comments.replies.list` is now `youtube.list.post_comment_replies`). */
+export type YoutubePostsCommentsRepliesListParams = YoutubeListPostCommentRepliesParams;
+
+/** @deprecated The previous name of YoutubeListRecommendedShortsParams (`youtube.shorts.recommended.list` is now `youtube.list.recommended_shorts`). */
+export type YoutubeShortsRecommendedListParams = YoutubeListRecommendedShortsParams;
+
+/** @deprecated The previous name of RedditListCommentRepliesParams (`reddit.comments.replies.list` is now `reddit.list.comment_replies`). */
+export type RedditCommentsRepliesListParams = RedditListCommentRepliesParams;
+
+/** @deprecated The previous name of RedditListFeedPostsParams (`reddit.feeds.posts.list` is now `reddit.list.feed_posts`). */
+export type RedditFeedsPostsListParams = RedditListFeedPostsParams;
+
+/** @deprecated The previous name of RedditListSubredditHighlightsParams (`reddit.subreddits.highlights.list` is now `reddit.list.subreddit_highlights`). */
+export type RedditSubredditsHighlightsListParams = RedditListSubredditHighlightsParams;
+
+/** @deprecated The previous name of RedditListTopicsParams (`reddit.topics.list` is now `reddit.list.topics`). */
+export type RedditTopicsListParams = RedditListTopicsParams;
+
+/** @deprecated The previous name of RedditListTopicSubredditsParams (`reddit.topics.subreddits.list` is now `reddit.list.topic_subreddits`). */
+export type RedditTopicsSubredditsListParams = RedditListTopicSubredditsParams;
+
+/** @deprecated The previous name of RedditListSuggestionsParams (`reddit.suggestions.list` is now `reddit.list.suggestions`). */
+export type RedditSuggestionsListParams = RedditListSuggestionsParams;
+
+/** @deprecated The previous name of FacebookSearchPagesParams (`facebook.pages.search` is now `facebook.search.pages`). */
+export type FacebookPagesSearchParams = FacebookSearchPagesParams;
+
+/** @deprecated The previous name of FacebookSearchMarketplaceItemsParams (`facebook.marketplace.items.search` is now `facebook.search.marketplace_items`). */
+export type FacebookMarketplaceItemsSearchParams = FacebookSearchMarketplaceItemsParams;
+
+/** @deprecated The previous name of FacebookGetMarketplaceItemParams (`facebook.marketplace.items.get` is now `facebook.get.marketplace_item`). */
+export type FacebookMarketplaceItemsGetParams = FacebookGetMarketplaceItemParams;
+
+/** @deprecated The previous name of InstagramListAudioReelsParams (`instagram.music.reels.list` is now `instagram.list.audio_reels`). */
+export type InstagramMusicReelsListParams = InstagramListAudioReelsParams;
+
+/** @deprecated The previous name of InstagramListRecommendedReelsParams (`instagram.reels.recommended.list` is now `instagram.list.recommended_reels`). */
+export type InstagramReelsRecommendedListParams = InstagramListRecommendedReelsParams;
+
+/** @deprecated The previous name of InstagramListUserRepostsParams (`instagram.users.reposts.list` is now `instagram.list.user_reposts`). */
+export type InstagramUsersRepostsListParams = InstagramListUserRepostsParams;
+
+/** @deprecated The previous name of InstagramListUserHighlightsParams (`instagram.users.highlights.list` is now `instagram.list.user_highlights`). */
+export type InstagramUsersHighlightsListParams = InstagramListUserHighlightsParams;
+
+/** @deprecated The previous name of InstagramListHighlightStoriesParams (`instagram.highlights.stories.list` is now `instagram.list.highlight_stories`). */
+export type InstagramHighlightsStoriesListParams = InstagramListHighlightStoriesParams;
+
+/** @deprecated The previous name of InstagramListCitiesParams (`instagram.cities.list` is now `instagram.list.cities`). */
+export type InstagramCitiesListParams = InstagramListCitiesParams;
+
+/** @deprecated The previous name of InstagramListCityLocationsParams (`instagram.cities.locations.list` is now `instagram.list.city_locations`). */
+export type InstagramCitiesLocationsListParams = InstagramListCityLocationsParams;
+
+/** @deprecated The previous name of InstagramRelatedLocationsParams (`instagram.locations.related` is now `instagram.related.locations`). */
+export type InstagramLocationsRelatedParams = InstagramRelatedLocationsParams;
+
+/** @deprecated The previous name of InstagramSearchLocationsParams (`instagram.locations.search` is now `instagram.search.locations`). */
+export type InstagramLocationsSearchParams = InstagramSearchLocationsParams;
+
+/** @deprecated The previous name of InstagramSearchMusicParams (`instagram.music.search` is now `instagram.search.music`). */
+export type InstagramMusicSearchParams = InstagramSearchMusicParams;
+
+/** @deprecated The previous name of InstagramListExplorePostsParams (`instagram.explore.posts.list` is now `instagram.list.explore_posts`). */
+export type InstagramExplorePostsListParams = InstagramListExplorePostsParams;
+
+/** @deprecated The previous name of InstagramMetricsUserParams (`instagram.users.metrics` is now `instagram.metrics.user`). */
+export type InstagramUsersMetricsParams = InstagramMetricsUserParams;
+
+/** @deprecated The previous name of ThreadsMetricsUserParams (`threads.users.metrics` is now `threads.metrics.user`). */
+export type ThreadsUsersMetricsParams = ThreadsMetricsUserParams;
+
+/** @deprecated The previous name of FacebookGetEventParams (`facebook.events.get` is now `facebook.get.event`). */
+export type FacebookEventsGetParams = FacebookGetEventParams;
+
+/** @deprecated The previous name of FacebookSearchEventsParams (`facebook.events.search` is now `facebook.search.events`). */
+export type FacebookEventsSearchParams = FacebookSearchEventsParams;
+
+/** @deprecated The previous name of FacebookListPageEventsParams (`facebook.pages.events.list` is now `facebook.list.page_events`). */
+export type FacebookPagesEventsListParams = FacebookListPageEventsParams;
+
+/** @deprecated The previous name of TiktokSearchPlacesParams (`tiktok.places.search` is now `tiktok.search.places`). */
+export type TiktokPlacesSearchParams = TiktokSearchPlacesParams;
+
+/** @deprecated The previous name of TiktokTrendingCreativeCenterVideosParams (`tiktok.creative_center.videos.trending` is now `tiktok.trending.creative_center_videos`). */
+export type TiktokCreativeCenterVideosTrendingParams = TiktokTrendingCreativeCenterVideosParams;
+
+/** @deprecated The previous name of TiktokMetricsTrendingHashtagParams (`tiktok.trends.hashtags.metrics` is now `tiktok.metrics.trending_hashtag`). */
+export type TiktokTrendsHashtagsMetricsParams = TiktokMetricsTrendingHashtagParams;
+
+/** @deprecated The previous name of TiktokListRecommendedLivesParams (`tiktok.live.rooms.recommended` is now `tiktok.list.recommended_lives`). */
+export type TiktokLiveRoomsRecommendedParams = TiktokListRecommendedLivesParams;
+
+/** @deprecated The previous name of XGetListParams (`x.lists.get` is now `x.get.list`). */
+export type XListsGetParams = XGetListParams;
+
+/** @deprecated The previous name of TiktokListShopSearchSuggestionsParams (`tiktok.shop.suggestions.list` is now `tiktok.list.shop_search_suggestions`). */
+export type TiktokShopSuggestionsListParams = TiktokListShopSearchSuggestionsParams;
+
+/** @deprecated The previous name of TiktokMetricsCreativeCenterAdParams (`tiktok.creative_center.ads.metrics` is now `tiktok.metrics.creative_center_ad`). */
+export type TiktokCreativeCenterAdsMetricsParams = TiktokMetricsCreativeCenterAdParams;
+
+/** @deprecated The previous name of TiktokListVideoCommentKeywordsParams (`tiktok.videos.comment_keywords.list` is now `tiktok.list.video_comment_keywords`). */
+export type TiktokVideosCommentKeywordsListParams = TiktokListVideoCommentKeywordsParams;
+
 /** @deprecated The previous name of DouyinListVideoCommentKeywordsParams (`douyin.videos.comment_keywords.list` is now `douyin.list.video_comment_keywords`). */
 export type DouyinVideosCommentKeywordsListParams = DouyinListVideoCommentKeywordsParams;
 
@@ -8920,3 +9491,111 @@ export type DouyinSeriesTrendingParams = DouyinTrendingSeriesParams;
 
 /** @deprecated The previous name of DouyinHistoryHotspotsParams (`douyin.hotspots.history` is now `douyin.history.hotspots`). */
 export type DouyinHotspotsHistoryParams = DouyinHistoryHotspotsParams;
+
+/** @deprecated The previous name of WechatMpGetAccountChannelParams (`wechat_mp.accounts.channel.get` is now `wechat_mp.get.account_channel`). */
+export type WechatMpAccountsChannelGetParams = WechatMpGetAccountChannelParams;
+
+/** @deprecated The previous name of WechatChannelsSearchUserVideosParams (`wechat_channels.users.videos.search` is now `wechat_channels.search.user_videos`). */
+export type WechatChannelsUsersVideosSearchParams = WechatChannelsSearchUserVideosParams;
+
+/** @deprecated The previous name of BilibiliGetBangumiParams (`bilibili.bangumi.get` is now `bilibili.get.bangumi`). */
+export type BilibiliBangumiGetParams = BilibiliGetBangumiParams;
+
+/** @deprecated The previous name of BilibiliListEpisodeCommentsParams (`bilibili.bangumi.comments.list` is now `bilibili.list.episode_comments`). */
+export type BilibiliBangumiCommentsListParams = BilibiliListEpisodeCommentsParams;
+
+/** @deprecated The previous name of BilibiliListUserDynamicsParams (`bilibili.users.dynamics.list` is now `bilibili.list.user_dynamics`). */
+export type BilibiliUsersDynamicsListParams = BilibiliListUserDynamicsParams;
+
+/** @deprecated The previous name of BilibiliGetGameParams (`bilibili.games.get` is now `bilibili.get.game`). */
+export type BilibiliGamesGetParams = BilibiliGetGameParams;
+
+/** @deprecated The previous name of BilibiliGetGameReviewSummaryParams (`bilibili.games.review_summary.get` is now `bilibili.get.game_review_summary`). */
+export type BilibiliGamesReviewSummaryGetParams = BilibiliGetGameReviewSummaryParams;
+
+/** @deprecated The previous name of BilibiliListGameReviewsParams (`bilibili.games.reviews.list` is now `bilibili.list.game_reviews`). */
+export type BilibiliGamesReviewsListParams = BilibiliListGameReviewsParams;
+
+/** @deprecated The previous name of BilibiliListGameReviewRepliesParams (`bilibili.games.reviews.replies.list` is now `bilibili.list.game_review_replies`). */
+export type BilibiliGamesReviewsRepliesListParams = BilibiliListGameReviewRepliesParams;
+
+/** @deprecated The previous name of BilibiliSearchGamesParams (`bilibili.games.search` is now `bilibili.search.games`). */
+export type BilibiliGamesSearchParams = BilibiliSearchGamesParams;
+
+/** @deprecated The previous name of BilibiliTrendingGamesParams (`bilibili.games.trending` is now `bilibili.trending.games`). */
+export type BilibiliGamesTrendingParams = BilibiliTrendingGamesParams;
+
+/** @deprecated The previous name of BilibiliTrendingHuahuoProductsParams (`bilibili.huahuo.products.trending` is now `bilibili.trending.huahuo_products`). */
+export type BilibiliHuahuoProductsTrendingParams = BilibiliTrendingHuahuoProductsParams;
+
+/** @deprecated The previous name of BilibiliTrendingHuahuoVideosParams (`bilibili.huahuo.videos.trending` is now `bilibili.trending.huahuo_videos`). */
+export type BilibiliHuahuoVideosTrendingParams = BilibiliTrendingHuahuoVideosParams;
+
+/** @deprecated The previous name of XiaohongshuListHomeNotesParams (`xiaohongshu.home.notes.list` is now `xiaohongshu.list.home_notes`). */
+export type XiaohongshuHomeNotesListParams = XiaohongshuListHomeNotesParams;
+
+/** @deprecated The previous name of XiaohongshuSearchPgyLiveCreatorsParams (`xiaohongshu.pgy.live_creators.search` is now `xiaohongshu.search.pgy_live_creators`). */
+export type XiaohongshuPgyLiveCreatorsSearchParams = XiaohongshuSearchPgyLiveCreatorsParams;
+
+/** @deprecated The previous name of XiaohongshuGetAiAnswerParams (`xiaohongshu.ai_answers.get` is now `xiaohongshu.get.ai_answer`). */
+export type XiaohongshuAiAnswersGetParams = XiaohongshuGetAiAnswerParams;
+
+/** @deprecated The previous name of WeiboSearchUserPostsParams (`weibo.users.posts.search` is now `weibo.search.user_posts`). */
+export type WeiboUsersPostsSearchParams = WeiboSearchUserPostsParams;
+
+/** @deprecated The previous name of WeiboTrendingPostsParams (`weibo.posts.trending` is now `weibo.trending.posts`). */
+export type WeiboPostsTrendingParams = WeiboTrendingPostsParams;
+
+/** @deprecated The previous name of WeiboListUserArticlesParams (`weibo.users.articles.list` is now `weibo.list.user_articles`). */
+export type WeiboUsersArticlesListParams = WeiboListUserArticlesParams;
+
+/** @deprecated The previous name of ZhihuSearchColumnsParams (`zhihu.columns.search` is now `zhihu.search.columns`). */
+export type ZhihuColumnsSearchParams = ZhihuSearchColumnsParams;
+
+/** @deprecated The previous name of ZhihuListPinCommentsParams (`zhihu.pins.comments.list` is now `zhihu.list.pin_comments`). */
+export type ZhihuPinsCommentsListParams = ZhihuListPinCommentsParams;
+
+/** @deprecated The previous name of ZhihuListQuestionCommentsParams (`zhihu.questions.comments.list` is now `zhihu.list.question_comments`). */
+export type ZhihuQuestionsCommentsListParams = ZhihuListQuestionCommentsParams;
+
+/** @deprecated The previous name of ZhihuListArticleCommentsParams (`zhihu.articles.comments.list` is now `zhihu.list.article_comments`). */
+export type ZhihuArticlesCommentsListParams = ZhihuListArticleCommentsParams;
+
+/** @deprecated The previous name of ZhihuGetAiAnswerParams (`zhihu.ai_answers.get` is now `zhihu.get.ai_answer`). */
+export type ZhihuAiAnswersGetParams = ZhihuGetAiAnswerParams;
+
+/** @deprecated The previous name of KuaishouSearchLiveRoomsParams (`kuaishou.live.search` is now `kuaishou.search.live_rooms`). */
+export type KuaishouLiveSearchParams = KuaishouSearchLiveRoomsParams;
+
+/** @deprecated The previous name of KuaishouTrendingUsersParams (`kuaishou.users.trending` is now `kuaishou.trending.users`). */
+export type KuaishouUsersTrendingParams = KuaishouTrendingUsersParams;
+
+/** @deprecated The previous name of JdGetShopParams (`jd.shops.get` is now `jd.get.shop`). */
+export type JdShopsGetParams = JdGetShopParams;
+
+/** @deprecated The previous name of JdListProductQuestionsParams (`jd.products.questions.list` is now `jd.list.product_questions`). */
+export type JdProductsQuestionsListParams = JdListProductQuestionsParams;
+
+/** @deprecated The previous name of JdListQuestionAnswersParams (`jd.questions.answers.list` is now `jd.list.question_answers`). */
+export type JdQuestionsAnswersListParams = JdListQuestionAnswersParams;
+
+/** @deprecated The previous name of ToutiaoSearchPostsParams (`toutiao.posts.search` is now `toutiao.search.posts`). */
+export type ToutiaoPostsSearchParams = ToutiaoSearchPostsParams;
+
+/** @deprecated The previous name of ToutiaoSearchUsersParams (`toutiao.users.search` is now `toutiao.search.users`). */
+export type ToutiaoUsersSearchParams = ToutiaoSearchUsersParams;
+
+/** @deprecated The previous name of ToutiaoListUserPostsParams (`toutiao.users.posts.list` is now `toutiao.list.user_posts`). */
+export type ToutiaoUsersPostsListParams = ToutiaoListUserPostsParams;
+
+/** @deprecated The previous name of ToutiaoSearchUserPostsParams (`toutiao.users.posts.search` is now `toutiao.search.user_posts`). */
+export type ToutiaoUsersPostsSearchParams = ToutiaoSearchUserPostsParams;
+
+/** @deprecated The previous name of Alibaba1688GetProductReviewSummaryParams (`alibaba_1688.products.review_summary.get` is now `alibaba_1688.get.product_review_summary`). */
+export type Alibaba1688ProductsReviewSummaryGetParams = Alibaba1688GetProductReviewSummaryParams;
+
+/** @deprecated The previous name of JdGetProductReviewSummaryParams (`jd.products.review_summary.get` is now `jd.get.product_review_summary`). */
+export type JdProductsReviewSummaryGetParams = JdGetProductReviewSummaryParams;
+
+/** @deprecated The previous name of XiaohongshuGetShopProductReviewSummaryParams (`xiaohongshu.shop.products.review_summary.get` is now `xiaohongshu.get.shop_product_review_summary`). */
+export type XiaohongshuShopProductsReviewSummaryGetParams = XiaohongshuGetShopProductReviewSummaryParams;

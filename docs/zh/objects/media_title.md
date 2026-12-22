@@ -62,3 +62,4 @@
 - [猫眼最受期待榜](https://okdata.online/zh/apis/maoyan/movies/anticipated/list/) (`maoyan.list.anticipated_movies`): $0.035/次 · 每页约 10 条结果
 - [猫眼影视搜索](https://okdata.online/zh/apis/maoyan/movies/search/) (`maoyan.search.movies`): $0.06/次 · 每页约 20 条结果
 - [猫眼影片详情](https://okdata.online/zh/apis/maoyan/movies/get/) (`maoyan.get.movie`): $0.035/次
+- [B 站番剧和剧集详情](https://okdata.online/zh/apis/bilibili/bangumi/get/) (`bilibili.get.bangumi`): $0.0025/次

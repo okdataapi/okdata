@@ -118,3 +118,9 @@
 - [拼多多类目商品](https://okdata.online/zh/apis/pinduoduo/categories/products/list/) (`pinduoduo.list.category_products`): $0.012/次 · 每页约 20 个商品
 - [拼多多首页推荐](https://okdata.online/zh/apis/pinduoduo/home/products/list/) (`pinduoduo.list.home_products`): $0.022/次 · 每页约 20 个商品
 - [拼多多店铺商品](https://okdata.online/zh/apis/pinduoduo/shops/products/list/) (`pinduoduo.list.shop_products`): $0.012/次 · 每页约 20 个商品
+- [Facebook Marketplace 商品搜索](https://okdata.online/zh/apis/facebook/marketplace/items/search/) (`facebook.search.marketplace_items`): $0.0035/次 · 每页约 20 个商品
+- [Facebook Marketplace 商品详情](https://okdata.online/zh/apis/facebook/marketplace/items/get/) (`facebook.get.marketplace_item`): $0.0025/次
+- [B 站游戏详情](https://okdata.online/zh/apis/bilibili/games/get/) (`bilibili.get.game`): $0.0025/次
+- [B 站游戏搜索](https://okdata.online/zh/apis/bilibili/games/search/) (`bilibili.search.games`): $0.0025/次 · 每页约 20 个商品
+- [B 站游戏榜单](https://okdata.online/zh/apis/bilibili/games/trending/) (`bilibili.trending.games`): $0.0025/次 · 每页约 20 个商品
+- [B 站花火 X 火商品榜](https://okdata.online/zh/apis/bilibili/huahuo/products/trending/) (`bilibili.trending.huahuo_products`): $0.016/次 · 每页约 90 个商品

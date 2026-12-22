@@ -52,3 +52,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Alibaba.com product reviews](https://okdata.online/apis/alibaba_intl/products/reviews/list/) (`alibaba_intl.list.product_reviews`): $0.016 per call · about 20 reviews per page
 - [Maoyan short reviews of a film](https://okdata.online/apis/maoyan/movies/comments/list/) (`maoyan.list.movie_comments`): $0.035 per call · about 15 reviews per page
 - [Pinduoduo product reviews](https://okdata.online/apis/pinduoduo/products/reviews/list/) (`pinduoduo.list.product_reviews`): $0.035 per call · about 10 reviews per page
+- [Bilibili game reviews](https://okdata.online/apis/bilibili/games/reviews/list/) (`bilibili.list.game_reviews`): $0.0025 per call · about 10 reviews per page

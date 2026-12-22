@@ -252,3 +252,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [TikTok video stats by day](https://okdata.online/apis/tiktok/videos/metrics/): $0.0025 per call
 - [TikTok fake view check](https://okdata.online/apis/tiktok/videos/fake_views/get/): $0.022 per call
 - [TikTok account milestones](https://okdata.online/apis/tiktok/users/milestones/get/): $0.0025 per call
+- [TikTok place search](https://okdata.online/apis/tiktok/places/search/): $0.0025 per call · about 20 results per page
+- [TikTok top videos board (US)](https://okdata.online/apis/tiktok/creative_center/videos/trending/): $0.0025 per call · about 50 videos per page
+- [TikTok trending hashtag figures](https://okdata.online/apis/tiktok/trends/hashtags/metrics/): $0.0025 per call
+- [TikTok LIVE rooms by category](https://okdata.online/apis/tiktok/live/rooms/recommended/): $0.0025 per call · about 12 results per page
+- [TikTok Shop search suggestions](https://okdata.online/apis/tiktok/shop/suggestions/list/): $0.0025 per call · about 20 board entries per page
+- [TikTok top ad second by second](https://okdata.online/apis/tiktok/creative_center/ads/metrics/): $0.0025 per call
+- [TikTok video comment keywords](https://okdata.online/apis/tiktok/videos/comment_keywords/list/): $0.0025 per call · about 20 board entries per page

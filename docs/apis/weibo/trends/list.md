@@ -184,3 +184,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Weibo post video and image files](https://okdata.online/apis/weibo/posts/media/get/): $0.0025 per call
 - [Weibo category boards](https://okdata.online/apis/weibo/hotspots/list/): $0.0025 per call · about 50 board entries per page
 - [Weibo AI search answer](https://okdata.online/apis/weibo/ai_answers/get/): $0.0025 per call
+- [Weibo search inside an account](https://okdata.online/apis/weibo/users/posts/search/): $0.0025 per call · about 48 posts per page
+- [Weibo hot posts board](https://okdata.online/apis/weibo/posts/trending/): $0.0025 per call · about 20 posts per page
+- [Weibo account articles](https://okdata.online/apis/weibo/users/articles/list/): $0.0025 per call · about 10 articles per page

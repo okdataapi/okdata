@@ -214,3 +214,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [1688 factory filters](https://okdata.online/apis/alibaba_1688/factories/filters/list/): $0.007 per call · about 450 results per page
 - [1688 similar factories](https://okdata.online/apis/alibaba_1688/factories/similar/list/): $0.06 per call · about 15 results per page
 - [1688 must-buy shops](https://okdata.online/apis/alibaba_1688/shops/picks/list/): $0.06 per call · about 12 results per page
+- [1688 product review summary](https://okdata.online/apis/alibaba_1688/products/review_summary/get/): $0.0035 per call

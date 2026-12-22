@@ -214,3 +214,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [互选公众号文章](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/articles/list/)：$0.19/次 · 每页约 20 篇文章
 - [互选公众号文章详情](https://okdata.online/zh/apis/wechat_mp/huxuan/articles/get/)：$0.095/次
 - [公众号文章详情（含阅读数）](https://okdata.online/zh/apis/wechat_mp/articles/full/get/)：$0.075/次
+- [公众号绑定的视频号](https://okdata.online/zh/apis/wechat_mp/accounts/channel/get/)：$0.38/次

@@ -84,7 +84,7 @@
 | [抖音巨量算数垂类热词和热门话题](https://okdata.online/zh/apis/douyin/index/verticals/trending/) | `douyin.trending.index_vertical` | Trend[] | $0.0025/次 · 每页约 50 条榜单 |
 | [抖音巨量算数热点详情](https://okdata.online/zh/apis/douyin/index/hotspots/get/) | `douyin.get.index_hotspot` | Topic | $0.0025/次 |
 | [抖音短剧榜](https://okdata.online/zh/apis/douyin/series/trending/) | `douyin.trending.series` | ChannelsCollection[] | $0.0025/次 · 每页约 16 条结果 |
-| [抖音热榜历史](https://okdata.online/zh/apis/douyin/hotspots/history/) | `douyin.history.hotspots` | Trend[] | $0.0025/次 · 每页约 150 条榜单 |
+| [抖音热榜历史](https://okdata.online/zh/apis/douyin/hotspots/history/) | `douyin.history.hotspots` | Trend[] | $0.0025/次 · 每页约 300 条榜单 |
 
 ## 适合做什么
 

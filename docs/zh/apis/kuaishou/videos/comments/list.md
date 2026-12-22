@@ -1,6 +1,6 @@
 # 快手作品评论 API
 
-> 作品的一级评论：内容、评论者、点赞、发布时间和 IP 属地。第一页条数多，常见 30 到 40 条：先是快手精选的评论，再是最新的；之后每页约 10 条，从新到旧。精选评论可能在后面的页里再出现一次，按 id 去重。
+> 作品的一级评论：内容、评论者、点赞、发布时间和 IP 属地。第一页条数多，常见 30 到 40 条：先是快手精选的评论，再是最新的；之后每页约 20 条，从新到旧。精选评论可能在后面的页里再出现一次，按 id 去重。
 
 网页版：https://okdata.online/zh/apis/kuaishou/videos/comments/list/
 
@@ -206,3 +206,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [快手分类热榜](https://okdata.online/zh/apis/kuaishou/hotspots/list/)：$0.0025/次 · 每页约 50 条榜单
 - [快手品牌榜](https://okdata.online/zh/apis/kuaishou/brands/trending/)：$0.0025/次 · 每页约 50 条榜单
 - [快手音乐榜](https://okdata.online/zh/apis/kuaishou/music/trending/)：$0.0025/次 · 每页约 25 条结果
+- [快手直播搜索](https://okdata.online/zh/apis/kuaishou/live/search/)：$0.022/次 · 每页约 10 条结果
+- [快手热搜人物榜](https://okdata.online/zh/apis/kuaishou/users/trending/)：$0.0025/次 · 每页约 50 个账号

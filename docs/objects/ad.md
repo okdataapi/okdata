@@ -49,3 +49,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Google removed ads](https://okdata.online/apis/google/ads/removed/list/) (`google.list.removed_ads`): $0.19 per call · about 100 ads per page
 - [Google removed ad detail](https://okdata.online/apis/google/ads/removed/get/) (`google.get.removed_ad`): $0.035 per call
 - [Google election ads](https://okdata.online/apis/google/ads/political/list/) (`google.list.political_ads`): $0.016 per call · about 100 ads per page
+- [TikTok top ad second by second](https://okdata.online/apis/tiktok/creative_center/ads/metrics/) (`tiktok.metrics.creative_center_ad`): $0.0025 per call

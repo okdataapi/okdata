@@ -65,3 +65,5 @@
 - [Google 学术搜索](https://okdata.online/zh/apis/google/scholar/search/) (`google.scholar.search`): $0.012/次
 - [Google 专利搜索](https://okdata.online/zh/apis/google/patents/search/) (`google.patents.search`): $0.012/次
 - [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/) (`weibo.ai_answers.get`): $0.0025/次
+- [小红书问点点 AI 回答](https://okdata.online/zh/apis/xiaohongshu/ai_answers/get/) (`xiaohongshu.get.ai_answer`): $0.19/次
+- [知乎直答 AI 回答](https://okdata.online/zh/apis/zhihu/ai_answers/get/) (`zhihu.get.ai_answer`): $0.012/次

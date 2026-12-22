@@ -32,3 +32,4 @@
 - [Discord 服务器公开挂件](https://okdata.online/zh/apis/discord/servers/widget/get/) (`discord.get.server_widget`): $0.007/次
 - [豆瓣小组资料](https://okdata.online/zh/apis/douban/groups/get/) (`douban.get.group`): $0.0025/次
 - [VK 社区资料](https://okdata.online/zh/apis/vk/communities/get/) (`vk.get.community`): $0.0025/次
+- [X 列表资料](https://okdata.online/zh/apis/x/lists/get/) (`x.get.list`): $0.035/次

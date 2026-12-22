@@ -224,3 +224,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [互选视频号视频数据](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/get/)：$0.095/次
 - [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/)：$0.022/次
 - [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/)：$0.022/次
+- [视频号号内搜索](https://okdata.online/zh/apis/wechat_channels/users/videos/search/)：$0.022/次 · 每页约 20 条视频

@@ -52,3 +52,4 @@
 - [阿里巴巴国际站商品评价](https://okdata.online/zh/apis/alibaba_intl/products/reviews/list/) (`alibaba_intl.list.product_reviews`): $0.016/次 · 每页约 20 条评价
 - [猫眼影片短评](https://okdata.online/zh/apis/maoyan/movies/comments/list/) (`maoyan.list.movie_comments`): $0.035/次 · 每页约 15 条评价
 - [拼多多商品评价](https://okdata.online/zh/apis/pinduoduo/products/reviews/list/) (`pinduoduo.list.product_reviews`): $0.035/次 · 每页约 10 条评价
+- [B 站游戏评价](https://okdata.online/zh/apis/bilibili/games/reviews/list/) (`bilibili.list.game_reviews`): $0.0025/次 · 每页约 10 条评价

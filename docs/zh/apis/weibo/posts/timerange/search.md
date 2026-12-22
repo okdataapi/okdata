@@ -233,3 +233,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [微博视频/图片文件地址](https://okdata.online/zh/apis/weibo/posts/media/get/)：$0.0025/次
 - [微博分类热榜](https://okdata.online/zh/apis/weibo/hotspots/list/)：$0.0025/次 · 每页约 50 条榜单
 - [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/)：$0.0025/次
+- [微博账号内搜索](https://okdata.online/zh/apis/weibo/users/posts/search/)：$0.0025/次 · 每页约 48 条帖子
+- [微博热门榜](https://okdata.online/zh/apis/weibo/posts/trending/)：$0.0025/次 · 每页约 20 条帖子
+- [微博用户文章](https://okdata.online/zh/apis/weibo/users/articles/list/)：$0.0025/次 · 每页约 10 篇文章

@@ -77,3 +77,13 @@
 - [Pinterest Pin 评论](https://okdata.online/zh/apis/pinterest/pins/comments/list/) (`pinterest.list.pin_comments`): $0.035/次 · 每页约 20 条评论
 - [Pinterest 评论的回复](https://okdata.online/zh/apis/pinterest/comments/replies/list/) (`pinterest.list.comment_replies`): $0.075/次 · 每页约 20 条评论
 - [Lobsters 帖子评论](https://okdata.online/zh/apis/lobsters/stories/comments/list/) (`lobsters.list.story_comments`): $0.0025/次 · 每页约 50 条评论
+- [YouTube 频道帖子评论](https://okdata.online/zh/apis/youtube/posts/comments/list/) (`youtube.list.post_comments`): $0.0025/次 · 每页约 20 条评论
+- [YouTube 频道帖子评论回复](https://okdata.online/zh/apis/youtube/posts/comments/replies/list/) (`youtube.list.post_comment_replies`): $0.0025/次 · 每页约 10 条评论
+- [Reddit 评论回复](https://okdata.online/zh/apis/reddit/comments/replies/list/) (`reddit.list.comment_replies`): $0.0025/次 · 每页约 10 条评论
+- [B 站番剧分集评论](https://okdata.online/zh/apis/bilibili/bangumi/comments/list/) (`bilibili.list.episode_comments`): $0.0025/次 · 每页约 20 条评论
+- [B 站游戏评价的回复](https://okdata.online/zh/apis/bilibili/games/reviews/replies/list/) (`bilibili.list.game_review_replies`): $0.0025/次 · 每页约 10 条评论
+- [知乎想法评论](https://okdata.online/zh/apis/zhihu/pins/comments/list/) (`zhihu.list.pin_comments`): $0.0025/次 · 每页约 20 条评论
+- [知乎问题评论](https://okdata.online/zh/apis/zhihu/questions/comments/list/) (`zhihu.list.question_comments`): $0.0025/次 · 每页约 10 条评论
+- [知乎文章评论](https://okdata.online/zh/apis/zhihu/articles/comments/list/) (`zhihu.list.article_comments`): $0.0025/次 · 每页约 20 条评论
+- [京东商品问答](https://okdata.online/zh/apis/jd/products/questions/list/) (`jd.list.product_questions`): $0.005/次 · 每页约 10 条评论
+- [京东问题的全部回答](https://okdata.online/zh/apis/jd/questions/answers/list/) (`jd.list.question_answers`): $0.005/次 · 每页约 10 条评论

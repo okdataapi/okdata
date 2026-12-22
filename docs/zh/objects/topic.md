@@ -46,6 +46,8 @@
 - [Pinterest 趋势报告](https://okdata.online/zh/apis/pinterest/trend_reports/list/) (`pinterest.list.trend_reports`): $0.0025/次 · 每页约 10 条结果
 - [Pinterest 上升话题](https://okdata.online/zh/apis/pinterest/topics/trending/) (`pinterest.trending.topics`): $0.0025/次 · 每页约 10 条结果
 - [Lobsters 标签](https://okdata.online/zh/apis/lobsters/tags/list/) (`lobsters.list.tags`): $0.007/次 · 每页约 120 条结果
+- [Reddit 探索分类](https://okdata.online/zh/apis/reddit/topics/list/) (`reddit.list.topics`): $0.0025/次 · 每页约 26 条结果
+- [TikTok 趋势话题详情](https://okdata.online/zh/apis/tiktok/trends/hashtags/metrics/) (`tiktok.metrics.trending_hashtag`): $0.0025/次
 - [抖音话题详情](https://okdata.online/zh/apis/douyin/hashtags/get/) (`douyin.get.hashtag`): $0.0025/次
 - [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list/) (`douyin.list.user_fan_interest_topics`): $0.0025/次 · 每页约 20 条结果
 - [抖音巨量算数热点详情](https://okdata.online/zh/apis/douyin/index/hotspots/get/) (`douyin.get.index_hotspot`): $0.0025/次

@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/zhihu/
 
-21 个接口，每次 $0.0025 到 $0.06。地区：中国大陆。不需要知乎账号或 Cookie。
+26 个接口，每次 $0.0025 到 $0.06。地区：中国大陆。不需要知乎账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -29,11 +29,16 @@
 | [知乎用户专栏](https://okdata.online/zh/apis/zhihu/users/columns/list/) | `zhihu.list.user_columns` | ChannelsCollection[] | $0.06/次 · 每页约 20 条结果 |
 | [知乎用户收藏夹](https://okdata.online/zh/apis/zhihu/users/collections/list/) | `zhihu.list.user_collections` | ChannelsCollection[] | $0.06/次 · 每页约 20 条结果 |
 | [知乎收藏夹内容](https://okdata.online/zh/apis/zhihu/collections/items/list/) | `zhihu.list.collection_items` | Post[] | $0.06/次 · 每页约 20 条帖子 |
+| [知乎专栏搜索](https://okdata.online/zh/apis/zhihu/columns/search/) | `zhihu.search.columns` | ChannelsCollection[] | $0.0025/次 · 每页约 20 条结果 |
+| [知乎想法评论](https://okdata.online/zh/apis/zhihu/pins/comments/list/) | `zhihu.list.pin_comments` | Comment[] | $0.0025/次 · 每页约 20 条评论 |
+| [知乎问题评论](https://okdata.online/zh/apis/zhihu/questions/comments/list/) | `zhihu.list.question_comments` | Comment[] | $0.0025/次 · 每页约 10 条评论 |
+| [知乎文章评论](https://okdata.online/zh/apis/zhihu/articles/comments/list/) | `zhihu.list.article_comments` | Comment[] | $0.0025/次 · 每页约 20 条评论 |
+| [知乎直答 AI 回答](https://okdata.online/zh/apis/zhihu/ai_answers/get/) | `zhihu.get.ai_answer` | Serp | $0.012/次 |
 
 ## 适合做什么
 
-- 口碑分析: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.list.answer_comments`
-- 内容调研: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.get.article`, `zhihu.list.column_articles`, `zhihu.get.pin`, `zhihu.list.user_answers`, `zhihu.list.user_articles`, `zhihu.list.user_pins`, `zhihu.search.topics`, `zhihu.related.keywords`, `zhihu.list.user_questions`, `zhihu.list.user_columns`, `zhihu.list.user_collections`, `zhihu.list.collection_items`
+- 口碑分析: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.list.answer_comments`, `zhihu.list.pin_comments`, `zhihu.list.question_comments`, `zhihu.list.article_comments`
+- 内容调研: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.get.article`, `zhihu.list.column_articles`, `zhihu.get.pin`, `zhihu.list.user_answers`, `zhihu.list.user_articles`, `zhihu.list.user_pins`, `zhihu.search.topics`, `zhihu.related.keywords`, `zhihu.list.user_questions`, `zhihu.list.user_columns`, `zhihu.list.user_collections`, `zhihu.list.collection_items`, `zhihu.search.columns`, `zhihu.list.question_comments`, `zhihu.list.article_comments`, `zhihu.get.ai_answer`
 - 竞品监控: `zhihu.get.article`, `zhihu.list.column_articles`, `zhihu.get.pin`, `zhihu.get.user`, `zhihu.search.users`, `zhihu.list.user_answers`, `zhihu.list.user_articles`, `zhihu.list.user_pins`, `zhihu.list.user_questions`, `zhihu.list.user_columns`
-- 热点研究: `zhihu.list.trends`, `zhihu.search.topics`, `zhihu.related.keywords`
-- 找博主: `zhihu.get.user`, `zhihu.search.users`
+- 热点研究: `zhihu.list.trends`, `zhihu.search.topics`, `zhihu.related.keywords`, `zhihu.get.ai_answer`
+- 找博主: `zhihu.get.user`, `zhihu.search.users`, `zhihu.search.columns`

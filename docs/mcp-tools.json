@@ -2,7 +2,7 @@
   {
     "name": "find",
     "title": "Find a capability",
-    "description": "Find the capability for a need described in plain words, English or Chinese, among 841 on 98 platforms: up to 5, best first, each with what it needs, its price and a ready call. With a platform and no match it lists everything that platform has; never use another platform's capability in its place. Free, no key.",
+    "description": "Find the capability for a need described in plain words, English or Chinese, among 914 on 98 platforms: up to 5, best first, each with what it needs, its price and a ready call. With a platform and no match it lists everything that platform has; never use another platform's capability in its place. Free, no key.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -113,6 +113,9 @@
         "language": {
           "type": "string"
         },
+        "category": {
+          "type": "string"
+        },
         "type": {
           "type": "string"
         },
@@ -120,9 +123,6 @@
           "type": "string"
         },
         "lang": {
-          "type": "string"
-        },
-        "category": {
           "type": "string"
         },
         "board": {
@@ -135,6 +135,9 @@
           "type": "string"
         },
         "since": {
+          "type": "string"
+        },
+        "post_id": {
           "type": "string"
         },
         "region": {
@@ -152,16 +155,22 @@
         "published_within": {
           "type": "string"
         },
-        "post_id": {
+        "domain": {
           "type": "string"
         },
-        "domain": {
+        "period": {
           "type": "string"
         },
         "company": {
           "type": "string"
         },
         "window": {
+          "type": "string"
+        },
+        "industry": {
+          "type": "string"
+        },
+        "location": {
           "type": "string"
         },
         "page": {
@@ -173,9 +182,6 @@
               "type": "string"
             }
           ]
-        },
-        "period": {
-          "type": "string"
         },
         "tab": {
           "type": "string"
@@ -199,9 +205,6 @@
         "image_url": {
           "type": "string"
         },
-        "location": {
-          "type": "string"
-        },
         "shop_id": {
           "type": "string"
         },
@@ -217,8 +220,8 @@
         "gender": {
           "type": "string"
         },
-        "industry": {
-          "type": "string"
+        "limit": {
+          "type": "integer"
         },
         "name": {
           "type": "string"
@@ -230,6 +233,9 @@
           "type": "string"
         },
         "author": {
+          "type": "string"
+        },
+        "channel": {
           "type": "string"
         },
         "chart": {
@@ -297,7 +303,7 @@
         "by": {
           "type": "string"
         },
-        "channel": {
+        "coordinates": {
           "type": "string"
         },
         "days": {
@@ -331,10 +337,10 @@
             }
           ]
         },
-        "limit": {
-          "type": "integer"
-        },
         "local_stock": {
+          "type": "string"
+        },
+        "metric": {
           "type": "string"
         },
         "min_order_max": {
@@ -394,9 +400,6 @@
         "condition": {
           "type": "string"
         },
-        "coordinates": {
-          "type": "string"
-        },
         "device": {
           "type": "string"
         },
@@ -443,9 +446,6 @@
           "type": "string"
         },
         "max_followers": {
-          "type": "string"
-        },
-        "metric": {
           "type": "string"
         },
         "min_followers": {

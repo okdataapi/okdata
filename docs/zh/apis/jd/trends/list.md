@@ -175,3 +175,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [京东查价](https://okdata.online/zh/apis/jd/products/prices/get/)：$0.48/次 · 每页约 1 个商品
 - [京东店铺商品](https://okdata.online/zh/apis/jd/shops/products/list/)：$0.075/次 · 每页约 24 个商品
 - [京东商品类目](https://okdata.online/zh/apis/jd/categories/list/)：$0.007/次 · 每页约 233 条结果
+- [京东店铺信息](https://okdata.online/zh/apis/jd/shops/get/)：$0.005/次
+- [京东商品问答](https://okdata.online/zh/apis/jd/products/questions/list/)：$0.005/次 · 每页约 10 条评论
+- [京东问题的全部回答](https://okdata.online/zh/apis/jd/questions/answers/list/)：$0.005/次 · 每页约 10 条评论
+- [京东商品评价概览](https://okdata.online/zh/apis/jd/products/review_summary/get/)：$0.035/次

@@ -530,6 +530,43 @@ export interface Danmaku {
   ext?: Record<string, unknown>;
 }
 
+export interface Event {
+  /** The event ID; facebook.get.event takes it. */
+  id: string;
+  /** The event page. */
+  url: string;
+  /** The event's name. */
+  name: string;
+  /** What the host wrote about it; null in lists that do not carry it. (view=standard and up) */
+  description?: string | null;
+  /** When it starts, ISO 8601 in UTC; null where the platform gives only a date (ext.start_date). */
+  starts_at: string | null;
+  /** When it ends, ISO 8601 in UTC, where the event lists an end. (view=standard and up) */
+  ends_at?: string | null;
+  /** Where it happens, as the platform names the venue. */
+  place_name: string | null;
+  /** The venue's address, where given. (view=standard and up) */
+  address?: string | null;
+  /** The venue's city, where given. (view=standard and up) */
+  city?: string | null;
+  /** Whether it happens online. */
+  online: boolean | null;
+  /** Whether the host canceled it. (view=standard and up) */
+  canceled?: boolean | null;
+  /** Who hosts it: the first host the event names. (view=standard and up) */
+  host?: AccountRef | null;
+  /** People going, where shown. (view=standard and up) */
+  going?: number | null;
+  /** People interested, where shown. (view=standard and up) */
+  interested?: number | null;
+  /** Going and interested together, as the event page counts them. */
+  responded: number | null;
+  /** The event's cover picture. (view=standard and up) */
+  image_url?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface FollowerHistory {
   /** The creator ID asked about. */
   creator_id: string;
@@ -1609,6 +1646,35 @@ export interface Review {
   likes?: number | null;
   /** Whether the shop marks it as a verified purchase. (view=standard and up) */
   verified_purchase?: boolean | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface ReviewSummary {
+  /** The product: the offer ID on 1688, the SKU ID on JD.com, the product ID on Xiaohongshu. */
+  product_id: string;
+  /** The product page. */
+  url: string | null;
+  /** Reviews in all, as the marketplace counts them. Where it only gives a rounded figure (JD.com writes 200万+), the figure without the plus: at least that many. */
+  reviews: number | null;
+  /** The average score, out of rating_max. */
+  rating: number | null;
+  /** The top score. */
+  rating_max: number | null;
+  /** Reviews the marketplace counts as positive. */
+  positive: number | null;
+  /** The share of reviews that are positive, from 0 to 1, as the marketplace works it out. */
+  positive_rate: number | null;
+  /** Reviews the marketplace counts as negative. */
+  negative: number | null;
+  /** Reviews with photos. */
+  with_images: number | null;
+  /** Reviews with videos. */
+  with_videos: number | null;
+  /** Reviews by score, from 1 to rating_max, where the marketplace gives them. */
+  score_counts: Record<string, unknown> | null;
+  /** The tags the marketplace sums reviews up with, and how many reviews carry each. */
+  tags: Record<string, unknown> | null;
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
 }

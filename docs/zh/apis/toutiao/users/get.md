@@ -185,3 +185,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [头条热榜](https://okdata.online/zh/apis/toutiao/trends/list/)：$0.0025/次 · 每页约 50 条榜单
 - [今日头条视频转文字](https://okdata.online/zh/apis/toutiao/videos/transcript/get/)：$0.06/次
 - [头条评论回复](https://okdata.online/zh/apis/toutiao/comments/replies/list/)：$0.035/次 · 每页约 20 条评论
+- [今日头条搜索](https://okdata.online/zh/apis/toutiao/posts/search/)：$0.022/次 · 每页约 10 条帖子
+- [头条号搜索](https://okdata.online/zh/apis/toutiao/users/search/)：$0.022/次 · 每页约 10 个账号
+- [头条号发布的内容](https://okdata.online/zh/apis/toutiao/users/posts/list/)：$0.0025/次 · 每页约 20 条帖子
+- [头条号内搜索](https://okdata.online/zh/apis/toutiao/users/posts/search/)：$0.0025/次 · 每页约 20 条帖子

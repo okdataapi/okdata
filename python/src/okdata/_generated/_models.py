@@ -536,6 +536,43 @@ class Danmaku(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class Event(TypedDict, total=False):
+    id: str
+    """The event ID; facebook.get.event takes it."""
+    url: str
+    """The event page."""
+    name: str
+    """The event's name."""
+    description: Optional[str]
+    """What the host wrote about it; null in lists that do not carry it. (view=standard and up)"""
+    starts_at: Optional[str]
+    """When it starts, ISO 8601 in UTC; null where the platform gives only a date (ext.start_date)."""
+    ends_at: Optional[str]
+    """When it ends, ISO 8601 in UTC, where the event lists an end. (view=standard and up)"""
+    place_name: Optional[str]
+    """Where it happens, as the platform names the venue."""
+    address: Optional[str]
+    """The venue's address, where given. (view=standard and up)"""
+    city: Optional[str]
+    """The venue's city, where given. (view=standard and up)"""
+    online: Optional[bool]
+    """Whether it happens online."""
+    canceled: Optional[bool]
+    """Whether the host canceled it. (view=standard and up)"""
+    host: Optional[AccountRef]
+    """Who hosts it: the first host the event names. (view=standard and up)"""
+    going: Optional[int]
+    """People going, where shown. (view=standard and up)"""
+    interested: Optional[int]
+    """People interested, where shown. (view=standard and up)"""
+    responded: Optional[int]
+    """Going and interested together, as the event page counts them."""
+    image_url: Optional[str]
+    """The event's cover picture. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class FollowerHistory(TypedDict, total=False):
     creator_id: str
     """The creator ID asked about."""
@@ -1615,6 +1652,35 @@ class Review(TypedDict, total=False):
     """Likes on the review. (view=standard and up)"""
     verified_purchase: Optional[bool]
     """Whether the shop marks it as a verified purchase. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class ReviewSummary(TypedDict, total=False):
+    product_id: str
+    """The product: the offer ID on 1688, the SKU ID on JD.com, the product ID on Xiaohongshu."""
+    url: Optional[str]
+    """The product page."""
+    reviews: Optional[int]
+    """Reviews in all, as the marketplace counts them. Where it only gives a rounded figure (JD.com writes 200万+), the figure without the plus: at least that many."""
+    rating: Optional[float]
+    """The average score, out of rating_max."""
+    rating_max: Optional[float]
+    """The top score."""
+    positive: Optional[int]
+    """Reviews the marketplace counts as positive."""
+    positive_rate: Optional[float]
+    """The share of reviews that are positive, from 0 to 1, as the marketplace works it out."""
+    negative: Optional[int]
+    """Reviews the marketplace counts as negative."""
+    with_images: Optional[int]
+    """Reviews with photos."""
+    with_videos: Optional[int]
+    """Reviews with videos."""
+    score_counts: Optional[Dict[str, Any]]
+    """Reviews by score, from 1 to rating_max, where the marketplace gives them."""
+    tags: Optional[Dict[str, Any]]
+    """The tags the marketplace sums reviews up with, and how many reviews carry each."""
     ext: Dict[str, Any]
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 

@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/zhihu/
 
-21 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Zhihu login or cookies needed.
+26 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Zhihu login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -29,11 +29,16 @@ Canonical page: https://okdata.online/apis/zhihu/
 | [Zhihu user columns](https://okdata.online/apis/zhihu/users/columns/list/) | `zhihu.list.user_columns` | ChannelsCollection[] | $0.06 per call · about 20 results per page |
 | [Zhihu user collections](https://okdata.online/apis/zhihu/users/collections/list/) | `zhihu.list.user_collections` | ChannelsCollection[] | $0.06 per call · about 20 results per page |
 | [Zhihu collection items](https://okdata.online/apis/zhihu/collections/items/list/) | `zhihu.list.collection_items` | Post[] | $0.06 per call · about 20 posts per page |
+| [Zhihu column search](https://okdata.online/apis/zhihu/columns/search/) | `zhihu.search.columns` | ChannelsCollection[] | $0.0025 per call · about 20 results per page |
+| [Zhihu pin comments](https://okdata.online/apis/zhihu/pins/comments/list/) | `zhihu.list.pin_comments` | Comment[] | $0.0025 per call · about 20 comments per page |
+| [Zhihu question comments](https://okdata.online/apis/zhihu/questions/comments/list/) | `zhihu.list.question_comments` | Comment[] | $0.0025 per call · about 10 comments per page |
+| [Zhihu article comments](https://okdata.online/apis/zhihu/articles/comments/list/) | `zhihu.list.article_comments` | Comment[] | $0.0025 per call · about 20 comments per page |
+| [Zhihu AI answer](https://okdata.online/apis/zhihu/ai_answers/get/) | `zhihu.get.ai_answer` | Serp | $0.012 per call |
 
 ## Good for
 
-- Word of mouth: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.list.answer_comments`
-- Content research: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.get.article`, `zhihu.list.column_articles`, `zhihu.get.pin`, `zhihu.list.user_answers`, `zhihu.list.user_articles`, `zhihu.list.user_pins`, `zhihu.search.topics`, `zhihu.related.keywords`, `zhihu.list.user_questions`, `zhihu.list.user_columns`, `zhihu.list.user_collections`, `zhihu.list.collection_items`
+- Word of mouth: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.list.answer_comments`, `zhihu.list.pin_comments`, `zhihu.list.question_comments`, `zhihu.list.article_comments`
+- Content research: `zhihu.search.posts`, `zhihu.list.question_answers`, `zhihu.get.question`, `zhihu.questions.related.list`, `zhihu.get.answer`, `zhihu.get.article`, `zhihu.list.column_articles`, `zhihu.get.pin`, `zhihu.list.user_answers`, `zhihu.list.user_articles`, `zhihu.list.user_pins`, `zhihu.search.topics`, `zhihu.related.keywords`, `zhihu.list.user_questions`, `zhihu.list.user_columns`, `zhihu.list.user_collections`, `zhihu.list.collection_items`, `zhihu.search.columns`, `zhihu.list.question_comments`, `zhihu.list.article_comments`, `zhihu.get.ai_answer`
 - Competitor monitoring: `zhihu.get.article`, `zhihu.list.column_articles`, `zhihu.get.pin`, `zhihu.get.user`, `zhihu.search.users`, `zhihu.list.user_answers`, `zhihu.list.user_articles`, `zhihu.list.user_pins`, `zhihu.list.user_questions`, `zhihu.list.user_columns`
-- Trend research: `zhihu.list.trends`, `zhihu.search.topics`, `zhihu.related.keywords`
-- Creator discovery: `zhihu.get.user`, `zhihu.search.users`
+- Trend research: `zhihu.list.trends`, `zhihu.search.topics`, `zhihu.related.keywords`, `zhihu.get.ai_answer`
+- Creator discovery: `zhihu.get.user`, `zhihu.search.users`, `zhihu.search.columns`

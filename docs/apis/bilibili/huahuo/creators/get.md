@@ -217,3 +217,14 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Bilibili account collections](https://okdata.online/apis/bilibili/users/collections/list/): $0.06 per call · about 20 results per page
 - [Bilibili collection videos](https://okdata.online/apis/bilibili/collections/videos/list/): $0.06 per call · about 30 videos per page
 - [Bilibili dynamic comment replies](https://okdata.online/apis/bilibili/dynamics/comments/replies/list/): $0.035 per call · about 20 comments per page
+- [Bilibili anime or series](https://okdata.online/apis/bilibili/bangumi/get/): $0.0025 per call
+- [Bilibili episode comments](https://okdata.online/apis/bilibili/bangumi/comments/list/): $0.0025 per call · about 20 comments per page
+- [Bilibili account dynamics](https://okdata.online/apis/bilibili/users/dynamics/list/): $0.0025 per call · about 12 posts per page
+- [Bilibili game page](https://okdata.online/apis/bilibili/games/get/): $0.0025 per call
+- [Bilibili game rating](https://okdata.online/apis/bilibili/games/review_summary/get/): $0.0025 per call
+- [Bilibili game reviews](https://okdata.online/apis/bilibili/games/reviews/list/): $0.0025 per call · about 10 reviews per page
+- [Bilibili game review replies](https://okdata.online/apis/bilibili/games/reviews/replies/list/): $0.0025 per call · about 10 comments per page
+- [Bilibili game search](https://okdata.online/apis/bilibili/games/search/): $0.0025 per call · about 20 products per page
+- [Bilibili game boards](https://okdata.online/apis/bilibili/games/trending/): $0.0025 per call · about 20 products per page
+- [Bilibili Huahuo product board](https://okdata.online/apis/bilibili/huahuo/products/trending/): $0.016 per call · about 90 products per page
+- [Bilibili Huahuo video board](https://okdata.online/apis/bilibili/huahuo/videos/trending/): $0.016 per call · about 15 videos per page

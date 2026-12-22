@@ -12,6 +12,8 @@ const publicId = (e: { id: string; publicId?: string }): string => e.publicId ??
 const pageId = (e: { id: string; publicId?: string; previousIds?: string[] }): string =>
   e.publicId !== undefined ? e.id : (e.previousIds?.[0] ?? e.id);
 
+// Each check compares the generated code with the catalog it was made from (the import above), not with
+// today's catalog, so the checks stay green while the catalog grows between generates.
 describe('generated from the catalog', () => {
   it('covers every endpoint by its public id, with its path and price', () => {
     expect(CATALOG_REVISION).toBe(catalog.revision);

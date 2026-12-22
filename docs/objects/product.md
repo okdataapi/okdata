@@ -118,3 +118,9 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pinduoduo category products](https://okdata.online/apis/pinduoduo/categories/products/list/) (`pinduoduo.list.category_products`): $0.012 per call · about 20 products per page
 - [Pinduoduo home feed](https://okdata.online/apis/pinduoduo/home/products/list/) (`pinduoduo.list.home_products`): $0.022 per call · about 20 products per page
 - [Pinduoduo shop products](https://okdata.online/apis/pinduoduo/shops/products/list/) (`pinduoduo.list.shop_products`): $0.012 per call · about 20 products per page
+- [Facebook Marketplace search](https://okdata.online/apis/facebook/marketplace/items/search/) (`facebook.search.marketplace_items`): $0.0035 per call · about 20 products per page
+- [Facebook Marketplace listing](https://okdata.online/apis/facebook/marketplace/items/get/) (`facebook.get.marketplace_item`): $0.0025 per call
+- [Bilibili game page](https://okdata.online/apis/bilibili/games/get/) (`bilibili.get.game`): $0.0025 per call
+- [Bilibili game search](https://okdata.online/apis/bilibili/games/search/) (`bilibili.search.games`): $0.0025 per call · about 20 products per page
+- [Bilibili game boards](https://okdata.online/apis/bilibili/games/trending/) (`bilibili.trending.games`): $0.0025 per call · about 20 products per page
+- [Bilibili Huahuo product board](https://okdata.online/apis/bilibili/huahuo/products/trending/) (`bilibili.trending.huahuo_products`): $0.016 per call · about 90 products per page

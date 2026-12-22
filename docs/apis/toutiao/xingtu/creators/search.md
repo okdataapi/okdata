@@ -211,3 +211,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Toutiao hot board](https://okdata.online/apis/toutiao/trends/list/): $0.0025 per call · about 50 board entries per page
 - [Toutiao video transcript](https://okdata.online/apis/toutiao/videos/transcript/get/): $0.06 per call
 - [Toutiao comment replies](https://okdata.online/apis/toutiao/comments/replies/list/): $0.035 per call · about 20 comments per page
+- [Toutiao search](https://okdata.online/apis/toutiao/posts/search/): $0.022 per call · about 10 posts per page
+- [Toutiao account search](https://okdata.online/apis/toutiao/users/search/): $0.022 per call · about 10 accounts per page
+- [Toutiao account posts](https://okdata.online/apis/toutiao/users/posts/list/): $0.0025 per call · about 20 posts per page
+- [Toutiao search inside an account](https://okdata.online/apis/toutiao/users/posts/search/): $0.0025 per call · about 20 posts per page

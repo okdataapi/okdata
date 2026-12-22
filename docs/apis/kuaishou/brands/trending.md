@@ -184,3 +184,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Kuaishou video files](https://okdata.online/apis/kuaishou/videos/media/get/): $0.0025 per call
 - [Kuaishou themed hot boards](https://okdata.online/apis/kuaishou/hotspots/list/): $0.0025 per call · about 50 board entries per page
 - [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/): $0.0025 per call · about 25 results per page
+- [Kuaishou live room search](https://okdata.online/apis/kuaishou/live/search/): $0.022 per call · about 10 results per page
+- [Kuaishou hot people board](https://okdata.online/apis/kuaishou/users/trending/): $0.0025 per call · about 50 accounts per page

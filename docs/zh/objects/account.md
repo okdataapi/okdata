@@ -78,3 +78,10 @@
 - [Pinterest 账号资料](https://okdata.online/zh/apis/pinterest/users/get/) (`pinterest.get.user`): $0.0035/次
 - [Pinterest 账号搜索](https://okdata.online/zh/apis/pinterest/users/search/) (`pinterest.search.users`): $0.06/次 · 每页约 50 个账号
 - [TikTok 账号涨粉节点](https://okdata.online/zh/apis/tiktok/users/milestones/get/) (`tiktok.history.user_milestones`): $0.0025/次
+- [Reddit 分类下的社区](https://okdata.online/zh/apis/reddit/topics/subreddits/list/) (`reddit.list.topic_subreddits`): $0.0025/次 · 每页约 100 个账号
+- [Facebook 公共主页搜索](https://okdata.online/zh/apis/facebook/pages/search/) (`facebook.search.pages`): $0.0035/次 · 每页约 10 个账号
+- [Instagram 账号互动数据](https://okdata.online/zh/apis/instagram/users/metrics/) (`instagram.metrics.user`): $0.0025/次
+- [Threads 账号互动数据](https://okdata.online/zh/apis/threads/users/metrics/) (`threads.metrics.user`): $0.0025/次
+- [公众号绑定的视频号](https://okdata.online/zh/apis/wechat_mp/accounts/channel/get/) (`wechat_mp.get.account_channel`): $0.38/次
+- [快手热搜人物榜](https://okdata.online/zh/apis/kuaishou/users/trending/) (`kuaishou.trending.users`): $0.0025/次 · 每页约 50 个账号
+- [头条号搜索](https://okdata.online/zh/apis/toutiao/users/search/) (`toutiao.search.users`): $0.022/次 · 每页约 10 个账号

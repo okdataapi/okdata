@@ -56,3 +56,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Twitch streamer live status](https://okdata.online/apis/twitch/live/users/get/) (`twitch.live.users.get`): $0.005 per call
 - [WeChat Channels live room](https://okdata.online/apis/wechat_channels/live/rooms/get/) (`wechat_channels.live.rooms.get`): $0.022 per call
 - [Pinduoduo live rooms](https://okdata.online/apis/pinduoduo/live/rooms/list/) (`pinduoduo.list.live_rooms`): $0.06 per call · about 16 results per page
+- [TikTok LIVE rooms by category](https://okdata.online/apis/tiktok/live/rooms/recommended/) (`tiktok.list.recommended_lives`): $0.0025 per call · about 12 results per page
+- [Kuaishou live room search](https://okdata.online/apis/kuaishou/live/search/) (`kuaishou.search.live_rooms`): $0.022 per call · about 10 results per page

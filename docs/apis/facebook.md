@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/facebook/
 
-7 endpoints, $0.005 to $0.075 per call. Region: Global. No Facebook login or cookies needed.
+13 endpoints, $0.0025 to $0.075 per call. Region: Global. No Facebook login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -15,10 +15,18 @@ Canonical page: https://okdata.online/apis/facebook/
 | [Facebook group posts](https://okdata.online/apis/facebook/groups/posts/list/) | `facebook.list.group_posts` | Post[] | $0.005 per call · about 5 posts per page |
 | [Facebook page reels](https://okdata.online/apis/facebook/pages/reels/list/) | `facebook.list.page_reels` | Post[] | $0.005 per call · about 10 posts per page |
 | [Facebook post detail](https://okdata.online/apis/facebook/posts/get/) | `facebook.get.post` | Post | $0.005 per call |
+| [Facebook Page search](https://okdata.online/apis/facebook/pages/search/) | `facebook.search.pages` | Account[] | $0.0035 per call · about 10 accounts per page |
+| [Facebook Marketplace search](https://okdata.online/apis/facebook/marketplace/items/search/) | `facebook.search.marketplace_items` | Product[] | $0.0035 per call · about 20 products per page |
+| [Facebook Marketplace listing](https://okdata.online/apis/facebook/marketplace/items/get/) | `facebook.get.marketplace_item` | Product | $0.0025 per call |
+| [Facebook event](https://okdata.online/apis/facebook/events/get/) | `facebook.get.event` | Event | $0.0025 per call |
+| [Facebook event search](https://okdata.online/apis/facebook/events/search/) | `facebook.search.events` | Event[] | $0.0025 per call · about 10 results per page |
+| [Facebook Page events](https://okdata.online/apis/facebook/pages/events/list/) | `facebook.list.page_events` | Event[] | $0.0025 per call · about 8 results per page |
 
 ## Good for
 
-- Content research: `facebook.posts.search`, `facebook.list.page_posts`, `facebook.videos.transcript.get`, `facebook.list.group_posts`, `facebook.list.page_reels`, `facebook.get.post`
+- Content research: `facebook.posts.search`, `facebook.list.page_posts`, `facebook.videos.transcript.get`, `facebook.list.group_posts`, `facebook.list.page_reels`, `facebook.get.post`, `facebook.get.event`, `facebook.search.events`, `facebook.list.page_events`
 - Word of mouth: `facebook.posts.search`, `facebook.list.group_posts`
-- Competitor monitoring: `facebook.get.page`, `facebook.list.page_posts`, `facebook.list.page_reels`, `facebook.get.post`
+- Competitor monitoring: `facebook.get.page`, `facebook.list.page_posts`, `facebook.list.page_reels`, `facebook.get.post`, `facebook.search.pages`, `facebook.get.event`, `facebook.search.events`, `facebook.list.page_events`
 - Transcripts: `facebook.videos.transcript.get`
+- Creator discovery: `facebook.search.pages`
+- Product research: `facebook.search.marketplace_items`, `facebook.get.marketplace_item`

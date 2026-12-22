@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/wechat_mp/
 
-14 endpoints, $0.022 to $0.19 per call. Region: Mainland China. No WeChat Official Accounts login or cookies needed.
+15 endpoints, $0.022 to $0.38 per call. Region: Mainland China. No WeChat Official Accounts login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -22,11 +22,12 @@ Canonical page: https://okdata.online/apis/wechat_mp/
 | [Huxuan Official Account article](https://okdata.online/apis/wechat_mp/huxuan/articles/get/) | `wechat_mp.huxuan.articles.get` | Post | $0.095 per call |
 | [Official Account article with stats](https://okdata.online/apis/wechat_mp/articles/full/get/) | `wechat_mp.get.article_full` | Post | $0.075 per call |
 | [WeChat popular articles](https://okdata.online/apis/wechat_mp/articles/trending/) | `wechat_mp.trending.articles` | Post[] | $0.075 per call · about 50 articles per page |
+| [WeChat Official Account: its Channels account](https://okdata.online/apis/wechat_mp/accounts/channel/get/) | `wechat_mp.get.account_channel` | Account | $0.38 per call |
 
 ## Good for
 
-- Competitor monitoring: `wechat_mp.search.accounts`, `wechat_mp.list.account_articles`, `wechat_mp.get.account`, `wechat_mp.metrics.article`, `wechat_mp.get.account_owner`, `wechat_mp.get.article_full`
+- Competitor monitoring: `wechat_mp.search.accounts`, `wechat_mp.list.account_articles`, `wechat_mp.get.account`, `wechat_mp.metrics.article`, `wechat_mp.get.account_owner`, `wechat_mp.get.article_full`, `wechat_mp.get.account_channel`
 - Content research: `wechat_mp.list.account_articles`, `wechat_mp.get.article`, `wechat_mp.metrics.article`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.huxuan.articles.get`, `wechat_mp.get.article_full`, `wechat_mp.trending.articles`
 - Word of mouth: `wechat_mp.list.article_comments`, `wechat_mp.list.comment_replies`
-- Creator discovery: `wechat_mp.huxuan.creators.search`, `wechat_mp.huxuan.creators.get`, `wechat_mp.huxuan.creators.articles.list`
+- Creator discovery: `wechat_mp.huxuan.creators.search`, `wechat_mp.huxuan.creators.get`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.get.account_channel`
 - Trend research: `wechat_mp.trending.articles`

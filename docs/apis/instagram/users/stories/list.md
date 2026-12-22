@@ -223,3 +223,15 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Instagram place detail](https://okdata.online/apis/instagram/locations/get/): $0.0025 per call
 - [Instagram related accounts](https://okdata.online/apis/instagram/users/related/): $0.005 per call · about 80 accounts per page
 - [Instagram posts tagging an account](https://okdata.online/apis/instagram/users/tagged_posts/list/): $0.005 per call · about 20 posts per page
+- [Instagram Reels using a track](https://okdata.online/apis/instagram/music/reels/list/): $0.0025 per call · about 12 posts per page
+- [Instagram recommended Reels](https://okdata.online/apis/instagram/reels/recommended/list/): $0.0025 per call · about 10 posts per page
+- [Instagram account reposts](https://okdata.online/apis/instagram/users/reposts/list/): $0.0025 per call · about 12 posts per page
+- [Instagram story highlights](https://okdata.online/apis/instagram/users/highlights/list/): $0.0035 per call · about 10 results per page
+- [Instagram stories in a highlight](https://okdata.online/apis/instagram/highlights/stories/list/): $0.0025 per call · about 10 posts per page
+- [Instagram cities in a country](https://okdata.online/apis/instagram/cities/list/): $0.0025 per call · about 96 results per page
+- [Instagram places in a city](https://okdata.online/apis/instagram/cities/locations/list/): $0.0025 per call · about 96 results per page
+- [Instagram places nearby](https://okdata.online/apis/instagram/locations/related/): $0.0025 per call · about 20 results per page
+- [Instagram place search](https://okdata.online/apis/instagram/locations/search/): $0.005 per call · about 30 results per page
+- [Instagram music search](https://okdata.online/apis/instagram/music/search/): $0.005 per call · about 10 results per page
+- [Instagram Explore posts](https://okdata.online/apis/instagram/explore/posts/list/): $0.0025 per call · about 12 posts per page
+- [Instagram account engagement](https://okdata.online/apis/instagram/users/metrics/): $0.0025 per call

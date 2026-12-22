@@ -1,8 +1,8 @@
 # okdata
 
-> Public social and content data for AI agents and code: 841 endpoints on 98 platforms behind one HTTP API and one MCP server, paid per call from $0.00033. No platform accounts, cookies or QR logins.
+> Public social and content data for AI agents and code: 914 endpoints on 98 platforms behind one HTTP API and one MCP server, paid per call from $0.00033. No platform accounts, cookies or QR logins.
 
-Catalog e277697c17f60c1f, price book 3b82761a17d33796. 中文版：https://okdata.online/zh/llms.txt
+Catalog 6d3c1007dd966e32, price book 78bdfa7d91445421. 中文版：https://okdata.online/zh/llms.txt
 
 ## Call it
 
@@ -25,20 +25,20 @@ Catalog e277697c17f60c1f, price book 3b82761a17d33796. 中文版：https://okdat
 
 Each is a few calls laid out as one table, with a SKILL.md an agent can install (index: https://okdata.online/.well-known/agent-skills/index.json).
 
-- [Comments and word of mouth](https://okdata.online/skills/comments.md): What are people praising and complaining about under this post? 19 platforms; e.g. 3 calls ≤ $0.0075. Skill `okdata-comment-analysis`.
-- [Competitor account monitoring](https://okdata.online/skills/competitors.md): What did competitors post lately, and which post took off? 20 platforms; e.g. 2 calls ≤ $0.005. Skill `okdata-competitor-monitoring`.
-- [Brand and keyword mentions](https://okdata.online/skills/mentions.md): What are people saying about this brand or keyword on each platform? 27 platforms; e.g. 3 calls ≤ $0.027. Skill `okdata-brand-mentions`.
+- [Comments and word of mouth](https://okdata.online/skills/comments.md): What are people praising and complaining about under this post? 20 platforms; e.g. 3 calls ≤ $0.0075. Skill `okdata-comment-analysis`.
+- [Competitor account monitoring](https://okdata.online/skills/competitors.md): What did competitors post lately, and which post took off? 21 platforms; e.g. 2 calls ≤ $0.005. Skill `okdata-competitor-monitoring`.
+- [Brand and keyword mentions](https://okdata.online/skills/mentions.md): What are people saying about this brand or keyword on each platform? 28 platforms; e.g. 3 calls ≤ $0.027. Skill `okdata-brand-mentions`.
 - [Trends and topic ideas](https://okdata.online/skills/trends.md): What is trending right now? 20 platforms; e.g. 3 calls ≤ $0.0075. Skill `okdata-trending-topics`.
-- [Account check-up](https://okdata.online/skills/account-audit.md): How is this account doing? 15 platforms; e.g. 2 calls ≤ $0.005. Skill `okdata-account-audit`.
+- [Account check-up](https://okdata.online/skills/account-audit.md): How is this account doing? 16 platforms; e.g. 2 calls ≤ $0.005. Skill `okdata-account-audit`.
 - [Breaking down a hit](https://okdata.online/skills/viral.md): Why did this post take off? 31 platforms; e.g. 2 calls ≤ $0.0075. Skill `okdata-viral-post-breakdown`.
-- [Finding creators](https://okdata.online/skills/creators.md): Which accounts should we work with in this category? 22 platforms; e.g. 2 calls ≤ $0.0075. Skill `okdata-influencer-search`.
+- [Finding creators](https://okdata.online/skills/creators.md): Which accounts should we work with in this category? 23 platforms; e.g. 2 calls ≤ $0.0075. Skill `okdata-influencer-search`.
 - [Videos to text](https://okdata.online/skills/transcripts.md): What does this video say? 18 platforms; e.g. 1 call ≤ $0.005. Skill `okdata-video-transcripts`.
 - [Ad creatives](https://okdata.online/skills/ads.md): What ads are competitors running? 3 platforms; e.g. 2 calls ≤ $0.01. Skill `okdata-ad-library-research`.
-- [Products and reviews](https://okdata.online/skills/products.md): What sells, and what do buyers say about it? 13 platforms; e.g. 4 calls ≤ $0.02. Skill `okdata-product-research`.
+- [Products and reviews](https://okdata.online/skills/products.md): What sells, and what do buyers say about it? 14 platforms; e.g. 4 calls ≤ $0.02. Skill `okdata-product-research`.
 - [WeChat article monitoring and export](https://okdata.online/skills/wechat-articles.md): What did these Official Accounts publish this week, and can I have it all as Markdown? 1 platforms; e.g. 35 calls ≤ $1.03. Skill `okdata-wechat-article-export`.
 - [Viral topic finder](https://okdata.online/skills/viral-topic-finder.md): What is taking off on Douyin and Xiaohongshu right now, even for small accounts? 2 platforms; e.g. 7 calls ≤ $0.1545. Skill `okdata-viral-topic-finder`.
-- [Comments export](https://okdata.online/skills/comments-export.md): Can I have every comment under this post in a spreadsheet? 19 platforms; e.g. 10 calls ≤ $0.025. Skill `okdata-comments-export`.
-- [An account's videos to text](https://okdata.online/skills/account-videos-to-text.md): What does this account say across its videos? 12 platforms; e.g. 4 calls ≤ $0.1825. Skill `okdata-account-videos-to-text`.
+- [Comments export](https://okdata.online/skills/comments-export.md): Can I have every comment under this post in a spreadsheet? 20 platforms; e.g. 10 calls ≤ $0.025. Skill `okdata-comments-export`.
+- [An account's videos to text](https://okdata.online/skills/account-videos-to-text.md): What does this account say across its videos? 13 platforms; e.g. 4 calls ≤ $0.1825. Skill `okdata-account-videos-to-text`.
 - [Creator report](https://okdata.online/skills/creator-report.md): Is this creator worth sponsoring, and at what price? 5 platforms; e.g. 5 calls ≤ $0.065. Skill `okdata-creator-report`.
 - [Keyword heat compare](https://okdata.online/skills/keyword-heat-compare.md): Which of these keywords is hotter, and is it rising or falling? 3 platforms; e.g. 2 calls ≤ $0.0095. Skill `okdata-keyword-heat-compare`.
 - [WeChat article history export](https://okdata.online/skills/wechat-history-export.md): Can I have every article this Official Account has published, as a spreadsheet? 1 platforms; e.g. 10 calls ≤ $0.22. Skill `okdata-wechat-history-export`.
@@ -60,18 +60,18 @@ Each is a few calls laid out as one table, with a SKILL.md an agent can install 
 
 Each platform's Markdown lists its endpoints with parameters and prices and links each full contract. Each platform also has a skill named `okdata-<platform>` (`_` as `-`), e.g. https://okdata.online/.well-known/agent-skills/okdata-douyin/SKILL.md.
 
-- [Xiaohongshu (RedNote)](https://okdata.online/apis/xiaohongshu.md) `xiaohongshu` (36)
+- [Xiaohongshu (RedNote)](https://okdata.online/apis/xiaohongshu.md) `xiaohongshu` (40)
 - [Douyin](https://okdata.online/apis/douyin.md) `douyin` (77)
-- [WeChat Official Accounts](https://okdata.online/apis/wechat_mp.md) `wechat_mp` (14)
-- [WeChat Channels](https://okdata.online/apis/wechat_channels.md) `wechat_channels` (18)
-- [Weibo](https://okdata.online/apis/weibo.md) `weibo` (16)
-- [Bilibili](https://okdata.online/apis/bilibili.md) `bilibili` (28)
-- [Kuaishou](https://okdata.online/apis/kuaishou.md) `kuaishou` (16)
-- [Zhihu](https://okdata.online/apis/zhihu.md) `zhihu` (21)
+- [WeChat Official Accounts](https://okdata.online/apis/wechat_mp.md) `wechat_mp` (15)
+- [WeChat Channels](https://okdata.online/apis/wechat_channels.md) `wechat_channels` (19)
+- [Weibo](https://okdata.online/apis/weibo.md) `weibo` (19)
+- [Bilibili](https://okdata.online/apis/bilibili.md) `bilibili` (39)
+- [Kuaishou](https://okdata.online/apis/kuaishou.md) `kuaishou` (18)
+- [Zhihu](https://okdata.online/apis/zhihu.md) `zhihu` (26)
 - [Douyin Shop](https://okdata.online/apis/douyin_shop.md) `douyin_shop` (5)
 - [Taobao & Tmall](https://okdata.online/apis/taobao.md) `taobao` (8)
-- [1688](https://okdata.online/apis/alibaba_1688.md) `alibaba_1688` (41)
-- [JD.com](https://okdata.online/apis/jd.md) `jd` (7)
+- [1688](https://okdata.online/apis/alibaba_1688.md) `alibaba_1688` (42)
+- [JD.com](https://okdata.online/apis/jd.md) `jd` (11)
 - [Douban Movie](https://okdata.online/apis/douban.md) `douban` (9)
 - [Hongguo (Hongguo Short Drama)](https://okdata.online/apis/hongguo.md) `hongguo` (13)
 - [AI search](https://okdata.online/apis/ai_search.md) `ai_search` (8)
@@ -79,19 +79,19 @@ Each platform's Markdown lists its endpoints with parameters and prices and link
 - [Dianping (大众点评)](https://okdata.online/apis/dianping.md) `dianping` (10)
 - [Meituan (美团)](https://okdata.online/apis/meituan.md) `meituan` (9)
 - [Pinduoduo (拼多多)](https://okdata.online/apis/pinduoduo.md) `pinduoduo` (16)
-- [Toutiao](https://okdata.online/apis/toutiao.md) `toutiao` (8)
+- [Toutiao](https://okdata.online/apis/toutiao.md) `toutiao` (12)
 - [Xigua Video](https://okdata.online/apis/xigua.md) `xigua` (6)
-- [TikTok](https://okdata.online/apis/tiktok.md) `tiktok` (48)
-- [YouTube](https://okdata.online/apis/youtube.md) `youtube` (15)
-- [Instagram](https://okdata.online/apis/instagram.md) `instagram` (16)
-- [X (Twitter)](https://okdata.online/apis/x.md) `x` (19)
-- [Reddit](https://okdata.online/apis/reddit.md) `reddit` (13)
+- [TikTok](https://okdata.online/apis/tiktok.md) `tiktok` (55)
+- [YouTube](https://okdata.online/apis/youtube.md) `youtube` (19)
+- [Instagram](https://okdata.online/apis/instagram.md) `instagram` (28)
+- [X (Twitter)](https://okdata.online/apis/x.md) `x` (20)
+- [Reddit](https://okdata.online/apis/reddit.md) `reddit` (19)
 - [Amazon](https://okdata.online/apis/amazon.md) `amazon` (9)
 - [Alibaba.com](https://okdata.online/apis/alibaba_intl.md) `alibaba_intl` (18)
 - [Google](https://okdata.online/apis/google.md) `google` (21)
-- [Facebook](https://okdata.online/apis/facebook.md) `facebook` (7)
+- [Facebook](https://okdata.online/apis/facebook.md) `facebook` (13)
 - [LinkedIn](https://okdata.online/apis/linkedin.md) `linkedin` (13)
-- [Threads](https://okdata.online/apis/threads.md) `threads` (8)
+- [Threads](https://okdata.online/apis/threads.md) `threads` (9)
 - [Pinterest](https://okdata.online/apis/pinterest.md) `pinterest` (40)
 - [Bluesky](https://okdata.online/apis/bluesky.md) `bluesky` (5)
 - [IMDb](https://okdata.online/apis/imdb.md) `imdb` (17)

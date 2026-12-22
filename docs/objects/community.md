@@ -32,3 +32,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Discord server widget](https://okdata.online/apis/discord/servers/widget/get/) (`discord.get.server_widget`): $0.007 per call
 - [Douban group profile](https://okdata.online/apis/douban/groups/get/) (`douban.get.group`): $0.0025 per call
 - [VK community profile](https://okdata.online/apis/vk/communities/get/) (`vk.get.community`): $0.0025 per call
+- [X list details](https://okdata.online/apis/x/lists/get/) (`x.get.list`): $0.035 per call

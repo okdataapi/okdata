@@ -62,3 +62,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Maoyan most anticipated films](https://okdata.online/apis/maoyan/movies/anticipated/list/) (`maoyan.list.anticipated_movies`): $0.035 per call · about 10 results per page
 - [Maoyan title search](https://okdata.online/apis/maoyan/movies/search/) (`maoyan.search.movies`): $0.06 per call · about 20 results per page
 - [Maoyan film details](https://okdata.online/apis/maoyan/movies/get/) (`maoyan.get.movie`): $0.035 per call
+- [Bilibili anime or series](https://okdata.online/apis/bilibili/bangumi/get/) (`bilibili.get.bangumi`): $0.0025 per call

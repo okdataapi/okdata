@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/tiktok/
 
-48 endpoints, $0.0025 to $0.06 per call. Region: Global. No TikTok login or cookies needed.
+55 endpoints, $0.0025 to $0.06 per call. Region: Global. No TikTok login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -56,14 +56,21 @@ Canonical page: https://okdata.online/apis/tiktok/
 | [TikTok video stats by day](https://okdata.online/apis/tiktok/videos/metrics/) | `tiktok.metrics.video` | Post | $0.0025 per call |
 | [TikTok fake view check](https://okdata.online/apis/tiktok/videos/fake_views/get/) | `tiktok.get.video_fake_views` | Post | $0.022 per call |
 | [TikTok account milestones](https://okdata.online/apis/tiktok/users/milestones/get/) | `tiktok.history.user_milestones` | Account | $0.0025 per call |
+| [TikTok place search](https://okdata.online/apis/tiktok/places/search/) | `tiktok.search.places` | Place[] | $0.0025 per call · about 20 results per page |
+| [TikTok top videos board (US)](https://okdata.online/apis/tiktok/creative_center/videos/trending/) | `tiktok.trending.creative_center_videos` | Post[] | $0.0025 per call · about 50 videos per page |
+| [TikTok trending hashtag figures](https://okdata.online/apis/tiktok/trends/hashtags/metrics/) | `tiktok.metrics.trending_hashtag` | Topic | $0.0025 per call |
+| [TikTok LIVE rooms by category](https://okdata.online/apis/tiktok/live/rooms/recommended/) | `tiktok.list.recommended_lives` | LiveRoom[] | $0.0025 per call · about 12 results per page |
+| [TikTok Shop search suggestions](https://okdata.online/apis/tiktok/shop/suggestions/list/) | `tiktok.list.shop_search_suggestions` | Trend[] | $0.0025 per call · about 20 board entries per page |
+| [TikTok top ad second by second](https://okdata.online/apis/tiktok/creative_center/ads/metrics/) | `tiktok.metrics.creative_center_ad` | Ad | $0.0025 per call |
+| [TikTok video comment keywords](https://okdata.online/apis/tiktok/videos/comment_keywords/list/) | `tiktok.list.video_comment_keywords` | Trend[] | $0.0025 per call · about 20 board entries per page |
 
 ## Good for
 
-- Content research: `tiktok.search.videos`, `tiktok.search.creative_center_ads`, `tiktok.get.video_transcript`, `tiktok.list.user_videos`, `tiktok.get.creative_center_ad`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.list.user_reposts`, `tiktok.list.user_playlists`, `tiktok.list.playlist_videos`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.videos.asr.get`, `tiktok.get.video_media`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.get.music`, `tiktok.list.music_videos`, `tiktok.trending.videos`, `tiktok.metrics.video`
-- Trend research: `tiktok.search.videos`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.live.streamers.trending`, `tiktok.shop.products.trending`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.list.music_videos`, `tiktok.trends.keywords.list`, `tiktok.trending.videos`
+- Content research: `tiktok.search.videos`, `tiktok.search.creative_center_ads`, `tiktok.get.video_transcript`, `tiktok.list.user_videos`, `tiktok.get.creative_center_ad`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.list.user_reposts`, `tiktok.list.user_playlists`, `tiktok.list.playlist_videos`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.videos.asr.get`, `tiktok.get.video_media`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.get.music`, `tiktok.list.music_videos`, `tiktok.trending.videos`, `tiktok.metrics.video`, `tiktok.search.places`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.trending_hashtag`, `tiktok.list.video_comment_keywords`
+- Trend research: `tiktok.search.videos`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.live.streamers.trending`, `tiktok.shop.products.trending`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.list.music_videos`, `tiktok.trends.keywords.list`, `tiktok.trending.videos`, `tiktok.search.places`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.trending_hashtag`, `tiktok.list.recommended_lives`, `tiktok.list.shop_search_suggestions`
 - Competitor monitoring: `tiktok.get.video`, `tiktok.get.user`, `tiktok.search.ads`, `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.search.users`, `tiktok.list.user_videos`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.list.user_reposts`, `tiktok.list.user_playlists`, `tiktok.list.playlist_videos`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.live.users.get`, `tiktok.live.rooms.products.list`, `tiktok.get.ad`, `tiktok.metrics.video`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`
-- Word of mouth: `tiktok.list.video_comments`, `tiktok.list.shop_product_reviews`, `tiktok.list.comment_replies`
-- Creator discovery: `tiktok.get.user`, `tiktok.search.users`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.get.shop_creator`, `tiktok.live.streamers.trending`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`
-- Ad intelligence: `tiktok.search.ads`, `tiktok.search.creative_center_ads`, `tiktok.get.creative_center_ad`, `tiktok.get.ad`
-- Product research: `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.list.shop_product_reviews`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.get.shop_creator`, `tiktok.live.rooms.products.list`, `tiktok.shop.products.trending`, `tiktok.shop.categories.list`, `tiktok.shop.categories.products.list`
+- Word of mouth: `tiktok.list.video_comments`, `tiktok.list.shop_product_reviews`, `tiktok.list.comment_replies`, `tiktok.list.video_comment_keywords`
+- Creator discovery: `tiktok.get.user`, `tiktok.search.users`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.get.shop_creator`, `tiktok.live.streamers.trending`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`, `tiktok.list.recommended_lives`
+- Ad intelligence: `tiktok.search.ads`, `tiktok.search.creative_center_ads`, `tiktok.get.creative_center_ad`, `tiktok.get.ad`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.creative_center_ad`
+- Product research: `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.list.shop_product_reviews`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.get.shop_creator`, `tiktok.live.rooms.products.list`, `tiktok.shop.products.trending`, `tiktok.shop.categories.list`, `tiktok.shop.categories.products.list`, `tiktok.list.shop_search_suggestions`
 - Transcripts: `tiktok.get.video_transcript`, `tiktok.videos.asr.get`

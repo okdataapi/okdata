@@ -1,8 +1,8 @@
 # okdata
 
-> 给 AI 智能体和代码用的公开社媒与内容数据：98 个平台共 841 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
+> 给 AI 智能体和代码用的公开社媒与内容数据：98 个平台共 914 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
 
-接口目录 e277697c17f60c1f，价目表 3b82761a17d33796。 English: https://okdata.online/llms.txt
+接口目录 6d3c1007dd966e32，价目表 78bdfa7d91445421。 English: https://okdata.online/llms.txt
 
 ## 调用方式
 
@@ -25,20 +25,20 @@
 
 每个任务是几次调用整理成一张表，附可安装的 SKILL.md（索引：https://okdata.online/.well-known/agent-skills/index.json）。
 
-- [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？19 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-comment-analysis`。
-- [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？20 个平台；例：2 次调用，最多 $0.005。技能 `okdata-competitor-monitoring`。
-- [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？27 个平台；例：3 次调用，最多 $0.027。技能 `okdata-brand-mentions`。
+- [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？20 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-comment-analysis`。
+- [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？21 个平台；例：2 次调用，最多 $0.005。技能 `okdata-competitor-monitoring`。
+- [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？28 个平台；例：3 次调用，最多 $0.027。技能 `okdata-brand-mentions`。
 - [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？20 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-trending-topics`。
-- [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？15 个平台；例：2 次调用，最多 $0.005。技能 `okdata-account-audit`。
+- [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？16 个平台；例：2 次调用，最多 $0.005。技能 `okdata-account-audit`。
 - [爆款拆解](https://okdata.online/zh/skills/viral.md)：这条为什么能火？31 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-viral-post-breakdown`。
-- [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？22 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-influencer-search`。
+- [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？23 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-influencer-search`。
 - [视频转文字](https://okdata.online/zh/skills/transcripts.md)：这条视频讲了什么？18 个平台；例：1 次调用，最多 $0.005。技能 `okdata-video-transcripts`。
 - [广告素材拆解](https://okdata.online/zh/skills/ads.md)：对手在投什么广告？3 个平台；例：2 次调用，最多 $0.01。技能 `okdata-ad-library-research`。
-- [商品与评价](https://okdata.online/zh/skills/products.md)：什么卖得好，买家怎么评价？13 个平台；例：4 次调用，最多 $0.02。技能 `okdata-product-research`。
+- [商品与评价](https://okdata.online/zh/skills/products.md)：什么卖得好，买家怎么评价？14 个平台；例：4 次调用，最多 $0.02。技能 `okdata-product-research`。
 - [公众号文章监控与导出](https://okdata.online/zh/skills/wechat-articles.md)：这些公众号这周发了什么？能不能全文导出来？1 个平台；例：35 次调用，最多 $1.03。技能 `okdata-wechat-article-export`。
 - [找爆款选题](https://okdata.online/zh/skills/viral-topic-finder.md)：小红书、抖音最近什么在爆？粉丝不多也能火的选题有哪些？2 个平台；例：7 次调用，最多 $0.1545。技能 `okdata-viral-topic-finder`。
-- [评论导出](https://okdata.online/zh/skills/comments-export.md)：能把这条内容下面的评论全部导出成表格吗？19 个平台；例：10 次调用，最多 $0.025。技能 `okdata-comments-export`。
-- [账号视频批量转文字](https://okdata.online/zh/skills/account-videos-to-text.md)：这个号的视频都讲了什么？能全部转成文字稿吗？12 个平台；例：4 次调用，最多 $0.1825。技能 `okdata-account-videos-to-text`。
+- [评论导出](https://okdata.online/zh/skills/comments-export.md)：能把这条内容下面的评论全部导出成表格吗？20 个平台；例：10 次调用，最多 $0.025。技能 `okdata-comments-export`。
+- [账号视频批量转文字](https://okdata.online/zh/skills/account-videos-to-text.md)：这个号的视频都讲了什么？能全部转成文字稿吗？13 个平台；例：4 次调用，最多 $0.1825。技能 `okdata-account-videos-to-text`。
 - [达人报告](https://okdata.online/zh/skills/creator-report.md)：这个达人值不值得投？报价多少？5 个平台；例：5 次调用，最多 $0.065。技能 `okdata-creator-report`。
 - [关键词热度对比](https://okdata.online/zh/skills/keyword-heat-compare.md)：这几个词哪个更热？最近是涨还是跌？3 个平台；例：2 次调用，最多 $0.0095。技能 `okdata-keyword-heat-compare`。
 - [公众号历史文章导出](https://okdata.online/zh/skills/wechat-history-export.md)：能把这个公众号从第一篇到现在的文章全部列成表吗？1 个平台；例：10 次调用，最多 $0.22。技能 `okdata-wechat-history-export`。
@@ -61,29 +61,29 @@
 每个平台的 Markdown 列出接口、参数和价格，并链接到完整说明。每个平台也有技能包，名为 `okdata-<平台>`（`_` 换成 `-`），如 https://okdata.online/.well-known/agent-skills/okdata-douyin/SKILL.md。
 
 - [抖音](https://okdata.online/zh/apis/douyin.md) `douyin` (77)
-- [小红书](https://okdata.online/zh/apis/xiaohongshu.md) `xiaohongshu` (36)
-- [微信公众号](https://okdata.online/zh/apis/wechat_mp.md) `wechat_mp` (14)
-- [B站](https://okdata.online/zh/apis/bilibili.md) `bilibili` (28)
-- [微博](https://okdata.online/zh/apis/weibo.md) `weibo` (16)
-- [TikTok](https://okdata.online/zh/apis/tiktok.md) `tiktok` (48)
-- [X（推特）](https://okdata.online/zh/apis/x.md) `x` (19)
-- [YouTube](https://okdata.online/zh/apis/youtube.md) `youtube` (15)
+- [小红书](https://okdata.online/zh/apis/xiaohongshu.md) `xiaohongshu` (40)
+- [微信公众号](https://okdata.online/zh/apis/wechat_mp.md) `wechat_mp` (15)
+- [B站](https://okdata.online/zh/apis/bilibili.md) `bilibili` (39)
+- [微博](https://okdata.online/zh/apis/weibo.md) `weibo` (19)
+- [TikTok](https://okdata.online/zh/apis/tiktok.md) `tiktok` (55)
+- [X（推特）](https://okdata.online/zh/apis/x.md) `x` (20)
+- [YouTube](https://okdata.online/zh/apis/youtube.md) `youtube` (19)
 - [Google](https://okdata.online/zh/apis/google.md) `google` (21)
-- [Instagram](https://okdata.online/zh/apis/instagram.md) `instagram` (16)
-- [Reddit](https://okdata.online/zh/apis/reddit.md) `reddit` (13)
-- [快手](https://okdata.online/zh/apis/kuaishou.md) `kuaishou` (16)
-- [知乎](https://okdata.online/zh/apis/zhihu.md) `zhihu` (21)
-- [微信视频号](https://okdata.online/zh/apis/wechat_channels.md) `wechat_channels` (18)
-- [Facebook](https://okdata.online/zh/apis/facebook.md) `facebook` (7)
+- [Instagram](https://okdata.online/zh/apis/instagram.md) `instagram` (28)
+- [Reddit](https://okdata.online/zh/apis/reddit.md) `reddit` (19)
+- [快手](https://okdata.online/zh/apis/kuaishou.md) `kuaishou` (18)
+- [知乎](https://okdata.online/zh/apis/zhihu.md) `zhihu` (26)
+- [微信视频号](https://okdata.online/zh/apis/wechat_channels.md) `wechat_channels` (19)
+- [Facebook](https://okdata.online/zh/apis/facebook.md) `facebook` (13)
 - [LinkedIn](https://okdata.online/zh/apis/linkedin.md) `linkedin` (13)
-- [Threads](https://okdata.online/zh/apis/threads.md) `threads` (8)
+- [Threads](https://okdata.online/zh/apis/threads.md) `threads` (9)
 - [Pinterest](https://okdata.online/zh/apis/pinterest.md) `pinterest` (40)
 - [亚马逊](https://okdata.online/zh/apis/amazon.md) `amazon` (9)
 - [淘宝天猫](https://okdata.online/zh/apis/taobao.md) `taobao` (8)
-- [1688](https://okdata.online/zh/apis/alibaba_1688.md) `alibaba_1688` (41)
-- [京东](https://okdata.online/zh/apis/jd.md) `jd` (7)
+- [1688](https://okdata.online/zh/apis/alibaba_1688.md) `alibaba_1688` (42)
+- [京东](https://okdata.online/zh/apis/jd.md) `jd` (11)
 - [抖音电商](https://okdata.online/zh/apis/douyin_shop.md) `douyin_shop` (5)
-- [今日头条](https://okdata.online/zh/apis/toutiao.md) `toutiao` (8)
+- [今日头条](https://okdata.online/zh/apis/toutiao.md) `toutiao` (12)
 - [西瓜视频](https://okdata.online/zh/apis/xigua.md) `xigua` (6)
 - [Bluesky](https://okdata.online/zh/apis/bluesky.md) `bluesky` (5)
 - [豆瓣电影](https://okdata.online/zh/apis/douban.md) `douban` (9)

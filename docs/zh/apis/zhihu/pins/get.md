@@ -216,3 +216,8 @@ console.log('cost: $' + body.meta.billing.amount);
 - [知乎用户专栏](https://okdata.online/zh/apis/zhihu/users/columns/list/)：$0.06/次 · 每页约 20 条结果
 - [知乎用户收藏夹](https://okdata.online/zh/apis/zhihu/users/collections/list/)：$0.06/次 · 每页约 20 条结果
 - [知乎收藏夹内容](https://okdata.online/zh/apis/zhihu/collections/items/list/)：$0.06/次 · 每页约 20 条帖子
+- [知乎专栏搜索](https://okdata.online/zh/apis/zhihu/columns/search/)：$0.0025/次 · 每页约 20 条结果
+- [知乎想法评论](https://okdata.online/zh/apis/zhihu/pins/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [知乎问题评论](https://okdata.online/zh/apis/zhihu/questions/comments/list/)：$0.0025/次 · 每页约 10 条评论
+- [知乎文章评论](https://okdata.online/zh/apis/zhihu/articles/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [知乎直答 AI 回答](https://okdata.online/zh/apis/zhihu/ai_answers/get/)：$0.012/次

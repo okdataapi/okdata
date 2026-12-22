@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/weibo/
 
-16 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Weibo login or cookies needed.
+19 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Weibo login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -24,12 +24,15 @@ Canonical page: https://okdata.online/apis/weibo/
 | [Weibo post video and image files](https://okdata.online/apis/weibo/posts/media/get/) | `weibo.get.post_media` | PostMedia | $0.0025 per call |
 | [Weibo category boards](https://okdata.online/apis/weibo/hotspots/list/) | `weibo.hotspots.list` | Trend[] | $0.0025 per call · about 50 board entries per page |
 | [Weibo AI search answer](https://okdata.online/apis/weibo/ai_answers/get/) | `weibo.ai_answers.get` | Serp | $0.0025 per call |
+| [Weibo search inside an account](https://okdata.online/apis/weibo/users/posts/search/) | `weibo.search.user_posts` | Post[] | $0.0025 per call · about 48 posts per page |
+| [Weibo hot posts board](https://okdata.online/apis/weibo/posts/trending/) | `weibo.trending.posts` | Post[] | $0.0025 per call · about 20 posts per page |
+| [Weibo account articles](https://okdata.online/apis/weibo/users/articles/list/) | `weibo.list.user_articles` | Post[] | $0.0025 per call · about 10 articles per page |
 
 ## Good for
 
 - Word of mouth: `weibo.search.posts`, `weibo.list.post_comments`, `weibo.list.comment_replies`, `weibo.list.post_reposts`, `weibo.search.post_timerange`, `weibo.ai_answers.get`
-- Trend research: `weibo.search.posts`, `weibo.list.trends`, `weibo.search.topics`, `weibo.search.post_timerange`, `weibo.hotspots.list`, `weibo.ai_answers.get`
-- Competitor monitoring: `weibo.get.user`, `weibo.get.post`, `weibo.list.user_posts`, `weibo.search.users`, `weibo.users.videos.list`, `weibo.list.post_reposts`
+- Trend research: `weibo.search.posts`, `weibo.list.trends`, `weibo.search.topics`, `weibo.search.post_timerange`, `weibo.hotspots.list`, `weibo.ai_answers.get`, `weibo.trending.posts`
+- Competitor monitoring: `weibo.get.user`, `weibo.get.post`, `weibo.list.user_posts`, `weibo.search.users`, `weibo.users.videos.list`, `weibo.list.post_reposts`, `weibo.search.user_posts`, `weibo.list.user_articles`
 - Creator discovery: `weibo.get.user`, `weibo.search.users`
-- Content research: `weibo.get.post`, `weibo.list.user_posts`, `weibo.users.videos.list`, `weibo.videos.transcript.get`, `weibo.search.topics`, `weibo.get.post_media`
+- Content research: `weibo.get.post`, `weibo.list.user_posts`, `weibo.users.videos.list`, `weibo.videos.transcript.get`, `weibo.search.topics`, `weibo.get.post_media`, `weibo.search.user_posts`, `weibo.trending.posts`, `weibo.list.user_articles`
 - Transcripts: `weibo.videos.transcript.get`

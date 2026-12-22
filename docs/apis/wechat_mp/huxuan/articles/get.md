@@ -204,3 +204,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Huxuan Official Account articles](https://okdata.online/apis/wechat_mp/huxuan/creators/articles/list/): $0.19 per call · about 20 articles per page
 - [Official Account article with stats](https://okdata.online/apis/wechat_mp/articles/full/get/): $0.075 per call
 - [WeChat popular articles](https://okdata.online/apis/wechat_mp/articles/trending/): $0.075 per call · about 50 articles per page
+- [WeChat Official Account: its Channels account](https://okdata.online/apis/wechat_mp/accounts/channel/get/): $0.38 per call

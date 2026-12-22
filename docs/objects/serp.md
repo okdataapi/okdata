@@ -65,3 +65,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Google Scholar search](https://okdata.online/apis/google/scholar/search/) (`google.scholar.search`): $0.012 per call
 - [Google Patents search](https://okdata.online/apis/google/patents/search/) (`google.patents.search`): $0.012 per call
 - [Weibo AI search answer](https://okdata.online/apis/weibo/ai_answers/get/) (`weibo.ai_answers.get`): $0.0025 per call
+- [Xiaohongshu AI answer](https://okdata.online/apis/xiaohongshu/ai_answers/get/) (`xiaohongshu.get.ai_answer`): $0.19 per call
+- [Zhihu AI answer](https://okdata.online/apis/zhihu/ai_answers/get/) (`zhihu.get.ai_answer`): $0.012 per call

@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/xiaohongshu/
 
-36 个接口，每次 $0.016 到 $0.095。地区：中国大陆。不需要小红书账号或 Cookie。
+40 个接口，每次 $0.016 到 $0.19。地区：中国大陆。不需要小红书账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -20,7 +20,7 @@
 | [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) | `xiaohongshu.list.shop_product_reviews` | Review[] | $0.022/次 · 每页约 12 条评价 |
 | [小红书图片搜索](https://okdata.online/zh/apis/xiaohongshu/images/search/) | `xiaohongshu.search.images` | Post[] | $0.022/次 · 每页约 20 条帖子 |
 | [小红书评论回复](https://okdata.online/zh/apis/xiaohongshu/comments/replies/list/) | `xiaohongshu.list.comment_replies` | Comment[] | $0.035/次 · 每页约 5 条评论 |
-| [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list/) | `xiaohongshu.list.topic_notes` | Post[] | $0.035/次 · 每页约 16 篇笔记 |
+| [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list/) | `xiaohongshu.list.topic_notes` | Post[] | $0.035/次 · 每页约 10 篇笔记 |
 | [小红书话题详情](https://okdata.online/zh/apis/xiaohongshu/topics/get/) | `xiaohongshu.get.topic` | Topic | $0.022/次 |
 | [小红书账号搜索](https://okdata.online/zh/apis/xiaohongshu/users/search/) | `xiaohongshu.search.users` | Account[] | $0.035/次 · 每页约 20 个账号 |
 | [小红书商城商品详情](https://okdata.online/zh/apis/xiaohongshu/shop/products/get/) | `xiaohongshu.get.shop_product` | Product | $0.022/次 |
@@ -44,13 +44,18 @@
 | [小红书视频画面文字](https://okdata.online/zh/apis/xiaohongshu/videos/screen_text/get/) | `xiaohongshu.videos.screen_text.get` | MediaText | $0.06/次 |
 | [小红书图文笔记图片地址](https://okdata.online/zh/apis/xiaohongshu/notes/media/get/) | `xiaohongshu.get.note_media` | PostMedia | $0.06/次 |
 | [小红书视频笔记文件地址](https://okdata.online/zh/apis/xiaohongshu/videos/media/get/) | `xiaohongshu.get.video_media` | PostMedia | $0.06/次 |
+| [小红书首页推荐](https://okdata.online/zh/apis/xiaohongshu/home/notes/list/) | `xiaohongshu.list.home_notes` | Post[] | $0.022/次 · 每页约 20 篇笔记 |
+| [小红书蒲公英直播带货博主](https://okdata.online/zh/apis/xiaohongshu/pgy/live_creators/search/) | `xiaohongshu.search.pgy_live_creators` | Creator[] | $0.045/次 · 每页约 20 位达人 |
+| [小红书问点点 AI 回答](https://okdata.online/zh/apis/xiaohongshu/ai_answers/get/) | `xiaohongshu.get.ai_answer` | Serp | $0.19/次 |
+| [小红书商城商品评价概览](https://okdata.online/zh/apis/xiaohongshu/shop/products/review_summary/get/) | `xiaohongshu.get.shop_product_review_summary` | ReviewSummary | $0.022/次 |
 
 ## 适合做什么
 
-- 内容调研: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.search.images`, `xiaohongshu.list.topic_notes`, `xiaohongshu.related.keywords`, `xiaohongshu.get.video`, `xiaohongshu.history.pgy_keyword`, `xiaohongshu.related.pgy_keywords`, `xiaohongshu.trending.pgy_notes`, `xiaohongshu.notes.breakouts.list`, `xiaohongshu.get.video_transcript`, `xiaohongshu.notes.text.get`, `xiaohongshu.videos.screen_text.get`, `xiaohongshu.get.note_media`, `xiaohongshu.get.video_media`
-- 口碑分析: `xiaohongshu.search.notes`, `xiaohongshu.list.note_comments`, `xiaohongshu.list.shop_product_reviews`, `xiaohongshu.list.comment_replies`
+- 内容调研: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.search.images`, `xiaohongshu.list.topic_notes`, `xiaohongshu.related.keywords`, `xiaohongshu.get.video`, `xiaohongshu.history.pgy_keyword`, `xiaohongshu.related.pgy_keywords`, `xiaohongshu.trending.pgy_notes`, `xiaohongshu.notes.breakouts.list`, `xiaohongshu.get.video_transcript`, `xiaohongshu.notes.text.get`, `xiaohongshu.videos.screen_text.get`, `xiaohongshu.get.note_media`, `xiaohongshu.get.video_media`, `xiaohongshu.list.home_notes`
+- 口碑分析: `xiaohongshu.search.notes`, `xiaohongshu.list.note_comments`, `xiaohongshu.list.shop_product_reviews`, `xiaohongshu.list.comment_replies`, `xiaohongshu.get.shop_product_review_summary`
 - 竞品监控: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.shop_products`, `xiaohongshu.search.users`, `xiaohongshu.get.shop_product`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.get.pgy_note`
-- 找博主: `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.pgy_creators`, `xiaohongshu.get.pgy_creator`, `xiaohongshu.search.users`, `xiaohongshu.get.pgy_creator_audience`, `xiaohongshu.metrics.pgy_creator`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.history.pgy_creator_follower`, `xiaohongshu.related.pgy_creators`, `xiaohongshu.metrics.pgy_creator_cost`, `xiaohongshu.metrics.pgy_creator_follower`, `xiaohongshu.history.pgy_creator_cost`, `xiaohongshu.get.pgy_note`
-- 热点研究: `xiaohongshu.list.trends`, `xiaohongshu.search.images`, `xiaohongshu.list.topic_notes`, `xiaohongshu.get.topic`, `xiaohongshu.related.keywords`, `xiaohongshu.history.pgy_keyword`, `xiaohongshu.related.pgy_keywords`, `xiaohongshu.trending.pgy_notes`, `xiaohongshu.notes.breakouts.list`
-- 选品定价: `xiaohongshu.search.shop_products`, `xiaohongshu.list.shop_product_reviews`, `xiaohongshu.get.shop_product`
+- 找博主: `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.pgy_creators`, `xiaohongshu.get.pgy_creator`, `xiaohongshu.search.users`, `xiaohongshu.get.pgy_creator_audience`, `xiaohongshu.metrics.pgy_creator`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.history.pgy_creator_follower`, `xiaohongshu.related.pgy_creators`, `xiaohongshu.metrics.pgy_creator_cost`, `xiaohongshu.metrics.pgy_creator_follower`, `xiaohongshu.history.pgy_creator_cost`, `xiaohongshu.get.pgy_note`, `xiaohongshu.search.pgy_live_creators`
+- 热点研究: `xiaohongshu.list.trends`, `xiaohongshu.search.images`, `xiaohongshu.list.topic_notes`, `xiaohongshu.get.topic`, `xiaohongshu.related.keywords`, `xiaohongshu.history.pgy_keyword`, `xiaohongshu.related.pgy_keywords`, `xiaohongshu.trending.pgy_notes`, `xiaohongshu.notes.breakouts.list`, `xiaohongshu.list.home_notes`, `xiaohongshu.get.ai_answer`
+- 选品定价: `xiaohongshu.search.shop_products`, `xiaohongshu.list.shop_product_reviews`, `xiaohongshu.get.shop_product`, `xiaohongshu.get.shop_product_review_summary`
 - 视频转文字: `xiaohongshu.get.video`, `xiaohongshu.get.video_transcript`, `xiaohongshu.notes.text.get`, `xiaohongshu.videos.screen_text.get`
+- AI 搜索露出: `xiaohongshu.get.ai_answer`

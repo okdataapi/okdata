@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/tiktok/
 
-48 个接口，每次 $0.0025 到 $0.06。地区：海外。不需要TikTok账号或 Cookie。
+55 个接口，每次 $0.0025 到 $0.06。地区：海外。不需要TikTok账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -56,14 +56,21 @@
 | [TikTok 视频逐日数据](https://okdata.online/zh/apis/tiktok/videos/metrics/) | `tiktok.metrics.video` | Post | $0.0025/次 |
 | [TikTok 视频刷量检测](https://okdata.online/zh/apis/tiktok/videos/fake_views/get/) | `tiktok.get.video_fake_views` | Post | $0.022/次 |
 | [TikTok 账号涨粉节点](https://okdata.online/zh/apis/tiktok/users/milestones/get/) | `tiktok.history.user_milestones` | Account | $0.0025/次 |
+| [TikTok 地点搜索](https://okdata.online/zh/apis/tiktok/places/search/) | `tiktok.search.places` | Place[] | $0.0025/次 · 每页约 20 条结果 |
+| [TikTok 热门视频榜（美国）](https://okdata.online/zh/apis/tiktok/creative_center/videos/trending/) | `tiktok.trending.creative_center_videos` | Post[] | $0.0025/次 · 每页约 50 条视频 |
+| [TikTok 趋势话题详情](https://okdata.online/zh/apis/tiktok/trends/hashtags/metrics/) | `tiktok.metrics.trending_hashtag` | Topic | $0.0025/次 |
+| [TikTok 分类推荐直播间](https://okdata.online/zh/apis/tiktok/live/rooms/recommended/) | `tiktok.list.recommended_lives` | LiveRoom[] | $0.0025/次 · 每页约 12 条结果 |
+| [TikTok Shop 搜索联想词](https://okdata.online/zh/apis/tiktok/shop/suggestions/list/) | `tiktok.list.shop_search_suggestions` | Trend[] | $0.0025/次 · 每页约 20 条榜单 |
+| [TikTok 热门广告逐秒分析](https://okdata.online/zh/apis/tiktok/creative_center/ads/metrics/) | `tiktok.metrics.creative_center_ad` | Ad | $0.0025/次 |
+| [TikTok 视频评论关键词](https://okdata.online/zh/apis/tiktok/videos/comment_keywords/list/) | `tiktok.list.video_comment_keywords` | Trend[] | $0.0025/次 · 每页约 20 条榜单 |
 
 ## 适合做什么
 
-- 内容调研: `tiktok.search.videos`, `tiktok.search.creative_center_ads`, `tiktok.get.video_transcript`, `tiktok.list.user_videos`, `tiktok.get.creative_center_ad`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.list.user_reposts`, `tiktok.list.user_playlists`, `tiktok.list.playlist_videos`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.videos.asr.get`, `tiktok.get.video_media`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.get.music`, `tiktok.list.music_videos`, `tiktok.trending.videos`, `tiktok.metrics.video`
-- 热点研究: `tiktok.search.videos`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.live.streamers.trending`, `tiktok.shop.products.trending`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.list.music_videos`, `tiktok.trends.keywords.list`, `tiktok.trending.videos`
+- 内容调研: `tiktok.search.videos`, `tiktok.search.creative_center_ads`, `tiktok.get.video_transcript`, `tiktok.list.user_videos`, `tiktok.get.creative_center_ad`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.list.user_reposts`, `tiktok.list.user_playlists`, `tiktok.list.playlist_videos`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.videos.asr.get`, `tiktok.get.video_media`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.get.music`, `tiktok.list.music_videos`, `tiktok.trending.videos`, `tiktok.metrics.video`, `tiktok.search.places`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.trending_hashtag`, `tiktok.list.video_comment_keywords`
+- 热点研究: `tiktok.search.videos`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.live.streamers.trending`, `tiktok.shop.products.trending`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.list.music_videos`, `tiktok.trends.keywords.list`, `tiktok.trending.videos`, `tiktok.search.places`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.trending_hashtag`, `tiktok.list.recommended_lives`, `tiktok.list.shop_search_suggestions`
 - 竞品监控: `tiktok.get.video`, `tiktok.get.user`, `tiktok.search.ads`, `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.search.users`, `tiktok.list.user_videos`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.list.user_reposts`, `tiktok.list.user_playlists`, `tiktok.list.playlist_videos`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.live.users.get`, `tiktok.live.rooms.products.list`, `tiktok.get.ad`, `tiktok.metrics.video`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`
-- 口碑分析: `tiktok.list.video_comments`, `tiktok.list.shop_product_reviews`, `tiktok.list.comment_replies`
-- 找博主: `tiktok.get.user`, `tiktok.search.users`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.get.shop_creator`, `tiktok.live.streamers.trending`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`
-- 广告情报: `tiktok.search.ads`, `tiktok.search.creative_center_ads`, `tiktok.get.creative_center_ad`, `tiktok.get.ad`
-- 选品定价: `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.list.shop_product_reviews`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.get.shop_creator`, `tiktok.live.rooms.products.list`, `tiktok.shop.products.trending`, `tiktok.shop.categories.list`, `tiktok.shop.categories.products.list`
+- 口碑分析: `tiktok.list.video_comments`, `tiktok.list.shop_product_reviews`, `tiktok.list.comment_replies`, `tiktok.list.video_comment_keywords`
+- 找博主: `tiktok.get.user`, `tiktok.search.users`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.get.shop_creator`, `tiktok.live.streamers.trending`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`, `tiktok.list.recommended_lives`
+- 广告情报: `tiktok.search.ads`, `tiktok.search.creative_center_ads`, `tiktok.get.creative_center_ad`, `tiktok.get.ad`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.creative_center_ad`
+- 选品定价: `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.list.shop_product_reviews`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.get.shop_creator`, `tiktok.live.rooms.products.list`, `tiktok.shop.products.trending`, `tiktok.shop.categories.list`, `tiktok.shop.categories.products.list`, `tiktok.list.shop_search_suggestions`
 - 视频转文字: `tiktok.get.video_transcript`, `tiktok.videos.asr.get`

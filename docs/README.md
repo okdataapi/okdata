@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-841 endpoints on 98 platforms take calls today, catalog revision e277697c17f60c1f, price book 3b82761a17d33796. The 38 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+914 endpoints on 98 platforms take calls today, catalog revision 6d3c1007dd966e32, price book 78bdfa7d91445421. The 28 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -13,7 +13,7 @@
 - [mcp-tools.json](mcp-tools.json): the tools the MCP server exposes
 - [catalog.json](catalog.json): every endpoint with its parameters, price and paused flag, as data (what `GET /v1/catalog` answers)
 - [errors.md](errors.md) and [errors.json](errors.json): every error code, whether it is charged and whether to retry
-- Objects: [post](objects/post.md), [account](objects/account.md), [comment](objects/comment.md), [trend](objects/trend.md), [transcript](objects/transcript.md), [creator](objects/creator.md), [creator_rate](objects/creator_rate.md), [ad](objects/ad.md), [advertiser](objects/advertiser.md), [product](objects/product.md), [review](objects/review.md), [community](objects/community.md), [topic](objects/topic.md), [keyword_history](objects/keyword_history.md), [keyword_related](objects/keyword_related.md), [keyword_audience](objects/keyword_audience.md), [account_history](objects/account_history.md), [brand_history](objects/brand_history.md), [brand_metrics](objects/brand_metrics.md), [index_creator_metrics](objects/index_creator_metrics.md), [audience](objects/audience.md), [follower_history](objects/follower_history.md), [xingtu_creator_metrics](objects/xingtu_creator_metrics.md), [xingtu_creator_post](objects/xingtu_creator_post.md), [xingtu_creator_keywords](objects/xingtu_creator_keywords.md), [xingtu_creator_scores](objects/xingtu_creator_scores.md), [xingtu_creator_content_mix](objects/xingtu_creator_content_mix.md), [xingtu_creator_conversion](objects/xingtu_creator_conversion.md), [xingtu_campaign](objects/xingtu_campaign.md), [pgy_creator_metrics](objects/pgy_creator_metrics.md), [pgy_creator_post](objects/pgy_creator_post.md), [pgy_note](objects/pgy_note.md), [pgy_creator_costs](objects/pgy_creator_costs.md), [pgy_creator_followers](objects/pgy_creator_followers.md), [pgy_creator_cost_history](objects/pgy_creator_cost_history.md), [channels_collection](objects/channels_collection.md), [channels_share_link](objects/channels_share_link.md), [account_owner](objects/account_owner.md), [miniprogram](objects/miniprogram.md), [live_room](objects/live_room.md), [live_streamer](objects/live_streamer.md), [shop](objects/shop.md), [product_category](objects/product_category.md), [product_media](objects/product_media.md), [product_sales](objects/product_sales.md), [shipping_quote](objects/shipping_quote.md), [question](objects/question.md), [sku](objects/sku.md), [danmaku](objects/danmaku.md), [search_filter](objects/search_filter.md), [media_title](objects/media_title.md), [box_office](objects/box_office.md), [job](objects/job.md), [media_text](objects/media_text.md), [music](objects/music.md), [post_media](objects/post_media.md), [serp](objects/serp.md), [news_article](objects/news_article.md), [image_result](objects/image_result.md), [place](objects/place.md), [site_traffic](objects/site_traffic.md), [text_check](objects/text_check.md), [company](objects/company.md), [icp_record](objects/icp_record.md), [site_index](objects/site_index.md)
+- Objects: [post](objects/post.md), [account](objects/account.md), [comment](objects/comment.md), [trend](objects/trend.md), [transcript](objects/transcript.md), [creator](objects/creator.md), [creator_rate](objects/creator_rate.md), [ad](objects/ad.md), [advertiser](objects/advertiser.md), [product](objects/product.md), [review](objects/review.md), [community](objects/community.md), [topic](objects/topic.md), [keyword_history](objects/keyword_history.md), [keyword_related](objects/keyword_related.md), [keyword_audience](objects/keyword_audience.md), [account_history](objects/account_history.md), [brand_history](objects/brand_history.md), [brand_metrics](objects/brand_metrics.md), [index_creator_metrics](objects/index_creator_metrics.md), [audience](objects/audience.md), [follower_history](objects/follower_history.md), [xingtu_creator_metrics](objects/xingtu_creator_metrics.md), [xingtu_creator_post](objects/xingtu_creator_post.md), [xingtu_creator_keywords](objects/xingtu_creator_keywords.md), [xingtu_creator_scores](objects/xingtu_creator_scores.md), [xingtu_creator_content_mix](objects/xingtu_creator_content_mix.md), [xingtu_creator_conversion](objects/xingtu_creator_conversion.md), [xingtu_campaign](objects/xingtu_campaign.md), [pgy_creator_metrics](objects/pgy_creator_metrics.md), [pgy_creator_post](objects/pgy_creator_post.md), [pgy_note](objects/pgy_note.md), [pgy_creator_costs](objects/pgy_creator_costs.md), [pgy_creator_followers](objects/pgy_creator_followers.md), [pgy_creator_cost_history](objects/pgy_creator_cost_history.md), [channels_collection](objects/channels_collection.md), [channels_share_link](objects/channels_share_link.md), [account_owner](objects/account_owner.md), [miniprogram](objects/miniprogram.md), [live_room](objects/live_room.md), [live_streamer](objects/live_streamer.md), [shop](objects/shop.md), [product_category](objects/product_category.md), [product_media](objects/product_media.md), [product_sales](objects/product_sales.md), [shipping_quote](objects/shipping_quote.md), [question](objects/question.md), [sku](objects/sku.md), [danmaku](objects/danmaku.md), [search_filter](objects/search_filter.md), [review_summary](objects/review_summary.md), [media_title](objects/media_title.md), [box_office](objects/box_office.md), [job](objects/job.md), [media_text](objects/media_text.md), [music](objects/music.md), [post_media](objects/post_media.md), [event](objects/event.md), [serp](objects/serp.md), [news_article](objects/news_article.md), [image_result](objects/image_result.md), [place](objects/place.md), [site_traffic](objects/site_traffic.md), [text_check](objects/text_check.md), [company](objects/company.md), [icp_record](objects/icp_record.md), [site_index](objects/site_index.md)
 
 ## Endpoints
 
@@ -69,6 +69,13 @@
 | [TikTok video stats by day](apis/tiktok/videos/metrics.md) | `tiktok.metrics.video` | $0.0025 per call |
 | [TikTok fake view check](apis/tiktok/videos/fake_views/get.md) | `tiktok.get.video_fake_views` | $0.022 per call |
 | [TikTok account milestones](apis/tiktok/users/milestones/get.md) | `tiktok.history.user_milestones` | $0.0025 per call |
+| [TikTok place search](apis/tiktok/places/search.md) | `tiktok.search.places` | $0.0025 per call · about 20 results per page |
+| [TikTok top videos board (US)](apis/tiktok/creative_center/videos/trending.md) | `tiktok.trending.creative_center_videos` | $0.0025 per call · about 50 videos per page |
+| [TikTok trending hashtag figures](apis/tiktok/trends/hashtags/metrics.md) | `tiktok.metrics.trending_hashtag` | $0.0025 per call |
+| [TikTok LIVE rooms by category](apis/tiktok/live/rooms/recommended.md) | `tiktok.list.recommended_lives` | $0.0025 per call · about 12 results per page |
+| [TikTok Shop search suggestions](apis/tiktok/shop/suggestions/list.md) | `tiktok.list.shop_search_suggestions` | $0.0025 per call · about 20 board entries per page |
+| [TikTok top ad second by second](apis/tiktok/creative_center/ads/metrics.md) | `tiktok.metrics.creative_center_ad` | $0.0025 per call |
+| [TikTok video comment keywords](apis/tiktok/videos/comment_keywords/list.md) | `tiktok.list.video_comment_keywords` | $0.0025 per call · about 20 board entries per page |
 
 **YouTube**
 
@@ -89,6 +96,10 @@
 | [YouTube playlist videos](apis/youtube/playlists/videos/list.md) | `youtube.playlists.videos.list` | $0.0025 per call · about 100 videos per page |
 | [YouTube related videos](apis/youtube/videos/related/list.md) | `youtube.videos.related.list` | $0.0025 per call · about 20 posts per page |
 | [YouTube search suggestions](apis/youtube/suggestions/list.md) | `youtube.suggestions.list` | $0.0025 per call · about 14 board entries per page |
+| [YouTube channel live streams](apis/youtube/channels/lives/list.md) | `youtube.list.channel_lives` | $0.0025 per call · about 30 posts per page |
+| [YouTube channel post comments](apis/youtube/posts/comments/list.md) | `youtube.list.post_comments` | $0.0025 per call · about 20 comments per page |
+| [YouTube channel post comment replies](apis/youtube/posts/comments/replies/list.md) | `youtube.list.post_comment_replies` | $0.0025 per call · about 10 comments per page |
+| [YouTube recommended Shorts](apis/youtube/shorts/recommended/list.md) | `youtube.list.recommended_shorts` | $0.0025 per call · about 10 posts per page |
 
 **Instagram**
 
@@ -110,6 +121,18 @@
 | [Instagram related accounts](apis/instagram/users/related.md) | `instagram.related.users` | $0.005 per call · about 80 accounts per page |
 | [Instagram account stories](apis/instagram/users/stories/list.md) | `instagram.list.user_stories` | $0.005 per call · about 10 posts per page |
 | [Instagram posts tagging an account](apis/instagram/users/tagged_posts/list.md) | `instagram.list.user_tagged_posts` | $0.005 per call · about 20 posts per page |
+| [Instagram Reels using a track](apis/instagram/music/reels/list.md) | `instagram.list.audio_reels` | $0.0025 per call · about 12 posts per page |
+| [Instagram recommended Reels](apis/instagram/reels/recommended/list.md) | `instagram.list.recommended_reels` | $0.0025 per call · about 10 posts per page |
+| [Instagram account reposts](apis/instagram/users/reposts/list.md) | `instagram.list.user_reposts` | $0.0025 per call · about 12 posts per page |
+| [Instagram story highlights](apis/instagram/users/highlights/list.md) | `instagram.list.user_highlights` | $0.0035 per call · about 10 results per page |
+| [Instagram stories in a highlight](apis/instagram/highlights/stories/list.md) | `instagram.list.highlight_stories` | $0.0025 per call · about 10 posts per page |
+| [Instagram cities in a country](apis/instagram/cities/list.md) | `instagram.list.cities` | $0.0025 per call · about 96 results per page |
+| [Instagram places in a city](apis/instagram/cities/locations/list.md) | `instagram.list.city_locations` | $0.0025 per call · about 96 results per page |
+| [Instagram places nearby](apis/instagram/locations/related.md) | `instagram.related.locations` | $0.0025 per call · about 20 results per page |
+| [Instagram place search](apis/instagram/locations/search.md) | `instagram.search.locations` | $0.005 per call · about 30 results per page |
+| [Instagram music search](apis/instagram/music/search.md) | `instagram.search.music` | $0.005 per call · about 10 results per page |
+| [Instagram Explore posts](apis/instagram/explore/posts/list.md) | `instagram.list.explore_posts` | $0.0025 per call · about 12 posts per page |
+| [Instagram account engagement](apis/instagram/users/metrics.md) | `instagram.metrics.user` | $0.0025 per call |
 
 **X (Twitter)**
 
@@ -134,6 +157,7 @@
 | [X video transcript](apis/x/posts/transcript/get.md) | `x.get.post_transcript` | $0.06 per call |
 | [X account media posts](apis/x/users/media/list.md) | `x.users.media.list` | $0.0035 per call · about 20 posts per page |
 | [X account replies](apis/x/users/replies/list.md) | `x.users.replies.list` | $0.0035 per call · about 20 posts per page |
+| [X list details](apis/x/lists/get.md) | `x.get.list` | $0.035 per call |
 
 **Reddit**
 
@@ -152,6 +176,12 @@
 | [Reddit video transcript](apis/reddit/posts/transcript/get.md) | `reddit.get.post_transcript` | $0.005 per call |
 | [Reddit search inside a community](apis/reddit/subreddits/posts/search.md) | `reddit.search.subreddit_posts` | $0.005 per call · about 10 posts per page |
 | [Reddit user comments](apis/reddit/users/comments/list.md) | `reddit.list.user_comments` | $0.0025 per call · about 25 comments per page |
+| [Reddit comment replies](apis/reddit/comments/replies/list.md) | `reddit.list.comment_replies` | $0.0025 per call · about 10 comments per page |
+| [Reddit News and Games feeds](apis/reddit/feeds/posts/list.md) | `reddit.list.feed_posts` | $0.0025 per call · about 25 posts per page |
+| [Reddit community highlights](apis/reddit/subreddits/highlights/list.md) | `reddit.list.subreddit_highlights` | $0.0025 per call · about 4 posts per page |
+| [Reddit Explore topics](apis/reddit/topics/list.md) | `reddit.list.topics` | $0.0025 per call · about 26 results per page |
+| [Reddit communities in a topic](apis/reddit/topics/subreddits/list.md) | `reddit.list.topic_subreddits` | $0.0025 per call · about 100 accounts per page |
+| [Reddit search suggestions](apis/reddit/suggestions/list.md) | `reddit.list.suggestions` | $0.0025 per call · about 5 board entries per page |
 
 **Meta Ad Library**
 
@@ -278,7 +308,7 @@
 | [Douyin index: hot keywords and topics by vertical](apis/douyin/index/verticals/trending.md) | `douyin.trending.index_vertical` | $0.0025 per call · about 50 board entries per page |
 | [Douyin index: hot topic detail](apis/douyin/index/hotspots/get.md) | `douyin.get.index_hotspot` | $0.0025 per call |
 | [Douyin short-drama board](apis/douyin/series/trending.md) | `douyin.trending.series` | $0.0025 per call · about 16 results per page |
-| [Douyin hot boards over the last hours](apis/douyin/hotspots/history.md) | `douyin.history.hotspots` | $0.0025 per call · about 150 board entries per page |
+| [Douyin hot boards over the last hours](apis/douyin/hotspots/history.md) | `douyin.history.hotspots` | $0.0025 per call · about 300 board entries per page |
 
 **Xiaohongshu (RedNote)**
 
@@ -296,7 +326,7 @@
 | [Xiaohongshu shop product reviews](apis/xiaohongshu/shop/products/reviews/list.md) | `xiaohongshu.list.shop_product_reviews` | $0.022 per call · about 12 reviews per page |
 | [Xiaohongshu image search](apis/xiaohongshu/images/search.md) | `xiaohongshu.search.images` | $0.022 per call · about 20 posts per page |
 | [Xiaohongshu comment replies](apis/xiaohongshu/comments/replies/list.md) | `xiaohongshu.list.comment_replies` | $0.035 per call · about 5 comments per page |
-| [Xiaohongshu topic notes](apis/xiaohongshu/topics/notes/list.md) | `xiaohongshu.list.topic_notes` | $0.035 per call · about 16 notes per page |
+| [Xiaohongshu topic notes](apis/xiaohongshu/topics/notes/list.md) | `xiaohongshu.list.topic_notes` | $0.035 per call · about 10 notes per page |
 | [Xiaohongshu topic detail](apis/xiaohongshu/topics/get.md) | `xiaohongshu.get.topic` | $0.022 per call |
 | [Xiaohongshu account search](apis/xiaohongshu/users/search.md) | `xiaohongshu.search.users` | $0.035 per call · about 20 accounts per page |
 | [Xiaohongshu shop product detail](apis/xiaohongshu/shop/products/get.md) | `xiaohongshu.get.shop_product` | $0.022 per call |
@@ -320,6 +350,10 @@
 | [RedNote video on-screen text](apis/xiaohongshu/videos/screen_text/get.md) | `xiaohongshu.videos.screen_text.get` | $0.06 per call |
 | [RedNote image note files](apis/xiaohongshu/notes/media/get.md) | `xiaohongshu.get.note_media` | $0.06 per call |
 | [RedNote video note files](apis/xiaohongshu/videos/media/get.md) | `xiaohongshu.get.video_media` | $0.06 per call |
+| [Xiaohongshu home feed](apis/xiaohongshu/home/notes/list.md) | `xiaohongshu.list.home_notes` | $0.022 per call · about 20 notes per page |
+| [Xiaohongshu PGY live sellers](apis/xiaohongshu/pgy/live_creators/search.md) | `xiaohongshu.search.pgy_live_creators` | $0.045 per call · about 20 creators per page |
+| [Xiaohongshu AI answer](apis/xiaohongshu/ai_answers/get.md) | `xiaohongshu.get.ai_answer` | $0.19 per call |
+| [Xiaohongshu shop product review summary](apis/xiaohongshu/shop/products/review_summary/get.md) | `xiaohongshu.get.shop_product_review_summary` | $0.022 per call |
 
 **WeChat Official Accounts**
 
@@ -339,6 +373,7 @@
 | [Huxuan Official Account article](apis/wechat_mp/huxuan/articles/get.md) | `wechat_mp.huxuan.articles.get` | $0.095 per call |
 | [Official Account article with stats](apis/wechat_mp/articles/full/get.md) | `wechat_mp.get.article_full` | $0.075 per call |
 | [WeChat popular articles](apis/wechat_mp/articles/trending.md) | `wechat_mp.trending.articles` | $0.075 per call · about 50 articles per page |
+| [WeChat Official Account: its Channels account](apis/wechat_mp/accounts/channel/get.md) | `wechat_mp.get.account_channel` | $0.38 per call |
 
 **Bilibili**
 
@@ -372,6 +407,17 @@
 | [Bilibili account collections](apis/bilibili/users/collections/list.md) | `bilibili.list.user_collections` | $0.06 per call · about 20 results per page |
 | [Bilibili collection videos](apis/bilibili/collections/videos/list.md) | `bilibili.list.collection_videos` | $0.06 per call · about 30 videos per page |
 | [Bilibili dynamic comment replies](apis/bilibili/dynamics/comments/replies/list.md) | `bilibili.list.dynamic_comment_replies` | $0.035 per call · about 20 comments per page |
+| [Bilibili anime or series](apis/bilibili/bangumi/get.md) | `bilibili.get.bangumi` | $0.0025 per call |
+| [Bilibili episode comments](apis/bilibili/bangumi/comments/list.md) | `bilibili.list.episode_comments` | $0.0025 per call · about 20 comments per page |
+| [Bilibili account dynamics](apis/bilibili/users/dynamics/list.md) | `bilibili.list.user_dynamics` | $0.0025 per call · about 12 posts per page |
+| [Bilibili game page](apis/bilibili/games/get.md) | `bilibili.get.game` | $0.0025 per call |
+| [Bilibili game rating](apis/bilibili/games/review_summary/get.md) | `bilibili.get.game_review_summary` | $0.0025 per call |
+| [Bilibili game reviews](apis/bilibili/games/reviews/list.md) | `bilibili.list.game_reviews` | $0.0025 per call · about 10 reviews per page |
+| [Bilibili game review replies](apis/bilibili/games/reviews/replies/list.md) | `bilibili.list.game_review_replies` | $0.0025 per call · about 10 comments per page |
+| [Bilibili game search](apis/bilibili/games/search.md) | `bilibili.search.games` | $0.0025 per call · about 20 products per page |
+| [Bilibili game boards](apis/bilibili/games/trending.md) | `bilibili.trending.games` | $0.0025 per call · about 20 products per page |
+| [Bilibili Huahuo product board](apis/bilibili/huahuo/products/trending.md) | `bilibili.trending.huahuo_products` | $0.016 per call · about 90 products per page |
+| [Bilibili Huahuo video board](apis/bilibili/huahuo/videos/trending.md) | `bilibili.trending.huahuo_videos` | $0.016 per call · about 15 videos per page |
 
 **Weibo**
 
@@ -393,6 +439,9 @@
 | [Weibo post video and image files](apis/weibo/posts/media/get.md) | `weibo.get.post_media` | $0.0025 per call |
 | [Weibo category boards](apis/weibo/hotspots/list.md) | `weibo.hotspots.list` | $0.0025 per call · about 50 board entries per page |
 | [Weibo AI search answer](apis/weibo/ai_answers/get.md) | `weibo.ai_answers.get` | $0.0025 per call |
+| [Weibo search inside an account](apis/weibo/users/posts/search.md) | `weibo.search.user_posts` | $0.0025 per call · about 48 posts per page |
+| [Weibo hot posts board](apis/weibo/posts/trending.md) | `weibo.trending.posts` | $0.0025 per call · about 20 posts per page |
+| [Weibo account articles](apis/weibo/users/articles/list.md) | `weibo.list.user_articles` | $0.0025 per call · about 10 articles per page |
 
 **Kuaishou**
 
@@ -414,6 +463,8 @@
 | [Kuaishou themed hot boards](apis/kuaishou/hotspots/list.md) | `kuaishou.hotspots.list` | $0.0025 per call · about 50 board entries per page |
 | [Kuaishou brand board](apis/kuaishou/brands/trending.md) | `kuaishou.brands.trending` | $0.0025 per call · about 50 board entries per page |
 | [Kuaishou music chart](apis/kuaishou/music/trending.md) | `kuaishou.music.trending` | $0.0025 per call · about 25 results per page |
+| [Kuaishou live room search](apis/kuaishou/live/search.md) | `kuaishou.search.live_rooms` | $0.022 per call · about 10 results per page |
+| [Kuaishou hot people board](apis/kuaishou/users/trending.md) | `kuaishou.trending.users` | $0.0025 per call · about 50 accounts per page |
 
 **Zhihu**
 
@@ -440,6 +491,11 @@
 | [Zhihu user columns](apis/zhihu/users/columns/list.md) | `zhihu.list.user_columns` | $0.06 per call · about 20 results per page |
 | [Zhihu user collections](apis/zhihu/users/collections/list.md) | `zhihu.list.user_collections` | $0.06 per call · about 20 results per page |
 | [Zhihu collection items](apis/zhihu/collections/items/list.md) | `zhihu.list.collection_items` | $0.06 per call · about 20 posts per page |
+| [Zhihu column search](apis/zhihu/columns/search.md) | `zhihu.search.columns` | $0.0025 per call · about 20 results per page |
+| [Zhihu pin comments](apis/zhihu/pins/comments/list.md) | `zhihu.list.pin_comments` | $0.0025 per call · about 20 comments per page |
+| [Zhihu question comments](apis/zhihu/questions/comments/list.md) | `zhihu.list.question_comments` | $0.0025 per call · about 10 comments per page |
+| [Zhihu article comments](apis/zhihu/articles/comments/list.md) | `zhihu.list.article_comments` | $0.0025 per call · about 20 comments per page |
+| [Zhihu AI answer](apis/zhihu/ai_answers/get.md) | `zhihu.get.ai_answer` | $0.012 per call |
 
 **WeChat Channels**
 
@@ -463,6 +519,7 @@
 | [Huxuan hot Channels videos](apis/wechat_channels/huxuan/videos/trending.md) | `wechat_channels.huxuan.videos.trending` | $0.095 per call · about 48 videos per page |
 | [WeChat Channels account live status](apis/wechat_channels/live/users/get.md) | `wechat_channels.live.users.get` | $0.022 per call |
 | [WeChat Channels live room](apis/wechat_channels/live/rooms/get.md) | `wechat_channels.live.rooms.get` | $0.022 per call |
+| [WeChat Channels: search one account's videos](apis/wechat_channels/users/videos/search.md) | `wechat_channels.search.user_videos` | $0.022 per call · about 20 videos per page |
 
 **WeChat Search**
 
@@ -485,6 +542,12 @@
 | [Facebook group posts](apis/facebook/groups/posts/list.md) | `facebook.list.group_posts` | $0.005 per call · about 5 posts per page |
 | [Facebook page reels](apis/facebook/pages/reels/list.md) | `facebook.list.page_reels` | $0.005 per call · about 10 posts per page |
 | [Facebook post detail](apis/facebook/posts/get.md) | `facebook.get.post` | $0.005 per call |
+| [Facebook Page search](apis/facebook/pages/search.md) | `facebook.search.pages` | $0.0035 per call · about 10 accounts per page |
+| [Facebook Marketplace search](apis/facebook/marketplace/items/search.md) | `facebook.search.marketplace_items` | $0.0035 per call · about 20 products per page |
+| [Facebook Marketplace listing](apis/facebook/marketplace/items/get.md) | `facebook.get.marketplace_item` | $0.0025 per call |
+| [Facebook event](apis/facebook/events/get.md) | `facebook.get.event` | $0.0025 per call |
+| [Facebook event search](apis/facebook/events/search.md) | `facebook.search.events` | $0.0025 per call · about 10 results per page |
+| [Facebook Page events](apis/facebook/pages/events/list.md) | `facebook.list.page_events` | $0.0025 per call · about 8 results per page |
 
 **LinkedIn**
 
@@ -516,6 +579,7 @@
 | [Threads account search](apis/threads/users/search.md) | `threads.search.users` | $0.005 per call · about 20 accounts per page |
 | [Threads trending now](apis/threads/trends/list.md) | `threads.trends.list` | $0.0025 per call · about 15 board entries per page |
 | [Threads topic posts](apis/threads/topics/posts/list.md) | `threads.topics.posts.list` | $0.0025 per call · about 10 posts per page |
+| [Threads account engagement](apis/threads/users/metrics.md) | `threads.metrics.user` | $0.0025 per call |
 
 **Pinterest**
 
@@ -649,6 +713,7 @@
 | [1688 similar factories](apis/alibaba_1688/factories/similar/list.md) | `alibaba_1688.related.factories` | $0.06 per call · about 15 results per page |
 | [1688 must-buy shops](apis/alibaba_1688/shops/picks/list.md) | `alibaba_1688.list.must_buy_shops` | $0.06 per call · about 12 results per page |
 | [1688 must-buy shop categories](apis/alibaba_1688/shops/picks/categories/list.md) | `alibaba_1688.list.must_buy_shop_categories` | $0.007 per call · about 2322 results per page |
+| [1688 product review summary](apis/alibaba_1688/products/review_summary/get.md) | `alibaba_1688.get.product_review_summary` | $0.0035 per call |
 
 **Xianyu (Goofish)**
 
@@ -670,6 +735,10 @@
 | [JD.com shop products](apis/jd/shops/products/list.md) | `jd.shops.products.list` | $0.075 per call · about 24 products per page |
 | [JD.com trending searches](apis/jd/trends/list.md) | `jd.list.trends` | $0.007 per call · about 14 board entries per page |
 | [JD.com categories](apis/jd/categories/list.md) | `jd.list.categories` | $0.007 per call · about 233 results per page |
+| [JD.com shop](apis/jd/shops/get.md) | `jd.get.shop` | $0.005 per call |
+| [JD.com product questions](apis/jd/products/questions/list.md) | `jd.list.product_questions` | $0.005 per call · about 10 comments per page |
+| [JD.com answers to a question](apis/jd/questions/answers/list.md) | `jd.list.question_answers` | $0.005 per call · about 10 comments per page |
+| [JD.com product review summary](apis/jd/products/review_summary/get.md) | `jd.get.product_review_summary` | $0.035 per call |
 
 **Douyin Shop**
 
@@ -693,6 +762,10 @@
 | [Toutiao hot board](apis/toutiao/trends/list.md) | `toutiao.trends.list` | $0.0025 per call · about 50 board entries per page |
 | [Toutiao video transcript](apis/toutiao/videos/transcript/get.md) | `toutiao.videos.transcript.get` | $0.06 per call |
 | [Toutiao comment replies](apis/toutiao/comments/replies/list.md) | `toutiao.list.comment_replies` | $0.035 per call · about 20 comments per page |
+| [Toutiao search](apis/toutiao/posts/search.md) | `toutiao.search.posts` | $0.022 per call · about 10 posts per page |
+| [Toutiao account search](apis/toutiao/users/search.md) | `toutiao.search.users` | $0.022 per call · about 10 accounts per page |
+| [Toutiao account posts](apis/toutiao/users/posts/list.md) | `toutiao.list.user_posts` | $0.0025 per call · about 20 posts per page |
+| [Toutiao search inside an account](apis/toutiao/users/posts/search.md) | `toutiao.search.user_posts` | $0.0025 per call · about 20 posts per page |
 
 **Xigua Video**
 
@@ -1353,7 +1426,7 @@
 - [zh/agents.md](zh/agents.md)：在智能体里配置 okdata
 - [zh/llms.txt](zh/llms.txt)、[zh/llms-full.txt](zh/llms-full.txt)：给 AI 读的全部说明
 - [zh/errors.md](zh/errors.md)：错误码、是否扣费、要不要重试
-- 数据对象：[post](zh/objects/post.md)、[account](zh/objects/account.md)、[comment](zh/objects/comment.md)、[trend](zh/objects/trend.md)、[transcript](zh/objects/transcript.md)、[creator](zh/objects/creator.md)、[creator_rate](zh/objects/creator_rate.md)、[ad](zh/objects/ad.md)、[advertiser](zh/objects/advertiser.md)、[product](zh/objects/product.md)、[review](zh/objects/review.md)、[community](zh/objects/community.md)、[topic](zh/objects/topic.md)、[keyword_history](zh/objects/keyword_history.md)、[keyword_related](zh/objects/keyword_related.md)、[keyword_audience](zh/objects/keyword_audience.md)、[account_history](zh/objects/account_history.md)、[brand_history](zh/objects/brand_history.md)、[brand_metrics](zh/objects/brand_metrics.md)、[index_creator_metrics](zh/objects/index_creator_metrics.md)、[audience](zh/objects/audience.md)、[follower_history](zh/objects/follower_history.md)、[xingtu_creator_metrics](zh/objects/xingtu_creator_metrics.md)、[xingtu_creator_post](zh/objects/xingtu_creator_post.md)、[xingtu_creator_keywords](zh/objects/xingtu_creator_keywords.md)、[xingtu_creator_scores](zh/objects/xingtu_creator_scores.md)、[xingtu_creator_content_mix](zh/objects/xingtu_creator_content_mix.md)、[xingtu_creator_conversion](zh/objects/xingtu_creator_conversion.md)、[xingtu_campaign](zh/objects/xingtu_campaign.md)、[pgy_creator_metrics](zh/objects/pgy_creator_metrics.md)、[pgy_creator_post](zh/objects/pgy_creator_post.md)、[pgy_note](zh/objects/pgy_note.md)、[pgy_creator_costs](zh/objects/pgy_creator_costs.md)、[pgy_creator_followers](zh/objects/pgy_creator_followers.md)、[pgy_creator_cost_history](zh/objects/pgy_creator_cost_history.md)、[channels_collection](zh/objects/channels_collection.md)、[channels_share_link](zh/objects/channels_share_link.md)、[account_owner](zh/objects/account_owner.md)、[miniprogram](zh/objects/miniprogram.md)、[live_room](zh/objects/live_room.md)、[live_streamer](zh/objects/live_streamer.md)、[shop](zh/objects/shop.md)、[product_category](zh/objects/product_category.md)、[product_media](zh/objects/product_media.md)、[product_sales](zh/objects/product_sales.md)、[shipping_quote](zh/objects/shipping_quote.md)、[question](zh/objects/question.md)、[sku](zh/objects/sku.md)、[danmaku](zh/objects/danmaku.md)、[search_filter](zh/objects/search_filter.md)、[media_title](zh/objects/media_title.md)、[box_office](zh/objects/box_office.md)、[job](zh/objects/job.md)、[media_text](zh/objects/media_text.md)、[music](zh/objects/music.md)、[post_media](zh/objects/post_media.md)、[serp](zh/objects/serp.md)、[news_article](zh/objects/news_article.md)、[image_result](zh/objects/image_result.md)、[place](zh/objects/place.md)、[site_traffic](zh/objects/site_traffic.md)、[text_check](zh/objects/text_check.md)、[company](zh/objects/company.md)、[icp_record](zh/objects/icp_record.md)、[site_index](zh/objects/site_index.md)
+- 数据对象：[post](zh/objects/post.md)、[account](zh/objects/account.md)、[comment](zh/objects/comment.md)、[trend](zh/objects/trend.md)、[transcript](zh/objects/transcript.md)、[creator](zh/objects/creator.md)、[creator_rate](zh/objects/creator_rate.md)、[ad](zh/objects/ad.md)、[advertiser](zh/objects/advertiser.md)、[product](zh/objects/product.md)、[review](zh/objects/review.md)、[community](zh/objects/community.md)、[topic](zh/objects/topic.md)、[keyword_history](zh/objects/keyword_history.md)、[keyword_related](zh/objects/keyword_related.md)、[keyword_audience](zh/objects/keyword_audience.md)、[account_history](zh/objects/account_history.md)、[brand_history](zh/objects/brand_history.md)、[brand_metrics](zh/objects/brand_metrics.md)、[index_creator_metrics](zh/objects/index_creator_metrics.md)、[audience](zh/objects/audience.md)、[follower_history](zh/objects/follower_history.md)、[xingtu_creator_metrics](zh/objects/xingtu_creator_metrics.md)、[xingtu_creator_post](zh/objects/xingtu_creator_post.md)、[xingtu_creator_keywords](zh/objects/xingtu_creator_keywords.md)、[xingtu_creator_scores](zh/objects/xingtu_creator_scores.md)、[xingtu_creator_content_mix](zh/objects/xingtu_creator_content_mix.md)、[xingtu_creator_conversion](zh/objects/xingtu_creator_conversion.md)、[xingtu_campaign](zh/objects/xingtu_campaign.md)、[pgy_creator_metrics](zh/objects/pgy_creator_metrics.md)、[pgy_creator_post](zh/objects/pgy_creator_post.md)、[pgy_note](zh/objects/pgy_note.md)、[pgy_creator_costs](zh/objects/pgy_creator_costs.md)、[pgy_creator_followers](zh/objects/pgy_creator_followers.md)、[pgy_creator_cost_history](zh/objects/pgy_creator_cost_history.md)、[channels_collection](zh/objects/channels_collection.md)、[channels_share_link](zh/objects/channels_share_link.md)、[account_owner](zh/objects/account_owner.md)、[miniprogram](zh/objects/miniprogram.md)、[live_room](zh/objects/live_room.md)、[live_streamer](zh/objects/live_streamer.md)、[shop](zh/objects/shop.md)、[product_category](zh/objects/product_category.md)、[product_media](zh/objects/product_media.md)、[product_sales](zh/objects/product_sales.md)、[shipping_quote](zh/objects/shipping_quote.md)、[question](zh/objects/question.md)、[sku](zh/objects/sku.md)、[danmaku](zh/objects/danmaku.md)、[search_filter](zh/objects/search_filter.md)、[review_summary](zh/objects/review_summary.md)、[media_title](zh/objects/media_title.md)、[box_office](zh/objects/box_office.md)、[job](zh/objects/job.md)、[media_text](zh/objects/media_text.md)、[music](zh/objects/music.md)、[post_media](zh/objects/post_media.md)、[event](zh/objects/event.md)、[serp](zh/objects/serp.md)、[news_article](zh/objects/news_article.md)、[image_result](zh/objects/image_result.md)、[place](zh/objects/place.md)、[site_traffic](zh/objects/site_traffic.md)、[text_check](zh/objects/text_check.md)、[company](zh/objects/company.md)、[icp_record](zh/objects/icp_record.md)、[site_index](zh/objects/site_index.md)
 
 **抖音**
 
@@ -1435,7 +1508,7 @@
 | [抖音巨量算数垂类热词和热门话题](zh/apis/douyin/index/verticals/trending.md) | `douyin.trending.index_vertical` | $0.0025/次 · 每页约 50 条榜单 |
 | [抖音巨量算数热点详情](zh/apis/douyin/index/hotspots/get.md) | `douyin.get.index_hotspot` | $0.0025/次 |
 | [抖音短剧榜](zh/apis/douyin/series/trending.md) | `douyin.trending.series` | $0.0025/次 · 每页约 16 条结果 |
-| [抖音热榜历史](zh/apis/douyin/hotspots/history.md) | `douyin.history.hotspots` | $0.0025/次 · 每页约 150 条榜单 |
+| [抖音热榜历史](zh/apis/douyin/hotspots/history.md) | `douyin.history.hotspots` | $0.0025/次 · 每页约 300 条榜单 |
 
 **小红书**
 
@@ -1453,7 +1526,7 @@
 | [小红书商城商品评价](zh/apis/xiaohongshu/shop/products/reviews/list.md) | `xiaohongshu.list.shop_product_reviews` | $0.022/次 · 每页约 12 条评价 |
 | [小红书图片搜索](zh/apis/xiaohongshu/images/search.md) | `xiaohongshu.search.images` | $0.022/次 · 每页约 20 条帖子 |
 | [小红书评论回复](zh/apis/xiaohongshu/comments/replies/list.md) | `xiaohongshu.list.comment_replies` | $0.035/次 · 每页约 5 条评论 |
-| [小红书话题笔记](zh/apis/xiaohongshu/topics/notes/list.md) | `xiaohongshu.list.topic_notes` | $0.035/次 · 每页约 16 篇笔记 |
+| [小红书话题笔记](zh/apis/xiaohongshu/topics/notes/list.md) | `xiaohongshu.list.topic_notes` | $0.035/次 · 每页约 10 篇笔记 |
 | [小红书话题详情](zh/apis/xiaohongshu/topics/get.md) | `xiaohongshu.get.topic` | $0.022/次 |
 | [小红书账号搜索](zh/apis/xiaohongshu/users/search.md) | `xiaohongshu.search.users` | $0.035/次 · 每页约 20 个账号 |
 | [小红书商城商品详情](zh/apis/xiaohongshu/shop/products/get.md) | `xiaohongshu.get.shop_product` | $0.022/次 |
@@ -1477,6 +1550,10 @@
 | [小红书视频画面文字](zh/apis/xiaohongshu/videos/screen_text/get.md) | `xiaohongshu.videos.screen_text.get` | $0.06/次 |
 | [小红书图文笔记图片地址](zh/apis/xiaohongshu/notes/media/get.md) | `xiaohongshu.get.note_media` | $0.06/次 |
 | [小红书视频笔记文件地址](zh/apis/xiaohongshu/videos/media/get.md) | `xiaohongshu.get.video_media` | $0.06/次 |
+| [小红书首页推荐](zh/apis/xiaohongshu/home/notes/list.md) | `xiaohongshu.list.home_notes` | $0.022/次 · 每页约 20 篇笔记 |
+| [小红书蒲公英直播带货博主](zh/apis/xiaohongshu/pgy/live_creators/search.md) | `xiaohongshu.search.pgy_live_creators` | $0.045/次 · 每页约 20 位达人 |
+| [小红书问点点 AI 回答](zh/apis/xiaohongshu/ai_answers/get.md) | `xiaohongshu.get.ai_answer` | $0.19/次 |
+| [小红书商城商品评价概览](zh/apis/xiaohongshu/shop/products/review_summary/get.md) | `xiaohongshu.get.shop_product_review_summary` | $0.022/次 |
 
 **微信公众号**
 
@@ -1496,6 +1573,7 @@
 | [互选公众号文章详情](zh/apis/wechat_mp/huxuan/articles/get.md) | `wechat_mp.huxuan.articles.get` | $0.095/次 |
 | [公众号文章详情（含阅读数）](zh/apis/wechat_mp/articles/full/get.md) | `wechat_mp.get.article_full` | $0.075/次 |
 | [公众号热门文章榜](zh/apis/wechat_mp/articles/trending.md) | `wechat_mp.trending.articles` | $0.075/次 · 每页约 50 篇文章 |
+| [公众号绑定的视频号](zh/apis/wechat_mp/accounts/channel/get.md) | `wechat_mp.get.account_channel` | $0.38/次 |
 
 **B站**
 
@@ -1529,6 +1607,17 @@
 | [B站 UP 主合集](zh/apis/bilibili/users/collections/list.md) | `bilibili.list.user_collections` | $0.06/次 · 每页约 20 条结果 |
 | [B站合集视频](zh/apis/bilibili/collections/videos/list.md) | `bilibili.list.collection_videos` | $0.06/次 · 每页约 30 条视频 |
 | [B站动态评论回复](zh/apis/bilibili/dynamics/comments/replies/list.md) | `bilibili.list.dynamic_comment_replies` | $0.035/次 · 每页约 20 条评论 |
+| [B 站番剧和剧集详情](zh/apis/bilibili/bangumi/get.md) | `bilibili.get.bangumi` | $0.0025/次 |
+| [B 站番剧分集评论](zh/apis/bilibili/bangumi/comments/list.md) | `bilibili.list.episode_comments` | $0.0025/次 · 每页约 20 条评论 |
+| [B 站 UP 主动态](zh/apis/bilibili/users/dynamics/list.md) | `bilibili.list.user_dynamics` | $0.0025/次 · 每页约 12 条帖子 |
+| [B 站游戏详情](zh/apis/bilibili/games/get.md) | `bilibili.get.game` | $0.0025/次 |
+| [B 站游戏评分](zh/apis/bilibili/games/review_summary/get.md) | `bilibili.get.game_review_summary` | $0.0025/次 |
+| [B 站游戏评价](zh/apis/bilibili/games/reviews/list.md) | `bilibili.list.game_reviews` | $0.0025/次 · 每页约 10 条评价 |
+| [B 站游戏评价的回复](zh/apis/bilibili/games/reviews/replies/list.md) | `bilibili.list.game_review_replies` | $0.0025/次 · 每页约 10 条评论 |
+| [B 站游戏搜索](zh/apis/bilibili/games/search.md) | `bilibili.search.games` | $0.0025/次 · 每页约 20 个商品 |
+| [B 站游戏榜单](zh/apis/bilibili/games/trending.md) | `bilibili.trending.games` | $0.0025/次 · 每页约 20 个商品 |
+| [B 站花火 X 火商品榜](zh/apis/bilibili/huahuo/products/trending.md) | `bilibili.trending.huahuo_products` | $0.016/次 · 每页约 90 个商品 |
+| [B 站花火视频榜](zh/apis/bilibili/huahuo/videos/trending.md) | `bilibili.trending.huahuo_videos` | $0.016/次 · 每页约 15 条视频 |
 
 **微博**
 
@@ -1550,6 +1639,9 @@
 | [微博视频/图片文件地址](zh/apis/weibo/posts/media/get.md) | `weibo.get.post_media` | $0.0025/次 |
 | [微博分类热榜](zh/apis/weibo/hotspots/list.md) | `weibo.hotspots.list` | $0.0025/次 · 每页约 50 条榜单 |
 | [微博智搜回答](zh/apis/weibo/ai_answers/get.md) | `weibo.ai_answers.get` | $0.0025/次 |
+| [微博账号内搜索](zh/apis/weibo/users/posts/search.md) | `weibo.search.user_posts` | $0.0025/次 · 每页约 48 条帖子 |
+| [微博热门榜](zh/apis/weibo/posts/trending.md) | `weibo.trending.posts` | $0.0025/次 · 每页约 20 条帖子 |
+| [微博用户文章](zh/apis/weibo/users/articles/list.md) | `weibo.list.user_articles` | $0.0025/次 · 每页约 10 篇文章 |
 
 **TikTok**
 
@@ -1603,6 +1695,13 @@
 | [TikTok 视频逐日数据](zh/apis/tiktok/videos/metrics.md) | `tiktok.metrics.video` | $0.0025/次 |
 | [TikTok 视频刷量检测](zh/apis/tiktok/videos/fake_views/get.md) | `tiktok.get.video_fake_views` | $0.022/次 |
 | [TikTok 账号涨粉节点](zh/apis/tiktok/users/milestones/get.md) | `tiktok.history.user_milestones` | $0.0025/次 |
+| [TikTok 地点搜索](zh/apis/tiktok/places/search.md) | `tiktok.search.places` | $0.0025/次 · 每页约 20 条结果 |
+| [TikTok 热门视频榜（美国）](zh/apis/tiktok/creative_center/videos/trending.md) | `tiktok.trending.creative_center_videos` | $0.0025/次 · 每页约 50 条视频 |
+| [TikTok 趋势话题详情](zh/apis/tiktok/trends/hashtags/metrics.md) | `tiktok.metrics.trending_hashtag` | $0.0025/次 |
+| [TikTok 分类推荐直播间](zh/apis/tiktok/live/rooms/recommended.md) | `tiktok.list.recommended_lives` | $0.0025/次 · 每页约 12 条结果 |
+| [TikTok Shop 搜索联想词](zh/apis/tiktok/shop/suggestions/list.md) | `tiktok.list.shop_search_suggestions` | $0.0025/次 · 每页约 20 条榜单 |
+| [TikTok 热门广告逐秒分析](zh/apis/tiktok/creative_center/ads/metrics.md) | `tiktok.metrics.creative_center_ad` | $0.0025/次 |
+| [TikTok 视频评论关键词](zh/apis/tiktok/videos/comment_keywords/list.md) | `tiktok.list.video_comment_keywords` | $0.0025/次 · 每页约 20 条榜单 |
 
 **X（推特）**
 
@@ -1627,6 +1726,7 @@
 | [X 视频转文字](zh/apis/x/posts/transcript/get.md) | `x.get.post_transcript` | $0.06/次 |
 | [X 账号媒体帖子](zh/apis/x/users/media/list.md) | `x.users.media.list` | $0.0035/次 · 每页约 20 条帖子 |
 | [X 账号回复](zh/apis/x/users/replies/list.md) | `x.users.replies.list` | $0.0035/次 · 每页约 20 条帖子 |
+| [X 列表资料](zh/apis/x/lists/get.md) | `x.get.list` | $0.035/次 |
 
 **YouTube**
 
@@ -1647,6 +1747,10 @@
 | [YouTube 播放列表视频](zh/apis/youtube/playlists/videos/list.md) | `youtube.playlists.videos.list` | $0.0025/次 · 每页约 100 条视频 |
 | [YouTube 相关视频](zh/apis/youtube/videos/related/list.md) | `youtube.videos.related.list` | $0.0025/次 · 每页约 20 条帖子 |
 | [YouTube 搜索联想词](zh/apis/youtube/suggestions/list.md) | `youtube.suggestions.list` | $0.0025/次 · 每页约 14 条榜单 |
+| [YouTube 频道直播](zh/apis/youtube/channels/lives/list.md) | `youtube.list.channel_lives` | $0.0025/次 · 每页约 30 条帖子 |
+| [YouTube 频道帖子评论](zh/apis/youtube/posts/comments/list.md) | `youtube.list.post_comments` | $0.0025/次 · 每页约 20 条评论 |
+| [YouTube 频道帖子评论回复](zh/apis/youtube/posts/comments/replies/list.md) | `youtube.list.post_comment_replies` | $0.0025/次 · 每页约 10 条评论 |
+| [YouTube 推荐 Shorts](zh/apis/youtube/shorts/recommended/list.md) | `youtube.list.recommended_shorts` | $0.0025/次 · 每页约 10 条帖子 |
 
 **Meta 广告库**
 
@@ -1704,6 +1808,18 @@
 | [Instagram 相似账号](zh/apis/instagram/users/related.md) | `instagram.related.users` | $0.005/次 · 每页约 80 个账号 |
 | [Instagram 账号快拍](zh/apis/instagram/users/stories/list.md) | `instagram.list.user_stories` | $0.005/次 · 每页约 10 条帖子 |
 | [Instagram 账号被标记的帖子](zh/apis/instagram/users/tagged_posts/list.md) | `instagram.list.user_tagged_posts` | $0.005/次 · 每页约 20 条帖子 |
+| [Instagram 同音乐 Reels](zh/apis/instagram/music/reels/list.md) | `instagram.list.audio_reels` | $0.0025/次 · 每页约 12 条帖子 |
+| [Instagram 推荐 Reels](zh/apis/instagram/reels/recommended/list.md) | `instagram.list.recommended_reels` | $0.0025/次 · 每页约 10 条帖子 |
+| [Instagram 账号转发](zh/apis/instagram/users/reposts/list.md) | `instagram.list.user_reposts` | $0.0025/次 · 每页约 12 条帖子 |
+| [Instagram 精选快拍](zh/apis/instagram/users/highlights/list.md) | `instagram.list.user_highlights` | $0.0035/次 · 每页约 10 条结果 |
+| [Instagram 精选里的快拍](zh/apis/instagram/highlights/stories/list.md) | `instagram.list.highlight_stories` | $0.0025/次 · 每页约 10 条帖子 |
+| [Instagram 国家下的城市](zh/apis/instagram/cities/list.md) | `instagram.list.cities` | $0.0025/次 · 每页约 96 条结果 |
+| [Instagram 城市里的地点](zh/apis/instagram/cities/locations/list.md) | `instagram.list.city_locations` | $0.0025/次 · 每页约 96 条结果 |
+| [Instagram 附近的地点](zh/apis/instagram/locations/related.md) | `instagram.related.locations` | $0.0025/次 · 每页约 20 条结果 |
+| [Instagram 地点搜索](zh/apis/instagram/locations/search.md) | `instagram.search.locations` | $0.005/次 · 每页约 30 条结果 |
+| [Instagram 音乐搜索](zh/apis/instagram/music/search.md) | `instagram.search.music` | $0.005/次 · 每页约 10 条结果 |
+| [Instagram 探索页内容](zh/apis/instagram/explore/posts/list.md) | `instagram.list.explore_posts` | $0.0025/次 · 每页约 12 条帖子 |
+| [Instagram 账号互动数据](zh/apis/instagram/users/metrics.md) | `instagram.metrics.user` | $0.0025/次 |
 
 **Reddit**
 
@@ -1722,6 +1838,12 @@
 | [Reddit 视频字幕](zh/apis/reddit/posts/transcript/get.md) | `reddit.get.post_transcript` | $0.005/次 |
 | [Reddit 社区内搜索](zh/apis/reddit/subreddits/posts/search.md) | `reddit.search.subreddit_posts` | $0.005/次 · 每页约 10 条帖子 |
 | [Reddit 用户评论](zh/apis/reddit/users/comments/list.md) | `reddit.list.user_comments` | $0.0025/次 · 每页约 25 条评论 |
+| [Reddit 评论回复](zh/apis/reddit/comments/replies/list.md) | `reddit.list.comment_replies` | $0.0025/次 · 每页约 10 条评论 |
+| [Reddit 新闻和游戏频道](zh/apis/reddit/feeds/posts/list.md) | `reddit.list.feed_posts` | $0.0025/次 · 每页约 25 条帖子 |
+| [Reddit 社区置顶帖](zh/apis/reddit/subreddits/highlights/list.md) | `reddit.list.subreddit_highlights` | $0.0025/次 · 每页约 4 条帖子 |
+| [Reddit 探索分类](zh/apis/reddit/topics/list.md) | `reddit.list.topics` | $0.0025/次 · 每页约 26 条结果 |
+| [Reddit 分类下的社区](zh/apis/reddit/topics/subreddits/list.md) | `reddit.list.topic_subreddits` | $0.0025/次 · 每页约 100 个账号 |
+| [Reddit 搜索联想词](zh/apis/reddit/suggestions/list.md) | `reddit.list.suggestions` | $0.0025/次 · 每页约 5 条榜单 |
 
 **快手**
 
@@ -1743,6 +1865,8 @@
 | [快手分类热榜](zh/apis/kuaishou/hotspots/list.md) | `kuaishou.hotspots.list` | $0.0025/次 · 每页约 50 条榜单 |
 | [快手品牌榜](zh/apis/kuaishou/brands/trending.md) | `kuaishou.brands.trending` | $0.0025/次 · 每页约 50 条榜单 |
 | [快手音乐榜](zh/apis/kuaishou/music/trending.md) | `kuaishou.music.trending` | $0.0025/次 · 每页约 25 条结果 |
+| [快手直播搜索](zh/apis/kuaishou/live/search.md) | `kuaishou.search.live_rooms` | $0.022/次 · 每页约 10 条结果 |
+| [快手热搜人物榜](zh/apis/kuaishou/users/trending.md) | `kuaishou.trending.users` | $0.0025/次 · 每页约 50 个账号 |
 
 **知乎**
 
@@ -1769,6 +1893,11 @@
 | [知乎用户专栏](zh/apis/zhihu/users/columns/list.md) | `zhihu.list.user_columns` | $0.06/次 · 每页约 20 条结果 |
 | [知乎用户收藏夹](zh/apis/zhihu/users/collections/list.md) | `zhihu.list.user_collections` | $0.06/次 · 每页约 20 条结果 |
 | [知乎收藏夹内容](zh/apis/zhihu/collections/items/list.md) | `zhihu.list.collection_items` | $0.06/次 · 每页约 20 条帖子 |
+| [知乎专栏搜索](zh/apis/zhihu/columns/search.md) | `zhihu.search.columns` | $0.0025/次 · 每页约 20 条结果 |
+| [知乎想法评论](zh/apis/zhihu/pins/comments/list.md) | `zhihu.list.pin_comments` | $0.0025/次 · 每页约 20 条评论 |
+| [知乎问题评论](zh/apis/zhihu/questions/comments/list.md) | `zhihu.list.question_comments` | $0.0025/次 · 每页约 10 条评论 |
+| [知乎文章评论](zh/apis/zhihu/articles/comments/list.md) | `zhihu.list.article_comments` | $0.0025/次 · 每页约 20 条评论 |
+| [知乎直答 AI 回答](zh/apis/zhihu/ai_answers/get.md) | `zhihu.get.ai_answer` | $0.012/次 |
 
 **微信视频号**
 
@@ -1792,6 +1921,7 @@
 | [互选视频号热门内容](zh/apis/wechat_channels/huxuan/videos/trending.md) | `wechat_channels.huxuan.videos.trending` | $0.095/次 · 每页约 48 条视频 |
 | [视频号开播状态](zh/apis/wechat_channels/live/users/get.md) | `wechat_channels.live.users.get` | $0.022/次 |
 | [视频号直播间详情](zh/apis/wechat_channels/live/rooms/get.md) | `wechat_channels.live.rooms.get` | $0.022/次 |
+| [视频号号内搜索](zh/apis/wechat_channels/users/videos/search.md) | `wechat_channels.search.user_videos` | $0.022/次 · 每页约 20 条视频 |
 
 **微信搜一搜**
 
@@ -1814,6 +1944,12 @@
 | [Facebook 小组帖子](zh/apis/facebook/groups/posts/list.md) | `facebook.list.group_posts` | $0.005/次 · 每页约 5 条帖子 |
 | [Facebook 主页 Reels](zh/apis/facebook/pages/reels/list.md) | `facebook.list.page_reels` | $0.005/次 · 每页约 10 条帖子 |
 | [Facebook 帖子详情](zh/apis/facebook/posts/get.md) | `facebook.get.post` | $0.005/次 |
+| [Facebook 公共主页搜索](zh/apis/facebook/pages/search.md) | `facebook.search.pages` | $0.0035/次 · 每页约 10 个账号 |
+| [Facebook Marketplace 商品搜索](zh/apis/facebook/marketplace/items/search.md) | `facebook.search.marketplace_items` | $0.0035/次 · 每页约 20 个商品 |
+| [Facebook Marketplace 商品详情](zh/apis/facebook/marketplace/items/get.md) | `facebook.get.marketplace_item` | $0.0025/次 |
+| [Facebook 活动详情](zh/apis/facebook/events/get.md) | `facebook.get.event` | $0.0025/次 |
+| [Facebook 活动搜索](zh/apis/facebook/events/search.md) | `facebook.search.events` | $0.0025/次 · 每页约 10 条结果 |
+| [Facebook 主页活动](zh/apis/facebook/pages/events/list.md) | `facebook.list.page_events` | $0.0025/次 · 每页约 8 条结果 |
 
 **LinkedIn**
 
@@ -1845,6 +1981,7 @@
 | [Threads 账号搜索](zh/apis/threads/users/search.md) | `threads.search.users` | $0.005/次 · 每页约 20 个账号 |
 | [Threads 热门话题](zh/apis/threads/trends/list.md) | `threads.trends.list` | $0.0025/次 · 每页约 15 条榜单 |
 | [Threads 话题帖子](zh/apis/threads/topics/posts/list.md) | `threads.topics.posts.list` | $0.0025/次 · 每页约 10 条帖子 |
+| [Threads 账号互动数据](zh/apis/threads/users/metrics.md) | `threads.metrics.user` | $0.0025/次 |
 
 **Telegram**
 
@@ -1987,6 +2124,7 @@
 | [1688 相似工厂](zh/apis/alibaba_1688/factories/similar/list.md) | `alibaba_1688.related.factories` | $0.06/次 · 每页约 15 条结果 |
 | [1688 必采好店榜](zh/apis/alibaba_1688/shops/picks/list.md) | `alibaba_1688.list.must_buy_shops` | $0.06/次 · 每页约 12 条结果 |
 | [1688 必采好店榜类目](zh/apis/alibaba_1688/shops/picks/categories/list.md) | `alibaba_1688.list.must_buy_shop_categories` | $0.007/次 · 每页约 2322 条结果 |
+| [1688 商品评价概览](zh/apis/alibaba_1688/products/review_summary/get.md) | `alibaba_1688.get.product_review_summary` | $0.0035/次 |
 
 **闲鱼**
 
@@ -2008,6 +2146,10 @@
 | [京东店铺商品](zh/apis/jd/shops/products/list.md) | `jd.shops.products.list` | $0.075/次 · 每页约 24 个商品 |
 | [京东热搜词](zh/apis/jd/trends/list.md) | `jd.list.trends` | $0.007/次 · 每页约 14 条榜单 |
 | [京东商品类目](zh/apis/jd/categories/list.md) | `jd.list.categories` | $0.007/次 · 每页约 233 条结果 |
+| [京东店铺信息](zh/apis/jd/shops/get.md) | `jd.get.shop` | $0.005/次 |
+| [京东商品问答](zh/apis/jd/products/questions/list.md) | `jd.list.product_questions` | $0.005/次 · 每页约 10 条评论 |
+| [京东问题的全部回答](zh/apis/jd/questions/answers/list.md) | `jd.list.question_answers` | $0.005/次 · 每页约 10 条评论 |
+| [京东商品评价概览](zh/apis/jd/products/review_summary/get.md) | `jd.get.product_review_summary` | $0.035/次 |
 
 **抖音电商**
 
@@ -2031,6 +2173,10 @@
 | [头条热榜](zh/apis/toutiao/trends/list.md) | `toutiao.trends.list` | $0.0025/次 · 每页约 50 条榜单 |
 | [今日头条视频转文字](zh/apis/toutiao/videos/transcript/get.md) | `toutiao.videos.transcript.get` | $0.06/次 |
 | [头条评论回复](zh/apis/toutiao/comments/replies/list.md) | `toutiao.list.comment_replies` | $0.035/次 · 每页约 20 条评论 |
+| [今日头条搜索](zh/apis/toutiao/posts/search.md) | `toutiao.search.posts` | $0.022/次 · 每页约 10 条帖子 |
+| [头条号搜索](zh/apis/toutiao/users/search.md) | `toutiao.search.users` | $0.022/次 · 每页约 10 个账号 |
+| [头条号发布的内容](zh/apis/toutiao/users/posts/list.md) | `toutiao.list.user_posts` | $0.0025/次 · 每页约 20 条帖子 |
+| [头条号内搜索](zh/apis/toutiao/users/posts/search.md) | `toutiao.search.user_posts` | $0.0025/次 · 每页约 20 条帖子 |
 
 **西瓜视频**
 

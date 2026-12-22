@@ -98,7 +98,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Douyin index: top videos for a keyword](https://okdata.online/apis/douyin/index/videos/search/) (`douyin.search.index_videos`): $0.0025 per call · about 20 videos per page
 - [Douyin Xingtu video report](https://okdata.online/apis/douyin/xingtu/videos/get/) (`douyin.get.xingtu_video`): $0.005 per call
 - [Xiaohongshu image search](https://okdata.online/apis/xiaohongshu/images/search/) (`xiaohongshu.search.images`): $0.022 per call · about 20 posts per page
-- [Xiaohongshu topic notes](https://okdata.online/apis/xiaohongshu/topics/notes/list/) (`xiaohongshu.list.topic_notes`): $0.035 per call · about 16 notes per page
+- [Xiaohongshu topic notes](https://okdata.online/apis/xiaohongshu/topics/notes/list/) (`xiaohongshu.list.topic_notes`): $0.035 per call · about 10 notes per page
 - [Xiaohongshu video note with its video](https://okdata.online/apis/xiaohongshu/videos/get/) (`xiaohongshu.get.video`): $0.06 per call
 - [Xiaohongshu PGY trending notes](https://okdata.online/apis/xiaohongshu/pgy/notes/trending/) (`xiaohongshu.trending.pgy_notes`): $0.045 per call · about 34 notes per page
 - [Weibo post detail](https://okdata.online/apis/weibo/posts/get/) (`weibo.get.post`): $0.0025 per call
@@ -289,6 +289,26 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Dianping review note](https://okdata.online/apis/dianping/notes/get/) (`dianping.get.note`): $0.035 per call
 - [TikTok video stats by day](https://okdata.online/apis/tiktok/videos/metrics/) (`tiktok.metrics.video`): $0.0025 per call
 - [TikTok fake view check](https://okdata.online/apis/tiktok/videos/fake_views/get/) (`tiktok.get.video_fake_views`): $0.022 per call
+- [YouTube channel live streams](https://okdata.online/apis/youtube/channels/lives/list/) (`youtube.list.channel_lives`): $0.0025 per call · about 30 posts per page
+- [YouTube recommended Shorts](https://okdata.online/apis/youtube/shorts/recommended/list/) (`youtube.list.recommended_shorts`): $0.0025 per call · about 10 posts per page
+- [Reddit News and Games feeds](https://okdata.online/apis/reddit/feeds/posts/list/) (`reddit.list.feed_posts`): $0.0025 per call · about 25 posts per page
+- [Reddit community highlights](https://okdata.online/apis/reddit/subreddits/highlights/list/) (`reddit.list.subreddit_highlights`): $0.0025 per call · about 4 posts per page
+- [Instagram Reels using a track](https://okdata.online/apis/instagram/music/reels/list/) (`instagram.list.audio_reels`): $0.0025 per call · about 12 posts per page
+- [Instagram recommended Reels](https://okdata.online/apis/instagram/reels/recommended/list/) (`instagram.list.recommended_reels`): $0.0025 per call · about 10 posts per page
+- [Instagram account reposts](https://okdata.online/apis/instagram/users/reposts/list/) (`instagram.list.user_reposts`): $0.0025 per call · about 12 posts per page
+- [Instagram stories in a highlight](https://okdata.online/apis/instagram/highlights/stories/list/) (`instagram.list.highlight_stories`): $0.0025 per call · about 10 posts per page
+- [Instagram Explore posts](https://okdata.online/apis/instagram/explore/posts/list/) (`instagram.list.explore_posts`): $0.0025 per call · about 12 posts per page
+- [TikTok top videos board (US)](https://okdata.online/apis/tiktok/creative_center/videos/trending/) (`tiktok.trending.creative_center_videos`): $0.0025 per call · about 50 videos per page
 - [Douyin recommended videos](https://okdata.online/apis/douyin/videos/recommended/list/) (`douyin.list.recommended_videos`): $0.0025 per call · about 16 posts per page
 - [Douyin video stats by day](https://okdata.online/apis/douyin/videos/history/) (`douyin.history.video`): $0.007 per call
 - [Douyin index: a video](https://okdata.online/apis/douyin/videos/index/) (`douyin.history.video_index`): $0.0025 per call
+- [WeChat Channels: search one account's videos](https://okdata.online/apis/wechat_channels/users/videos/search/) (`wechat_channels.search.user_videos`): $0.022 per call · about 20 videos per page
+- [Bilibili account dynamics](https://okdata.online/apis/bilibili/users/dynamics/list/) (`bilibili.list.user_dynamics`): $0.0025 per call · about 12 posts per page
+- [Bilibili Huahuo video board](https://okdata.online/apis/bilibili/huahuo/videos/trending/) (`bilibili.trending.huahuo_videos`): $0.016 per call · about 15 videos per page
+- [Xiaohongshu home feed](https://okdata.online/apis/xiaohongshu/home/notes/list/) (`xiaohongshu.list.home_notes`): $0.022 per call · about 20 notes per page
+- [Weibo search inside an account](https://okdata.online/apis/weibo/users/posts/search/) (`weibo.search.user_posts`): $0.0025 per call · about 48 posts per page
+- [Weibo hot posts board](https://okdata.online/apis/weibo/posts/trending/) (`weibo.trending.posts`): $0.0025 per call · about 20 posts per page
+- [Weibo account articles](https://okdata.online/apis/weibo/users/articles/list/) (`weibo.list.user_articles`): $0.0025 per call · about 10 articles per page
+- [Toutiao search](https://okdata.online/apis/toutiao/posts/search/) (`toutiao.search.posts`): $0.022 per call · about 10 posts per page
+- [Toutiao account posts](https://okdata.online/apis/toutiao/users/posts/list/) (`toutiao.list.user_posts`): $0.0025 per call · about 20 posts per page
+- [Toutiao search inside an account](https://okdata.online/apis/toutiao/users/posts/search/) (`toutiao.search.user_posts`): $0.0025 per call · about 20 posts per page

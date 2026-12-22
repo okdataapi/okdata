@@ -77,3 +77,13 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pinterest pin comments](https://okdata.online/apis/pinterest/pins/comments/list/) (`pinterest.list.pin_comments`): $0.035 per call · about 20 comments per page
 - [Pinterest comment replies](https://okdata.online/apis/pinterest/comments/replies/list/) (`pinterest.list.comment_replies`): $0.075 per call · about 20 comments per page
 - [Lobsters story comments](https://okdata.online/apis/lobsters/stories/comments/list/) (`lobsters.list.story_comments`): $0.0025 per call · about 50 comments per page
+- [YouTube channel post comments](https://okdata.online/apis/youtube/posts/comments/list/) (`youtube.list.post_comments`): $0.0025 per call · about 20 comments per page
+- [YouTube channel post comment replies](https://okdata.online/apis/youtube/posts/comments/replies/list/) (`youtube.list.post_comment_replies`): $0.0025 per call · about 10 comments per page
+- [Reddit comment replies](https://okdata.online/apis/reddit/comments/replies/list/) (`reddit.list.comment_replies`): $0.0025 per call · about 10 comments per page
+- [Bilibili episode comments](https://okdata.online/apis/bilibili/bangumi/comments/list/) (`bilibili.list.episode_comments`): $0.0025 per call · about 20 comments per page
+- [Bilibili game review replies](https://okdata.online/apis/bilibili/games/reviews/replies/list/) (`bilibili.list.game_review_replies`): $0.0025 per call · about 10 comments per page
+- [Zhihu pin comments](https://okdata.online/apis/zhihu/pins/comments/list/) (`zhihu.list.pin_comments`): $0.0025 per call · about 20 comments per page
+- [Zhihu question comments](https://okdata.online/apis/zhihu/questions/comments/list/) (`zhihu.list.question_comments`): $0.0025 per call · about 10 comments per page
+- [Zhihu article comments](https://okdata.online/apis/zhihu/articles/comments/list/) (`zhihu.list.article_comments`): $0.0025 per call · about 20 comments per page
+- [JD.com product questions](https://okdata.online/apis/jd/products/questions/list/) (`jd.list.product_questions`): $0.005 per call · about 10 comments per page
+- [JD.com answers to a question](https://okdata.online/apis/jd/questions/answers/list/) (`jd.list.question_answers`): $0.005 per call · about 10 comments per page
