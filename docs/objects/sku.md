@@ -23,3 +23,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/) (`douyin_shop.products.skus.list`): $0.095 per call · about 8 results per page
 - [Amazon product offers](https://okdata.online/apis/amazon/products/offers/list/) (`amazon.products.offers.list`): $0.016 per call · about 10 results per page
 - [Amazon product stock](https://okdata.online/apis/amazon/products/stock/get/) (`amazon.products.stock.get`): $0.016 per call
+- [Walmart product offers](https://okdata.online/apis/walmart/products/offers/list/) (`walmart.list.product_offers`): $0.12 per call · about 10 results per page

@@ -41,6 +41,7 @@ Each item is a [NewsArticle](https://okdata.online/docs/objects/news_article/).
 | `authors` | string[] \| null | Bylines, where Google lists them. |
 | `published_at` | string \| null | When it was published, ISO 8601 in UTC. |
 | `thumbnail_url` | string \| null | Thumbnail. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Request examples
 
@@ -183,3 +184,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Chinese news by category](https://okdata.online/apis/news/list/articles/): $0.005 per call · about 20 results per page
 - [Chinese news search](https://okdata.online/apis/news/search/articles/): $0.005 per call · about 20 results per page
+- [Tencent hot searches](https://okdata.online/apis/news/tencent/trends/list/): $0.0025 per call · about 40 board entries per page
+- [Daily news brief](https://okdata.online/apis/news/briefs/list/): $0.0025 per call · about 40 results per page

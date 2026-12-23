@@ -196,3 +196,4 @@ console.log('cost: $' + body.meta.billing.amount);
 ## Airbnb 爱彼迎的其他接口
 
 - [Airbnb 房客评价](https://okdata.online/zh/apis/airbnb/listings/reviews/list/)：$0.0035/次 · 每页约 20 条评价
+- [Airbnb 房源可订日历](https://okdata.online/zh/apis/airbnb/listings/calendar/list/)：$0.0035/次 · 每页约 366 条结果

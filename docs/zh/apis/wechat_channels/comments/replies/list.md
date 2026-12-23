@@ -211,3 +211,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/)：$0.022/次
 - [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/)：$0.022/次
 - [视频号号内搜索](https://okdata.online/zh/apis/wechat_channels/users/videos/search/)：$0.022/次 · 每页约 20 条视频
+- [视频号视频文件地址](https://okdata.online/zh/apis/wechat_channels/videos/media/get/)：$0.022/次
+- [视频号视频转文字](https://okdata.online/zh/apis/wechat_channels/videos/transcript/get/)：$0.19/次

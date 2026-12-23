@@ -172,6 +172,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Facebook post search](https://okdata.online/apis/facebook/posts/search/): $0.075 per call · about 10 posts per page
 - [Facebook page ID lookup](https://okdata.online/apis/facebook/pages/get/): $0.075 per call
 - [Facebook page posts](https://okdata.online/apis/facebook/pages/posts/list/): $0.075 per call · about 3 posts per page
+- [Facebook post comments](https://okdata.online/apis/facebook/posts/comments/list/): $0.075 per call · about 10 comments per page
 - [Facebook group posts](https://okdata.online/apis/facebook/groups/posts/list/): $0.005 per call · about 5 posts per page
 - [Facebook page reels](https://okdata.online/apis/facebook/pages/reels/list/): $0.005 per call · about 10 posts per page
 - [Facebook post detail](https://okdata.online/apis/facebook/posts/get/): $0.005 per call

@@ -197,3 +197,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Walmart 商品详情](https://okdata.online/zh/apis/walmart/products/get/)：$0.0035/次
 - [Walmart 类目](https://okdata.online/zh/apis/walmart/categories/list/)：$0.0025/次 · 每页约 40 条结果
 - [Walmart 畅销榜](https://okdata.online/zh/apis/walmart/products/bestsellers/list/)：$0.0035/次 · 每页约 40 个商品
+- [Walmart 商品卖家报价](https://okdata.online/zh/apis/walmart/products/offers/list/)：$0.12/次 · 每页约 10 条结果

@@ -1,6 +1,6 @@
 # 小红书低粉爆文榜 API
 
-> 小红书低粉爆文榜：小账号发出的爆款笔记，按分类和起始日期取，最多 50 篇：标题、正文、作者和粉丝数、发布时间、点赞、收藏、评论和分享（按小红书显示的取，1w+ 记为 10000）。每天约 18:00（中国时间）更新前一天的榜。
+> 小红书低粉爆文榜：小账号发出的爆款笔记，按分类和榜单日期取，最多 50 篇：标题、正文、作者和粉丝数、发布时间、点赞、收藏、评论和分享（按小红书显示的取，1w+ 记为 10000）。每天约 18:00（中国时间）更新前一天的榜。
 
 网页版：https://okdata.online/zh/apis/xiaohongshu/notes/breakouts/list/
 
@@ -20,7 +20,7 @@
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
 | `category` | string: 综合全部 / 出行代步 / 医疗保健 / 休闲爱好 / 综合杂项 / 婚庆婚礼 / 居家装修 / 影视娱乐 / 星座情感 / 拍摄记录 / 学习教育 / 旅行度假 / 亲子育儿 / 日常生活 / 科学探索 / 数码科技 / 时尚穿搭 / 化妆美容 / 个人护理 / 美味佳肴 / 职业发展 / 宠物天地 / 新闻资讯 / 体育锻炼 / 潮流鞋包 | 否 | `综合全部` | 榜单分类，中文；默认综合全部。 |
-| `since` | string | 否 |  | 起始日期，YYYY-MM-DD（中国时间），最多往前 28 天；不填为 7 天前。（例：`2026-12-01`） |
+| `since` | string | 否 |  | 榜单日期，YYYY-MM-DD（中国时间），最多往前 28 天；不填为 7 天前，还没出的日期按最新一期取。（例：`2026-12-01`） |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -244,4 +244,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [小红书首页推荐](https://okdata.online/zh/apis/xiaohongshu/home/notes/list/)：$0.022/次 · 每页约 20 篇笔记
 - [小红书蒲公英直播带货博主](https://okdata.online/zh/apis/xiaohongshu/pgy/live_creators/search/)：$0.045/次 · 每页约 20 位达人
 - [小红书问点点 AI 回答](https://okdata.online/zh/apis/xiaohongshu/ai_answers/get/)：$0.19/次
+- [小红书热门账号榜](https://okdata.online/zh/apis/xiaohongshu/users/trending/)：$0.022/次 · 每页约 50 个账号
+- [小红书创作灵感](https://okdata.online/zh/apis/xiaohongshu/inspirations/list/)：$0.022/次 · 每页约 30 条结果
+- [小红书商城相关商品](https://okdata.online/zh/apis/xiaohongshu/shop/products/related/)：$0.022/次 · 每页约 20 个商品
 - [小红书商城商品评价概览](https://okdata.online/zh/apis/xiaohongshu/shop/products/review_summary/get/)：$0.022/次

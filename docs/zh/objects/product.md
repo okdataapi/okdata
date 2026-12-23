@@ -120,7 +120,25 @@
 - [拼多多店铺商品](https://okdata.online/zh/apis/pinduoduo/shops/products/list/) (`pinduoduo.list.shop_products`): $0.012/次 · 每页约 20 个商品
 - [Facebook Marketplace 商品搜索](https://okdata.online/zh/apis/facebook/marketplace/items/search/) (`facebook.search.marketplace_items`): $0.0035/次 · 每页约 20 个商品
 - [Facebook Marketplace 商品详情](https://okdata.online/zh/apis/facebook/marketplace/items/get/) (`facebook.get.marketplace_item`): $0.0025/次
+- [eBay 卖家已售商品](https://okdata.online/zh/apis/ebay/sellers/sold/list/) (`ebay.list.seller_sold_products`): $0.005/次 · 每页约 100 个商品
+- [Tokopedia 商品搜索](https://okdata.online/zh/apis/tokopedia/products/search/) (`tokopedia.search.products`): $0.022/次 · 每页约 20 个商品
+- [Tokopedia 商品详情](https://okdata.online/zh/apis/tokopedia/products/get/) (`tokopedia.get.product`): $0.0025/次
+- [Tokopedia 店铺商品](https://okdata.online/zh/apis/tokopedia/shops/products/list/) (`tokopedia.list.shop_products`): $0.022/次 · 每页约 20 个商品
+- [Trendyol 商品搜索](https://okdata.online/zh/apis/trendyol/products/search/) (`trendyol.search.products`): $0.022/次 · 每页约 36 个商品
+- [Trendyol 商品详情](https://okdata.online/zh/apis/trendyol/products/get/) (`trendyol.get.product`): $0.0025/次
+- [Trendyol 商品各卖家报价](https://okdata.online/zh/apis/trendyol/products/offers/list/) (`trendyol.list.product_offers`): $0.0025/次 · 每页约 30 个商品
+- [Trendyol 店铺商品](https://okdata.online/zh/apis/trendyol/shops/products/list/) (`trendyol.list.shop_products`): $0.022/次 · 每页约 36 个商品
+- [Trendyol 类目和品牌商品](https://okdata.online/zh/apis/trendyol/categories/products/list/) (`trendyol.list.category_products`): $0.022/次 · 每页约 36 个商品
 - [B 站游戏详情](https://okdata.online/zh/apis/bilibili/games/get/) (`bilibili.get.game`): $0.0025/次
 - [B 站游戏搜索](https://okdata.online/zh/apis/bilibili/games/search/) (`bilibili.search.games`): $0.0025/次 · 每页约 20 个商品
 - [B 站游戏榜单](https://okdata.online/zh/apis/bilibili/games/trending/) (`bilibili.trending.games`): $0.0025/次 · 每页约 20 个商品
-- [B 站花火 X 火商品榜](https://okdata.online/zh/apis/bilibili/huahuo/products/trending/) (`bilibili.trending.huahuo_products`): $0.016/次 · 每页约 90 个商品
+- [B 站花火 X火商品榜](https://okdata.online/zh/apis/bilibili/huahuo/products/trending/) (`bilibili.trending.huahuo_products`): $0.016/次 · 每页约 90 个商品
+- [得物商品价格概要](https://okdata.online/zh/apis/dewu/products/get/) (`dewu.get.product`): $0.012/次
+- [B 站游戏开测表](https://okdata.online/zh/apis/bilibili/games/tests/list/) (`bilibili.list.game_tests`): $0.0025/次 · 每页约 20 个商品
+- [B 站相关游戏](https://okdata.online/zh/apis/bilibili/games/related/list/) (`bilibili.related.games`): $0.0025/次 · 每页约 10 个商品
+- [小红书商城相关商品](https://okdata.online/zh/apis/xiaohongshu/shop/products/related/) (`xiaohongshu.related.shop_products`): $0.022/次 · 每页约 20 个商品
+- [转转官方验商品搜索](https://okdata.online/zh/apis/zhuanzhuan/products/search/) (`zhuanzhuan.search.products`): $0.06/次 · 每页约 16 个商品
+- [转转商品详情和验机报告](https://okdata.online/zh/apis/zhuanzhuan/products/get/) (`zhuanzhuan.get.product`): $0.035/次
+- [转转卖家在售商品](https://okdata.online/zh/apis/zhuanzhuan/sellers/products/list/) (`zhuanzhuan.list.seller_products`): $0.06/次 · 每页约 16 个商品
+- [抖音星图达人带货商品榜](https://okdata.online/zh/apis/douyin/xingtu/creators/products/list/) (`douyin.list.xingtu_creator_products`): $0.06/次 · 每页约 10 个商品
+- [Expedia 租车搜索](https://okdata.online/zh/apis/expedia/car_rentals/search/) (`expedia.search.car_rentals`): $0.0035/次 · 每页约 20 个商品

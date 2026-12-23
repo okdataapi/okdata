@@ -165,3 +165,8 @@ console.log('cost: $' + body.meta.billing.amount);
 ### Shopee 虾皮不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## Shopee 虾皮的其他接口
+
+- [Shopee 各规格评价数](https://okdata.online/zh/apis/shopee/products/reviews/variants/list/)：$0.075/次 · 每页约 200 条结果
+- [Shopee 店铺分类](https://okdata.online/zh/apis/shopee/shops/categories/list/)：$0.075/次 · 每页约 50 条结果

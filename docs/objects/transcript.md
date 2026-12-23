@@ -37,9 +37,10 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Bilibili video speech to text](https://okdata.online/apis/bilibili/videos/asr/get/) (`bilibili.videos.asr.get`): $0.06 per call
 - [TikTok video speech to text](https://okdata.online/apis/tiktok/videos/asr/get/) (`tiktok.videos.asr.get`): $0.06 per call
 - [X video transcript](https://okdata.online/apis/x/posts/transcript/get/) (`x.get.post_transcript`): $0.06 per call
-- [Xiaoyuzhou episode transcript](https://okdata.online/apis/xiaoyuzhou/episodes/transcript/get/) (`xiaoyuzhou.episodes.transcript.get`): $0.016 per call
-- [Apple Podcasts episode transcript](https://okdata.online/apis/apple_podcasts/episodes/transcript/get/) (`apple_podcasts.episodes.transcript.get`): $0.016 per call
+- [Xiaoyuzhou episode transcript](https://okdata.online/apis/xiaoyuzhou/episodes/transcript/get/) (`xiaoyuzhou.episodes.transcript.get`): $0.016 per started 10 minutes of audio · at most $0.288 per call
+- [Apple Podcasts episode transcript](https://okdata.online/apis/apple_podcasts/episodes/transcript/get/) (`apple_podcasts.episodes.transcript.get`): $0.016 per started 10 minutes of audio · at most $0.288 per call
 - [Spotify song lyrics](https://okdata.online/apis/spotify/tracks/lyrics/get/) (`spotify.get.track_lyrics`): $0.0025 per call
 - [Facebook video transcript](https://okdata.online/apis/facebook/videos/transcript/get/) (`facebook.videos.transcript.get`): $0.005 per call
 - [Meta ad video transcript](https://okdata.online/apis/meta/ads/transcript/get/) (`meta.get.ad_transcript`): $0.005 per call
 - [LinkedIn video transcript](https://okdata.online/apis/linkedin/posts/transcript/get/) (`linkedin.get.post_transcript`): $0.005 per call
+- [WeChat Channels video transcript](https://okdata.online/apis/wechat_channels/videos/transcript/get/) (`wechat_channels.get.video_transcript`): $0.19 per call

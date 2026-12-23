@@ -1,7 +1,7 @@
 # okdata MCP server for Claude Desktop, Cursor and other local clients
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 915 endpoints on 98
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 1189 endpoints on 128
 platforms behind one key. This package is the okdata MCP server as a local stdio command, for clients that
 only start local servers (Claude Desktop, some IDEs and agent frameworks): it passes every request to the
 hosted server at `https://api.okdata.online/mcp` with your key. The agent looks up an endpoint and its price
@@ -77,7 +77,7 @@ Claude Code, Cursor and Codex can also connect to the hosted server directly, wi
 | Meta and Google ad libraries | ads by keyword or advertiser | from $0.0035 |
 | Xiaohongshu / RedNote (小红书) | note search, notes, comments, creators, PGY (蒲公英) creators, shop products and reviews | from $0.016 |
 | Douyin (抖音) | video search, comments and replies, plays and likes, the hot list, Xingtu (星图) creators with rates and audience | from $0.0025 |
-| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.022 |
+| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.012 |
 | Weibo (微博) | the hot search list, post search, comments, accounts | from $0.0025 |
 | Bilibili (B站) | video search, comments, uploader videos, the popular board | from $0.0025 |
 | Kuaishou (快手) | video search, comments, accounts, the hot list | from $0.0025 |
@@ -118,7 +118,7 @@ code against okdata instead, use the SDK: `npm install @okdata/sdk`.
 
 ## 中文
 
-okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 98 个平台、915 个接口；新 key 自带 $0.20 试用额度。
+okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 128 个平台、1189 个接口；新 key 自带 $0.20 试用额度。
 
 一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、

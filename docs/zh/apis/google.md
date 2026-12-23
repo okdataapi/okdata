@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/google/
 
-21 个接口，每次 $0.0035 到 $0.19。地区：海外。不需要Google账号或 Cookie。
+29 个接口，每次 $0.0035 到 $0.19。地区：海外。不需要Google账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -29,12 +29,20 @@
 | [Google 选举广告](https://okdata.online/zh/apis/google/ads/political/list/) | `google.list.political_ads` | Ad[] | $0.016/次 · 每页约 100 条广告 |
 | [Google 选举广告主排行](https://okdata.online/zh/apis/google/advertisers/political/list/) | `google.list.political_advertisers` | Advertiser[] | $0.012/次 · 每页约 100 个广告主 |
 | [Google 广告主资料](https://okdata.online/zh/apis/google/advertisers/get/) | `google.get.advertiser` | Advertiser | $0.0035/次 |
+| [Google Trends 搜索热度走势](https://okdata.online/zh/apis/google/trends/interest/history/) | `google.history.search_interest` | KeywordHistory[] | $0.022/次 · 每页约 5 条结果 |
+| [Google 新闻头条](https://okdata.online/zh/apis/google/news/headlines/list/) | `google.list.news_headlines` | NewsArticle[] | $0.016/次 · 每页约 20 条结果 |
+| [Google 新闻话题](https://okdata.online/zh/apis/google/news/topics/list/) | `google.list.news_topics` | Topic[] | $0.007/次 · 每页约 10 条结果 |
+| [Google 新闻分话题](https://okdata.online/zh/apis/google/news/topic_articles/list/) | `google.list.topic_news` | NewsArticle[] | $0.016/次 · 每页约 20 条结果 |
+| [Google 新闻本地新闻](https://okdata.online/zh/apis/google/news/local/list/) | `google.list.local_news` | NewsArticle[] | $0.035/次 · 每页约 20 条结果 |
+| [Google 新闻上某家媒体的报道](https://okdata.online/zh/apis/google/news/publisher/list/) | `google.list.publisher_news` | NewsArticle[] | $0.016/次 · 每页约 20 条结果 |
+| [Google 新闻同一事件的报道](https://okdata.online/zh/apis/google/news/story/list/) | `google.list.story_coverage` | NewsArticle[] | $0.016/次 · 每页约 20 条结果 |
+| [Google 新闻突发](https://okdata.online/zh/apis/google/news/breaking/list/) | `google.list.breaking_news` | NewsArticle[] | $0.016/次 · 每页约 20 条结果 |
 
 ## 适合做什么
 
 - 广告情报: `google.search.advertisers`, `google.list.advertiser_ads`, `google.get.ad`, `google.list.removed_ads`, `google.get.removed_ad`, `google.list.political_ads`, `google.list.political_advertisers`, `google.get.advertiser`
-- 竞品监控: `google.list.advertiser_ads`, `google.search`, `google.news.search`, `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.jobs.search`, `google.maps.places.get`, `google.maps.places.reviews.list`, `google.get.ad`, `google.get.advertiser`
-- 内容调研: `google.search`, `google.images.search`, `google.suggestions.list`, `google.videos.search`, `google.scholar.search`
-- 口碑分析: `google.news.search`, `google.maps.places.reviews.list`
+- 竞品监控: `google.list.advertiser_ads`, `google.search`, `google.news.search`, `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.jobs.search`, `google.maps.places.get`, `google.maps.places.reviews.list`, `google.get.ad`, `google.get.advertiser`, `google.list.publisher_news`
+- 内容调研: `google.search`, `google.images.search`, `google.suggestions.list`, `google.videos.search`, `google.scholar.search`, `google.list.news_headlines`, `google.list.topic_news`, `google.list.local_news`
+- 口碑分析: `google.news.search`, `google.maps.places.reviews.list`, `google.list.local_news`, `google.list.publisher_news`, `google.list.story_coverage`, `google.list.breaking_news`
 - 选品定价: `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.maps.places.get`
-- 热点研究: `google.trends.trending.list`
+- 热点研究: `google.trends.trending.list`, `google.history.search_interest`, `google.list.news_headlines`, `google.list.news_topics`, `google.list.topic_news`, `google.list.story_coverage`, `google.list.breaking_news`

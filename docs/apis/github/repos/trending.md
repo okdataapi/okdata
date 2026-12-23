@@ -207,3 +207,8 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [GitHub repository issues and pull requests](https://okdata.online/apis/github/repos/issues/list/): $0.0025 per call · about 30 posts per page
 - [GitHub issue search](https://okdata.online/apis/github/issues/search/): $0.005 per call · about 30 posts per page
 - [GitHub issue comments](https://okdata.online/apis/github/issues/comments/list/): $0.0025 per call · about 30 comments per page
+- [GitHub repository search](https://okdata.online/apis/github/repos/search/): $0.012 per call · about 30 posts per page
+- [GitHub repositories by topic](https://okdata.online/apis/github/topics/repos/list/): $0.012 per call · about 30 posts per page
+- [GitHub repository README](https://okdata.online/apis/github/repos/readme/get/): $0.0025 per call
+- [GitHub repository releases](https://okdata.online/apis/github/repos/releases/list/): $0.0025 per call · about 30 posts per page
+- [GitHub repository forks](https://okdata.online/apis/github/repos/forks/list/): $0.0025 per call · about 30 posts per page

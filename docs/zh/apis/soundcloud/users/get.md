@@ -178,3 +178,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [SoundCloud 音轨搜索](https://okdata.online/zh/apis/soundcloud/tracks/search/)：$0.0035/次 · 每页约 20 条结果
 - [SoundCloud 音轨详情](https://okdata.online/zh/apis/soundcloud/tracks/get/)：$0.0035/次
+- [SoundCloud 播放列表搜索](https://okdata.online/zh/apis/soundcloud/playlists/search/)：$0.0035/次 · 每页约 20 条结果

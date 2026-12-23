@@ -42,3 +42,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Facebook event](https://okdata.online/apis/facebook/events/get/) (`facebook.get.event`): $0.0025 per call
 - [Facebook event search](https://okdata.online/apis/facebook/events/search/) (`facebook.search.events`): $0.0025 per call · about 10 results per page
 - [Facebook Page events](https://okdata.online/apis/facebook/pages/events/list/) (`facebook.list.page_events`): $0.0025 per call · about 8 results per page
+- [Douyin creator campaigns](https://okdata.online/apis/douyin/creator/campaigns/list/) (`douyin.list.creator_campaigns`): $0.0025 per call · about 15 results per page
+- [Douyin creator campaign](https://okdata.online/apis/douyin/creator/campaigns/get/) (`douyin.get.creator_campaign`): $0.0025 per call
+- [Douyin hot-spot calendar](https://okdata.online/apis/douyin/hot_calendar/list/) (`douyin.list.hot_calendar`): $0.0025 per call · about 20 results per page
+- [Douyin hot-spot calendar event](https://okdata.online/apis/douyin/hot_calendar/get/) (`douyin.get.hot_calendar_event`): $0.0025 per call

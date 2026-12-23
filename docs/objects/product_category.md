@@ -39,3 +39,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pinduoduo channel sections](https://okdata.online/apis/pinduoduo/channels/list/) (`pinduoduo.list.channels`): $0.007 per call · about 320 results per page
 - [Pinduoduo selection categories](https://okdata.online/apis/pinduoduo/categories/selection/list/) (`pinduoduo.list.selection_categories`): $0.007 per call · about 218 results per page
 - [Pinduoduo category tree](https://okdata.online/apis/pinduoduo/categories/list/) (`pinduoduo.list.categories`): $0.007 per call · about 588 results per page
+- [Tokopedia store shelves](https://okdata.online/apis/tokopedia/shops/showcases/list/) (`tokopedia.list.shop_showcases`): $0.007 per call · about 40 results per page
+- [Tokopedia categories](https://okdata.online/apis/tokopedia/categories/list/) (`tokopedia.list.categories`): $0.007 per call · about 30 results per page

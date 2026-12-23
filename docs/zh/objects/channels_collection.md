@@ -37,3 +37,4 @@
 - [抖音账号的合集](https://okdata.online/zh/apis/douyin/users/mixes/list/) (`douyin.list.user_mixes`): $0.0025/次 · 每页约 20 条结果
 - [抖音短剧榜](https://okdata.online/zh/apis/douyin/series/trending/) (`douyin.trending.series`): $0.0025/次 · 每页约 16 条结果
 - [知乎专栏搜索](https://okdata.online/zh/apis/zhihu/columns/search/) (`zhihu.search.columns`): $0.0025/次 · 每页约 20 条结果
+- [微博用户的视频合集](https://okdata.online/zh/apis/weibo/users/collections/list/) (`weibo.list.user_collections`): $0.0025/次 · 每页约 20 条结果

@@ -40,4 +40,9 @@
 - [阿里巴巴国际站类目供应商排行](https://okdata.online/zh/apis/alibaba_intl/suppliers/top/list/) (`alibaba_intl.list.top_suppliers`): $0.06/次 · 每页约 20 条结果
 - [阿里巴巴国际站供应商详情](https://okdata.online/zh/apis/alibaba_intl/suppliers/get/) (`alibaba_intl.get.supplier`): $0.0025/次
 - [拼多多店铺详情](https://okdata.online/zh/apis/pinduoduo/shops/get/) (`pinduoduo.get.shop`): $0.012/次
+- [亚马逊达人店铺](https://okdata.online/zh/apis/amazon/creators/storefront/get/) (`amazon.get.creator_storefront`): $0.005/次
+- [eBay 卖家资料](https://okdata.online/zh/apis/ebay/sellers/get/) (`ebay.get.seller`): $0.0025/次
+- [Tokopedia 店铺资料](https://okdata.online/zh/apis/tokopedia/shops/get/) (`tokopedia.get.shop`): $0.0035/次
+- [Tokopedia 店铺评分](https://okdata.online/zh/apis/tokopedia/shops/ratings/get/) (`tokopedia.get.shop_ratings`): $0.0035/次
+- [Trendyol 店铺资料](https://okdata.online/zh/apis/trendyol/shops/get/) (`trendyol.get.shop`): $0.009/次
 - [京东店铺信息](https://okdata.online/zh/apis/jd/shops/get/) (`jd.get.shop`): $0.005/次

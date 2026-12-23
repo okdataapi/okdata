@@ -32,3 +32,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Meituan food shops by area](https://okdata.online/apis/meituan/areas/food/list/) (`meituan.list.food_areas`): $0.007 per call · about 895 results per page
 - [Meituan Must-Eat List cities](https://okdata.online/apis/meituan/must_eat/cities/list/) (`meituan.list.must_eat_cities`): $0.007 per call · about 264 results per page
 - [Meituan Must-Play List cities](https://okdata.online/apis/meituan/must_play/cities/list/) (`meituan.list.must_play_cities`): $0.007 per call · about 230 results per page
+- [Trendyol search filters](https://okdata.online/apis/trendyol/filters/list/) (`trendyol.list.search_filters`): $0.007 per call · about 200 results per page
+- [Craigslist city sites](https://okdata.online/apis/craigslist/areas/list/) (`craigslist.list.areas`): $0.0025 per call · about 707 results per page
+- [Craigslist categories](https://okdata.online/apis/craigslist/categories/list/) (`craigslist.list.categories`): $0.0025 per call · about 178 results per page
+- [Shopee shop categories](https://okdata.online/apis/shopee/shops/categories/list/) (`shopee.list.shop_categories`): $0.075 per call · about 50 results per page

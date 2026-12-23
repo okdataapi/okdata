@@ -82,7 +82,23 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Facebook Page search](https://okdata.online/apis/facebook/pages/search/) (`facebook.search.pages`): $0.0035 per call · about 10 accounts per page
 - [Instagram account engagement](https://okdata.online/apis/instagram/users/metrics/) (`instagram.metrics.user`): $0.0025 per call
 - [Threads account engagement](https://okdata.online/apis/threads/users/metrics/) (`threads.metrics.user`): $0.0025 per call
+- [Telegram group profile](https://okdata.online/apis/telegram/groups/get/) (`telegram.get.group`): $0.0025 per call
+- [Telegram similar channels](https://okdata.online/apis/telegram/channels/related/) (`telegram.related.channels`): $0.0025 per call · about 10 accounts per page
+- [Threads communities](https://okdata.online/apis/threads/communities/list/) (`threads.list.communities`): $0.0025 per call · about 20 accounts per page
+- [Truth Social account](https://okdata.online/apis/truthsocial/users/get/) (`truthsocial.get.user`): $0.0035 per call
+- [Snapchat creator profile](https://okdata.online/apis/snapchat/users/get/) (`snapchat.get.user`): $0.0035 per call
+- [Kick channel follower count](https://okdata.online/apis/kick/users/get/) (`kick.get.user`): $0.005 per call
+- [Medium publication profile](https://okdata.online/apis/medium/publications/get/) (`medium.get.publication`): $0.012 per call
+- [Medium publication search](https://okdata.online/apis/medium/publications/search/) (`medium.search.publications`): $0.06 per call · about 10 accounts per page
 - [Accounts a Douyin account's fans also follow](https://okdata.online/apis/douyin/users/fans/interest_accounts/list/) (`douyin.list.user_fan_interest_accounts`): $0.0025 per call · about 20 accounts per page
 - [WeChat Official Account: its Channels account](https://okdata.online/apis/wechat_mp/accounts/channel/get/) (`wechat_mp.get.account_channel`): $0.38 per call
 - [Kuaishou hot people board](https://okdata.online/apis/kuaishou/users/trending/) (`kuaishou.trending.users`): $0.0025 per call · about 50 accounts per page
 - [Toutiao account search](https://okdata.online/apis/toutiao/users/search/) (`toutiao.search.users`): $0.022 per call · about 10 accounts per page
+- [WeChat accounts by headline read growth](https://okdata.online/apis/wechat_mp/accounts/trending/) (`wechat_mp.trending.accounts`): $0.012 per call · about 20 accounts per page
+- [Xiaohongshu hot accounts board](https://okdata.online/apis/xiaohongshu/users/trending/) (`xiaohongshu.trending.users`): $0.022 per call · about 50 accounts per page
+- [Douyin DOU+ creator search](https://okdata.online/apis/douyin/douplus/creators/search/) (`douyin.search.douplus_creators`): $0.0025 per call · about 20 accounts per page
+- [Douyin account metrics](https://okdata.online/apis/douyin/users/metrics/) (`douyin.metrics.user`): $0.0035 per call
+- [Zhuanzhuan seller](https://okdata.online/apis/zhuanzhuan/sellers/get/) (`zhuanzhuan.get.seller`): $0.012 per call
+- [X top accounts board](https://okdata.online/apis/x/users/trending/) (`x.trending.users`): $0.022 per call · about 20 accounts per page
+- [XING company page](https://okdata.online/apis/xing/companies/get/) (`xing.get.company`): $0.0035 per call
+- [Rumble channel profile](https://okdata.online/apis/rumble/channels/get/) (`rumble.get.channel`): $0.0035 per call

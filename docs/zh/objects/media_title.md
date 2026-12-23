@@ -63,3 +63,5 @@
 - [猫眼影视搜索](https://okdata.online/zh/apis/maoyan/movies/search/) (`maoyan.search.movies`): $0.06/次 · 每页约 20 条结果
 - [猫眼影片详情](https://okdata.online/zh/apis/maoyan/movies/get/) (`maoyan.get.movie`): $0.035/次
 - [B 站番剧和剧集详情](https://okdata.online/zh/apis/bilibili/bangumi/get/) (`bilibili.get.bangumi`): $0.0025/次
+- [爱奇艺国际版片库搜索](https://okdata.online/zh/apis/iqiyi/titles/search/) (`iqiyi.search.titles`): $0.0035/次 · 每页约 10 条结果
+- [红果短剧演员作品](https://okdata.online/zh/apis/hongguo/performers/series/list/) (`hongguo.list.performer_series`): $0.016/次 · 每页约 70 条结果

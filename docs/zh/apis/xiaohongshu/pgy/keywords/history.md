@@ -32,7 +32,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | 字段 | 类型 | 说明 |
 |---|---|---|
 | `keyword` | string | 关键词。 |
-| `points` | KeywordPoint[] | 逐日数据，一天一条，从早到晚。 |
+| `points` | KeywordPoint[] | 按时间段一条，从早到晚：国内平台的指数一天一条；Google Trends 按所选时间范围一天或一周一条。 |
 | `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 请求示例
@@ -202,4 +202,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [小红书首页推荐](https://okdata.online/zh/apis/xiaohongshu/home/notes/list/)：$0.022/次 · 每页约 20 篇笔记
 - [小红书蒲公英直播带货博主](https://okdata.online/zh/apis/xiaohongshu/pgy/live_creators/search/)：$0.045/次 · 每页约 20 位达人
 - [小红书问点点 AI 回答](https://okdata.online/zh/apis/xiaohongshu/ai_answers/get/)：$0.19/次
+- [小红书热门账号榜](https://okdata.online/zh/apis/xiaohongshu/users/trending/)：$0.022/次 · 每页约 50 个账号
+- [小红书创作灵感](https://okdata.online/zh/apis/xiaohongshu/inspirations/list/)：$0.022/次 · 每页约 30 条结果
+- [小红书商城相关商品](https://okdata.online/zh/apis/xiaohongshu/shop/products/related/)：$0.022/次 · 每页约 20 个商品
 - [小红书商城商品评价概览](https://okdata.online/zh/apis/xiaohongshu/shop/products/review_summary/get/)：$0.022/次

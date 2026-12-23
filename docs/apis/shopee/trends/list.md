@@ -165,3 +165,8 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if Shopee does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Shopee endpoints
+
+- [Shopee review counts by variant](https://okdata.online/apis/shopee/products/reviews/variants/list/): $0.075 per call · about 200 results per page
+- [Shopee shop categories](https://okdata.online/apis/shopee/shops/categories/list/): $0.075 per call · about 50 results per page

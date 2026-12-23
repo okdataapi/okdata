@@ -55,3 +55,5 @@
 - [Instagram 附近的地点](https://okdata.online/zh/apis/instagram/locations/related/) (`instagram.related.locations`): $0.0025/次 · 每页约 20 条结果
 - [Instagram 地点搜索](https://okdata.online/zh/apis/instagram/locations/search/) (`instagram.search.locations`): $0.005/次 · 每页约 30 条结果
 - [TikTok 地点搜索](https://okdata.online/zh/apis/tiktok/places/search/) (`tiktok.search.places`): $0.0025/次 · 每页约 20 条结果
+- [Expedia 酒店搜索](https://okdata.online/zh/apis/expedia/hotels/search/) (`expedia.search.hotels`): $0.0035/次 · 每页约 24 条结果
+- [Expedia 酒店详情](https://okdata.online/zh/apis/expedia/hotels/get/) (`expedia.get.hotel`): $0.0035/次

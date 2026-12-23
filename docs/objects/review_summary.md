@@ -24,6 +24,9 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 ## Endpoints that return a ReviewSummary
 
+- [G2 product comparison](https://okdata.online/apis/g2/products/comparison/list/) (`g2.list.product_comparison`): $0.0035 per call · about 3 results per page
+- [Shopee review counts by variant](https://okdata.online/apis/shopee/products/reviews/variants/list/) (`shopee.list.review_counts_by_variant`): $0.075 per call · about 200 results per page
+- [Tokopedia product rating breakdown](https://okdata.online/apis/tokopedia/products/review_summary/get/) (`tokopedia.get.product_review_summary`): $0.007 per call
 - [Bilibili game rating](https://okdata.online/apis/bilibili/games/review_summary/get/) (`bilibili.get.game_review_summary`): $0.0025 per call
 - [1688 product review summary](https://okdata.online/apis/alibaba_1688/products/review_summary/get/) (`alibaba_1688.get.product_review_summary`): $0.0035 per call
 - [JD.com product review summary](https://okdata.online/apis/jd/products/review_summary/get/) (`jd.get.product_review_summary`): $0.035 per call

@@ -208,3 +208,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [Medium 标签文章](https://okdata.online/zh/apis/medium/tags/posts/list/)：$0.0035/次 · 每页约 10 条帖子
 - [Medium 专栏文章](https://okdata.online/zh/apis/medium/publications/posts/list/)：$0.0035/次 · 每页约 10 条帖子
+- [Medium 专栏资料](https://okdata.online/zh/apis/medium/publications/get/)：$0.012/次
+- [Medium 专栏搜索](https://okdata.online/zh/apis/medium/publications/search/)：$0.06/次 · 每页约 10 个账号
+- [Medium 文章](https://okdata.online/zh/apis/medium/posts/get/)：$0.0035/次
+- [Medium 文章搜索](https://okdata.online/zh/apis/medium/posts/search/)：$0.035/次 · 每页约 10 条帖子

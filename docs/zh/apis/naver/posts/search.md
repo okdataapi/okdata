@@ -209,3 +209,8 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [Naver 博客文章详情](https://okdata.online/zh/apis/naver/posts/get/)：$0.0035/次
 - [Naver 博客评论](https://okdata.online/zh/apis/naver/posts/comments/list/)：$0.06/次 · 每页约 20 条评论
+- [Naver 博客的文章](https://okdata.online/zh/apis/naver/blogs/posts/list/)：$0.095/次 · 每页约 20 条帖子
+- [Naver 新闻分版块](https://okdata.online/zh/apis/naver/news/section/list/)：$0.022/次 · 每页约 30 条结果
+- [Naver 新闻评论](https://okdata.online/zh/apis/naver/news/comments/list/)：$0.0025/次 · 每页约 50 条评论
+- [Naver 新闻阅读排行](https://okdata.online/zh/apis/naver/news/trending/)：$0.045/次 · 每页约 50 条结果
+- [Naver 知识iN 问答搜索](https://okdata.online/zh/apis/naver/questions/search/)：$0.009/次 · 每页约 10 条帖子

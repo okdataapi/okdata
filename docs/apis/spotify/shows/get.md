@@ -182,3 +182,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Spotify artist profile](https://okdata.online/apis/spotify/artists/get/): $0.0035 per call
 - [Spotify artist albums](https://okdata.online/apis/spotify/artists/albums/list/): $0.0035 per call · about 50 results per page
 - [Spotify podcast episodes](https://okdata.online/apis/spotify/shows/episodes/list/): $0.0025 per call · about 50 posts per page
+- [Spotify album](https://okdata.online/apis/spotify/albums/get/): $0.0035 per call

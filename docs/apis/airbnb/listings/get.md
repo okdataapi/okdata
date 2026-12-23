@@ -196,3 +196,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Airbnb endpoints
 
 - [Airbnb guest reviews](https://okdata.online/apis/airbnb/listings/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Airbnb listing calendar](https://okdata.online/apis/airbnb/listings/calendar/list/): $0.0035 per call · about 366 results per page

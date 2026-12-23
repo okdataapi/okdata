@@ -169,3 +169,4 @@ console.log('cost: $' + body.meta.billing.amount);
 ## Discord的其他接口
 
 - [Discord 服务器公开挂件](https://okdata.online/zh/apis/discord/servers/widget/get/)：$0.007/次
+- [Discord 公开服务器目录](https://okdata.online/zh/apis/discord/servers/directory/list/)：$0.0035/次 · 每页约 20 条结果

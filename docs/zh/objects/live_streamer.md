@@ -44,4 +44,5 @@
 ## 返回 LiveStreamer 的接口
 
 - [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending/) (`douyin.live.streamers.trending`): $0.007/次 · 每页约 100 条结果
+- [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics/) (`douyin.live.streamers.metrics`): $0.045/次
 - [TikTok 直播带货榜](https://okdata.online/zh/apis/tiktok/live/streamers/trending/) (`tiktok.live.streamers.trending`): $0.0025/次 · 每页约 99 条结果

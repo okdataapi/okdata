@@ -32,7 +32,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | 字段 | 类型 | 说明 |
 |---|---|---|
 | `keyword` | string | 关键词。 |
-| `points` | KeywordPoint[] | 逐日数据，一天一条，从早到晚。 |
+| `points` | KeywordPoint[] | 按时间段一条，从早到晚：国内平台的指数一天一条；Google Trends 按所选时间范围一天或一周一条。 |
 | `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 请求示例

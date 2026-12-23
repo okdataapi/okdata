@@ -82,7 +82,23 @@
 - [Facebook 公共主页搜索](https://okdata.online/zh/apis/facebook/pages/search/) (`facebook.search.pages`): $0.0035/次 · 每页约 10 个账号
 - [Instagram 账号互动数据](https://okdata.online/zh/apis/instagram/users/metrics/) (`instagram.metrics.user`): $0.0025/次
 - [Threads 账号互动数据](https://okdata.online/zh/apis/threads/users/metrics/) (`threads.metrics.user`): $0.0025/次
+- [Telegram 群组资料](https://okdata.online/zh/apis/telegram/groups/get/) (`telegram.get.group`): $0.0025/次
+- [Telegram 相似频道](https://okdata.online/zh/apis/telegram/channels/related/) (`telegram.related.channels`): $0.0025/次 · 每页约 10 个账号
+- [Threads 社区](https://okdata.online/zh/apis/threads/communities/list/) (`threads.list.communities`): $0.0025/次 · 每页约 20 个账号
+- [Truth Social 账号资料](https://okdata.online/zh/apis/truthsocial/users/get/) (`truthsocial.get.user`): $0.0035/次
+- [Snapchat 创作者资料](https://okdata.online/zh/apis/snapchat/users/get/) (`snapchat.get.user`): $0.0035/次
+- [Kick 频道粉丝数](https://okdata.online/zh/apis/kick/users/get/) (`kick.get.user`): $0.005/次
+- [Medium 专栏资料](https://okdata.online/zh/apis/medium/publications/get/) (`medium.get.publication`): $0.012/次
+- [Medium 专栏搜索](https://okdata.online/zh/apis/medium/publications/search/) (`medium.search.publications`): $0.06/次 · 每页约 10 个账号
 - [抖音账号粉丝还关注的账号](https://okdata.online/zh/apis/douyin/users/fans/interest_accounts/list/) (`douyin.list.user_fan_interest_accounts`): $0.0025/次 · 每页约 20 个账号
 - [公众号绑定的视频号](https://okdata.online/zh/apis/wechat_mp/accounts/channel/get/) (`wechat_mp.get.account_channel`): $0.38/次
 - [快手热搜人物榜](https://okdata.online/zh/apis/kuaishou/users/trending/) (`kuaishou.trending.users`): $0.0025/次 · 每页约 50 个账号
 - [头条号搜索](https://okdata.online/zh/apis/toutiao/users/search/) (`toutiao.search.users`): $0.022/次 · 每页约 10 个账号
+- [公众号头条阅读增长榜](https://okdata.online/zh/apis/wechat_mp/accounts/trending/) (`wechat_mp.trending.accounts`): $0.012/次 · 每页约 20 个账号
+- [小红书热门账号榜](https://okdata.online/zh/apis/xiaohongshu/users/trending/) (`xiaohongshu.trending.users`): $0.022/次 · 每页约 50 个账号
+- [抖音 DOU+ 达人搜索](https://okdata.online/zh/apis/douyin/douplus/creators/search/) (`douyin.search.douplus_creators`): $0.0025/次 · 每页约 20 个账号
+- [抖音账号数据概览](https://okdata.online/zh/apis/douyin/users/metrics/) (`douyin.metrics.user`): $0.0035/次
+- [转转卖家主页](https://okdata.online/zh/apis/zhuanzhuan/sellers/get/) (`zhuanzhuan.get.seller`): $0.012/次
+- [X 热门账号榜](https://okdata.online/zh/apis/x/users/trending/) (`x.trending.users`): $0.022/次 · 每页约 20 个账号
+- [XING 公司主页](https://okdata.online/zh/apis/xing/companies/get/) (`xing.get.company`): $0.0035/次
+- [Rumble 频道主页](https://okdata.online/zh/apis/rumble/channels/get/) (`rumble.get.channel`): $0.0035/次

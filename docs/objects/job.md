@@ -39,3 +39,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Indeed job search](https://okdata.online/apis/indeed/jobs/search/) (`indeed.jobs.search`): $0.0035 per call · about 15 results per page
 - [Upwork job details](https://okdata.online/apis/upwork/jobs/get/) (`upwork.get.job`): $0.0025 per call
 - [Upwork job search](https://okdata.online/apis/upwork/jobs/search/) (`upwork.search.jobs`): $0.0035 per call · about 20 results per page
+- [XING job search](https://okdata.online/apis/xing/jobs/search/) (`xing.search.jobs`): $0.0035 per call · about 20 results per page
+- [XING job details](https://okdata.online/apis/xing/jobs/get/) (`xing.get.job`): $0.0035 per call

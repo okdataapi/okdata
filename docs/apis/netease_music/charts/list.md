@@ -176,3 +176,7 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if NetEase Cloud Music does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More NetEase Cloud Music endpoints
+
+- [Random NetEase Cloud Music hot comment](https://okdata.online/apis/netease_music/hot_comments/random/): $0.0025 per call

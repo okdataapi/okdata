@@ -2,7 +2,7 @@
   {
     "name": "find",
     "title": "Find a capability",
-    "description": "Find the capability for a need described in plain words, English or Chinese, among 915 on 98 platforms: up to 5, best first, each with what it needs, its price and a ready call. With a platform and no match it lists everything that platform has; never use another platform's capability in its place. Free, no key.",
+    "description": "Find the capability for a need described in plain words, English or Chinese, among 1189 on 128 platforms: up to 5, best first, each with what it needs, its price and a ready call. With a platform and no match it lists everything that platform has; never use another platform's capability in its place. Free, no key.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -110,40 +110,31 @@
         "country": {
           "type": "string"
         },
-        "language": {
+        "category": {
           "type": "string"
         },
-        "category": {
+        "language": {
           "type": "string"
         },
         "type": {
           "type": "string"
         },
-        "category_id": {
-          "type": "string"
-        },
-        "lang": {
-          "type": "string"
-        },
         "board": {
           "type": "string"
         },
-        "until": {
+        "domain": {
           "type": "string"
         },
-        "city_id": {
+        "category_id": {
           "type": "string"
         },
         "since": {
           "type": "string"
         },
-        "post_id": {
+        "until": {
           "type": "string"
         },
-        "region": {
-          "type": "string"
-        },
-        "keyword": {
+        "lang": {
           "type": "string"
         },
         "price_max": {
@@ -152,25 +143,56 @@
         "price_min": {
           "type": "string"
         },
-        "published_within": {
+        "city_id": {
           "type": "string"
         },
-        "domain": {
+        "keyword": {
           "type": "string"
         },
         "period": {
           "type": "string"
         },
-        "company": {
+        "post_id": {
+          "type": "string"
+        },
+        "published_within": {
           "type": "string"
         },
         "window": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Several IDs for one batch call."
+        },
+        "status": {
+          "type": "string"
+        },
+        "company": {
           "type": "string"
         },
         "industry": {
           "type": "string"
         },
         "location": {
+          "type": "string"
+        },
+        "shop": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "end_date": {
           "type": "string"
         },
         "page": {
@@ -183,10 +205,16 @@
             }
           ]
         },
+        "start_date": {
+          "type": "string"
+        },
         "tab": {
           "type": "string"
         },
-        "date": {
+        "tag": {
+          "type": "string"
+        },
+        "by": {
           "type": "string"
         },
         "filter": {
@@ -195,53 +223,25 @@
         "filters": {
           "type": "string"
         },
-        "ids": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "description": "Several IDs for one batch call."
-        },
         "image_url": {
           "type": "string"
         },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "shop_id": {
+          "type": "string"
+        },
+        "year": {
           "type": "string"
         },
         "advertiser": {
           "type": "string"
         },
         "duration": {
-          "type": "string"
-        },
-        "format": {
-          "type": "string"
-        },
-        "gender": {
-          "type": "string"
-        },
-        "limit": {
-          "type": "integer"
-        },
-        "name": {
-          "type": "string"
-        },
-        "posted_within": {
-          "type": "string"
-        },
-        "year": {
-          "type": "string"
-        },
-        "author": {
-          "type": "string"
-        },
-        "channel": {
-          "type": "string"
-        },
-        "chart": {
-          "type": "string"
-        },
-        "end_date": {
           "type": "string"
         },
         "followers_max": {
@@ -264,13 +264,59 @@
             }
           ]
         },
+        "format": {
+          "type": "string"
+        },
+        "gender": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "parent_id": {
+          "type": "string"
+        },
+        "posted_within": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "brand": {
+          "type": "string"
+        },
+        "channel": {
+          "type": "string"
+        },
+        "chart": {
+          "type": "string"
+        },
         "forum": {
           "type": "string"
+        },
+        "hours": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            }
+          ]
         },
         "management_certification": {
           "type": "string"
         },
         "media": {
+          "type": "string"
+        },
+        "metric": {
+          "type": "string"
+        },
+        "only": {
           "type": "string"
         },
         "product_certification": {
@@ -285,10 +331,7 @@
         "remote_only": {
           "type": "boolean"
         },
-        "start_date": {
-          "type": "string"
-        },
-        "tag": {
+        "source": {
           "type": "string"
         },
         "verified": {
@@ -297,10 +340,7 @@
         "age": {
           "type": "string"
         },
-        "brand": {
-          "type": "string"
-        },
-        "by": {
+        "condition": {
           "type": "string"
         },
         "coordinates": {
@@ -327,20 +367,7 @@
         "host_id": {
           "type": "string"
         },
-        "hours": {
-          "anyOf": [
-            {
-              "type": "integer"
-            },
-            {
-              "type": "string"
-            }
-          ]
-        },
         "local_stock": {
-          "type": "string"
-        },
-        "metric": {
           "type": "string"
         },
         "min_order_max": {
@@ -349,10 +376,13 @@
         "min_order_min": {
           "type": "integer"
         },
+        "month": {
+          "type": "string"
+        },
         "on_sale": {
           "type": "boolean"
         },
-        "parent_id": {
+        "publication": {
           "type": "string"
         },
         "quantity": {
@@ -364,10 +394,7 @@
         "search_by": {
           "type": "string"
         },
-        "shop": {
-          "type": "string"
-        },
-        "status": {
+        "seller": {
           "type": "string"
         },
         "xsec_token": {
@@ -391,13 +418,7 @@
         "cites": {
           "type": "string"
         },
-        "city": {
-          "type": "string"
-        },
         "comment_id": {
-          "type": "string"
-        },
-        "condition": {
           "type": "string"
         },
         "device": {
@@ -433,12 +454,6 @@
         "job_type": {
           "type": "string"
         },
-        "keywords": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
         "label": {
           "type": "string"
         },
@@ -451,25 +466,16 @@
         "min_followers": {
           "type": "string"
         },
-        "month": {
-          "type": "string"
-        },
         "movie_id": {
           "type": "string"
         },
         "node": {
           "type": "string"
         },
-        "only": {
-          "type": "string"
-        },
         "platforms": {
           "type": "string"
         },
         "province": {
-          "type": "string"
-        },
-        "publication": {
           "type": "string"
         },
         "quantity_max": {
@@ -494,9 +500,6 @@
           "type": "string"
         },
         "ship_from": {
-          "type": "string"
-        },
-        "source": {
           "type": "string"
         },
         "stars": {

@@ -6,7 +6,7 @@
 
 - **接口**：`GET /v1/xiaoyuzhou/episodes/transcript/get`
 - **ID**：`xiaoyuzhou.episodes.transcript.get`
-- **价格**：$0.016/次
+- **价格**：每开始 10 分钟 $0.016 · 每次最多 $0.288
 - **返回**：一个 Transcript 对象（`data.item`）
 - **状态**：预览
 - **适合**：视频转文字、内容调研

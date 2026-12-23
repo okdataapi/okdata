@@ -42,3 +42,7 @@
 - [Facebook 活动详情](https://okdata.online/zh/apis/facebook/events/get/) (`facebook.get.event`): $0.0025/次
 - [Facebook 活动搜索](https://okdata.online/zh/apis/facebook/events/search/) (`facebook.search.events`): $0.0025/次 · 每页约 10 条结果
 - [Facebook 主页活动](https://okdata.online/zh/apis/facebook/pages/events/list/) (`facebook.list.page_events`): $0.0025/次 · 每页约 8 条结果
+- [抖音创作者活动](https://okdata.online/zh/apis/douyin/creator/campaigns/list/) (`douyin.list.creator_campaigns`): $0.0025/次 · 每页约 15 条结果
+- [抖音创作者活动详情](https://okdata.online/zh/apis/douyin/creator/campaigns/get/) (`douyin.get.creator_campaign`): $0.0025/次
+- [抖音热点日历](https://okdata.online/zh/apis/douyin/hot_calendar/list/) (`douyin.list.hot_calendar`): $0.0025/次 · 每页约 20 条结果
+- [抖音热点日历详情](https://okdata.online/zh/apis/douyin/hot_calendar/get/) (`douyin.get.hot_calendar_event`): $0.0025/次

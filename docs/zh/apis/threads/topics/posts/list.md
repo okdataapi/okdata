@@ -212,3 +212,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Threads 账号搜索](https://okdata.online/zh/apis/threads/users/search/)：$0.005/次 · 每页约 20 个账号
 - [Threads 热门话题](https://okdata.online/zh/apis/threads/trends/list/)：$0.0025/次 · 每页约 15 条榜单
 - [Threads 账号互动数据](https://okdata.online/zh/apis/threads/users/metrics/)：$0.0025/次
+- [Threads 社区](https://okdata.online/zh/apis/threads/communities/list/)：$0.0025/次 · 每页约 20 个账号
+- [Threads 推荐帖子](https://okdata.online/zh/apis/threads/posts/recommended/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Threads 账号转发](https://okdata.online/zh/apis/threads/users/reposts/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Threads 账号回复](https://okdata.online/zh/apis/threads/users/replies/list/)：$0.0025/次 · 每页约 10 条帖子

@@ -175,3 +175,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Telegram 频道消息](https://okdata.online/zh/apis/telegram/channels/messages/list/)：$0.0025/次 · 每页约 20 条帖子
 - [Telegram 单条消息](https://okdata.online/zh/apis/telegram/messages/get/)：$0.0025/次
 - [Telegram 频道内搜索](https://okdata.online/zh/apis/telegram/channels/messages/search/)：$0.0025/次 · 每页约 20 条帖子
+- [Telegram 群组资料](https://okdata.online/zh/apis/telegram/groups/get/)：$0.0025/次
+- [Telegram 相似频道](https://okdata.online/zh/apis/telegram/channels/related/)：$0.0025/次 · 每页约 10 个账号
+- [Telegram 消息评论](https://okdata.online/zh/apis/telegram/messages/comments/list/)：$0.0025/次 · 每页约 50 条评论

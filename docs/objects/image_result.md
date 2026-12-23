@@ -20,3 +20,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 
 - [Google Images search](https://okdata.online/apis/google/images/search/) (`google.images.search`): $0.012 per call · about 20 results per page
 - [Meituan shop photos](https://okdata.online/apis/meituan/shops/photos/list/) (`meituan.list.shop_photos`): $0.035 per call · about 72 results per page
+- [Weibo picture search](https://okdata.online/apis/weibo/images/search/) (`weibo.search.images`): $0.0025 per call · about 20 results per page
+- [A Weibo account's photos](https://okdata.online/apis/weibo/users/photos/list/) (`weibo.list.user_photos`): $0.0025 per call · about 20 results per page

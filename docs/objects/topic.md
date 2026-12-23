@@ -48,6 +48,10 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Lobsters tags](https://okdata.online/apis/lobsters/tags/list/) (`lobsters.list.tags`): $0.007 per call · about 120 results per page
 - [Reddit Explore topics](https://okdata.online/apis/reddit/topics/list/) (`reddit.list.topics`): $0.0025 per call · about 26 results per page
 - [TikTok trending hashtag figures](https://okdata.online/apis/tiktok/trends/hashtags/metrics/) (`tiktok.metrics.trending_hashtag`): $0.0025 per call
+- [Google News topics](https://okdata.online/apis/google/news/topics/list/) (`google.list.news_topics`): $0.007 per call · about 10 results per page
+- [Polymarket tags](https://okdata.online/apis/polymarket/tags/list/) (`polymarket.list.tags`): $0.007 per call · about 50 results per page
 - [Douyin hashtag detail](https://okdata.online/apis/douyin/hashtags/get/) (`douyin.get.hashtag`): $0.0025 per call
 - [Hashtags a Douyin account's fans watch](https://okdata.online/apis/douyin/users/fans/interest_topics/list/) (`douyin.list.user_fan_interest_topics`): $0.0025 per call · about 20 results per page
 - [Douyin index: hot topic detail](https://okdata.online/apis/douyin/index/hotspots/get/) (`douyin.get.index_hotspot`): $0.0025 per call
+- [Xiaohongshu creator inspirations](https://okdata.online/apis/xiaohongshu/inspirations/list/) (`xiaohongshu.list.inspirations`): $0.022 per call · about 30 results per page
+- [A Pipixia hashtag](https://okdata.online/apis/pipixia/hashtags/get/) (`pipixia.get.hashtag`): $0.0025 per call

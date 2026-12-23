@@ -194,3 +194,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [G2 software profile](https://okdata.online/apis/g2/products/get/): $0.0035 per call
 - [G2 software reviews](https://okdata.online/apis/g2/products/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [G2 product comparison](https://okdata.online/apis/g2/products/comparison/list/): $0.0035 per call · about 3 results per page

@@ -1,7 +1,7 @@
 # okdata for Python
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 915 endpoints on 98
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 1189 endpoints on 128
 platforms behind one key, as typed Python methods, plain HTTP, or a remote MCP server for Claude, Cursor
 and Codex. You need no platform accounts, cookies or QR logins.
 Every endpoint is a typed method generated from the okdata catalog, with its price in its docstring.
@@ -29,7 +29,7 @@ No key yet? Sign up at [okdata.online](https://okdata.online/signup/?src=pypi-ok
 | Meta and Google ad libraries | ads by keyword or advertiser | from $0.0035 |
 | Xiaohongshu / RedNote (小红书) | note search, notes, comments, creators, PGY (蒲公英) creators, shop products and reviews | from $0.016 |
 | Douyin (抖音) | video search, comments and replies, plays and likes, the hot list, Xingtu (星图) creators with rates and audience | from $0.0025 |
-| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.022 |
+| WeChat (微信) | Official Account (公众号) articles with reads and likes, Channels (视频号) videos and comments, WeChat Search | from $0.012 |
 | Weibo (微博) | the hot search list, post search, comments, accounts | from $0.0025 |
 | Bilibili (B站) | video search, comments, uploader videos, the popular board | from $0.0025 |
 | Kuaishou (快手) | video search, comments, accounts, the hot list | from $0.0025 |

@@ -202,3 +202,8 @@ console.log('cost: $' + body.meta.billing.amount);
 - [GitHub 仓库的 Issue 和 PR](https://okdata.online/zh/apis/github/repos/issues/list/)：$0.0025/次 · 每页约 30 条帖子
 - [GitHub Issue 搜索](https://okdata.online/zh/apis/github/issues/search/)：$0.005/次 · 每页约 30 条帖子
 - [GitHub Issue 评论](https://okdata.online/zh/apis/github/issues/comments/list/)：$0.0025/次 · 每页约 30 条评论
+- [GitHub 仓库搜索](https://okdata.online/zh/apis/github/repos/search/)：$0.012/次 · 每页约 30 条帖子
+- [GitHub 话题下的仓库](https://okdata.online/zh/apis/github/topics/repos/list/)：$0.012/次 · 每页约 30 条帖子
+- [GitHub 仓库 README](https://okdata.online/zh/apis/github/repos/readme/get/)：$0.0025/次
+- [GitHub 仓库版本发布](https://okdata.online/zh/apis/github/repos/releases/list/)：$0.0025/次 · 每页约 30 条帖子
+- [GitHub 仓库分支（fork）](https://okdata.online/zh/apis/github/repos/forks/list/)：$0.0025/次 · 每页约 30 条帖子

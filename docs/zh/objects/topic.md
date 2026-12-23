@@ -48,6 +48,10 @@
 - [Lobsters 标签](https://okdata.online/zh/apis/lobsters/tags/list/) (`lobsters.list.tags`): $0.007/次 · 每页约 120 条结果
 - [Reddit 探索分类](https://okdata.online/zh/apis/reddit/topics/list/) (`reddit.list.topics`): $0.0025/次 · 每页约 26 条结果
 - [TikTok 趋势话题详情](https://okdata.online/zh/apis/tiktok/trends/hashtags/metrics/) (`tiktok.metrics.trending_hashtag`): $0.0025/次
+- [Google 新闻话题](https://okdata.online/zh/apis/google/news/topics/list/) (`google.list.news_topics`): $0.007/次 · 每页约 10 条结果
+- [Polymarket 标签](https://okdata.online/zh/apis/polymarket/tags/list/) (`polymarket.list.tags`): $0.007/次 · 每页约 50 条结果
 - [抖音话题详情](https://okdata.online/zh/apis/douyin/hashtags/get/) (`douyin.get.hashtag`): $0.0025/次
 - [抖音账号粉丝爱看的话题](https://okdata.online/zh/apis/douyin/users/fans/interest_topics/list/) (`douyin.list.user_fan_interest_topics`): $0.0025/次 · 每页约 20 条结果
 - [抖音巨量算数热点详情](https://okdata.online/zh/apis/douyin/index/hotspots/get/) (`douyin.get.index_hotspot`): $0.0025/次
+- [小红书创作灵感](https://okdata.online/zh/apis/xiaohongshu/inspirations/list/) (`xiaohongshu.list.inspirations`): $0.022/次 · 每页约 30 条结果
+- [皮皮虾话题详情](https://okdata.online/zh/apis/pipixia/hashtags/get/) (`pipixia.get.hashtag`): $0.0025/次

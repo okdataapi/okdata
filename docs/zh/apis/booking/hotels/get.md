@@ -197,3 +197,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [Booking.com 酒店搜索](https://okdata.online/zh/apis/booking/hotels/search/)：$0.0035/次 · 每页约 10 条结果
 - [Booking.com 住客点评](https://okdata.online/zh/apis/booking/hotels/reviews/list/)：$0.0035/次 · 每页约 20 条评价
+- [Booking.com 每晚房价](https://okdata.online/zh/apis/booking/hotels/prices/list/)：$0.0035/次 · 每页约 1200 条结果

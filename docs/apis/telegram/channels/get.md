@@ -175,3 +175,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.0025 per call · about 20 posts per page
 - [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.0025 per call
 - [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0025 per call · about 20 posts per page
+- [Telegram group profile](https://okdata.online/apis/telegram/groups/get/): $0.0025 per call
+- [Telegram similar channels](https://okdata.online/apis/telegram/channels/related/): $0.0025 per call · about 10 accounts per page
+- [Telegram message comments](https://okdata.online/apis/telegram/messages/comments/list/): $0.0025 per call · about 50 comments per page

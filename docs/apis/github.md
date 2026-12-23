@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/github/
 
-6 endpoints, $0.0025 to $0.005 per call. Region: Global. No GitHub login or cookies needed.
+11 endpoints, $0.0025 to $0.012 per call. Region: Global. No GitHub login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -14,11 +14,16 @@ Canonical page: https://okdata.online/apis/github/
 | [GitHub repository issues and pull requests](https://okdata.online/apis/github/repos/issues/list/) | `github.repos.issues.list` | Post[] | $0.0025 per call · about 30 posts per page |
 | [GitHub issue search](https://okdata.online/apis/github/issues/search/) | `github.issues.search` | Post[] | $0.005 per call · about 30 posts per page |
 | [GitHub issue comments](https://okdata.online/apis/github/issues/comments/list/) | `github.issues.comments.list` | Comment[] | $0.0025 per call · about 30 comments per page |
+| [GitHub repository search](https://okdata.online/apis/github/repos/search/) | `github.search.repos` | Post[] | $0.012 per call · about 30 posts per page |
+| [GitHub repositories by topic](https://okdata.online/apis/github/topics/repos/list/) | `github.list.topic_repos` | Post[] | $0.012 per call · about 30 posts per page |
+| [GitHub repository README](https://okdata.online/apis/github/repos/readme/get/) | `github.get.repo_readme` | Post | $0.0025 per call |
+| [GitHub repository releases](https://okdata.online/apis/github/repos/releases/list/) | `github.list.repo_releases` | Post[] | $0.0025 per call · about 30 posts per page |
+| [GitHub repository forks](https://okdata.online/apis/github/repos/forks/list/) | `github.list.repo_forks` | Post[] | $0.0025 per call · about 30 posts per page |
 
 ## Good for
 
-- Competitor monitoring: `github.repos.get`, `github.users.repos.list`, `github.repos.issues.list`
-- Product research: `github.repos.get`, `github.users.repos.list`, `github.repos.trending`
-- Trend research: `github.repos.trending`
+- Competitor monitoring: `github.repos.get`, `github.users.repos.list`, `github.repos.issues.list`, `github.search.repos`, `github.list.repo_releases`, `github.list.repo_forks`
+- Product research: `github.repos.get`, `github.users.repos.list`, `github.repos.trending`, `github.search.repos`, `github.list.topic_repos`, `github.get.repo_readme`, `github.list.repo_releases`, `github.list.repo_forks`
+- Trend research: `github.repos.trending`, `github.list.topic_repos`
 - Word of mouth: `github.repos.issues.list`, `github.issues.search`, `github.issues.comments.list`
-- Content research: `github.issues.search`
+- Content research: `github.issues.search`, `github.get.repo_readme`

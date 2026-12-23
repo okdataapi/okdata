@@ -208,3 +208,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Medium articles by tag](https://okdata.online/apis/medium/tags/posts/list/): $0.0035 per call · about 10 posts per page
 - [Medium author articles](https://okdata.online/apis/medium/users/posts/list/): $0.0035 per call · about 10 posts per page
+- [Medium publication profile](https://okdata.online/apis/medium/publications/get/): $0.012 per call
+- [Medium publication search](https://okdata.online/apis/medium/publications/search/): $0.06 per call · about 10 accounts per page
+- [Medium story](https://okdata.online/apis/medium/posts/get/): $0.0035 per call
+- [Medium story search](https://okdata.online/apis/medium/posts/search/): $0.035 per call · about 10 posts per page

@@ -46,10 +46,16 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Glassdoor employee reviews](https://okdata.online/apis/glassdoor/companies/reviews/list/) (`glassdoor.companies.reviews.list`): $0.0035 per call · about 20 reviews per page
 - [Indeed company reviews](https://okdata.online/apis/indeed/companies/reviews/list/) (`indeed.companies.reviews.list`): $0.0035 per call · about 20 reviews per page
 - [Airbnb guest reviews](https://okdata.online/apis/airbnb/listings/reviews/list/) (`airbnb.listings.reviews.list`): $0.0035 per call · about 20 reviews per page
+- [Product Hunt product reviews](https://okdata.online/apis/producthunt/products/reviews/list/) (`producthunt.products.reviews.list`): $0.0035 per call · about 20 reviews per page
 - [Google Maps reviews](https://okdata.online/apis/google/maps/places/reviews/list/) (`google.maps.places.reviews.list`): $0.0035 per call · about 20 reviews per page
 - [Google Play book reviews](https://okdata.online/apis/google_play/books/reviews/list/) (`google_play.list.book_reviews`): $0.035 per call · about 1000 reviews per page
 - [Alibaba.com supplier reviews](https://okdata.online/apis/alibaba_intl/suppliers/reviews/list/) (`alibaba_intl.list.supplier_reviews`): $0.045 per call · about 20 reviews per page
 - [Alibaba.com product reviews](https://okdata.online/apis/alibaba_intl/products/reviews/list/) (`alibaba_intl.list.product_reviews`): $0.016 per call · about 20 reviews per page
 - [Maoyan short reviews of a film](https://okdata.online/apis/maoyan/movies/comments/list/) (`maoyan.list.movie_comments`): $0.035 per call · about 15 reviews per page
 - [Pinduoduo product reviews](https://okdata.online/apis/pinduoduo/products/reviews/list/) (`pinduoduo.list.product_reviews`): $0.035 per call · about 10 reviews per page
+- [Amazon seller feedback](https://okdata.online/apis/amazon/sellers/reviews/list/) (`amazon.list.seller_reviews`): $0.0035 per call · about 5 reviews per page
+- [Tokopedia product reviews](https://okdata.online/apis/tokopedia/products/reviews/list/) (`tokopedia.list.product_reviews`): $0.012 per call · about 20 reviews per page
+- [Trendyol product reviews](https://okdata.online/apis/trendyol/products/reviews/list/) (`trendyol.list.product_reviews`): $0.022 per call · about 30 reviews per page
 - [Bilibili game reviews](https://okdata.online/apis/bilibili/games/reviews/list/) (`bilibili.list.game_reviews`): $0.0025 per call · about 10 reviews per page
+- [Zhuanzhuan model buyer reviews](https://okdata.online/apis/zhuanzhuan/models/reviews/list/) (`zhuanzhuan.list.model_reviews`): $0.035 per call · about 23 reviews per page
+- [Expedia hotel reviews](https://okdata.online/apis/expedia/hotels/reviews/list/) (`expedia.list.hotel_reviews`): $0.0035 per call · about 20 reviews per page

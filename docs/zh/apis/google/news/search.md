@@ -40,6 +40,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `authors` | string[] \| null | 作者（Google 列出的话）。 |
 | `published_at` | string \| null | 发布时间，ISO 8601，UTC。 |
 | `thumbnail_url` | string \| null | 缩略图。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 请求示例
 
@@ -200,3 +201,11 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Google 选举广告](https://okdata.online/zh/apis/google/ads/political/list/)：$0.016/次 · 每页约 100 条广告
 - [Google 选举广告主排行](https://okdata.online/zh/apis/google/advertisers/political/list/)：$0.012/次 · 每页约 100 个广告主
 - [Google 广告主资料](https://okdata.online/zh/apis/google/advertisers/get/)：$0.0035/次
+- [Google Trends 搜索热度走势](https://okdata.online/zh/apis/google/trends/interest/history/)：$0.022/次 · 每页约 5 条结果
+- [Google 新闻头条](https://okdata.online/zh/apis/google/news/headlines/list/)：$0.016/次 · 每页约 20 条结果
+- [Google 新闻话题](https://okdata.online/zh/apis/google/news/topics/list/)：$0.007/次 · 每页约 10 条结果
+- [Google 新闻分话题](https://okdata.online/zh/apis/google/news/topic_articles/list/)：$0.016/次 · 每页约 20 条结果
+- [Google 新闻本地新闻](https://okdata.online/zh/apis/google/news/local/list/)：$0.035/次 · 每页约 20 条结果
+- [Google 新闻上某家媒体的报道](https://okdata.online/zh/apis/google/news/publisher/list/)：$0.016/次 · 每页约 20 条结果
+- [Google 新闻同一事件的报道](https://okdata.online/zh/apis/google/news/story/list/)：$0.016/次 · 每页约 20 条结果
+- [Google 新闻突发](https://okdata.online/zh/apis/google/news/breaking/list/)：$0.016/次 · 每页约 20 条结果

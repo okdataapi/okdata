@@ -190,3 +190,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Spotify 歌手资料](https://okdata.online/zh/apis/spotify/artists/get/)：$0.0035/次
 - [Spotify 播客节目](https://okdata.online/zh/apis/spotify/shows/get/)：$0.0025/次
 - [Spotify 播客单集](https://okdata.online/zh/apis/spotify/shows/episodes/list/)：$0.0025/次 · 每页约 50 条帖子
+- [Spotify 专辑](https://okdata.online/zh/apis/spotify/albums/get/)：$0.0035/次

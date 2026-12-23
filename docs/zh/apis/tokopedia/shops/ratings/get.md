@@ -1,0 +1,176 @@
+# Tokopedia 店铺评分 API
+
+> Tokopedia 某个店铺的评分：平均分（满分 5，ratings.rating）、评分总数和带文字或图片的数量，以及各星级的数量（ext.score_counts）。没人评过的店铺没有平均分。店铺资料在 tokopedia.get.shop。
+
+网页版：https://okdata.online/zh/apis/tokopedia/shops/ratings/get/
+
+- **接口**：`GET /v1/tokopedia/get/shop_ratings`
+- **ID**：`tokopedia.get.shop_ratings`
+- **价格**：$0.0035/次
+- **返回**：一个 Shop 对象（`data.item`）
+- **状态**：预览
+- **适合**：竞品监控、口碑分析
+
+## 价格
+
+每次调用 $0.0035，返回一个结果。查 1,000 次共 $3.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+## 参数
+
+| 参数名 | 类型 | 必填 | 默认值 | 说明 |
+|---|---|---|---|---|
+| `shop` | string | 是 |  | 店铺：链接里的店铺名（tokopedia.com/<店铺名>）、店铺链接或店铺编号。（例：`xiaomi`） |
+| `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
+| `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
+
+cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs/requests/)。
+
+## 返回字段
+
+每一条都是一个 [Shop](https://okdata.online/zh/docs/objects/shop/)。
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `id` | string | 店铺或供应商 ID：淘宝是卖家 ID，1688 是会员 ID（b2b-…）。 |
+| `url` | string \| null | 店铺页面。 |
+| `name` | string | 店铺名或公司名。 |
+| `logo_url` | string \| null | 店铺 logo。 |
+| `location` | string \| null | 所在地，以商城显示为准。 |
+| `followers` | integer \| null | 关注或收藏店铺的人数。 |
+| `ratings` | object \| null | 商城给店铺的各项评分，按显示的名称，数值（5.0、4.7）。 |
+| `tags` | string[] \| null | 商城给店铺的标签：工厂、旗舰店、入驻年限、服务等。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
+
+## 请求示例
+
+### cURL
+
+```bash
+curl -G "https://api.okdata.online/v1/tokopedia/get/shop_ratings" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'shop=xiaomi'
+```
+
+### Python
+
+```python
+import os
+import requests
+
+resp = requests.get(
+    "https://api.okdata.online/v1/tokopedia/get/shop_ratings",
+    headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
+    params={"shop": "xiaomi"},
+    timeout=60,
+)
+body = resp.json()
+if body["code"] != "ok":
+    raise RuntimeError(f"{body['code']}: {body['message']} (charged: {body['charged']})")
+
+row = body["data"]["item"]
+print(row)
+print("cost: $" + body["meta"]["billing"]["amount"])
+```
+
+### TypeScript
+
+```ts
+const url = new URL('https://api.okdata.online/v1/tokopedia/get/shop_ratings');
+url.searchParams.set('shop', "xiaomi");
+
+const res = await fetch(url, {
+  headers: {
+    Authorization: `Bearer ${process.env.OKDATA_API_KEY}`,
+  },
+});
+const body = await res.json();
+if (body.code !== 'ok') throw new Error(`${body.code}: ${body.message}`);
+
+const row = body.data.item;
+console.log(row);
+console.log('cost: $' + body.meta.billing.amount);
+```
+
+### MCP
+
+```json
+{
+  "name": "call",
+  "arguments": {
+    "capability": "tokopedia.get.shop_ratings",
+    "shop": "xiaomi"
+  }
+}
+```
+
+或者对接好 MCP 的智能体直接说：
+
+> 用「Tokopedia 店铺评分」查一下，总结返回的结果。
+
+## 返回示例
+
+```json
+{
+  "code": "ok",
+  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+  "data": {
+    "item": {
+      "id": "7496156860489960224",
+      "url": "https://www.tokopedia.com/ky-fast-indonesia",
+      "name": "KY FAST INDONESIA",
+      "logo_url": null,
+      "location": "Kab. Tangerang",
+      "followers": 368,
+      "ratings": null,
+      "tags": null
+    }
+  },
+  "warnings": [],
+  "meta": {
+    "capability": "tokopedia.get.shop_ratings",
+    "result_status": "complete",
+    "billing": {
+      "amount": "0.0035",
+      "currency": "USD",
+      "balance_after": "9.9965"
+    },
+    "unavailable": {},
+    "cached": false,
+    "replayed": false,
+    "fetched_at": "2026-11-11T08:00:00Z"
+  }
+}
+```
+
+## 错误
+
+所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
+
+## 常见问题
+
+### Tokopedia 店铺评分接口多少钱？
+
+每次调用 $0.0035，返回一个结果。查 1,000 次共 $3.50。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+
+### 需要Tokopedia账号、Cookie 或扫码登录吗？
+
+不需要。只要带上 okdata 的 API key。返回的是Tokopedia上的公开数据，不会用到你自己的Tokopedia账号。
+
+### 调用失败会扣费吗？
+
+请求到了平台就会扣一次：返回为空、查不到、平台出错或超时，都按一次调用计费（按条计价的按 1 条），错误里 charged 为 true，并给出 amount。参数错误、余额不足这类还没请求到平台就被拦下的不扣费。
+
+### Tokopedia不展示某个字段怎么办？
+
+这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## Tokopedia的其他接口
+
+- [Tokopedia 商品搜索](https://okdata.online/zh/apis/tokopedia/products/search/)：$0.022/次 · 每页约 20 个商品
+- [Tokopedia 商品详情](https://okdata.online/zh/apis/tokopedia/products/get/)：$0.0025/次
+- [Tokopedia 商品评价](https://okdata.online/zh/apis/tokopedia/products/reviews/list/)：$0.012/次 · 每页约 20 条评价
+- [Tokopedia 商品评分分布](https://okdata.online/zh/apis/tokopedia/products/review_summary/get/)：$0.007/次
+- [Tokopedia 店铺资料](https://okdata.online/zh/apis/tokopedia/shops/get/)：$0.0035/次
+- [Tokopedia 店铺商品](https://okdata.online/zh/apis/tokopedia/shops/products/list/)：$0.022/次 · 每页约 20 个商品
+- [Tokopedia 店铺货架](https://okdata.online/zh/apis/tokopedia/shops/showcases/list/)：$0.007/次 · 每页约 40 条结果
+- [Tokopedia 类目](https://okdata.online/zh/apis/tokopedia/categories/list/)：$0.007/次 · 每页约 30 条结果

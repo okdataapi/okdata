@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/bilibili/
 
-39 endpoints, $0.0025 to $0.075 per call. Region: Mainland China. No Bilibili login or cookies needed.
+49 endpoints, $0.0025 to $0.075 per call. Region: Mainland China. No Bilibili login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -47,14 +47,24 @@ Canonical page: https://okdata.online/apis/bilibili/
 | [Bilibili game boards](https://okdata.online/apis/bilibili/games/trending/) | `bilibili.trending.games` | Product[] | $0.0025 per call · about 20 products per page |
 | [Bilibili Huahuo product board](https://okdata.online/apis/bilibili/huahuo/products/trending/) | `bilibili.trending.huahuo_products` | Product[] | $0.016 per call · about 90 products per page |
 | [Bilibili Huahuo video board](https://okdata.online/apis/bilibili/huahuo/videos/trending/) | `bilibili.trending.huahuo_videos` | Post[] | $0.016 per call · about 15 videos per page |
+| [Bilibili game test schedule](https://okdata.online/apis/bilibili/games/tests/list/) | `bilibili.list.game_tests` | Product[] | $0.0025 per call · about 20 products per page |
+| [Bilibili related games](https://okdata.online/apis/bilibili/games/related/list/) | `bilibili.related.games` | Product[] | $0.0025 per call · about 10 products per page |
+| [Bilibili game guide search](https://okdata.online/apis/bilibili/games/guides/search/) | `bilibili.search.game_guides` | Post[] | $0.0025 per call · about 20 posts per page |
+| [Bilibili home feed](https://okdata.online/apis/bilibili/home/videos/list/) | `bilibili.list.home_videos` | Post[] | $0.0025 per call · about 8 videos per page |
+| [Bilibili Huahuo seeding creator board](https://okdata.online/apis/bilibili/huahuo/creators/seeding/trending/) | `bilibili.trending.huahuo_seeding_creators` | Creator[] | $0.016 per call · about 50 creators per page |
+| [Bilibili Huahuo commerce creator board](https://okdata.online/apis/bilibili/huahuo/creators/commerce/trending/) | `bilibili.trending.huahuo_commerce_creators` | Creator[] | $0.016 per call · about 50 creators per page |
+| [Bilibili Huahuo creators selling a product](https://okdata.online/apis/bilibili/huahuo/products/creators/list/) | `bilibili.list.huahuo_product_creators` | Creator[] | $0.016 per call · about 50 creators per page |
+| [Bilibili Huahuo creator's recent videos](https://okdata.online/apis/bilibili/huahuo/creators/videos/list/) | `bilibili.list.huahuo_creator_videos` | Post[] | $0.016 per call · about 10 videos per page |
+| [Bilibili Huahuo creator video figures](https://okdata.online/apis/bilibili/huahuo/creators/metrics/get/) | `bilibili.get.huahuo_creator_metrics` | HuahuoCreatorMetrics | $0.016 per call |
+| [Bilibili Huahuo creator hit rates](https://okdata.online/apis/bilibili/huahuo/creators/highlights/get/) | `bilibili.get.huahuo_creator_highlights` | HuahuoCreatorMetrics | $0.016 per call |
 
 ## Good for
 
-- Content research: `bilibili.search.videos`, `bilibili.get.dynamic`, `bilibili.list.user_videos`, `bilibili.trending.videos`, `bilibili.list.video_danmaku`, `bilibili.get.video_transcript`, `bilibili.videos.asr.get`, `bilibili.get.video_media`, `bilibili.related.videos`, `bilibili.list.weekly_videos`, `bilibili.list.classic_videos`, `bilibili.list.user_collections`, `bilibili.list.collection_videos`, `bilibili.get.bangumi`, `bilibili.list.episode_comments`, `bilibili.list.user_dynamics`
-- Competitor monitoring: `bilibili.get.video`, `bilibili.get.dynamic`, `bilibili.get.user`, `bilibili.list.user_videos`, `bilibili.huahuo.creators.followers.history`, `bilibili.live.rooms.get`, `bilibili.live.users.get`, `bilibili.search.users`, `bilibili.related.videos`, `bilibili.list.user_collections`, `bilibili.list.collection_videos`, `bilibili.list.user_dynamics`, `bilibili.get.game`
+- Content research: `bilibili.search.videos`, `bilibili.get.dynamic`, `bilibili.list.user_videos`, `bilibili.trending.videos`, `bilibili.list.video_danmaku`, `bilibili.get.video_transcript`, `bilibili.videos.asr.get`, `bilibili.get.video_media`, `bilibili.related.videos`, `bilibili.list.weekly_videos`, `bilibili.list.classic_videos`, `bilibili.list.user_collections`, `bilibili.list.collection_videos`, `bilibili.get.bangumi`, `bilibili.list.episode_comments`, `bilibili.list.user_dynamics`, `bilibili.search.game_guides`, `bilibili.list.home_videos`
+- Competitor monitoring: `bilibili.get.video`, `bilibili.get.dynamic`, `bilibili.get.user`, `bilibili.list.user_videos`, `bilibili.huahuo.creators.followers.history`, `bilibili.live.rooms.get`, `bilibili.live.users.get`, `bilibili.search.users`, `bilibili.related.videos`, `bilibili.list.user_collections`, `bilibili.list.collection_videos`, `bilibili.list.user_dynamics`, `bilibili.get.game`, `bilibili.related.games`
 - Word of mouth: `bilibili.list.video_comments`, `bilibili.list.dynamic_comments`, `bilibili.list.comment_replies`, `bilibili.list.video_danmaku`, `bilibili.list.dynamic_comment_replies`, `bilibili.list.episode_comments`, `bilibili.get.game_review_summary`, `bilibili.list.game_reviews`, `bilibili.list.game_review_replies`
-- Trend research: `bilibili.list.trends`, `bilibili.trending.videos`, `bilibili.list.weekly_videos`, `bilibili.list.classic_videos`, `bilibili.get.bangumi`, `bilibili.trending.games`, `bilibili.trending.huahuo_products`
-- Creator discovery: `bilibili.get.user`, `bilibili.huahuo.creators.search`, `bilibili.huahuo.creators.get`, `bilibili.huahuo.creators.followers.history`, `bilibili.huahuo.creators.similar`, `bilibili.huahuo.creators.rankings`, `bilibili.search.users`, `bilibili.trending.huahuo_videos`
+- Trend research: `bilibili.list.trends`, `bilibili.trending.videos`, `bilibili.list.weekly_videos`, `bilibili.list.classic_videos`, `bilibili.get.bangumi`, `bilibili.trending.games`, `bilibili.trending.huahuo_products`, `bilibili.list.game_tests`, `bilibili.list.home_videos`
+- Creator discovery: `bilibili.get.user`, `bilibili.huahuo.creators.search`, `bilibili.huahuo.creators.get`, `bilibili.huahuo.creators.followers.history`, `bilibili.huahuo.creators.similar`, `bilibili.huahuo.creators.rankings`, `bilibili.search.users`, `bilibili.trending.huahuo_videos`, `bilibili.trending.huahuo_seeding_creators`, `bilibili.trending.huahuo_commerce_creators`, `bilibili.list.huahuo_product_creators`, `bilibili.list.huahuo_creator_videos`, `bilibili.get.huahuo_creator_metrics`, `bilibili.get.huahuo_creator_highlights`
 - Transcripts: `bilibili.get.video_transcript`, `bilibili.videos.asr.get`
-- Product research: `bilibili.get.game`, `bilibili.get.game_review_summary`, `bilibili.list.game_reviews`, `bilibili.search.games`, `bilibili.trending.games`, `bilibili.trending.huahuo_products`
+- Product research: `bilibili.get.game`, `bilibili.get.game_review_summary`, `bilibili.list.game_reviews`, `bilibili.search.games`, `bilibili.trending.games`, `bilibili.trending.huahuo_products`, `bilibili.list.game_tests`, `bilibili.related.games`, `bilibili.search.game_guides`, `bilibili.trending.huahuo_commerce_creators`, `bilibili.list.huahuo_product_creators`
 - Ad intelligence: `bilibili.trending.huahuo_videos`

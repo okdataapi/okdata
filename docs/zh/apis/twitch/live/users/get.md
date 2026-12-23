@@ -184,3 +184,7 @@ console.log('cost: $' + body.meta.billing.amount);
 ## Twitch的其他接口
 
 - [Twitch 剪辑详情](https://okdata.online/zh/apis/twitch/clips/get/)：$0.005/次
+- [Twitch 频道精彩片段](https://okdata.online/zh/apis/twitch/users/clips/list/)：$0.0035/次 · 每页约 10 条帖子
+- [Twitch 分类下的直播](https://okdata.online/zh/apis/twitch/categories/streams/list/)：$0.0035/次 · 每页约 10 条结果
+- [Twitch 热门分类](https://okdata.online/zh/apis/twitch/categories/trending/)：$0.0035/次 · 每页约 10 条榜单
+- [Twitch 热门直播](https://okdata.online/zh/apis/twitch/streams/trending/)：$0.0035/次 · 每页约 10 条结果

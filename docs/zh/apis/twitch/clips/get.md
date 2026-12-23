@@ -118,13 +118,13 @@ console.log('cost: $' + body.meta.billing.amount);
   "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
   "data": {
     "item": {
-      "id": "7301234567890123456",
-      "url": "https://example.com/post/7301234567890123456",
+      "id": "648599015",
+      "url": "https://www.twitch.tv/trailkit/clip/SnowySledPackingClip",
       "type": "video",
-      "title": "Two nights, one backpack",
-      "text": "Everything I packed for two nights in the hills.",
-      "lang": "en",
-      "published_at": "2026-11-02T09:30:00Z",
+      "title": "Packing the sled in a whiteout",
+      "text": "",
+      "lang": null,
+      "published_at": "2026-12-17T18:41:01Z",
       "author": {
         "id": "105458682",
         "username": "trailkit",
@@ -134,20 +134,17 @@ console.log('cost: $' + body.meta.billing.amount);
         "verified": null
       },
       "metrics": {
-        "views": 1250000,
-        "likes": 48200,
-        "comments": 1312,
-        "shares": 2210,
-        "favorites": 9650,
-        "reposts": 640
+        "views": 1711,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "favorites": null,
+        "reposts": null
       },
       "images": [
-        "https://cdn.example.com/img/1.jpg"
+        "https://static-cdn.jtvnw.net/twitch-video-assets/trailkit-clip-thumb.jpg"
       ],
-      "hashtags": [
-        "camping",
-        "gear"
-      ]
+      "hashtags": null
     }
   },
   "warnings": [],
@@ -196,3 +193,7 @@ console.log('cost: $' + body.meta.billing.amount);
 ## Twitch的其他接口
 
 - [Twitch 主播开播状态](https://okdata.online/zh/apis/twitch/live/users/get/)：$0.005/次
+- [Twitch 频道精彩片段](https://okdata.online/zh/apis/twitch/users/clips/list/)：$0.0035/次 · 每页约 10 条帖子
+- [Twitch 分类下的直播](https://okdata.online/zh/apis/twitch/categories/streams/list/)：$0.0035/次 · 每页约 10 条结果
+- [Twitch 热门分类](https://okdata.online/zh/apis/twitch/categories/trending/)：$0.0035/次 · 每页约 10 条榜单
+- [Twitch 热门直播](https://okdata.online/zh/apis/twitch/streams/trending/)：$0.0035/次 · 每页约 10 条结果

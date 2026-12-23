@@ -1,6 +1,6 @@
 # Telegram search in a channel API
 
-> The posts in one public Telegram channel that match a keyword, newest first, about 20 a page: text, views, reactions, publish time and the channel.
+> The posts in one public Telegram channel that match a keyword, newest first, about 20 a page: text, views, reactions, publish time and the channel. Each result's url, or its id (the message number) with the channel's handle as username, goes straight to telegram.get.message.
 
 Canonical page: https://okdata.online/apis/telegram/channels/messages/search/
 
@@ -212,3 +212,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/): $0.0025 per call
 - [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.0025 per call · about 20 posts per page
 - [Telegram message detail](https://okdata.online/apis/telegram/messages/get/): $0.0025 per call
+- [Telegram group profile](https://okdata.online/apis/telegram/groups/get/): $0.0025 per call
+- [Telegram similar channels](https://okdata.online/apis/telegram/channels/related/): $0.0025 per call · about 10 accounts per page
+- [Telegram message comments](https://okdata.online/apis/telegram/messages/comments/list/): $0.0025 per call · about 50 comments per page

@@ -223,3 +223,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Weibo AI search answer](https://okdata.online/apis/weibo/ai_answers/get/): $0.0025 per call
 - [Weibo search inside an account](https://okdata.online/apis/weibo/users/posts/search/): $0.0025 per call · about 48 posts per page
 - [Weibo account articles](https://okdata.online/apis/weibo/users/articles/list/): $0.0025 per call · about 10 articles per page
+- [A Weibo account's video collections](https://okdata.online/apis/weibo/users/collections/list/): $0.0025 per call · about 20 results per page
+- [Videos in a Weibo collection](https://okdata.online/apis/weibo/collections/videos/list/): $0.0025 per call · about 20 videos per page
+- [Weibo home feed](https://okdata.online/apis/weibo/home/posts/list/): $0.0025 per call · about 10 posts per page
+- [Weibo's featured videos](https://okdata.online/apis/weibo/videos/featured/list/): $0.0025 per call · about 10 posts per page
+- [Weibo searches related to a keyword](https://okdata.online/apis/weibo/keywords/related/): $0.0025 per call · about 50 results per page
+- [Weibo picture search](https://okdata.online/apis/weibo/images/search/): $0.0025 per call · about 20 results per page
+- [A Weibo account's photos](https://okdata.online/apis/weibo/users/photos/list/): $0.0025 per call · about 20 results per page

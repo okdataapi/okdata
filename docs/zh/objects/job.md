@@ -39,3 +39,5 @@
 - [Indeed 职位搜索](https://okdata.online/zh/apis/indeed/jobs/search/) (`indeed.jobs.search`): $0.0035/次 · 每页约 15 条结果
 - [Upwork 项目详情](https://okdata.online/zh/apis/upwork/jobs/get/) (`upwork.get.job`): $0.0025/次
 - [Upwork 职位搜索](https://okdata.online/zh/apis/upwork/jobs/search/) (`upwork.search.jobs`): $0.0035/次 · 每页约 20 条结果
+- [XING 职位搜索](https://okdata.online/zh/apis/xing/jobs/search/) (`xing.search.jobs`): $0.0035/次 · 每页约 20 条结果
+- [XING 职位详情](https://okdata.online/zh/apis/xing/jobs/get/) (`xing.get.job`): $0.0035/次

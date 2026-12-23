@@ -200,3 +200,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Instagram 地点搜索](https://okdata.online/zh/apis/instagram/locations/search/)：$0.005/次 · 每页约 30 条结果
 - [Instagram 音乐搜索](https://okdata.online/zh/apis/instagram/music/search/)：$0.005/次 · 每页约 10 条结果
 - [Instagram 探索页内容](https://okdata.online/zh/apis/instagram/explore/posts/list/)：$0.0025/次 · 每页约 12 条帖子
+- [Instagram 帖子搜索](https://okdata.online/zh/apis/instagram/posts/search/)：$0.022/次 · 每页约 20 条帖子

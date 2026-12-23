@@ -44,6 +44,7 @@
 - [快手作品评论](https://okdata.online/zh/apis/kuaishou/videos/comments/list/) (`kuaishou.list.video_comments`): $0.0025/次 · 每页约 20 条评论
 - [快手评论回复](https://okdata.online/zh/apis/kuaishou/comments/replies/list/) (`kuaishou.list.comment_replies`): $0.0025/次 · 每页约 20 条评论
 - [知乎回答评论](https://okdata.online/zh/apis/zhihu/answers/comments/list/) (`zhihu.list.answer_comments`): $0.0025/次 · 每页约 10 条评论
+- [知乎评论回复](https://okdata.online/zh/apis/zhihu/comments/replies/list/) (`zhihu.list.comment_replies`): $0.0025/次 · 每页约 20 条评论
 - [视频号作品评论](https://okdata.online/zh/apis/wechat_channels/videos/comments/list/) (`wechat_channels.list.video_comments`): $0.022/次 · 每页约 25 条评论
 - [视频号评论回复](https://okdata.online/zh/apis/wechat_channels/comments/replies/list/) (`wechat_channels.list.comment_replies`): $0.022/次 · 每页约 20 条评论
 - [抖音评论回复](https://okdata.online/zh/apis/douyin/comments/replies/list/) (`douyin.list.comment_replies`): $0.0025/次 · 每页约 20 条评论
@@ -55,6 +56,7 @@
 - [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list/) (`wechat_mp.list.comment_replies`): $0.035/次 · 每页约 3 条评论
 - [YouTube 评论回复](https://okdata.online/zh/apis/youtube/comments/replies/list/) (`youtube.list.comment_replies`): $0.0025/次 · 每页约 10 条评论
 - [TikTok 评论回复](https://okdata.online/zh/apis/tiktok/comments/replies/list/) (`tiktok.list.comment_replies`): $0.0025/次 · 每页约 20 条评论
+- [Facebook 帖子评论](https://okdata.online/zh/apis/facebook/posts/comments/list/) (`facebook.list.post_comments`): $0.075/次 · 每页约 10 条评论
 - [皮皮虾作品评论](https://okdata.online/zh/apis/pipixia/posts/comments/list/) (`pipixia.posts.comments.list`): $0.0025/次 · 每页约 20 条评论
 - [红果短剧单集评论](https://okdata.online/zh/apis/hongguo/episodes/comments/list/) (`hongguo.list.episode_comments`): $0.016/次 · 每页约 20 条评论
 - [红果社区帖子评论](https://okdata.online/zh/apis/hongguo/community/posts/comments/list/) (`hongguo.list.community_post_comments`): $0.035/次 · 每页约 10 条评论
@@ -80,6 +82,9 @@
 - [YouTube 频道帖子评论](https://okdata.online/zh/apis/youtube/posts/comments/list/) (`youtube.list.post_comments`): $0.0025/次 · 每页约 20 条评论
 - [YouTube 频道帖子评论回复](https://okdata.online/zh/apis/youtube/posts/comments/replies/list/) (`youtube.list.post_comment_replies`): $0.0025/次 · 每页约 10 条评论
 - [Reddit 评论回复](https://okdata.online/zh/apis/reddit/comments/replies/list/) (`reddit.list.comment_replies`): $0.0025/次 · 每页约 10 条评论
+- [Telegram 消息评论](https://okdata.online/zh/apis/telegram/messages/comments/list/) (`telegram.list.message_comments`): $0.0025/次 · 每页约 50 条评论
+- [Naver 新闻评论](https://okdata.online/zh/apis/naver/news/comments/list/) (`naver.list.news_comments`): $0.0025/次 · 每页约 50 条评论
+- [PTT 帖子推文](https://okdata.online/zh/apis/ptt/posts/comments/list/) (`ptt.list.post_comments`): $0.0025/次 · 每页约 50 条评论
 - [B 站番剧分集评论](https://okdata.online/zh/apis/bilibili/bangumi/comments/list/) (`bilibili.list.episode_comments`): $0.0025/次 · 每页约 20 条评论
 - [B 站游戏评价的回复](https://okdata.online/zh/apis/bilibili/games/reviews/replies/list/) (`bilibili.list.game_review_replies`): $0.0025/次 · 每页约 10 条评论
 - [知乎想法评论](https://okdata.online/zh/apis/zhihu/pins/comments/list/) (`zhihu.list.pin_comments`): $0.0025/次 · 每页约 20 条评论
@@ -87,3 +92,10 @@
 - [知乎文章评论](https://okdata.online/zh/apis/zhihu/articles/comments/list/) (`zhihu.list.article_comments`): $0.0025/次 · 每页约 20 条评论
 - [京东商品问答](https://okdata.online/zh/apis/jd/products/questions/list/) (`jd.list.product_questions`): $0.005/次 · 每页约 10 条评论
 - [京东问题的全部回答](https://okdata.online/zh/apis/jd/questions/answers/list/) (`jd.list.question_answers`): $0.005/次 · 每页约 10 条评论
+- [豆瓣小组帖子回复](https://okdata.online/zh/apis/douban/groups/topics/replies/list/) (`douban.list.topic_replies`): $0.0035/次 · 每页约 100 条评论
+- [红果短剧评论回复](https://okdata.online/zh/apis/hongguo/comments/replies/list/) (`hongguo.list.comment_replies`): $0.016/次 · 每页约 20 条评论
+- [抖音评论搜索](https://okdata.online/zh/apis/douyin/comments/search/) (`douyin.search.comments`): $0.022/次 · 每页约 10 条评论
+- [Lemmy 社区评论](https://okdata.online/zh/apis/lemmy/communities/comments/list/) (`lemmy.list.community_comments`): $0.0035/次 · 每页约 10 条评论
+- [LowEndTalk 讨论回复](https://okdata.online/zh/apis/lowendtalk/posts/comments/list/) (`lowendtalk.list.post_comments`): $0.0025/次 · 每页约 30 条评论
+- [NodeSeek 帖子回复](https://okdata.online/zh/apis/nodeseek/posts/comments/list/) (`nodeseek.list.post_comments`): $0.0025/次 · 每页约 10 条评论
+- [Rumble 视频评论](https://okdata.online/zh/apis/rumble/videos/comments/list/) (`rumble.list.video_comments`): $0.0035/次 · 每页约 25 条评论

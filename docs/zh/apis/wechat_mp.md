@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/wechat_mp/
 
-15 个接口，每次 $0.022 到 $0.38。地区：中国大陆。不需要微信公众号账号或 Cookie。
+18 个接口，每次 $0.012 到 $0.38。地区：中国大陆。不需要微信公众号账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -23,11 +23,14 @@
 | [公众号文章详情（含阅读数）](https://okdata.online/zh/apis/wechat_mp/articles/full/get/) | `wechat_mp.get.article_full` | Post | $0.075/次 |
 | [公众号热门文章榜](https://okdata.online/zh/apis/wechat_mp/articles/trending/) | `wechat_mp.trending.articles` | Post[] | $0.075/次 · 每页约 50 篇文章 |
 | [公众号绑定的视频号](https://okdata.online/zh/apis/wechat_mp/accounts/channel/get/) | `wechat_mp.get.account_channel` | Account | $0.38/次 |
+| [公众号低粉爆文榜](https://okdata.online/zh/apis/wechat_mp/articles/breakouts/list/) | `wechat_mp.list.breakout_articles` | Post[] | $0.075/次 · 每页约 50 条帖子 |
+| [公众号10万+和原创爆文榜](https://okdata.online/zh/apis/wechat_mp/articles/top/list/) | `wechat_mp.list.top_articles` | Post[] | $0.012/次 · 每页约 50 条帖子 |
+| [公众号头条阅读增长榜](https://okdata.online/zh/apis/wechat_mp/accounts/trending/) | `wechat_mp.trending.accounts` | Account[] | $0.012/次 · 每页约 20 个账号 |
 
 ## 适合做什么
 
 - 竞品监控: `wechat_mp.search.accounts`, `wechat_mp.list.account_articles`, `wechat_mp.get.account`, `wechat_mp.metrics.article`, `wechat_mp.get.account_owner`, `wechat_mp.get.article_full`, `wechat_mp.get.account_channel`
-- 内容调研: `wechat_mp.list.account_articles`, `wechat_mp.get.article`, `wechat_mp.metrics.article`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.huxuan.articles.get`, `wechat_mp.get.article_full`, `wechat_mp.trending.articles`
+- 内容调研: `wechat_mp.list.account_articles`, `wechat_mp.get.article`, `wechat_mp.metrics.article`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.huxuan.articles.get`, `wechat_mp.get.article_full`, `wechat_mp.trending.articles`, `wechat_mp.list.breakout_articles`, `wechat_mp.list.top_articles`
 - 口碑分析: `wechat_mp.list.article_comments`, `wechat_mp.list.comment_replies`
-- 找博主: `wechat_mp.huxuan.creators.search`, `wechat_mp.huxuan.creators.get`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.get.account_channel`
-- 热点研究: `wechat_mp.trending.articles`
+- 找博主: `wechat_mp.huxuan.creators.search`, `wechat_mp.huxuan.creators.get`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.get.account_channel`, `wechat_mp.trending.accounts`
+- 热点研究: `wechat_mp.trending.articles`, `wechat_mp.list.breakout_articles`, `wechat_mp.list.top_articles`, `wechat_mp.trending.accounts`

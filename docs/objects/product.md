@@ -120,7 +120,25 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pinduoduo shop products](https://okdata.online/apis/pinduoduo/shops/products/list/) (`pinduoduo.list.shop_products`): $0.012 per call · about 20 products per page
 - [Facebook Marketplace search](https://okdata.online/apis/facebook/marketplace/items/search/) (`facebook.search.marketplace_items`): $0.0035 per call · about 20 products per page
 - [Facebook Marketplace listing](https://okdata.online/apis/facebook/marketplace/items/get/) (`facebook.get.marketplace_item`): $0.0025 per call
+- [An eBay seller's sold items](https://okdata.online/apis/ebay/sellers/sold/list/) (`ebay.list.seller_sold_products`): $0.005 per call · about 100 products per page
+- [Tokopedia product search](https://okdata.online/apis/tokopedia/products/search/) (`tokopedia.search.products`): $0.022 per call · about 20 products per page
+- [Tokopedia product details](https://okdata.online/apis/tokopedia/products/get/) (`tokopedia.get.product`): $0.0025 per call
+- [Tokopedia store products](https://okdata.online/apis/tokopedia/shops/products/list/) (`tokopedia.list.shop_products`): $0.022 per call · about 20 products per page
+- [Trendyol product search](https://okdata.online/apis/trendyol/products/search/) (`trendyol.search.products`): $0.022 per call · about 36 products per page
+- [Trendyol product details](https://okdata.online/apis/trendyol/products/get/) (`trendyol.get.product`): $0.0025 per call
+- [Trendyol sellers of a product](https://okdata.online/apis/trendyol/products/offers/list/) (`trendyol.list.product_offers`): $0.0025 per call · about 30 products per page
+- [Trendyol store products](https://okdata.online/apis/trendyol/shops/products/list/) (`trendyol.list.shop_products`): $0.022 per call · about 36 products per page
+- [Trendyol category and brand products](https://okdata.online/apis/trendyol/categories/products/list/) (`trendyol.list.category_products`): $0.022 per call · about 36 products per page
 - [Bilibili game page](https://okdata.online/apis/bilibili/games/get/) (`bilibili.get.game`): $0.0025 per call
 - [Bilibili game search](https://okdata.online/apis/bilibili/games/search/) (`bilibili.search.games`): $0.0025 per call · about 20 products per page
 - [Bilibili game boards](https://okdata.online/apis/bilibili/games/trending/) (`bilibili.trending.games`): $0.0025 per call · about 20 products per page
 - [Bilibili Huahuo product board](https://okdata.online/apis/bilibili/huahuo/products/trending/) (`bilibili.trending.huahuo_products`): $0.016 per call · about 90 products per page
+- [Dewu product price summary](https://okdata.online/apis/dewu/products/get/) (`dewu.get.product`): $0.012 per call
+- [Bilibili game test schedule](https://okdata.online/apis/bilibili/games/tests/list/) (`bilibili.list.game_tests`): $0.0025 per call · about 20 products per page
+- [Bilibili related games](https://okdata.online/apis/bilibili/games/related/list/) (`bilibili.related.games`): $0.0025 per call · about 10 products per page
+- [Xiaohongshu shop: related products](https://okdata.online/apis/xiaohongshu/shop/products/related/) (`xiaohongshu.related.shop_products`): $0.022 per call · about 20 products per page
+- [Zhuanzhuan inspected listing search](https://okdata.online/apis/zhuanzhuan/products/search/) (`zhuanzhuan.search.products`): $0.06 per call · about 16 products per page
+- [Zhuanzhuan listing and inspection report](https://okdata.online/apis/zhuanzhuan/products/get/) (`zhuanzhuan.get.product`): $0.035 per call
+- [Zhuanzhuan seller listings](https://okdata.online/apis/zhuanzhuan/sellers/products/list/) (`zhuanzhuan.list.seller_products`): $0.06 per call · about 16 products per page
+- [Douyin Xingtu creator top products](https://okdata.online/apis/douyin/xingtu/creators/products/list/) (`douyin.list.xingtu_creator_products`): $0.06 per call · about 10 products per page
+- [Expedia car rental search](https://okdata.online/apis/expedia/car_rentals/search/) (`expedia.search.car_rentals`): $0.0035 per call · about 20 products per page

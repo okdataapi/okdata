@@ -210,3 +210,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Instagram place search](https://okdata.online/apis/instagram/locations/search/): $0.005 per call · about 30 results per page
 - [Instagram Explore posts](https://okdata.online/apis/instagram/explore/posts/list/): $0.0025 per call · about 12 posts per page
 - [Instagram account engagement](https://okdata.online/apis/instagram/users/metrics/): $0.0025 per call
+- [Instagram post search](https://okdata.online/apis/instagram/posts/search/): $0.022 per call · about 20 posts per page

@@ -37,9 +37,10 @@
 - [B站视频语音转文字](https://okdata.online/zh/apis/bilibili/videos/asr/get/) (`bilibili.videos.asr.get`): $0.06/次
 - [TikTok 视频语音转文字](https://okdata.online/zh/apis/tiktok/videos/asr/get/) (`tiktok.videos.asr.get`): $0.06/次
 - [X 视频转文字](https://okdata.online/zh/apis/x/posts/transcript/get/) (`x.get.post_transcript`): $0.06/次
-- [小宇宙单集转文字](https://okdata.online/zh/apis/xiaoyuzhou/episodes/transcript/get/) (`xiaoyuzhou.episodes.transcript.get`): $0.016/次
-- [Apple 播客单集转文字](https://okdata.online/zh/apis/apple_podcasts/episodes/transcript/get/) (`apple_podcasts.episodes.transcript.get`): $0.016/次
+- [小宇宙单集转文字](https://okdata.online/zh/apis/xiaoyuzhou/episodes/transcript/get/) (`xiaoyuzhou.episodes.transcript.get`): 每开始 10 分钟 $0.016 · 每次最多 $0.288
+- [Apple 播客单集转文字](https://okdata.online/zh/apis/apple_podcasts/episodes/transcript/get/) (`apple_podcasts.episodes.transcript.get`): 每开始 10 分钟 $0.016 · 每次最多 $0.288
 - [Spotify 歌词](https://okdata.online/zh/apis/spotify/tracks/lyrics/get/) (`spotify.get.track_lyrics`): $0.0025/次
 - [Facebook 视频字幕](https://okdata.online/zh/apis/facebook/videos/transcript/get/) (`facebook.videos.transcript.get`): $0.005/次
 - [Meta 广告视频字幕](https://okdata.online/zh/apis/meta/ads/transcript/get/) (`meta.get.ad_transcript`): $0.005/次
 - [LinkedIn 视频字幕](https://okdata.online/zh/apis/linkedin/posts/transcript/get/) (`linkedin.get.post_transcript`): $0.005/次
+- [视频号视频转文字](https://okdata.online/zh/apis/wechat_channels/videos/transcript/get/) (`wechat_channels.get.video_transcript`): $0.19/次

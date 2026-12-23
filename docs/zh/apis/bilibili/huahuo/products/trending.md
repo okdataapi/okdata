@@ -1,6 +1,6 @@
-# B 站花火 X 火商品榜 API
+# B 站花火 X火商品榜 API
 
-> 花火 X 火商品榜，按行业：通过 B 站 UP 主视频卖得最好的商品，一次返回整个榜单，按榜单顺序，每件带商品链接、标题、价格、佣金比例，以及花火给出区间的昨日、近 7 天和近 30 天订单和销售额；ext 里有近 30 天每天的订单。
+> 花火 X火商品榜，按行业：通过 B 站 UP 主视频卖得最好的商品，一次返回整个榜单，按榜单顺序，每件带商品链接、标题、价格、佣金比例，以及花火给出区间的昨日、近 7 天和近 30 天订单和销售额；ext 里有近 30 天每天的订单。
 
 网页版：https://okdata.online/zh/apis/bilibili/huahuo/products/trending/
 
@@ -106,7 +106,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 或者对接好 MCP 的智能体直接说：
 
-> 用「B 站花火 X 火商品榜」看价格区间和销量前五的商品，附链接。
+> 用「B 站花火 X火商品榜」看价格区间和销量前五的商品，附链接。
 
 ## 返回示例
 
@@ -166,7 +166,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 常见问题
 
-### B 站花火 X 火商品榜接口多少钱？
+### B 站花火 X火商品榜接口多少钱？
 
 每次调用 $0.016，返回一页，约 90 个商品。抓 1,000 个商品大约要 12 次调用，合计 $0.192。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
@@ -226,3 +226,13 @@ console.log('cost: $' + body.meta.billing.amount);
 - [B 站游戏搜索](https://okdata.online/zh/apis/bilibili/games/search/)：$0.0025/次 · 每页约 20 个商品
 - [B 站游戏榜单](https://okdata.online/zh/apis/bilibili/games/trending/)：$0.0025/次 · 每页约 20 个商品
 - [B 站花火视频榜](https://okdata.online/zh/apis/bilibili/huahuo/videos/trending/)：$0.016/次 · 每页约 15 条视频
+- [B 站游戏开测表](https://okdata.online/zh/apis/bilibili/games/tests/list/)：$0.0025/次 · 每页约 20 个商品
+- [B 站相关游戏](https://okdata.online/zh/apis/bilibili/games/related/list/)：$0.0025/次 · 每页约 10 个商品
+- [B 站游戏攻略搜索](https://okdata.online/zh/apis/bilibili/games/guides/search/)：$0.0025/次 · 每页约 20 条帖子
+- [B 站首页推荐](https://okdata.online/zh/apis/bilibili/home/videos/list/)：$0.0025/次 · 每页约 8 条视频
+- [B 站花火 X火种草榜](https://okdata.online/zh/apis/bilibili/huahuo/creators/seeding/trending/)：$0.016/次 · 每页约 50 位达人
+- [B 站花火行业带货 UP 主榜](https://okdata.online/zh/apis/bilibili/huahuo/creators/commerce/trending/)：$0.016/次 · 每页约 50 位达人
+- [B 站花火商品带货 UP 主](https://okdata.online/zh/apis/bilibili/huahuo/products/creators/list/)：$0.016/次 · 每页约 50 位达人
+- [B 站花火 UP 主近期稿件](https://okdata.online/zh/apis/bilibili/huahuo/creators/videos/list/)：$0.016/次 · 每页约 10 条视频
+- [B 站花火 UP 主稿件表现](https://okdata.online/zh/apis/bilibili/huahuo/creators/metrics/get/)：$0.016/次
+- [B 站花火 UP 主稿件高光](https://okdata.online/zh/apis/bilibili/huahuo/creators/highlights/get/)：$0.016/次

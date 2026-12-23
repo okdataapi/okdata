@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/github/
 
-6 个接口，每次 $0.0025 到 $0.005。地区：海外。不需要GitHub账号或 Cookie。
+11 个接口，每次 $0.0025 到 $0.012。地区：海外。不需要GitHub账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -14,11 +14,16 @@
 | [GitHub 仓库的 Issue 和 PR](https://okdata.online/zh/apis/github/repos/issues/list/) | `github.repos.issues.list` | Post[] | $0.0025/次 · 每页约 30 条帖子 |
 | [GitHub Issue 搜索](https://okdata.online/zh/apis/github/issues/search/) | `github.issues.search` | Post[] | $0.005/次 · 每页约 30 条帖子 |
 | [GitHub Issue 评论](https://okdata.online/zh/apis/github/issues/comments/list/) | `github.issues.comments.list` | Comment[] | $0.0025/次 · 每页约 30 条评论 |
+| [GitHub 仓库搜索](https://okdata.online/zh/apis/github/repos/search/) | `github.search.repos` | Post[] | $0.012/次 · 每页约 30 条帖子 |
+| [GitHub 话题下的仓库](https://okdata.online/zh/apis/github/topics/repos/list/) | `github.list.topic_repos` | Post[] | $0.012/次 · 每页约 30 条帖子 |
+| [GitHub 仓库 README](https://okdata.online/zh/apis/github/repos/readme/get/) | `github.get.repo_readme` | Post | $0.0025/次 |
+| [GitHub 仓库版本发布](https://okdata.online/zh/apis/github/repos/releases/list/) | `github.list.repo_releases` | Post[] | $0.0025/次 · 每页约 30 条帖子 |
+| [GitHub 仓库分支（fork）](https://okdata.online/zh/apis/github/repos/forks/list/) | `github.list.repo_forks` | Post[] | $0.0025/次 · 每页约 30 条帖子 |
 
 ## 适合做什么
 
-- 竞品监控: `github.repos.get`, `github.users.repos.list`, `github.repos.issues.list`
-- 选品定价: `github.repos.get`, `github.users.repos.list`, `github.repos.trending`
-- 热点研究: `github.repos.trending`
+- 竞品监控: `github.repos.get`, `github.users.repos.list`, `github.repos.issues.list`, `github.search.repos`, `github.list.repo_releases`, `github.list.repo_forks`
+- 选品定价: `github.repos.get`, `github.users.repos.list`, `github.repos.trending`, `github.search.repos`, `github.list.topic_repos`, `github.get.repo_readme`, `github.list.repo_releases`, `github.list.repo_forks`
+- 热点研究: `github.repos.trending`, `github.list.topic_repos`
 - 口碑分析: `github.repos.issues.list`, `github.issues.search`, `github.issues.comments.list`
-- 内容调研: `github.issues.search`
+- 内容调研: `github.issues.search`, `github.get.repo_readme`

@@ -46,10 +46,16 @@
 - [Glassdoor 员工评价](https://okdata.online/zh/apis/glassdoor/companies/reviews/list/) (`glassdoor.companies.reviews.list`): $0.0035/次 · 每页约 20 条评价
 - [Indeed 雇主评价](https://okdata.online/zh/apis/indeed/companies/reviews/list/) (`indeed.companies.reviews.list`): $0.0035/次 · 每页约 20 条评价
 - [Airbnb 房客评价](https://okdata.online/zh/apis/airbnb/listings/reviews/list/) (`airbnb.listings.reviews.list`): $0.0035/次 · 每页约 20 条评价
+- [Product Hunt 产品评价](https://okdata.online/zh/apis/producthunt/products/reviews/list/) (`producthunt.products.reviews.list`): $0.0035/次 · 每页约 20 条评价
 - [Google 地图评论](https://okdata.online/zh/apis/google/maps/places/reviews/list/) (`google.maps.places.reviews.list`): $0.0035/次 · 每页约 20 条评价
 - [Google Play 图书评论](https://okdata.online/zh/apis/google_play/books/reviews/list/) (`google_play.list.book_reviews`): $0.035/次 · 每页约 1000 条评价
 - [阿里巴巴国际站供应商评价](https://okdata.online/zh/apis/alibaba_intl/suppliers/reviews/list/) (`alibaba_intl.list.supplier_reviews`): $0.045/次 · 每页约 20 条评价
 - [阿里巴巴国际站商品评价](https://okdata.online/zh/apis/alibaba_intl/products/reviews/list/) (`alibaba_intl.list.product_reviews`): $0.016/次 · 每页约 20 条评价
 - [猫眼影片短评](https://okdata.online/zh/apis/maoyan/movies/comments/list/) (`maoyan.list.movie_comments`): $0.035/次 · 每页约 15 条评价
 - [拼多多商品评价](https://okdata.online/zh/apis/pinduoduo/products/reviews/list/) (`pinduoduo.list.product_reviews`): $0.035/次 · 每页约 10 条评价
+- [亚马逊卖家反馈](https://okdata.online/zh/apis/amazon/sellers/reviews/list/) (`amazon.list.seller_reviews`): $0.0035/次 · 每页约 5 条评价
+- [Tokopedia 商品评价](https://okdata.online/zh/apis/tokopedia/products/reviews/list/) (`tokopedia.list.product_reviews`): $0.012/次 · 每页约 20 条评价
+- [Trendyol 商品评价](https://okdata.online/zh/apis/trendyol/products/reviews/list/) (`trendyol.list.product_reviews`): $0.022/次 · 每页约 30 条评价
 - [B 站游戏评价](https://okdata.online/zh/apis/bilibili/games/reviews/list/) (`bilibili.list.game_reviews`): $0.0025/次 · 每页约 10 条评价
+- [转转机型买家评价](https://okdata.online/zh/apis/zhuanzhuan/models/reviews/list/) (`zhuanzhuan.list.model_reviews`): $0.035/次 · 每页约 23 条评价
+- [Expedia 酒店评价](https://okdata.online/zh/apis/expedia/hotels/reviews/list/) (`expedia.list.hotel_reviews`): $0.0035/次 · 每页约 20 条评价

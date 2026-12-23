@@ -55,3 +55,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Instagram places nearby](https://okdata.online/apis/instagram/locations/related/) (`instagram.related.locations`): $0.0025 per call · about 20 results per page
 - [Instagram place search](https://okdata.online/apis/instagram/locations/search/) (`instagram.search.locations`): $0.005 per call · about 30 results per page
 - [TikTok place search](https://okdata.online/apis/tiktok/places/search/) (`tiktok.search.places`): $0.0025 per call · about 20 results per page
+- [Expedia hotel search](https://okdata.online/apis/expedia/hotels/search/) (`expedia.search.hotels`): $0.0035 per call · about 24 results per page
+- [Expedia hotel details](https://okdata.online/apis/expedia/hotels/get/) (`expedia.get.hotel`): $0.0035 per call

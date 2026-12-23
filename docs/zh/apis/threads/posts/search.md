@@ -19,7 +19,7 @@
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
-| `query` | string | 是 |  | 关键词，和在平台搜索框里输入的一样。（例：`bitcoin`） |
+| `query` | string | 是 |  | 关键词，和在平台搜索框里输入的一样。（例：`coffee`） |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -51,7 +51,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ```bash
 curl -G "https://api.okdata.online/v1/threads/search/posts" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
-  --data-urlencode 'query=bitcoin'
+  --data-urlencode 'query=coffee'
 ```
 
 ### Python
@@ -63,7 +63,7 @@ import requests
 resp = requests.get(
     "https://api.okdata.online/v1/threads/search/posts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
-    params={"query": "bitcoin"},
+    params={"query": "coffee"},
     timeout=60,
 )
 body = resp.json()
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 
 ```ts
 const url = new URL('https://api.okdata.online/v1/threads/search/posts');
-url.searchParams.set('query', "bitcoin");
+url.searchParams.set('query', "coffee");
 
 const res = await fetch(url, {
   headers: {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "name": "call",
   "arguments": {
     "capability": "threads.search.posts",
-    "query": "bitcoin"
+    "query": "coffee"
   }
 }
 ```
@@ -210,3 +210,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Threads 热门话题](https://okdata.online/zh/apis/threads/trends/list/)：$0.0025/次 · 每页约 15 条榜单
 - [Threads 话题帖子](https://okdata.online/zh/apis/threads/topics/posts/list/)：$0.0025/次 · 每页约 10 条帖子
 - [Threads 账号互动数据](https://okdata.online/zh/apis/threads/users/metrics/)：$0.0025/次
+- [Threads 社区](https://okdata.online/zh/apis/threads/communities/list/)：$0.0025/次 · 每页约 20 个账号
+- [Threads 推荐帖子](https://okdata.online/zh/apis/threads/posts/recommended/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Threads 账号转发](https://okdata.online/zh/apis/threads/users/reposts/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Threads 账号回复](https://okdata.online/zh/apis/threads/users/replies/list/)：$0.0025/次 · 每页约 10 条帖子

@@ -184,3 +184,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Twitch endpoints
 
 - [Twitch clip detail](https://okdata.online/apis/twitch/clips/get/): $0.005 per call
+- [Twitch channel clips](https://okdata.online/apis/twitch/users/clips/list/): $0.0035 per call · about 10 posts per page
+- [Twitch live streams in a category](https://okdata.online/apis/twitch/categories/streams/list/): $0.0035 per call · about 10 results per page
+- [Twitch top categories](https://okdata.online/apis/twitch/categories/trending/): $0.0035 per call · about 10 board entries per page
+- [Twitch top live streams](https://okdata.online/apis/twitch/streams/trending/): $0.0035 per call · about 10 results per page

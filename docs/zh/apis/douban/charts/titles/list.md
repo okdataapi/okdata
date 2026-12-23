@@ -216,3 +216,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [豆瓣短评](https://okdata.online/zh/apis/douban/titles/comments/list/)：$0.035/次 · 每页约 20 条评价
 - [豆瓣小组资料](https://okdata.online/zh/apis/douban/groups/get/)：$0.0025/次
 - [豆瓣小组帖子](https://okdata.online/zh/apis/douban/groups/topics/list/)：$0.06/次 · 每页约 20 条帖子
+- [豆瓣小组帖子详情](https://okdata.online/zh/apis/douban/groups/topics/get/)：$0.0035/次
+- [豆瓣小组帖子回复](https://okdata.online/zh/apis/douban/groups/topics/replies/list/)：$0.0035/次 · 每页约 100 条评论

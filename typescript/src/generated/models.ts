@@ -222,11 +222,73 @@ export interface AudienceSegment {
   count: number | null;
 }
 
+export interface Backlink {
+  /** The page the link is on. */
+  source_url: string;
+  /** That page's domain. */
+  source_domain: string | null;
+  /** That page's title. */
+  source_title: string | null;
+  /** The page it links to, on the site asked about. */
+  target_url: string | null;
+  /** The link text; for an image link, its alt text; null when there is none. */
+  anchor: string | null;
+  /** anchor (a text link), image, redirect, canonical or alternate. */
+  type: string | null;
+  /** Whether search engines follow it: true unless the link is marked nofollow. */
+  dofollow: boolean | null;
+  /** When the link was first seen (ISO). */
+  first_seen: string | null;
+  /** When it was last seen (ISO). */
+  last_seen: string | null;
+  /** Gone at the last check. */
+  lost: boolean | null;
+  /** The link's authority estimate, 0 to 100. */
+  rank: number | null;
+  /** The linking domain's authority estimate, 0 to 100. */
+  domain_rank: number | null;
+  /** How spammy the link looks, 0 to 100 (an estimate). (view=standard and up) */
+  spam_score?: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface Band {
   /** Low end of the band; null when open-ended ("< 400"). */
   min: number | null;
   /** High end of the band; null when open-ended ("> 0.95"). */
   max: number | null;
+}
+
+export interface BarcodeProduct {
+  /** The barcode asked for (EAN-13 and the like). */
+  barcode: string;
+  /** The product name, as registered. */
+  name: string | null;
+  /** The brand. */
+  brand: string | null;
+  /** The spec, such as the net content (250毫升). */
+  spec: string | null;
+  /** The product category, in Chinese, where registered. */
+  category: string | null;
+  /** The company that registered the barcode, a business. */
+  manufacturer: string | null;
+  /** That company's address, where registered. */
+  manufacturer_address: string | null;
+  /** Whether the registration is valid, in Chinese (有效). */
+  registration_status: string | null;
+  /** Gross weight as registered, with its unit. */
+  gross_weight: string | null;
+  /** Width as registered, with its unit. */
+  width: string | null;
+  /** Height as registered, with its unit. */
+  height: string | null;
+  /** Depth as registered, with its unit. */
+  depth: string | null;
+  /** A picture of the product, where one can be shared. (view=standard and up) */
+  image_url?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
 }
 
 export interface BoxOffice {
@@ -442,6 +504,43 @@ export interface Company {
   ext?: Record<string, unknown>;
 }
 
+export interface CompanyProfile {
+  /** What to pass to the platform's other endpoints: the company's domain. */
+  id: string;
+  /** Position in a ranking or list, from 1; null for a lookup. */
+  rank: number | null;
+  /** The company or brand name. */
+  name: string;
+  /** The company's website domain. */
+  domain: string | null;
+  /** What the company does, in its own words. */
+  description: string | null;
+  /** The industry, as the source names it. */
+  industry: string | null;
+  /** private, public…, as the source puts it. (view=standard and up) */
+  type?: string | null;
+  /** Headcount, where given. */
+  employees: number | null;
+  /** Headcount range as the source gives it, such as 1001-5000. */
+  size: string | null;
+  /** Year founded. */
+  founded: number | null;
+  /** Country of the headquarters, as a two-letter code (US, IE…). */
+  country: string | null;
+  /** City of the headquarters. */
+  city: string | null;
+  /** Street address of the headquarters, where given. (view=standard and up) */
+  address?: string | null;
+  /** Link to the company's logo, where given. (view=standard and up) */
+  logo_url?: string | null;
+  /** The company's own pages on other sites, by site: linkedin, x, facebook, instagram, youtube, github, crunchbase… (view=standard and up) */
+  links?: Record<string, unknown> | null;
+  /** Total funding raised, in USD, where known. */
+  funding_usd: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface ContentShare {
   /** The content category, in the platform's words. */
   name: string;
@@ -530,6 +629,31 @@ export interface Danmaku {
   ext?: Record<string, unknown>;
 }
 
+export interface DomainRanking {
+  /** The domain. */
+  domain: string;
+  /** The search market, as a two-letter code (US, GB, DE…). */
+  country: string | null;
+  /** The search language, as a two-letter code (en, de…). */
+  language: string | null;
+  /** Keywords it ranks for in Google's organic results. */
+  keywords: number | null;
+  /** Estimated organic visits a month from those keywords. */
+  est_traffic: number | null;
+  /** What those visits would cost as search ads, in US dollars a month (an estimate). */
+  est_traffic_cost: number | null;
+  /** Keywords by position band in the organic results: "1", "2-3", "4-10", "11-20" and on to "91-100". (view=standard and up) */
+  positions?: Record<string, unknown> | null;
+  /** Keywords it shows search ads for. (view=standard and up) */
+  paid_keywords?: number | null;
+  /** For a competing domain: keywords both it and the domain asked about rank for; null otherwise. */
+  shared_keywords: number | null;
+  /** For a competing domain: its average position on those shared keywords; null otherwise. */
+  avg_position: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface Event {
   /** The event ID; facebook.get.event takes it. */
   id: string;
@@ -567,6 +691,27 @@ export interface Event {
   ext?: Record<string, unknown>;
 }
 
+export interface FinancialReport {
+  /** The ticker; for a token, its symbol or the project's name. */
+  symbol: string;
+  /** What the figures are: income_statement, balance_sheet or cash_flow; a statistics section (valuation, ratios, dividends…); earnings; recommendations or rating_change; ownership or holder; supply or listings for a token. */
+  report: string;
+  /** Who the row comes from when that is not the company: the analyst firm of a rating change, the institution of a holding. */
+  name: string | null;
+  /** The period as the source labels it: 12M or 3M for a statement, Dec 2025 for a quarter, 0m for this month and -1m for the one before for recommendations. */
+  period: string | null;
+  /** The last day of the period, or the date of a report or filing (YYYY-MM-DD); for a rating change, when it was made (ISO 8601 in UTC). */
+  period_end: string | null;
+  /** ISO 4217 currency code of the amounts. */
+  currency: string | null;
+  /** The figures, by name, as numbers where they are numbers (percentages as 34.2 for 34.2%) and as text otherwise; each endpoint lists its names. */
+  values: Record<string, unknown>;
+  /** A sentence that sums the figures up, where the source gives one. (view=standard and up) */
+  summary?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface FollowerHistory {
   /** The creator ID asked about. */
   creator_id: string;
@@ -587,6 +732,39 @@ export interface FollowerPoint {
   date: string;
   /** Followers that day. */
   followers: number | null;
+}
+
+export interface HuahuoCreatorMetrics {
+  /** The Bilibili UID (mid) of the creator. */
+  creator_id: string;
+  /** The period the figures cover: the last 180, 90 or 30 days. */
+  window: '180d' | '90d' | '30d';
+  /** Videos published in the period. */
+  videos: number | null;
+  /** Huahuo orders (商单) the creator delivered in the period. */
+  orders: number | null;
+  /** Videos Huahuo counts as hot. */
+  hot_videos: number | null;
+  /** Hot videos as a share of the videos, 0 to 1. */
+  hot_rate: number | null;
+  /** Videos Huahuo counts as breakout hits (爆款). */
+  breakout_videos: number | null;
+  /** Breakout hits as a share of the videos, 0 to 1. */
+  breakout_rate: number | null;
+  /** The share of videos with high engagement, 0 to 1. */
+  high_engagement_rate: number | null;
+  /** Times the creator's videos made Bilibili's weekly must-watch list (每周必看). */
+  weekly_picks: number | null;
+  /** Times the creator's videos made Bilibili's rankings (排行榜). */
+  ranking_entries: number | null;
+  /** The share of the videos in each content area (分区). */
+  categories: NamedShare[] | null;
+  /** The share of the videos in each length band, in Huahuo's bands (10min以上 and so on). */
+  durations: NamedShare[] | null;
+  /** The share of views on each device, in Huahuo's words: APP (the phone app), PC, OTT (TV) and OTHER. */
+  devices: NamedShare[] | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
 }
 
 export interface IcpRecord {
@@ -723,16 +901,16 @@ export interface KeywordAudience {
 export interface KeywordHistory {
   /** The keyword. */
   keyword: string;
-  /** One entry a day, oldest first. */
+  /** One entry a period, oldest first: a day on the Chinese platforms' indexes; a day or a week on Google Trends, by the window asked. */
   points: KeywordPoint[];
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
 }
 
 export interface KeywordPoint {
-  /** The day: a calendar day in China time (UTC+8), written as 00:00 UTC of that date. */
+  /** When the period starts, written as 00:00 UTC of that date: a calendar day in China time (UTC+8) on the Chinese platforms' indexes; on Google Trends the day, or the first day (Sunday) of the week. */
   date: string;
-  /** That day's search index: the platform's measure of search interest, not a count of searches; null for a day the index has not published yet. */
+  /** The period's search index: the platform's measure of search interest, not a count of searches (on Google Trends 0 to 100, where 100 is the peak among the keywords asked); null where the index is not out yet or Google Trends has no data. */
   search_index: number | null;
   /** That day's composite index: the platform's measure of attention to content about the keyword, not a count; null for a day the index has not published yet. */
   composite_index: number | null;
@@ -744,6 +922,30 @@ export interface KeywordPoint {
   views?: number | null;
   /** Interactions with those posts that day. (view=standard and up) */
   engagements?: number | null;
+}
+
+export interface KeywordPosition {
+  /** The product's ASIN on Amazon, the app's ID on the App Store or Google Play. */
+  id: string;
+  /** Its place in the search results, from 1. */
+  position: number | null;
+  /** Whether it shows there as an ad (sponsored) or not (organic). */
+  placement: ('organic' | 'sponsored') | null;
+}
+
+export interface KeywordRank {
+  /** The keyword, as shoppers type it. */
+  keyword: string;
+  /** Estimated searches a month in the store; 0 where too few to estimate. */
+  search_volume: number | null;
+  /** Results the store shows for the keyword, where given. (view=standard and up) */
+  results?: number | null;
+  /** When the positions were seen, ISO 8601 in UTC. (view=standard and up) */
+  ranked_at?: string | null;
+  /** Where each product or app asked about appears in the results, in the order asked. */
+  rankings: KeywordPosition[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
 }
 
 export interface KeywordRelated {
@@ -785,6 +987,70 @@ export interface KnowledgePanel {
   website: string | null;
   /** The panel's image. (view=standard and up) */
   image_url?: string | null;
+}
+
+export interface LinkCategory {
+  /** The content category, in the platform's words. */
+  name: string;
+  /** For a subcategory, the category it belongs to; null for a top category. */
+  parent: string | null;
+  /** Connected users who came through it. */
+  users: number | null;
+}
+
+export interface LinkProfile {
+  /** What the figures are for: the site or page asked about, one of its pages, a domain linking to it, an anchor text ('' for links without text) or a competing domain. */
+  target: string;
+  /** In a month-by-month history, the month's last day (YYYY-MM-DD); null otherwise. */
+  date: string | null;
+  /** Links pointing at it. */
+  backlinks: number | null;
+  /** Domains linking to it. */
+  referring_domains: number | null;
+  /** Pages linking to it. (view=standard and up) */
+  referring_pages?: number | null;
+  /** Links that point at pages that no longer answer. (view=standard and up) */
+  broken_backlinks?: number | null;
+  /** Authority estimate, 0 to 100. */
+  rank: number | null;
+  /** How spammy the links look, 0 to 100 (an estimate). */
+  spam_score: number | null;
+  /** When a link to it was first seen (ISO). (view=standard and up) */
+  first_seen?: string | null;
+  /** When its links were last seen, if they are all gone (ISO); null while any is live. (view=standard and up) */
+  lost_at?: string | null;
+  /** In a history: links found that month; null otherwise. */
+  new_backlinks: number | null;
+  /** In a history: links lost that month; null otherwise. */
+  lost_backlinks: number | null;
+  /** In a history: linking domains gained that month; null otherwise. (view=standard and up) */
+  new_referring_domains?: number | null;
+  /** In a history: linking domains lost that month; null otherwise. (view=standard and up) */
+  lost_referring_domains?: number | null;
+  /** For a competing domain: linking domains it shares with the site asked about; null otherwise. */
+  shared_referring_domains: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface LinkSource {
+  /** The source, in the platform's words: 个人 for the creator's own videos, 星图 for videos ordered through Xingtu. */
+  name: string;
+  /** Connected users who came through this source. */
+  users: number | null;
+  /** The content categories they came through, top categories and their subcategories. */
+  categories: LinkCategory[];
+}
+
+export interface LinkTier {
+  /** The tier, 1 to 4, numbered as Xingtu numbers it. */
+  tier: number;
+  /** Connected users in the tier. */
+  users: number | null;
+  /** The tier's share of all connected users, 0 to 1. */
+  share: number | null;
+  /** The median of this tier among creators in the same industry. */
+  industry_median: number | null;
 }
 
 export interface LiveMetrics {
@@ -1016,6 +1282,13 @@ export interface Music {
   ext?: Record<string, unknown>;
 }
 
+export interface NamedShare {
+  /** What the share is of, in the platform's words: a content area, a length band or a device. */
+  name: string;
+  /** The share, 0 to 1. */
+  share: number | null;
+}
+
 export interface NewsArticle {
   /** Place in the list, from 1. */
   rank: number;
@@ -1031,6 +1304,19 @@ export interface NewsArticle {
   published_at: string | null;
   /** Thumbnail. (view=standard and up) */
   thumbnail_url?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface Outcome {
+  /** The outcome: Yes, No, a team, a candidate… */
+  label: string;
+  /** 0 to 1: the market's chance of this outcome. */
+  price: number | null;
+  /** On an event, the market the outcome belongs to (its slug); null on a market. */
+  market_id: string | null;
+  /** On an event, that market's question. */
+  market_title: string | null;
 }
 
 export interface PgyComponentClicks {
@@ -1523,6 +1809,99 @@ export interface PostMedia {
   ext?: Record<string, unknown>;
 }
 
+export interface PredictionMarket {
+  /** The slug; a market's goes to polymarket.list.trades. */
+  id: string;
+  /** The page. */
+  url: string | null;
+  /** The question, or the name of the event. */
+  title: string;
+  /** How it resolves, as the platform describes it. (view=standard and up) */
+  description?: string | null;
+  /** open (still trading) or closed. */
+  status: string | null;
+  /** Each outcome and its price; an event lists its markets' outcomes, up to 10 markets. */
+  outcomes: Outcome[];
+  /** The outcome it resolved to, once closed. */
+  winning_outcome: string | null;
+  /** How many markets an event groups; null for a market. */
+  market_count: number | null;
+  /** Traded value, all time, in US dollars. */
+  volume: number | null;
+  /** Traded value in the last 24 hours, in US dollars. */
+  volume_24h: number | null;
+  /** Liquidity on the order book, in US dollars. (view=standard and up) */
+  liquidity?: number | null;
+  /** Value of the shares held open, in US dollars, where given. (view=standard and up) */
+  open_interest?: number | null;
+  /** The platform's tags. (view=standard and up) */
+  tags?: string[];
+  /** For a market, the event it belongs to (its slug). */
+  event_id: string | null;
+  /** Its image. (view=standard and up) */
+  image_url?: string | null;
+  /** When trading opened, ISO 8601 in UTC. (view=standard and up) */
+  start_at?: string | null;
+  /** When it is due to end, ISO 8601 in UTC. */
+  end_at: string | null;
+  /** When it closed, ISO 8601 in UTC. (view=standard and up) */
+  closed_at?: string | null;
+  /** When it was created, ISO 8601 in UTC. (view=standard and up) */
+  created_at?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface PricePoint {
+  /** What is priced: the ticker or token symbol, or the market of a prediction-market trade (its slug). */
+  symbol: string;
+  /** For a prediction-market trade, the outcome traded. */
+  name: string | null;
+  /** The start of the bar, the moment of the price, or when the trade happened, ISO 8601 in UTC. */
+  at: string;
+  /** The close of the bar, the price at that moment, or the price of the trade. */
+  price: number | null;
+  /** The open of the bar. */
+  open: number | null;
+  /** The high of the bar. */
+  high: number | null;
+  /** The low of the bar. */
+  low: number | null;
+  /** Units traded in the bar, or the size of the trade. */
+  volume: number | null;
+  /** buy or sell, for a trade. */
+  side: string | null;
+  /** ISO 4217 currency code of the prices, where known. */
+  currency: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface PriceQuote {
+  /** What is priced: the model's ID (give it to the model endpoints), or gold. */
+  id: string;
+  /** Its name as the marketplace shows it. */
+  name: string;
+  /** deal: what it sold for; listing: what it is on sale for; trade_in: what the marketplace pays for it. */
+  type: 'deal' | 'listing' | 'trade_in';
+  /** ISO 4217 currency code. */
+  currency: string | null;
+  /** What one price is for: an item, or a gram (gold). */
+  unit: 'item' | 'gram';
+  /** The latest price: the series' latest point, or the quote itself; for a model's trade-in, the most it pays. */
+  price: number | null;
+  /** The lowest price over the period the series covers, where given. */
+  price_min: number | null;
+  /** The highest price over the period the series covers, where given. */
+  price_max: number | null;
+  /** When the price was quoted, ISO 8601 in UTC, where given. (view=standard and up) */
+  quoted_at?: string | null;
+  /** The price over time, oldest first: weekly for a model, daily for gold; empty where none is given. */
+  history: QuotePoint[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface Product {
   /** Product ID in the shop. */
   id: string;
@@ -1589,6 +1968,59 @@ export interface ProductSales {
   ext?: Record<string, unknown>;
 }
 
+export interface Property {
+  /** The home's id on the site: Realtor.com's property id, Zillow's zpid. */
+  id: string;
+  /** The home's page on the site. */
+  url: string | null;
+  /** Street address, with the unit where there is one. */
+  address: string | null;
+  /** City. */
+  city: string | null;
+  /** Two-letter US state code. */
+  state: string | null;
+  /** ZIP code. */
+  postal_code: string | null;
+  /** for_sale, sold, for_rent…, as the site puts it, in lowercase. */
+  status: string | null;
+  /** The price the site shows: the asking price, or the sale price once sold. */
+  price: number | null;
+  /** ISO 4217 currency code of the prices. */
+  currency: string | null;
+  /** single_family, condos, townhomes…, as the site puts it, in lowercase. */
+  type: string | null;
+  /** Bedrooms. */
+  beds: number | null;
+  /** Bathrooms. */
+  baths: number | null;
+  /** Interior area in square feet. */
+  area_sqft: number | null;
+  /** Lot area in square feet. (view=standard and up) */
+  lot_sqft?: number | null;
+  /** Year built. */
+  year_built: number | null;
+  /** When it was listed, ISO 8601 in UTC, where given. (view=standard and up) */
+  listed_at?: string | null;
+  /** When it last sold, ISO 8601 in UTC, where given. (view=standard and up) */
+  sold_at?: string | null;
+  /** The price it last sold for, where given. (view=standard and up) */
+  sold_price?: number | null;
+  /** The site's estimate of the home's value (Zillow's Zestimate), where given. */
+  estimate: number | null;
+  /** The site's estimate of the monthly rent, where given. (view=standard and up) */
+  rent_estimate?: number | null;
+  /** The value assessed for property tax, where given. (view=standard and up) */
+  tax_assessed_value?: number | null;
+  /** Days on the site, as the site counts them. (view=standard and up) */
+  days_on_market?: number | null;
+  /** The listing brokerage, a business, where given; never an agent. (view=standard and up) */
+  broker?: string | null;
+  /** A photo of the home, where given. (view=standard and up) */
+  image_url?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface Question {
   /** Question ID. */
   id: string;
@@ -1606,6 +2038,52 @@ export interface Question {
   url?: string | null;
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
+}
+
+export interface Quote {
+  /** What to pass to the platform's other endpoints: the ticker on Yahoo Finance; for a token, its id (bitcoin, usd-coin), where given. */
+  id: string | null;
+  /** Position in a ranking or list, from 1; null for a lookup. */
+  rank: number | null;
+  /** The ticker, contract or token symbol. */
+  symbol: string;
+  /** The name: the company, fund or token; for an option contract, the underlying, expiry, strike and call or put. */
+  name: string | null;
+  /** equity, etf, mutualfund, index, cryptocurrency…; call or put for an option contract. */
+  type: string | null;
+  /** Where it trades, as the platform names it. */
+  exchange: string | null;
+  /** ISO 4217 currency code of the prices. */
+  currency: string | null;
+  /** The last price, in currency. */
+  price: number | null;
+  /** Change since the previous close, in currency. */
+  change: number | null;
+  /** The same change in percent (1.5 is 1.5%). */
+  change_pct: number | null;
+  /** The best bid, where given. (view=standard and up) */
+  bid?: number | null;
+  /** The best ask, where given. (view=standard and up) */
+  ask?: number | null;
+  /** Units traded today: shares or contracts; for a token, the value traded in the last 24 hours, in currency. */
+  volume: number | null;
+  /** Market value, in currency. */
+  market_cap: number | null;
+  /** When the price is from, ISO 8601 in UTC, where given. (view=standard and up) */
+  at?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface QuotePoint {
+  /** The day, YYYY-MM-DD; for a weekly series, the week's first day. */
+  date: string;
+  /** The price that day, or the week's average, in the quote's currency. */
+  price: number | null;
+  /** The week's lowest price; null in a daily series. */
+  price_min: number | null;
+  /** The week's highest price; null in a daily series. */
+  price_max: number | null;
 }
 
 export interface Rate {
@@ -1701,6 +2179,46 @@ export interface SearchFilter {
   exclusive: boolean | null;
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
+}
+
+export interface SearchKeyword {
+  /** The keyword. */
+  keyword: string;
+  /** The search market, as a two-letter code (US, GB, DE…). */
+  country: string | null;
+  /** The search language, as a two-letter code (en, de…). */
+  language: string | null;
+  /** Average Google searches a month over the last 12 months. */
+  search_volume: number | null;
+  /** Average cost per click of a search ad, in US dollars. */
+  cpc: number | null;
+  /** Competition for search ads, 0 to 1. */
+  competition: number | null;
+  /** How hard it is to reach the top 10, 0 to 100 (an estimate). */
+  difficulty: number | null;
+  /** What searchers want: informational, navigational, commercial or transactional (an estimate). */
+  intent: string | null;
+  /** Searches by month, newest first, keyed YYYY-MM. (view=standard and up) */
+  monthly_searches?: Record<string, unknown> | null;
+  /** Where each domain asked about shows for the keyword, in the order asked; empty when no domain was asked about. */
+  rankings: SearchRanking[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface SearchRanking {
+  /** The result's domain. */
+  domain: string | null;
+  /** The result's link. */
+  url: string | null;
+  /** The result's title. */
+  title: string | null;
+  /** organic, paid, featured_snippet, local_pack… */
+  type: string | null;
+  /** Its place among results of its type, from 1. */
+  position: number | null;
+  /** Estimated visits a month it brings. */
+  est_traffic: number | null;
 }
 
 export interface Segment {
@@ -1893,6 +2411,46 @@ export interface Sku {
   ext?: Record<string, unknown>;
 }
 
+export interface Snippet {
+  /** Position in the list, from 1; null for a single text. */
+  rank: number | null;
+  /** The headline, where the text has one. */
+  title: string | null;
+  /** The text. */
+  text: string;
+  /** Where the text comes from, in the source's words: the song a comment is under. */
+  source: string | null;
+  /** The day the text is for, YYYY-MM-DD, where given. */
+  date: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface StayAvailability {
+  /** The listing or property: Airbnb's listing ID, Booking.com's property ID, as airbnb.listings.get and booking.hotels.get give them. */
+  place_id: string;
+  /** The night, YYYY-MM-DD in the place's own time; on a rate list, the check-in day of a one-night stay. */
+  date: string;
+  /** The room type the row prices, as the platform names it; null where a whole listing is booked (Airbnb). */
+  room: string | null;
+  /** Whether the night can be booked. */
+  available: boolean | null;
+  /** The price of the night, in currency; null where not shown. */
+  price: number | null;
+  /** The price before a discount, where one is shown. (view=standard and up) */
+  original_price?: number | null;
+  /** ISO 4217 currency code. */
+  currency: string | null;
+  /** Rooms of this type left at this price, where shown. */
+  rooms_left: number | null;
+  /** The shortest stay allowed from this night, in nights. */
+  min_nights: number | null;
+  /** The longest stay allowed from this night, in nights. (view=standard and up) */
+  max_nights?: number | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface TextBlock {
   /** Which image, from 0, in the post's order; null for video frames. */
   index: number | null;
@@ -1943,6 +2501,33 @@ export interface TopicMetrics {
   posts: number | null;
 }
 
+export interface TrafficRestriction {
+  /** The city, as the source names it. */
+  city: string;
+  /** The city's 6-digit administrative code. */
+  city_code: string;
+  /** The day, YYYY-MM-DD in China time. */
+  date: string;
+  /** The weekday, in Chinese (星期二). */
+  weekday: string | null;
+  /** Which vehicles the rule is for, in the city's words (通用 for all). */
+  vehicle_type: string | null;
+  /** Whether plate-number restrictions apply that day; false when the city says 不限行. */
+  restricted: boolean | null;
+  /** The plate end digits kept off the roads that day, as the city puts it (1和6); null when nothing is restricted. */
+  plates: string | null;
+  /** Which character of the plate counts, in the city's words. */
+  plate_rule: string | null;
+  /** When the restriction applies, as the city gives the hours (07:00-20:00), with the city's label in front where it gives one. */
+  hours: string[] | null;
+  /** Where it applies, in the city's words. */
+  zone: string | null;
+  /** The rule in full, in the city's words. */
+  rule: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface Transcript {
   /** ID of the video. */
   video_id: string;
@@ -1967,6 +2552,66 @@ export interface Trend {
   platform: string;
 }
 
+export interface Weather {
+  /** The place the weather is for, as the forecast names it. */
+  area: string;
+  /** Its weather city ID (101210101 for Hangzhou); city takes it. */
+  area_id: string | null;
+  /** Its province. */
+  province: string | null;
+  /** The day, YYYY-MM-DD in China time. */
+  date: string | null;
+  /** The hour, ISO 8601 in UTC, for hourly rows; null for the current weather and for days. */
+  at: string | null;
+  /** The weather in words, in Chinese (晴, 多云, 阴, 小雨…). */
+  condition: string | null;
+  /** The same as a code (qing, duoyun, yin…). */
+  condition_code: string | null;
+  /** Temperature in °C: now for the current weather, the hour's for hourly rows, the forecast's for a day. */
+  temperature: number | null;
+  /** The day's low, °C. */
+  low: number | null;
+  /** The day's high, °C. */
+  high: number | null;
+  /** Wind direction, in Chinese (西北风). */
+  wind_direction: string | null;
+  /** Wind force as forecast (2级, 1-3级, <3级). */
+  wind_scale: string | null;
+  /** Wind speed, km/h. (view=standard and up) */
+  wind_speed?: number | null;
+  /** Relative humidity, %. */
+  humidity: number | null;
+  /** Precipitation, mm. */
+  precipitation: number | null;
+  /** Visibility, km. (view=standard and up) */
+  visibility?: number | null;
+  /** UV index, as forecast (0级, 2). (view=standard and up) */
+  uv_index?: string | null;
+  /** Air quality index (AQI); the current weather only. */
+  aqi: number | null;
+  /** The AQI band, in Chinese (优, 良, 轻度污染…); the current weather only. */
+  air_quality: string | null;
+  /** Sunrise, HH:mm China time. (view=standard and up) */
+  sunrise?: string | null;
+  /** Sunset, HH:mm China time. (view=standard and up) */
+  sunset?: string | null;
+  /** Weather warnings in force; the current weather only. */
+  alerts: WeatherAlert[] | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface WeatherAlert {
+  /** What the warning is for, in Chinese (大雾, 寒潮…). */
+  type: string | null;
+  /** Its colour level, in Chinese (蓝色, 黄色, 橙色, 红色). */
+  level: string | null;
+  /** The warning as issued. */
+  text: string | null;
+  /** When it was issued, ISO 8601 in UTC. */
+  issued_at: string | null;
+}
+
 export interface XingtuCampaign {
   /** Campaign ID. */
   id: string;
@@ -1988,6 +2633,29 @@ export interface XingtuCampaign {
   ends_at: string | null;
   /** The campaign's main image. (view=standard and up) */
   image_url?: string | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface XingtuCreatorCommerce {
+  /** Xingtu creator ID. */
+  creator_id: string;
+  /** When Xingtu last updated these figures. */
+  updated_at: string | null;
+  /** Seeding figures of the videos ordered through Xingtu (星图视频); null when Xingtu has none for the period. */
+  sponsored: XingtuSeedingFigures | null;
+  /** Seeding figures of the creator's own videos (个人视频); null when Xingtu has none for the period. */
+  personal: XingtuSeedingFigures | null;
+  /** The creator's credit score on Xingtu (信用分), out of 100. */
+  credit_score: number | null;
+  /** Share of advertisers' messages the creator replied to in the period, 0 to 1. */
+  reply_rate: number | null;
+  /** Orders the creator took in the period. */
+  orders: number | null;
+  /** Orders in progress now. */
+  orders_in_progress: number | null;
+  /** The most orders the creator had in progress at once in the period. (view=standard and up) */
+  max_orders_in_progress?: number | null;
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
 }
@@ -2035,6 +2703,23 @@ export interface XingtuCreatorKeywords {
   creator_id: string;
   /** One entry per keyword. */
   keywords: CreatorKeyword[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface XingtuCreatorLinks {
+  /** Xingtu creator ID. */
+  creator_id: string;
+  /** Xingtu's label for the kind of reach the creator has, in its words (传播, 种草 and so on). */
+  type: string | null;
+  /** Connected users in total, Xingtu's four tiers together. */
+  users: number | null;
+  /** How far from the top of comparable creators the total is, 0 to 1 (0.05 is the top 5%). */
+  rank_share: number | null;
+  /** Xingtu's four tiers of connected users, 1 to 4 as Xingtu numbers them. */
+  tiers: LinkTier[] | null;
+  /** Where the connected users came from: the creator's own videos (个人) or the videos ordered through Xingtu (星图), each by content category. */
+  sources: LinkSource[] | null;
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
 }
@@ -2121,4 +2806,21 @@ export interface XingtuPostMetrics {
   completion_rate: number | null;
   /** Interactions per view, 0 to 1. */
   engagement_rate: number | null;
+}
+
+export interface XingtuSeedingFigures {
+  /** Band of the average searches viewers made after watching a video (看后搜), in the platform's words. */
+  searches_after_view_range: string | null;
+  /** Share of comparable creators this one beats on searches after viewing, 0 to 1. (view=standard and up) */
+  searches_after_view_percentile?: number | null;
+  /** Band of the average share of viewers who searched after watching, in the platform's words. */
+  search_after_view_rate_range: string | null;
+  /** Share of comparable creators this one beats on the search-after-viewing rate, 0 to 1. (view=standard and up) */
+  search_after_view_rate_percentile?: number | null;
+  /** Band of the click rate of the search words shown with the videos, in the platform's words. */
+  search_word_click_rate_range: string | null;
+  /** Band of the average number of people a video adds to Xingtu's A3 group (people seeded with interest, 种草人群), in the platform's words. */
+  a3_growth_range: string | null;
+  /** Share of comparable creators this one beats on A3 growth, 0 to 1. (view=standard and up) */
+  a3_growth_percentile?: number | null;
 }

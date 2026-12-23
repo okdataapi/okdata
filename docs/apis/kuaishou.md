@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/kuaishou/
 
-18 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Kuaishou login or cookies needed.
+20 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Kuaishou login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -26,13 +26,15 @@ Canonical page: https://okdata.online/apis/kuaishou/
 | [Kuaishou music chart](https://okdata.online/apis/kuaishou/music/trending/) | `kuaishou.music.trending` | Music[] | $0.0025 per call · about 25 results per page |
 | [Kuaishou live room search](https://okdata.online/apis/kuaishou/live/search/) | `kuaishou.search.live_rooms` | LiveRoom[] | $0.022 per call · about 10 results per page |
 | [Kuaishou hot people board](https://okdata.online/apis/kuaishou/users/trending/) | `kuaishou.trending.users` | Account[] | $0.0025 per call · about 50 accounts per page |
+| [Kuaishou featured feed](https://okdata.online/apis/kuaishou/home/videos/list/) | `kuaishou.list.home_videos` | Post[] | $0.0025 per call · about 4 videos per page |
+| [Kuaishou music search](https://okdata.online/apis/kuaishou/music/search/) | `kuaishou.search.music` | Music[] | $0.022 per call · about 48 results per page |
 
 ## Good for
 
-- Content research: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.video_transcript`, `kuaishou.get.video_media`, `kuaishou.music.trending`
+- Content research: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.video_transcript`, `kuaishou.get.video_media`, `kuaishou.music.trending`, `kuaishou.list.home_videos`, `kuaishou.search.music`
 - Competitor monitoring: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.list.user_videos`, `kuaishou.live.users.get`, `kuaishou.brands.trending`, `kuaishou.search.live_rooms`
 - Word of mouth: `kuaishou.list.video_comments`, `kuaishou.list.comment_replies`
 - Creator discovery: `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.live.rooms.trending`, `kuaishou.search.live_rooms`, `kuaishou.trending.users`
-- Trend research: `kuaishou.list.trends`, `kuaishou.live.rooms.trending`, `kuaishou.live.products.trending`, `kuaishou.hotspots.list`, `kuaishou.brands.trending`, `kuaishou.music.trending`, `kuaishou.trending.users`
+- Trend research: `kuaishou.list.trends`, `kuaishou.live.rooms.trending`, `kuaishou.live.products.trending`, `kuaishou.hotspots.list`, `kuaishou.brands.trending`, `kuaishou.music.trending`, `kuaishou.trending.users`, `kuaishou.list.home_videos`, `kuaishou.search.music`
 - Product research: `kuaishou.live.products.trending`
 - Transcripts: `kuaishou.get.video_transcript`

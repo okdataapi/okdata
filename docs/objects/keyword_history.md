@@ -9,15 +9,15 @@ The same shape on every platform. A field a platform does not have is null, and 
 | Field | Type | Description |
 |---|---|---|
 | `keyword` | string | The keyword. |
-| `points` | KeywordPoint[] | One entry a day, oldest first. |
+| `points` | KeywordPoint[] | One entry a period, oldest first: a day on the Chinese platforms' indexes; a day or a week on Google Trends, by the window asked. |
 | `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ### KeywordPoint
 
 | Field | Type | Description |
 |---|---|---|
-| `date` | string | The day: a calendar day in China time (UTC+8), written as 00:00 UTC of that date. |
-| `search_index` | integer \| null | That day's search index: the platform's measure of search interest, not a count of searches; null for a day the index has not published yet. |
+| `date` | string | When the period starts, written as 00:00 UTC of that date: a calendar day in China time (UTC+8) on the Chinese platforms' indexes; on Google Trends the day, or the first day (Sunday) of the week. |
+| `search_index` | integer \| null | The period's search index: the platform's measure of search interest, not a count of searches (on Google Trends 0 to 100, where 100 is the peak among the keywords asked); null where the index is not out yet or Google Trends has no data. |
 | `composite_index` | integer \| null | That day's composite index: the platform's measure of attention to content about the keyword, not a count; null for a day the index has not published yet. |
 | `notes` | integer \| null | Posts about the keyword that day. |
 | `impressions` | integer \| null | Times those posts were shown that day. |
@@ -32,3 +32,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Baidu Index: keyword search index](https://okdata.online/apis/baidu/index/keywords/history/) (`baidu.index.keywords.history`): $0.075 per call
 - [Pinterest product category trend](https://okdata.online/apis/pinterest/product_categories/history/) (`pinterest.history.product_category`): $0.007 per call
 - [Pinterest related searches' trend](https://okdata.online/apis/pinterest/keywords/related/history/) (`pinterest.history.related_keywords`): $0.0025 per call · about 5 results per page
+- [Google Trends interest over time](https://okdata.online/apis/google/trends/interest/history/) (`google.history.search_interest`): $0.022 per call · about 5 results per page

@@ -176,3 +176,7 @@ console.log('cost: $' + body.meta.billing.amount);
 ### 网易云音乐不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## 网易云音乐的其他接口
+
+- [网易云音乐随机热评](https://okdata.online/zh/apis/netease_music/hot_comments/random/)：$0.0025/次

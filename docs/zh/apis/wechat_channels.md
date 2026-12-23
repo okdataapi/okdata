@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/wechat_channels/
 
-19 个接口，每次 $0.022 到 $0.19。地区：中国大陆。不需要微信视频号账号或 Cookie。
+21 个接口，每次 $0.022 到 $0.19。地区：中国大陆。不需要微信视频号账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -27,11 +27,14 @@
 | [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get/) | `wechat_channels.live.users.get` | LiveRoom | $0.022/次 |
 | [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/) | `wechat_channels.live.rooms.get` | LiveRoom | $0.022/次 |
 | [视频号号内搜索](https://okdata.online/zh/apis/wechat_channels/users/videos/search/) | `wechat_channels.search.user_videos` | Post[] | $0.022/次 · 每页约 20 条视频 |
+| [视频号视频文件地址](https://okdata.online/zh/apis/wechat_channels/videos/media/get/) | `wechat_channels.get.video_media` | PostMedia | $0.022/次 |
+| [视频号视频转文字](https://okdata.online/zh/apis/wechat_channels/videos/transcript/get/) | `wechat_channels.get.video_transcript` | Transcript | $0.19/次 |
 
 ## 适合做什么
 
-- 内容调研: `wechat_channels.search.videos`, `wechat_channels.list.user_videos`, `wechat_channels.get.video`, `wechat_channels.list.user_live_replays`, `wechat_channels.get.video_share_link`, `wechat_channels.list.user_collections`, `wechat_channels.list.collection_videos`, `wechat_channels.metrics.video`, `wechat_channels.huxuan.creators.videos.list`, `wechat_channels.huxuan.videos.get`, `wechat_channels.huxuan.videos.trending`, `wechat_channels.search.user_videos`
+- 内容调研: `wechat_channels.search.videos`, `wechat_channels.list.user_videos`, `wechat_channels.get.video`, `wechat_channels.list.user_live_replays`, `wechat_channels.get.video_share_link`, `wechat_channels.list.user_collections`, `wechat_channels.list.collection_videos`, `wechat_channels.metrics.video`, `wechat_channels.huxuan.creators.videos.list`, `wechat_channels.huxuan.videos.get`, `wechat_channels.huxuan.videos.trending`, `wechat_channels.search.user_videos`, `wechat_channels.get.video_media`, `wechat_channels.get.video_transcript`
 - 竞品监控: `wechat_channels.search.videos`, `wechat_channels.search.users`, `wechat_channels.get.user`, `wechat_channels.list.user_videos`, `wechat_channels.get.video`, `wechat_channels.list.user_live_replays`, `wechat_channels.list.user_collections`, `wechat_channels.list.collection_videos`, `wechat_channels.metrics.video`, `wechat_channels.live.users.get`, `wechat_channels.live.rooms.get`, `wechat_channels.search.user_videos`
 - 找博主: `wechat_channels.search.users`, `wechat_channels.get.user`, `wechat_channels.huxuan.creators.get`, `wechat_channels.huxuan.creators.videos.list`
 - 口碑分析: `wechat_channels.list.video_comments`, `wechat_channels.list.comment_replies`
 - 热点研究: `wechat_channels.huxuan.videos.trending`
+- 视频转文字: `wechat_channels.get.video_transcript`

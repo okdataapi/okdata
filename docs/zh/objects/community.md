@@ -33,3 +33,8 @@
 - [豆瓣小组资料](https://okdata.online/zh/apis/douban/groups/get/) (`douban.get.group`): $0.0025/次
 - [VK 社区资料](https://okdata.online/zh/apis/vk/communities/get/) (`vk.get.community`): $0.0025/次
 - [X 列表资料](https://okdata.online/zh/apis/x/lists/get/) (`x.get.list`): $0.035/次
+- [Discord 公开服务器目录](https://okdata.online/zh/apis/discord/servers/directory/list/) (`discord.list.directory_servers`): $0.0035/次 · 每页约 20 条结果
+- [PTT 热门看板](https://okdata.online/zh/apis/ptt/boards/trending/) (`ptt.trending.boards`): $0.007/次 · 每页约 128 条结果
+- [PTT 看板目录](https://okdata.online/zh/apis/ptt/boards/list/) (`ptt.list.boards`): $0.007/次 · 每页约 40 条结果
+- [Nextdoor 城市社区列表](https://okdata.online/zh/apis/nextdoor/neighborhoods/list/) (`nextdoor.list.neighborhoods`): $0.0035/次 · 每页约 25 条结果
+- [Nextdoor 城市概况](https://okdata.online/zh/apis/nextdoor/cities/get/) (`nextdoor.get.city`): $0.0035/次

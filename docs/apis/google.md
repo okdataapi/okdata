@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/google/
 
-21 endpoints, $0.0035 to $0.19 per call. Region: Global. No Google login or cookies needed.
+29 endpoints, $0.0035 to $0.19 per call. Region: Global. No Google login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -29,12 +29,20 @@ Canonical page: https://okdata.online/apis/google/
 | [Google election ads](https://okdata.online/apis/google/ads/political/list/) | `google.list.political_ads` | Ad[] | $0.016 per call · about 100 ads per page |
 | [Google top election advertisers](https://okdata.online/apis/google/advertisers/political/list/) | `google.list.political_advertisers` | Advertiser[] | $0.012 per call · about 100 advertisers per page |
 | [Google advertiser profile](https://okdata.online/apis/google/advertisers/get/) | `google.get.advertiser` | Advertiser | $0.0035 per call |
+| [Google Trends interest over time](https://okdata.online/apis/google/trends/interest/history/) | `google.history.search_interest` | KeywordHistory[] | $0.022 per call · about 5 results per page |
+| [Google News top stories](https://okdata.online/apis/google/news/headlines/list/) | `google.list.news_headlines` | NewsArticle[] | $0.016 per call · about 20 results per page |
+| [Google News topics](https://okdata.online/apis/google/news/topics/list/) | `google.list.news_topics` | Topic[] | $0.007 per call · about 10 results per page |
+| [Google News by topic](https://okdata.online/apis/google/news/topic_articles/list/) | `google.list.topic_news` | NewsArticle[] | $0.016 per call · about 20 results per page |
+| [Google News local news](https://okdata.online/apis/google/news/local/list/) | `google.list.local_news` | NewsArticle[] | $0.035 per call · about 20 results per page |
+| [A publisher's news on Google News](https://okdata.online/apis/google/news/publisher/list/) | `google.list.publisher_news` | NewsArticle[] | $0.016 per call · about 20 results per page |
+| [Google News story coverage](https://okdata.online/apis/google/news/story/list/) | `google.list.story_coverage` | NewsArticle[] | $0.016 per call · about 20 results per page |
+| [Google News breaking news](https://okdata.online/apis/google/news/breaking/list/) | `google.list.breaking_news` | NewsArticle[] | $0.016 per call · about 20 results per page |
 
 ## Good for
 
 - Ad intelligence: `google.search.advertisers`, `google.list.advertiser_ads`, `google.get.ad`, `google.list.removed_ads`, `google.get.removed_ad`, `google.list.political_ads`, `google.list.political_advertisers`, `google.get.advertiser`
-- Competitor monitoring: `google.list.advertiser_ads`, `google.search`, `google.news.search`, `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.jobs.search`, `google.maps.places.get`, `google.maps.places.reviews.list`, `google.get.ad`, `google.get.advertiser`
-- Content research: `google.search`, `google.images.search`, `google.suggestions.list`, `google.videos.search`, `google.scholar.search`
-- Word of mouth: `google.news.search`, `google.maps.places.reviews.list`
+- Competitor monitoring: `google.list.advertiser_ads`, `google.search`, `google.news.search`, `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.jobs.search`, `google.maps.places.get`, `google.maps.places.reviews.list`, `google.get.ad`, `google.get.advertiser`, `google.list.publisher_news`
+- Content research: `google.search`, `google.images.search`, `google.suggestions.list`, `google.videos.search`, `google.scholar.search`, `google.list.news_headlines`, `google.list.topic_news`, `google.list.local_news`
+- Word of mouth: `google.news.search`, `google.maps.places.reviews.list`, `google.list.local_news`, `google.list.publisher_news`, `google.list.story_coverage`, `google.list.breaking_news`
 - Product research: `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.maps.places.get`
-- Trend research: `google.trends.trending.list`
+- Trend research: `google.trends.trending.list`, `google.history.search_interest`, `google.list.news_headlines`, `google.list.news_topics`, `google.list.topic_news`, `google.list.story_coverage`, `google.list.breaking_news`

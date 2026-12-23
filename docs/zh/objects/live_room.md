@@ -57,4 +57,7 @@
 - [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/) (`wechat_channels.live.rooms.get`): $0.022/次
 - [拼多多直播间榜](https://okdata.online/zh/apis/pinduoduo/live/rooms/list/) (`pinduoduo.list.live_rooms`): $0.06/次 · 每页约 16 条结果
 - [TikTok 分类推荐直播间](https://okdata.online/zh/apis/tiktok/live/rooms/recommended/) (`tiktok.list.recommended_lives`): $0.0025/次 · 每页约 12 条结果
+- [Twitch 分类下的直播](https://okdata.online/zh/apis/twitch/categories/streams/list/) (`twitch.list.category_streams`): $0.0035/次 · 每页约 10 条结果
+- [Twitch 热门直播](https://okdata.online/zh/apis/twitch/streams/trending/) (`twitch.trending.streams`): $0.0035/次 · 每页约 10 条结果
+- [Kick 主播开播状态](https://okdata.online/zh/apis/kick/live/users/get/) (`kick.get.user_live`): $0.005/次
 - [快手直播搜索](https://okdata.online/zh/apis/kuaishou/live/search/) (`kuaishou.search.live_rooms`): $0.022/次 · 每页约 10 条结果

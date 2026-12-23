@@ -204,3 +204,10 @@ console.log('cost: $' + body.meta.billing.amount);
 - [微博账号内搜索](https://okdata.online/zh/apis/weibo/users/posts/search/)：$0.0025/次 · 每页约 48 条帖子
 - [微博热门榜](https://okdata.online/zh/apis/weibo/posts/trending/)：$0.0025/次 · 每页约 20 条帖子
 - [微博用户文章](https://okdata.online/zh/apis/weibo/users/articles/list/)：$0.0025/次 · 每页约 10 篇文章
+- [微博用户的视频合集](https://okdata.online/zh/apis/weibo/users/collections/list/)：$0.0025/次 · 每页约 20 条结果
+- [微博合集里的视频](https://okdata.online/zh/apis/weibo/collections/videos/list/)：$0.0025/次 · 每页约 20 条视频
+- [微博首页推荐](https://okdata.online/zh/apis/weibo/home/posts/list/)：$0.0025/次 · 每页约 10 条帖子
+- [微博精选视频](https://okdata.online/zh/apis/weibo/videos/featured/list/)：$0.0025/次 · 每页约 10 条帖子
+- [微博相似搜索词](https://okdata.online/zh/apis/weibo/keywords/related/)：$0.0025/次 · 每页约 50 条结果
+- [微博图片搜索](https://okdata.online/zh/apis/weibo/images/search/)：$0.0025/次 · 每页约 20 条结果
+- [微博用户相册](https://okdata.online/zh/apis/weibo/users/photos/list/)：$0.0025/次 · 每页约 20 条结果

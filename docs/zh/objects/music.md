@@ -36,3 +36,6 @@
 - [TikTok 音乐搜索](https://okdata.online/zh/apis/tiktok/music/search/) (`tiktok.music.search`): $0.0025/次 · 每页约 30 条结果
 - [TikTok 音乐详情](https://okdata.online/zh/apis/tiktok/music/get/) (`tiktok.get.music`): $0.0025/次
 - [Instagram 音乐搜索](https://okdata.online/zh/apis/instagram/music/search/) (`instagram.search.music`): $0.005/次 · 每页约 10 条结果
+- [Spotify 专辑](https://okdata.online/zh/apis/spotify/albums/get/) (`spotify.get.album`): $0.0035/次
+- [SoundCloud 播放列表搜索](https://okdata.online/zh/apis/soundcloud/playlists/search/) (`soundcloud.search.playlists`): $0.0035/次 · 每页约 20 条结果
+- [快手音乐搜索](https://okdata.online/zh/apis/kuaishou/music/search/) (`kuaishou.search.music`): $0.022/次 · 每页约 48 条结果

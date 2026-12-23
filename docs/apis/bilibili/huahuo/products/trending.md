@@ -1,6 +1,6 @@
 # Bilibili Huahuo product board API
 
-> Huahuo's X-Huo product board for one industry: the products that sell best through Bilibili creators' videos, the whole board in board order, each with the store link, title, price, commission rate and, as Huahuo bands them, orders and sales over the last day, 7 and 30 days, with the daily orders of the last 30 days under ext.
+> Huahuo's top-selling products board (X火) for one industry: the products that sell best through Bilibili creators' videos, the whole board in board order, each with the store link, title, price, commission rate and, as Huahuo bands them, orders and sales over the last day, 7 and 30 days, with the daily orders of the last 30 days under ext.
 
 Canonical page: https://okdata.online/apis/bilibili/huahuo/products/trending/
 
@@ -226,3 +226,13 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Bilibili game search](https://okdata.online/apis/bilibili/games/search/): $0.0025 per call · about 20 products per page
 - [Bilibili game boards](https://okdata.online/apis/bilibili/games/trending/): $0.0025 per call · about 20 products per page
 - [Bilibili Huahuo video board](https://okdata.online/apis/bilibili/huahuo/videos/trending/): $0.016 per call · about 15 videos per page
+- [Bilibili game test schedule](https://okdata.online/apis/bilibili/games/tests/list/): $0.0025 per call · about 20 products per page
+- [Bilibili related games](https://okdata.online/apis/bilibili/games/related/list/): $0.0025 per call · about 10 products per page
+- [Bilibili game guide search](https://okdata.online/apis/bilibili/games/guides/search/): $0.0025 per call · about 20 posts per page
+- [Bilibili home feed](https://okdata.online/apis/bilibili/home/videos/list/): $0.0025 per call · about 8 videos per page
+- [Bilibili Huahuo seeding creator board](https://okdata.online/apis/bilibili/huahuo/creators/seeding/trending/): $0.016 per call · about 50 creators per page
+- [Bilibili Huahuo commerce creator board](https://okdata.online/apis/bilibili/huahuo/creators/commerce/trending/): $0.016 per call · about 50 creators per page
+- [Bilibili Huahuo creators selling a product](https://okdata.online/apis/bilibili/huahuo/products/creators/list/): $0.016 per call · about 50 creators per page
+- [Bilibili Huahuo creator's recent videos](https://okdata.online/apis/bilibili/huahuo/creators/videos/list/): $0.016 per call · about 10 videos per page
+- [Bilibili Huahuo creator video figures](https://okdata.online/apis/bilibili/huahuo/creators/metrics/get/): $0.016 per call
+- [Bilibili Huahuo creator hit rates](https://okdata.online/apis/bilibili/huahuo/creators/highlights/get/): $0.016 per call

@@ -8,7 +8,7 @@ Canonical page: https://okdata.online/apis/xiaoyuzhou/
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [Xiaoyuzhou episode transcript](https://okdata.online/apis/xiaoyuzhou/episodes/transcript/get/) | `xiaoyuzhou.episodes.transcript.get` | Transcript | $0.016 per call |
+| [Xiaoyuzhou episode transcript](https://okdata.online/apis/xiaoyuzhou/episodes/transcript/get/) | `xiaoyuzhou.episodes.transcript.get` | Transcript | $0.016 per started 10 minutes of audio · at most $0.288 per call |
 
 ## Good for
 

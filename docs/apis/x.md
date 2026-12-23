@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/x/
 
-20 endpoints, $0.00033 to $0.06 per call. Region: Global. No X (Twitter) login or cookies needed.
+21 endpoints, $0.00033 to $0.06 per call. Region: Global. No X (Twitter) login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -28,12 +28,13 @@ Canonical page: https://okdata.online/apis/x/
 | [X account media posts](https://okdata.online/apis/x/users/media/list/) | `x.users.media.list` | Post[] | $0.0035 per call · about 20 posts per page |
 | [X account replies](https://okdata.online/apis/x/users/replies/list/) | `x.users.replies.list` | Post[] | $0.0035 per call · about 20 posts per page |
 | [X list details](https://okdata.online/apis/x/lists/get/) | `x.get.list` | Community | $0.035 per call |
+| [X top accounts board](https://okdata.online/apis/x/users/trending/) | `x.trending.users` | Account[] | $0.022 per call · about 20 accounts per page |
 
 ## Good for
 
 - Competitor monitoring: `x.get.post`, `x.get.user`, `x.list.user_posts`, `x.search.users`, `x.list.user_mentions`, `x.list.list_posts`, `x.list.user_reposts`, `x.get.user_live`, `x.users.media.list`, `x.users.replies.list`, `x.get.list`
 - Content research: `x.get.post`, `x.get.post_article`, `x.list.thread_posts`, `x.get.community`, `x.list.community_posts`, `x.search.communities`, `x.list.user_reposts`, `x.get.post_transcript`, `x.users.media.list`, `x.get.list`
 - Word of mouth: `x.search.posts`, `x.list.post_replies`, `x.list.post_quotes`, `x.list.user_mentions`, `x.list.community_posts`, `x.users.replies.list`
-- Trend research: `x.search.posts`
-- Creator discovery: `x.get.user`, `x.search.users`, `x.search.communities`
+- Trend research: `x.search.posts`, `x.trending.users`
+- Creator discovery: `x.get.user`, `x.search.users`, `x.search.communities`, `x.trending.users`
 - Transcripts: `x.get.post_transcript`

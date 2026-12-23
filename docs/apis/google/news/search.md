@@ -40,6 +40,7 @@ Each item is a [NewsArticle](https://okdata.online/docs/objects/news_article/).
 | `authors` | string[] \| null | Bylines, where Google lists them. |
 | `published_at` | string \| null | When it was published, ISO 8601 in UTC. |
 | `thumbnail_url` | string \| null | Thumbnail. |
+| `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Request examples
 
@@ -200,3 +201,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Google election ads](https://okdata.online/apis/google/ads/political/list/): $0.016 per call · about 100 ads per page
 - [Google top election advertisers](https://okdata.online/apis/google/advertisers/political/list/): $0.012 per call · about 100 advertisers per page
 - [Google advertiser profile](https://okdata.online/apis/google/advertisers/get/): $0.0035 per call
+- [Google Trends interest over time](https://okdata.online/apis/google/trends/interest/history/): $0.022 per call · about 5 results per page
+- [Google News top stories](https://okdata.online/apis/google/news/headlines/list/): $0.016 per call · about 20 results per page
+- [Google News topics](https://okdata.online/apis/google/news/topics/list/): $0.007 per call · about 10 results per page
+- [Google News by topic](https://okdata.online/apis/google/news/topic_articles/list/): $0.016 per call · about 20 results per page
+- [Google News local news](https://okdata.online/apis/google/news/local/list/): $0.035 per call · about 20 results per page
+- [A publisher's news on Google News](https://okdata.online/apis/google/news/publisher/list/): $0.016 per call · about 20 results per page
+- [Google News story coverage](https://okdata.online/apis/google/news/story/list/): $0.016 per call · about 20 results per page
+- [Google News breaking news](https://okdata.online/apis/google/news/breaking/list/): $0.016 per call · about 20 results per page

@@ -1,0 +1,27 @@
+# PricePoint
+
+> 价格序列里的一个点：K 线上的一根（开盘、最高、最低、收盘和成交量）、某一时刻的价格，或一笔成交。
+
+网页版：https://okdata.online/zh/docs/objects/price_point/
+
+所有平台同一种结构。平台没有的字段为 null，meta.unavailable 会说明原因。用 fields= 只取需要的字段。
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `symbol` | string | 标的：股票代码或代币符号，或预测市场成交所在的市场（slug）。 |
+| `name` | string \| null | 预测市场成交时为所买卖的结果。 |
+| `at` | string | K 线的开始时间、价格对应的时刻，或成交时间，ISO 8601，UTC。 |
+| `price` | number \| null | K 线的收盘价、该时刻的价格，或成交价。 |
+| `open` | number \| null | K 线的开盘价。 |
+| `high` | number \| null | K 线的最高价。 |
+| `low` | number \| null | K 线的最低价。 |
+| `volume` | number \| null | K 线内的成交量，或这笔成交的数量。 |
+| `side` | string \| null | 成交方向：buy（买）或 sell（卖）。 |
+| `currency` | string \| null | 价格的货币，ISO 4217 代码（已知时）。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
+
+## 返回 PricePoint 的接口
+
+- [Yahoo Finance 历史行情](https://okdata.online/zh/apis/yahoo_finance/prices/history/) (`yahoo_finance.history.prices`): $0.0035/次 · 每页约 21 条结果
+- [代币历史价格](https://okdata.online/zh/apis/crypto/prices/history/) (`crypto.history.prices`): $0.0035/次 · 每页约 30 条结果
+- [Polymarket 市场成交](https://okdata.online/zh/apis/polymarket/markets/trades/list/) (`polymarket.list.trades`): $0.016/次 · 每页约 50 条结果

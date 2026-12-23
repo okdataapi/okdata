@@ -19,7 +19,7 @@ One call costs $0.005 and returns one page of about 20 posts. Collecting 1,000 p
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
-| `query` | string | yes |  | Keywords, as a person would type them into the platform search box. (e.g. `bitcoin`) |
+| `query` | string | yes |  | Keywords, as a person would type them into the platform search box. (e.g. `coffee`) |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
@@ -51,7 +51,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 ```bash
 curl -G "https://api.okdata.online/v1/threads/search/posts" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
-  --data-urlencode 'query=bitcoin'
+  --data-urlencode 'query=coffee'
 ```
 
 ### Python
@@ -63,7 +63,7 @@ import requests
 resp = requests.get(
     "https://api.okdata.online/v1/threads/search/posts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
-    params={"query": "bitcoin"},
+    params={"query": "coffee"},
     timeout=60,
 )
 body = resp.json()
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 
 ```ts
 const url = new URL('https://api.okdata.online/v1/threads/search/posts');
-url.searchParams.set('query', "bitcoin");
+url.searchParams.set('query', "coffee");
 
 const res = await fetch(url, {
   headers: {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "name": "call",
   "arguments": {
     "capability": "threads.search.posts",
-    "query": "bitcoin"
+    "query": "coffee"
   }
 }
 ```
@@ -210,3 +210,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Threads trending now](https://okdata.online/apis/threads/trends/list/): $0.0025 per call · about 15 board entries per page
 - [Threads topic posts](https://okdata.online/apis/threads/topics/posts/list/): $0.0025 per call · about 10 posts per page
 - [Threads account engagement](https://okdata.online/apis/threads/users/metrics/): $0.0025 per call
+- [Threads communities](https://okdata.online/apis/threads/communities/list/): $0.0025 per call · about 20 accounts per page
+- [Threads recommended posts](https://okdata.online/apis/threads/posts/recommended/list/): $0.0025 per call · about 10 posts per page
+- [Threads account reposts](https://okdata.online/apis/threads/users/reposts/list/): $0.0025 per call · about 10 posts per page
+- [Threads account replies](https://okdata.online/apis/threads/users/replies/list/): $0.0025 per call · about 10 posts per page

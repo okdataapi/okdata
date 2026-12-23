@@ -1,6 +1,6 @@
 # TikTok 账号作品 API
 
-> 按用户名取账号发布的视频，每页 10 条，按最新或最热排：文案、播放、点赞、评论、分享、收藏和发布时间。置顶的视频会标出来（ext.is_pinned）。和 TikTok 主页一样，列表里也会有别的账号和它合作发布的视频（collab），这类视频的 author 是那个账号（比如 nasa 的列表里有一条 @whitehouse 发的）。只要账号自己发的，就只留 author.username 等于所查用户名的条目。
+> 按用户名取账号发布的视频，每页 10 条，按最新或最热排：文案、播放、点赞、评论、分享、收藏和发布时间。按最新排时，第一页最前面是账号置顶的视频；view=full 时用 ext.is_pinned 标出。和 TikTok 主页一样，列表里也会有别的账号和它合作发布的视频（collab），这类视频的 author 是那个账号（比如 nasa 的列表里有一条 @whitehouse 发的）。只要账号自己发的，就只留 author.username 等于所查用户名的条目。
 
 网页版：https://okdata.online/zh/apis/tiktok/users/videos/list/
 

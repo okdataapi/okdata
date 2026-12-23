@@ -1,6 +1,6 @@
 # Telegram 单条消息 API
 
-> 按“用户名/序号”或 t.me 链接取公开频道的一条消息：正文、发布时间、浏览数和图片，含视频封面。
+> 按“用户名/序号”、t.me 链接，或消息序号加频道用户名（频道内搜索的结果就是这样）取公开频道的一条消息：正文、发布时间、浏览数和图片，含视频封面。
 
 网页版：https://okdata.online/zh/apis/telegram/messages/get/
 
@@ -19,8 +19,9 @@
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
-| `id` | string | 否 |  | 频道用户名和消息序号，用 / 连起来，如 telegram/401。id 和 url 二选一。（例：`telegram/401`） |
+| `id` | string | 否 |  | 频道用户名和消息序号，用 / 连起来，如 telegram/401；或只给序号并同时给 username。id 和 url 二选一。（例：`telegram/401`） |
 | `url` | string | 否 |  | 消息链接：t.me/频道/序号。（例：`https://t.me/telegram/401`） |
+| `username` | string | 否 |  | id 只是消息序号时（频道内搜索的结果就是这样）所在频道的用户名。（例：`telegram`） |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -200,3 +201,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Telegram 频道资料](https://okdata.online/zh/apis/telegram/channels/get/)：$0.0025/次
 - [Telegram 频道消息](https://okdata.online/zh/apis/telegram/channels/messages/list/)：$0.0025/次 · 每页约 20 条帖子
 - [Telegram 频道内搜索](https://okdata.online/zh/apis/telegram/channels/messages/search/)：$0.0025/次 · 每页约 20 条帖子
+- [Telegram 群组资料](https://okdata.online/zh/apis/telegram/groups/get/)：$0.0025/次
+- [Telegram 相似频道](https://okdata.online/zh/apis/telegram/channels/related/)：$0.0025/次 · 每页约 10 个账号
+- [Telegram 消息评论](https://okdata.online/zh/apis/telegram/messages/comments/list/)：$0.0025/次 · 每页约 50 条评论

@@ -41,6 +41,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 | `authors` | string[] \| null | 作者（Google 列出的话）。 |
 | `published_at` | string \| null | 发布时间，ISO 8601，UTC。 |
 | `thumbnail_url` | string \| null | 缩略图。 |
+| `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ## 请求示例
 
@@ -183,3 +184,5 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [国内新闻（按分类）](https://okdata.online/zh/apis/news/list/articles/)：$0.005/次 · 每页约 20 条结果
 - [地方新闻](https://okdata.online/zh/apis/news/list/local_articles/)：$0.005/次 · 每页约 10 条结果
+- [腾讯热搜榜](https://okdata.online/zh/apis/news/tencent/trends/list/)：$0.0025/次 · 每页约 40 条榜单
+- [每日简报](https://okdata.online/zh/apis/news/briefs/list/)：$0.0025/次 · 每页约 40 条结果

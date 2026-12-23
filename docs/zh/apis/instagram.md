@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/instagram/
 
-28 个接口，每次 $0.0025 到 $0.022。地区：海外。不需要Instagram账号或 Cookie。
+29 个接口，每次 $0.0025 到 $0.022。地区：海外。不需要Instagram账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -36,12 +36,13 @@
 | [Instagram 音乐搜索](https://okdata.online/zh/apis/instagram/music/search/) | `instagram.search.music` | Music[] | $0.005/次 · 每页约 10 条结果 |
 | [Instagram 探索页内容](https://okdata.online/zh/apis/instagram/explore/posts/list/) | `instagram.list.explore_posts` | Post[] | $0.0025/次 · 每页约 12 条帖子 |
 | [Instagram 账号互动数据](https://okdata.online/zh/apis/instagram/users/metrics/) | `instagram.metrics.user` | Account | $0.0025/次 |
+| [Instagram 帖子搜索](https://okdata.online/zh/apis/instagram/posts/search/) | `instagram.search.posts` | Post[] | $0.022/次 · 每页约 20 条帖子 |
 
 ## 适合做什么
 
-- 找博主: `instagram.get.user`, `instagram.search.users`, `instagram.search.reels`, `instagram.related.users`, `instagram.list.user_tagged_posts`, `instagram.metrics.user`
+- 找博主: `instagram.get.user`, `instagram.search.users`, `instagram.search.reels`, `instagram.related.users`, `instagram.list.user_tagged_posts`, `instagram.metrics.user`, `instagram.search.posts`
 - 竞品监控: `instagram.get.user`, `instagram.list.user_posts`, `instagram.get.post`, `instagram.search.users`, `instagram.list.location_posts`, `instagram.related.users`, `instagram.list.user_stories`, `instagram.list.user_reposts`, `instagram.list.user_highlights`, `instagram.metrics.user`
-- 内容调研: `instagram.list.user_posts`, `instagram.get.post`, `instagram.list.hashtag_posts`, `instagram.get.post_transcript`, `instagram.get.post_media`, `instagram.search.reels`, `instagram.hashtags.search`, `instagram.list.user_stories`, `instagram.list.audio_reels`, `instagram.list.recommended_reels`, `instagram.list.user_reposts`, `instagram.list.user_highlights`, `instagram.list.highlight_stories`, `instagram.list.cities`, `instagram.list.city_locations`, `instagram.related.locations`, `instagram.search.locations`, `instagram.search.music`, `instagram.list.explore_posts`
+- 内容调研: `instagram.list.user_posts`, `instagram.get.post`, `instagram.list.hashtag_posts`, `instagram.get.post_transcript`, `instagram.get.post_media`, `instagram.search.reels`, `instagram.hashtags.search`, `instagram.list.user_stories`, `instagram.list.audio_reels`, `instagram.list.recommended_reels`, `instagram.list.user_reposts`, `instagram.list.user_highlights`, `instagram.list.highlight_stories`, `instagram.list.cities`, `instagram.list.city_locations`, `instagram.related.locations`, `instagram.search.locations`, `instagram.search.music`, `instagram.list.explore_posts`, `instagram.search.posts`
 - 口碑分析: `instagram.list.post_comments`, `instagram.list.comment_replies`, `instagram.list.location_posts`, `instagram.get.location`, `instagram.list.user_tagged_posts`
 - 热点研究: `instagram.list.hashtag_posts`, `instagram.hashtags.search`, `instagram.list.audio_reels`, `instagram.list.recommended_reels`, `instagram.search.music`, `instagram.list.explore_posts`
 - 视频转文字: `instagram.get.post_transcript`

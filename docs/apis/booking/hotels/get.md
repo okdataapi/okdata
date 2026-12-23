@@ -197,3 +197,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Booking.com hotel search](https://okdata.online/apis/booking/hotels/search/): $0.0035 per call · about 10 results per page
 - [Booking.com guest reviews](https://okdata.online/apis/booking/hotels/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Booking.com room prices by night](https://okdata.online/apis/booking/hotels/prices/list/): $0.0035 per call · about 1200 results per page

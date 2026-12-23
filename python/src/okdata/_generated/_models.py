@@ -228,11 +228,73 @@ class AudienceSegment(TypedDict, total=False):
     """Followers in the segment."""
 
 
+class Backlink(TypedDict, total=False):
+    source_url: str
+    """The page the link is on."""
+    source_domain: Optional[str]
+    """That page's domain."""
+    source_title: Optional[str]
+    """That page's title."""
+    target_url: Optional[str]
+    """The page it links to, on the site asked about."""
+    anchor: Optional[str]
+    """The link text; for an image link, its alt text; null when there is none."""
+    type: Optional[str]
+    """anchor (a text link), image, redirect, canonical or alternate."""
+    dofollow: Optional[bool]
+    """Whether search engines follow it: true unless the link is marked nofollow."""
+    first_seen: Optional[str]
+    """When the link was first seen (ISO)."""
+    last_seen: Optional[str]
+    """When it was last seen (ISO)."""
+    lost: Optional[bool]
+    """Gone at the last check."""
+    rank: Optional[int]
+    """The link's authority estimate, 0 to 100."""
+    domain_rank: Optional[int]
+    """The linking domain's authority estimate, 0 to 100."""
+    spam_score: Optional[int]
+    """How spammy the link looks, 0 to 100 (an estimate). (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class Band(TypedDict, total=False):
     min: Optional[float]
     """Low end of the band; null when open-ended ("< 400")."""
     max: Optional[float]
     """High end of the band; null when open-ended ("> 0.95")."""
+
+
+class BarcodeProduct(TypedDict, total=False):
+    barcode: str
+    """The barcode asked for (EAN-13 and the like)."""
+    name: Optional[str]
+    """The product name, as registered."""
+    brand: Optional[str]
+    """The brand."""
+    spec: Optional[str]
+    """The spec, such as the net content (250毫升)."""
+    category: Optional[str]
+    """The product category, in Chinese, where registered."""
+    manufacturer: Optional[str]
+    """The company that registered the barcode, a business."""
+    manufacturer_address: Optional[str]
+    """That company's address, where registered."""
+    registration_status: Optional[str]
+    """Whether the registration is valid, in Chinese (有效)."""
+    gross_weight: Optional[str]
+    """Gross weight as registered, with its unit."""
+    width: Optional[str]
+    """Width as registered, with its unit."""
+    height: Optional[str]
+    """Height as registered, with its unit."""
+    depth: Optional[str]
+    """Depth as registered, with its unit."""
+    image_url: Optional[str]
+    """A picture of the product, where one can be shared. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class BoxOffice(TypedDict, total=False):
@@ -448,6 +510,43 @@ class Company(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class CompanyProfile(TypedDict, total=False):
+    id: str
+    """What to pass to the platform's other endpoints: the company's domain."""
+    rank: Optional[int]
+    """Position in a ranking or list, from 1; null for a lookup."""
+    name: str
+    """The company or brand name."""
+    domain: Optional[str]
+    """The company's website domain."""
+    description: Optional[str]
+    """What the company does, in its own words."""
+    industry: Optional[str]
+    """The industry, as the source names it."""
+    type: Optional[str]
+    """private, public…, as the source puts it. (view=standard and up)"""
+    employees: Optional[int]
+    """Headcount, where given."""
+    size: Optional[str]
+    """Headcount range as the source gives it, such as 1001-5000."""
+    founded: Optional[int]
+    """Year founded."""
+    country: Optional[str]
+    """Country of the headquarters, as a two-letter code (US, IE…)."""
+    city: Optional[str]
+    """City of the headquarters."""
+    address: Optional[str]
+    """Street address of the headquarters, where given. (view=standard and up)"""
+    logo_url: Optional[str]
+    """Link to the company's logo, where given. (view=standard and up)"""
+    links: Optional[Dict[str, Any]]
+    """The company's own pages on other sites, by site: linkedin, x, facebook, instagram, youtube, github, crunchbase… (view=standard and up)"""
+    funding_usd: Optional[float]
+    """Total funding raised, in USD, where known."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class ContentShare(TypedDict, total=False):
     name: str
     """The content category, in the platform's words."""
@@ -536,6 +635,31 @@ class Danmaku(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class DomainRanking(TypedDict, total=False):
+    domain: str
+    """The domain."""
+    country: Optional[str]
+    """The search market, as a two-letter code (US, GB, DE…)."""
+    language: Optional[str]
+    """The search language, as a two-letter code (en, de…)."""
+    keywords: Optional[int]
+    """Keywords it ranks for in Google's organic results."""
+    est_traffic: Optional[float]
+    """Estimated organic visits a month from those keywords."""
+    est_traffic_cost: Optional[float]
+    """What those visits would cost as search ads, in US dollars a month (an estimate)."""
+    positions: Optional[Dict[str, Any]]
+    """Keywords by position band in the organic results: "1", "2-3", "4-10", "11-20" and on to "91-100". (view=standard and up)"""
+    paid_keywords: Optional[int]
+    """Keywords it shows search ads for. (view=standard and up)"""
+    shared_keywords: Optional[int]
+    """For a competing domain: keywords both it and the domain asked about rank for; null otherwise."""
+    avg_position: Optional[float]
+    """For a competing domain: its average position on those shared keywords; null otherwise."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class Event(TypedDict, total=False):
     id: str
     """The event ID; facebook.get.event takes it."""
@@ -573,6 +697,27 @@ class Event(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class FinancialReport(TypedDict, total=False):
+    symbol: str
+    """The ticker; for a token, its symbol or the project's name."""
+    report: str
+    """What the figures are: income_statement, balance_sheet or cash_flow; a statistics section (valuation, ratios, dividends…); earnings; recommendations or rating_change; ownership or holder; supply or listings for a token."""
+    name: Optional[str]
+    """Who the row comes from when that is not the company: the analyst firm of a rating change, the institution of a holding."""
+    period: Optional[str]
+    """The period as the source labels it: 12M or 3M for a statement, Dec 2025 for a quarter, 0m for this month and -1m for the one before for recommendations."""
+    period_end: Optional[str]
+    """The last day of the period, or the date of a report or filing (YYYY-MM-DD); for a rating change, when it was made (ISO 8601 in UTC)."""
+    currency: Optional[str]
+    """ISO 4217 currency code of the amounts."""
+    values: Dict[str, Any]
+    """The figures, by name, as numbers where they are numbers (percentages as 34.2 for 34.2%) and as text otherwise; each endpoint lists its names."""
+    summary: Optional[str]
+    """A sentence that sums the figures up, where the source gives one. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class FollowerHistory(TypedDict, total=False):
     creator_id: str
     """The creator ID asked about."""
@@ -593,6 +738,39 @@ class FollowerPoint(TypedDict, total=False):
     """The day: a calendar day in China time (UTC+8), written as 00:00 UTC of that date."""
     followers: Optional[int]
     """Followers that day."""
+
+
+class HuahuoCreatorMetrics(TypedDict, total=False):
+    creator_id: str
+    """The Bilibili UID (mid) of the creator."""
+    window: Literal["180d", "90d", "30d"]
+    """The period the figures cover: the last 180, 90 or 30 days."""
+    videos: Optional[int]
+    """Videos published in the period."""
+    orders: Optional[int]
+    """Huahuo orders (商单) the creator delivered in the period."""
+    hot_videos: Optional[int]
+    """Videos Huahuo counts as hot."""
+    hot_rate: Optional[float]
+    """Hot videos as a share of the videos, 0 to 1."""
+    breakout_videos: Optional[int]
+    """Videos Huahuo counts as breakout hits (爆款)."""
+    breakout_rate: Optional[float]
+    """Breakout hits as a share of the videos, 0 to 1."""
+    high_engagement_rate: Optional[float]
+    """The share of videos with high engagement, 0 to 1."""
+    weekly_picks: Optional[int]
+    """Times the creator's videos made Bilibili's weekly must-watch list (每周必看)."""
+    ranking_entries: Optional[int]
+    """Times the creator's videos made Bilibili's rankings (排行榜)."""
+    categories: Optional[List[NamedShare]]
+    """The share of the videos in each content area (分区)."""
+    durations: Optional[List[NamedShare]]
+    """The share of the videos in each length band, in Huahuo's bands (10min以上 and so on)."""
+    devices: Optional[List[NamedShare]]
+    """The share of views on each device, in Huahuo's words: APP (the phone app), PC, OTT (TV) and OTHER."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class IcpRecord(TypedDict, total=False):
@@ -730,16 +908,16 @@ class KeywordHistory(TypedDict, total=False):
     keyword: str
     """The keyword."""
     points: List[KeywordPoint]
-    """One entry a day, oldest first."""
+    """One entry a period, oldest first: a day on the Chinese platforms' indexes; a day or a week on Google Trends, by the window asked."""
     ext: Dict[str, Any]
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class KeywordPoint(TypedDict, total=False):
     date: str
-    """The day: a calendar day in China time (UTC+8), written as 00:00 UTC of that date."""
+    """When the period starts, written as 00:00 UTC of that date: a calendar day in China time (UTC+8) on the Chinese platforms' indexes; on Google Trends the day, or the first day (Sunday) of the week."""
     search_index: Optional[int]
-    """That day's search index: the platform's measure of search interest, not a count of searches; null for a day the index has not published yet."""
+    """The period's search index: the platform's measure of search interest, not a count of searches (on Google Trends 0 to 100, where 100 is the peak among the keywords asked); null where the index is not out yet or Google Trends has no data."""
     composite_index: Optional[int]
     """That day's composite index: the platform's measure of attention to content about the keyword, not a count; null for a day the index has not published yet."""
     notes: Optional[int]
@@ -750,6 +928,30 @@ class KeywordPoint(TypedDict, total=False):
     """Times those posts were read that day. (view=standard and up)"""
     engagements: Optional[int]
     """Interactions with those posts that day. (view=standard and up)"""
+
+
+class KeywordPosition(TypedDict, total=False):
+    id: str
+    """The product's ASIN on Amazon, the app's ID on the App Store or Google Play."""
+    position: Optional[int]
+    """Its place in the search results, from 1."""
+    placement: Optional[Literal["organic", "sponsored"]]
+    """Whether it shows there as an ad (sponsored) or not (organic)."""
+
+
+class KeywordRank(TypedDict, total=False):
+    keyword: str
+    """The keyword, as shoppers type it."""
+    search_volume: Optional[int]
+    """Estimated searches a month in the store; 0 where too few to estimate."""
+    results: Optional[int]
+    """Results the store shows for the keyword, where given. (view=standard and up)"""
+    ranked_at: Optional[str]
+    """When the positions were seen, ISO 8601 in UTC. (view=standard and up)"""
+    rankings: List[KeywordPosition]
+    """Where each product or app asked about appears in the results, in the order asked."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class KeywordRelated(TypedDict, total=False):
@@ -791,6 +993,70 @@ class KnowledgePanel(TypedDict, total=False):
     """The entity's own website, where Google gives it."""
     image_url: Optional[str]
     """The panel's image. (view=standard and up)"""
+
+
+class LinkCategory(TypedDict, total=False):
+    name: str
+    """The content category, in the platform's words."""
+    parent: Optional[str]
+    """For a subcategory, the category it belongs to; null for a top category."""
+    users: Optional[int]
+    """Connected users who came through it."""
+
+
+class LinkProfile(TypedDict, total=False):
+    target: str
+    """What the figures are for: the site or page asked about, one of its pages, a domain linking to it, an anchor text ('' for links without text) or a competing domain."""
+    date: Optional[str]
+    """In a month-by-month history, the month's last day (YYYY-MM-DD); null otherwise."""
+    backlinks: Optional[int]
+    """Links pointing at it."""
+    referring_domains: Optional[int]
+    """Domains linking to it."""
+    referring_pages: Optional[int]
+    """Pages linking to it. (view=standard and up)"""
+    broken_backlinks: Optional[int]
+    """Links that point at pages that no longer answer. (view=standard and up)"""
+    rank: Optional[int]
+    """Authority estimate, 0 to 100."""
+    spam_score: Optional[int]
+    """How spammy the links look, 0 to 100 (an estimate)."""
+    first_seen: Optional[str]
+    """When a link to it was first seen (ISO). (view=standard and up)"""
+    lost_at: Optional[str]
+    """When its links were last seen, if they are all gone (ISO); null while any is live. (view=standard and up)"""
+    new_backlinks: Optional[int]
+    """In a history: links found that month; null otherwise."""
+    lost_backlinks: Optional[int]
+    """In a history: links lost that month; null otherwise."""
+    new_referring_domains: Optional[int]
+    """In a history: linking domains gained that month; null otherwise. (view=standard and up)"""
+    lost_referring_domains: Optional[int]
+    """In a history: linking domains lost that month; null otherwise. (view=standard and up)"""
+    shared_referring_domains: Optional[int]
+    """For a competing domain: linking domains it shares with the site asked about; null otherwise."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class LinkSource(TypedDict, total=False):
+    name: str
+    """The source, in the platform's words: 个人 for the creator's own videos, 星图 for videos ordered through Xingtu."""
+    users: Optional[int]
+    """Connected users who came through this source."""
+    categories: List[LinkCategory]
+    """The content categories they came through, top categories and their subcategories."""
+
+
+class LinkTier(TypedDict, total=False):
+    tier: int
+    """The tier, 1 to 4, numbered as Xingtu numbers it."""
+    users: Optional[int]
+    """Connected users in the tier."""
+    share: Optional[float]
+    """The tier's share of all connected users, 0 to 1."""
+    industry_median: Optional[int]
+    """The median of this tier among creators in the same industry."""
 
 
 class LiveMetrics(TypedDict, total=False):
@@ -1022,6 +1288,13 @@ class Music(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class NamedShare(TypedDict, total=False):
+    name: str
+    """What the share is of, in the platform's words: a content area, a length band or a device."""
+    share: Optional[float]
+    """The share, 0 to 1."""
+
+
 class NewsArticle(TypedDict, total=False):
     rank: int
     """Place in the list, from 1."""
@@ -1037,6 +1310,19 @@ class NewsArticle(TypedDict, total=False):
     """When it was published, ISO 8601 in UTC."""
     thumbnail_url: Optional[str]
     """Thumbnail. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class Outcome(TypedDict, total=False):
+    label: str
+    """The outcome: Yes, No, a team, a candidate…"""
+    price: Optional[float]
+    """0 to 1: the market's chance of this outcome."""
+    market_id: Optional[str]
+    """On an event, the market the outcome belongs to (its slug); null on a market."""
+    market_title: Optional[str]
+    """On an event, that market's question."""
 
 
 class PgyComponentClicks(TypedDict, total=False):
@@ -1529,6 +1815,99 @@ class PostMedia(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class PredictionMarket(TypedDict, total=False):
+    id: str
+    """The slug; a market's goes to polymarket.list.trades."""
+    url: Optional[str]
+    """The page."""
+    title: str
+    """The question, or the name of the event."""
+    description: Optional[str]
+    """How it resolves, as the platform describes it. (view=standard and up)"""
+    status: Optional[str]
+    """open (still trading) or closed."""
+    outcomes: List[Outcome]
+    """Each outcome and its price; an event lists its markets' outcomes, up to 10 markets."""
+    winning_outcome: Optional[str]
+    """The outcome it resolved to, once closed."""
+    market_count: Optional[int]
+    """How many markets an event groups; null for a market."""
+    volume: Optional[float]
+    """Traded value, all time, in US dollars."""
+    volume_24h: Optional[float]
+    """Traded value in the last 24 hours, in US dollars."""
+    liquidity: Optional[float]
+    """Liquidity on the order book, in US dollars. (view=standard and up)"""
+    open_interest: Optional[float]
+    """Value of the shares held open, in US dollars, where given. (view=standard and up)"""
+    tags: List[str]
+    """The platform's tags. (view=standard and up)"""
+    event_id: Optional[str]
+    """For a market, the event it belongs to (its slug)."""
+    image_url: Optional[str]
+    """Its image. (view=standard and up)"""
+    start_at: Optional[str]
+    """When trading opened, ISO 8601 in UTC. (view=standard and up)"""
+    end_at: Optional[str]
+    """When it is due to end, ISO 8601 in UTC."""
+    closed_at: Optional[str]
+    """When it closed, ISO 8601 in UTC. (view=standard and up)"""
+    created_at: Optional[str]
+    """When it was created, ISO 8601 in UTC. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class PricePoint(TypedDict, total=False):
+    symbol: str
+    """What is priced: the ticker or token symbol, or the market of a prediction-market trade (its slug)."""
+    name: Optional[str]
+    """For a prediction-market trade, the outcome traded."""
+    at: str
+    """The start of the bar, the moment of the price, or when the trade happened, ISO 8601 in UTC."""
+    price: Optional[float]
+    """The close of the bar, the price at that moment, or the price of the trade."""
+    open: Optional[float]
+    """The open of the bar."""
+    high: Optional[float]
+    """The high of the bar."""
+    low: Optional[float]
+    """The low of the bar."""
+    volume: Optional[float]
+    """Units traded in the bar, or the size of the trade."""
+    side: Optional[str]
+    """buy or sell, for a trade."""
+    currency: Optional[str]
+    """ISO 4217 currency code of the prices, where known."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class PriceQuote(TypedDict, total=False):
+    id: str
+    """What is priced: the model's ID (give it to the model endpoints), or gold."""
+    name: str
+    """Its name as the marketplace shows it."""
+    type: Literal["deal", "listing", "trade_in"]
+    """deal: what it sold for; listing: what it is on sale for; trade_in: what the marketplace pays for it."""
+    currency: Optional[str]
+    """ISO 4217 currency code."""
+    unit: Literal["item", "gram"]
+    """What one price is for: an item, or a gram (gold)."""
+    price: Optional[float]
+    """The latest price: the series' latest point, or the quote itself; for a model's trade-in, the most it pays."""
+    price_min: Optional[float]
+    """The lowest price over the period the series covers, where given."""
+    price_max: Optional[float]
+    """The highest price over the period the series covers, where given."""
+    quoted_at: Optional[str]
+    """When the price was quoted, ISO 8601 in UTC, where given. (view=standard and up)"""
+    history: List[QuotePoint]
+    """The price over time, oldest first: weekly for a model, daily for gold; empty where none is given."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class Product(TypedDict, total=False):
     id: str
     """Product ID in the shop."""
@@ -1595,6 +1974,59 @@ class ProductSales(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class Property(TypedDict, total=False):
+    id: str
+    """The home's id on the site: Realtor.com's property id, Zillow's zpid."""
+    url: Optional[str]
+    """The home's page on the site."""
+    address: Optional[str]
+    """Street address, with the unit where there is one."""
+    city: Optional[str]
+    """City."""
+    state: Optional[str]
+    """Two-letter US state code."""
+    postal_code: Optional[str]
+    """ZIP code."""
+    status: Optional[str]
+    """for_sale, sold, for_rent…, as the site puts it, in lowercase."""
+    price: Optional[float]
+    """The price the site shows: the asking price, or the sale price once sold."""
+    currency: Optional[str]
+    """ISO 4217 currency code of the prices."""
+    type: Optional[str]
+    """single_family, condos, townhomes…, as the site puts it, in lowercase."""
+    beds: Optional[float]
+    """Bedrooms."""
+    baths: Optional[float]
+    """Bathrooms."""
+    area_sqft: Optional[float]
+    """Interior area in square feet."""
+    lot_sqft: Optional[float]
+    """Lot area in square feet. (view=standard and up)"""
+    year_built: Optional[int]
+    """Year built."""
+    listed_at: Optional[str]
+    """When it was listed, ISO 8601 in UTC, where given. (view=standard and up)"""
+    sold_at: Optional[str]
+    """When it last sold, ISO 8601 in UTC, where given. (view=standard and up)"""
+    sold_price: Optional[float]
+    """The price it last sold for, where given. (view=standard and up)"""
+    estimate: Optional[float]
+    """The site's estimate of the home's value (Zillow's Zestimate), where given."""
+    rent_estimate: Optional[float]
+    """The site's estimate of the monthly rent, where given. (view=standard and up)"""
+    tax_assessed_value: Optional[float]
+    """The value assessed for property tax, where given. (view=standard and up)"""
+    days_on_market: Optional[int]
+    """Days on the site, as the site counts them. (view=standard and up)"""
+    broker: Optional[str]
+    """The listing brokerage, a business, where given; never an agent. (view=standard and up)"""
+    image_url: Optional[str]
+    """A photo of the home, where given. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class Question(TypedDict, total=False):
     id: str
     """Question ID."""
@@ -1612,6 +2044,52 @@ class Question(TypedDict, total=False):
     """The question page. (view=standard and up)"""
     ext: Dict[str, Any]
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class Quote(TypedDict, total=False):
+    id: Optional[str]
+    """What to pass to the platform's other endpoints: the ticker on Yahoo Finance; for a token, its id (bitcoin, usd-coin), where given."""
+    rank: Optional[int]
+    """Position in a ranking or list, from 1; null for a lookup."""
+    symbol: str
+    """The ticker, contract or token symbol."""
+    name: Optional[str]
+    """The name: the company, fund or token; for an option contract, the underlying, expiry, strike and call or put."""
+    type: Optional[str]
+    """equity, etf, mutualfund, index, cryptocurrency…; call or put for an option contract."""
+    exchange: Optional[str]
+    """Where it trades, as the platform names it."""
+    currency: Optional[str]
+    """ISO 4217 currency code of the prices."""
+    price: Optional[float]
+    """The last price, in currency."""
+    change: Optional[float]
+    """Change since the previous close, in currency."""
+    change_pct: Optional[float]
+    """The same change in percent (1.5 is 1.5%)."""
+    bid: Optional[float]
+    """The best bid, where given. (view=standard and up)"""
+    ask: Optional[float]
+    """The best ask, where given. (view=standard and up)"""
+    volume: Optional[float]
+    """Units traded today: shares or contracts; for a token, the value traded in the last 24 hours, in currency."""
+    market_cap: Optional[float]
+    """Market value, in currency."""
+    at: Optional[str]
+    """When the price is from, ISO 8601 in UTC, where given. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class QuotePoint(TypedDict, total=False):
+    date: str
+    """The day, YYYY-MM-DD; for a weekly series, the week's first day."""
+    price: Optional[float]
+    """The price that day, or the week's average, in the quote's currency."""
+    price_min: Optional[float]
+    """The week's lowest price; null in a daily series."""
+    price_max: Optional[float]
+    """The week's highest price; null in a daily series."""
 
 
 class Rate(TypedDict, total=False):
@@ -1707,6 +2185,46 @@ class SearchFilter(TypedDict, total=False):
     """Only one option of its group can be given at a time."""
     ext: Dict[str, Any]
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class SearchKeyword(TypedDict, total=False):
+    keyword: str
+    """The keyword."""
+    country: Optional[str]
+    """The search market, as a two-letter code (US, GB, DE…)."""
+    language: Optional[str]
+    """The search language, as a two-letter code (en, de…)."""
+    search_volume: Optional[int]
+    """Average Google searches a month over the last 12 months."""
+    cpc: Optional[float]
+    """Average cost per click of a search ad, in US dollars."""
+    competition: Optional[float]
+    """Competition for search ads, 0 to 1."""
+    difficulty: Optional[int]
+    """How hard it is to reach the top 10, 0 to 100 (an estimate)."""
+    intent: Optional[str]
+    """What searchers want: informational, navigational, commercial or transactional (an estimate)."""
+    monthly_searches: Optional[Dict[str, Any]]
+    """Searches by month, newest first, keyed YYYY-MM. (view=standard and up)"""
+    rankings: List[SearchRanking]
+    """Where each domain asked about shows for the keyword, in the order asked; empty when no domain was asked about."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class SearchRanking(TypedDict, total=False):
+    domain: Optional[str]
+    """The result's domain."""
+    url: Optional[str]
+    """The result's link."""
+    title: Optional[str]
+    """The result's title."""
+    type: Optional[str]
+    """organic, paid, featured_snippet, local_pack…"""
+    position: Optional[int]
+    """Its place among results of its type, from 1."""
+    est_traffic: Optional[float]
+    """Estimated visits a month it brings."""
 
 
 class Segment(TypedDict, total=False):
@@ -1899,6 +2417,46 @@ class Sku(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class Snippet(TypedDict, total=False):
+    rank: Optional[int]
+    """Position in the list, from 1; null for a single text."""
+    title: Optional[str]
+    """The headline, where the text has one."""
+    text: str
+    """The text."""
+    source: Optional[str]
+    """Where the text comes from, in the source's words: the song a comment is under."""
+    date: Optional[str]
+    """The day the text is for, YYYY-MM-DD, where given."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class StayAvailability(TypedDict, total=False):
+    place_id: str
+    """The listing or property: Airbnb's listing ID, Booking.com's property ID, as airbnb.listings.get and booking.hotels.get give them."""
+    date: str
+    """The night, YYYY-MM-DD in the place's own time; on a rate list, the check-in day of a one-night stay."""
+    room: Optional[str]
+    """The room type the row prices, as the platform names it; null where a whole listing is booked (Airbnb)."""
+    available: Optional[bool]
+    """Whether the night can be booked."""
+    price: Optional[float]
+    """The price of the night, in currency; null where not shown."""
+    original_price: Optional[float]
+    """The price before a discount, where one is shown. (view=standard and up)"""
+    currency: Optional[str]
+    """ISO 4217 currency code."""
+    rooms_left: Optional[int]
+    """Rooms of this type left at this price, where shown."""
+    min_nights: Optional[int]
+    """The shortest stay allowed from this night, in nights."""
+    max_nights: Optional[int]
+    """The longest stay allowed from this night, in nights. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class TextBlock(TypedDict, total=False):
     index: Optional[int]
     """Which image, from 0, in the post's order; null for video frames."""
@@ -1949,6 +2507,33 @@ class TopicMetrics(TypedDict, total=False):
     """Posts under the topic."""
 
 
+class TrafficRestriction(TypedDict, total=False):
+    city: str
+    """The city, as the source names it."""
+    city_code: str
+    """The city's 6-digit administrative code."""
+    date: str
+    """The day, YYYY-MM-DD in China time."""
+    weekday: Optional[str]
+    """The weekday, in Chinese (星期二)."""
+    vehicle_type: Optional[str]
+    """Which vehicles the rule is for, in the city's words (通用 for all)."""
+    restricted: Optional[bool]
+    """Whether plate-number restrictions apply that day; false when the city says 不限行."""
+    plates: Optional[str]
+    """The plate end digits kept off the roads that day, as the city puts it (1和6); null when nothing is restricted."""
+    plate_rule: Optional[str]
+    """Which character of the plate counts, in the city's words."""
+    hours: Optional[List[str]]
+    """When the restriction applies, as the city gives the hours (07:00-20:00), with the city's label in front where it gives one."""
+    zone: Optional[str]
+    """Where it applies, in the city's words."""
+    rule: Optional[str]
+    """The rule in full, in the city's words."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class Transcript(TypedDict, total=False):
     video_id: str
     """ID of the video."""
@@ -1973,6 +2558,66 @@ class Trend(TypedDict, total=False):
     """The platform whose list the entry is on, e.g. weibo: what tells entries apart on all.trends.list."""
 
 
+class Weather(TypedDict, total=False):
+    area: str
+    """The place the weather is for, as the forecast names it."""
+    area_id: Optional[str]
+    """Its weather city ID (101210101 for Hangzhou); city takes it."""
+    province: Optional[str]
+    """Its province."""
+    date: Optional[str]
+    """The day, YYYY-MM-DD in China time."""
+    at: Optional[str]
+    """The hour, ISO 8601 in UTC, for hourly rows; null for the current weather and for days."""
+    condition: Optional[str]
+    """The weather in words, in Chinese (晴, 多云, 阴, 小雨…)."""
+    condition_code: Optional[str]
+    """The same as a code (qing, duoyun, yin…)."""
+    temperature: Optional[float]
+    """Temperature in °C: now for the current weather, the hour's for hourly rows, the forecast's for a day."""
+    low: Optional[float]
+    """The day's low, °C."""
+    high: Optional[float]
+    """The day's high, °C."""
+    wind_direction: Optional[str]
+    """Wind direction, in Chinese (西北风)."""
+    wind_scale: Optional[str]
+    """Wind force as forecast (2级, 1-3级, <3级)."""
+    wind_speed: Optional[float]
+    """Wind speed, km/h. (view=standard and up)"""
+    humidity: Optional[float]
+    """Relative humidity, %."""
+    precipitation: Optional[float]
+    """Precipitation, mm."""
+    visibility: Optional[float]
+    """Visibility, km. (view=standard and up)"""
+    uv_index: Optional[str]
+    """UV index, as forecast (0级, 2). (view=standard and up)"""
+    aqi: Optional[float]
+    """Air quality index (AQI); the current weather only."""
+    air_quality: Optional[str]
+    """The AQI band, in Chinese (优, 良, 轻度污染…); the current weather only."""
+    sunrise: Optional[str]
+    """Sunrise, HH:mm China time. (view=standard and up)"""
+    sunset: Optional[str]
+    """Sunset, HH:mm China time. (view=standard and up)"""
+    alerts: Optional[List[WeatherAlert]]
+    """Weather warnings in force; the current weather only."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class WeatherAlert(TypedDict, total=False):
+    type: Optional[str]
+    """What the warning is for, in Chinese (大雾, 寒潮…)."""
+    level: Optional[str]
+    """Its colour level, in Chinese (蓝色, 黄色, 橙色, 红色)."""
+    text: Optional[str]
+    """The warning as issued."""
+    issued_at: Optional[str]
+    """When it was issued, ISO 8601 in UTC."""
+
+
 class XingtuCampaign(TypedDict, total=False):
     id: str
     """Campaign ID."""
@@ -1994,6 +2639,29 @@ class XingtuCampaign(TypedDict, total=False):
     """When the campaign ends."""
     image_url: Optional[str]
     """The campaign's main image. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class XingtuCreatorCommerce(TypedDict, total=False):
+    creator_id: str
+    """Xingtu creator ID."""
+    updated_at: Optional[str]
+    """When Xingtu last updated these figures."""
+    sponsored: Optional[XingtuSeedingFigures]
+    """Seeding figures of the videos ordered through Xingtu (星图视频); null when Xingtu has none for the period."""
+    personal: Optional[XingtuSeedingFigures]
+    """Seeding figures of the creator's own videos (个人视频); null when Xingtu has none for the period."""
+    credit_score: Optional[int]
+    """The creator's credit score on Xingtu (信用分), out of 100."""
+    reply_rate: Optional[float]
+    """Share of advertisers' messages the creator replied to in the period, 0 to 1."""
+    orders: Optional[int]
+    """Orders the creator took in the period."""
+    orders_in_progress: Optional[int]
+    """Orders in progress now."""
+    max_orders_in_progress: Optional[int]
+    """The most orders the creator had in progress at once in the period. (view=standard and up)"""
     ext: Dict[str, Any]
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
@@ -2041,6 +2709,23 @@ class XingtuCreatorKeywords(TypedDict, total=False):
     """Xingtu creator ID."""
     keywords: List[CreatorKeyword]
     """One entry per keyword."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class XingtuCreatorLinks(TypedDict, total=False):
+    creator_id: str
+    """Xingtu creator ID."""
+    type: Optional[str]
+    """Xingtu's label for the kind of reach the creator has, in its words (传播, 种草 and so on)."""
+    users: Optional[int]
+    """Connected users in total, Xingtu's four tiers together."""
+    rank_share: Optional[float]
+    """How far from the top of comparable creators the total is, 0 to 1 (0.05 is the top 5%)."""
+    tiers: Optional[List[LinkTier]]
+    """Xingtu's four tiers of connected users, 1 to 4 as Xingtu numbers them."""
+    sources: Optional[List[LinkSource]]
+    """Where the connected users came from: the creator's own videos (个人) or the videos ordered through Xingtu (星图), each by content category."""
     ext: Dict[str, Any]
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
@@ -2127,4 +2812,21 @@ class XingtuPostMetrics(TypedDict, total=False):
     """Share of views watched to the end, 0 to 1."""
     engagement_rate: Optional[float]
     """Interactions per view, 0 to 1."""
+
+
+class XingtuSeedingFigures(TypedDict, total=False):
+    searches_after_view_range: Optional[str]
+    """Band of the average searches viewers made after watching a video (看后搜), in the platform's words."""
+    searches_after_view_percentile: Optional[float]
+    """Share of comparable creators this one beats on searches after viewing, 0 to 1. (view=standard and up)"""
+    search_after_view_rate_range: Optional[str]
+    """Band of the average share of viewers who searched after watching, in the platform's words."""
+    search_after_view_rate_percentile: Optional[float]
+    """Share of comparable creators this one beats on the search-after-viewing rate, 0 to 1. (view=standard and up)"""
+    search_word_click_rate_range: Optional[str]
+    """Band of the click rate of the search words shown with the videos, in the platform's words."""
+    a3_growth_range: Optional[str]
+    """Band of the average number of people a video adds to Xingtu's A3 group (people seeded with interest, 种草人群), in the platform's words."""
+    a3_growth_percentile: Optional[float]
+    """Share of comparable creators this one beats on A3 growth, 0 to 1. (view=standard and up)"""
 

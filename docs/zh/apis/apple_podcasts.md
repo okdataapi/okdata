@@ -8,7 +8,7 @@
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [Apple 播客单集转文字](https://okdata.online/zh/apis/apple_podcasts/episodes/transcript/get/) | `apple_podcasts.episodes.transcript.get` | Transcript | $0.016/次 |
+| [Apple 播客单集转文字](https://okdata.online/zh/apis/apple_podcasts/episodes/transcript/get/) | `apple_podcasts.episodes.transcript.get` | Transcript | 每开始 10 分钟 $0.016 · 每次最多 $0.288 |
 
 ## 适合做什么
 

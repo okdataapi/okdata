@@ -198,3 +198,9 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if Product Hunt does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Product Hunt endpoints
+
+- [Product Hunt product details](https://okdata.online/apis/producthunt/products/get/): $0.007 per call
+- [Product Hunt product reviews](https://okdata.online/apis/producthunt/products/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Product Hunt launches by category](https://okdata.online/apis/producthunt/categories/products/list/): $0.06 per call · about 50 products per page

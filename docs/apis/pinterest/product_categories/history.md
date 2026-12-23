@@ -34,7 +34,7 @@ Each item is a [KeywordHistory](https://okdata.online/docs/objects/keyword_histo
 | Field | Type | Description |
 |---|---|---|
 | `keyword` | string | The keyword. |
-| `points` | KeywordPoint[] | One entry a day, oldest first. |
+| `points` | KeywordPoint[] | One entry a period, oldest first: a day on the Chinese platforms' indexes; a day or a week on Google Trends, by the window asked. |
 | `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Request examples

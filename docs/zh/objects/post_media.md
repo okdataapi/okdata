@@ -41,3 +41,4 @@
 - [Instagram 帖子/Reel 文件地址](https://okdata.online/zh/apis/instagram/posts/media/get/) (`instagram.get.post_media`): $0.005/次
 - [小红书图文笔记图片地址](https://okdata.online/zh/apis/xiaohongshu/notes/media/get/) (`xiaohongshu.get.note_media`): $0.06/次
 - [小红书视频笔记文件地址](https://okdata.online/zh/apis/xiaohongshu/videos/media/get/) (`xiaohongshu.get.video_media`): $0.06/次
+- [视频号视频文件地址](https://okdata.online/zh/apis/wechat_channels/videos/media/get/) (`wechat_channels.get.video_media`): $0.022/次

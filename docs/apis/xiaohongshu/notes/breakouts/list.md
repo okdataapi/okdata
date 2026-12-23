@@ -1,6 +1,6 @@
 # Xiaohongshu low-follower breakout notes API
 
-> Xiaohongshu notes that took off from small accounts, up to 50 for a category since a day: title, text, author and their followers, publish time, likes, saves, comments and shares (as Xiaohongshu shows them, 1w+ read as 10000). Updated daily around 18:00 China time with the day before.
+> Xiaohongshu notes that took off from small accounts, up to 50 for a category and day: title, text, author and their followers, publish time, likes, saves, comments and shares (as Xiaohongshu shows them, 1w+ read as 10000). Updated daily around 18:00 China time with the day before.
 
 Canonical page: https://okdata.online/apis/xiaohongshu/notes/breakouts/list/
 
@@ -20,7 +20,7 @@ One call costs $0.016 and returns one page of about 50 posts. Collecting 1,000 p
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
 | `category` | string: 综合全部 / 出行代步 / 医疗保健 / 休闲爱好 / 综合杂项 / 婚庆婚礼 / 居家装修 / 影视娱乐 / 星座情感 / 拍摄记录 / 学习教育 / 旅行度假 / 亲子育儿 / 日常生活 / 科学探索 / 数码科技 / 时尚穿搭 / 化妆美容 / 个人护理 / 美味佳肴 / 职业发展 / 宠物天地 / 新闻资讯 / 体育锻炼 / 潮流鞋包 | no | `综合全部` | The board category in Chinese; 综合全部 (all) by default. |
-| `since` | string | no |  | The first day, as YYYY-MM-DD in China time, within the last 28 days; 7 days ago when left out. (e.g. `2026-12-01`) |
+| `since` | string | no |  | The board's day, as YYYY-MM-DD in China time, within the last 28 days; 7 days ago when left out, and the latest board for a day not out yet. (e.g. `2026-12-01`) |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
@@ -244,4 +244,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xiaohongshu home feed](https://okdata.online/apis/xiaohongshu/home/notes/list/): $0.022 per call · about 20 notes per page
 - [Xiaohongshu PGY live sellers](https://okdata.online/apis/xiaohongshu/pgy/live_creators/search/): $0.045 per call · about 20 creators per page
 - [Xiaohongshu AI answer](https://okdata.online/apis/xiaohongshu/ai_answers/get/): $0.19 per call
+- [Xiaohongshu hot accounts board](https://okdata.online/apis/xiaohongshu/users/trending/): $0.022 per call · about 50 accounts per page
+- [Xiaohongshu creator inspirations](https://okdata.online/apis/xiaohongshu/inspirations/list/): $0.022 per call · about 30 results per page
+- [Xiaohongshu shop: related products](https://okdata.online/apis/xiaohongshu/shop/products/related/): $0.022 per call · about 20 products per page
 - [Xiaohongshu shop product review summary](https://okdata.online/apis/xiaohongshu/shop/products/review_summary/get/): $0.022 per call

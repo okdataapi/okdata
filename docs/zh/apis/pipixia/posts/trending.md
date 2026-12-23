@@ -203,3 +203,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [皮皮虾作品搜索](https://okdata.online/zh/apis/pipixia/posts/search/)：$0.0025/次 · 每页约 18 条帖子
 - [皮皮虾作品详情](https://okdata.online/zh/apis/pipixia/posts/get/)：$0.0025/次
 - [皮皮虾作品评论](https://okdata.online/zh/apis/pipixia/posts/comments/list/)：$0.0025/次 · 每页约 20 条评论
+- [皮皮虾首页推荐](https://okdata.online/zh/apis/pipixia/home/posts/list/)：$0.0025/次 · 每页约 12 条帖子
+- [皮皮虾热搜词](https://okdata.online/zh/apis/pipixia/trends/list/)：$0.0025/次 · 每页约 10 条榜单
+- [皮皮虾话题详情](https://okdata.online/zh/apis/pipixia/hashtags/get/)：$0.0025/次
+- [皮皮虾话题下的作品](https://okdata.online/zh/apis/pipixia/hashtags/posts/list/)：$0.0025/次 · 每页约 12 条帖子

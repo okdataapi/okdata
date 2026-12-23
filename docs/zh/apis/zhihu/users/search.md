@@ -192,6 +192,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [知乎相关问题](https://okdata.online/zh/apis/zhihu/questions/related/list/)：$0.0025/次 · 每页约 5 条帖子
 - [知乎回答详情](https://okdata.online/zh/apis/zhihu/answers/get/)：$0.0025/次
 - [知乎回答评论](https://okdata.online/zh/apis/zhihu/answers/comments/list/)：$0.0025/次 · 每页约 10 条评论
+- [知乎评论回复](https://okdata.online/zh/apis/zhihu/comments/replies/list/)：$0.0025/次 · 每页约 20 条评论
 - [知乎文章详情](https://okdata.online/zh/apis/zhihu/articles/get/)：$0.0025/次
 - [知乎专栏文章列表](https://okdata.online/zh/apis/zhihu/columns/articles/list/)：$0.0025/次 · 每页约 20 篇文章
 - [知乎想法详情](https://okdata.online/zh/apis/zhihu/pins/get/)：$0.0025/次
@@ -211,3 +212,12 @@ console.log('cost: $' + body.meta.billing.amount);
 - [知乎问题评论](https://okdata.online/zh/apis/zhihu/questions/comments/list/)：$0.0025/次 · 每页约 10 条评论
 - [知乎文章评论](https://okdata.online/zh/apis/zhihu/articles/comments/list/)：$0.0025/次 · 每页约 20 条评论
 - [知乎直答 AI 回答](https://okdata.online/zh/apis/zhihu/ai_answers/get/)：$0.012/次
+- [知乎视频搜索](https://okdata.online/zh/apis/zhihu/videos/search/)：$0.0025/次 · 每页约 20 条视频
+- [知乎论文搜索](https://okdata.online/zh/apis/zhihu/papers/search/)：$0.0025/次 · 每页约 20 条帖子
+- [知乎电子书搜索](https://okdata.online/zh/apis/zhihu/ebooks/search/)：$0.0025/次 · 每页约 20 条帖子
+- [知乎盐选内容搜索](https://okdata.online/zh/apis/zhihu/paid_stories/search/)：$0.0025/次 · 每页约 20 条帖子
+- [知乎文章的推荐阅读](https://okdata.online/zh/apis/zhihu/articles/related/)：$0.0025/次 · 每页约 12 篇文章
+- [知乎搜索发现](https://okdata.online/zh/apis/zhihu/search_discoveries/list/)：$0.0025/次 · 每页约 12 条榜单
+- [知乎用户被收录的文章](https://okdata.online/zh/apis/zhihu/users/included_articles/list/)：$0.0025/次 · 每页约 20 条帖子
+- [知乎首页推荐](https://okdata.online/zh/apis/zhihu/home/posts/list/)：$0.0025/次 · 每页约 6 条帖子
+- [知乎热搜（带热度）](https://okdata.online/zh/apis/zhihu/hot_searches/list/)：$0.022/次 · 每页约 30 条榜单

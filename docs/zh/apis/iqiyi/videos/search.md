@@ -199,3 +199,8 @@ console.log('cost: $' + body.meta.billing.amount);
 ### 爱奇艺不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## 爱奇艺的其他接口
+
+- [爱奇艺国际版片库搜索](https://okdata.online/zh/apis/iqiyi/titles/search/)：$0.0035/次 · 每页约 10 条结果
+- [爱奇艺视频详情](https://okdata.online/zh/apis/iqiyi/videos/get/)：$0.0035/次

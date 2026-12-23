@@ -33,3 +33,8 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Douban group profile](https://okdata.online/apis/douban/groups/get/) (`douban.get.group`): $0.0025 per call
 - [VK community profile](https://okdata.online/apis/vk/communities/get/) (`vk.get.community`): $0.0025 per call
 - [X list details](https://okdata.online/apis/x/lists/get/) (`x.get.list`): $0.035 per call
+- [Discord server directory](https://okdata.online/apis/discord/servers/directory/list/) (`discord.list.directory_servers`): $0.0035 per call · about 20 results per page
+- [PTT hot boards](https://okdata.online/apis/ptt/boards/trending/) (`ptt.trending.boards`): $0.007 per call · about 128 results per page
+- [PTT board directory](https://okdata.online/apis/ptt/boards/list/) (`ptt.list.boards`): $0.007 per call · about 40 results per page
+- [Nextdoor neighborhoods in a city](https://okdata.online/apis/nextdoor/neighborhoods/list/) (`nextdoor.list.neighborhoods`): $0.0035 per call · about 25 results per page
+- [Nextdoor city profile](https://okdata.online/apis/nextdoor/cities/get/) (`nextdoor.get.city`): $0.0035 per call

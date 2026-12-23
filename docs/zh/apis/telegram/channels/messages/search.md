@@ -1,6 +1,6 @@
 # Telegram 频道内搜索 API
 
-> 在一个 Telegram 公开频道里按关键词搜消息，从新到旧，每页约 20 条：正文、浏览量、表情回应数、发布时间和频道。
+> 在一个 Telegram 公开频道里按关键词搜消息，从新到旧，每页约 20 条：正文、浏览量、表情回应数、发布时间和频道。每条结果的 url，或它的 id（消息序号）加频道用户名（username），可直接传给 telegram.get.message。
 
 网页版：https://okdata.online/zh/apis/telegram/channels/messages/search/
 
@@ -212,3 +212,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Telegram 频道资料](https://okdata.online/zh/apis/telegram/channels/get/)：$0.0025/次
 - [Telegram 频道消息](https://okdata.online/zh/apis/telegram/channels/messages/list/)：$0.0025/次 · 每页约 20 条帖子
 - [Telegram 单条消息](https://okdata.online/zh/apis/telegram/messages/get/)：$0.0025/次
+- [Telegram 群组资料](https://okdata.online/zh/apis/telegram/groups/get/)：$0.0025/次
+- [Telegram 相似频道](https://okdata.online/zh/apis/telegram/channels/related/)：$0.0025/次 · 每页约 10 个账号
+- [Telegram 消息评论](https://okdata.online/zh/apis/telegram/messages/comments/list/)：$0.0025/次 · 每页约 50 条评论

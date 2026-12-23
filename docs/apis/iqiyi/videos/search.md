@@ -199,3 +199,8 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if iQiyi does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More iQiyi endpoints
+
+- [iQIYI International title search](https://okdata.online/apis/iqiyi/titles/search/): $0.0035 per call · about 10 results per page
+- [iQIYI video details](https://okdata.online/apis/iqiyi/videos/get/): $0.0035 per call

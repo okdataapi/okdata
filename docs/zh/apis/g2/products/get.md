@@ -184,3 +184,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [G2 软件搜索](https://okdata.online/zh/apis/g2/products/search/)：$0.0035/次 · 每页约 10 个商品
 - [G2 软件评论](https://okdata.online/zh/apis/g2/products/reviews/list/)：$0.0035/次 · 每页约 20 条评价
+- [G2 产品对比](https://okdata.online/zh/apis/g2/products/comparison/list/)：$0.0035/次 · 每页约 3 条结果

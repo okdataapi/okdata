@@ -198,3 +198,9 @@ console.log('cost: $' + body.meta.billing.amount);
 ### Product Hunt不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## Product Hunt的其他接口
+
+- [Product Hunt 产品详情](https://okdata.online/zh/apis/producthunt/products/get/)：$0.007/次
+- [Product Hunt 产品评价](https://okdata.online/zh/apis/producthunt/products/reviews/list/)：$0.0035/次 · 每页约 20 条评价
+- [Product Hunt 分类新品](https://okdata.online/zh/apis/producthunt/categories/products/list/)：$0.06/次 · 每页约 50 个商品

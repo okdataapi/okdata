@@ -118,13 +118,13 @@ Or ask an agent that has the MCP server connected:
   "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
   "data": {
     "item": {
-      "id": "7301234567890123456",
-      "url": "https://example.com/post/7301234567890123456",
+      "id": "648599015",
+      "url": "https://www.twitch.tv/trailkit/clip/SnowySledPackingClip",
       "type": "video",
-      "title": "Two nights, one backpack",
-      "text": "Everything I packed for two nights in the hills.",
-      "lang": "en",
-      "published_at": "2026-11-02T09:30:00Z",
+      "title": "Packing the sled in a whiteout",
+      "text": "",
+      "lang": null,
+      "published_at": "2026-12-17T18:41:01Z",
       "author": {
         "id": "105458682",
         "username": "trailkit",
@@ -134,20 +134,17 @@ Or ask an agent that has the MCP server connected:
         "verified": null
       },
       "metrics": {
-        "views": 1250000,
-        "likes": 48200,
-        "comments": 1312,
-        "shares": 2210,
-        "favorites": 9650,
-        "reposts": 640
+        "views": 1711,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "favorites": null,
+        "reposts": null
       },
       "images": [
-        "https://cdn.example.com/img/1.jpg"
+        "https://static-cdn.jtvnw.net/twitch-video-assets/trailkit-clip-thumb.jpg"
       ],
-      "hashtags": [
-        "camping",
-        "gear"
-      ]
+      "hashtags": null
     }
   },
   "warnings": [],
@@ -196,3 +193,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Twitch endpoints
 
 - [Twitch streamer live status](https://okdata.online/apis/twitch/live/users/get/): $0.005 per call
+- [Twitch channel clips](https://okdata.online/apis/twitch/users/clips/list/): $0.0035 per call · about 10 posts per page
+- [Twitch live streams in a category](https://okdata.online/apis/twitch/categories/streams/list/): $0.0035 per call · about 10 results per page
+- [Twitch top categories](https://okdata.online/apis/twitch/categories/trending/): $0.0035 per call · about 10 board entries per page
+- [Twitch top live streams](https://okdata.online/apis/twitch/streams/trending/): $0.0035 per call · about 10 results per page

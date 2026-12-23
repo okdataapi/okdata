@@ -181,3 +181,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Walmart product details](https://okdata.online/apis/walmart/products/get/): $0.0035 per call
 - [Walmart category products](https://okdata.online/apis/walmart/categories/products/list/): $0.0035 per call · about 40 products per page
 - [Walmart best sellers](https://okdata.online/apis/walmart/products/bestsellers/list/): $0.0035 per call · about 40 products per page
+- [Walmart product offers](https://okdata.online/apis/walmart/products/offers/list/): $0.12 per call · about 10 results per page

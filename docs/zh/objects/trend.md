@@ -49,9 +49,17 @@
 - [Reddit 搜索联想词](https://okdata.online/zh/apis/reddit/suggestions/list/) (`reddit.list.suggestions`): $0.0025/次 · 每页约 5 条榜单
 - [TikTok Shop 搜索联想词](https://okdata.online/zh/apis/tiktok/shop/suggestions/list/) (`tiktok.list.shop_search_suggestions`): $0.0025/次 · 每页约 20 条榜单
 - [TikTok 视频评论关键词](https://okdata.online/zh/apis/tiktok/videos/comment_keywords/list/) (`tiktok.list.video_comment_keywords`): $0.0025/次 · 每页约 20 条榜单
+- [Twitch 热门分类](https://okdata.online/zh/apis/twitch/categories/trending/) (`twitch.trending.categories`): $0.0035/次 · 每页约 10 条榜单
+- [Trendyol 热搜词](https://okdata.online/zh/apis/trendyol/keywords/trending/) (`trendyol.trending.keywords`): $0.007/次 · 每页约 10 条榜单
 - [抖音视频评论关键词](https://okdata.online/zh/apis/douyin/videos/comment_keywords/list/) (`douyin.list.video_comment_keywords`): $0.0025/次 · 每页约 20 条榜单
 - [抖音热门道具榜](https://okdata.online/zh/apis/douyin/props/trending/) (`douyin.trending.props`): $0.0025/次 · 每页约 20 条榜单
 - [抖音品牌热榜](https://okdata.online/zh/apis/douyin/brands/trending/) (`douyin.trending.brands`): $0.0025/次 · 每页约 30 条榜单
 - [抖音账号粉丝搜索的词](https://okdata.online/zh/apis/douyin/users/fans/interest_searches/list/) (`douyin.list.user_fan_interest_searches`): $0.0025/次 · 每页约 100 条榜单
 - [抖音巨量算数垂类热词和热门话题](https://okdata.online/zh/apis/douyin/index/verticals/trending/) (`douyin.trending.index_vertical`): $0.0025/次 · 每页约 50 条榜单
 - [抖音热榜历史](https://okdata.online/zh/apis/douyin/hotspots/history/) (`douyin.history.hotspots`): $0.0025/次 · 每页约 300 条榜单
+- [转转搜索热词](https://okdata.online/zh/apis/zhuanzhuan/trends/list/) (`zhuanzhuan.list.trends`): $0.007/次 · 每页约 20 条榜单
+- [腾讯热搜榜](https://okdata.online/zh/apis/news/tencent/trends/list/) (`news.trending.tencent_hot_searches`): $0.0025/次 · 每页约 40 条榜单
+- [知乎搜索发现](https://okdata.online/zh/apis/zhihu/search_discoveries/list/) (`zhihu.list.search_discoveries`): $0.0025/次 · 每页约 12 条榜单
+- [皮皮虾热搜词](https://okdata.online/zh/apis/pipixia/trends/list/) (`pipixia.list.trends`): $0.0025/次 · 每页约 10 条榜单
+- [知乎热搜（带热度）](https://okdata.online/zh/apis/zhihu/hot_searches/list/) (`zhihu.list.hot_searches`): $0.022/次 · 每页约 30 条榜单
+- [Craigslist 搜索联想词](https://okdata.online/zh/apis/craigslist/suggestions/list/) (`craigslist.list.search_suggestions`): $0.0025/次 · 每页约 12 条榜单

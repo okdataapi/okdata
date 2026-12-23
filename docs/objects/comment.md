@@ -44,6 +44,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Kuaishou video comments](https://okdata.online/apis/kuaishou/videos/comments/list/) (`kuaishou.list.video_comments`): $0.0025 per call · about 20 comments per page
 - [Kuaishou comment replies](https://okdata.online/apis/kuaishou/comments/replies/list/) (`kuaishou.list.comment_replies`): $0.0025 per call · about 20 comments per page
 - [Zhihu answer comments](https://okdata.online/apis/zhihu/answers/comments/list/) (`zhihu.list.answer_comments`): $0.0025 per call · about 10 comments per page
+- [Zhihu comment replies](https://okdata.online/apis/zhihu/comments/replies/list/) (`zhihu.list.comment_replies`): $0.0025 per call · about 20 comments per page
 - [WeChat Channels video comments](https://okdata.online/apis/wechat_channels/videos/comments/list/) (`wechat_channels.list.video_comments`): $0.022 per call · about 25 comments per page
 - [WeChat Channels comment replies](https://okdata.online/apis/wechat_channels/comments/replies/list/) (`wechat_channels.list.comment_replies`): $0.022 per call · about 20 comments per page
 - [Douyin comment replies](https://okdata.online/apis/douyin/comments/replies/list/) (`douyin.list.comment_replies`): $0.0025 per call · about 20 comments per page
@@ -55,6 +56,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/) (`wechat_mp.list.comment_replies`): $0.035 per call · about 3 comments per page
 - [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/) (`youtube.list.comment_replies`): $0.0025 per call · about 10 comments per page
 - [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/) (`tiktok.list.comment_replies`): $0.0025 per call · about 20 comments per page
+- [Facebook post comments](https://okdata.online/apis/facebook/posts/comments/list/) (`facebook.list.post_comments`): $0.075 per call · about 10 comments per page
 - [Pipixia post comments](https://okdata.online/apis/pipixia/posts/comments/list/) (`pipixia.posts.comments.list`): $0.0025 per call · about 20 comments per page
 - [Hongguo episode comments](https://okdata.online/apis/hongguo/episodes/comments/list/) (`hongguo.list.episode_comments`): $0.016 per call · about 20 comments per page
 - [Hongguo community comments](https://okdata.online/apis/hongguo/community/posts/comments/list/) (`hongguo.list.community_post_comments`): $0.035 per call · about 10 comments per page
@@ -80,6 +82,9 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [YouTube channel post comments](https://okdata.online/apis/youtube/posts/comments/list/) (`youtube.list.post_comments`): $0.0025 per call · about 20 comments per page
 - [YouTube channel post comment replies](https://okdata.online/apis/youtube/posts/comments/replies/list/) (`youtube.list.post_comment_replies`): $0.0025 per call · about 10 comments per page
 - [Reddit comment replies](https://okdata.online/apis/reddit/comments/replies/list/) (`reddit.list.comment_replies`): $0.0025 per call · about 10 comments per page
+- [Telegram message comments](https://okdata.online/apis/telegram/messages/comments/list/) (`telegram.list.message_comments`): $0.0025 per call · about 50 comments per page
+- [Naver News comments](https://okdata.online/apis/naver/news/comments/list/) (`naver.list.news_comments`): $0.0025 per call · about 50 comments per page
+- [PTT post comments](https://okdata.online/apis/ptt/posts/comments/list/) (`ptt.list.post_comments`): $0.0025 per call · about 50 comments per page
 - [Bilibili episode comments](https://okdata.online/apis/bilibili/bangumi/comments/list/) (`bilibili.list.episode_comments`): $0.0025 per call · about 20 comments per page
 - [Bilibili game review replies](https://okdata.online/apis/bilibili/games/reviews/replies/list/) (`bilibili.list.game_review_replies`): $0.0025 per call · about 10 comments per page
 - [Zhihu pin comments](https://okdata.online/apis/zhihu/pins/comments/list/) (`zhihu.list.pin_comments`): $0.0025 per call · about 20 comments per page
@@ -87,3 +92,10 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Zhihu article comments](https://okdata.online/apis/zhihu/articles/comments/list/) (`zhihu.list.article_comments`): $0.0025 per call · about 20 comments per page
 - [JD.com product questions](https://okdata.online/apis/jd/products/questions/list/) (`jd.list.product_questions`): $0.005 per call · about 10 comments per page
 - [JD.com answers to a question](https://okdata.online/apis/jd/questions/answers/list/) (`jd.list.question_answers`): $0.005 per call · about 10 comments per page
+- [Douban group topic replies](https://okdata.online/apis/douban/groups/topics/replies/list/) (`douban.list.topic_replies`): $0.0035 per call · about 100 comments per page
+- [Hongguo review and comment replies](https://okdata.online/apis/hongguo/comments/replies/list/) (`hongguo.list.comment_replies`): $0.016 per call · about 20 comments per page
+- [Douyin comment search](https://okdata.online/apis/douyin/comments/search/) (`douyin.search.comments`): $0.022 per call · about 10 comments per page
+- [Lemmy community comments](https://okdata.online/apis/lemmy/communities/comments/list/) (`lemmy.list.community_comments`): $0.0035 per call · about 10 comments per page
+- [LowEndTalk discussion replies](https://okdata.online/apis/lowendtalk/posts/comments/list/) (`lowendtalk.list.post_comments`): $0.0025 per call · about 30 comments per page
+- [NodeSeek post replies](https://okdata.online/apis/nodeseek/posts/comments/list/) (`nodeseek.list.post_comments`): $0.0025 per call · about 10 comments per page
+- [Rumble video comments](https://okdata.online/apis/rumble/videos/comments/list/) (`rumble.list.video_comments`): $0.0035 per call · about 25 comments per page

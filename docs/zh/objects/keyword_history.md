@@ -9,15 +9,15 @@
 | 字段 | 类型 | 说明 |
 |---|---|---|
 | `keyword` | string | 关键词。 |
-| `points` | KeywordPoint[] | 逐日数据，一天一条，从早到晚。 |
+| `points` | KeywordPoint[] | 按时间段一条，从早到晚：国内平台的指数一天一条；Google Trends 按所选时间范围一天或一周一条。 |
 | `ext` | object | 平台特有字段，只在 view=full 时返回。 |
 
 ### KeywordPoint
 
 | 字段 | 类型 | 说明 |
 |---|---|---|
-| `date` | string | 日期：中国时间（UTC+8）的一个自然日，写成该日期的 UTC 零点。 |
-| `search_index` | integer \| null | 当天的搜索指数：平台对搜索热度的度量，不是搜索次数；指数还没出的日子为 null。 |
+| `date` | string | 时间段的开始，写成该日期的 UTC 零点：国内平台的指数是中国时间（UTC+8）的一个自然日；Google Trends 是那一天，或那一周的第一天（周日）。 |
+| `search_index` | integer \| null | 该时间段的搜索指数：平台对搜索热度的度量，不是搜索次数（Google Trends 为 0 到 100，100 是所查关键词里的最高点）；指数还没出或 Google Trends 没有数据时为 null。 |
 | `composite_index` | integer \| null | 当天的综合指数：平台对相关内容关注度的度量，不是次数；指数还没出的日子为 null。 |
 | `notes` | integer \| null | 当天与该词相关的内容数。 |
 | `impressions` | integer \| null | 这些内容当天的曝光次数。 |
@@ -32,3 +32,4 @@
 - [百度指数关键词搜索指数](https://okdata.online/zh/apis/baidu/index/keywords/history/) (`baidu.index.keywords.history`): $0.075/次
 - [Pinterest 商品类目趋势](https://okdata.online/zh/apis/pinterest/product_categories/history/) (`pinterest.history.product_category`): $0.007/次
 - [Pinterest 相关搜索的走势](https://okdata.online/zh/apis/pinterest/keywords/related/history/) (`pinterest.history.related_keywords`): $0.0025/次 · 每页约 5 条结果
+- [Google Trends 搜索热度走势](https://okdata.online/zh/apis/google/trends/interest/history/) (`google.history.search_interest`): $0.022/次 · 每页约 5 条结果

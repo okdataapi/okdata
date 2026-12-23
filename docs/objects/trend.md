@@ -49,9 +49,17 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Reddit search suggestions](https://okdata.online/apis/reddit/suggestions/list/) (`reddit.list.suggestions`): $0.0025 per call · about 5 board entries per page
 - [TikTok Shop search suggestions](https://okdata.online/apis/tiktok/shop/suggestions/list/) (`tiktok.list.shop_search_suggestions`): $0.0025 per call · about 20 board entries per page
 - [TikTok video comment keywords](https://okdata.online/apis/tiktok/videos/comment_keywords/list/) (`tiktok.list.video_comment_keywords`): $0.0025 per call · about 20 board entries per page
+- [Twitch top categories](https://okdata.online/apis/twitch/categories/trending/) (`twitch.trending.categories`): $0.0035 per call · about 10 board entries per page
+- [Trendyol trending searches](https://okdata.online/apis/trendyol/keywords/trending/) (`trendyol.trending.keywords`): $0.007 per call · about 10 board entries per page
 - [Douyin video comment keywords](https://okdata.online/apis/douyin/videos/comment_keywords/list/) (`douyin.list.video_comment_keywords`): $0.0025 per call · about 20 board entries per page
 - [Douyin trending effects](https://okdata.online/apis/douyin/props/trending/) (`douyin.trending.props`): $0.0025 per call · about 20 board entries per page
 - [Douyin brand boards](https://okdata.online/apis/douyin/brands/trending/) (`douyin.trending.brands`): $0.0025 per call · about 30 board entries per page
 - [What a Douyin account's fans search](https://okdata.online/apis/douyin/users/fans/interest_searches/list/) (`douyin.list.user_fan_interest_searches`): $0.0025 per call · about 100 board entries per page
 - [Douyin index: hot keywords and topics by vertical](https://okdata.online/apis/douyin/index/verticals/trending/) (`douyin.trending.index_vertical`): $0.0025 per call · about 50 board entries per page
 - [Douyin hot boards over the last hours](https://okdata.online/apis/douyin/hotspots/history/) (`douyin.history.hotspots`): $0.0025 per call · about 300 board entries per page
+- [Zhuanzhuan search hot words](https://okdata.online/apis/zhuanzhuan/trends/list/) (`zhuanzhuan.list.trends`): $0.007 per call · about 20 board entries per page
+- [Tencent hot searches](https://okdata.online/apis/news/tencent/trends/list/) (`news.trending.tencent_hot_searches`): $0.0025 per call · about 40 board entries per page
+- [Zhihu search discoveries](https://okdata.online/apis/zhihu/search_discoveries/list/) (`zhihu.list.search_discoveries`): $0.0025 per call · about 12 board entries per page
+- [Pipixia hot searches](https://okdata.online/apis/pipixia/trends/list/) (`pipixia.list.trends`): $0.0025 per call · about 10 board entries per page
+- [Zhihu hot searches with heat](https://okdata.online/apis/zhihu/hot_searches/list/) (`zhihu.list.hot_searches`): $0.022 per call · about 30 board entries per page
+- [Craigslist search suggestions](https://okdata.online/apis/craigslist/suggestions/list/) (`craigslist.list.search_suggestions`): $0.0025 per call · about 12 board entries per page

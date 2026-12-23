@@ -1,6 +1,6 @@
 # Telegram message detail API
 
-> One message of a public channel, by handle/number or its t.me link: text, time posted, views and images, video covers included.
+> One message of a public channel, by handle/number, its t.me link, or its number with the channel's handle (as a channel search gives them): text, time posted, views and images, video covers included.
 
 Canonical page: https://okdata.online/apis/telegram/messages/get/
 
@@ -19,8 +19,9 @@ One call costs $0.0025 and returns one post. 1,000 lookups cost $2.50. A lookup 
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
-| `id` | string | no |  | The channel's handle and the message number joined by a slash, as in telegram/401. Give id or url. (e.g. `telegram/401`) |
+| `id` | string | no |  | The channel's handle and the message number joined by a slash, as in telegram/401; or the number alone with username. Give id or url. (e.g. `telegram/401`) |
 | `url` | string | no |  | The message link: t.me/<channel>/<number>. (e.g. `https://t.me/telegram/401`) |
+| `username` | string | no |  | The channel's handle, when id is the message number alone (as a channel search gives it). (e.g. `telegram`) |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
@@ -200,3 +201,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Telegram channel profile](https://okdata.online/apis/telegram/channels/get/): $0.0025 per call
 - [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/): $0.0025 per call · about 20 posts per page
 - [Telegram search in a channel](https://okdata.online/apis/telegram/channels/messages/search/): $0.0025 per call · about 20 posts per page
+- [Telegram group profile](https://okdata.online/apis/telegram/groups/get/): $0.0025 per call
+- [Telegram similar channels](https://okdata.online/apis/telegram/channels/related/): $0.0025 per call · about 10 accounts per page
+- [Telegram message comments](https://okdata.online/apis/telegram/messages/comments/list/): $0.0025 per call · about 50 comments per page

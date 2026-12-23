@@ -55,3 +55,7 @@
 - [B 站花火 UP 主榜单](https://okdata.online/zh/apis/bilibili/huahuo/creators/rankings/) (`bilibili.huahuo.creators.rankings`): $0.016/次 · 每页约 50 位达人
 - [抖音巨量算数相似达人](https://okdata.online/zh/apis/douyin/index/creators/similar/) (`douyin.related.index_creators`): $0.0035/次 · 每页约 20 位达人
 - [小红书蒲公英直播带货博主](https://okdata.online/zh/apis/xiaohongshu/pgy/live_creators/search/) (`xiaohongshu.search.pgy_live_creators`): $0.045/次 · 每页约 20 位达人
+- [抖音星图主播搜索](https://okdata.online/zh/apis/douyin/xingtu/anchors/search/) (`douyin.search.xingtu_anchors`): $0.0025/次 · 每页约 20 位达人
+- [B 站花火 X火种草榜](https://okdata.online/zh/apis/bilibili/huahuo/creators/seeding/trending/) (`bilibili.trending.huahuo_seeding_creators`): $0.016/次 · 每页约 50 位达人
+- [B 站花火行业带货 UP 主榜](https://okdata.online/zh/apis/bilibili/huahuo/creators/commerce/trending/) (`bilibili.trending.huahuo_commerce_creators`): $0.016/次 · 每页约 50 位达人
+- [B 站花火商品带货 UP 主](https://okdata.online/zh/apis/bilibili/huahuo/products/creators/list/) (`bilibili.list.huahuo_product_creators`): $0.016/次 · 每页约 50 位达人

@@ -23,3 +23,4 @@
 - [抖音电商商品规格](https://okdata.online/zh/apis/douyin_shop/products/skus/list/) (`douyin_shop.products.skus.list`): $0.095/次 · 每页约 8 条结果
 - [Amazon 商品卖家报价](https://okdata.online/zh/apis/amazon/products/offers/list/) (`amazon.products.offers.list`): $0.016/次 · 每页约 10 条结果
 - [Amazon 商品库存](https://okdata.online/zh/apis/amazon/products/stock/get/) (`amazon.products.stock.get`): $0.016/次
+- [Walmart 商品卖家报价](https://okdata.online/zh/apis/walmart/products/offers/list/) (`walmart.list.product_offers`): $0.12/次 · 每页约 10 条结果

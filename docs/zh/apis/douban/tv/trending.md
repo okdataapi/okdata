@@ -212,3 +212,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [豆瓣官方榜单](https://okdata.online/zh/apis/douban/charts/titles/list/)：$0.016/次 · 每页约 20 条结果
 - [豆瓣小组资料](https://okdata.online/zh/apis/douban/groups/get/)：$0.0025/次
 - [豆瓣小组帖子](https://okdata.online/zh/apis/douban/groups/topics/list/)：$0.06/次 · 每页约 20 条帖子
+- [豆瓣小组帖子详情](https://okdata.online/zh/apis/douban/groups/topics/get/)：$0.0035/次
+- [豆瓣小组帖子回复](https://okdata.online/zh/apis/douban/groups/topics/replies/list/)：$0.0035/次 · 每页约 100 条评论

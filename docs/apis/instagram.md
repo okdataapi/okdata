@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/instagram/
 
-28 endpoints, $0.0025 to $0.022 per call. Region: Global. No Instagram login or cookies needed.
+29 endpoints, $0.0025 to $0.022 per call. Region: Global. No Instagram login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -36,12 +36,13 @@ Canonical page: https://okdata.online/apis/instagram/
 | [Instagram music search](https://okdata.online/apis/instagram/music/search/) | `instagram.search.music` | Music[] | $0.005 per call · about 10 results per page |
 | [Instagram Explore posts](https://okdata.online/apis/instagram/explore/posts/list/) | `instagram.list.explore_posts` | Post[] | $0.0025 per call · about 12 posts per page |
 | [Instagram account engagement](https://okdata.online/apis/instagram/users/metrics/) | `instagram.metrics.user` | Account | $0.0025 per call |
+| [Instagram post search](https://okdata.online/apis/instagram/posts/search/) | `instagram.search.posts` | Post[] | $0.022 per call · about 20 posts per page |
 
 ## Good for
 
-- Creator discovery: `instagram.get.user`, `instagram.search.users`, `instagram.search.reels`, `instagram.related.users`, `instagram.list.user_tagged_posts`, `instagram.metrics.user`
+- Creator discovery: `instagram.get.user`, `instagram.search.users`, `instagram.search.reels`, `instagram.related.users`, `instagram.list.user_tagged_posts`, `instagram.metrics.user`, `instagram.search.posts`
 - Competitor monitoring: `instagram.get.user`, `instagram.list.user_posts`, `instagram.get.post`, `instagram.search.users`, `instagram.list.location_posts`, `instagram.related.users`, `instagram.list.user_stories`, `instagram.list.user_reposts`, `instagram.list.user_highlights`, `instagram.metrics.user`
-- Content research: `instagram.list.user_posts`, `instagram.get.post`, `instagram.list.hashtag_posts`, `instagram.get.post_transcript`, `instagram.get.post_media`, `instagram.search.reels`, `instagram.hashtags.search`, `instagram.list.user_stories`, `instagram.list.audio_reels`, `instagram.list.recommended_reels`, `instagram.list.user_reposts`, `instagram.list.user_highlights`, `instagram.list.highlight_stories`, `instagram.list.cities`, `instagram.list.city_locations`, `instagram.related.locations`, `instagram.search.locations`, `instagram.search.music`, `instagram.list.explore_posts`
+- Content research: `instagram.list.user_posts`, `instagram.get.post`, `instagram.list.hashtag_posts`, `instagram.get.post_transcript`, `instagram.get.post_media`, `instagram.search.reels`, `instagram.hashtags.search`, `instagram.list.user_stories`, `instagram.list.audio_reels`, `instagram.list.recommended_reels`, `instagram.list.user_reposts`, `instagram.list.user_highlights`, `instagram.list.highlight_stories`, `instagram.list.cities`, `instagram.list.city_locations`, `instagram.related.locations`, `instagram.search.locations`, `instagram.search.music`, `instagram.list.explore_posts`, `instagram.search.posts`
 - Word of mouth: `instagram.list.post_comments`, `instagram.list.comment_replies`, `instagram.list.location_posts`, `instagram.get.location`, `instagram.list.user_tagged_posts`
 - Trend research: `instagram.list.hashtag_posts`, `instagram.hashtags.search`, `instagram.list.audio_reels`, `instagram.list.recommended_reels`, `instagram.search.music`, `instagram.list.explore_posts`
 - Transcripts: `instagram.get.post_transcript`

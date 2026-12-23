@@ -178,3 +178,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [SoundCloud track search](https://okdata.online/apis/soundcloud/tracks/search/): $0.0035 per call · about 20 results per page
 - [SoundCloud track details](https://okdata.online/apis/soundcloud/tracks/get/): $0.0035 per call
+- [SoundCloud playlist search](https://okdata.online/apis/soundcloud/playlists/search/): $0.0035 per call · about 20 results per page

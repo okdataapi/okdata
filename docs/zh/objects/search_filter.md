@@ -32,3 +32,7 @@
 - [美团各区域美食店铺数](https://okdata.online/zh/apis/meituan/areas/food/list/) (`meituan.list.food_areas`): $0.007/次 · 每页约 895 条结果
 - [美团必吃榜城市](https://okdata.online/zh/apis/meituan/must_eat/cities/list/) (`meituan.list.must_eat_cities`): $0.007/次 · 每页约 264 条结果
 - [美团必玩榜城市](https://okdata.online/zh/apis/meituan/must_play/cities/list/) (`meituan.list.must_play_cities`): $0.007/次 · 每页约 230 条结果
+- [Trendyol 搜索筛选项](https://okdata.online/zh/apis/trendyol/filters/list/) (`trendyol.list.search_filters`): $0.007/次 · 每页约 200 条结果
+- [Craigslist 城市站点](https://okdata.online/zh/apis/craigslist/areas/list/) (`craigslist.list.areas`): $0.0025/次 · 每页约 707 条结果
+- [Craigslist 类目](https://okdata.online/zh/apis/craigslist/categories/list/) (`craigslist.list.categories`): $0.0025/次 · 每页约 178 条结果
+- [Shopee 店铺分类](https://okdata.online/zh/apis/shopee/shops/categories/list/) (`shopee.list.shop_categories`): $0.075/次 · 每页约 50 条结果

@@ -169,3 +169,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Discord endpoints
 
 - [Discord server widget](https://okdata.online/apis/discord/servers/widget/get/): $0.007 per call
+- [Discord server directory](https://okdata.online/apis/discord/servers/directory/list/): $0.0035 per call · about 20 results per page

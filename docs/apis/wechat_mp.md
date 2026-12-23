@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/wechat_mp/
 
-15 endpoints, $0.022 to $0.38 per call. Region: Mainland China. No WeChat Official Accounts login or cookies needed.
+18 endpoints, $0.012 to $0.38 per call. Region: Mainland China. No WeChat Official Accounts login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -23,11 +23,14 @@ Canonical page: https://okdata.online/apis/wechat_mp/
 | [Official Account article with stats](https://okdata.online/apis/wechat_mp/articles/full/get/) | `wechat_mp.get.article_full` | Post | $0.075 per call |
 | [WeChat popular articles](https://okdata.online/apis/wechat_mp/articles/trending/) | `wechat_mp.trending.articles` | Post[] | $0.075 per call · about 50 articles per page |
 | [WeChat Official Account: its Channels account](https://okdata.online/apis/wechat_mp/accounts/channel/get/) | `wechat_mp.get.account_channel` | Account | $0.38 per call |
+| [WeChat breakout articles from small accounts](https://okdata.online/apis/wechat_mp/articles/breakouts/list/) | `wechat_mp.list.breakout_articles` | Post[] | $0.075 per call · about 50 posts per page |
+| [WeChat 100k+ and original hit articles](https://okdata.online/apis/wechat_mp/articles/top/list/) | `wechat_mp.list.top_articles` | Post[] | $0.012 per call · about 50 posts per page |
+| [WeChat accounts by headline read growth](https://okdata.online/apis/wechat_mp/accounts/trending/) | `wechat_mp.trending.accounts` | Account[] | $0.012 per call · about 20 accounts per page |
 
 ## Good for
 
 - Competitor monitoring: `wechat_mp.search.accounts`, `wechat_mp.list.account_articles`, `wechat_mp.get.account`, `wechat_mp.metrics.article`, `wechat_mp.get.account_owner`, `wechat_mp.get.article_full`, `wechat_mp.get.account_channel`
-- Content research: `wechat_mp.list.account_articles`, `wechat_mp.get.article`, `wechat_mp.metrics.article`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.huxuan.articles.get`, `wechat_mp.get.article_full`, `wechat_mp.trending.articles`
+- Content research: `wechat_mp.list.account_articles`, `wechat_mp.get.article`, `wechat_mp.metrics.article`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.huxuan.articles.get`, `wechat_mp.get.article_full`, `wechat_mp.trending.articles`, `wechat_mp.list.breakout_articles`, `wechat_mp.list.top_articles`
 - Word of mouth: `wechat_mp.list.article_comments`, `wechat_mp.list.comment_replies`
-- Creator discovery: `wechat_mp.huxuan.creators.search`, `wechat_mp.huxuan.creators.get`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.get.account_channel`
-- Trend research: `wechat_mp.trending.articles`
+- Creator discovery: `wechat_mp.huxuan.creators.search`, `wechat_mp.huxuan.creators.get`, `wechat_mp.huxuan.creators.articles.list`, `wechat_mp.get.account_channel`, `wechat_mp.trending.accounts`
+- Trend research: `wechat_mp.trending.articles`, `wechat_mp.list.breakout_articles`, `wechat_mp.list.top_articles`, `wechat_mp.trending.accounts`

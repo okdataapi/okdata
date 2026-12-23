@@ -6,7 +6,7 @@ Canonical page: https://okdata.online/apis/apple_podcasts/episodes/transcript/ge
 
 - **Endpoint**: `GET /v1/apple_podcasts/episodes/transcript/get`
 - **ID**: `apple_podcasts.episodes.transcript.get`
-- **Price**: $0.016 per call
+- **Price**: $0.016 per started 10 minutes of audio · at most $0.288 per call
 - **Returns**: one Transcript object (`data.item`)
 - **Status**: preview
 - **Good for**: Transcripts, Content research
