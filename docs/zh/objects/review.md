@@ -59,3 +59,5 @@
 - [B 站游戏评价](https://okdata.online/zh/apis/bilibili/games/reviews/list/) (`bilibili.list.game_reviews`): $0.0025/次 · 每页约 10 条评价
 - [转转机型买家评价](https://okdata.online/zh/apis/zhuanzhuan/models/reviews/list/) (`zhuanzhuan.list.model_reviews`): $0.035/次 · 每页约 23 条评价
 - [Expedia 酒店评价](https://okdata.online/zh/apis/expedia/hotels/reviews/list/) (`expedia.list.hotel_reviews`): $0.0035/次 · 每页约 20 条评价
+- [Trendyol 店铺商品评价](https://okdata.online/zh/apis/trendyol/shops/product_reviews/list/) (`trendyol.list.shop_product_reviews`): $0.007/次 · 每页约 20 条评价
+- [B 站番剧点评](https://okdata.online/zh/apis/bilibili/bangumi/reviews/list/) (`bilibili.list.bangumi_reviews`): $0.005/次 · 每页约 6 条评价

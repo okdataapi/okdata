@@ -41,3 +41,4 @@
 - [拼多多商品类目树](https://okdata.online/zh/apis/pinduoduo/categories/list/) (`pinduoduo.list.categories`): $0.007/次 · 每页约 588 条结果
 - [Tokopedia 店铺货架](https://okdata.online/zh/apis/tokopedia/shops/showcases/list/) (`tokopedia.list.shop_showcases`): $0.007/次 · 每页约 40 条结果
 - [Tokopedia 类目](https://okdata.online/zh/apis/tokopedia/categories/list/) (`tokopedia.list.categories`): $0.007/次 · 每页约 30 条结果
+- [1688 定制货盘类目](https://okdata.online/zh/apis/alibaba_1688/custom/categories/list/) (`alibaba_1688.list.custom_made_categories`): $0.007/次 · 每页约 48 条结果

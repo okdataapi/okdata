@@ -124,32 +124,35 @@ Or ask an agent that has the MCP server connected:
   "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
   "data": {
     "item": {
-      "id": "tt0111161",
-      "url": "https://www.imdb.com/title/tt0111161/",
-      "title": "The Shawshank Redemption",
-      "original_title": "The Shawshank Redemption",
-      "type": "movie",
-      "year": 1994,
-      "rating": 9.3,
+      "id": "ss33802",
+      "url": "https://www.bilibili.com/bangumi/play/ss33802",
+      "title": "Re：从零开始的异世界生活 第二季 前半",
+      "original_title": null,
+      "type": "anime",
+      "year": 2020,
+      "rating": 9.7,
       "rating_max": 10,
-      "rating_count": 3100000,
+      "rating_count": 126110,
       "genres": [
-        "Drama"
+        "小说改",
+        "穿越",
+        "奇幻",
+        "冒险"
       ],
       "countries": [
-        "United States"
+        "日本"
       ],
-      "runtime_minutes": 142,
-      "poster_url": "https://m.media-amazon.com/images/M/poster.jpg",
-      "summary": "Two imprisoned men bond over a number of years.",
+      "runtime_minutes": null,
+      "poster_url": "https://i0.hdslb.com/bfs/bangumi/image/example.png",
+      "summary": "我一定会拯救你。",
       "directors": [
-        "Frank Darabont"
+        "渡边政治"
       ],
       "cast": [
-        "Tim Robbins",
-        "Morgan Freeman"
+        "小林裕介",
+        "高桥李依"
       ],
-      "rank": 1
+      "rank": null
     }
   },
   "warnings": [],
@@ -241,3 +244,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Bilibili Huahuo creator's recent videos](https://okdata.online/apis/bilibili/huahuo/creators/videos/list/): $0.016 per call · about 10 videos per page
 - [Bilibili Huahuo creator video figures](https://okdata.online/apis/bilibili/huahuo/creators/metrics/get/): $0.016 per call
 - [Bilibili Huahuo creator hit rates](https://okdata.online/apis/bilibili/huahuo/creators/highlights/get/): $0.016 per call
+- [Bilibili anime reviews](https://okdata.online/apis/bilibili/bangumi/reviews/list/): $0.005 per call · about 6 reviews per page
+- [Bilibili anime schedule](https://okdata.online/apis/bilibili/bangumi/schedule/list/): $0.095 per call · about 50 results per page
+- [Bilibili Manga charts](https://okdata.online/apis/bilibili/manga/trending/): $0.095 per call · about 50 results per page
+- [Bilibili topic posts](https://okdata.online/apis/bilibili/topics/posts/list/): $0.06 per call · about 20 posts per page

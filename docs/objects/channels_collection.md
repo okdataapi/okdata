@@ -38,3 +38,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Douyin short-drama board](https://okdata.online/apis/douyin/series/trending/) (`douyin.trending.series`): $0.0025 per call · about 16 results per page
 - [Zhihu column search](https://okdata.online/apis/zhihu/columns/search/) (`zhihu.search.columns`): $0.0025 per call · about 20 results per page
 - [A Weibo account's video collections](https://okdata.online/apis/weibo/users/collections/list/) (`weibo.list.user_collections`): $0.0025 per call · about 20 results per page
+- [YouTube Music charts](https://okdata.online/apis/youtube/music/charts/list/) (`youtube.list.music_charts`): $0.06 per call · about 20 results per page

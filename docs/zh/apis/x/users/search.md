@@ -206,3 +206,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [X 账号回复](https://okdata.online/zh/apis/x/users/replies/list/)：$0.0035/次 · 每页约 20 条帖子
 - [X 列表资料](https://okdata.online/zh/apis/x/lists/get/)：$0.035/次
 - [X 热门账号榜](https://okdata.online/zh/apis/x/users/trending/)：$0.022/次 · 每页约 20 个账号
+- [X 一周浏览量榜](https://okdata.online/zh/apis/x/posts/trending/)：$0.0035/次 · 每页约 20 条帖子

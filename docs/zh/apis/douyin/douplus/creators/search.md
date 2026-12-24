@@ -233,6 +233,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics/)：$0.045/次
 - [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search/)：$0.045/次 · 每页约 10 条帖子
 - [抖音视频转文字](https://okdata.online/zh/apis/douyin/videos/transcript/get/)：$0.06/次
+- [抖音图文作品图片取文字](https://okdata.online/zh/apis/douyin/notes/text/get/)：$0.009/次
 - [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get/)：$0.016/次
 - [抖音话题搜索](https://okdata.online/zh/apis/douyin/hashtags/search/)：$0.022/次 · 每页约 20 条结果
 - [抖音音乐搜索](https://okdata.online/zh/apis/douyin/music/search/)：$0.022/次 · 每页约 10 条结果
@@ -289,3 +290,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音星图营销案例](https://okdata.online/zh/apis/douyin/xingtu/marketing_cases/list/)：$0.005/次 · 每页约 25 条结果
 - [抖音星图达人种草数据](https://okdata.online/zh/apis/douyin/xingtu/creators/seeding/get/)：$0.045/次
 - [抖音星图达人合作记录](https://okdata.online/zh/apis/douyin/xingtu/creators/cooperation/get/)：$0.045/次
+- [抖音星图 MCN 机构](https://okdata.online/zh/apis/douyin/xingtu/mcns/search/)：$0.012/次 · 每页约 20 条结果
+- [抖音视频逐秒留存](https://okdata.online/zh/apis/douyin/videos/retention/get/)：$0.007/次

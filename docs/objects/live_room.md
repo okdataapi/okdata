@@ -61,3 +61,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Twitch top live streams](https://okdata.online/apis/twitch/streams/trending/) (`twitch.trending.streams`): $0.0035 per call · about 10 results per page
 - [Kick streamer live status](https://okdata.online/apis/kick/live/users/get/) (`kick.get.user_live`): $0.005 per call
 - [Kuaishou live room search](https://okdata.online/apis/kuaishou/live/search/) (`kuaishou.search.live_rooms`): $0.022 per call · about 10 results per page
+- [Odysee live now](https://okdata.online/apis/odysee/streams/trending/) (`odysee.trending.streams`): $0.028 per call · about 20 results per page
+- [A YouTube game's live streams](https://okdata.online/apis/youtube/games/lives/list/) (`youtube.list.game_lives`): $0.06 per call · about 50 results per page

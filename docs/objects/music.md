@@ -39,3 +39,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Spotify album](https://okdata.online/apis/spotify/albums/get/) (`spotify.get.album`): $0.0035 per call
 - [SoundCloud playlist search](https://okdata.online/apis/soundcloud/playlists/search/) (`soundcloud.search.playlists`): $0.0035 per call · about 20 results per page
 - [Kuaishou music search](https://okdata.online/apis/kuaishou/music/search/) (`kuaishou.search.music`): $0.022 per call · about 48 results per page
+- [YouTube Music new releases](https://okdata.online/apis/youtube/music/releases/list/) (`youtube.list.music_releases`): $0.06 per call · about 50 results per page

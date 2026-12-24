@@ -1,6 +1,6 @@
 # Dianping hot ranking API
 
-> One Dianping hot ranking (热门榜: a city's, district's or neighborhood's top places of one kind, such as the most checked-in hotpot in a district), 18 shops a page in ranking order: name, link, category, rating out of 5, average spend, neighborhood and the reason it is there; ext has what the ranking counts (such as check-ins in the last 7 days), how many saved the shop and whether it has closed.
+> One Dianping hot ranking (热门榜: a city's, district's or neighborhood's top places of one kind, such as the most checked-in hotpot in a district), 18 shops a page in ranking order: name, link, category, rating out of 5, average spend and the reason it is there; ext has the neighborhood, what the ranking counts (such as check-ins in the last 7 days), how many saved the shop and whether it has closed.
 
 Canonical page: https://okdata.online/apis/dianping/rankings/shops/list/
 

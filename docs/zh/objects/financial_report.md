@@ -27,3 +27,4 @@
 - [Nasdaq 机构持仓](https://okdata.online/zh/apis/nasdaq/institutional_holdings/list/) (`nasdaq.list.institutional_holdings`): $0.016/次 · 每页约 21 条结果
 - [代币供应量](https://okdata.online/zh/apis/crypto/supply/get/) (`crypto.get.supply`): $0.022/次
 - [代币上线交易所](https://okdata.online/zh/apis/crypto/listings/get/) (`crypto.get.listings`): $0.022/次
+- [代币流通量历史](https://okdata.online/zh/apis/crypto/supply/history/) (`crypto.history.supply`): $0.022/次 · 每页约 90 条结果

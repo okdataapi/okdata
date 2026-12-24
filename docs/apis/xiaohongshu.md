@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/xiaohongshu/
 
-43 endpoints, $0.016 to $0.19 per call. Region: Mainland China. No Xiaohongshu (RedNote) login or cookies needed.
+44 endpoints, $0.016 to $0.19 per call. Region: Mainland China. No Xiaohongshu (RedNote) login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -51,14 +51,16 @@ Canonical page: https://okdata.online/apis/xiaohongshu/
 | [Xiaohongshu creator inspirations](https://okdata.online/apis/xiaohongshu/inspirations/list/) | `xiaohongshu.list.inspirations` | Topic[] | $0.022 per call · about 30 results per page |
 | [Xiaohongshu shop: related products](https://okdata.online/apis/xiaohongshu/shop/products/related/) | `xiaohongshu.related.shop_products` | Product[] | $0.022 per call · about 20 products per page |
 | [Xiaohongshu shop product review summary](https://okdata.online/apis/xiaohongshu/shop/products/review_summary/get/) | `xiaohongshu.get.shop_product_review_summary` | ReviewSummary | $0.022 per call |
+| [Xiaohongshu PGY note components](https://okdata.online/apis/xiaohongshu/pgy/notes/components/get/) | `xiaohongshu.get.pgy_note_components` | PgyNoteComponents | $0.045 per call |
 
 ## Good for
 
 - Content research: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.search.images`, `xiaohongshu.list.topic_notes`, `xiaohongshu.related.keywords`, `xiaohongshu.get.video`, `xiaohongshu.history.pgy_keyword`, `xiaohongshu.related.pgy_keywords`, `xiaohongshu.trending.pgy_notes`, `xiaohongshu.notes.breakouts.list`, `xiaohongshu.get.video_transcript`, `xiaohongshu.notes.text.get`, `xiaohongshu.videos.screen_text.get`, `xiaohongshu.get.note_media`, `xiaohongshu.get.video_media`, `xiaohongshu.list.home_notes`, `xiaohongshu.list.inspirations`
 - Word of mouth: `xiaohongshu.search.notes`, `xiaohongshu.list.note_comments`, `xiaohongshu.list.shop_product_reviews`, `xiaohongshu.list.comment_replies`, `xiaohongshu.get.shop_product_review_summary`
-- Competitor monitoring: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.shop_products`, `xiaohongshu.search.users`, `xiaohongshu.get.shop_product`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.get.pgy_note`, `xiaohongshu.related.shop_products`
+- Competitor monitoring: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.shop_products`, `xiaohongshu.search.users`, `xiaohongshu.get.shop_product`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.get.pgy_note`, `xiaohongshu.related.shop_products`, `xiaohongshu.get.pgy_note_components`
 - Creator discovery: `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.pgy_creators`, `xiaohongshu.get.pgy_creator`, `xiaohongshu.search.users`, `xiaohongshu.get.pgy_creator_audience`, `xiaohongshu.metrics.pgy_creator`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.history.pgy_creator_follower`, `xiaohongshu.related.pgy_creators`, `xiaohongshu.metrics.pgy_creator_cost`, `xiaohongshu.metrics.pgy_creator_follower`, `xiaohongshu.history.pgy_creator_cost`, `xiaohongshu.get.pgy_note`, `xiaohongshu.search.pgy_live_creators`, `xiaohongshu.trending.users`
 - Trend research: `xiaohongshu.list.trends`, `xiaohongshu.search.images`, `xiaohongshu.list.topic_notes`, `xiaohongshu.get.topic`, `xiaohongshu.related.keywords`, `xiaohongshu.history.pgy_keyword`, `xiaohongshu.related.pgy_keywords`, `xiaohongshu.trending.pgy_notes`, `xiaohongshu.notes.breakouts.list`, `xiaohongshu.list.home_notes`, `xiaohongshu.get.ai_answer`, `xiaohongshu.trending.users`, `xiaohongshu.list.inspirations`
 - Product research: `xiaohongshu.search.shop_products`, `xiaohongshu.list.shop_product_reviews`, `xiaohongshu.get.shop_product`, `xiaohongshu.related.shop_products`, `xiaohongshu.get.shop_product_review_summary`
 - Transcripts: `xiaohongshu.get.video`, `xiaohongshu.get.video_transcript`, `xiaohongshu.notes.text.get`, `xiaohongshu.videos.screen_text.get`
 - AI search visibility: `xiaohongshu.get.ai_answer`
+- Ad intelligence: `xiaohongshu.get.pgy_note_components`

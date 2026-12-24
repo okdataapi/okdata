@@ -1,6 +1,6 @@
 # Dianping Must-Eat List API
 
-> Every restaurant on Dianping's Must-Eat List (必吃榜) for one city and year, in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos. Overseas cities also give the average spend in local money.
+> Every restaurant on Dianping's Must-Eat List (必吃榜) for one city and year, in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos. The average spend is in yuan, abroad too; in cities abroad, ext on up to the first 10 restaurants also gives it in local currency (local_avg_price, with local_currency such as JPY or GBP).
 
 Canonical page: https://okdata.online/apis/dianping/must_eat/shops/list/
 

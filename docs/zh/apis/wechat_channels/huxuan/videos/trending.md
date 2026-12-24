@@ -207,7 +207,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 微信视频号的其他接口
 
-- [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/)：$0.022/次 · 每页约 10 条视频
+- [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/)：$0.095/次 · 每页约 10 条视频
 - [视频号账号搜索](https://okdata.online/zh/apis/wechat_channels/users/search/)：$0.022/次 · 每页约 1 个账号
 - [视频号账号信息](https://okdata.online/zh/apis/wechat_channels/users/get/)：$0.022/次
 - [视频号账号作品](https://okdata.online/zh/apis/wechat_channels/users/videos/list/)：$0.045/次 · 每页约 15 条视频

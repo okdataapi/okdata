@@ -1,6 +1,6 @@
 # Dianping shop details API
 
-> One Dianping shop by ID or link: name, category, rating out of 5, average spend per person, whether it is open now, coordinates (GCJ-02, the system Chinese maps use) and a photo; ext has the taste, environment and service scores, opening hours, the ranking it is on (its rank_key goes to dianping.list.ranking_shops), photo, video and deal counts, the dishes people recommend, the menu pictures and its branches. Dianping hides the address and phone from visitors.
+> One Dianping shop by ID or link: name, category, rating out of 5, average spend per person, coordinates (GCJ-02, the system Chinese maps use) and a photo; ext has the opening hours and the menu pictures. These come only when the shop's page shows them: whether it is open now and, in ext, the taste, environment and service scores, the ranking it is on (its rank_key goes to dianping.list.ranking_shops), photo, video and deal counts, the dishes people recommend and its branches.
 
 Canonical page: https://okdata.online/apis/dianping/shops/get/
 

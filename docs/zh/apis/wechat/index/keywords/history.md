@@ -177,7 +177,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 微信搜一搜的其他接口
 
-- [微信搜一搜综合搜索](https://okdata.online/zh/apis/wechat/posts/search/)：$0.022/次 · 每页约 20 条帖子
+- [微信搜一搜综合搜索](https://okdata.online/zh/apis/wechat/posts/search/)：$0.095/次 · 每页约 20 条帖子
 - [微信公众号实时查找](https://okdata.online/zh/apis/wechat/accounts/search/)：$0.022/次 · 每页约 12 个账号
 - [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/)：$0.19/次 · 每页约 9 条结果
 - [微信小程序搜索](https://okdata.online/zh/apis/wechat/miniprograms/search/)：$0.19/次 · 每页约 25 条结果

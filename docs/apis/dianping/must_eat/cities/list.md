@@ -1,6 +1,6 @@
 # Dianping Must-Eat List cities API
 
-> The cities, at home and abroad, that have a Dianping Must-Eat List in one year, in one answer: the city ID to pass as city_id to dianping.list.must_eat_shops and the name; ext has the pinyin, how many restaurants made the list and whether the city is new or hot on it.
+> The cities, at home and abroad, that have a Dianping Must-Eat List in one year, in one answer: the city ID to pass as city_id to dianping.list.must_eat_shops and the name; ext has the pinyin, how many restaurants made the list and whether the city is new or hot on it. For 2025 there are only the cities and their restaurant counts: dianping.list.must_eat_shops has no 2025 list.
 
 Canonical page: https://okdata.online/apis/dianping/must_eat/cities/list/
 

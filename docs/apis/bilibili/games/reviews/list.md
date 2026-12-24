@@ -122,19 +122,17 @@ Or ask an agent that has the MCP server connected:
   "data": {
     "items": [
       {
-        "id": "7667220239340095245",
-        "product_id": "1732296652516463425",
-        "rating": 5,
-        "text": "Charges on the USB in my car. Excellent for coffee on the go.",
-        "translation": "Great grinder, the espresso comes out much better.",
-        "published_at": "2026-07-27T14:10:24Z",
-        "author_name": "T** M**h",
-        "variant": "Default",
-        "images": [
-          "https://cdn.example.com/review/1.jpg"
-        ],
-        "likes": 42,
-        "verified_purchase": true
+        "id": "50945565",
+        "product_id": "md28229233",
+        "rating": 4,
+        "text": "第二季节奏更紧，打斗作画比第一季好。",
+        "translation": null,
+        "published_at": "2026-12-22T12:54:53Z",
+        "author_name": "追番的猫",
+        "variant": null,
+        "images": null,
+        "likes": 3,
+        "verified_purchase": null
       }
     ]
   },
@@ -237,3 +235,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Bilibili Huahuo creator's recent videos](https://okdata.online/apis/bilibili/huahuo/creators/videos/list/): $0.016 per call · about 10 videos per page
 - [Bilibili Huahuo creator video figures](https://okdata.online/apis/bilibili/huahuo/creators/metrics/get/): $0.016 per call
 - [Bilibili Huahuo creator hit rates](https://okdata.online/apis/bilibili/huahuo/creators/highlights/get/): $0.016 per call
+- [Bilibili anime reviews](https://okdata.online/apis/bilibili/bangumi/reviews/list/): $0.005 per call · about 6 reviews per page
+- [Bilibili anime schedule](https://okdata.online/apis/bilibili/bangumi/schedule/list/): $0.095 per call · about 50 results per page
+- [Bilibili Manga charts](https://okdata.online/apis/bilibili/manga/trending/): $0.095 per call · about 50 results per page
+- [Bilibili topic posts](https://okdata.online/apis/bilibili/topics/posts/list/): $0.06 per call · about 20 posts per page

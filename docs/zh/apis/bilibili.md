@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/bilibili/
 
-49 个接口，每次 $0.0025 到 $0.075。地区：中国大陆。不需要B站账号或 Cookie。
+53 个接口，每次 $0.0025 到 $0.095。地区：中国大陆。不需要B站账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -57,13 +57,17 @@
 | [B 站花火 UP 主近期稿件](https://okdata.online/zh/apis/bilibili/huahuo/creators/videos/list/) | `bilibili.list.huahuo_creator_videos` | Post[] | $0.016/次 · 每页约 10 条视频 |
 | [B 站花火 UP 主稿件表现](https://okdata.online/zh/apis/bilibili/huahuo/creators/metrics/get/) | `bilibili.get.huahuo_creator_metrics` | HuahuoCreatorMetrics | $0.016/次 |
 | [B 站花火 UP 主稿件高光](https://okdata.online/zh/apis/bilibili/huahuo/creators/highlights/get/) | `bilibili.get.huahuo_creator_highlights` | HuahuoCreatorMetrics | $0.016/次 |
+| [B 站番剧点评](https://okdata.online/zh/apis/bilibili/bangumi/reviews/list/) | `bilibili.list.bangumi_reviews` | Review[] | $0.005/次 · 每页约 6 条评价 |
+| [B 站番剧更新时间表](https://okdata.online/zh/apis/bilibili/bangumi/schedule/list/) | `bilibili.list.bangumi_schedule` | MediaTitle[] | $0.095/次 · 每页约 50 条结果 |
+| [B 站漫画榜](https://okdata.online/zh/apis/bilibili/manga/trending/) | `bilibili.trending.manga` | MediaTitle[] | $0.095/次 · 每页约 50 条结果 |
+| [B 站话题动态](https://okdata.online/zh/apis/bilibili/topics/posts/list/) | `bilibili.list.topic_posts` | Post[] | $0.06/次 · 每页约 20 条帖子 |
 
 ## 适合做什么
 
-- 内容调研: `bilibili.search.videos`, `bilibili.get.dynamic`, `bilibili.list.user_videos`, `bilibili.trending.videos`, `bilibili.list.video_danmaku`, `bilibili.get.video_transcript`, `bilibili.videos.asr.get`, `bilibili.get.video_media`, `bilibili.related.videos`, `bilibili.list.weekly_videos`, `bilibili.list.classic_videos`, `bilibili.list.user_collections`, `bilibili.list.collection_videos`, `bilibili.get.bangumi`, `bilibili.list.episode_comments`, `bilibili.list.user_dynamics`, `bilibili.search.game_guides`, `bilibili.list.home_videos`
+- 内容调研: `bilibili.search.videos`, `bilibili.get.dynamic`, `bilibili.list.user_videos`, `bilibili.trending.videos`, `bilibili.list.video_danmaku`, `bilibili.get.video_transcript`, `bilibili.videos.asr.get`, `bilibili.get.video_media`, `bilibili.related.videos`, `bilibili.list.weekly_videos`, `bilibili.list.classic_videos`, `bilibili.list.user_collections`, `bilibili.list.collection_videos`, `bilibili.get.bangumi`, `bilibili.list.episode_comments`, `bilibili.list.user_dynamics`, `bilibili.search.game_guides`, `bilibili.list.home_videos`, `bilibili.list.bangumi_reviews`, `bilibili.list.bangumi_schedule`, `bilibili.trending.manga`, `bilibili.list.topic_posts`
 - 竞品监控: `bilibili.get.video`, `bilibili.get.dynamic`, `bilibili.get.user`, `bilibili.list.user_videos`, `bilibili.huahuo.creators.followers.history`, `bilibili.live.rooms.get`, `bilibili.live.users.get`, `bilibili.search.users`, `bilibili.related.videos`, `bilibili.list.user_collections`, `bilibili.list.collection_videos`, `bilibili.list.user_dynamics`, `bilibili.get.game`, `bilibili.related.games`
-- 口碑分析: `bilibili.list.video_comments`, `bilibili.list.dynamic_comments`, `bilibili.list.comment_replies`, `bilibili.list.video_danmaku`, `bilibili.list.dynamic_comment_replies`, `bilibili.list.episode_comments`, `bilibili.get.game_review_summary`, `bilibili.list.game_reviews`, `bilibili.list.game_review_replies`
-- 热点研究: `bilibili.list.trends`, `bilibili.trending.videos`, `bilibili.list.weekly_videos`, `bilibili.list.classic_videos`, `bilibili.get.bangumi`, `bilibili.trending.games`, `bilibili.trending.huahuo_products`, `bilibili.list.game_tests`, `bilibili.list.home_videos`
+- 口碑分析: `bilibili.list.video_comments`, `bilibili.list.dynamic_comments`, `bilibili.list.comment_replies`, `bilibili.list.video_danmaku`, `bilibili.list.dynamic_comment_replies`, `bilibili.list.episode_comments`, `bilibili.get.game_review_summary`, `bilibili.list.game_reviews`, `bilibili.list.game_review_replies`, `bilibili.list.bangumi_reviews`
+- 热点研究: `bilibili.list.trends`, `bilibili.trending.videos`, `bilibili.list.weekly_videos`, `bilibili.list.classic_videos`, `bilibili.get.bangumi`, `bilibili.trending.games`, `bilibili.trending.huahuo_products`, `bilibili.list.game_tests`, `bilibili.list.home_videos`, `bilibili.list.bangumi_schedule`, `bilibili.trending.manga`, `bilibili.list.topic_posts`
 - 找博主: `bilibili.get.user`, `bilibili.huahuo.creators.search`, `bilibili.huahuo.creators.get`, `bilibili.huahuo.creators.followers.history`, `bilibili.huahuo.creators.similar`, `bilibili.huahuo.creators.rankings`, `bilibili.search.users`, `bilibili.trending.huahuo_videos`, `bilibili.trending.huahuo_seeding_creators`, `bilibili.trending.huahuo_commerce_creators`, `bilibili.list.huahuo_product_creators`, `bilibili.list.huahuo_creator_videos`, `bilibili.get.huahuo_creator_metrics`, `bilibili.get.huahuo_creator_highlights`
 - 视频转文字: `bilibili.get.video_transcript`, `bilibili.videos.asr.get`
 - 选品定价: `bilibili.get.game`, `bilibili.get.game_review_summary`, `bilibili.list.game_reviews`, `bilibili.search.games`, `bilibili.trending.games`, `bilibili.trending.huahuo_products`, `bilibili.list.game_tests`, `bilibili.related.games`, `bilibili.search.game_guides`, `bilibili.trending.huahuo_commerce_creators`, `bilibili.list.huahuo_product_creators`

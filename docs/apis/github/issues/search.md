@@ -217,3 +217,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [GitHub repository README](https://okdata.online/apis/github/repos/readme/get/): $0.0025 per call
 - [GitHub repository releases](https://okdata.online/apis/github/repos/releases/list/): $0.0025 per call · about 30 posts per page
 - [GitHub repository forks](https://okdata.online/apis/github/repos/forks/list/): $0.0025 per call · about 30 posts per page
+- [GitHub MCP server directory](https://okdata.online/apis/github/mcp_servers/list/): $0.06 per call · about 30 posts per page

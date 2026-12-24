@@ -1,6 +1,6 @@
 # 美团必吃榜 API
 
-> 美团上某个城市今年的必吃榜（美团店铺 ID），一次返回：店名、链接、品类、5 分制评分、人均消费、所在商圈和上榜理由；ext 里有星级、附近地标、上榜年数、标签和图片。只有前 10 家左右带店名和各项数据，其余只有店铺 ID 和链接，可用 meituan.get.shop 查详情。完整数据（大众点评店铺 ID）见 dianping.list.must_eat_shops。
+> 美团上某个城市今年的必吃榜（美团店铺 ID），一次返回：店名、链接、品类、5 分制评分、人均消费和上榜理由；ext 里有星级、所在商圈、附近地标、上榜年数、标签和图片。只有前 10 家左右带店名和各项数据，其余只有店铺 ID 和链接，可用 meituan.get.shop 查详情。完整数据（大众点评店铺 ID）见 dianping.list.must_eat_shops。
 
 网页版：https://okdata.online/zh/apis/meituan/must_eat/shops/list/
 

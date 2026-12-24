@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/wechat/posts/search/
 
 - **Endpoint**: `GET /v1/wechat/search/posts`
 - **ID**: `wechat.search.posts`
-- **Price**: $0.022 per call · about 20 posts per page
+- **Price**: $0.095 per call · about 20 posts per page
 - **Returns**: a page of about 20 posts (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research, Trend research, Word of mouth
 
 ## Price
 
-One call costs $0.022 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $1.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.095 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $4.75 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -163,9 +163,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "wechat.search.posts",
     "result_status": "complete",
     "billing": {
-      "amount": "0.022",
+      "amount": "0.095",
       "currency": "USD",
-      "balance_after": "9.978"
+      "balance_after": "9.905"
     },
     "unavailable": {
       "metrics.comments": "platform",
@@ -188,11 +188,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the WeChat Search articles and videos API cost?
 
-One call costs $0.022 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $1.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.095 and returns one page of about 20 posts. Collecting 1,000 posts takes about 50 calls, $4.75 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.022.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.095.
 
 ### Do I need a WeChat Search account, cookies or a QR login?
 

@@ -39,3 +39,4 @@
 - [Spotify 专辑](https://okdata.online/zh/apis/spotify/albums/get/) (`spotify.get.album`): $0.0035/次
 - [SoundCloud 播放列表搜索](https://okdata.online/zh/apis/soundcloud/playlists/search/) (`soundcloud.search.playlists`): $0.0035/次 · 每页约 20 条结果
 - [快手音乐搜索](https://okdata.online/zh/apis/kuaishou/music/search/) (`kuaishou.search.music`): $0.022/次 · 每页约 48 条结果
+- [YouTube Music 新发行](https://okdata.online/zh/apis/youtube/music/releases/list/) (`youtube.list.music_releases`): $0.06/次 · 每页约 50 条结果

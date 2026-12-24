@@ -8,7 +8,7 @@
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [微信搜一搜综合搜索](https://okdata.online/zh/apis/wechat/posts/search/) | `wechat.search.posts` | Post[] | $0.022/次 · 每页约 20 条帖子 |
+| [微信搜一搜综合搜索](https://okdata.online/zh/apis/wechat/posts/search/) | `wechat.search.posts` | Post[] | $0.095/次 · 每页约 20 条帖子 |
 | [微信公众号实时查找](https://okdata.online/zh/apis/wechat/accounts/search/) | `wechat.search.accounts` | Account[] | $0.022/次 · 每页约 12 个账号 |
 | [微信指数](https://okdata.online/zh/apis/wechat/index/keywords/history/) | `wechat.history.index_keyword` | KeywordHistory[] | $0.19/次 · 每页约 1 条结果 |
 | [微信搜一搜推荐词](https://okdata.online/zh/apis/wechat/keywords/related/) | `wechat.related.keywords` | KeywordRelated[] | $0.19/次 · 每页约 9 条结果 |

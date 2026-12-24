@@ -142,3 +142,8 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Zhuanzhuan seller listings](https://okdata.online/apis/zhuanzhuan/sellers/products/list/) (`zhuanzhuan.list.seller_products`): $0.06 per call · about 16 products per page
 - [Douyin Xingtu creator top products](https://okdata.online/apis/douyin/xingtu/creators/products/list/) (`douyin.list.xingtu_creator_products`): $0.06 per call · about 10 products per page
 - [Expedia car rental search](https://okdata.online/apis/expedia/car_rentals/search/) (`expedia.search.car_rentals`): $0.0035 per call · about 20 products per page
+- [Amazon Today's Deals](https://okdata.online/apis/amazon/deals/list/) (`amazon.list.deals`): $0.0025 per call · about 30 products per page
+- [Tokopedia today's deals](https://okdata.online/apis/tokopedia/deals/list/) (`tokopedia.list.deals`): $0.012 per call · about 20 products per page
+- [Trendyol bought together](https://okdata.online/apis/trendyol/products/bought_together/list/) (`trendyol.list.bought_together`): $0.009 per call · about 20 products per page
+- [Trendyol category top 100](https://okdata.online/apis/trendyol/categories/rankings/list/) (`trendyol.list.category_rankings`): $0.009 per call · about 20 products per page
+- [1688 custom-made goods](https://okdata.online/apis/alibaba_1688/custom/products/list/) (`alibaba_1688.list.custom_made_products`): $0.009 per call · about 20 products per page

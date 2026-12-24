@@ -122,19 +122,17 @@ console.log('cost: $' + body.meta.billing.amount);
   "data": {
     "items": [
       {
-        "id": "7667220239340095245",
-        "product_id": "1732296652516463425",
-        "rating": 5,
-        "text": "Charges on the USB in my car. Excellent for coffee on the go.",
-        "translation": "Great grinder, the espresso comes out much better.",
-        "published_at": "2026-07-27T14:10:24Z",
-        "author_name": "T** M**h",
-        "variant": "Default",
-        "images": [
-          "https://cdn.example.com/review/1.jpg"
-        ],
-        "likes": 42,
-        "verified_purchase": true
+        "id": "50945565",
+        "product_id": "md28229233",
+        "rating": 4,
+        "text": "第二季节奏更紧，打斗作画比第一季好。",
+        "translation": null,
+        "published_at": "2026-12-22T12:54:53Z",
+        "author_name": "追番的猫",
+        "variant": null,
+        "images": null,
+        "likes": 3,
+        "verified_purchase": null
       }
     ]
   },
@@ -237,3 +235,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [B 站花火 UP 主近期稿件](https://okdata.online/zh/apis/bilibili/huahuo/creators/videos/list/)：$0.016/次 · 每页约 10 条视频
 - [B 站花火 UP 主稿件表现](https://okdata.online/zh/apis/bilibili/huahuo/creators/metrics/get/)：$0.016/次
 - [B 站花火 UP 主稿件高光](https://okdata.online/zh/apis/bilibili/huahuo/creators/highlights/get/)：$0.016/次
+- [B 站番剧点评](https://okdata.online/zh/apis/bilibili/bangumi/reviews/list/)：$0.005/次 · 每页约 6 条评价
+- [B 站番剧更新时间表](https://okdata.online/zh/apis/bilibili/bangumi/schedule/list/)：$0.095/次 · 每页约 50 条结果
+- [B 站漫画榜](https://okdata.online/zh/apis/bilibili/manga/trending/)：$0.095/次 · 每页约 50 条结果
+- [B 站话题动态](https://okdata.online/zh/apis/bilibili/topics/posts/list/)：$0.06/次 · 每页约 20 条帖子

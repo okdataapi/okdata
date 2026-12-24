@@ -27,3 +27,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Nasdaq institutional holdings](https://okdata.online/apis/nasdaq/institutional_holdings/list/) (`nasdaq.list.institutional_holdings`): $0.016 per call · about 21 results per page
 - [Token supply](https://okdata.online/apis/crypto/supply/get/) (`crypto.get.supply`): $0.022 per call
 - [Token exchange listings](https://okdata.online/apis/crypto/listings/get/) (`crypto.get.listings`): $0.022 per call
+- [Token supply history](https://okdata.online/apis/crypto/supply/history/) (`crypto.history.supply`): $0.022 per call · about 90 results per page

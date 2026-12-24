@@ -213,3 +213,8 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Odysee 标签视频](https://okdata.online/zh/apis/odysee/tags/videos/list/)：$0.0035/次 · 每页约 20 条视频
 - [Odysee 视频搜索](https://okdata.online/zh/apis/odysee/videos/search/)：$0.0035/次 · 每页约 20 条视频
 - [Odysee 热门视频](https://okdata.online/zh/apis/odysee/videos/trending/)：$0.0035/次 · 每页约 20 条视频
+- [Odysee 分类视频](https://okdata.online/zh/apis/odysee/categories/videos/list/)：$0.028/次 · 每页约 20 条视频
+- [Odysee 频道搜索](https://okdata.online/zh/apis/odysee/channels/search/)：$0.028/次 · 每页约 20 个账号
+- [Odysee 正在直播](https://okdata.online/zh/apis/odysee/streams/trending/)：$0.028/次 · 每页约 20 条结果
+- [Odysee 相关视频](https://okdata.online/zh/apis/odysee/videos/related/)：$0.045/次 · 每页约 30 条视频
+- [Odysee 视频详情](https://okdata.online/zh/apis/odysee/videos/get/)：$0.0025/次

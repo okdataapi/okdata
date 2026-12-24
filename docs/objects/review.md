@@ -59,3 +59,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Bilibili game reviews](https://okdata.online/apis/bilibili/games/reviews/list/) (`bilibili.list.game_reviews`): $0.0025 per call · about 10 reviews per page
 - [Zhuanzhuan model buyer reviews](https://okdata.online/apis/zhuanzhuan/models/reviews/list/) (`zhuanzhuan.list.model_reviews`): $0.035 per call · about 23 reviews per page
 - [Expedia hotel reviews](https://okdata.online/apis/expedia/hotels/reviews/list/) (`expedia.list.hotel_reviews`): $0.0035 per call · about 20 reviews per page
+- [Reviews of a Trendyol store's products](https://okdata.online/apis/trendyol/shops/product_reviews/list/) (`trendyol.list.shop_product_reviews`): $0.007 per call · about 20 reviews per page
+- [Bilibili anime reviews](https://okdata.online/apis/bilibili/bangumi/reviews/list/) (`bilibili.list.bangumi_reviews`): $0.005 per call · about 6 reviews per page

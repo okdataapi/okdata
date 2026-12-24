@@ -19,3 +19,5 @@
 
 - [每日简报](https://okdata.online/zh/apis/news/briefs/list/) (`news.list.daily_briefs`): $0.0025/次 · 每页约 40 条结果
 - [网易云音乐随机热评](https://okdata.online/zh/apis/netease_music/hot_comments/random/) (`netease_music.get.random_hot_comment`): $0.0025/次
+- [转转机型验机记录](https://okdata.online/zh/apis/zhuanzhuan/models/inspections/list/) (`zhuanzhuan.list.model_inspections`): $0.06/次 · 每页约 40 条结果
+- [转转回收瑕疵影响榜](https://okdata.online/zh/apis/zhuanzhuan/trade_in/defects/list/) (`zhuanzhuan.list.trade_in_defects`): $0.06/次 · 每页约 8 条结果

@@ -177,7 +177,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More WeChat Search endpoints
 
-- [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/): $0.022 per call · about 20 posts per page
+- [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/): $0.095 per call · about 20 posts per page
 - [WeChat Official Account live search](https://okdata.online/apis/wechat/accounts/search/): $0.022 per call · about 12 accounts per page
 - [WeChat Search suggestions](https://okdata.online/apis/wechat/keywords/related/): $0.19 per call · about 9 results per page
 - [WeChat mini program search](https://okdata.online/apis/wechat/miniprograms/search/): $0.19 per call · about 25 results per page

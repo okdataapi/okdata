@@ -102,3 +102,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [X top accounts board](https://okdata.online/apis/x/users/trending/) (`x.trending.users`): $0.022 per call · about 20 accounts per page
 - [XING company page](https://okdata.online/apis/xing/companies/get/) (`xing.get.company`): $0.0035 per call
 - [Rumble channel profile](https://okdata.online/apis/rumble/channels/get/) (`rumble.get.channel`): $0.0035 per call
+- [Odysee channel search](https://okdata.online/apis/odysee/channels/search/) (`odysee.search.channels`): $0.028 per call · about 20 accounts per page
+- [Popular Eventbrite organizers in a city](https://okdata.online/apis/eventbrite/organizers/trending/) (`eventbrite.trending.organizers`): $0.035 per call · about 8 accounts per page
+- [Eventbrite organizer profile](https://okdata.online/apis/eventbrite/organizers/get/) (`eventbrite.get.organizer`): $0.005 per call

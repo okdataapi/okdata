@@ -1,6 +1,6 @@
 # Meituan Must-Eat List API
 
-> This year's Must-Eat List as Meituan shows it for one city, with Meituan's shop IDs, in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos. Only the first 10 or so rows carry the name and figures; the rest carry the shop ID and link, which meituan.get.shop reads. dianping.list.must_eat_shops has the full rows with Dianping's IDs.
+> This year's Must-Eat List as Meituan shows it for one city, with Meituan's shop IDs, in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos. Only the first 10 or so rows carry the name and figures; the rest carry the shop ID and link, which meituan.get.shop reads. dianping.list.must_eat_shops has the full rows with Dianping's IDs.
 
 Canonical page: https://okdata.online/apis/meituan/must_eat/shops/list/
 

@@ -33,8 +33,8 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 
 | 字段 | 类型 | 说明 |
 |---|---|---|
-| `symbol` | string | 标的：股票代码或代币符号，或预测市场成交所在的市场（slug）。 |
-| `name` | string \| null | 预测市场成交时为所买卖的结果。 |
+| `symbol` | string | 标的：股票代码或代币符号，预测市场成交所在的市场（slug），或二手交易的机型（机型 ID；页面不给 ID 时为机型名称）。 |
+| `name` | string \| null | 预测市场成交时为所买卖的结果；二手交易为这台的成色等级和配置。 |
 | `at` | string | K 线的开始时间、价格对应的时刻，或成交时间，ISO 8601，UTC。 |
 | `price` | number \| null | K 线的收盘价、该时刻的价格，或成交价。 |
 | `open` | number \| null | K 线的开盘价。 |

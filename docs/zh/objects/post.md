@@ -86,7 +86,7 @@
 - [知乎用户回答](https://okdata.online/zh/apis/zhihu/users/answers/list/) (`zhihu.list.user_answers`): $0.0025/次 · 每页约 20 条帖子
 - [知乎用户文章](https://okdata.online/zh/apis/zhihu/users/articles/list/) (`zhihu.list.user_articles`): $0.0025/次 · 每页约 20 篇文章
 - [知乎用户想法](https://okdata.online/zh/apis/zhihu/users/pins/list/) (`zhihu.list.user_pins`): $0.0025/次 · 每页约 20 条帖子
-- [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/) (`wechat_channels.search.videos`): $0.022/次 · 每页约 10 条视频
+- [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/) (`wechat_channels.search.videos`): $0.095/次 · 每页约 10 条视频
 - [视频号账号作品](https://okdata.online/zh/apis/wechat_channels/users/videos/list/) (`wechat_channels.list.user_videos`): $0.045/次 · 每页约 15 条视频
 - [视频号作品详情](https://okdata.online/zh/apis/wechat_channels/videos/get/) (`wechat_channels.get.video`): $0.022/次
 - [视频号直播回放](https://okdata.online/zh/apis/wechat_channels/users/live_replays/list/) (`wechat_channels.list.user_live_replays`): $0.022/次 · 每页约 48 条帖子
@@ -106,7 +106,7 @@
 - [B站用户投稿](https://okdata.online/zh/apis/bilibili/users/videos/list/) (`bilibili.list.user_videos`): $0.0025/次 · 每页约 30 条视频
 - [B站综合热门](https://okdata.online/zh/apis/bilibili/videos/trending/) (`bilibili.trending.videos`): $0.0025/次 · 每页约 20 条视频
 - [视频号合集视频](https://okdata.online/zh/apis/wechat_channels/collections/videos/list/) (`wechat_channels.list.collection_videos`): $0.022/次 · 每页约 20 条视频
-- [微信搜一搜综合搜索](https://okdata.online/zh/apis/wechat/posts/search/) (`wechat.search.posts`): $0.022/次 · 每页约 20 条帖子
+- [微信搜一搜综合搜索](https://okdata.online/zh/apis/wechat/posts/search/) (`wechat.search.posts`): $0.095/次 · 每页约 20 条帖子
 - [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) (`wechat_mp.metrics.article`): $0.035/次
 - [视频号作品互动数据](https://okdata.online/zh/apis/wechat_channels/videos/metrics/) (`wechat_channels.metrics.video`): $0.022/次
 - [Telegram 频道消息](https://okdata.online/zh/apis/telegram/channels/messages/list/) (`telegram.list.channel_messages`): $0.0025/次 · 每页约 20 条帖子
@@ -394,3 +394,13 @@
 - [Tumblr 博客帖子](https://okdata.online/zh/apis/tumblr/blogs/posts/list/) (`tumblr.list.blog_posts`): $0.028/次 · 每页约 20 条帖子
 - [Dribbble 作品搜索](https://okdata.online/zh/apis/dribbble/shots/search/) (`dribbble.search.shots`): $0.0035/次 · 每页约 24 条帖子
 - [Instagram 帖子搜索](https://okdata.online/zh/apis/instagram/posts/search/) (`instagram.search.posts`): $0.022/次 · 每页约 20 条帖子
+- [Flickr 标签照片](https://okdata.online/zh/apis/flickr/tags/photos/list/) (`flickr.list.tag_photos`): $0.022/次 · 每页约 20 条帖子
+- [Flickr 群组照片池](https://okdata.online/zh/apis/flickr/groups/photos/list/) (`flickr.list.group_photos`): $0.022/次 · 每页约 20 条帖子
+- [Flickr 群组讨论](https://okdata.online/zh/apis/flickr/groups/discussions/list/) (`flickr.list.group_discussions`): $0.035/次 · 每页约 20 条帖子
+- [Odysee 分类视频](https://okdata.online/zh/apis/odysee/categories/videos/list/) (`odysee.list.category_videos`): $0.028/次 · 每页约 20 条视频
+- [Odysee 相关视频](https://okdata.online/zh/apis/odysee/videos/related/) (`odysee.related.videos`): $0.045/次 · 每页约 30 条视频
+- [Odysee 视频详情](https://okdata.online/zh/apis/odysee/videos/get/) (`odysee.get.video`): $0.0025/次
+- [GitHub MCP 服务目录](https://okdata.online/zh/apis/github/mcp_servers/list/) (`github.list.mcp_servers`): $0.06/次 · 每页约 30 条帖子
+- [X 一周浏览量榜](https://okdata.online/zh/apis/x/posts/trending/) (`x.trending.posts`): $0.0035/次 · 每页约 20 条帖子
+- [B 站话题动态](https://okdata.online/zh/apis/bilibili/topics/posts/list/) (`bilibili.list.topic_posts`): $0.06/次 · 每页约 20 条帖子
+- [公众号文章库检索](https://okdata.online/zh/apis/wechat_mp/articles/search/) (`wechat_mp.search.articles`): $0.009/次 · 每页约 20 篇文章

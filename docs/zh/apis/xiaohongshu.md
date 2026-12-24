@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/xiaohongshu/
 
-43 个接口，每次 $0.016 到 $0.19。地区：中国大陆。不需要小红书账号或 Cookie。
+44 个接口，每次 $0.016 到 $0.19。地区：中国大陆。不需要小红书账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -51,14 +51,16 @@
 | [小红书创作灵感](https://okdata.online/zh/apis/xiaohongshu/inspirations/list/) | `xiaohongshu.list.inspirations` | Topic[] | $0.022/次 · 每页约 30 条结果 |
 | [小红书商城相关商品](https://okdata.online/zh/apis/xiaohongshu/shop/products/related/) | `xiaohongshu.related.shop_products` | Product[] | $0.022/次 · 每页约 20 个商品 |
 | [小红书商城商品评价概览](https://okdata.online/zh/apis/xiaohongshu/shop/products/review_summary/get/) | `xiaohongshu.get.shop_product_review_summary` | ReviewSummary | $0.022/次 |
+| [小红书蒲公英笔记组件](https://okdata.online/zh/apis/xiaohongshu/pgy/notes/components/get/) | `xiaohongshu.get.pgy_note_components` | PgyNoteComponents | $0.045/次 |
 
 ## 适合做什么
 
 - 内容调研: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.search.images`, `xiaohongshu.list.topic_notes`, `xiaohongshu.related.keywords`, `xiaohongshu.get.video`, `xiaohongshu.history.pgy_keyword`, `xiaohongshu.related.pgy_keywords`, `xiaohongshu.trending.pgy_notes`, `xiaohongshu.notes.breakouts.list`, `xiaohongshu.get.video_transcript`, `xiaohongshu.notes.text.get`, `xiaohongshu.videos.screen_text.get`, `xiaohongshu.get.note_media`, `xiaohongshu.get.video_media`, `xiaohongshu.list.home_notes`, `xiaohongshu.list.inspirations`
 - 口碑分析: `xiaohongshu.search.notes`, `xiaohongshu.list.note_comments`, `xiaohongshu.list.shop_product_reviews`, `xiaohongshu.list.comment_replies`, `xiaohongshu.get.shop_product_review_summary`
-- 竞品监控: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.shop_products`, `xiaohongshu.search.users`, `xiaohongshu.get.shop_product`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.get.pgy_note`, `xiaohongshu.related.shop_products`
+- 竞品监控: `xiaohongshu.search.notes`, `xiaohongshu.get.note`, `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.shop_products`, `xiaohongshu.search.users`, `xiaohongshu.get.shop_product`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.get.pgy_note`, `xiaohongshu.related.shop_products`, `xiaohongshu.get.pgy_note_components`
 - 找博主: `xiaohongshu.get.user`, `xiaohongshu.list.user_notes`, `xiaohongshu.search.pgy_creators`, `xiaohongshu.get.pgy_creator`, `xiaohongshu.search.users`, `xiaohongshu.get.pgy_creator_audience`, `xiaohongshu.metrics.pgy_creator`, `xiaohongshu.list.pgy_creator_notes`, `xiaohongshu.history.pgy_creator_follower`, `xiaohongshu.related.pgy_creators`, `xiaohongshu.metrics.pgy_creator_cost`, `xiaohongshu.metrics.pgy_creator_follower`, `xiaohongshu.history.pgy_creator_cost`, `xiaohongshu.get.pgy_note`, `xiaohongshu.search.pgy_live_creators`, `xiaohongshu.trending.users`
 - 热点研究: `xiaohongshu.list.trends`, `xiaohongshu.search.images`, `xiaohongshu.list.topic_notes`, `xiaohongshu.get.topic`, `xiaohongshu.related.keywords`, `xiaohongshu.history.pgy_keyword`, `xiaohongshu.related.pgy_keywords`, `xiaohongshu.trending.pgy_notes`, `xiaohongshu.notes.breakouts.list`, `xiaohongshu.list.home_notes`, `xiaohongshu.get.ai_answer`, `xiaohongshu.trending.users`, `xiaohongshu.list.inspirations`
 - 选品定价: `xiaohongshu.search.shop_products`, `xiaohongshu.list.shop_product_reviews`, `xiaohongshu.get.shop_product`, `xiaohongshu.related.shop_products`, `xiaohongshu.get.shop_product_review_summary`
 - 视频转文字: `xiaohongshu.get.video`, `xiaohongshu.get.video_transcript`, `xiaohongshu.notes.text.get`, `xiaohongshu.videos.screen_text.get`
 - AI 搜索露出: `xiaohongshu.get.ai_answer`
+- 广告情报: `xiaohongshu.get.pgy_note_components`

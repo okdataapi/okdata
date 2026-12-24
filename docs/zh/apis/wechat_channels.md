@@ -8,7 +8,7 @@
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
-| [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/) | `wechat_channels.search.videos` | Post[] | $0.022/次 · 每页约 10 条视频 |
+| [视频号视频搜索](https://okdata.online/zh/apis/wechat_channels/videos/search/) | `wechat_channels.search.videos` | Post[] | $0.095/次 · 每页约 10 条视频 |
 | [视频号账号搜索](https://okdata.online/zh/apis/wechat_channels/users/search/) | `wechat_channels.search.users` | Account[] | $0.022/次 · 每页约 1 个账号 |
 | [视频号账号信息](https://okdata.online/zh/apis/wechat_channels/users/get/) | `wechat_channels.get.user` | Account | $0.022/次 |
 | [视频号账号作品](https://okdata.online/zh/apis/wechat_channels/users/videos/list/) | `wechat_channels.list.user_videos` | Post[] | $0.045/次 · 每页约 15 条视频 |

@@ -212,3 +212,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Flickr photo search](https://okdata.online/apis/flickr/photos/search/): $0.005 per call · about 25 posts per page
 - [Flickr photo detail](https://okdata.online/apis/flickr/photos/get/): $0.005 per call
+- [Flickr photos by tag](https://okdata.online/apis/flickr/tags/photos/list/): $0.022 per call · about 20 posts per page
+- [A Flickr group's photo pool](https://okdata.online/apis/flickr/groups/photos/list/): $0.022 per call · about 20 posts per page
+- [A Flickr group's discussions](https://okdata.online/apis/flickr/groups/discussions/list/): $0.035 per call · about 20 posts per page

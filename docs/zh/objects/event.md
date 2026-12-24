@@ -46,3 +46,4 @@
 - [抖音创作者活动详情](https://okdata.online/zh/apis/douyin/creator/campaigns/get/) (`douyin.get.creator_campaign`): $0.0025/次
 - [抖音热点日历](https://okdata.online/zh/apis/douyin/hot_calendar/list/) (`douyin.list.hot_calendar`): $0.0025/次 · 每页约 20 条结果
 - [抖音热点日历详情](https://okdata.online/zh/apis/douyin/hot_calendar/get/) (`douyin.get.hot_calendar_event`): $0.0025/次
+- [Eventbrite 主办方的活动](https://okdata.online/zh/apis/eventbrite/organizers/events/list/) (`eventbrite.list.organizer_events`): $0.0035/次 · 每页约 50 条结果

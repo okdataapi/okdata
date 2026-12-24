@@ -212,3 +212,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [GitHub 仓库 README](https://okdata.online/zh/apis/github/repos/readme/get/)：$0.0025/次
 - [GitHub 仓库版本发布](https://okdata.online/zh/apis/github/repos/releases/list/)：$0.0025/次 · 每页约 30 条帖子
 - [GitHub 仓库分支（fork）](https://okdata.online/zh/apis/github/repos/forks/list/)：$0.0025/次 · 每页约 30 条帖子
+- [GitHub MCP 服务目录](https://okdata.online/zh/apis/github/mcp_servers/list/)：$0.06/次 · 每页约 30 条帖子

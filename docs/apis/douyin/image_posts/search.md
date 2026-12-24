@@ -252,6 +252,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/): $0.007 per call · about 100 results per page
 - [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/): $0.045 per call
 - [Douyin video transcript](https://okdata.online/apis/douyin/videos/transcript/get/): $0.06 per call
+- [Douyin image post text](https://okdata.online/apis/douyin/notes/text/get/): $0.009 per call
 - [Douyin video on-screen text](https://okdata.online/apis/douyin/videos/screen_text/get/): $0.016 per call
 - [Douyin hashtag search](https://okdata.online/apis/douyin/hashtags/search/): $0.022 per call · about 20 results per page
 - [Douyin music search](https://okdata.online/apis/douyin/music/search/): $0.022 per call · about 10 results per page
@@ -309,3 +310,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin Xingtu marketing cases](https://okdata.online/apis/douyin/xingtu/marketing_cases/list/): $0.005 per call · about 25 results per page
 - [Douyin Xingtu creator seeding](https://okdata.online/apis/douyin/xingtu/creators/seeding/get/): $0.045 per call
 - [Douyin Xingtu creator order record](https://okdata.online/apis/douyin/xingtu/creators/cooperation/get/): $0.045 per call
+- [Douyin Xingtu MCN agencies](https://okdata.online/apis/douyin/xingtu/mcns/search/): $0.012 per call · about 20 results per page
+- [Douyin video retention by second](https://okdata.online/apis/douyin/videos/retention/get/): $0.007 per call

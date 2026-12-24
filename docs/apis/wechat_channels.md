@@ -8,7 +8,7 @@ Canonical page: https://okdata.online/apis/wechat_channels/
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/) | `wechat_channels.search.videos` | Post[] | $0.022 per call · about 10 videos per page |
+| [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/) | `wechat_channels.search.videos` | Post[] | $0.095 per call · about 10 videos per page |
 | [WeChat Channels account search](https://okdata.online/apis/wechat_channels/users/search/) | `wechat_channels.search.users` | Account[] | $0.022 per call · about 1 accounts per page |
 | [WeChat Channels account profile](https://okdata.online/apis/wechat_channels/users/get/) | `wechat_channels.get.user` | Account | $0.022 per call |
 | [WeChat Channels account videos](https://okdata.online/apis/wechat_channels/users/videos/list/) | `wechat_channels.list.user_videos` | Post[] | $0.045 per call · about 15 videos per page |

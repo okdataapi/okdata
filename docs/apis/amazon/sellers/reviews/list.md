@@ -200,3 +200,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Amazon product ranked keywords](https://okdata.online/apis/amazon/products/keywords/list/): $0.60 per call · about 20 results per page
 - [Amazon shared keywords of products](https://okdata.online/apis/amazon/keywords/intersections/list/): $0.028 per call · about 100 results per page
 - [Amazon creator storefront](https://okdata.online/apis/amazon/creators/storefront/get/): $0.005 per call
+- [Amazon Today's Deals](https://okdata.online/apis/amazon/deals/list/): $0.0025 per call · about 30 products per page

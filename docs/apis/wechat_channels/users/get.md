@@ -172,7 +172,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More WeChat Channels endpoints
 
-- [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/): $0.022 per call · about 10 videos per page
+- [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/): $0.095 per call · about 10 videos per page
 - [WeChat Channels account search](https://okdata.online/apis/wechat_channels/users/search/): $0.022 per call · about 1 accounts per page
 - [WeChat Channels account videos](https://okdata.online/apis/wechat_channels/users/videos/list/): $0.045 per call · about 15 videos per page
 - [WeChat Channels video detail](https://okdata.online/apis/wechat_channels/videos/get/): $0.022 per call

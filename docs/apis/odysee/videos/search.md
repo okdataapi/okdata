@@ -212,3 +212,8 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Odysee videos by tag](https://okdata.online/apis/odysee/tags/videos/list/): $0.0035 per call · about 20 videos per page
 - [Odysee trending videos](https://okdata.online/apis/odysee/videos/trending/): $0.0035 per call · about 20 videos per page
 - [An Odysee channel's videos](https://okdata.online/apis/odysee/channels/videos/list/): $0.075 per call · about 20 videos per page
+- [Odysee videos by category](https://okdata.online/apis/odysee/categories/videos/list/): $0.028 per call · about 20 videos per page
+- [Odysee channel search](https://okdata.online/apis/odysee/channels/search/): $0.028 per call · about 20 accounts per page
+- [Odysee live now](https://okdata.online/apis/odysee/streams/trending/): $0.028 per call · about 20 results per page
+- [Odysee related videos](https://okdata.online/apis/odysee/videos/related/): $0.045 per call · about 30 videos per page
+- [Odysee video details](https://okdata.online/apis/odysee/videos/get/): $0.0025 per call

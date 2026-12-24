@@ -35,11 +35,11 @@ Each item is a [PriceQuote](https://okdata.online/docs/objects/price_quote/).
 | `type` | string | deal: what it sold for; listing: what it is on sale for; trade_in: what the marketplace pays for it. |
 | `currency` | string \| null | ISO 4217 currency code. |
 | `unit` | string | What one price is for: an item, or a gram (gold). |
-| `price` | number \| null | The latest price: the series' latest point, or the quote itself; for a model's trade-in, the most it pays. |
+| `price` | number \| null | The latest price: the series' latest point, or the quote itself; for a model's trade-in, the most it pays, or on a quote and the trade-in market its reference price (the last four weeks' trade-ins, weighted). |
 | `price_min` | number \| null | The lowest price over the period the series covers, where given. |
 | `price_max` | number \| null | The highest price over the period the series covers, where given. |
 | `quoted_at` | string \| null | When the price was quoted, ISO 8601 in UTC, where given. |
-| `history` | QuotePoint[] | The price over time, oldest first: weekly for a model, daily for gold; empty where none is given. |
+| `history` | QuotePoint[] | The price over time, oldest first: weekly for a model, daily for gold and on the trade-in market; empty where none is given. |
 | `ext` | object | Platform-specific extras. Only returned with view=full. |
 
 ## Request examples
@@ -181,3 +181,11 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Zhuanzhuan model resale prices](https://okdata.online/apis/zhuanzhuan/models/prices/history/): $0.035 per call · about 2 results per page
 - [Zhuanzhuan model buyer reviews](https://okdata.online/apis/zhuanzhuan/models/reviews/list/): $0.035 per call · about 23 reviews per page
 - [Zhuanzhuan search hot words](https://okdata.online/apis/zhuanzhuan/trends/list/): $0.007 per call · about 20 board entries per page
+- [Zhuanzhuan model purchases](https://okdata.online/apis/zhuanzhuan/models/deals/list/): $0.06 per call · about 40 results per page
+- [Zhuanzhuan model inspection records](https://okdata.online/apis/zhuanzhuan/models/inspections/list/): $0.06 per call · about 40 results per page
+- [Zhuanzhuan completed trade-ins](https://okdata.online/apis/zhuanzhuan/trade_in/deals/list/): $0.06 per call · about 10 results per page
+- [Zhuanzhuan trade-in market](https://okdata.online/apis/zhuanzhuan/trade_in/market/list/): $0.06 per call · about 20 results per page
+- [Zhuanzhuan trade-in price table](https://okdata.online/apis/zhuanzhuan/trade_in/prices/list/): $0.06 per call · about 4000 results per page
+- [Zhuanzhuan model trade-in quote](https://okdata.online/apis/zhuanzhuan/trade_in/quote/get/): $0.035 per call
+- [Zhuanzhuan hot trade-in models](https://okdata.online/apis/zhuanzhuan/trade_in/models/trending/): $0.06 per call · about 10 results per page
+- [Zhuanzhuan faults that lower trade-in prices](https://okdata.online/apis/zhuanzhuan/trade_in/defects/list/): $0.06 per call · about 8 results per page

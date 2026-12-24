@@ -186,3 +186,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Polymarket 单个市场](https://okdata.online/zh/apis/polymarket/markets/get/)：$0.0025/次
 - [Polymarket 单个事件](https://okdata.online/zh/apis/polymarket/events/get/)：$0.0025/次
 - [Polymarket 标签](https://okdata.online/zh/apis/polymarket/tags/list/)：$0.007/次 · 每页约 50 条结果
+- [Polymarket 体育项目和联赛](https://okdata.online/zh/apis/polymarket/sports/list/)：$0.007/次 · 每页约 500 条结果

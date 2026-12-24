@@ -1,10 +1,10 @@
 # YouTube API
 
-> Videos, comments and transcripts.
+> Videos, comments and transcripts, the games most watched live and their streams, and YouTube Music charts and new releases.
 
 Canonical page: https://okdata.online/apis/youtube/
 
-19 endpoints, $0.0025 to $0.005 per call. Region: Global. No YouTube login or cookies needed.
+23 endpoints, $0.0025 to $0.06 per call. Region: Global. No YouTube login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -27,12 +27,16 @@ Canonical page: https://okdata.online/apis/youtube/
 | [YouTube channel post comments](https://okdata.online/apis/youtube/posts/comments/list/) | `youtube.list.post_comments` | Comment[] | $0.0025 per call · about 20 comments per page |
 | [YouTube channel post comment replies](https://okdata.online/apis/youtube/posts/comments/replies/list/) | `youtube.list.post_comment_replies` | Comment[] | $0.0025 per call · about 10 comments per page |
 | [YouTube recommended Shorts](https://okdata.online/apis/youtube/shorts/recommended/list/) | `youtube.list.recommended_shorts` | Post[] | $0.0025 per call · about 10 posts per page |
+| [YouTube top games](https://okdata.online/apis/youtube/games/trending/) | `youtube.trending.games` | Trend[] | $0.06 per call · about 50 board entries per page |
+| [A YouTube game's live streams](https://okdata.online/apis/youtube/games/lives/list/) | `youtube.list.game_lives` | LiveRoom[] | $0.06 per call · about 50 results per page |
+| [YouTube Music charts](https://okdata.online/apis/youtube/music/charts/list/) | `youtube.list.music_charts` | ChannelsCollection[] | $0.06 per call · about 20 results per page |
+| [YouTube Music new releases](https://okdata.online/apis/youtube/music/releases/list/) | `youtube.list.music_releases` | Music[] | $0.06 per call · about 50 results per page |
 
 ## Good for
 
-- Content research: `youtube.search.videos`, `youtube.get.video_transcript`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.list.channel_videos`, `youtube.shorts.search`, `youtube.channels.playlists.list`, `youtube.playlists.videos.list`, `youtube.videos.related.list`, `youtube.suggestions.list`, `youtube.list.channel_lives`, `youtube.list.recommended_shorts`
+- Content research: `youtube.search.videos`, `youtube.get.video_transcript`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.list.channel_videos`, `youtube.shorts.search`, `youtube.channels.playlists.list`, `youtube.playlists.videos.list`, `youtube.videos.related.list`, `youtube.suggestions.list`, `youtube.list.channel_lives`, `youtube.list.recommended_shorts`, `youtube.list.music_charts`, `youtube.list.music_releases`
 - Competitor monitoring: `youtube.get.video`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.get.channel`, `youtube.search.channels`, `youtube.list.channel_videos`, `youtube.channels.playlists.list`, `youtube.videos.related.list`, `youtube.list.channel_lives`
 - Word of mouth: `youtube.list.video_comments`, `youtube.list.comment_replies`, `youtube.list.post_comments`, `youtube.list.post_comment_replies`
 - Transcripts: `youtube.get.video_transcript`
-- Creator discovery: `youtube.get.channel`, `youtube.search.channels`
-- Trend research: `youtube.shorts.search`, `youtube.suggestions.list`, `youtube.list.recommended_shorts`
+- Creator discovery: `youtube.get.channel`, `youtube.search.channels`, `youtube.list.game_lives`
+- Trend research: `youtube.shorts.search`, `youtube.suggestions.list`, `youtube.list.recommended_shorts`, `youtube.trending.games`, `youtube.list.game_lives`, `youtube.list.music_charts`, `youtube.list.music_releases`

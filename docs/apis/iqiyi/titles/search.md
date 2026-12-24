@@ -127,30 +127,24 @@ Or ask an agent that has the MCP server connected:
   "data": {
     "items": [
       {
-        "id": "tt0111161",
-        "url": "https://www.imdb.com/title/tt0111161/",
-        "title": "The Shawshank Redemption",
-        "original_title": "The Shawshank Redemption",
-        "type": "movie",
-        "year": 1994,
-        "rating": 9.3,
-        "rating_max": 10,
-        "rating_count": 3100000,
-        "genres": [
-          "Drama"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "runtime_minutes": 142,
-        "poster_url": "https://m.media-amazon.com/images/M/poster.jpg",
-        "summary": "Two imprisoned men bond over a number of years.",
-        "directors": [
-          "Frank Darabont"
-        ],
+        "id": "2832146796149801",
+        "url": "https://www.iqiyi.com/so/q_%E5%BF%83%E8%AF%89",
+        "title": "心诉",
+        "original_title": null,
+        "type": "tv_series",
+        "year": 2026,
+        "rating": null,
+        "rating_max": null,
+        "rating_count": null,
+        "genres": null,
+        "countries": null,
+        "runtime_minutes": null,
+        "poster_url": "https://pic6.iqiyipic.com/image/example.jpg",
+        "summary": null,
+        "directors": null,
         "cast": [
-          "Tim Robbins",
-          "Morgan Freeman"
+          "王阳",
+          "孙千"
         ],
         "rank": 1
       }
@@ -209,3 +203,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [iQiyi video search](https://okdata.online/apis/iqiyi/videos/search/): $0.0035 per call · about 20 videos per page
 - [iQIYI video details](https://okdata.online/apis/iqiyi/videos/get/): $0.0035 per call
+- [iQIYI hot lists](https://okdata.online/apis/iqiyi/titles/trending/): $0.045 per call · about 20 results per page

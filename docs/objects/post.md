@@ -86,7 +86,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Zhihu user answers](https://okdata.online/apis/zhihu/users/answers/list/) (`zhihu.list.user_answers`): $0.0025 per call · about 20 posts per page
 - [Zhihu user articles](https://okdata.online/apis/zhihu/users/articles/list/) (`zhihu.list.user_articles`): $0.0025 per call · about 20 articles per page
 - [Zhihu user pins](https://okdata.online/apis/zhihu/users/pins/list/) (`zhihu.list.user_pins`): $0.0025 per call · about 20 posts per page
-- [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/) (`wechat_channels.search.videos`): $0.022 per call · about 10 videos per page
+- [WeChat Channels video search](https://okdata.online/apis/wechat_channels/videos/search/) (`wechat_channels.search.videos`): $0.095 per call · about 10 videos per page
 - [WeChat Channels account videos](https://okdata.online/apis/wechat_channels/users/videos/list/) (`wechat_channels.list.user_videos`): $0.045 per call · about 15 videos per page
 - [WeChat Channels video detail](https://okdata.online/apis/wechat_channels/videos/get/) (`wechat_channels.get.video`): $0.022 per call
 - [WeChat Channels live replays](https://okdata.online/apis/wechat_channels/users/live_replays/list/) (`wechat_channels.list.user_live_replays`): $0.022 per call · about 48 posts per page
@@ -106,7 +106,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Bilibili account videos](https://okdata.online/apis/bilibili/users/videos/list/) (`bilibili.list.user_videos`): $0.0025 per call · about 30 videos per page
 - [Bilibili popular videos](https://okdata.online/apis/bilibili/videos/trending/) (`bilibili.trending.videos`): $0.0025 per call · about 20 videos per page
 - [WeChat Channels collection videos](https://okdata.online/apis/wechat_channels/collections/videos/list/) (`wechat_channels.list.collection_videos`): $0.022 per call · about 20 videos per page
-- [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/) (`wechat.search.posts`): $0.022 per call · about 20 posts per page
+- [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/) (`wechat.search.posts`): $0.095 per call · about 20 posts per page
 - [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) (`wechat_mp.metrics.article`): $0.035 per call
 - [WeChat Channels video stats](https://okdata.online/apis/wechat_channels/videos/metrics/) (`wechat_channels.metrics.video`): $0.022 per call
 - [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/) (`telegram.list.channel_messages`): $0.0025 per call · about 20 posts per page
@@ -394,3 +394,13 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [A Tumblr blog's posts](https://okdata.online/apis/tumblr/blogs/posts/list/) (`tumblr.list.blog_posts`): $0.028 per call · about 20 posts per page
 - [Dribbble shot search](https://okdata.online/apis/dribbble/shots/search/) (`dribbble.search.shots`): $0.0035 per call · about 24 posts per page
 - [Instagram post search](https://okdata.online/apis/instagram/posts/search/) (`instagram.search.posts`): $0.022 per call · about 20 posts per page
+- [Flickr photos by tag](https://okdata.online/apis/flickr/tags/photos/list/) (`flickr.list.tag_photos`): $0.022 per call · about 20 posts per page
+- [A Flickr group's photo pool](https://okdata.online/apis/flickr/groups/photos/list/) (`flickr.list.group_photos`): $0.022 per call · about 20 posts per page
+- [A Flickr group's discussions](https://okdata.online/apis/flickr/groups/discussions/list/) (`flickr.list.group_discussions`): $0.035 per call · about 20 posts per page
+- [Odysee videos by category](https://okdata.online/apis/odysee/categories/videos/list/) (`odysee.list.category_videos`): $0.028 per call · about 20 videos per page
+- [Odysee related videos](https://okdata.online/apis/odysee/videos/related/) (`odysee.related.videos`): $0.045 per call · about 30 videos per page
+- [Odysee video details](https://okdata.online/apis/odysee/videos/get/) (`odysee.get.video`): $0.0025 per call
+- [GitHub MCP server directory](https://okdata.online/apis/github/mcp_servers/list/) (`github.list.mcp_servers`): $0.06 per call · about 30 posts per page
+- [X most viewed posts of the week](https://okdata.online/apis/x/posts/trending/) (`x.trending.posts`): $0.0035 per call · about 20 posts per page
+- [Bilibili topic posts](https://okdata.online/apis/bilibili/topics/posts/list/) (`bilibili.list.topic_posts`): $0.06 per call · about 20 posts per page
+- [Official Account article archive search](https://okdata.online/apis/wechat_mp/articles/search/) (`wechat_mp.search.articles`): $0.009 per call · about 20 articles per page

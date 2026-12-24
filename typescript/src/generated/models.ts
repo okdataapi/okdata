@@ -1144,6 +1144,40 @@ export interface LiveStreamer {
   ext?: Record<string, unknown>;
 }
 
+export interface McnAgency {
+  /** Xingtu's ID for the agency. */
+  id: string;
+  /** The agency name. */
+  name: string;
+  /** The agency's logo. (view=standard and up) */
+  logo_url?: string | null;
+  /** What the agency says about itself on Xingtu, without contact details: a sentence that gives a phone number, a WeChat ID, an email, a link or a street address, or names the people who run the agency, is left out from that clause on. (view=standard and up) */
+  description?: string | null;
+  /** Creators signed to the agency on Xingtu. */
+  creators: number | null;
+  /** Those creators' Douyin followers, added up. */
+  followers: number | null;
+  /** Xingtu's overall score for the agency (higher is better). */
+  score: number | null;
+  /** Xingtu's growth score for the agency (higher is better). */
+  growth_score: number | null;
+  /** Xingtu's star rating for the agency: 0 (no stars) to 3. */
+  stars: number | null;
+  /** The content categories it is strongest in, as Xingtu labels them. */
+  categories: string[] | null;
+  /** Up to three of its most-followed creators; empty when Xingtu lists none. (view=standard and up) */
+  top_creators?: McnCreator[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface McnCreator {
+  /** The creator's Xingtu ID; douyin.get.xingtu_creator takes it. */
+  id: string;
+  /** The creator's nickname. */
+  name: string | null;
+}
+
 export interface MediaFile {
   /** video: a video rendition (with sound unless the post has separate audio tracks); audio: a sound-only track; image: a picture. */
   kind: 'video' | 'audio' | 'image';
@@ -1624,6 +1658,40 @@ export interface PgyNote {
   ext?: Record<string, unknown>;
 }
 
+export interface PgyNoteComponent {
+  /** The platform's own name for the component type, e.g. NOTE_CONTENT_SEARCH (a search word in the text) or NOTE_COMMENT_SEARCH (a search card in the comments). */
+  type: string | null;
+  /** The name the brand gave the component. (view=standard and up) */
+  name?: string | null;
+  /** The search the component opens; null when it is not a search component. */
+  search_word: string | null;
+  /** The line the component shows. */
+  text: string | null;
+  /** The component's button label. (view=standard and up) */
+  button_text?: string | null;
+  /** Where tapping it leads, as a link inside the Xiaohongshu app (xhsdiscover://…). (view=full and up) */
+  link?: string | null;
+  /** The brand's Xiaohongshu account ID; null when the component names no brand. */
+  brand_id: string | null;
+  /** The brand's account name. */
+  brand_name: string | null;
+}
+
+export interface PgyNoteComponents {
+  /** The note ID. */
+  note_id: string;
+  /** The note on xiaohongshu.com. */
+  url: string;
+  /** The component in the note's text; null when it has none. */
+  content: PgyNoteComponent | null;
+  /** The component at the top of the comments; null when it has none. */
+  comment_area: PgyNoteComponent | null;
+  /** The component at the end of the note; null when it has none (most notes). */
+  note_bottom: PgyNoteComponent | null;
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
 export interface PgyNoteFigures {
   /** Note ID. (view=full and up) */
   id?: string;
@@ -1853,9 +1921,9 @@ export interface PredictionMarket {
 }
 
 export interface PricePoint {
-  /** What is priced: the ticker or token symbol, or the market of a prediction-market trade (its slug). */
+  /** What is priced: the ticker or token symbol, the market of a prediction-market trade (its slug), or the model of a second-hand trade (its ID, or its name where the page gives no ID). */
   symbol: string;
-  /** For a prediction-market trade, the outcome traded. */
+  /** For a prediction-market trade, the outcome traded; for a second-hand trade, the condition grade and specs of the unit. */
   name: string | null;
   /** The start of the bar, the moment of the price, or when the trade happened, ISO 8601 in UTC. */
   at: string;
@@ -1888,7 +1956,7 @@ export interface PriceQuote {
   currency: string | null;
   /** What one price is for: an item, or a gram (gold). */
   unit: 'item' | 'gram';
-  /** The latest price: the series' latest point, or the quote itself; for a model's trade-in, the most it pays. */
+  /** The latest price: the series' latest point, or the quote itself; for a model's trade-in, the most it pays, or on a quote and the trade-in market its reference price (the last four weeks' trade-ins, weighted). */
   price: number | null;
   /** The lowest price over the period the series covers, where given. */
   price_min: number | null;
@@ -1896,7 +1964,7 @@ export interface PriceQuote {
   price_max: number | null;
   /** When the price was quoted, ISO 8601 in UTC, where given. (view=standard and up) */
   quoted_at?: string | null;
-  /** The price over time, oldest first: weekly for a model, daily for gold; empty where none is given. */
+  /** The price over time, oldest first: weekly for a model, daily for gold and on the trade-in market; empty where none is given. */
   history: QuotePoint[];
   /** Platform-specific extras. Only returned with view=full. (view=full and up) */
   ext?: Record<string, unknown>;
@@ -2099,6 +2167,15 @@ export interface Rate {
   available: boolean | null;
   /** How it is settled, in the platform’s words. */
   settlement: string | null;
+}
+
+export interface RetentionPoint {
+  /** Where the stretch starts, in seconds from the start of the video. */
+  second: number;
+  /** Likes given while the stretch played (0 where none were). */
+  likes: number | null;
+  /** Plays that stopped in the stretch. The last point counts the plays that reached the end; all of them added up are the plays the curve covers. */
+  exits: number | null;
 }
 
 export interface Review {
@@ -2550,6 +2627,19 @@ export interface Trend {
   url: string | null;
   /** The platform whose list the entry is on, e.g. weibo: what tells entries apart on all.trends.list. */
   platform: string;
+}
+
+export interface VideoRetention {
+  /** The video ID. */
+  video_id: string;
+  /** The video on douyin.com. */
+  url: string;
+  /** How many seconds each point covers: 1, 2 or 3 (longer videos get longer stretches). */
+  step: number | null;
+  /** The stretches in order from the start, one point each. */
+  points: RetentionPoint[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
 }
 
 export interface Weather {

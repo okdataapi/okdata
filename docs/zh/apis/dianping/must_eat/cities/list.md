@@ -1,6 +1,6 @@
 # 大众点评必吃榜城市 API
 
-> 某一年有大众点评必吃榜的国内外城市，一次返回：城市 ID（作为 city_id 传给 dianping.list.must_eat_shops）和城市名；ext 里有拼音、上榜餐厅数，以及是否新上榜城市或热门城市。
+> 某一年有大众点评必吃榜的国内外城市，一次返回：城市 ID（作为 city_id 传给 dianping.list.must_eat_shops）和城市名；ext 里有拼音、上榜餐厅数，以及是否新上榜城市或热门城市。2025 年只有城市和上榜家数，dianping.list.must_eat_shops 没有 2025 年的榜单。
 
 网页版：https://okdata.online/zh/apis/dianping/must_eat/cities/list/
 

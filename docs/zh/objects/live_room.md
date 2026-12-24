@@ -61,3 +61,5 @@
 - [Twitch 热门直播](https://okdata.online/zh/apis/twitch/streams/trending/) (`twitch.trending.streams`): $0.0035/次 · 每页约 10 条结果
 - [Kick 主播开播状态](https://okdata.online/zh/apis/kick/live/users/get/) (`kick.get.user_live`): $0.005/次
 - [快手直播搜索](https://okdata.online/zh/apis/kuaishou/live/search/) (`kuaishou.search.live_rooms`): $0.022/次 · 每页约 10 条结果
+- [Odysee 正在直播](https://okdata.online/zh/apis/odysee/streams/trending/) (`odysee.trending.streams`): $0.028/次 · 每页约 20 条结果
+- [YouTube 游戏正在直播](https://okdata.online/zh/apis/youtube/games/lives/list/) (`youtube.list.game_lives`): $0.06/次 · 每页约 50 条结果

@@ -65,3 +65,6 @@
 - [B 站番剧和剧集详情](https://okdata.online/zh/apis/bilibili/bangumi/get/) (`bilibili.get.bangumi`): $0.0025/次
 - [爱奇艺国际版片库搜索](https://okdata.online/zh/apis/iqiyi/titles/search/) (`iqiyi.search.titles`): $0.0035/次 · 每页约 10 条结果
 - [红果短剧演员作品](https://okdata.online/zh/apis/hongguo/performers/series/list/) (`hongguo.list.performer_series`): $0.016/次 · 每页约 70 条结果
+- [B 站番剧更新时间表](https://okdata.online/zh/apis/bilibili/bangumi/schedule/list/) (`bilibili.list.bangumi_schedule`): $0.095/次 · 每页约 50 条结果
+- [B 站漫画榜](https://okdata.online/zh/apis/bilibili/manga/trending/) (`bilibili.trending.manga`): $0.095/次 · 每页约 50 条结果
+- [爱奇艺分类热榜](https://okdata.online/zh/apis/iqiyi/titles/trending/) (`iqiyi.trending.titles`): $0.045/次 · 每页约 20 条结果

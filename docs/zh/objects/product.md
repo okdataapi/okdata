@@ -142,3 +142,8 @@
 - [转转卖家在售商品](https://okdata.online/zh/apis/zhuanzhuan/sellers/products/list/) (`zhuanzhuan.list.seller_products`): $0.06/次 · 每页约 16 个商品
 - [抖音星图达人带货商品榜](https://okdata.online/zh/apis/douyin/xingtu/creators/products/list/) (`douyin.list.xingtu_creator_products`): $0.06/次 · 每页约 10 个商品
 - [Expedia 租车搜索](https://okdata.online/zh/apis/expedia/car_rentals/search/) (`expedia.search.car_rentals`): $0.0035/次 · 每页约 20 个商品
+- [亚马逊今日特价](https://okdata.online/zh/apis/amazon/deals/list/) (`amazon.list.deals`): $0.0025/次 · 每页约 30 个商品
+- [Tokopedia 今日促销](https://okdata.online/zh/apis/tokopedia/deals/list/) (`tokopedia.list.deals`): $0.012/次 · 每页约 20 个商品
+- [Trendyol 买了又买](https://okdata.online/zh/apis/trendyol/products/bought_together/list/) (`trendyol.list.bought_together`): $0.009/次 · 每页约 20 个商品
+- [Trendyol 类目榜前 100](https://okdata.online/zh/apis/trendyol/categories/rankings/list/) (`trendyol.list.category_rankings`): $0.009/次 · 每页约 20 个商品
+- [1688 定制货盘](https://okdata.online/zh/apis/alibaba_1688/custom/products/list/) (`alibaba_1688.list.custom_made_products`): $0.009/次 · 每页约 20 个商品

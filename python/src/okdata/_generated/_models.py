@@ -1150,6 +1150,40 @@ class LiveStreamer(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class McnAgency(TypedDict, total=False):
+    id: str
+    """Xingtu's ID for the agency."""
+    name: str
+    """The agency name."""
+    logo_url: Optional[str]
+    """The agency's logo. (view=standard and up)"""
+    description: Optional[str]
+    """What the agency says about itself on Xingtu, without contact details: a sentence that gives a phone number, a WeChat ID, an email, a link or a street address, or names the people who run the agency, is left out from that clause on. (view=standard and up)"""
+    creators: Optional[int]
+    """Creators signed to the agency on Xingtu."""
+    followers: Optional[int]
+    """Those creators' Douyin followers, added up."""
+    score: Optional[float]
+    """Xingtu's overall score for the agency (higher is better)."""
+    growth_score: Optional[float]
+    """Xingtu's growth score for the agency (higher is better)."""
+    stars: Optional[int]
+    """Xingtu's star rating for the agency: 0 (no stars) to 3."""
+    categories: Optional[List[str]]
+    """The content categories it is strongest in, as Xingtu labels them."""
+    top_creators: List[McnCreator]
+    """Up to three of its most-followed creators; empty when Xingtu lists none. (view=standard and up)"""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class McnCreator(TypedDict, total=False):
+    id: str
+    """The creator's Xingtu ID; douyin.get.xingtu_creator takes it."""
+    name: Optional[str]
+    """The creator's nickname."""
+
+
 class MediaFile(TypedDict, total=False):
     kind: Literal["video", "audio", "image"]
     """video: a video rendition (with sound unless the post has separate audio tracks); audio: a sound-only track; image: a picture."""
@@ -1630,6 +1664,40 @@ class PgyNote(TypedDict, total=False):
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
+class PgyNoteComponent(TypedDict, total=False):
+    type: Optional[str]
+    """The platform's own name for the component type, e.g. NOTE_CONTENT_SEARCH (a search word in the text) or NOTE_COMMENT_SEARCH (a search card in the comments)."""
+    name: Optional[str]
+    """The name the brand gave the component. (view=standard and up)"""
+    search_word: Optional[str]
+    """The search the component opens; null when it is not a search component."""
+    text: Optional[str]
+    """The line the component shows."""
+    button_text: Optional[str]
+    """The component's button label. (view=standard and up)"""
+    link: Optional[str]
+    """Where tapping it leads, as a link inside the Xiaohongshu app (xhsdiscover://…). (view=full and up)"""
+    brand_id: Optional[str]
+    """The brand's Xiaohongshu account ID; null when the component names no brand."""
+    brand_name: Optional[str]
+    """The brand's account name."""
+
+
+class PgyNoteComponents(TypedDict, total=False):
+    note_id: str
+    """The note ID."""
+    url: str
+    """The note on xiaohongshu.com."""
+    content: Optional[PgyNoteComponent]
+    """The component in the note's text; null when it has none."""
+    comment_area: Optional[PgyNoteComponent]
+    """The component at the top of the comments; null when it has none."""
+    note_bottom: Optional[PgyNoteComponent]
+    """The component at the end of the note; null when it has none (most notes)."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
 class PgyNoteFigures(TypedDict, total=False):
     id: str
     """Note ID. (view=full and up)"""
@@ -1860,9 +1928,9 @@ class PredictionMarket(TypedDict, total=False):
 
 class PricePoint(TypedDict, total=False):
     symbol: str
-    """What is priced: the ticker or token symbol, or the market of a prediction-market trade (its slug)."""
+    """What is priced: the ticker or token symbol, the market of a prediction-market trade (its slug), or the model of a second-hand trade (its ID, or its name where the page gives no ID)."""
     name: Optional[str]
-    """For a prediction-market trade, the outcome traded."""
+    """For a prediction-market trade, the outcome traded; for a second-hand trade, the condition grade and specs of the unit."""
     at: str
     """The start of the bar, the moment of the price, or when the trade happened, ISO 8601 in UTC."""
     price: Optional[float]
@@ -1895,7 +1963,7 @@ class PriceQuote(TypedDict, total=False):
     unit: Literal["item", "gram"]
     """What one price is for: an item, or a gram (gold)."""
     price: Optional[float]
-    """The latest price: the series' latest point, or the quote itself; for a model's trade-in, the most it pays."""
+    """The latest price: the series' latest point, or the quote itself; for a model's trade-in, the most it pays, or on a quote and the trade-in market its reference price (the last four weeks' trade-ins, weighted)."""
     price_min: Optional[float]
     """The lowest price over the period the series covers, where given."""
     price_max: Optional[float]
@@ -1903,7 +1971,7 @@ class PriceQuote(TypedDict, total=False):
     quoted_at: Optional[str]
     """When the price was quoted, ISO 8601 in UTC, where given. (view=standard and up)"""
     history: List[QuotePoint]
-    """The price over time, oldest first: weekly for a model, daily for gold; empty where none is given."""
+    """The price over time, oldest first: weekly for a model, daily for gold and on the trade-in market; empty where none is given."""
     ext: Dict[str, Any]
     """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
@@ -2105,6 +2173,15 @@ class Rate(TypedDict, total=False):
     """Whether the creator takes this kind of order now."""
     settlement: Optional[str]
     """How it is settled, in the platform’s words."""
+
+
+class RetentionPoint(TypedDict, total=False):
+    second: int
+    """Where the stretch starts, in seconds from the start of the video."""
+    likes: Optional[int]
+    """Likes given while the stretch played (0 where none were)."""
+    exits: Optional[int]
+    """Plays that stopped in the stretch. The last point counts the plays that reached the end; all of them added up are the plays the curve covers."""
 
 
 class Review(TypedDict, total=False):
@@ -2556,6 +2633,19 @@ class Trend(TypedDict, total=False):
     """Link to the topic page, if there is one."""
     platform: str
     """The platform whose list the entry is on, e.g. weibo: what tells entries apart on all.trends.list."""
+
+
+class VideoRetention(TypedDict, total=False):
+    video_id: str
+    """The video ID."""
+    url: str
+    """The video on douyin.com."""
+    step: Optional[int]
+    """How many seconds each point covers: 1, 2 or 3 (longer videos get longer stretches)."""
+    points: List[RetentionPoint]
+    """The stretches in order from the start, one point each."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
 
 
 class Weather(TypedDict, total=False):

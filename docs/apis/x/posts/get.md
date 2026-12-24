@@ -214,3 +214,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [X account replies](https://okdata.online/apis/x/users/replies/list/): $0.0035 per call · about 20 posts per page
 - [X list details](https://okdata.online/apis/x/lists/get/): $0.035 per call
 - [X top accounts board](https://okdata.online/apis/x/users/trending/): $0.022 per call · about 20 accounts per page
+- [X most viewed posts of the week](https://okdata.online/apis/x/posts/trending/): $0.0035 per call · about 20 posts per page

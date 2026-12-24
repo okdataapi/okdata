@@ -8,7 +8,7 @@ Canonical page: https://okdata.online/apis/wechat/
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
-| [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/) | `wechat.search.posts` | Post[] | $0.022 per call · about 20 posts per page |
+| [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/) | `wechat.search.posts` | Post[] | $0.095 per call · about 20 posts per page |
 | [WeChat Official Account live search](https://okdata.online/apis/wechat/accounts/search/) | `wechat.search.accounts` | Account[] | $0.022 per call · about 12 accounts per page |
 | [WeChat Index](https://okdata.online/apis/wechat/index/keywords/history/) | `wechat.history.index_keyword` | KeywordHistory[] | $0.19 per call · about 1 results per page |
 | [WeChat Search suggestions](https://okdata.online/apis/wechat/keywords/related/) | `wechat.related.keywords` | KeywordRelated[] | $0.19 per call · about 9 results per page |

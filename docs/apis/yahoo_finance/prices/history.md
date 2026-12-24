@@ -33,8 +33,8 @@ Each item is a [PricePoint](https://okdata.online/docs/objects/price_point/).
 
 | Field | Type | Description |
 |---|---|---|
-| `symbol` | string | What is priced: the ticker or token symbol, or the market of a prediction-market trade (its slug). |
-| `name` | string \| null | For a prediction-market trade, the outcome traded. |
+| `symbol` | string | What is priced: the ticker or token symbol, the market of a prediction-market trade (its slug), or the model of a second-hand trade (its ID, or its name where the page gives no ID). |
+| `name` | string \| null | For a prediction-market trade, the outcome traded; for a second-hand trade, the condition grade and specs of the unit. |
 | `at` | string | The start of the bar, the moment of the price, or when the trade happened, ISO 8601 in UTC. |
 | `price` | number \| null | The close of the bar, the price at that moment, or the price of the trade. |
 | `open` | number \| null | The open of the bar. |

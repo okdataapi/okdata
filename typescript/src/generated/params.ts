@@ -4030,7 +4030,7 @@ export type XiaohongshuNotesTextGetParams = CommonParams & {
 
 /** Parameters of Douyin image post text (`douyin.notes.text.get`). */
 export type DouyinNotesTextGetParams = CommonParams & {
-  /** The post ID (aweme_id): the digits in a douyin.com/video/<id> or /note/<id> link. Example: `7438206207434411264`. */
+  /** The post ID (aweme_id): the digits in a douyin.com/video/<id> or /note/<id> link. Example: `7722341924447140593`. */
   id: string;
 };
 
@@ -9910,6 +9910,321 @@ export type ShopeeListShopCategoriesParams = CommonParams & {
   url: string;
 };
 
+/** Parameters of Amazon Today's Deals (`amazon.list.deals`). */
+export type AmazonListDealsParams = CommonParams & {
+  /** The Amazon store, by country: US (amazon.com, the default), GB (amazon.co.uk), DE, JP and 14 more. Prices come in that store's currency. Default `US`. */
+  country?: 'US' | 'GB' | 'DE' | 'NL' | 'BE' | 'PL' | 'SE' | 'IE' | 'CA' | 'MX' | 'BR' | 'AU' | 'JP' | 'IN' | 'SG' | 'AE' | 'SA' | 'TR';
+  /** One department's deals, by its ID: on amazon.com 493964 is electronics, 1063498 home and kitchen, 3760931 health and household, 11055981 beauty and 165795011 toys. All departments when left out; an ID that is not a deals department gives an empty list. Example: `493964`. */
+  category?: string;
+};
+
+/** Parameters of Flickr photos by tag (`flickr.list.tag_photos`). */
+export type FlickrListTagPhotosParams = CommonParams & {
+  /** One tag, such as sunset, or up to 10 separated by commas: then only photos with all of them. Example: `sunset`. */
+  tag: string;
+};
+
+/** Parameters of A Flickr group's photo pool (`flickr.list.group_photos`). */
+export type FlickrListGroupPhotosParams = CommonParams & {
+  /** The group's ID, such as 34427469792@N01 (FlickrCentral), or a group link with it in (flickr.com/groups/34427469792@N01/). A link with the group's short name instead (flickr.com/groups/central/) can't be read: use the ID. Example: `34427469792@N01`. */
+  group_id: string;
+};
+
+/** Parameters of A Flickr group's discussions (`flickr.list.group_discussions`). */
+export type FlickrListGroupDiscussionsParams = CommonParams & {
+  /** The group's ID, such as 34427469792@N01 (FlickrCentral), or a group link with it in (flickr.com/groups/34427469792@N01/). A link with the group's short name instead (flickr.com/groups/central/) can't be read: use the ID. Example: `34427469792@N01`. */
+  group_id: string;
+};
+
+/** Parameters of Kalshi market price history (`kalshi.history.prices`). */
+export type KalshiHistoryPricesParams = CommonParams & {
+  /** The market's ticker as Kalshi writes it, such as KXSB-27-SF (San Francisco to win the 2027 pro football championship). Example: `KXSB-27-SF`. */
+  id: string;
+  /** One bar an hour (the default), a minute or a day. Default `1h`. */
+  by?: '1h' | '1m' | '1d';
+  /** How many hours back, up to 2160 (90 days), or 72 for minute bars. Left out: 24 for minute bars, 168 (7 days) for hourly and 720 (30 days) for daily ones. Example: `168`. */
+  hours?: number;
+};
+
+/** Parameters of Odysee videos by category (`odysee.list.category_videos`). */
+export type OdyseeListCategoryVideosParams = CommonParams & {
+  /** One of Odysee's 15 categories: technology, news_and_politics, gaming, music, comedy, education, finance, lifestyle, pop_culture, sports, art, spirituality, spooky, universe or primary_content. Example: `technology`. */
+  category: 'technology' | 'news_and_politics' | 'gaming' | 'music' | 'comedy' | 'education' | 'finance' | 'lifestyle' | 'pop_culture' | 'sports' | 'art' | 'spirituality' | 'spooky' | 'universe' | 'primary_content';
+  /** The category's language edition: en (the default), es, fr, de, it, ru, hi, zh or pt. Default `en`. */
+  language?: 'en' | 'es' | 'fr' | 'de' | 'it' | 'ru' | 'hi' | 'zh' | 'pt';
+  /** Order: trending (the default), newest, or popular (most backed by viewers). Default `trending`. */
+  sort?: 'trending' | 'newest' | 'popular';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Odysee channel search (`odysee.search.channels`). */
+export type OdyseeSearchChannelsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `linux`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Odysee live now (`odysee.trending.streams`). */
+export type OdyseeTrendingStreamsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Odysee related videos (`odysee.related.videos`). */
+export type OdyseeRelatedVideosParams = CommonParams & {
+  /** The video's Odysee link, as in the url of video rows. Example: `https://odysee.com/@tuxfoo:e/mycroft:8`. */
+  url: string;
+};
+
+/** Parameters of Odysee video details (`odysee.get.video`). */
+export type OdyseeGetVideoParams = CommonParams & {
+  /** The video's Odysee link, as in the url of video rows. Example: `https://odysee.com/@tuxfoo:e/mycroft:8`. */
+  url: string;
+};
+
+/** Parameters of Popular Eventbrite organizers in a city (`eventbrite.trending.organizers`). */
+export type EventbriteTrendingOrganizersParams = CommonParams & {
+  /** The city as Eventbrite writes it in its links, such as ny--new-york, ca--san-francisco or united-kingdom--london (eventbrite.com/d/<city>/events/), or that link. Example: `ny--new-york`. */
+  city: string;
+};
+
+/** Parameters of Eventbrite organizer profile (`eventbrite.get.organizer`). */
+export type EventbriteGetOrganizerParams = CommonParams & {
+  /** The organizer's ID, such as 30058841244 (the number at the end of its eventbrite.com/o/ link, and host.id on event rows), or the link itself. Example: `30058841244`. */
+  id: string;
+};
+
+/** Parameters of An Eventbrite organizer's events (`eventbrite.list.organizer_events`). */
+export type EventbriteListOrganizerEventsParams = CommonParams & {
+  /** The organizer's ID, such as 30058841244 (the number at the end of its eventbrite.com/o/ link, and host.id on event rows), or the link itself. Example: `30058841244`. */
+  id: string;
+};
+
+/** Parameters of Douyin Xingtu MCN agencies (`douyin.search.xingtu_mcns`). */
+export type DouyinSearchXingtuMcnsParams = CommonParams & {
+  /** Part of the agency name; leave it out to list all agencies. Example: `无忧`. */
+  query?: string;
+  /** Order by the creators' followers added up (the default) or by how many creators the agency has signed, most first. Default `followers`. */
+  sort?: 'followers' | 'creators';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyin video retention by second (`douyin.get.video_retention`). */
+export type DouyinGetVideoRetentionParams = CommonParams & {
+  /** The video ID (digits). Example: `7451907165419359488`. */
+  id: string;
+};
+
+/** Parameters of Xiaohongshu PGY note components (`xiaohongshu.get.pgy_note_components`). */
+export type XiaohongshuGetPgyNoteComponentsParams = CommonParams & {
+  /** Note ID (24 hex characters): the part after explore/ in a note link. Example: `6a85646a0000000006005aea`. */
+  id: string;
+};
+
+/** Parameters of YouTube top games (`youtube.trending.games`). */
+export type YoutubeTrendingGamesParams = CommonParams;
+
+/** Parameters of A YouTube game's live streams (`youtube.list.game_lives`). */
+export type YoutubeListGameLivesParams = CommonParams & {
+  /** The game's YouTube page (url on youtube.trending.games, such as https://www.youtube.com/gtavi) or its channel ID, starting with UC. Example: `https://www.youtube.com/gtavi`. */
+  id: string;
+  /** Whose streams, by country: a two-letter code such as US or JP; US when left out. Another country gives other streams in another order. Example: `US`. */
+  country?: string;
+};
+
+/** Parameters of YouTube Music charts (`youtube.list.music_charts`). */
+export type YoutubeListMusicChartsParams = CommonParams & {
+  /** The country: US (the default), GB, DE, FR, JP, KR, IN, BR, MX, AR, AU, CA, CO, ID, PL, TH, TR, UA, VN or ZA. Default `US`. */
+  country?: 'US' | 'AR' | 'AU' | 'BR' | 'CA' | 'CO' | 'DE' | 'FR' | 'GB' | 'ID' | 'IN' | 'JP' | 'KR' | 'MX' | 'PL' | 'TH' | 'TR' | 'UA' | 'VN' | 'ZA';
+};
+
+/** Parameters of YouTube Music new releases (`youtube.list.music_releases`). */
+export type YoutubeListMusicReleasesParams = CommonParams;
+
+/** Parameters of Tokopedia today's deals (`tokopedia.list.deals`). */
+export type TokopediaListDealsParams = CommonParams & {
+  /** The tab: all (the default), all_promos (the Semua Promo row, about 20 products), food_drink, health, home_kitchen, electronics or beauty. Default `all`. */
+  category?: 'all' | 'all_promos' | 'food_drink' | 'health' | 'home_kitchen' | 'electronics' | 'beauty';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Trendyol bought together (`trendyol.list.bought_together`). */
+export type TrendyolListBoughtTogetherParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The product's number, the id on Trendyol product rows. Give id or url. Example: `33126417`. */
+  id: string;
+  /** The product's Trendyol link (…-p-<number>). Example: `https://www.trendyol.com/kiwi/kmx-3608-el-mikseri-p-33126417`. */
+  url: string;
+}>;
+
+/** Parameters of Trendyol category top 100 (`trendyol.list.category_rankings`). */
+export type TrendyolListCategoryRankingsParams = CommonParams & {
+  /** The category ID: a category row of trendyol.list.search_filters, or ext.web_category_id on trendyol.get.product. Example: `164462`. */
+  category_id: string;
+  /** The list: best_seller (the default), most_viewed, most_saved or most_rated. Default `best_seller`. */
+  board?: 'best_seller' | 'most_viewed' | 'most_saved' | 'most_rated';
+  /** Women's or men's list, in categories that have both (clothes, shoes); the women's when left out. */
+  gender?: 'women' | 'men';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Reviews of a Trendyol store's products (`trendyol.list.shop_product_reviews`). */
+export type TrendyolListShopProductReviewsParams = CommonParams & {
+  /** The store's number (shop.id on Trendyol product rows), or a store link with -m-<number> or mid=<number> in it. Example: `968`. */
+  shop: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Token supply history (`crypto.history.supply`). */
+export type CryptoHistorySupplyParams = CommonParams & {
+  /** The token's symbol: ARB, OP, APT. Example: `ARB`. */
+  id: string;
+  /** The first day, YYYY-MM-DD (UTC); when left out, the 90 days up to end_date. Example: `2026-10-01`. */
+  start_date?: string;
+  /** The last day, YYYY-MM-DD (UTC); today when left out. At most 400 days after start_date. Example: `2026-12-23`. */
+  end_date?: string;
+};
+
+/** Parameters of Polymarket sports and leagues (`polymarket.list.sports`). */
+export type PolymarketListSportsParams = CommonParams;
+
+/** Parameters of GitHub MCP server directory (`github.list.mcp_servers`). */
+export type GithubListMcpServersParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of X most viewed posts of the week (`x.trending.posts`). */
+export type XTrendingPostsParams = CommonParams & {
+  /** The board's day, YYYY-MM-DD in China time, 2026-12-22 or later; the latest when left out or not out yet. Example: `2026-12-23`. */
+  date?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of 1688 custom-made categories (`alibaba_1688.list.custom_made_categories`). */
+export type Alibaba1688ListCustomMadeCategoriesParams = CommonParams;
+
+/** Parameters of 1688 custom-made goods (`alibaba_1688.list.custom_made_products`). */
+export type Alibaba1688ListCustomMadeProductsParams = CommonParams & {
+  /** Recommended goods (the default) or best sellers. Default `recommended`. */
+  tab?: 'recommended' | 'bestsellers';
+  /** A top-level category ID from alibaba_1688.list.custom_made_categories, such as 97 for beauty; every category when left out. Example: `97`. */
+  category_id?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili anime reviews (`bilibili.list.bangumi_reviews`). */
+export type BilibiliListBangumiReviewsParams = CommonParams & {
+  /** The media ID (md28229233 or 28229233) that bilibili.get.bangumi gives in ext.media_id, or a link to the media page (bilibili.com/bangumi/media/md…). A season (ss…) or episode (ep…) ID is not one. Example: `md28229233`. */
+  id: string;
+  /** Both kinds (the default), or short or long reviews only. Default `all`. */
+  type?: 'all' | 'short' | 'long';
+};
+
+/** Parameters of Bilibili anime schedule (`bilibili.list.bangumi_schedule`). */
+export type BilibiliListBangumiScheduleParams = CommonParams & {
+  /** The 13 days around today (the default), or today only, in Beijing time. Default `all`. */
+  period?: 'all' | 'today';
+};
+
+/** Parameters of Bilibili Manga charts (`bilibili.trending.manga`). */
+export type BilibiliTrendingMangaParams = CommonParams & {
+  /** Which board: new (the default), chinese, japanese, free, rising, bestselling or finished. Default `new`. */
+  board?: 'new' | 'chinese' | 'japanese' | 'free' | 'rising' | 'bestselling' | 'finished';
+};
+
+/** Parameters of Bilibili topic posts (`bilibili.list.topic_posts`). */
+export type BilibiliListTopicPostsParams = CommonParams & {
+  /** The topic ID, or a topic link such as https://www.bilibili.com/v/topic/detail/?topic_id=61457. Example: `61457`. */
+  id: string;
+  /** Newest first (the default), or only the posts Bilibili picks as hot. Default `latest`. */
+  sort?: 'latest' | 'hot';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of iQIYI hot lists (`iqiyi.trending.titles`). */
+export type IqiyiTrendingTitlesParams = CommonParams & {
+  /** Which list: trending (the default), tv_series, short_drama, free, movie, variety_shows, animation, kids, comic_drama, documentary or knowledge. Default `trending`. */
+  category?: 'trending' | 'tv_series' | 'short_drama' | 'free' | 'movie' | 'variety_shows' | 'animation' | 'kids' | 'comic_drama' | 'documentary' | 'knowledge';
+};
+
+/** Parameters of Zhuanzhuan model purchases (`zhuanzhuan.list.model_deals`). */
+export type ZhuanzhuanListModelDealsParams = CommonParams & {
+  /** The model ID, as zhuanzhuan.search.models or a listing (ext.model_id) gives it. Example: `129387`. */
+  id: string;
+};
+
+/** Parameters of Zhuanzhuan model inspection records (`zhuanzhuan.list.model_inspections`). */
+export type ZhuanzhuanListModelInspectionsParams = CommonParams & {
+  /** The model ID, as zhuanzhuan.search.models or a listing (ext.model_id) gives it. Example: `129387`. */
+  id: string;
+};
+
+/** Parameters of Zhuanzhuan completed trade-ins (`zhuanzhuan.list.trade_in_deals`). */
+export type ZhuanzhuanListTradeInDealsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Zhuanzhuan trade-in market (`zhuanzhuan.list.trade_in_market`). */
+export type ZhuanzhuanListTradeInMarketParams = CommonParams & {
+  /** A category ID, such as 101 for phones (the default), 119 for tablets or 1100000016 for laptops. Example: `101`. */
+  category_id?: string;
+  /** Only one brand, by its ID, such as 10530 for Apple (the ext.brand_id of zhuanzhuan.list.trade_in_prices); every brand when left out. Example: `10530`. */
+  brand?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Zhuanzhuan trade-in price table (`zhuanzhuan.list.trade_in_prices`). */
+export type ZhuanzhuanListTradeInPricesParams = CommonParams & {
+  /** A category ID, such as 101 for phones (the default), 119 for tablets or 1100000016 for laptops. Example: `101`. */
+  category_id?: string;
+  /** Only one brand, by its ID, such as 10530 for Apple (the ext.brand_id of zhuanzhuan.list.trade_in_prices); every brand when left out. Example: `10530`. */
+  brand?: string;
+};
+
+/** Parameters of Zhuanzhuan model trade-in quote (`zhuanzhuan.get.trade_in_quote`). */
+export type ZhuanzhuanGetTradeInQuoteParams = CommonParams & {
+  /** The model ID, as zhuanzhuan.search.models or a listing (ext.model_id) gives it. Example: `129387`. */
+  id: string;
+  /** The configuration to price: attr_pair values from ext.options, joined by commas, such as 10491:678741 for 128 GB. Options left out take their defaults; without filters, the model's reference price. Example: `10491:678741`. */
+  filters?: string;
+  /** How many days the daily heat covers, 7 to 365; 30 when left out. Example: `30`. */
+  days?: string;
+};
+
+/** Parameters of Zhuanzhuan hot trade-in models (`zhuanzhuan.trending.trade_in_models`). */
+export type ZhuanzhuanTrendingTradeInModelsParams = CommonParams & {
+  /** All brands (the default), Apple or Android. Default `hot_all`. */
+  board?: 'hot_all' | 'hot_apple' | 'hot_android';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Zhuanzhuan faults that lower trade-in prices (`zhuanzhuan.list.trade_in_defects`). */
+export type ZhuanzhuanListTradeInDefectsParams = CommonParams & {
+  /** Which kind of fault: defect_appearance (the default), defect_display, defect_repair, defect_function or defect_specs. Default `defect_appearance`. */
+  board?: 'defect_appearance' | 'defect_display' | 'defect_repair' | 'defect_function' | 'defect_specs';
+};
+
+/** Parameters of Official Account article archive search (`wechat_mp.search.articles`). */
+export type WechatMpSearchArticlesParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `独立储能`. */
+  query: string;
+};
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -12570,3 +12885,135 @@ export type InstagramPostsSearchParams = InstagramSearchPostsParams;
 
 /** @deprecated The previous name of ShopeeListShopCategoriesParams (`shopee.shops.categories.list` is now `shopee.list.shop_categories`). */
 export type ShopeeShopsCategoriesListParams = ShopeeListShopCategoriesParams;
+
+/** @deprecated The previous name of AmazonListDealsParams (`amazon.deals.list` is now `amazon.list.deals`). */
+export type AmazonDealsListParams = AmazonListDealsParams;
+
+/** @deprecated The previous name of FlickrListTagPhotosParams (`flickr.tags.photos.list` is now `flickr.list.tag_photos`). */
+export type FlickrTagsPhotosListParams = FlickrListTagPhotosParams;
+
+/** @deprecated The previous name of FlickrListGroupPhotosParams (`flickr.groups.photos.list` is now `flickr.list.group_photos`). */
+export type FlickrGroupsPhotosListParams = FlickrListGroupPhotosParams;
+
+/** @deprecated The previous name of FlickrListGroupDiscussionsParams (`flickr.groups.discussions.list` is now `flickr.list.group_discussions`). */
+export type FlickrGroupsDiscussionsListParams = FlickrListGroupDiscussionsParams;
+
+/** @deprecated The previous name of KalshiHistoryPricesParams (`kalshi.prices.history` is now `kalshi.history.prices`). */
+export type KalshiPricesHistoryParams = KalshiHistoryPricesParams;
+
+/** @deprecated The previous name of OdyseeListCategoryVideosParams (`odysee.categories.videos.list` is now `odysee.list.category_videos`). */
+export type OdyseeCategoriesVideosListParams = OdyseeListCategoryVideosParams;
+
+/** @deprecated The previous name of OdyseeSearchChannelsParams (`odysee.channels.search` is now `odysee.search.channels`). */
+export type OdyseeChannelsSearchParams = OdyseeSearchChannelsParams;
+
+/** @deprecated The previous name of OdyseeTrendingStreamsParams (`odysee.streams.trending` is now `odysee.trending.streams`). */
+export type OdyseeStreamsTrendingParams = OdyseeTrendingStreamsParams;
+
+/** @deprecated The previous name of OdyseeRelatedVideosParams (`odysee.videos.related` is now `odysee.related.videos`). */
+export type OdyseeVideosRelatedParams = OdyseeRelatedVideosParams;
+
+/** @deprecated The previous name of OdyseeGetVideoParams (`odysee.videos.get` is now `odysee.get.video`). */
+export type OdyseeVideosGetParams = OdyseeGetVideoParams;
+
+/** @deprecated The previous name of EventbriteTrendingOrganizersParams (`eventbrite.organizers.trending` is now `eventbrite.trending.organizers`). */
+export type EventbriteOrganizersTrendingParams = EventbriteTrendingOrganizersParams;
+
+/** @deprecated The previous name of EventbriteGetOrganizerParams (`eventbrite.organizers.get` is now `eventbrite.get.organizer`). */
+export type EventbriteOrganizersGetParams = EventbriteGetOrganizerParams;
+
+/** @deprecated The previous name of EventbriteListOrganizerEventsParams (`eventbrite.organizers.events.list` is now `eventbrite.list.organizer_events`). */
+export type EventbriteOrganizersEventsListParams = EventbriteListOrganizerEventsParams;
+
+/** @deprecated The previous name of DouyinSearchXingtuMcnsParams (`douyin.xingtu.mcns.search` is now `douyin.search.xingtu_mcns`). */
+export type DouyinXingtuMcnsSearchParams = DouyinSearchXingtuMcnsParams;
+
+/** @deprecated The previous name of DouyinGetVideoRetentionParams (`douyin.videos.retention.get` is now `douyin.get.video_retention`). */
+export type DouyinVideosRetentionGetParams = DouyinGetVideoRetentionParams;
+
+/** @deprecated The previous name of XiaohongshuGetPgyNoteComponentsParams (`xiaohongshu.pgy.notes.components.get` is now `xiaohongshu.get.pgy_note_components`). */
+export type XiaohongshuPgyNotesComponentsGetParams = XiaohongshuGetPgyNoteComponentsParams;
+
+/** @deprecated The previous name of YoutubeTrendingGamesParams (`youtube.games.trending` is now `youtube.trending.games`). */
+export type YoutubeGamesTrendingParams = YoutubeTrendingGamesParams;
+
+/** @deprecated The previous name of YoutubeListGameLivesParams (`youtube.games.lives.list` is now `youtube.list.game_lives`). */
+export type YoutubeGamesLivesListParams = YoutubeListGameLivesParams;
+
+/** @deprecated The previous name of YoutubeListMusicChartsParams (`youtube.music.charts.list` is now `youtube.list.music_charts`). */
+export type YoutubeMusicChartsListParams = YoutubeListMusicChartsParams;
+
+/** @deprecated The previous name of YoutubeListMusicReleasesParams (`youtube.music.releases.list` is now `youtube.list.music_releases`). */
+export type YoutubeMusicReleasesListParams = YoutubeListMusicReleasesParams;
+
+/** @deprecated The previous name of TokopediaListDealsParams (`tokopedia.deals.list` is now `tokopedia.list.deals`). */
+export type TokopediaDealsListParams = TokopediaListDealsParams;
+
+/** @deprecated The previous name of TrendyolListBoughtTogetherParams (`trendyol.products.bought_together.list` is now `trendyol.list.bought_together`). */
+export type TrendyolProductsBoughtTogetherListParams = TrendyolListBoughtTogetherParams;
+
+/** @deprecated The previous name of TrendyolListCategoryRankingsParams (`trendyol.categories.rankings.list` is now `trendyol.list.category_rankings`). */
+export type TrendyolCategoriesRankingsListParams = TrendyolListCategoryRankingsParams;
+
+/** @deprecated The previous name of TrendyolListShopProductReviewsParams (`trendyol.shops.product_reviews.list` is now `trendyol.list.shop_product_reviews`). */
+export type TrendyolShopsProductReviewsListParams = TrendyolListShopProductReviewsParams;
+
+/** @deprecated The previous name of CryptoHistorySupplyParams (`crypto.supply.history` is now `crypto.history.supply`). */
+export type CryptoSupplyHistoryParams = CryptoHistorySupplyParams;
+
+/** @deprecated The previous name of PolymarketListSportsParams (`polymarket.sports.list` is now `polymarket.list.sports`). */
+export type PolymarketSportsListParams = PolymarketListSportsParams;
+
+/** @deprecated The previous name of GithubListMcpServersParams (`github.mcp_servers.list` is now `github.list.mcp_servers`). */
+export type GithubMcpServersListParams = GithubListMcpServersParams;
+
+/** @deprecated The previous name of XTrendingPostsParams (`x.posts.trending` is now `x.trending.posts`). */
+export type XPostsTrendingParams = XTrendingPostsParams;
+
+/** @deprecated The previous name of Alibaba1688ListCustomMadeCategoriesParams (`alibaba_1688.custom.categories.list` is now `alibaba_1688.list.custom_made_categories`). */
+export type Alibaba1688CustomCategoriesListParams = Alibaba1688ListCustomMadeCategoriesParams;
+
+/** @deprecated The previous name of Alibaba1688ListCustomMadeProductsParams (`alibaba_1688.custom.products.list` is now `alibaba_1688.list.custom_made_products`). */
+export type Alibaba1688CustomProductsListParams = Alibaba1688ListCustomMadeProductsParams;
+
+/** @deprecated The previous name of BilibiliListBangumiReviewsParams (`bilibili.bangumi.reviews.list` is now `bilibili.list.bangumi_reviews`). */
+export type BilibiliBangumiReviewsListParams = BilibiliListBangumiReviewsParams;
+
+/** @deprecated The previous name of BilibiliListBangumiScheduleParams (`bilibili.bangumi.schedule.list` is now `bilibili.list.bangumi_schedule`). */
+export type BilibiliBangumiScheduleListParams = BilibiliListBangumiScheduleParams;
+
+/** @deprecated The previous name of BilibiliTrendingMangaParams (`bilibili.manga.trending` is now `bilibili.trending.manga`). */
+export type BilibiliMangaTrendingParams = BilibiliTrendingMangaParams;
+
+/** @deprecated The previous name of BilibiliListTopicPostsParams (`bilibili.topics.posts.list` is now `bilibili.list.topic_posts`). */
+export type BilibiliTopicsPostsListParams = BilibiliListTopicPostsParams;
+
+/** @deprecated The previous name of IqiyiTrendingTitlesParams (`iqiyi.titles.trending` is now `iqiyi.trending.titles`). */
+export type IqiyiTitlesTrendingParams = IqiyiTrendingTitlesParams;
+
+/** @deprecated The previous name of ZhuanzhuanListModelDealsParams (`zhuanzhuan.models.deals.list` is now `zhuanzhuan.list.model_deals`). */
+export type ZhuanzhuanModelsDealsListParams = ZhuanzhuanListModelDealsParams;
+
+/** @deprecated The previous name of ZhuanzhuanListModelInspectionsParams (`zhuanzhuan.models.inspections.list` is now `zhuanzhuan.list.model_inspections`). */
+export type ZhuanzhuanModelsInspectionsListParams = ZhuanzhuanListModelInspectionsParams;
+
+/** @deprecated The previous name of ZhuanzhuanListTradeInDealsParams (`zhuanzhuan.trade_in.deals.list` is now `zhuanzhuan.list.trade_in_deals`). */
+export type ZhuanzhuanTradeInDealsListParams = ZhuanzhuanListTradeInDealsParams;
+
+/** @deprecated The previous name of ZhuanzhuanListTradeInMarketParams (`zhuanzhuan.trade_in.market.list` is now `zhuanzhuan.list.trade_in_market`). */
+export type ZhuanzhuanTradeInMarketListParams = ZhuanzhuanListTradeInMarketParams;
+
+/** @deprecated The previous name of ZhuanzhuanListTradeInPricesParams (`zhuanzhuan.trade_in.prices.list` is now `zhuanzhuan.list.trade_in_prices`). */
+export type ZhuanzhuanTradeInPricesListParams = ZhuanzhuanListTradeInPricesParams;
+
+/** @deprecated The previous name of ZhuanzhuanGetTradeInQuoteParams (`zhuanzhuan.trade_in.quote.get` is now `zhuanzhuan.get.trade_in_quote`). */
+export type ZhuanzhuanTradeInQuoteGetParams = ZhuanzhuanGetTradeInQuoteParams;
+
+/** @deprecated The previous name of ZhuanzhuanTrendingTradeInModelsParams (`zhuanzhuan.trade_in.models.trending` is now `zhuanzhuan.trending.trade_in_models`). */
+export type ZhuanzhuanTradeInModelsTrendingParams = ZhuanzhuanTrendingTradeInModelsParams;
+
+/** @deprecated The previous name of ZhuanzhuanListTradeInDefectsParams (`zhuanzhuan.trade_in.defects.list` is now `zhuanzhuan.list.trade_in_defects`). */
+export type ZhuanzhuanTradeInDefectsListParams = ZhuanzhuanListTradeInDefectsParams;
+
+/** @deprecated The previous name of WechatMpSearchArticlesParams (`wechat_mp.articles.search` is now `wechat_mp.search.articles`). */
+export type WechatMpArticlesSearchParams = WechatMpSearchArticlesParams;

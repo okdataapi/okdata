@@ -201,3 +201,6 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [Flickr 照片搜索](https://okdata.online/zh/apis/flickr/photos/search/)：$0.005/次 · 每页约 25 条帖子
 - [Flickr 账号照片](https://okdata.online/zh/apis/flickr/users/photos/list/)：$0.005/次 · 每页约 25 条帖子
+- [Flickr 标签照片](https://okdata.online/zh/apis/flickr/tags/photos/list/)：$0.022/次 · 每页约 20 条帖子
+- [Flickr 群组照片池](https://okdata.online/zh/apis/flickr/groups/photos/list/)：$0.022/次 · 每页约 20 条帖子
+- [Flickr 群组讨论](https://okdata.online/zh/apis/flickr/groups/discussions/list/)：$0.035/次 · 每页约 20 条帖子

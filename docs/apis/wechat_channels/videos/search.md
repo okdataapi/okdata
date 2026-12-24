@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/wechat_channels/videos/search/
 
 - **Endpoint**: `GET /v1/wechat_channels/search/videos`
 - **ID**: `wechat_channels.search.videos`
-- **Price**: $0.022 per call · about 10 videos per page
+- **Price**: $0.095 per call · about 10 videos per page
 - **Returns**: a page of about 10 videos (`data.items`, Post objects)
 - **Status**: preview
 - **Good for**: Content research, Competitor monitoring
 
 ## Price
 
-One call costs $0.022 and returns one page of about 10 videos. Collecting 1,000 videos takes about 100 calls, $2.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.095 and returns one page of about 10 videos. Collecting 1,000 videos takes about 100 calls, $9.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -167,9 +167,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "wechat_channels.search.videos",
     "result_status": "complete",
     "billing": {
-      "amount": "0.022",
+      "amount": "0.095",
       "currency": "USD",
-      "balance_after": "9.978"
+      "balance_after": "9.905"
     },
     "unavailable": {
       "metrics.likes": "capability",
@@ -194,11 +194,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the WeChat Channels video search API cost?
 
-One call costs $0.022 and returns one page of about 10 videos. Collecting 1,000 videos takes about 100 calls, $2.20 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.095 and returns one page of about 10 videos. Collecting 1,000 videos takes about 100 calls, $9.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.022.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.095.
 
 ### Do I need a WeChat Channels account, cookies or a QR login?
 

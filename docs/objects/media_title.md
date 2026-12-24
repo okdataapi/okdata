@@ -65,3 +65,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Bilibili anime or series](https://okdata.online/apis/bilibili/bangumi/get/) (`bilibili.get.bangumi`): $0.0025 per call
 - [iQIYI International title search](https://okdata.online/apis/iqiyi/titles/search/) (`iqiyi.search.titles`): $0.0035 per call · about 10 results per page
 - [Hongguo performer's series](https://okdata.online/apis/hongguo/performers/series/list/) (`hongguo.list.performer_series`): $0.016 per call · about 70 results per page
+- [Bilibili anime schedule](https://okdata.online/apis/bilibili/bangumi/schedule/list/) (`bilibili.list.bangumi_schedule`): $0.095 per call · about 50 results per page
+- [Bilibili Manga charts](https://okdata.online/apis/bilibili/manga/trending/) (`bilibili.trending.manga`): $0.095 per call · about 50 results per page
+- [iQIYI hot lists](https://okdata.online/apis/iqiyi/titles/trending/) (`iqiyi.trending.titles`): $0.045 per call · about 20 results per page

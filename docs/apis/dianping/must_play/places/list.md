@@ -1,6 +1,6 @@
 # Dianping Must-Play List API
 
-> Every place on Dianping's Must-Play List (必玩榜) for one city and year (sights, attractions, malls and other places to go), in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos.
+> Every place on Dianping's Must-Play List (必玩榜) for one city and year (sights, attractions, malls and other places to go), in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos.
 
 Canonical page: https://okdata.online/apis/dianping/must_play/places/list/
 

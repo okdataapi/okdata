@@ -1,8 +1,8 @@
 {
-  "revision": "4f18e640a2549969",
-  "priceBook": "a85fe0e5edaa6edd",
+  "revision": "03e507c23fd36e49",
+  "priceBook": "bd19dc558e26fe4e",
   "prices": {
-    "version": "a85fe0e5edaa6edd",
+    "version": "bd19dc558e26fe4e",
     "effectiveAt": null,
     "currency": "USD"
   },
@@ -88,8 +88,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "Posts, accounts, search and trends.",
-        "zh": "帖子、账号、搜索和趋势。"
+        "en": "Posts, accounts, search and trends, and boards of the top accounts and the most viewed posts of the week.",
+        "zh": "帖子、账号、搜索和趋势，以及热门账号榜和一周浏览量最高的帖子榜。"
       }
     },
     {
@@ -100,8 +100,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "Videos, comments and transcripts.",
-        "zh": "视频、评论和字幕。"
+        "en": "Videos, comments and transcripts, the games most watched live and their streams, and YouTube Music charts and new releases.",
+        "zh": "视频、评论和字幕，直播观看最多的游戏及其直播，以及 YouTube Music 排行榜和新发行。"
       }
     },
     {
@@ -268,8 +268,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "The photo-sharing community of photographers worldwide: photo search, a photo with its views, faves, tags and license, and an account's public photos.",
-        "zh": "全球摄影爱好者的照片分享社区：照片搜索、带浏览数、收藏数、标签和版权协议的照片详情，以及账号公开发布的照片。"
+        "en": "The photo-sharing community of photographers worldwide: photo search, a photo with its views, faves, tags and license, an account's public photos, the newest photos with a tag, and a group's photo pool and discussions.",
+        "zh": "全球摄影爱好者的照片分享社区：照片搜索、带浏览数、收藏数、标签和版权协议的照片详情、账号公开发布的照片、标签下的最新照片，以及群组的照片池和讨论。"
       }
     },
     {
@@ -280,8 +280,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "Product search, details, reviews and Best Sellers lists, in 22 Amazon stores.",
-        "zh": "22 个国家站点的商品搜索、详情、评论和畅销榜。"
+        "en": "Product search, details, reviews and Best Sellers lists in 22 Amazon stores, and Today's Deals in 18.",
+        "zh": "22 个国家站点的商品搜索、详情、评论和畅销榜，以及 18 个站点的今日特价。"
       }
     },
     {
@@ -532,8 +532,8 @@
       },
       "region": "cn",
       "summary": {
-        "en": "Chinese long-video platform: video search with heat, likes and comments.",
-        "zh": "国内长视频平台：视频搜索，带热度、点赞和评论。"
+        "en": "Chinese long-video platform: video search with heat, likes and comments, and the hot lists by category with each title's heat.",
+        "zh": "国内长视频平台：视频搜索，带热度、点赞和评论；分类热榜，带每部作品的热度。"
       }
     },
     {
@@ -700,8 +700,8 @@
       },
       "region": "cn",
       "summary": {
-        "en": "China's second-hand marketplace for phones and electronics, with official inspection and trade-in: inspected listings and their reports, sellers' pages, a model's resale prices and buyer reviews, trade-in quotes and the gold trade-in price.",
-        "zh": "国内二手手机数码交易和回收平台：官方验机商品和验机报告、卖家主页、机型二手行情和买家评价、回收估价和黄金回收价。"
+        "en": "China's second-hand marketplace for phones and electronics, with official inspection and trade-in: inspected listings and their reports, sellers' pages, a model's resale prices, buyer reviews, latest purchases and inspection records, trade-in quotes, the trade-in market and price table, completed trade-ins, the most traded-in models, the faults that lower a price, and the gold trade-in price.",
+        "zh": "国内二手手机数码交易和回收平台：官方验机商品和验机报告、卖家主页、机型二手行情、买家评价、成交记录和验机记录、回收估价、回收行情和价目表、回收成交记录、回收热门机型、压价瑕疵和黄金回收价。"
       }
     },
     {
@@ -940,8 +940,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "Public code repositories: repository details, an account's repositories, trending repositories, issues and pull requests, issue search and comments.",
-        "zh": "公开代码仓库：仓库详情、账号的仓库、热门仓库、Issue 和 Pull Request、Issue 搜索和评论。"
+        "en": "Public code repositories: repository details, an account's repositories, trending repositories, issues and pull requests, issue search and comments, and the MCP servers in GitHub's MCP registry.",
+        "zh": "公开代码仓库：仓库详情、账号的仓库、热门仓库、Issue 和 Pull Request、Issue 搜索和评论，以及 GitHub MCP 注册表里的 MCP 服务。"
       }
     },
     {
@@ -1348,8 +1348,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "Tokens: a token's price now and its recent price history, the top 20 tokens by market value, 24-hour traded value or change (all tokens or a category such as AI, DeFi, layer 1, layer 2 or meme), a token's supply, the exchanges that list it, and crypto news from 13 outlets.",
-        "zh": "加密货币：代币的现价和近期价格走势，按市值、24 小时成交额或涨跌排的前 20 名代币（可看全部或 AI、DeFi、公链、二层网络、Meme 等分类），代币的供应量、上线的交易所，以及 13 家加密媒体的新闻。"
+        "en": "Tokens: a token's price now and its recent price history, the top 20 tokens by market value, 24-hour traded value or change (all tokens or a category such as AI, DeFi, layer 1, layer 2 or meme), a token's supply today and day by day, the exchanges that list it, and crypto news from 13 outlets.",
+        "zh": "加密货币：代币的现价和近期价格走势，按市值、24 小时成交额或涨跌排的前 20 名代币（可看全部或 AI、DeFi、公链、二层网络、Meme 等分类），代币今天和每天的流通量、上线的交易所，以及 13 家加密媒体的新闻。"
       }
     },
     {
@@ -1360,8 +1360,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "The prediction market: events and markets with the price of each outcome (the chance the market gives it), traded value and liquidity, and a market's latest trades. Who traded is never given.",
-        "zh": "预测市场：事件和市场及每个结果的价格（市场给出的概率）、成交额和流动性，以及某个市场的最新成交。不提供交易者信息。"
+        "en": "The prediction market: events and markets with the price of each outcome (the chance the market gives it), traded value and liquidity, a market's latest trades, and every sport and league it has markets on. Who traded is never given.",
+        "zh": "预测市场：事件和市场及每个结果的价格（市场给出的概率）、成交额和流动性、某个市场的最新成交，以及有市场的全部体育项目和联赛。不提供交易者信息。"
       }
     },
     {
@@ -1372,8 +1372,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "One of Indonesia's biggest marketplaces: product search with prices and units sold, a product's details, reviews and rating breakdown, a store's profile, ratings, shelves and products, and the category tree.",
-        "zh": "印尼头部电商平台之一：商品搜索（含价格和销量）、商品详情、评价和评分分布，店铺资料、评分、货架和在售商品，以及类目树。"
+        "en": "One of Indonesia's biggest marketplaces: product search with prices and units sold, a product's details, reviews and rating breakdown, a store's profile, ratings, shelves and products, the category tree, and today's deals.",
+        "zh": "印尼头部电商平台之一：商品搜索（含价格和销量）、商品详情、评价和评分分布，店铺资料、评分、货架和在售商品、类目树，以及今日促销。"
       }
     },
     {
@@ -1384,8 +1384,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "Turkey's biggest marketplace: product search, a product's details and every seller's offer for it, reviews, the search filters for a word, a store's profile and products, a category's or brand's best sellers, and the trending searches.",
-        "zh": "土耳其最大的电商平台：商品搜索、商品详情及各卖家报价、评价、搜索词的筛选项、店铺资料和在售商品、类目或品牌的畅销商品，以及热搜词。"
+        "en": "Turkey's biggest marketplace: product search, a product's details and every seller's offer for it, reviews, what buyers also bought, the search filters for a word, a store's profile, products and every review of them, a category's or brand's best sellers, a category's top 100, and the trending searches.",
+        "zh": "土耳其最大的电商平台：商品搜索、商品详情及各卖家报价、评价、买了又买、搜索词的筛选项、店铺资料、在售商品及全店评价、类目或品牌的畅销商品、类目榜前 100，以及热搜词。"
       }
     },
     {
@@ -1504,8 +1504,8 @@
       },
       "region": "global",
       "summary": {
-        "en": "The video platform on the LBRY network: a tag's videos, video search, what is trending and one channel's uploads, with views, length, languages and tags.",
-        "zh": "基于 LBRY 网络的视频平台：标签下的视频、视频搜索、热门视频和某个频道的上传，带播放量、时长、语言和标签。"
+        "en": "The video platform on the LBRY network: a tag's or a category's videos, video search, what is trending, one channel's uploads, one video and the videos related to it, channel search and the channels live now, with views, length, languages and tags.",
+        "zh": "基于 LBRY 网络的视频平台：标签或分类下的视频、视频搜索、热门视频、某个频道的上传、单个视频及其相关视频、频道搜索和正在直播的频道，带播放量、时长、语言和标签。"
       }
     },
     {
@@ -1554,6 +1554,30 @@
       "summary": {
         "en": "The social network for short posts: one post by its link, with its text, author, time, likes, reposts, replies and pictures.",
         "zh": "以短帖为主的社交网络：按链接取单条帖子，带内容、作者、时间、点赞数、转发数、回复数和图片。"
+      }
+    },
+    {
+      "id": "kalshi",
+      "name": {
+        "en": "Kalshi",
+        "zh": "Kalshi"
+      },
+      "region": "global",
+      "summary": {
+        "en": "The US-regulated prediction market: a market's price history in minute, hourly or daily bars, with the Yes bid and ask, the volume traded and open interest. Who traded is never given.",
+        "zh": "美国受监管的预测市场：某个市场按分钟、小时或天的价格走势，带 Yes 买卖价、成交量和未平仓量。不提供交易者信息。"
+      }
+    },
+    {
+      "id": "eventbrite",
+      "name": {
+        "en": "Eventbrite",
+        "zh": "Eventbrite"
+      },
+      "region": "global",
+      "summary": {
+        "en": "The ticketing site for live events: the popular organizers in a city, an organizer's page with how many events it has hosted and its followers, and its events with dates, venues and ticket status.",
+        "zh": "活动票务平台：某个城市的热门主办方、主办方主页（办过多少场活动、粉丝数），以及它的活动（日期、场地和售票状态）。"
       }
     },
     {
@@ -2858,7 +2882,7 @@
       "role": null,
       "oneOf": [],
       "cursorTtlSeconds": 86400,
-      "snapshotSeconds": 600,
+      "snapshotSeconds": 1800,
       "paused": false,
       "id": "xiaohongshu.list.trends",
       "platform": "xiaohongshu",
@@ -12211,9 +12235,9 @@
       "post": false,
       "batchMax": null,
       "status": "preview",
-      "maxCharge": "0.022",
+      "maxCharge": "0.095",
       "minimum": null,
-      "chargeWhenEmpty": "0.022",
+      "chargeWhenEmpty": "0.095",
       "chargeWhenNotFound": "0",
       "short": {
         "en": "WeChat Channels video search",
@@ -12236,7 +12260,7 @@
       "list": true,
       "pageSize": 10,
       "unit": "call",
-      "price": "0.022",
+      "price": "0.095",
       "title": {
         "en": "WeChat Channels video search",
         "zh": "视频号视频搜索"
@@ -20244,9 +20268,9 @@
       "post": false,
       "batchMax": null,
       "status": "preview",
-      "maxCharge": "0.022",
+      "maxCharge": "0.095",
       "minimum": null,
-      "chargeWhenEmpty": "0.022",
+      "chargeWhenEmpty": "0.095",
       "chargeWhenNotFound": "0",
       "short": {
         "en": "WeChat Search articles and videos",
@@ -20277,7 +20301,7 @@
       "list": true,
       "pageSize": 20,
       "unit": "call",
-      "price": "0.022",
+      "price": "0.095",
       "title": {
         "en": "WeChat Search articles and videos",
         "zh": "微信搜一搜综合搜索"
@@ -53558,7 +53582,7 @@
       "oneOf": [],
       "cursorTtlSeconds": null,
       "snapshotSeconds": null,
-      "paused": true,
+      "paused": false,
       "id": "douyin.notes.text.get",
       "platform": "douyin",
       "object": "media_text",
@@ -53578,7 +53602,7 @@
           "name": "id",
           "type": "string",
           "required": true,
-          "example": "7438206207434411264",
+          "example": "7722341924447140593",
           "description": {
             "en": "The post ID (aweme_id): the digits in a douyin.com/video/<id> or /note/<id> link.",
             "zh": "作品 ID（aweme_id）：douyin.com/video/<id> 或 /note/<id> 链接里的数字。"
@@ -90463,8 +90487,8 @@
         "zh": "大众点评店铺详情"
       },
       "summary": {
-        "en": "One Dianping shop by ID or link: name, category, rating out of 5, average spend per person, whether it is open now, coordinates (GCJ-02, the system Chinese maps use) and a photo; ext has the taste, environment and service scores, opening hours, the ranking it is on (its rank_key goes to dianping.list.ranking_shops), photo, video and deal counts, the dishes people recommend, the menu pictures and its branches. Dianping hides the address and phone from visitors.",
-        "zh": "按 ID 或链接取一家大众点评店铺：店名、品类、5 分制评分、人均消费、当前是否营业、坐标（GCJ-02，国内地图用的坐标系）和门头图；ext 里有口味、环境、服务分，营业时间，所在榜单（rank_key 可传给 dianping.list.ranking_shops），图片、视频和团购数，推荐菜，菜单图片和分店。点评不向访客显示地址和电话。"
+        "en": "One Dianping shop by ID or link: name, category, rating out of 5, average spend per person, coordinates (GCJ-02, the system Chinese maps use) and a photo; ext has the opening hours and the menu pictures. These come only when the shop's page shows them: whether it is open now and, in ext, the taste, environment and service scores, the ranking it is on (its rank_key goes to dianping.list.ranking_shops), photo, video and deal counts, the dishes people recommend and its branches.",
+        "zh": "按 ID 或链接取一家大众点评店铺：店名、品类、5 分制评分、人均消费、坐标（GCJ-02，国内地图用的坐标系）和门头图；ext 里有营业时间和菜单图片。以下几项要店铺页面上有才会返回：当前是否营业，以及 ext 里的口味、环境、服务分，所在榜单（rank_key 可传给 dianping.list.ranking_shops），图片、视频和团购数，推荐菜和分店。"
       },
       "params": [
         {
@@ -90681,8 +90705,8 @@
         "zh": "大众点评必吃榜"
       },
       "summary": {
-        "en": "Every restaurant on Dianping's Must-Eat List (必吃榜) for one city and year, in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos. Overseas cities also give the average spend in local money.",
-        "zh": "某个城市某一年大众点评必吃榜上的全部餐厅，一次返回：店名、链接、品类、5 分制评分、人均消费、所在商圈和上榜理由；ext 里有星级、附近地标、上榜年数、标签和图片。海外城市还有当地货币的人均。"
+        "en": "Every restaurant on Dianping's Must-Eat List (必吃榜) for one city and year, in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos. The average spend is in yuan, abroad too; in cities abroad, ext on up to the first 10 restaurants also gives it in local currency (local_avg_price, with local_currency such as JPY or GBP).",
+        "zh": "某个城市某一年大众点评必吃榜上的全部餐厅，一次返回：店名、链接、品类、5 分制评分、人均消费和上榜理由；ext 里有星级、所在商圈、附近地标、上榜年数、标签和图片。人均是人民币，海外城市也一样；海外城市排在最前面的至多 10 家餐厅，ext 里另有当地货币的人均（local_avg_price，币种见 local_currency，如 JPY、GBP）。"
       },
       "params": [
         {
@@ -90790,8 +90814,8 @@
         "zh": "大众点评必吃榜城市"
       },
       "summary": {
-        "en": "The cities, at home and abroad, that have a Dianping Must-Eat List in one year, in one answer: the city ID to pass as city_id to dianping.list.must_eat_shops and the name; ext has the pinyin, how many restaurants made the list and whether the city is new or hot on it.",
-        "zh": "某一年有大众点评必吃榜的国内外城市，一次返回：城市 ID（作为 city_id 传给 dianping.list.must_eat_shops）和城市名；ext 里有拼音、上榜餐厅数，以及是否新上榜城市或热门城市。"
+        "en": "The cities, at home and abroad, that have a Dianping Must-Eat List in one year, in one answer: the city ID to pass as city_id to dianping.list.must_eat_shops and the name; ext has the pinyin, how many restaurants made the list and whether the city is new or hot on it. For 2025 there are only the cities and their restaurant counts: dianping.list.must_eat_shops has no 2025 list.",
+        "zh": "某一年有大众点评必吃榜的国内外城市，一次返回：城市 ID（作为 city_id 传给 dianping.list.must_eat_shops）和城市名；ext 里有拼音、上榜餐厅数，以及是否新上榜城市或热门城市。2025 年只有城市和上榜家数，dianping.list.must_eat_shops 没有 2025 年的榜单。"
       },
       "params": [
         {
@@ -90891,8 +90915,8 @@
         "zh": "大众点评必玩榜"
       },
       "summary": {
-        "en": "Every place on Dianping's Must-Play List (必玩榜) for one city and year (sights, attractions, malls and other places to go), in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos.",
-        "zh": "某个城市某一年大众点评必玩榜上的全部地点（景点、游玩场所、商场等），一次返回：店名、链接、品类、5 分制评分、人均消费、所在商圈和上榜理由；ext 里有星级、附近地标、上榜年数、标签和图片。"
+        "en": "Every place on Dianping's Must-Play List (必玩榜) for one city and year (sights, attractions, malls and other places to go), in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos.",
+        "zh": "某个城市某一年大众点评必玩榜上的全部地点（景点、游玩场所、商场等），一次返回：店名、链接、品类、5 分制评分、人均消费和上榜理由；ext 里有星级、所在商圈、附近地标、上榜年数、标签和图片。"
       },
       "params": [
         {
@@ -91099,8 +91123,8 @@
         "zh": "大众点评必住榜"
       },
       "summary": {
-        "en": "Every hotel on Dianping's Must-Stay List (必住榜, 2021, the list's only edition) for one city, in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos. dianping.get.shop usually cannot open these hotels' pages.",
-        "zh": "某个城市大众点评必住榜（2021 年，目前唯一一期）上的全部酒店，一次返回：店名、链接、品类、5 分制评分、人均消费、所在商圈和上榜理由；ext 里有星级、附近地标、上榜年数、标签和图片。这些酒店的详情页 dianping.get.shop 一般打不开。"
+        "en": "Every hotel on Dianping's Must-Stay List (必住榜, 2021, the list's only edition) for one city, in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos. dianping.get.shop usually cannot open these hotels' pages.",
+        "zh": "某个城市大众点评必住榜（2021 年，目前唯一一期）上的全部酒店，一次返回：店名、链接、品类、5 分制评分、人均消费和上榜理由；ext 里有星级、所在商圈、附近地标、上榜年数、标签和图片。这些酒店的详情页 dianping.get.shop 一般打不开。"
       },
       "params": [
         {
@@ -91279,8 +91303,8 @@
         "zh": "大众点评热门榜"
       },
       "summary": {
-        "en": "One Dianping hot ranking (热门榜: a city's, district's or neighborhood's top places of one kind, such as the most checked-in hotpot in a district), 18 shops a page in ranking order: name, link, category, rating out of 5, average spend, neighborhood and the reason it is there; ext has what the ranking counts (such as check-ins in the last 7 days), how many saved the shop and whether it has closed.",
-        "zh": "大众点评的一个热门榜（某个城市、区或商圈里某类店的排行，比如某区打卡最多的火锅），按名次每页 18 家：店名、链接、品类、5 分制评分、人均、商圈和上榜理由；ext 里有榜单依据（比如近 7 天打卡人数）、收藏数和是否已歇业。"
+        "en": "One Dianping hot ranking (热门榜: a city's, district's or neighborhood's top places of one kind, such as the most checked-in hotpot in a district), 18 shops a page in ranking order: name, link, category, rating out of 5, average spend and the reason it is there; ext has the neighborhood, what the ranking counts (such as check-ins in the last 7 days), how many saved the shop and whether it has closed.",
+        "zh": "大众点评的一个热门榜（某个城市、区或商圈里某类店的排行，比如某区打卡最多的火锅），按名次每页 18 家：店名、链接、品类、5 分制评分、人均和上榜理由；ext 里有商圈、榜单依据（比如近 7 天打卡人数）、收藏数和是否已歇业。"
       },
       "params": [
         {
@@ -91986,8 +92010,8 @@
         "zh": "美团必吃榜"
       },
       "summary": {
-        "en": "This year's Must-Eat List as Meituan shows it for one city, with Meituan's shop IDs, in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos. Only the first 10 or so rows carry the name and figures; the rest carry the shop ID and link, which meituan.get.shop reads. dianping.list.must_eat_shops has the full rows with Dianping's IDs.",
-        "zh": "美团上某个城市今年的必吃榜（美团店铺 ID），一次返回：店名、链接、品类、5 分制评分、人均消费、所在商圈和上榜理由；ext 里有星级、附近地标、上榜年数、标签和图片。只有前 10 家左右带店名和各项数据，其余只有店铺 ID 和链接，可用 meituan.get.shop 查详情。完整数据（大众点评店铺 ID）见 dianping.list.must_eat_shops。"
+        "en": "This year's Must-Eat List as Meituan shows it for one city, with Meituan's shop IDs, in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos. Only the first 10 or so rows carry the name and figures; the rest carry the shop ID and link, which meituan.get.shop reads. dianping.list.must_eat_shops has the full rows with Dianping's IDs.",
+        "zh": "美团上某个城市今年的必吃榜（美团店铺 ID），一次返回：店名、链接、品类、5 分制评分、人均消费和上榜理由；ext 里有星级、所在商圈、附近地标、上榜年数、标签和图片。只有前 10 家左右带店名和各项数据，其余只有店铺 ID 和链接，可用 meituan.get.shop 查详情。完整数据（大众点评店铺 ID）见 dianping.list.must_eat_shops。"
       },
       "params": [
         {
@@ -92164,8 +92188,8 @@
         "zh": "美团必玩榜"
       },
       "summary": {
-        "en": "This year's Must-Play List as Meituan shows it for one city (sights, attractions, venues, malls and restaurants), with Meituan's shop IDs, in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos. Only the first 5 or so rows carry the name and figures; the rest carry the shop ID and link, which meituan.get.shop reads.",
-        "zh": "美团上某个城市今年的必玩榜（景点、游玩场所、商场和餐厅，美团店铺 ID），一次返回：店名、链接、品类、5 分制评分、人均消费、所在商圈和上榜理由；ext 里有星级、附近地标、上榜年数、标签和图片。只有前 5 家左右带店名和各项数据，其余只有店铺 ID 和链接，可用 meituan.get.shop 查详情。"
+        "en": "This year's Must-Play List as Meituan shows it for one city (sights, attractions, venues, malls and restaurants), with Meituan's shop IDs, in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos. Only the first 5 or so rows carry the name and figures; the rest carry the shop ID and link, which meituan.get.shop reads.",
+        "zh": "美团上某个城市今年的必玩榜（景点、游玩场所、商场和餐厅，美团店铺 ID），一次返回：店名、链接、品类、5 分制评分、人均消费和上榜理由；ext 里有星级、所在商圈、附近地标、上榜年数、标签和图片。只有前 5 家左右带店名和各项数据，其余只有店铺 ID 和链接，可用 meituan.get.shop 查详情。"
       },
       "params": [
         {
@@ -134379,6 +134403,4694 @@
         "shopee.shops.categories.list"
       ],
       "path": "/v1/shopee/list/shop_categories"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0025",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Amazon Today's Deals",
+        "zh": "亚马逊今日特价"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "amazon deals api",
+          "amazon todays deals",
+          "amazon lightning deals",
+          "amazon discounts today"
+        ],
+        "zh": [
+          "亚马逊特价",
+          "亚马逊秒杀",
+          "亚马逊今日折扣",
+          "亚马逊促销商品"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "amazon.list.deals",
+      "platform": "amazon",
+      "object": "product",
+      "list": true,
+      "pageSize": 30,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Amazon Today's Deals",
+        "zh": "亚马逊今日特价"
+      },
+      "summary": {
+        "en": "The first 30 products on an Amazon store's Today's Deals page, in Amazon's order, for all departments or one, in one answer: the deal price and the crossed-out list price, the discount in percent and the badges Amazon shows (ext.discount_percent, ext.discount_label, ext.deal_label), brand, rating, number of ratings, whether it is in stock, and the photo. Where the page shows them, when the deal ends (ext.ends_at) and how much of a lightning deal is claimed (ext.claimed_percent).",
+        "zh": "亚马逊某个站点「今日特价」页面上的前 30 件商品，按亚马逊的顺序，可看全部大类或其中一个，一次返回：特价和划线原价、折扣百分比和亚马逊显示的标签（ext.discount_percent、ext.discount_label、ext.deal_label）、品牌、星级、评分数、是否有货和商品图。页面上有显示时，还有特价截止时间（ext.ends_at）和秒杀已抢百分比（ext.claimed_percent）。"
+      },
+      "params": [
+        {
+          "name": "country",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "US",
+            "GB",
+            "DE",
+            "NL",
+            "BE",
+            "PL",
+            "SE",
+            "IE",
+            "CA",
+            "MX",
+            "BR",
+            "AU",
+            "JP",
+            "IN",
+            "SG",
+            "AE",
+            "SA",
+            "TR"
+          ],
+          "default": "US",
+          "description": {
+            "en": "The Amazon store, by country: US (amazon.com, the default), GB (amazon.co.uk), DE, JP and 14 more. Prices come in that store's currency.",
+            "zh": "哪个国家的亚马逊站：US（amazon.com，默认）、GB（英国站）、DE、JP 等共 18 个站。价格是该站点的币种。"
+          }
+        },
+        {
+          "name": "category",
+          "type": "string",
+          "required": false,
+          "example": "493964",
+          "description": {
+            "en": "One department's deals, by its ID: on amazon.com 493964 is electronics, 1063498 home and kitchen, 3760931 health and household, 11055981 beauty and 165795011 toys. All departments when left out; an ID that is not a deals department gives an empty list.",
+            "zh": "只看一个大类的特价，填大类 ID：amazon.com 上 493964 是电子产品，1063498 家居厨房，3760931 健康家居，11055981 美妆，165795011 玩具。不填为全部大类；不是特价大类的 ID 返回空列表。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "amazon.deals.list"
+      ],
+      "path": "/v1/amazon/list/deals"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.022",
+      "minimum": null,
+      "chargeWhenEmpty": "0.022",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Flickr photos by tag",
+        "zh": "Flickr 标签照片"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "flickr tag api",
+          "flickr photos by tag",
+          "flickr hashtag photos"
+        ],
+        "zh": [
+          "Flickr 标签",
+          "Flickr 标签照片",
+          "Flickr 最新照片"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "flickr.list.tag_photos",
+      "platform": "flickr",
+      "object": "post",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.022",
+      "title": {
+        "en": "Flickr photos by tag",
+        "zh": "Flickr 标签照片"
+      },
+      "summary": {
+        "en": "The 20 newest public Flickr photos with a tag, or with every one of several, in one answer: title, description, tags, the large image (ext.thumbnail_url for the square thumbnail), upload time, when it was taken (ext.taken_at, the camera's local time) and the account that posted it: its ID, the name in its links (author.username, what flickr.list.user_photos takes) and its screen name (author.name). There is no next page.",
+        "zh": "Flickr 上带某个标签的最新 20 张公开照片，也可以给几个标签（同时带这几个），一次返回：标题、简介、标签、大图（ext.thumbnail_url 为方形缩略图）、上传时间、拍摄时间（ext.taken_at，相机里的当地时间），以及发布账号的 ID、链接里的名称（author.username，即 flickr.list.user_photos 的参数）和显示名（author.name）。没有下一页。"
+      },
+      "params": [
+        {
+          "name": "tag",
+          "type": "string",
+          "required": true,
+          "example": "sunset",
+          "description": {
+            "en": "One tag, such as sunset, or up to 10 separated by commas: then only photos with all of them.",
+            "zh": "一个标签，如 sunset，或用逗号分隔的最多 10 个标签：这时只取同时带这些标签的照片。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "flickr.tags.photos.list"
+      ],
+      "path": "/v1/flickr/list/tag_photos"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.022",
+      "minimum": null,
+      "chargeWhenEmpty": "0.022",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "A Flickr group's photo pool",
+        "zh": "Flickr 群组照片池"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "flickr group pool",
+          "flickr group photos"
+        ],
+        "zh": [
+          "Flickr 群组",
+          "Flickr 群组照片"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "flickr.list.group_photos",
+      "platform": "flickr",
+      "object": "post",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.022",
+      "title": {
+        "en": "A Flickr group's photo pool",
+        "zh": "Flickr 群组照片池"
+      },
+      "summary": {
+        "en": "The 20 photos most recently added to a Flickr group's pool, in one answer: title, description, tags, the large image (ext.thumbnail_url for the square thumbnail), upload time, when it was taken (ext.taken_at, the camera's local time) and the account that posted it: its ID, the name in its links (author.username, what flickr.list.user_photos takes) and its screen name (author.name). There is no next page.",
+        "zh": "最近加入某个 Flickr 群组照片池的 20 张照片，一次返回：标题、简介、标签、大图（ext.thumbnail_url 为方形缩略图）、上传时间、拍摄时间（ext.taken_at，相机里的当地时间），以及发布账号的 ID、链接里的名称（author.username，即 flickr.list.user_photos 的参数）和显示名（author.name）。没有下一页。"
+      },
+      "params": [
+        {
+          "name": "group_id",
+          "type": "string",
+          "required": true,
+          "example": "34427469792@N01",
+          "description": {
+            "en": "The group's ID, such as 34427469792@N01 (FlickrCentral), or a group link with it in (flickr.com/groups/34427469792@N01/). A link with the group's short name instead (flickr.com/groups/central/) can't be read: use the ID.",
+            "zh": "群组 ID，如 34427469792@N01（FlickrCentral），或带这个 ID 的群组链接（flickr.com/groups/34427469792@N01/）。用群组短名的链接（flickr.com/groups/central/）读不出 ID，请填 ID。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research"
+      ],
+      "previousIds": [
+        "flickr.groups.photos.list"
+      ],
+      "path": "/v1/flickr/list/group_photos"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.035",
+      "minimum": null,
+      "chargeWhenEmpty": "0.035",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "A Flickr group's discussions",
+        "zh": "Flickr 群组讨论"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "flickr group discussions",
+          "flickr forum posts"
+        ],
+        "zh": [
+          "Flickr 群组讨论",
+          "Flickr 讨论区"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "flickr.list.group_discussions",
+      "platform": "flickr",
+      "object": "post",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.035",
+      "title": {
+        "en": "A Flickr group's discussions",
+        "zh": "Flickr 群组讨论"
+      },
+      "summary": {
+        "en": "Up to 20 of the newest posts on a Flickr group's discussion board, across its topics, in one answer: the topic it belongs to (title, ext.topic_id), whether it is a reply (ext.reply), the text (the opening of a long post) with emails and phone numbers cut out, the poster's screen name only (author.name), time and link. There is no next page.",
+        "zh": "某个 Flickr 群组讨论区里最新的发言，跨各个话题，一次最多 20 条：所属话题（title、ext.topic_id）、是否为回复（ext.reply）、内容（长帖只有开头，已去掉邮箱和电话）、发言人的显示名（只有 author.name）、时间和链接。没有下一页。"
+      },
+      "params": [
+        {
+          "name": "group_id",
+          "type": "string",
+          "required": true,
+          "example": "34427469792@N01",
+          "description": {
+            "en": "The group's ID, such as 34427469792@N01 (FlickrCentral), or a group link with it in (flickr.com/groups/34427469792@N01/). A link with the group's short name instead (flickr.com/groups/central/) can't be read: use the ID.",
+            "zh": "群组 ID，如 34427469792@N01（FlickrCentral），或带这个 ID 的群组链接（flickr.com/groups/34427469792@N01/）。用群组短名的链接（flickr.com/groups/central/）读不出 ID，请填 ID。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "word-of-mouth",
+        "content-research"
+      ],
+      "previousIds": [
+        "flickr.groups.discussions.list"
+      ],
+      "path": "/v1/flickr/list/group_discussions"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.016",
+      "minimum": null,
+      "chargeWhenEmpty": "0.016",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Kalshi market price history",
+        "zh": "Kalshi 市场价格走势"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "kalshi api",
+          "kalshi price history",
+          "kalshi candlesticks",
+          "prediction market odds history"
+        ],
+        "zh": [
+          "Kalshi 价格走势",
+          "Kalshi K线",
+          "Kalshi 数据",
+          "预测市场概率走势"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "kalshi.history.prices",
+      "platform": "kalshi",
+      "object": "price_point",
+      "list": true,
+      "pageSize": 168,
+      "unit": "call",
+      "price": "0.016",
+      "title": {
+        "en": "Kalshi market price history",
+        "zh": "Kalshi 市场价格走势"
+      },
+      "summary": {
+        "en": "A Kalshi market's price candles, oldest first, in one answer: hourly bars over the last 7 days (the default), minute bars over 24 hours or daily bars over 30 days, or as many hours back as you ask. Each bar's open, high, low and close in US dollars (a Yes contract pays $1, so 0.32 reads as a 32% chance), the volume traded, and in ext the previous close, the open interest and the Yes bid and ask when the bar ended. A bar without trades has no open, high, low or close, but still the bid and ask. Who traded is never given.",
+        "zh": "Kalshi 某个市场的价格 K 线，从早到晚，一次返回：默认最近 7 天的 1 小时线，也可取 24 小时的 1 分钟线或 30 天的日线，或自己设往回看多少小时。每根 K 线的开盘、最高、最低和收盘价（美元；Yes 合约到期最多付 1 美元，0.32 可理解为 32% 的概率）、成交量（volume），ext 里还有上一根的收盘价、未平仓量，以及这根结束时 Yes 的买价和卖价。没有成交的时段没有开高低收，但仍有买卖价。不提供交易者信息。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "KXSB-27-SF",
+          "description": {
+            "en": "The market's ticker as Kalshi writes it, such as KXSB-27-SF (San Francisco to win the 2027 pro football championship).",
+            "zh": "Kalshi 的市场代码（ticker），如 KXSB-27-SF（旧金山赢得 2027 年职业橄榄球总冠军）。"
+          }
+        },
+        {
+          "name": "by",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "1h",
+            "1m",
+            "1d"
+          ],
+          "default": "1h",
+          "description": {
+            "en": "One bar an hour (the default), a minute or a day.",
+            "zh": "每根 K 线的周期：1 小时（默认）、1 分钟或 1 天。"
+          }
+        },
+        {
+          "name": "hours",
+          "type": "integer",
+          "required": false,
+          "example": 168,
+          "description": {
+            "en": "How many hours back, up to 2160 (90 days), or 72 for minute bars. Left out: 24 for minute bars, 168 (7 days) for hourly and 720 (30 days) for daily ones.",
+            "zh": "往回看多少小时，最多 2160（90 天），1 分钟线最多 72。不填时：1 分钟线 24 小时，1 小时线 168（7 天），日线 720（30 天）。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research"
+      ],
+      "previousIds": [
+        "kalshi.prices.history"
+      ],
+      "path": "/v1/kalshi/history/prices"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.028",
+      "minimum": null,
+      "chargeWhenEmpty": "0.028",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Odysee videos by category",
+        "zh": "Odysee 分类视频"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "odysee categories",
+          "odysee category videos",
+          "odysee technology videos"
+        ],
+        "zh": [
+          "Odysee 分类",
+          "Odysee 分类视频"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "odysee.list.category_videos",
+      "platform": "odysee",
+      "object": "post",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.028",
+      "title": {
+        "en": "Odysee videos by category",
+        "zh": "Odysee 分类视频"
+      },
+      "summary": {
+        "en": "Videos from the channels Odysee features in one of its 15 categories (technology, news and politics, gaming, music…), in one of 9 language editions, trending first unless sort says otherwise, 20 a page: title, description, the channel as its @name (what odysee.list.channel_videos takes), reposts, length (ext.duration_seconds), languages, tags, whether it costs money to watch (ext.paid), thumbnail, time and link.",
+        "zh": "Odysee 在 15 个分类（科技、新闻时政、游戏、音乐……）里推荐的频道的视频，可选 9 种语言版本，默认热门在前，每页 20 个：标题、简介、频道的 @名称（即 odysee.list.channel_videos 的参数）、转发数、时长（ext.duration_seconds）、语言、标签、是否付费观看（ext.paid）、封面、时间和链接。"
+      },
+      "params": [
+        {
+          "name": "category",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "technology",
+            "news_and_politics",
+            "gaming",
+            "music",
+            "comedy",
+            "education",
+            "finance",
+            "lifestyle",
+            "pop_culture",
+            "sports",
+            "art",
+            "spirituality",
+            "spooky",
+            "universe",
+            "primary_content"
+          ],
+          "description": {
+            "en": "One of Odysee's 15 categories: technology, news_and_politics, gaming, music, comedy, education, finance, lifestyle, pop_culture, sports, art, spirituality, spooky, universe or primary_content.",
+            "zh": "Odysee 的 15 个分类之一：technology（科技）、news_and_politics（新闻时政）、gaming（游戏）、music（音乐）、comedy（喜剧）、education（教育）、finance（金融）、lifestyle（生活）、pop_culture（流行文化）、sports（体育）、art（艺术）、spirituality（心灵）、spooky（惊悚）、universe（宇宙）或 primary_content。"
+          },
+          "example": "technology"
+        },
+        {
+          "name": "language",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "hi",
+            "zh",
+            "pt"
+          ],
+          "default": "en",
+          "description": {
+            "en": "The category's language edition: en (the default), es, fr, de, it, ru, hi, zh or pt.",
+            "zh": "分类的语言版本：en（默认）、es、fr、de、it、ru、hi、zh 或 pt。"
+          }
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "trending",
+            "newest",
+            "popular"
+          ],
+          "default": "trending",
+          "description": {
+            "en": "Order: trending (the default), newest, or popular (most backed by viewers).",
+            "zh": "排序：热门 trending（默认）、最新 newest，或支持最多 popular（观众支持最多）。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "odysee.categories.videos.list"
+      ],
+      "path": "/v1/odysee/list/category_videos"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.028",
+      "minimum": null,
+      "chargeWhenEmpty": "0.028",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Odysee channel search",
+        "zh": "Odysee 频道搜索"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "odysee channel search",
+          "find odysee channels"
+        ],
+        "zh": [
+          "Odysee 频道搜索",
+          "Odysee 找频道"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "odysee.search.channels",
+      "platform": "odysee",
+      "object": "account",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.028",
+      "title": {
+        "en": "Odysee channel search",
+        "zh": "Odysee 频道搜索"
+      },
+      "summary": {
+        "en": "Odysee channels whose name or description matches the words, 20 a page: the channel's @name (what odysee.list.channel_videos takes), title, description, avatar, followers, when it was created (ext.created_at) and link.",
+        "zh": "名称或简介与关键词匹配的 Odysee 频道，每页 20 个：频道的 @名称（即 odysee.list.channel_videos 的参数）、标题、简介、头像、粉丝数、创建时间（ext.created_at）和链接。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "example": "linux",
+          "description": {
+            "en": "Keywords, as a person would type them into the platform search box.",
+            "zh": "关键词，和在平台搜索框里输入的一样。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "creator-discovery"
+      ],
+      "previousIds": [
+        "odysee.channels.search"
+      ],
+      "path": "/v1/odysee/search/channels"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.028",
+      "minimum": null,
+      "chargeWhenEmpty": "0.028",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Odysee live now",
+        "zh": "Odysee 正在直播"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "odysee live streams",
+          "odysee livestreams",
+          "who is live on odysee"
+        ],
+        "zh": [
+          "Odysee 直播",
+          "Odysee 正在直播"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "odysee.trending.streams",
+      "platform": "odysee",
+      "object": "live_room",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.028",
+      "title": {
+        "en": "Odysee live now",
+        "zh": "Odysee 正在直播"
+      },
+      "summary": {
+        "en": "The channels live on Odysee now, most viewers first, 20 a page: rank, the channel (its @name and ID), viewers now, when the stream started, whether it needs a membership or password (ext.protected), the stream's HLS playlist (ext.stream_url) and its page. Odysee gives no stream title here.",
+        "zh": "Odysee 此刻正在直播的频道，观看人数多的在前，每页 20 个：排名、频道（@名称和 ID）、当前观看人数、开播时间、是否要会员或密码才能看（ext.protected）、直播流的 HLS 地址（ext.stream_url）和直播页链接。这里没有直播标题。"
+      },
+      "params": [
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "creator-discovery"
+      ],
+      "previousIds": [
+        "odysee.streams.trending"
+      ],
+      "path": "/v1/odysee/trending/streams"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.045",
+      "minimum": null,
+      "chargeWhenEmpty": "0.045",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Odysee related videos",
+        "zh": "Odysee 相关视频"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "odysee related videos",
+          "videos like this on odysee"
+        ],
+        "zh": [
+          "Odysee 相关视频",
+          "Odysee 相似视频"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "odysee.related.videos",
+      "platform": "odysee",
+      "object": "post",
+      "list": true,
+      "pageSize": 30,
+      "unit": "call",
+      "price": "0.045",
+      "title": {
+        "en": "Odysee related videos",
+        "zh": "Odysee 相关视频"
+      },
+      "summary": {
+        "en": "Up to 30 Odysee videos related to one video, by its link, in one answer: title, description, the channel as its @name, views, length (ext.duration_seconds), thumbnail, time and link.",
+        "zh": "按链接取与某个 Odysee 视频相关的视频，一次最多 30 个：标题、简介、频道的 @名称、播放量、时长（ext.duration_seconds）、封面、时间和链接。"
+      },
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "example": "https://odysee.com/@tuxfoo:e/mycroft:8",
+          "description": {
+            "en": "The video's Odysee link, as in the url of video rows.",
+            "zh": "视频的 Odysee 链接，和视频结果里的 url 一样。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research"
+      ],
+      "previousIds": [
+        "odysee.videos.related"
+      ],
+      "path": "/v1/odysee/related/videos"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Odysee video details",
+        "zh": "Odysee 视频详情"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "odysee video data",
+          "odysee video api"
+        ],
+        "zh": [
+          "Odysee 视频",
+          "Odysee 视频详情"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "odysee.get.video",
+      "platform": "odysee",
+      "object": "post",
+      "list": false,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Odysee video details",
+        "zh": "Odysee 视频详情"
+      },
+      "summary": {
+        "en": "One Odysee video by its link: title, description, the channel as its @name, reposts, length (ext.duration_seconds), languages, tags, its license (ext.license), whether it costs money to watch (ext.paid), thumbnail, time and link. Views are not given here; odysee.search.videos and odysee.related.videos have them.",
+        "zh": "按链接取一个 Odysee 视频：标题、简介、频道的 @名称、转发数、时长（ext.duration_seconds）、语言、标签、版权许可（ext.license）、是否付费观看（ext.paid）、封面、时间和链接。这里没有播放量，odysee.search.videos 和 odysee.related.videos 有。"
+      },
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "example": "https://odysee.com/@tuxfoo:e/mycroft:8",
+          "description": {
+            "en": "The video's Odysee link, as in the url of video rows.",
+            "zh": "视频的 Odysee 链接，和视频结果里的 url 一样。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "odysee.videos.get"
+      ],
+      "path": "/v1/odysee/get/video"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.035",
+      "minimum": null,
+      "chargeWhenEmpty": "0.035",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Popular Eventbrite organizers in a city",
+        "zh": "Eventbrite 城市热门主办方"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "eventbrite api",
+          "eventbrite organizers",
+          "top event organizers in a city"
+        ],
+        "zh": [
+          "Eventbrite 主办方",
+          "Eventbrite 热门主办方",
+          "城市活动主办方"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "eventbrite.trending.organizers",
+      "platform": "eventbrite",
+      "object": "account",
+      "list": true,
+      "pageSize": 8,
+      "unit": "call",
+      "price": "0.035",
+      "title": {
+        "en": "Popular Eventbrite organizers in a city",
+        "zh": "Eventbrite 城市热门主办方"
+      },
+      "summary": {
+        "en": "The organizers Eventbrite shows as popular in one city, about 8 in one answer: rank, name, followers, logo and the organizer's page. eventbrite.get.organizer and eventbrite.list.organizer_events take the ID.",
+        "zh": "Eventbrite 某个城市的热门主办方，一次约 8 个：排名、名称、粉丝数、标志和主办方主页。把 ID 传给 eventbrite.get.organizer 或 eventbrite.list.organizer_events 可看主页详情和活动。"
+      },
+      "params": [
+        {
+          "name": "city",
+          "type": "string",
+          "required": true,
+          "example": "ny--new-york",
+          "description": {
+            "en": "The city as Eventbrite writes it in its links, such as ny--new-york, ca--san-francisco or united-kingdom--london (eventbrite.com/d/<city>/events/), or that link.",
+            "zh": "Eventbrite 链接里的城市写法，如 ny--new-york、ca--san-francisco 或 united-kingdom--london（eventbrite.com/d/<城市>/events/），或直接填这个链接。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "creator-discovery"
+      ],
+      "previousIds": [
+        "eventbrite.organizers.trending"
+      ],
+      "path": "/v1/eventbrite/trending/organizers"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.005",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Eventbrite organizer profile",
+        "zh": "Eventbrite 主办方主页"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "eventbrite organizer data",
+          "eventbrite organizer profile"
+        ],
+        "zh": [
+          "Eventbrite 主办方主页",
+          "Eventbrite 主办方资料"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "eventbrite.get.organizer",
+      "platform": "eventbrite",
+      "object": "account",
+      "list": false,
+      "unit": "call",
+      "price": "0.005",
+      "title": {
+        "en": "Eventbrite organizer profile",
+        "zh": "Eventbrite 主办方主页"
+      },
+      "summary": {
+        "en": "One Eventbrite organizer's page, by ID or link: name, description (emails, phone numbers and street addresses cut out), logo, verified mark, followers and total attendees as Eventbrite rounds them (16k), how many events it has hosted (posts) and how many are coming up (ext.upcoming_events), years hosting, and the links of the events on its page (ext.event_urls). Its accounts on other sites are left out.",
+        "zh": "按 ID 或链接取一个 Eventbrite 主办方主页：名称、简介（去掉邮箱、电话和街道地址）、标志、认证标记、Eventbrite 取整显示的粉丝数和累计参加人数（如 16k）、办过多少场活动（posts）、即将举办多少场（ext.upcoming_events）、办活动的年数，以及主页上活动的链接（ext.event_urls）。不提供它在其他网站的账号。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "30058841244",
+          "description": {
+            "en": "The organizer's ID, such as 30058841244 (the number at the end of its eventbrite.com/o/ link, and host.id on event rows), or the link itself.",
+            "zh": "主办方 ID，如 30058841244（eventbrite.com/o/ 链接末尾的数字，也是活动结果里的 host.id），或直接填链接。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "eventbrite.organizers.get"
+      ],
+      "path": "/v1/eventbrite/get/organizer"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0035",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0035",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "An Eventbrite organizer's events",
+        "zh": "Eventbrite 主办方的活动"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "eventbrite events api",
+          "events by an eventbrite organizer"
+        ],
+        "zh": [
+          "Eventbrite 活动",
+          "Eventbrite 主办方活动列表"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "eventbrite.list.organizer_events",
+      "platform": "eventbrite",
+      "object": "event",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.0035",
+      "title": {
+        "en": "An Eventbrite organizer's events",
+        "zh": "Eventbrite 主办方的活动"
+      },
+      "summary": {
+        "en": "Up to 50 events on an Eventbrite organizer's page, in one answer: name, start (starts_at in UTC, with the local date, time and time zone in ext), venue name, online or not, canceled or not, sold out, free, whether tickets are left and the sales status, the organizer (host) and the cover picture. End times and prices are not given.",
+        "zh": "某个 Eventbrite 主办方主页上的活动，一次最多 50 场：名称、开始时间（starts_at 为 UTC，当地日期、时间和时区在 ext）、场地名、是否线上、是否取消、是否售罄、是否免费、是否还有票和售票状态、主办方（host）和封面图。不提供结束时间和票价。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "30058841244",
+          "description": {
+            "en": "The organizer's ID, such as 30058841244 (the number at the end of its eventbrite.com/o/ link, and host.id on event rows), or the link itself.",
+            "zh": "主办方 ID，如 30058841244（eventbrite.com/o/ 链接末尾的数字，也是活动结果里的 host.id），或直接填链接。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "content-research"
+      ],
+      "previousIds": [
+        "eventbrite.organizers.events.list"
+      ],
+      "path": "/v1/eventbrite/list/organizer_events"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.012",
+      "minimum": null,
+      "chargeWhenEmpty": "0.012",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Douyin Xingtu MCN agencies",
+        "zh": "抖音星图 MCN 机构"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin mcn list",
+          "xingtu mcn agencies",
+          "douyin mcn ranking",
+          "find a douyin mcn"
+        ],
+        "zh": [
+          "抖音MCN机构",
+          "星图MCN机构",
+          "MCN机构排行",
+          "MCN机构查询"
+        ]
+      },
+      "category": "creator",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.search.xingtu_mcns",
+      "platform": "douyin",
+      "object": "mcn_agency",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.012",
+      "title": {
+        "en": "Douyin Xingtu MCN agencies",
+        "zh": "抖音星图 MCN 机构"
+      },
+      "summary": {
+        "en": "The MCN agencies on Xingtu (巨量星图, Douyin's creator marketplace), by name or all of them, 20 a page, ordered by their creators' followers added up (the default) or by how many creators they have signed: each agency's name and logo, its creators and their followers, Xingtu's overall and growth scores and star rating (0 to 3), the categories it is strongest in, what it says about itself (sentences with contact details left out) and three of its top creators with their Xingtu IDs, which douyin.get.xingtu_creator takes.",
+        "zh": "抖音星图（巨量星图）上的 MCN 机构，可按名称搜，不填则列出全部；每页 20 家，按旗下达人粉丝总数（默认）或签约达人数排序。每家机构返回名称和 logo、签约达人数和粉丝总数、星图综合评分、成长评分和星级（0 到 3 星）、擅长的内容类目、机构自我介绍（含联系方式的句子已去掉），以及三位头部达人和他们的星图 ID（可传给 douyin.get.xingtu_creator）。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": false,
+          "example": "无忧",
+          "description": {
+            "en": "Part of the agency name; leave it out to list all agencies.",
+            "zh": "机构名称的一部分；不填则列出全部机构。"
+          }
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "followers",
+            "creators"
+          ],
+          "default": "followers",
+          "description": {
+            "en": "Order by the creators' followers added up (the default) or by how many creators the agency has signed, most first.",
+            "zh": "按旗下达人粉丝总数（默认）或签约达人数从多到少排序。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "creator-discovery"
+      ],
+      "previousIds": [
+        "douyin.xingtu.mcns.search"
+      ],
+      "path": "/v1/douyin/search/xingtu_mcns"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.007",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0.007",
+      "short": {
+        "en": "Douyin video retention by second",
+        "zh": "抖音视频逐秒留存"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "douyin video retention",
+          "douyin audience retention curve",
+          "douyin video drop off",
+          "douyin likes by second"
+        ],
+        "zh": [
+          "抖音视频留存曲线",
+          "抖音观看流失",
+          "视频逐秒点赞",
+          "抖音完播分析"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "douyin.get.video_retention",
+      "platform": "douyin",
+      "object": "video_retention",
+      "list": false,
+      "unit": "call",
+      "price": "0.007",
+      "title": {
+        "en": "Douyin video retention by second",
+        "zh": "抖音视频逐秒留存"
+      },
+      "summary": {
+        "en": "A Douyin video's likes and drop-off over its length, by video ID, from the video report of 巨量星图 (Douyin's creator marketplace): one point for each stretch of 1 to 3 seconds (longer videos get longer stretches), with the likes given while it played and the plays that stopped in it; the last point counts the plays that reached the end. The exits added up are the plays the curve covers, which can differ a little from the video's view count. A video the report has no curve for (most often one with few views) answers not found. Its stats by day are douyin.history.video.",
+        "zh": "按视频 ID 取一条抖音视频从头到尾的点赞和流失，取自巨量星图的视频报告：每 1 到 3 秒一个点（视频越长每段越长），每个点是这一段播放时收到的点赞数和在这一段停止观看的播放次数，最后一个点是看到结尾的播放次数。各点的停止次数相加就是曲线统计的播放次数，和视频的播放量可能略有出入。报告里没有曲线的视频（多是播放很少的）返回未找到。视频逐日数据用 douyin.history.video。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "7451907165419359488",
+          "description": {
+            "en": "The video ID (digits).",
+            "zh": "视频 ID（一串数字）。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "douyin.videos.retention.get"
+      ],
+      "path": "/v1/douyin/get/video_retention"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.045",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0.045",
+      "short": {
+        "en": "Xiaohongshu PGY note components",
+        "zh": "小红书蒲公英笔记组件"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "xiaohongshu note components",
+          "rednote search component",
+          "pgy comment component",
+          "xhs sponsored note components"
+        ],
+        "zh": [
+          "蒲公英笔记组件",
+          "笔记挂载组件",
+          "评论区组件",
+          "小红书搜索组件"
+        ]
+      },
+      "category": "creator",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "xiaohongshu.get.pgy_note_components",
+      "platform": "xiaohongshu",
+      "object": "pgy_note_components",
+      "list": false,
+      "unit": "call",
+      "price": "0.045",
+      "title": {
+        "en": "Xiaohongshu PGY note components",
+        "zh": "小红书蒲公英笔记组件"
+      },
+      "summary": {
+        "en": "The components a brand put on a Xiaohongshu note through PGY (蒲公英), by note ID: the search word in the note's text, the card at the top of the comments and the one at the end of the note (most notes have none there), each with its type, name, search word, text, button, in-app link and the brand's account. A part is null when the note has no such component, so a note without any has all three null. How often readers tap them is in xiaohongshu.get.pgy_note (component_clicks).",
+        "zh": "按笔记 ID 取品牌通过蒲公英挂在一篇小红书笔记上的组件：正文里的搜索词组件、评论区顶部的组件卡和笔记底部的组件（大多数笔记没有），每个返回类型、名称、搜索词、文案、按钮、App 内跳转链接和品牌账号。笔记没有某个组件时那一项为 null，一个组件都没有时三项都是 null。组件的点击率档位用 xiaohongshu.get.pgy_note（component_clicks）。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "6a85646a0000000006005aea",
+          "description": {
+            "en": "Note ID (24 hex characters): the part after explore/ in a note link.",
+            "zh": "笔记 ID（24 位十六进制）：笔记链接 explore/ 后面那段。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "ad-intelligence",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "xiaohongshu.pgy.notes.components.get"
+      ],
+      "path": "/v1/xiaohongshu/get/pgy_note_components"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "YouTube top games",
+        "zh": "YouTube 热门游戏"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "youtube top games",
+          "most watched games on youtube",
+          "youtube gaming live ranking"
+        ],
+        "zh": [
+          "YouTube 热门游戏",
+          "油管游戏直播排行",
+          "YouTube 游戏榜"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": 600,
+      "paused": false,
+      "id": "youtube.trending.games",
+      "platform": "youtube",
+      "object": "trend",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "YouTube top games",
+        "zh": "YouTube 热门游戏"
+      },
+      "summary": {
+        "en": "The games the most people are watching live on YouTube right now, up to 50, most watched first, in one answer: rank, the game's name, how many people are watching it worldwide (heat, rounded as YouTube shows it, such as 80K) and the game's YouTube page (url). That url goes to youtube.list.game_lives as id, for the game's streams.",
+        "zh": "YouTube 上此刻直播观看人数最多的游戏，最多 50 个，按观看人数从多到少，一次返回：排名、游戏名、全球正在看的人数（heat，按 YouTube 显示取整，如 80K）和游戏在 YouTube 上的页面（url）。把 url 作为 id 传给 youtube.list.game_lives，可看这个游戏正在直播的内容。"
+      },
+      "params": [
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research"
+      ],
+      "previousIds": [
+        "youtube.games.trending"
+      ],
+      "path": "/v1/youtube/trending/games"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "A YouTube game's live streams",
+        "zh": "YouTube 游戏正在直播"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "youtube game live streams",
+          "who is streaming a game on youtube",
+          "youtube gaming streams"
+        ],
+        "zh": [
+          "YouTube 游戏直播",
+          "油管游戏主播",
+          "YouTube 游戏正在直播"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "youtube.list.game_lives",
+      "platform": "youtube",
+      "object": "live_room",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "A YouTube game's live streams",
+        "zh": "YouTube 游戏正在直播"
+      },
+      "summary": {
+        "en": "The streams live now for one game on YouTube, up to 50, in YouTube's order: the stream's title, link and thumbnail, viewers now (metrics.viewers; ext.viewers_rounded is true when YouTube shows only a rounded figure) and the channel streaming it: its ID, handle, name and whether it is verified, with its link in ext.channel_url. The game is its YouTube page or channel ID, as youtube.trending.games gives it. YouTube shows no start time here.",
+        "zh": "YouTube 上某个游戏此刻正在直播的内容，最多 50 个，按 YouTube 的顺序：直播标题、链接和封面、当前观看人数（metrics.viewers；YouTube 只显示取整数时 ext.viewers_rounded 为 true），以及开播的频道：ID、handle、名称、是否认证，频道链接在 ext.channel_url。游戏用 youtube.trending.games 给的页面链接或频道 ID。这里没有开播时间。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "https://www.youtube.com/gtavi",
+          "description": {
+            "en": "The game's YouTube page (url on youtube.trending.games, such as https://www.youtube.com/gtavi) or its channel ID, starting with UC.",
+            "zh": "游戏在 YouTube 上的页面（youtube.trending.games 返回的 url，如 https://www.youtube.com/gtavi）或频道 ID（UC 开头）。"
+          }
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "required": false,
+          "example": "US",
+          "description": {
+            "en": "Whose streams, by country: a two-letter code such as US or JP; US when left out. Another country gives other streams in another order.",
+            "zh": "看哪个国家的直播，两位国家代码，如 US、JP；不填为 US。换国家会换一批直播和顺序。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "creator-discovery",
+        "trend-research"
+      ],
+      "previousIds": [
+        "youtube.games.lives.list"
+      ],
+      "path": "/v1/youtube/list/game_lives"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "YouTube Music charts",
+        "zh": "YouTube Music 排行榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "youtube music charts api",
+          "youtube top 100 songs",
+          "youtube music top songs by country"
+        ],
+        "zh": [
+          "YouTube 音乐榜",
+          "油管热门歌曲榜",
+          "YouTube Music 榜单"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "youtube.list.music_charts",
+      "platform": "youtube",
+      "object": "channels_collection",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "YouTube Music charts",
+        "zh": "YouTube Music 排行榜"
+      },
+      "summary": {
+        "en": "The charts YouTube Music keeps for one country, in one answer, such as its top 100 songs and music videos, the same worldwide, its trending 20 and its top music videos by genre. Each chart is a playlist: its ID, name, cover, when YouTube last updated it in its own words (ext.updated, such as Updated today), its link and the channel that keeps it. A chart's songs, in chart order, come from youtube.playlists.videos.list with its id.",
+        "zh": "YouTube Music 某个国家的排行榜，一次返回，如该国的热门歌曲 100、热门 MV 100、全球的同类榜、飙升 20 和各曲风的热门 MV。每个榜单是一个播放列表：ID、名称、封面、YouTube 原文写的更新时间（ext.updated，如 Updated today）、链接和维护它的频道。榜单里的歌曲按名次从 youtube.playlists.videos.list 取，传榜单的 id。"
+      },
+      "params": [
+        {
+          "name": "country",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "US",
+            "AR",
+            "AU",
+            "BR",
+            "CA",
+            "CO",
+            "DE",
+            "FR",
+            "GB",
+            "ID",
+            "IN",
+            "JP",
+            "KR",
+            "MX",
+            "PL",
+            "TH",
+            "TR",
+            "UA",
+            "VN",
+            "ZA"
+          ],
+          "default": "US",
+          "description": {
+            "en": "The country: US (the default), GB, DE, FR, JP, KR, IN, BR, MX, AR, AU, CA, CO, ID, PL, TH, TR, UA, VN or ZA.",
+            "zh": "国家：US（默认）、GB、DE、FR、JP、KR、IN、BR、MX、AR、AU、CA、CO、ID、PL、TH、TR、UA、VN 或 ZA。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "youtube.music.charts.list"
+      ],
+      "path": "/v1/youtube/list/music_charts"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "YouTube Music new releases",
+        "zh": "YouTube Music 新发行"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "youtube music new releases api",
+          "new albums youtube music",
+          "new music videos youtube"
+        ],
+        "zh": [
+          "YouTube Music 新歌",
+          "油管新专辑",
+          "YouTube 新发行"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "youtube.list.music_releases",
+      "platform": "youtube",
+      "object": "music",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "YouTube Music new releases",
+        "zh": "YouTube Music 新发行"
+      },
+      "summary": {
+        "en": "What is new on YouTube Music's New releases page, in one answer: new albums, singles and EPs (ext.kind album, single or ep; the id is a playlist ID, which youtube.playlists.videos.list takes for the tracks) and new music videos (ext.kind music_video, with views as YouTube rounds them in ext.views). Each has its title, artist, cover, link and the artist's channel ID (ext.channel_id).",
+        "zh": "YouTube Music「新发行」页面上的新内容，一次返回：新专辑、单曲和 EP（ext.kind 为 album、single 或 ep；id 是播放列表 ID，传给 youtube.playlists.videos.list 可看曲目），以及新 MV（ext.kind 为 music_video，ext.views 是 YouTube 取整后的播放数）。每个都有标题、歌手、封面、链接和歌手的频道 ID（ext.channel_id）。"
+      },
+      "params": [
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "youtube.music.releases.list"
+      ],
+      "path": "/v1/youtube/list/music_releases"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.012",
+      "minimum": null,
+      "chargeWhenEmpty": "0.012",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Tokopedia today's deals",
+        "zh": "Tokopedia 今日促销"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "tokopedia deals api",
+          "tokopedia promo hari ini",
+          "tokopedia discounts today"
+        ],
+        "zh": [
+          "Tokopedia 促销",
+          "Tokopedia 今日特价",
+          "印尼电商促销"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "tokopedia.list.deals",
+      "platform": "tokopedia",
+      "object": "product",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.012",
+      "title": {
+        "en": "Tokopedia today's deals",
+        "zh": "Tokopedia 今日促销"
+      },
+      "summary": {
+        "en": "The products on Tokopedia's Promo Hari Ini (today's deals) page, all tabs or one, 20 a page (now and then a few fewer) and up to 50 pages: title, price in rupiah and, where the page crosses one out, the original price and the discount in percent (ext.discount_percent), star rating, units sold as the store words it (ext.sold_label, such as 250+ terjual, read into sold as a lower bound), the store with its city, and the photo. ext.total_count is how many products the tab has.",
+        "zh": "Tokopedia「Promo Hari Ini」（今日促销）页面上的商品，可看全部或其中一栏，每页 20 个（偶尔少几个），最多 50 页：标题、售价（印尼盾），页面有划线价时还有原价和折扣百分比（ext.discount_percent），星级、店铺写法的销量（ext.sold_label，如 250+ terjual，sold 按它读出，是下限）、店铺及所在城市和商品图。ext.total_count 是这一栏的商品总数。"
+      },
+      "params": [
+        {
+          "name": "category",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "all",
+            "all_promos",
+            "food_drink",
+            "health",
+            "home_kitchen",
+            "electronics",
+            "beauty"
+          ],
+          "default": "all",
+          "description": {
+            "en": "The tab: all (the default), all_promos (the Semua Promo row, about 20 products), food_drink, health, home_kitchen, electronics or beauty.",
+            "zh": "哪一栏：全部 all（默认）、all_promos（页面上的 Semua Promo 一栏，约 20 件）、食品饮料 food_drink、健康 health、家居厨房 home_kitchen、电子 electronics 或美容个护 beauty。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "tokopedia.deals.list"
+      ],
+      "path": "/v1/tokopedia/list/deals"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.009",
+      "minimum": null,
+      "chargeWhenEmpty": "0.009",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Trendyol bought together",
+        "zh": "Trendyol 买了又买"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "trendyol frequently bought together",
+          "trendyol also bought",
+          "trendyol cross sell"
+        ],
+        "zh": [
+          "Trendyol 买了又买",
+          "Trendyol 关联商品",
+          "Trendyol 搭配购买"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [
+        [
+          "id",
+          "url"
+        ]
+      ],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "trendyol.list.bought_together",
+      "platform": "trendyol",
+      "object": "product",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.009",
+      "title": {
+        "en": "Trendyol bought together",
+        "zh": "Trendyol 买了又买"
+      },
+      "summary": {
+        "en": "What buyers of one Trendyol product also bought (Bu Ürünü Alanlar Bunları da Aldı), 20 a page and about 24 in all: title, price and original price in lira, star rating, number of reviews, brand, category, the seller's ID, every photo, stock, free and fast delivery and official-seller marks, and how many people saved it (ext.favorites).",
+        "zh": "Trendyol 上买了某个商品的人还买了什么（Bu Ürünü Alanlar Bunları da Aldı），每页 20 个，共约 24 个：标题、售价和原价（里拉）、星级、评价数、品牌、类目、卖家 ID、全部图片、是否有货、包邮和快速配送、官方卖家标记，以及收藏人数（ext.favorites）。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": false,
+          "example": "33126417",
+          "description": {
+            "en": "The product's number, the id on Trendyol product rows. Give id or url.",
+            "zh": "商品编号，即 Trendyol 商品结果里的 id。id 和 url 二选一。"
+          }
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "required": false,
+          "example": "https://www.trendyol.com/kiwi/kmx-3608-el-mikseri-p-33126417",
+          "description": {
+            "en": "The product's Trendyol link (…-p-<number>).",
+            "zh": "Trendyol 商品链接（…-p-<编号>）。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "trendyol.products.bought_together.list"
+      ],
+      "path": "/v1/trendyol/list/bought_together"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.009",
+      "minimum": null,
+      "chargeWhenEmpty": "0.009",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Trendyol category top 100",
+        "zh": "Trendyol 类目榜前 100"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "trendyol best sellers ranking",
+          "trendyol top 100",
+          "trendyol category ranking"
+        ],
+        "zh": [
+          "Trendyol 畅销榜",
+          "Trendyol 类目排行",
+          "Trendyol 热卖榜"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "trendyol.list.category_rankings",
+      "platform": "trendyol",
+      "object": "product",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.009",
+      "title": {
+        "en": "Trendyol category top 100",
+        "zh": "Trendyol 类目榜前 100"
+      },
+      "summary": {
+        "en": "Trendyol's top 100 products in one category, 20 a page over 5 pages: best sellers (the default), most viewed, most saved or most rated. Each has its place on the list (ext.rank), title, price in lira and, when it is discounted, the original price, star rating, number of reviews, brand, the seller's ID, every photo, stock and delivery marks; ext.badges has rank_increased for products moving up.",
+        "zh": "Trendyol 某个类目的前 100 名商品，每页 20 个，共 5 页：畅销榜（默认）、浏览最多、收藏最多或评价最多。每个商品有榜上名次（ext.rank）、标题、售价（里拉）及打折时的原价、星级、评价数、品牌、卖家 ID、全部图片、是否有货和配送标记；名次在上升的商品 ext.badges 里有 rank_increased。"
+      },
+      "params": [
+        {
+          "name": "category_id",
+          "type": "string",
+          "required": true,
+          "example": "164462",
+          "description": {
+            "en": "The category ID: a category row of trendyol.list.search_filters, or ext.web_category_id on trendyol.get.product.",
+            "zh": "类目 ID：trendyol.list.search_filters 的类目行，或 trendyol.get.product 的 ext.web_category_id。"
+          }
+        },
+        {
+          "name": "board",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "best_seller",
+            "most_viewed",
+            "most_saved",
+            "most_rated"
+          ],
+          "default": "best_seller",
+          "description": {
+            "en": "The list: best_seller (the default), most_viewed, most_saved or most_rated.",
+            "zh": "哪个榜：畅销 best_seller（默认）、浏览最多 most_viewed、收藏最多 most_saved 或评价最多 most_rated。"
+          }
+        },
+        {
+          "name": "gender",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "women",
+            "men"
+          ],
+          "description": {
+            "en": "Women's or men's list, in categories that have both (clothes, shoes); the women's when left out.",
+            "zh": "女款还是男款的榜，只在分男女的类目（服装、鞋）起作用；不填为女款。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "trendyol.categories.rankings.list"
+      ],
+      "path": "/v1/trendyol/list/category_rankings"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.007",
+      "minimum": null,
+      "chargeWhenEmpty": "0.007",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Reviews of a Trendyol store's products",
+        "zh": "Trendyol 店铺商品评价"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "trendyol store reviews",
+          "trendyol seller product reviews",
+          "trendyol magaza yorumlari"
+        ],
+        "zh": [
+          "Trendyol 店铺评价",
+          "Trendyol 店铺口碑",
+          "Trendyol 全店评价"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "trendyol.list.shop_product_reviews",
+      "platform": "trendyol",
+      "object": "review",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.007",
+      "title": {
+        "en": "Reviews of a Trendyol store's products",
+        "zh": "Trendyol 店铺商品评价"
+      },
+      "summary": {
+        "en": "Buyers' reviews of everything one Trendyol store sells, 20 a page: stars, text, date, photos, likes, whether the purchase is verified, and the product reviewed (product_id, with its title, link, photo and price in ext). Every review also carries the whole store's average, its rating and review counts and the count for each star (ext.shop_rating, ext.shop_ratings, ext.shop_reviews, ext.shop_score_counts). Reviewers' names come masked, as Trendyol shows them.",
+        "zh": "Trendyol 某个店铺全部商品的买家评价，每页 20 条：星级、内容、日期、晒图、点赞数、是否已验证购买，以及被评的商品（product_id，标题、链接、图片和价格在 ext）。每条评价还带整个店铺的平均分、评分数和评价数，以及各星级数量（ext.shop_rating、ext.shop_ratings、ext.shop_reviews、ext.shop_score_counts）。评价者名字是 Trendyol 打码后的样子。"
+      },
+      "params": [
+        {
+          "name": "shop",
+          "type": "string",
+          "required": true,
+          "example": "968",
+          "description": {
+            "en": "The store's number (shop.id on Trendyol product rows), or a store link with -m-<number> or mid=<number> in it.",
+            "zh": "店铺编号（Trendyol 商品结果里的 shop.id），或带 -m-<编号> 或 mid=<编号> 的店铺链接。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "word-of-mouth",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "trendyol.shops.product_reviews.list"
+      ],
+      "path": "/v1/trendyol/list/shop_product_reviews"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.022",
+      "minimum": null,
+      "chargeWhenEmpty": "0.022",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Token supply history",
+        "zh": "代币流通量历史"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "token supply history",
+          "circulating supply chart",
+          "token unlock tracking"
+        ],
+        "zh": [
+          "代币流通量历史",
+          "流通量变化",
+          "代币解锁追踪"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "crypto.history.supply",
+      "platform": "crypto",
+      "object": "financial_report",
+      "list": true,
+      "pageSize": 90,
+      "unit": "call",
+      "price": "0.022",
+      "title": {
+        "en": "Token supply history",
+        "zh": "代币流通量历史"
+      },
+      "summary": {
+        "en": "A token's circulating supply day by day (UTC), oldest first, the last 90 days unless start_date or end_date says otherwise, up to 400 days in one call. Each day has the tokens in circulation and the change from the day before (values.circulating_supply, values.circulating_change), that supply as a percent of today's total (values.circulating_pct), today's total supply (values.total_supply, the same on every row), and that day's price, market value and 24-hour traded value in US dollars. When several tokens share the symbol the largest is used: ext.token names it.",
+        "zh": "代币每天（UTC）的流通量，从旧到新，默认最近 90 天，可用 start_date、end_date 指定，一次最多 400 天。每天有流通量及比前一天的变化（values.circulating_supply、values.circulating_change）、这一天的流通量占现在总供应量的百分比（values.circulating_pct）、现在的总供应量（values.total_supply，每行相同），以及当天的价格、市值和 24 小时成交额（美元）。几个代币同符号时取市值最大的那个，ext.token 写明是哪个。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "ARB",
+          "description": {
+            "en": "The token's symbol: ARB, OP, APT.",
+            "zh": "代币符号：ARB、OP、APT。"
+          }
+        },
+        {
+          "name": "start_date",
+          "type": "string",
+          "required": false,
+          "example": "2026-10-01",
+          "description": {
+            "en": "The first day, YYYY-MM-DD (UTC); when left out, the 90 days up to end_date.",
+            "zh": "起始日期，YYYY-MM-DD（UTC）；不填时取截至 end_date 的 90 天。"
+          }
+        },
+        {
+          "name": "end_date",
+          "type": "string",
+          "required": false,
+          "example": "2026-12-23",
+          "description": {
+            "en": "The last day, YYYY-MM-DD (UTC); today when left out. At most 400 days after start_date.",
+            "zh": "截止日期，YYYY-MM-DD（UTC）；不填为今天。和 start_date 最多相隔 400 天。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research"
+      ],
+      "previousIds": [
+        "crypto.supply.history"
+      ],
+      "path": "/v1/crypto/history/supply"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.007",
+      "minimum": null,
+      "chargeWhenEmpty": "0.007",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Polymarket sports and leagues",
+        "zh": "Polymarket 体育项目和联赛"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "polymarket sports api",
+          "polymarket leagues",
+          "sports prediction markets"
+        ],
+        "zh": [
+          "Polymarket 体育",
+          "Polymarket 联赛",
+          "体育预测市场"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "polymarket.list.sports",
+      "platform": "polymarket",
+      "object": "topic",
+      "list": true,
+      "pageSize": 500,
+      "unit": "call",
+      "price": "0.007",
+      "title": {
+        "en": "Polymarket sports and leagues",
+        "zh": "Polymarket 体育项目和联赛"
+      },
+      "summary": {
+        "en": "Every sport and league on Polymarket, about 500, in one call: its code (id, such as nba or ufl), name, the site its results are settled from (ext.resolution_source), its icon, and the tag IDs its events carry (ext.tag_ids), the same IDs as polymarket.list.tags.",
+        "zh": "Polymarket 上的全部体育项目和联赛，约 500 个，一次返回：代码（id，如 nba、ufl）、名称、结果依据的网站（ext.resolution_source）、图标，以及它的事件所带的标签 ID（ext.tag_ids），与 polymarket.list.tags 的 ID 是同一种。"
+      },
+      "params": [
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research"
+      ],
+      "previousIds": [
+        "polymarket.sports.list"
+      ],
+      "path": "/v1/polymarket/list/sports"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "GitHub MCP server directory",
+        "zh": "GitHub MCP 服务目录"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "github mcp registry api",
+          "mcp server list",
+          "model context protocol servers"
+        ],
+        "zh": [
+          "MCP 服务目录",
+          "GitHub MCP 注册表",
+          "MCP 服务器列表"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "github.list.mcp_servers",
+      "platform": "github",
+      "object": "post",
+      "list": true,
+      "pageSize": 30,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "GitHub MCP server directory",
+        "zh": "GitHub MCP 服务目录"
+      },
+      "summary": {
+        "en": "The MCP servers in GitHub's own MCP registry, most stars first, 30 a page: the name in the registry (id, such as microsoft/markitdown or com.supabase/mcp) and the display name (title), description, repository link, stars (metrics.likes), topics, the repository owner's account (author.username) and avatar, and in ext the version registered, main language, license and when the repository was last updated. The registry gives no creation time.",
+        "zh": "GitHub 官方 MCP 注册表里的 MCP 服务，按 Star 数从多到少，每页 30 个：注册表里的名称（id，如 microsoft/markitdown 或 com.supabase/mcp）和显示名（title）、简介、仓库链接、Star 数（metrics.likes）、主题标签、仓库主人的账号（author.username）和头像，ext 里有登记的版本、主要语言、许可证和仓库最近更新时间。注册表不给创建时间。"
+      },
+      "params": [
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "github.mcp_servers.list"
+      ],
+      "path": "/v1/github/list/mcp_servers"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0035",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0035",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "X most viewed posts of the week",
+        "zh": "X 一周浏览量榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "most viewed tweets this week",
+          "x top posts ranking",
+          "twitter viral posts"
+        ],
+        "zh": [
+          "X 热门帖子榜",
+          "推特爆款推文",
+          "推特一周热帖"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "x.trending.posts",
+      "platform": "x",
+      "object": "post",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.0035",
+      "title": {
+        "en": "X most viewed posts of the week",
+        "zh": "X 一周浏览量榜"
+      },
+      "summary": {
+        "en": "The 100 X posts with the most views over the last 7 days, ranked once a day, 20 a page over 5 pages: rank (ext.rank), the post's ID, link, text and time, views, likes, replies (comments), bookmarks (favorites) and reposts, whether it is a post or a quote (ext.post_type tweet or quote), and the author's handle (username, the one x.get.user takes), name and followers. ext.board_date is the board's day. A day's board is out around midday, China time; until then the latest is the day before's. Past days back to 2026-12-22.",
+        "zh": "近 7 天 X 上浏览量最高的 100 条帖子，每天一期，每页 20 条，共 5 页：名次（ext.rank）、帖子 ID、链接、正文和发布时间、浏览、点赞、回复（comments）、收藏（favorites）和转发数，是原帖还是引用（ext.post_type 为 tweet 或 quote），以及作者的用户名（username，即 x.get.user 用的）、名称和粉丝数。ext.board_date 是榜单日期。每天中午前后（中国时间）出当天的榜，出来之前最新一期是前一天的。可查 2026-12-22 起的历史。"
+      },
+      "params": [
+        {
+          "name": "date",
+          "type": "string",
+          "required": false,
+          "example": "2026-12-23",
+          "description": {
+            "en": "The board's day, YYYY-MM-DD in China time, 2026-12-22 or later; the latest when left out or not out yet.",
+            "zh": "榜单日期，YYYY-MM-DD（中国时间），2026-12-22 或之后；不填或当天还没出时为最新一期。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "x.posts.trending"
+      ],
+      "path": "/v1/x/trending/posts"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.007",
+      "minimum": null,
+      "chargeWhenEmpty": "0.007",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "1688 custom-made categories",
+        "zh": "1688 定制货盘类目"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "1688 custom made categories",
+          "1688 oem categories"
+        ],
+        "zh": [
+          "1688 定制类目",
+          "哇噢定制类目"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "alibaba_1688.list.custom_made_categories",
+      "platform": "alibaba_1688",
+      "object": "product_category",
+      "list": true,
+      "pageSize": 48,
+      "unit": "call",
+      "price": "0.007",
+      "title": {
+        "en": "1688 custom-made categories",
+        "zh": "1688 定制货盘类目"
+      },
+      "summary": {
+        "en": "The top-level categories of 1688's made-to-order channel (哇噢定制), all in one answer: ID and name. The IDs go to alibaba_1688.list.custom_made_products.",
+        "zh": "1688 哇噢定制频道的一级类目，一次返回全部：ID 和名称。类目 ID 用于 alibaba_1688.list.custom_made_products。"
+      },
+      "params": [
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research"
+      ],
+      "previousIds": [
+        "alibaba_1688.custom.categories.list"
+      ],
+      "path": "/v1/alibaba_1688/list/custom_made_categories"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.009",
+      "minimum": null,
+      "chargeWhenEmpty": "0.009",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "1688 custom-made goods",
+        "zh": "1688 定制货盘"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "1688 custom made products",
+          "1688 oem odm suppliers",
+          "1688 made to order"
+        ],
+        "zh": [
+          "1688 定制货盘",
+          "哇噢定制",
+          "1688 定制工厂",
+          "1688 贴牌定制"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "alibaba_1688.list.custom_made_products",
+      "platform": "alibaba_1688",
+      "object": "product",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.009",
+      "title": {
+        "en": "1688 custom-made goods",
+        "zh": "1688 定制货盘"
+      },
+      "summary": {
+        "en": "Goods 1688 factories make to order (哇噢定制), recommended or best sellers, across all categories or one, about 20 a page: title, link, price in yuan, the picture, units sold in the last year (sold), and the rating and number of reviews where shown; ext has the unit, minimum order, production lead time in days, what can be customized (logo, packaging, colour… with the number of options), 90-day sales, one-year add-to-carts, bookmarks and wants, 180-day repeat buyers, the good-review rate, its rank among the shop's best sellers and whether the slot is sponsored. The order changes between reads; the shop is not given.",
+        "zh": "1688 哇噢定制频道里工厂按需定制的商品，可看推荐或热销、全部类目或某个一级类目，每页约 20 个：标题、链接、价格（元）、商品图、近一年销量（sold），有显示时还有评分和评价数；ext 里有计价单位、起订量、定制周期（天）、可定制项（如印 LOGO、包装、颜色，带可选款数）、近 90 天销量、近一年加购、收藏和想要数、180 天回购买家数、好评率、店内热销名次和是否推广位。每次读取的顺序会变；不含店铺信息。"
+      },
+      "params": [
+        {
+          "name": "tab",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "recommended",
+            "bestsellers"
+          ],
+          "default": "recommended",
+          "description": {
+            "en": "Recommended goods (the default) or best sellers.",
+            "zh": "推荐（默认）或热销。"
+          }
+        },
+        {
+          "name": "category_id",
+          "type": "string",
+          "required": false,
+          "example": "97",
+          "description": {
+            "en": "A top-level category ID from alibaba_1688.list.custom_made_categories, such as 97 for beauty; every category when left out.",
+            "zh": "alibaba_1688.list.custom_made_categories 里的一级类目 ID，如 97 为美妆；不填为全部类目。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research"
+      ],
+      "previousIds": [
+        "alibaba_1688.custom.products.list"
+      ],
+      "path": "/v1/alibaba_1688/list/custom_made_products"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.005",
+      "minimum": null,
+      "chargeWhenEmpty": "0.005",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Bilibili anime reviews",
+        "zh": "B 站番剧点评"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "bilibili anime reviews",
+          "bilibili bangumi ratings"
+        ],
+        "zh": [
+          "B站番剧点评",
+          "B站番剧评分",
+          "B站短评长评"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "bilibili.list.bangumi_reviews",
+      "platform": "bilibili",
+      "object": "review",
+      "list": true,
+      "pageSize": 6,
+      "unit": "call",
+      "price": "0.005",
+      "title": {
+        "en": "Bilibili anime reviews",
+        "zh": "B 站番剧点评"
+      },
+      "summary": {
+        "en": "The reviews shown on a Bilibili anime, film or series page, by its media ID (md…): up to 3 short and 3 long ones in one answer, not the full list. Each has its text, stars (rating, 1 to 5; ext.score is Bilibili's score out of 10), time, the reviewer's name and likes; ext has short or long, a long review's title, how far the reviewer had watched, replies, the season (ss…) and the title's total short and long reviews.",
+        "zh": "按 media ID（md 开头）取 B 站番剧、电影或剧集页面上展示的点评：一次最多 3 条短评和 3 条长评，不是全部点评。每条带内容、星级（rating，1 到 5；ext.score 是 B 站的 10 分制分数）、时间、点评人昵称和点赞数；ext 里有短评或长评、长评标题、看到第几话、回复数、所属季（ss…），以及这部作品短评和长评的总数。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "md28229233",
+          "description": {
+            "en": "The media ID (md28229233 or 28229233) that bilibili.get.bangumi gives in ext.media_id, or a link to the media page (bilibili.com/bangumi/media/md…). A season (ss…) or episode (ep…) ID is not one.",
+            "zh": "media ID（md28229233 或 28229233），即 bilibili.get.bangumi 返回的 ext.media_id，或作品页链接（bilibili.com/bangumi/media/md…）。季 ID（ss…）和分集 ID（ep…）不行。"
+          }
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "all",
+            "short",
+            "long"
+          ],
+          "default": "all",
+          "description": {
+            "en": "Both kinds (the default), or short or long reviews only.",
+            "zh": "短评和长评都要（默认），或只要短评、只要长评。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "word-of-mouth",
+        "content-research"
+      ],
+      "previousIds": [
+        "bilibili.bangumi.reviews.list"
+      ],
+      "path": "/v1/bilibili/list/bangumi_reviews"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.095",
+      "minimum": null,
+      "chargeWhenEmpty": "0.095",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Bilibili anime schedule",
+        "zh": "B 站番剧更新时间表"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "bilibili anime schedule",
+          "bilibili bangumi timeline",
+          "anime airing schedule china"
+        ],
+        "zh": [
+          "B站番剧时间表",
+          "B站新番更新",
+          "番剧更新表"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "bilibili.list.bangumi_schedule",
+      "platform": "bilibili",
+      "object": "media_title",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.095",
+      "title": {
+        "en": "Bilibili anime schedule",
+        "zh": "B 站番剧更新时间表"
+      },
+      "summary": {
+        "en": "Bilibili's anime update schedule, up to 50 updates in one answer: the 13 days from 6 days ago to 6 days ahead, or today only (Beijing time). Each is the anime (season ID ss…, link, title, cover) with the episode in ext: its ID (ep…), number (第10话), air time and day, weekday, and whether it airs today, is out yet or is delayed.",
+        "zh": "B 站番剧更新时间表，一次最多 50 条：从 6 天前到 6 天后的 13 天，或只看今天（北京时间）。每条是一部番剧（季 ID ss…、链接、标题、封面），ext 里是这次更新的分集：分集 ID（ep…）、第几话、更新时间和日期、星期几，以及是否今天更新、是否已放出、是否推迟。"
+      },
+      "params": [
+        {
+          "name": "period",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "all",
+            "today"
+          ],
+          "default": "all",
+          "description": {
+            "en": "The 13 days around today (the default), or today only, in Beijing time.",
+            "zh": "今天前后共 13 天（默认），或只看今天，按北京时间。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "bilibili.bangumi.schedule.list"
+      ],
+      "path": "/v1/bilibili/list/bangumi_schedule"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.095",
+      "minimum": null,
+      "chargeWhenEmpty": "0.095",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Bilibili Manga charts",
+        "zh": "B 站漫画榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "bilibili manga ranking",
+          "bilibili comics chart",
+          "china manga chart"
+        ],
+        "zh": [
+          "B站漫画榜",
+          "哔哩哔哩漫画排行",
+          "国漫榜",
+          "日漫榜"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "bilibili.trending.manga",
+      "platform": "bilibili",
+      "object": "media_title",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.095",
+      "title": {
+        "en": "Bilibili Manga charts",
+        "zh": "B 站漫画榜"
+      },
+      "summary": {
+        "en": "One of Bilibili Manga's boards, up to 50 titles in one answer: new (the default), Chinese, Japanese, free, rising, best-selling or finished. Each has its rank, ID (mc…), title, link, cover, description and styles (genres); ext has the authors as the page lists them (the publisher too), tags, last rank, followers, chapters, the latest chapter, and whether it is finished or free to read by waiting.",
+        "zh": "B 站漫画的一个榜单，一次最多 50 部：新作（默认）、国漫、日漫、免费、飙升、畅销或完结。每部带排名、ID（mc…）、标题、链接、封面、简介和风格（genres）；ext 里有作者（按页面所列，含出版方）、标签、上期排名、追漫人数、话数、最新一话，以及是否完结、是否等就免费。"
+      },
+      "params": [
+        {
+          "name": "board",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "new",
+            "chinese",
+            "japanese",
+            "free",
+            "rising",
+            "bestselling",
+            "finished"
+          ],
+          "default": "new",
+          "description": {
+            "en": "Which board: new (the default), chinese, japanese, free, rising, bestselling or finished.",
+            "zh": "哪个榜：new 新作（默认）、chinese 国漫、japanese 日漫、free 免费、rising 飙升、bestselling 畅销、finished 完结。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "bilibili.manga.trending"
+      ],
+      "path": "/v1/bilibili/trending/manga"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Bilibili topic posts",
+        "zh": "B 站话题动态"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "bilibili topic posts",
+          "bilibili hashtag feed"
+        ],
+        "zh": [
+          "B站话题动态",
+          "B站话题页",
+          "B站话题内容"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "bilibili.list.topic_posts",
+      "platform": "bilibili",
+      "object": "post",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "Bilibili topic posts",
+        "zh": "B 站话题动态"
+      },
+      "summary": {
+        "en": "The posts (动态) under a Bilibili topic, newest first or only those Bilibili picks as hot, about 20 a page: video, image, text and repost posts, each with its text, pictures or video (BV ID, title, length), time, author, likes, comments and reposts. Hot can be empty for a small topic; a short page is not the end.",
+        "zh": "B 站某个话题下的动态，按最新排或只看 B 站选出的热门，每页约 20 条：视频、图文、文字和转发动态，每条带文字、图片或视频（BV 号、标题、时长）、时间、发布者、点赞、评论和转发数。小话题的热门可能为空；某页不满 20 条不代表到底。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "61457",
+          "description": {
+            "en": "The topic ID, or a topic link such as https://www.bilibili.com/v/topic/detail/?topic_id=61457.",
+            "zh": "话题 ID，或话题链接，如 https://www.bilibili.com/v/topic/detail/?topic_id=61457。"
+          }
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "latest",
+            "hot"
+          ],
+          "default": "latest",
+          "description": {
+            "en": "Newest first (the default), or only the posts Bilibili picks as hot.",
+            "zh": "按最新（默认），或只看 B 站选出的热门动态。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "bilibili.topics.posts.list"
+      ],
+      "path": "/v1/bilibili/list/topic_posts"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.045",
+      "minimum": null,
+      "chargeWhenEmpty": "0.045",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "iQIYI hot lists",
+        "zh": "爱奇艺分类热榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "iqiyi hot list",
+          "iqiyi trending dramas",
+          "iqiyi heat ranking"
+        ],
+        "zh": [
+          "爱奇艺热榜",
+          "爱奇艺热度",
+          "爱奇艺电视剧榜",
+          "爱奇艺热搜榜"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "iqiyi.trending.titles",
+      "platform": "iqiyi",
+      "object": "media_title",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.045",
+      "title": {
+        "en": "iQIYI hot lists",
+        "zh": "爱奇艺分类热榜"
+      },
+      "summary": {
+        "en": "One of the 11 hot lists on iQIYI's search page, 20 titles in one answer: trending (the default), TV series, short dramas, free, movies, variety shows, animation, kids, comic dramas, documentaries or knowledge. Each has its rank, album ID, title, poster, type, and the year or iQIYI's score out of 10 and the leading cast where the list shows them; ext has iQIYI's heat score (not views), the note the list shows beside it (an update time such as 今日19:30更新, or a badge such as 荣誉殿堂) and the list's own labels. url is iQIYI's search for the title.",
+        "zh": "爱奇艺搜索页的 11 个分类热榜之一，一次 20 部：热搜（默认）、电视剧、短剧、免费、电影、综艺、动漫、少儿、漫剧、纪录片或知识。每部带排名、专辑 ID、片名、海报、类型，榜单有显示时还有年份或爱奇艺 10 分制评分和主演；ext 里有爱奇艺热度值（不是播放量）、榜单在片名旁显示的说明（更新时间如 今日19:30更新，或标记如 荣誉殿堂）和榜单原有的标签。url 是在爱奇艺站内搜索这个片名的页面。"
+      },
+      "params": [
+        {
+          "name": "category",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "trending",
+            "tv_series",
+            "short_drama",
+            "free",
+            "movie",
+            "variety_shows",
+            "animation",
+            "kids",
+            "comic_drama",
+            "documentary",
+            "knowledge"
+          ],
+          "default": "trending",
+          "description": {
+            "en": "Which list: trending (the default), tv_series, short_drama, free, movie, variety_shows, animation, kids, comic_drama, documentary or knowledge.",
+            "zh": "哪个榜：trending 热搜（默认）、tv_series 电视剧、short_drama 短剧、free 免费、movie 电影、variety_shows 综艺、animation 动漫、kids 少儿、comic_drama 漫剧、documentary 纪录片、knowledge 知识。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "content-research"
+      ],
+      "previousIds": [
+        "iqiyi.titles.trending"
+      ],
+      "path": "/v1/iqiyi/trending/titles"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Zhuanzhuan model purchases",
+        "zh": "转转机型成交记录"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "zhuanzhuan recent sales",
+          "used phone sold prices china"
+        ],
+        "zh": [
+          "转转成交记录",
+          "二手手机成交价",
+          "转转购买记录"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "zhuanzhuan.list.model_deals",
+      "platform": "zhuanzhuan",
+      "object": "price_point",
+      "list": true,
+      "pageSize": 40,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "Zhuanzhuan model purchases",
+        "zh": "转转机型成交记录"
+      },
+      "summary": {
+        "en": "The latest purchases of one model on Zhuanzhuan, up to 40 in one answer, newest first: what the buyer paid in yuan (price), the unit's condition grade and specs (name, such as 95B 128G 国行), when (at: to the minute for 15分钟前, the start of that day in Beijing time for 今天 or 2天前; ext.time_label is the page's own words) and the picture. Buyers are never named.",
+        "zh": "转转上某个机型最近的成交记录，一次最多 40 条，从新到旧：买家付的价格（price，元）、这台的成色等级和配置（name，如 95B 128G 国行）、成交时间（at：「15分钟前」精确到分钟，「今天」「2天前」取北京时间当天零点；ext.time_label 是页面原文）和图片。不提供买家信息。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "129387",
+          "description": {
+            "en": "The model ID, as zhuanzhuan.search.models or a listing (ext.model_id) gives it.",
+            "zh": "机型 ID，即 zhuanzhuan.search.models 或商品的 ext.model_id。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "zhuanzhuan.models.deals.list"
+      ],
+      "path": "/v1/zhuanzhuan/list/model_deals"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Zhuanzhuan model inspection records",
+        "zh": "转转机型验机记录"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "zhuanzhuan inspection records"
+        ],
+        "zh": [
+          "转转验机记录",
+          "转转质检记录",
+          "二手手机验机"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "zhuanzhuan.list.model_inspections",
+      "platform": "zhuanzhuan",
+      "object": "snippet",
+      "list": true,
+      "pageSize": 40,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "Zhuanzhuan model inspection records",
+        "zh": "转转机型验机记录"
+      },
+      "summary": {
+        "en": "The latest units of one model through Zhuanzhuan's official inspection, up to 40 in one answer: the result as the page words it (text: 已通过验机, 复验后与报告有1处差异…), the unit's condition grade and specs (title), the inspection center (source) and the picture; ext has whether it passed. Phones, tablets, laptops, earphones and watches have records; other models answer an empty list. No dates.",
+        "zh": "转转官方验机最近验过的某个机型，一次最多 40 台：页面上的验机结果（text，如 已通过验机、复验后与报告有1处差异）、这台的成色等级和配置（title）、验机中心（source）和图片；ext 里有是否通过。手机、平板、笔记本、耳机和手表才有记录，其他机型返回空列表。没有日期。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "129387",
+          "description": {
+            "en": "The model ID, as zhuanzhuan.search.models or a listing (ext.model_id) gives it.",
+            "zh": "机型 ID，即 zhuanzhuan.search.models 或商品的 ext.model_id。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research"
+      ],
+      "previousIds": [
+        "zhuanzhuan.models.inspections.list"
+      ],
+      "path": "/v1/zhuanzhuan/list/model_inspections"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Zhuanzhuan completed trade-ins",
+        "zh": "转转回收成交记录"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "zhuanzhuan trade in deals",
+          "phone trade in prices paid china"
+        ],
+        "zh": [
+          "转转回收记录",
+          "手机回收成交价",
+          "转转回收评价"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "zhuanzhuan.list.trade_in_deals",
+      "platform": "zhuanzhuan",
+      "object": "price_point",
+      "list": true,
+      "pageSize": 10,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "Zhuanzhuan completed trade-ins",
+        "zh": "转转回收成交记录"
+      },
+      "summary": {
+        "en": "Trade-ins just completed on Zhuanzhuan across all models, newest first, 10 a page: the model by name (symbol; the page gives no model ID), what the seller got in yuan (price) and the day it closed (at, the start of that day in Beijing time; ext.time_label is the page's words); ext has how it was collected (上门回收, 邮寄回收), the seller's satisfaction and grade, their review with its tags and pictures, and when the review was posted. Who sold it, and where, is never given.",
+        "zh": "转转上刚完成的回收订单，全部机型，从新到旧，每页 10 条：机型名称（symbol；页面不给机型 ID）、卖家拿到的价格（price，元）和成交日期（at，北京时间当天零点；ext.time_label 是页面原文）；ext 里有回收方式（上门回收、邮寄回收）、卖家的满意度和评价等级、评价内容及其标签和图片，以及评价时间。不提供卖家是谁、在哪里。"
+      },
+      "params": [
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "word-of-mouth"
+      ],
+      "previousIds": [
+        "zhuanzhuan.trade_in.deals.list"
+      ],
+      "path": "/v1/zhuanzhuan/list/trade_in_deals"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Zhuanzhuan trade-in market",
+        "zh": "转转回收行情"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "zhuanzhuan trade in market",
+          "phone trade in price index china"
+        ],
+        "zh": [
+          "转转回收行情",
+          "手机回收行情",
+          "二手回收价格走势"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "zhuanzhuan.list.trade_in_market",
+      "platform": "zhuanzhuan",
+      "object": "price_quote",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "Zhuanzhuan trade-in market",
+        "zh": "转转回收行情"
+      },
+      "summary": {
+        "en": "Trade-in prices across the models of one category on Zhuanzhuan, most sought-after first, 20 a page: model ID and name, the reference price in yuan (price, the weighted average of the last four full weeks of trade-ins) and the daily price over about a week (history); ext has the latest day's average (latest_price, for the day in data_date), the price and heat changes (0.02 is up 2%), the heat index, when the latest trade-in closed and the picture. Phones when no category is given; filter by brand. Categories without a trade-in market, cameras among them, answer an empty list.",
+        "zh": "转转某个类目下各机型的回收行情，按热门程度排，每页 20 个：机型 ID 和名称、回收参考价（price，元，最近 4 个完整自然周回收成交的加权均价）和近约一周每天的价格（history）；ext 里有最近一天的均价（latest_price，日期见 data_date）、价格和热度的涨跌比例（0.02 为涨 2%）、热度指数、最近一笔回收的时间和图片。不填类目为手机；可按品牌筛选。没有回收行情的类目（如相机）返回空列表。"
+      },
+      "params": [
+        {
+          "name": "category_id",
+          "type": "string",
+          "required": false,
+          "example": "101",
+          "description": {
+            "en": "A category ID, such as 101 for phones (the default), 119 for tablets or 1100000016 for laptops.",
+            "zh": "类目 ID，如 101 为手机（默认）、119 为平板、1100000016 为笔记本。"
+          }
+        },
+        {
+          "name": "brand",
+          "type": "string",
+          "required": false,
+          "example": "10530",
+          "description": {
+            "en": "Only one brand, by its ID, such as 10530 for Apple (the ext.brand_id of zhuanzhuan.list.trade_in_prices); every brand when left out.",
+            "zh": "只看一个品牌，填品牌 ID，如 10530 为苹果（即 zhuanzhuan.list.trade_in_prices 的 ext.brand_id）；不填为全部品牌。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "zhuanzhuan.trade_in.market.list"
+      ],
+      "path": "/v1/zhuanzhuan/list/trade_in_market"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Zhuanzhuan trade-in price table",
+        "zh": "转转回收价目表"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "zhuanzhuan trade in price list",
+          "phone buyback price list china"
+        ],
+        "zh": [
+          "转转回收价目表",
+          "手机回收价格表",
+          "回收报价单"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "zhuanzhuan.list.trade_in_prices",
+      "platform": "zhuanzhuan",
+      "object": "price_quote",
+      "list": true,
+      "pageSize": 4000,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "Zhuanzhuan trade-in price table",
+        "zh": "转转回收价目表"
+      },
+      "summary": {
+        "en": "The most Zhuanzhuan pays in trade-in for every model of one category, all in one answer (phones, the default, come to about 4,000 models and laptops to about 7,500): model ID and name and the price in yuan where Zhuanzhuan gives one (some models have none); ext has the brand and its ID, the series ID, the brand's initial letter, and how much more, in percent, Zhuanzhuan says selling it there yourself fetches (sell_extra_pct). Filter by brand. Phones, tablets, laptops, earphones, cameras and computer parts have a table.",
+        "zh": "转转某个类目下每个机型的最高回收价，一次返回全部（手机为默认，约 4000 个机型；笔记本约 7500 个）：机型 ID 和名称，以及转转给了价的机型的价格（元，部分机型没有）；ext 里有品牌和品牌 ID、系列 ID、品牌首字母，以及转转写的自己挂卖比直接回收多卖百分之几（sell_extra_pct）。可按品牌筛选。手机、平板、笔记本、耳机、相机和电脑配件有价目表。"
+      },
+      "params": [
+        {
+          "name": "category_id",
+          "type": "string",
+          "required": false,
+          "example": "101",
+          "description": {
+            "en": "A category ID, such as 101 for phones (the default), 119 for tablets or 1100000016 for laptops.",
+            "zh": "类目 ID，如 101 为手机（默认）、119 为平板、1100000016 为笔记本。"
+          }
+        },
+        {
+          "name": "brand",
+          "type": "string",
+          "required": false,
+          "example": "10530",
+          "description": {
+            "en": "Only one brand, by its ID, such as 10530 for Apple (the ext.brand_id of zhuanzhuan.list.trade_in_prices); every brand when left out.",
+            "zh": "只看一个品牌，填品牌 ID，如 10530 为苹果（即 zhuanzhuan.list.trade_in_prices 的 ext.brand_id）；不填为全部品牌。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research"
+      ],
+      "previousIds": [
+        "zhuanzhuan.trade_in.prices.list"
+      ],
+      "path": "/v1/zhuanzhuan/list/trade_in_prices"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.035",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Zhuanzhuan model trade-in quote",
+        "zh": "转转机型回收参考价"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "zhuanzhuan trade in quote",
+          "iphone trade in value china"
+        ],
+        "zh": [
+          "转转回收参考价",
+          "手机回收估价",
+          "旧手机值多少钱"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "zhuanzhuan.get.trade_in_quote",
+      "platform": "zhuanzhuan",
+      "object": "price_quote",
+      "list": false,
+      "unit": "call",
+      "price": "0.035",
+      "title": {
+        "en": "Zhuanzhuan model trade-in quote",
+        "zh": "转转机型回收参考价"
+      },
+      "summary": {
+        "en": "What Zhuanzhuan pays for one model in trade-in, in yuan: the reference price (price, the weighted average of the last four full weeks of trade-ins; ext.explanation says how it was worked out) and its weekly average, lowest and highest over 16 weeks (history). ext has the price and heat changes, the heat index and its daily history (days sets how far back, 7 to 365), the share of models in its category it beats on heat (lead_pct), the most common condition of each part among the units traded in, the prices of up to 20 recent trade-ins, and the storage, colour and other options with the attr_pair that prices one configuration through filters. Models without a trade-in market, cameras among them, answer not_found.",
+        "zh": "转转回收某个机型的价格（元）：回收参考价（price，最近 4 个完整自然周回收成交的加权均价；ext.explanation 是计算说明）和近 16 周每周的均价、最低价和最高价（history）。ext 里有价格和热度的涨跌比例、热度指数和每天的热度（往前看多少天由 days 定，7 到 365）、热度超过同类目百分之多少的机型（lead_pct）、回收机各部位最常见的成色、最近最多 20 笔回收价，以及存储容量、颜色等可选规格和对应的 attr_pair，传进 filters 可按某个配置报价。没有回收行情的机型（如相机）返回 not_found。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "129387",
+          "description": {
+            "en": "The model ID, as zhuanzhuan.search.models or a listing (ext.model_id) gives it.",
+            "zh": "机型 ID，即 zhuanzhuan.search.models 或商品的 ext.model_id。"
+          }
+        },
+        {
+          "name": "filters",
+          "type": "string",
+          "required": false,
+          "example": "10491:678741",
+          "description": {
+            "en": "The configuration to price: attr_pair values from ext.options, joined by commas, such as 10491:678741 for 128 GB. Options left out take their defaults; without filters, the model's reference price.",
+            "zh": "要报价的配置：ext.options 里的 attr_pair，用逗号连接，如 10491:678741 为 128G。没给的规格按默认；不填为机型的参考价。"
+          }
+        },
+        {
+          "name": "days",
+          "type": "string",
+          "required": false,
+          "example": "30",
+          "description": {
+            "en": "How many days the daily heat covers, 7 to 365; 30 when left out.",
+            "zh": "每日热度覆盖多少天，7 到 365；不填为 30。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "zhuanzhuan.trade_in.quote.get"
+      ],
+      "path": "/v1/zhuanzhuan/get/trade_in_quote"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Zhuanzhuan hot trade-in models",
+        "zh": "转转回收热门机型榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "zhuanzhuan most traded in phones"
+        ],
+        "zh": [
+          "转转回收热门榜",
+          "回收热门机型",
+          "最多人卖的手机"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "zhuanzhuan.trending.trade_in_models",
+      "platform": "zhuanzhuan",
+      "object": "price_quote",
+      "list": true,
+      "pageSize": 10,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "Zhuanzhuan hot trade-in models",
+        "zh": "转转回收热门机型榜"
+      },
+      "summary": {
+        "en": "The models people trade in to Zhuanzhuan most, 10 a page: all brands (the default), Apple or Android, each with its model ID and name; ext has its rank, Zhuanzhuan's hot value (heat) and the picture. The board shows no price: zhuanzhuan.get.trade_in_quote gives it by the ID.",
+        "zh": "转转上回收最多的机型榜，每页 10 个：全部品牌（默认）、苹果或安卓，每个带机型 ID 和名称；ext 里有排名、转转给的热度值（heat）和图片。榜单不显示价格：用机型 ID 调 zhuanzhuan.get.trade_in_quote 可查。"
+      },
+      "params": [
+        {
+          "name": "board",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "hot_all",
+            "hot_apple",
+            "hot_android"
+          ],
+          "default": "hot_all",
+          "description": {
+            "en": "All brands (the default), Apple or Android.",
+            "zh": "全部品牌（默认）、苹果或安卓。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research",
+        "product-research"
+      ],
+      "previousIds": [
+        "zhuanzhuan.trade_in.models.trending"
+      ],
+      "path": "/v1/zhuanzhuan/trending/trade_in_models"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.06",
+      "minimum": null,
+      "chargeWhenEmpty": "0.06",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Zhuanzhuan faults that lower trade-in prices",
+        "zh": "转转回收瑕疵影响榜"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "phone trade in price factors"
+        ],
+        "zh": [
+          "回收压价因素",
+          "手机瑕疵影响回收价",
+          "转转瑕疵榜"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "zhuanzhuan.list.trade_in_defects",
+      "platform": "zhuanzhuan",
+      "object": "snippet",
+      "list": true,
+      "pageSize": 8,
+      "unit": "call",
+      "price": "0.06",
+      "title": {
+        "en": "Zhuanzhuan faults that lower trade-in prices",
+        "zh": "转转回收瑕疵影响榜"
+      },
+      "summary": {
+        "en": "The faults that lower a Zhuanzhuan trade-in price, one kind at a time, 4 to 8 in one answer: appearance (the default), display, repairs, functions or specs. Each has its name (title), the kind in Zhuanzhuan's words (source, such as 外观类), what causes it and the inspection center's advice (text; apart in ext.cause and ext.advice), and how much it weighs on the price (ext.impact_weight, higher lowers it more).",
+        "zh": "转转回收时会压价的瑕疵，按类别看，一次 4 到 8 条：外观（默认）、屏幕显示、维修、功能或规格。每条带瑕疵名称（title）、转转写的类别（source，如 外观类）、产生原因和质检中心的用机建议（text；ext.cause 和 ext.advice 分开给），以及对价格影响的权重（ext.impact_weight，越大压价越多）。"
+      },
+      "params": [
+        {
+          "name": "board",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "defect_appearance",
+            "defect_display",
+            "defect_repair",
+            "defect_function",
+            "defect_specs"
+          ],
+          "default": "defect_appearance",
+          "description": {
+            "en": "Which kind of fault: defect_appearance (the default), defect_display, defect_repair, defect_function or defect_specs.",
+            "zh": "哪类瑕疵：defect_appearance 外观（默认）、defect_display 屏幕显示、defect_repair 维修、defect_function 功能、defect_specs 规格。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research"
+      ],
+      "previousIds": [
+        "zhuanzhuan.trade_in.defects.list"
+      ],
+      "path": "/v1/zhuanzhuan/list/trade_in_defects"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.009",
+      "minimum": null,
+      "chargeWhenEmpty": "0.009",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Official Account article archive search",
+        "zh": "公众号文章库检索"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "wechat article archive search",
+          "search official account articles by keyword"
+        ],
+        "zh": [
+          "公众号文章搜索",
+          "公众号文章检索",
+          "关键词查公众号文章",
+          "公众号文章库"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "paused": false,
+      "id": "wechat_mp.search.articles",
+      "platform": "wechat_mp",
+      "object": "post",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.009",
+      "title": {
+        "en": "Official Account article archive search",
+        "zh": "公众号文章库检索"
+      },
+      "summary": {
+        "en": "Official Account articles that match keywords, from an archive of articles already published, older ones included: 20 a call, each with its title, link and time posted, and the account's __biz in ext.biz. One page, no further pages. Pass a link to wechat_mp.articles.get for the text or wechat_mp.articles.metrics for reads and likes; for what WeChat Search shows today, use wechat.posts.search.",
+        "zh": "按关键词检索已发布的公众号文章库（含较早的文章）：每次 20 篇，带标题、链接和发布时间，ext.biz 是所属公众号的 __biz。只有一页，不能翻页。正文把链接传给 wechat_mp.articles.get，阅读和点赞用 wechat_mp.articles.metrics；要微信搜一搜此刻的结果，用 wechat.posts.search。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "example": "独立储能",
+          "description": {
+            "en": "Keywords, as a person would type them into the platform search box.",
+            "zh": "关键词，和在平台搜索框里输入的一样。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "trend-research"
+      ],
+      "previousIds": [
+        "wechat_mp.articles.search"
+      ],
+      "path": "/v1/wechat_mp/search/articles"
     }
   ]
 }

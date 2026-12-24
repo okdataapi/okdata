@@ -181,3 +181,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [代币排行榜](https://okdata.online/zh/apis/crypto/tokens/trending/)：$0.022/次 · 每页约 20 条结果
 - [代币供应量](https://okdata.online/zh/apis/crypto/supply/get/)：$0.022/次
 - [代币上线交易所](https://okdata.online/zh/apis/crypto/listings/get/)：$0.022/次
+- [代币流通量历史](https://okdata.online/zh/apis/crypto/supply/history/)：$0.022/次 · 每页约 90 条结果

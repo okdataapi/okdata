@@ -185,3 +185,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Tokopedia 店铺商品](https://okdata.online/zh/apis/tokopedia/shops/products/list/)：$0.022/次 · 每页约 20 个商品
 - [Tokopedia 店铺评分](https://okdata.online/zh/apis/tokopedia/shops/ratings/get/)：$0.0035/次
 - [Tokopedia 类目](https://okdata.online/zh/apis/tokopedia/categories/list/)：$0.007/次 · 每页约 30 条结果
+- [Tokopedia 今日促销](https://okdata.online/zh/apis/tokopedia/deals/list/)：$0.012/次 · 每页约 20 个商品

@@ -1,10 +1,10 @@
 # 亚马逊 API
 
-> 22 个国家站点的商品搜索、详情、评论和畅销榜。
+> 22 个国家站点的商品搜索、详情、评论和畅销榜，以及 18 个站点的今日特价。
 
 网页版：https://okdata.online/zh/apis/amazon/
 
-13 个接口，每次 $0.0035 到 $0.60。地区：海外。不需要亚马逊账号或 Cookie。
+14 个接口，每次 $0.0025 到 $0.60。地区：海外。不需要亚马逊账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -21,11 +21,12 @@
 | [亚马逊多个商品的共同关键词](https://okdata.online/zh/apis/amazon/keywords/intersections/list/) | `amazon.list.keyword_intersections` | KeywordRank[] | $0.028/次 · 每页约 100 条结果 |
 | [亚马逊卖家反馈](https://okdata.online/zh/apis/amazon/sellers/reviews/list/) | `amazon.list.seller_reviews` | Review[] | $0.0035/次 · 每页约 5 条评价 |
 | [亚马逊达人店铺](https://okdata.online/zh/apis/amazon/creators/storefront/get/) | `amazon.get.creator_storefront` | Shop | $0.005/次 |
+| [亚马逊今日特价](https://okdata.online/zh/apis/amazon/deals/list/) | `amazon.list.deals` | Product[] | $0.0025/次 · 每页约 30 个商品 |
 
 ## 适合做什么
 
-- 选品定价: `amazon.products.search`, `amazon.products.get`, `amazon.products.reviews.list`, `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.keywords.volume.list`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.get.creator_storefront`
-- 竞品监控: `amazon.products.search`, `amazon.products.get`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.list.seller_reviews`
+- 选品定价: `amazon.products.search`, `amazon.products.get`, `amazon.products.reviews.list`, `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.keywords.volume.list`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.get.creator_storefront`, `amazon.list.deals`
+- 竞品监控: `amazon.products.search`, `amazon.products.get`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.list.seller_reviews`, `amazon.list.deals`
 - 口碑分析: `amazon.products.reviews.list`, `amazon.list.seller_reviews`
 - 热点研究: `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.keywords.volume.list`
 - 找博主: `amazon.get.creator_storefront`

@@ -1,10 +1,10 @@
 # YouTube API
 
-> 视频、评论和字幕。
+> 视频、评论和字幕，直播观看最多的游戏及其直播，以及 YouTube Music 排行榜和新发行。
 
 网页版：https://okdata.online/zh/apis/youtube/
 
-19 个接口，每次 $0.0025 到 $0.005。地区：海外。不需要YouTube账号或 Cookie。
+23 个接口，每次 $0.0025 到 $0.06。地区：海外。不需要YouTube账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -27,12 +27,16 @@
 | [YouTube 频道帖子评论](https://okdata.online/zh/apis/youtube/posts/comments/list/) | `youtube.list.post_comments` | Comment[] | $0.0025/次 · 每页约 20 条评论 |
 | [YouTube 频道帖子评论回复](https://okdata.online/zh/apis/youtube/posts/comments/replies/list/) | `youtube.list.post_comment_replies` | Comment[] | $0.0025/次 · 每页约 10 条评论 |
 | [YouTube 推荐 Shorts](https://okdata.online/zh/apis/youtube/shorts/recommended/list/) | `youtube.list.recommended_shorts` | Post[] | $0.0025/次 · 每页约 10 条帖子 |
+| [YouTube 热门游戏](https://okdata.online/zh/apis/youtube/games/trending/) | `youtube.trending.games` | Trend[] | $0.06/次 · 每页约 50 条榜单 |
+| [YouTube 游戏正在直播](https://okdata.online/zh/apis/youtube/games/lives/list/) | `youtube.list.game_lives` | LiveRoom[] | $0.06/次 · 每页约 50 条结果 |
+| [YouTube Music 排行榜](https://okdata.online/zh/apis/youtube/music/charts/list/) | `youtube.list.music_charts` | ChannelsCollection[] | $0.06/次 · 每页约 20 条结果 |
+| [YouTube Music 新发行](https://okdata.online/zh/apis/youtube/music/releases/list/) | `youtube.list.music_releases` | Music[] | $0.06/次 · 每页约 50 条结果 |
 
 ## 适合做什么
 
-- 内容调研: `youtube.search.videos`, `youtube.get.video_transcript`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.list.channel_videos`, `youtube.shorts.search`, `youtube.channels.playlists.list`, `youtube.playlists.videos.list`, `youtube.videos.related.list`, `youtube.suggestions.list`, `youtube.list.channel_lives`, `youtube.list.recommended_shorts`
+- 内容调研: `youtube.search.videos`, `youtube.get.video_transcript`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.list.channel_videos`, `youtube.shorts.search`, `youtube.channels.playlists.list`, `youtube.playlists.videos.list`, `youtube.videos.related.list`, `youtube.suggestions.list`, `youtube.list.channel_lives`, `youtube.list.recommended_shorts`, `youtube.list.music_charts`, `youtube.list.music_releases`
 - 竞品监控: `youtube.get.video`, `youtube.list.channel_posts`, `youtube.get.post`, `youtube.get.channel`, `youtube.search.channels`, `youtube.list.channel_videos`, `youtube.channels.playlists.list`, `youtube.videos.related.list`, `youtube.list.channel_lives`
 - 口碑分析: `youtube.list.video_comments`, `youtube.list.comment_replies`, `youtube.list.post_comments`, `youtube.list.post_comment_replies`
 - 视频转文字: `youtube.get.video_transcript`
-- 找博主: `youtube.get.channel`, `youtube.search.channels`
-- 热点研究: `youtube.shorts.search`, `youtube.suggestions.list`, `youtube.list.recommended_shorts`
+- 找博主: `youtube.get.channel`, `youtube.search.channels`, `youtube.list.game_lives`
+- 热点研究: `youtube.shorts.search`, `youtube.suggestions.list`, `youtube.list.recommended_shorts`, `youtube.trending.games`, `youtube.list.game_lives`, `youtube.list.music_charts`, `youtube.list.music_releases`

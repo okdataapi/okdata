@@ -189,3 +189,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [公众号低粉爆文榜](https://okdata.online/zh/apis/wechat_mp/articles/breakouts/list/)：$0.075/次 · 每页约 50 条帖子
 - [公众号10万+和原创爆文榜](https://okdata.online/zh/apis/wechat_mp/articles/top/list/)：$0.012/次 · 每页约 50 条帖子
 - [公众号头条阅读增长榜](https://okdata.online/zh/apis/wechat_mp/accounts/trending/)：$0.012/次 · 每页约 20 个账号
+- [公众号文章库检索](https://okdata.online/zh/apis/wechat_mp/articles/search/)：$0.009/次 · 每页约 20 篇文章

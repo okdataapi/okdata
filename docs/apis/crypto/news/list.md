@@ -181,3 +181,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Token rankings](https://okdata.online/apis/crypto/tokens/trending/): $0.022 per call · about 20 results per page
 - [Token supply](https://okdata.online/apis/crypto/supply/get/): $0.022 per call
 - [Token exchange listings](https://okdata.online/apis/crypto/listings/get/): $0.022 per call
+- [Token supply history](https://okdata.online/apis/crypto/supply/history/): $0.022 per call · about 90 results per page

@@ -63,3 +63,4 @@
 - [皮皮虾热搜词](https://okdata.online/zh/apis/pipixia/trends/list/) (`pipixia.list.trends`): $0.0025/次 · 每页约 10 条榜单
 - [知乎热搜（带热度）](https://okdata.online/zh/apis/zhihu/hot_searches/list/) (`zhihu.list.hot_searches`): $0.022/次 · 每页约 30 条榜单
 - [Craigslist 搜索联想词](https://okdata.online/zh/apis/craigslist/suggestions/list/) (`craigslist.list.search_suggestions`): $0.0025/次 · 每页约 12 条榜单
+- [YouTube 热门游戏](https://okdata.online/zh/apis/youtube/games/trending/) (`youtube.trending.games`): $0.06/次 · 每页约 50 条榜单

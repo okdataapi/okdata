@@ -204,3 +204,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [爱奇艺国际版片库搜索](https://okdata.online/zh/apis/iqiyi/titles/search/)：$0.0035/次 · 每页约 10 条结果
 - [爱奇艺视频详情](https://okdata.online/zh/apis/iqiyi/videos/get/)：$0.0035/次
+- [爱奇艺分类热榜](https://okdata.online/zh/apis/iqiyi/titles/trending/)：$0.045/次 · 每页约 20 条结果

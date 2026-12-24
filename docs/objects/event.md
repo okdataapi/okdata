@@ -46,3 +46,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Douyin creator campaign](https://okdata.online/apis/douyin/creator/campaigns/get/) (`douyin.get.creator_campaign`): $0.0025 per call
 - [Douyin hot-spot calendar](https://okdata.online/apis/douyin/hot_calendar/list/) (`douyin.list.hot_calendar`): $0.0025 per call · about 20 results per page
 - [Douyin hot-spot calendar event](https://okdata.online/apis/douyin/hot_calendar/get/) (`douyin.get.hot_calendar_event`): $0.0025 per call
+- [An Eventbrite organizer's events](https://okdata.online/apis/eventbrite/organizers/events/list/) (`eventbrite.list.organizer_events`): $0.0035 per call · about 50 results per page

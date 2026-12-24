@@ -185,3 +185,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [代币供应量](https://okdata.online/zh/apis/crypto/supply/get/)：$0.022/次
 - [代币上线交易所](https://okdata.online/zh/apis/crypto/listings/get/)：$0.022/次
 - [加密货币新闻](https://okdata.online/zh/apis/crypto/news/list/)：$0.012/次 · 每页约 20 条结果
+- [代币流通量历史](https://okdata.online/zh/apis/crypto/supply/history/)：$0.022/次 · 每页约 90 条结果

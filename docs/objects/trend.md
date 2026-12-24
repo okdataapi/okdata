@@ -63,3 +63,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pipixia hot searches](https://okdata.online/apis/pipixia/trends/list/) (`pipixia.list.trends`): $0.0025 per call · about 10 board entries per page
 - [Zhihu hot searches with heat](https://okdata.online/apis/zhihu/hot_searches/list/) (`zhihu.list.hot_searches`): $0.022 per call · about 30 board entries per page
 - [Craigslist search suggestions](https://okdata.online/apis/craigslist/suggestions/list/) (`craigslist.list.search_suggestions`): $0.0025 per call · about 12 board entries per page
+- [YouTube top games](https://okdata.online/apis/youtube/games/trending/) (`youtube.trending.games`): $0.06 per call · about 50 board entries per page

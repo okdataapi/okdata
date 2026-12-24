@@ -1,6 +1,6 @@
 # Dianping Must-Stay List API
 
-> Every hotel on Dianping's Must-Stay List (必住榜, 2021, the list's only edition) for one city, in one answer: name, link, category, rating out of 5, average spend per person, the neighborhood and the list's reasons; ext has the star rating, landmarks nearby, years on the list, tags and photos. dianping.get.shop usually cannot open these hotels' pages.
+> Every hotel on Dianping's Must-Stay List (必住榜, 2021, the list's only edition) for one city, in one answer: name, link, category, rating out of 5, average spend per person and the list's reasons; ext has the star rating, the neighborhood, landmarks nearby, years on the list, tags and photos. dianping.get.shop usually cannot open these hotels' pages.
 
 Canonical page: https://okdata.online/apis/dianping/must_stay/hotels/list/
 
