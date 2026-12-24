@@ -25,23 +25,23 @@
 
 每个任务是几次调用整理成一张表，附可安装的 SKILL.md（索引：https://okdata.online/.well-known/agent-skills/index.json）。
 
-- [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？支持其中 25 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-comment-analysis`。
-- [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？支持其中 24 个平台；例：2 次调用，最多 $0.005。技能 `okdata-competitor-monitoring`。
-- [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？支持其中 36 个平台；例：3 次调用，最多 $0.027。技能 `okdata-brand-mentions`。
-- [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？支持其中 26 个平台；例：3 次调用，最多 $0.0075。技能 `okdata-trending-topics`。
-- [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？支持其中 18 个平台；例：2 次调用，最多 $0.005。技能 `okdata-account-audit`。
-- [爆款拆解](https://okdata.online/zh/skills/viral.md)：这条为什么能火？支持其中 42 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-viral-post-breakdown`。
-- [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？支持其中 25 个平台；例：2 次调用，最多 $0.0075。技能 `okdata-influencer-search`。
-- [视频转文字](https://okdata.online/zh/skills/transcripts.md)：这条视频讲了什么？支持其中 19 个平台；例：1 次调用，最多 $0.005。技能 `okdata-video-transcripts`。
-- [广告素材拆解](https://okdata.online/zh/skills/ads.md)：对手在投什么广告？支持其中 3 个平台；例：2 次调用，最多 $0.01。技能 `okdata-ad-library-research`。
-- [商品与评价](https://okdata.online/zh/skills/products.md)：什么卖得好，买家怎么评价？支持其中 18 个平台；例：4 次调用，最多 $0.02。技能 `okdata-product-research`。
-- [公众号文章监控与导出](https://okdata.online/zh/skills/wechat-articles.md)：这些公众号这周发了什么？能不能全文导出来？支持其中 1 个平台；例：35 次调用，最多 $1.03。技能 `okdata-wechat-article-export`。
-- [找爆款选题](https://okdata.online/zh/skills/viral-topic-finder.md)：小红书、抖音最近什么在爆？粉丝不多也能火的选题有哪些？支持其中 2 个平台；例：7 次调用，最多 $0.1545。技能 `okdata-viral-topic-finder`。
-- [评论导出](https://okdata.online/zh/skills/comments-export.md)：能把这条内容下面的评论全部导出成表格吗？支持其中 25 个平台；例：10 次调用，最多 $0.025。技能 `okdata-comments-export`。
-- [账号视频批量转文字](https://okdata.online/zh/skills/account-videos-to-text.md)：这个号的视频都讲了什么？能全部转成文字稿吗？支持其中 14 个平台；例：4 次调用，最多 $0.1825。技能 `okdata-account-videos-to-text`。
-- [达人报告](https://okdata.online/zh/skills/creator-report.md)：这个达人值不值得投？报价多少？支持其中 5 个平台；例：5 次调用，最多 $0.065。技能 `okdata-creator-report`。
-- [关键词热度对比](https://okdata.online/zh/skills/keyword-heat-compare.md)：这几个词哪个更热？最近是涨还是跌？支持其中 3 个平台；例：2 次调用，最多 $0.0095。技能 `okdata-keyword-heat-compare`。
-- [公众号历史文章导出](https://okdata.online/zh/skills/wechat-history-export.md)：能把这个公众号从第一篇到现在的文章全部列成表吗？支持其中 1 个平台；例：10 次调用，最多 $0.22。技能 `okdata-wechat-history-export`。
+- [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？130 个平台中支持 25 个；例：3 次调用，最多 $0.0075。技能 `okdata-comment-analysis`。
+- [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？130 个平台中支持 24 个；例：2 次调用，最多 $0.005。技能 `okdata-competitor-monitoring`。
+- [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？130 个平台中支持 36 个；例：3 次调用，最多 $0.027。技能 `okdata-brand-mentions`。
+- [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？130 个平台中支持 26 个；例：3 次调用，最多 $0.0075。技能 `okdata-trending-topics`。
+- [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？130 个平台中支持 18 个；例：2 次调用，最多 $0.005。技能 `okdata-account-audit`。
+- [爆款拆解](https://okdata.online/zh/skills/viral.md)：这条为什么能火？130 个平台中支持 42 个；例：2 次调用，最多 $0.0075。技能 `okdata-viral-post-breakdown`。
+- [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？130 个平台中支持 25 个；例：2 次调用，最多 $0.0075。技能 `okdata-influencer-search`。
+- [视频转文字](https://okdata.online/zh/skills/transcripts.md)：这条视频讲了什么？130 个平台中支持 19 个；例：1 次调用，最多 $0.005。技能 `okdata-video-transcripts`。
+- [广告素材拆解](https://okdata.online/zh/skills/ads.md)：对手在投什么广告？130 个平台中支持 3 个；例：2 次调用，最多 $0.01。技能 `okdata-ad-library-research`。
+- [商品与评价](https://okdata.online/zh/skills/products.md)：什么卖得好，买家怎么评价？130 个平台中支持 18 个；例：4 次调用，最多 $0.02。技能 `okdata-product-research`。
+- [公众号文章监控与导出](https://okdata.online/zh/skills/wechat-articles.md)：这些公众号这周发了什么？能不能全文导出来？130 个平台中支持 1 个；例：35 次调用，最多 $1.03。技能 `okdata-wechat-article-export`。
+- [找爆款选题](https://okdata.online/zh/skills/viral-topic-finder.md)：小红书、抖音最近什么在爆？粉丝不多也能火的选题有哪些？130 个平台中支持 2 个；例：7 次调用，最多 $0.1545。技能 `okdata-viral-topic-finder`。
+- [评论导出](https://okdata.online/zh/skills/comments-export.md)：能把这条内容下面的评论全部导出成表格吗？130 个平台中支持 25 个；例：10 次调用，最多 $0.025。技能 `okdata-comments-export`。
+- [账号视频批量转文字](https://okdata.online/zh/skills/account-videos-to-text.md)：这个号的视频都讲了什么？能全部转成文字稿吗？130 个平台中支持 14 个；例：4 次调用，最多 $0.1825。技能 `okdata-account-videos-to-text`。
+- [达人报告](https://okdata.online/zh/skills/creator-report.md)：这个达人值不值得投？报价多少？130 个平台中支持 5 个；例：5 次调用，最多 $0.065。技能 `okdata-creator-report`。
+- [关键词热度对比](https://okdata.online/zh/skills/keyword-heat-compare.md)：这几个词哪个更热？最近是涨还是跌？130 个平台中支持 3 个；例：2 次调用，最多 $0.0095。技能 `okdata-keyword-heat-compare`。
+- [公众号历史文章导出](https://okdata.online/zh/skills/wechat-history-export.md)：能把这个公众号从第一篇到现在的文章全部列成表吗？130 个平台中支持 1 个；例：10 次调用，最多 $0.22。技能 `okdata-wechat-history-export`。
 
 ## 查资料（不需要 Key）
 
