@@ -1,6 +1,6 @@
 # Google web search API
 
-> A Google results page for a query, as a searcher in that country sees it: organic results (title, link, snippet, rank), ads, the AI overview, People also ask, related searches and the knowledge panel. One page of about 10 results a call; ask for page 2 and on with page.
+> A Google results page for a query, as a searcher in that country sees it: organic results (title, link, snippet, rank), ads, the AI overview, People also ask, related searches and the knowledge panel. One page of about 10 results a call; ask for page 2 and on with page. At busy times an answer may hold the organic results only; meta.unavailable then names the parts left out.
 
 Canonical page: https://okdata.online/apis/google/search/
 
@@ -229,3 +229,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [A publisher's news on Google News](https://okdata.online/apis/google/news/publisher/list/): $0.016 per call · about 20 results per page
 - [Google News story coverage](https://okdata.online/apis/google/news/story/list/): $0.016 per call · about 20 results per page
 - [Google News breaking news](https://okdata.online/apis/google/news/breaking/list/): $0.016 per call · about 20 results per page
+- [Google News about a person, company or place](https://okdata.online/apis/google/news/entity/list/): $0.016 per call · about 20 results per page
+- [Google News topic sections](https://okdata.online/apis/google/news/topic_sections/list/): $0.007 per call · about 10 results per page
+- [Google News section](https://okdata.online/apis/google/news/section/list/): $0.016 per call · about 20 results per page

@@ -63,3 +63,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Kuaishou live room search](https://okdata.online/apis/kuaishou/live/search/) (`kuaishou.search.live_rooms`): $0.022 per call · about 10 results per page
 - [Odysee live now](https://okdata.online/apis/odysee/streams/trending/) (`odysee.trending.streams`): $0.028 per call · about 20 results per page
 - [A YouTube game's live streams](https://okdata.online/apis/youtube/games/lives/list/) (`youtube.list.game_lives`): $0.06 per call · about 50 results per page
+- [Douyu live rooms in a category](https://okdata.online/apis/douyu/categories/rooms/list/) (`douyu.list.category_rooms`): $0.19 per call · about 100 results per page
+- [Douyu live room](https://okdata.online/apis/douyu/live/rooms/get/) (`douyu.get.live_room`): $0.0025 per call

@@ -24,3 +24,4 @@
 - [Amazon 商品卖家报价](https://okdata.online/zh/apis/amazon/products/offers/list/) (`amazon.products.offers.list`): $0.016/次 · 每页约 10 条结果
 - [Amazon 商品库存](https://okdata.online/zh/apis/amazon/products/stock/get/) (`amazon.products.stock.get`): $0.016/次
 - [Walmart 商品卖家报价](https://okdata.online/zh/apis/walmart/products/offers/list/) (`walmart.list.product_offers`): $0.12/次 · 每页约 10 条结果
+- [懂车帝车型本地报价](https://okdata.online/zh/apis/dongchedi/cars/prices/list/) (`dongchedi.list.car_prices`): $0.06/次 · 每页约 50 条结果

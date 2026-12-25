@@ -1,6 +1,6 @@
 # 网易云音乐榜单 API
 
-> 网易云音乐飙升榜前 20 首：歌名、歌手、专辑、时长、封面和链接；榜单播放和收藏数在 ext。
+> 网易云音乐某个榜单里的歌，每页 20 首：不指定榜单时为飙升榜前 20 首，也可用 netease_music.list.chart_directory 返回的榜单 ID 看任意榜单的前 100 首。每首带歌名、歌手、专辑、时长、封面和链接；排名和榜单的播放、收藏数在 ext。
 
 网页版：https://okdata.online/zh/apis/netease_music/charts/list/
 
@@ -19,6 +19,8 @@
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
+| `id` | string | 否 |  | netease_music.list.chart_directory 返回的榜单 ID，如 3778678 为热歌榜；不填为飙升榜前 20 首。（例：`3778678`） |
+| `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -47,8 +49,9 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ### cURL
 
 ```bash
-curl "https://api.okdata.online/v1/netease_music/charts/list" \
-  -H "Authorization: Bearer $OKDATA_API_KEY"
+curl -G "https://api.okdata.online/v1/netease_music/charts/list" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'id=3778678'
 ```
 
 ### Python
@@ -60,7 +63,7 @@ import requests
 resp = requests.get(
     "https://api.okdata.online/v1/netease_music/charts/list",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
-    params={},
+    params={"id": "3778678"},
     timeout=60,
 )
 body = resp.json()
@@ -76,6 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 
 ```ts
 const url = new URL('https://api.okdata.online/v1/netease_music/charts/list');
+url.searchParams.set('id', "3778678");
 
 const res = await fetch(url, {
   headers: {
@@ -97,7 +101,8 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "netease_music.charts.list"
+    "capability": "netease_music.charts.list",
+    "id": "3778678"
   }
 }
 ```
@@ -129,9 +134,9 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": null,
-    "cursor_expires_at": null,
-    "has_more": false,
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
     "returned": 1
   },
   "warnings": [],
@@ -180,3 +185,9 @@ console.log('cost: $' + body.meta.billing.amount);
 ## 网易云音乐的其他接口
 
 - [网易云音乐随机热评](https://okdata.online/zh/apis/netease_music/hot_comments/random/)：$0.0025/次
+- [网易云音乐歌曲详情](https://okdata.online/zh/apis/netease_music/songs/get/)：$0.035/次
+- [网易云音乐歌曲百科](https://okdata.online/zh/apis/netease_music/songs/facts/list/)：$0.035/次 · 每页约 12 条结果
+- [网易云音乐榜单目录](https://okdata.online/zh/apis/netease_music/charts/directory/list/)：$0.06/次 · 每页约 70 条结果
+- [网易云音乐新歌速递](https://okdata.online/zh/apis/netease_music/songs/new/list/)：$0.028/次 · 每页约 100 条结果
+- [网易云音乐热门歌手](https://okdata.online/zh/apis/netease_music/artists/trending/)：$0.06/次 · 每页约 20 个账号
+- [网易云音乐歌手榜](https://okdata.online/zh/apis/netease_music/artists/chart/list/)：$0.06/次 · 每页约 100 个账号

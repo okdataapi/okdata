@@ -36,3 +36,4 @@
 - [Craigslist 城市站点](https://okdata.online/zh/apis/craigslist/areas/list/) (`craigslist.list.areas`): $0.0025/次 · 每页约 707 条结果
 - [Craigslist 类目](https://okdata.online/zh/apis/craigslist/categories/list/) (`craigslist.list.categories`): $0.0025/次 · 每页约 178 条结果
 - [Shopee 店铺分类](https://okdata.online/zh/apis/shopee/shops/categories/list/) (`shopee.list.shop_categories`): $0.075/次 · 每页约 50 条结果
+- [斗鱼直播分区](https://okdata.online/zh/apis/douyu/categories/list/) (`douyu.list.categories`): $0.007/次 · 每页约 100 条结果

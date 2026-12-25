@@ -199,3 +199,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Qwen answer](https://okdata.online/apis/ai_search/qwen/answers/get/): $0.028 per call
 - [Doubao product recommendations](https://okdata.online/apis/ai_search/doubao/products/list/): $0.06 per call
 - [Baidu AI answer](https://okdata.online/apis/ai_search/baidu/answers/get/): $0.028 per call
+- [ChatGPT answer](https://okdata.online/apis/ai_search/chatgpt/answers/get/): $0.0025 per call
+- [Gemini answer](https://okdata.online/apis/ai_search/gemini/answers/get/): $0.0025 per call
+- [Perplexity answer](https://okdata.online/apis/ai_search/perplexity/answers/get/): $0.0025 per call
+- [Microsoft Copilot answer](https://okdata.online/apis/ai_search/copilot/answers/get/): $0.0025 per call
+- [Google AI Mode answer](https://okdata.online/apis/ai_search/google_ai_mode/answers/get/): $0.0025 per call
+- [Google AI Overview for a search](https://okdata.online/apis/ai_search/google_ai_overview/answers/get/): $0.0025 per call

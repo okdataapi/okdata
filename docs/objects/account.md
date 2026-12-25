@@ -105,3 +105,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Odysee channel search](https://okdata.online/apis/odysee/channels/search/) (`odysee.search.channels`): $0.028 per call · about 20 accounts per page
 - [Popular Eventbrite organizers in a city](https://okdata.online/apis/eventbrite/organizers/trending/) (`eventbrite.trending.organizers`): $0.035 per call · about 8 accounts per page
 - [Eventbrite organizer profile](https://okdata.online/apis/eventbrite/organizers/get/) (`eventbrite.get.organizer`): $0.005 per call
+- [NetEase Cloud Music popular artists](https://okdata.online/apis/netease_music/artists/trending/) (`netease_music.trending.artists`): $0.06 per call · about 20 accounts per page
+- [NetEase Cloud Music artist chart](https://okdata.online/apis/netease_music/artists/chart/list/) (`netease_music.list.artist_chart`): $0.06 per call · about 100 accounts per page

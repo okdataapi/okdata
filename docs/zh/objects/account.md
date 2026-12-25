@@ -105,3 +105,5 @@
 - [Odysee 频道搜索](https://okdata.online/zh/apis/odysee/channels/search/) (`odysee.search.channels`): $0.028/次 · 每页约 20 个账号
 - [Eventbrite 城市热门主办方](https://okdata.online/zh/apis/eventbrite/organizers/trending/) (`eventbrite.trending.organizers`): $0.035/次 · 每页约 8 个账号
 - [Eventbrite 主办方主页](https://okdata.online/zh/apis/eventbrite/organizers/get/) (`eventbrite.get.organizer`): $0.005/次
+- [网易云音乐热门歌手](https://okdata.online/zh/apis/netease_music/artists/trending/) (`netease_music.trending.artists`): $0.06/次 · 每页约 20 个账号
+- [网易云音乐歌手榜](https://okdata.online/zh/apis/netease_music/artists/chart/list/) (`netease_music.list.artist_chart`): $0.06/次 · 每页约 100 个账号

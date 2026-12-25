@@ -157,3 +157,9 @@ console.log('cost: $' + body.meta.billing.amount);
 ## 网易云音乐的其他接口
 
 - [网易云音乐榜单](https://okdata.online/zh/apis/netease_music/charts/list/)：$0.0025/次 · 每页约 20 条结果
+- [网易云音乐歌曲详情](https://okdata.online/zh/apis/netease_music/songs/get/)：$0.035/次
+- [网易云音乐歌曲百科](https://okdata.online/zh/apis/netease_music/songs/facts/list/)：$0.035/次 · 每页约 12 条结果
+- [网易云音乐榜单目录](https://okdata.online/zh/apis/netease_music/charts/directory/list/)：$0.06/次 · 每页约 70 条结果
+- [网易云音乐新歌速递](https://okdata.online/zh/apis/netease_music/songs/new/list/)：$0.028/次 · 每页约 100 条结果
+- [网易云音乐热门歌手](https://okdata.online/zh/apis/netease_music/artists/trending/)：$0.06/次 · 每页约 20 个账号
+- [网易云音乐歌手榜](https://okdata.online/zh/apis/netease_music/artists/chart/list/)：$0.06/次 · 每页约 100 个账号

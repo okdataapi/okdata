@@ -191,3 +191,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More App Store endpoints
 
 - [App Store app details](https://okdata.online/apis/app_store/apps/get/): $0.0025 per call
+- [App Store app search](https://okdata.online/apis/app_store/apps/search/): $0.0025 per call · about 20 products per page
+- [App Store search suggestions](https://okdata.online/apis/app_store/suggestions/list/): $0.016 per call · about 10 board entries per page
+- [App Store version history](https://okdata.online/apis/app_store/apps/versions/list/): $0.06 per call · about 25 posts per page
+- [App Store privacy labels](https://okdata.online/apis/app_store/apps/privacy/get/): $0.035 per call

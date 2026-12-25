@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/google/
 
-29 endpoints, $0.0035 to $0.19 per call. Region: Global. No Google login or cookies needed.
+32 endpoints, $0.0035 to $0.19 per call. Region: Global. No Google login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -37,12 +37,15 @@ Canonical page: https://okdata.online/apis/google/
 | [A publisher's news on Google News](https://okdata.online/apis/google/news/publisher/list/) | `google.list.publisher_news` | NewsArticle[] | $0.016 per call · about 20 results per page |
 | [Google News story coverage](https://okdata.online/apis/google/news/story/list/) | `google.list.story_coverage` | NewsArticle[] | $0.016 per call · about 20 results per page |
 | [Google News breaking news](https://okdata.online/apis/google/news/breaking/list/) | `google.list.breaking_news` | NewsArticle[] | $0.016 per call · about 20 results per page |
+| [Google News about a person, company or place](https://okdata.online/apis/google/news/entity/list/) | `google.list.entity_news` | NewsArticle[] | $0.016 per call · about 20 results per page |
+| [Google News topic sections](https://okdata.online/apis/google/news/topic_sections/list/) | `google.list.topic_sections` | Topic[] | $0.007 per call · about 10 results per page |
+| [Google News section](https://okdata.online/apis/google/news/section/list/) | `google.list.section_news` | NewsArticle[] | $0.016 per call · about 20 results per page |
 
 ## Good for
 
 - Ad intelligence: `google.search.advertisers`, `google.list.advertiser_ads`, `google.get.ad`, `google.list.removed_ads`, `google.get.removed_ad`, `google.list.political_ads`, `google.list.political_advertisers`, `google.get.advertiser`
-- Competitor monitoring: `google.list.advertiser_ads`, `google.search`, `google.news.search`, `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.jobs.search`, `google.maps.places.get`, `google.maps.places.reviews.list`, `google.get.ad`, `google.get.advertiser`, `google.list.publisher_news`
-- Content research: `google.search`, `google.images.search`, `google.suggestions.list`, `google.videos.search`, `google.scholar.search`, `google.list.news_headlines`, `google.list.topic_news`, `google.list.local_news`
+- Competitor monitoring: `google.list.advertiser_ads`, `google.search`, `google.news.search`, `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.jobs.search`, `google.maps.places.get`, `google.maps.places.reviews.list`, `google.get.ad`, `google.get.advertiser`, `google.list.publisher_news`, `google.list.entity_news`
+- Content research: `google.search`, `google.images.search`, `google.suggestions.list`, `google.videos.search`, `google.scholar.search`, `google.list.news_headlines`, `google.list.topic_news`, `google.list.local_news`, `google.list.entity_news`, `google.list.section_news`
 - Word of mouth: `google.news.search`, `google.maps.places.reviews.list`, `google.list.local_news`, `google.list.publisher_news`, `google.list.story_coverage`, `google.list.breaking_news`
 - Product research: `google.shopping.search`, `google.maps.places.search`, `google.patents.search`, `google.maps.places.get`
-- Trend research: `google.trends.trending.list`, `google.history.search_interest`, `google.list.news_headlines`, `google.list.news_topics`, `google.list.topic_news`, `google.list.story_coverage`, `google.list.breaking_news`
+- Trend research: `google.trends.trending.list`, `google.history.search_interest`, `google.list.news_headlines`, `google.list.news_topics`, `google.list.topic_news`, `google.list.story_coverage`, `google.list.breaking_news`, `google.list.topic_sections`, `google.list.section_news`

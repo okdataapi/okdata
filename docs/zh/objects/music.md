@@ -40,3 +40,6 @@
 - [SoundCloud 播放列表搜索](https://okdata.online/zh/apis/soundcloud/playlists/search/) (`soundcloud.search.playlists`): $0.0035/次 · 每页约 20 条结果
 - [快手音乐搜索](https://okdata.online/zh/apis/kuaishou/music/search/) (`kuaishou.search.music`): $0.022/次 · 每页约 48 条结果
 - [YouTube Music 新发行](https://okdata.online/zh/apis/youtube/music/releases/list/) (`youtube.list.music_releases`): $0.06/次 · 每页约 50 条结果
+- [网易云音乐歌曲详情](https://okdata.online/zh/apis/netease_music/songs/get/) (`netease_music.get.song`): $0.035/次
+- [网易云音乐榜单目录](https://okdata.online/zh/apis/netease_music/charts/directory/list/) (`netease_music.list.chart_directory`): $0.06/次 · 每页约 70 条结果
+- [网易云音乐新歌速递](https://okdata.online/zh/apis/netease_music/songs/new/list/) (`netease_music.list.new_songs`): $0.028/次 · 每页约 100 条结果

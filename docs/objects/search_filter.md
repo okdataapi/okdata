@@ -36,3 +36,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Craigslist city sites](https://okdata.online/apis/craigslist/areas/list/) (`craigslist.list.areas`): $0.0025 per call · about 707 results per page
 - [Craigslist categories](https://okdata.online/apis/craigslist/categories/list/) (`craigslist.list.categories`): $0.0025 per call · about 178 results per page
 - [Shopee shop categories](https://okdata.online/apis/shopee/shops/categories/list/) (`shopee.list.shop_categories`): $0.075 per call · about 50 results per page
+- [Douyu live categories](https://okdata.online/apis/douyu/categories/list/) (`douyu.list.categories`): $0.007 per call · about 100 results per page

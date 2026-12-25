@@ -64,3 +64,5 @@
 - [知乎热搜（带热度）](https://okdata.online/zh/apis/zhihu/hot_searches/list/) (`zhihu.list.hot_searches`): $0.022/次 · 每页约 30 条榜单
 - [Craigslist 搜索联想词](https://okdata.online/zh/apis/craigslist/suggestions/list/) (`craigslist.list.search_suggestions`): $0.0025/次 · 每页约 12 条榜单
 - [YouTube 热门游戏](https://okdata.online/zh/apis/youtube/games/trending/) (`youtube.trending.games`): $0.06/次 · 每页约 50 条榜单
+- [Tokopedia 搜索联想词](https://okdata.online/zh/apis/tokopedia/suggestions/list/) (`tokopedia.list.search_suggestions`): $0.007/次 · 每页约 10 条榜单
+- [App Store 搜索联想词](https://okdata.online/zh/apis/app_store/suggestions/list/) (`app_store.list.search_suggestions`): $0.016/次 · 每页约 10 条榜单

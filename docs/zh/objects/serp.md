@@ -67,3 +67,11 @@
 - [微博智搜回答](https://okdata.online/zh/apis/weibo/ai_answers/get/) (`weibo.ai_answers.get`): $0.0025/次
 - [小红书问点点 AI 回答](https://okdata.online/zh/apis/xiaohongshu/ai_answers/get/) (`xiaohongshu.get.ai_answer`): $0.19/次
 - [知乎直答 AI 回答](https://okdata.online/zh/apis/zhihu/ai_answers/get/) (`zhihu.get.ai_answer`): $0.012/次
+- [ChatGPT 回答](https://okdata.online/zh/apis/ai_search/chatgpt/answers/get/) (`ai_search.get.chatgpt_answer`): $0.0025/次
+- [Gemini 回答](https://okdata.online/zh/apis/ai_search/gemini/answers/get/) (`ai_search.get.gemini_answer`): $0.0025/次
+- [Perplexity 回答](https://okdata.online/zh/apis/ai_search/perplexity/answers/get/) (`ai_search.get.perplexity_answer`): $0.0025/次
+- [Microsoft Copilot 回答](https://okdata.online/zh/apis/ai_search/copilot/answers/get/) (`ai_search.get.copilot_answer`): $0.0025/次
+- [Google AI 模式回答](https://okdata.online/zh/apis/ai_search/google_ai_mode/answers/get/) (`ai_search.get.google_ai_mode_answer`): $0.0025/次
+- [Google AI 概览](https://okdata.online/zh/apis/ai_search/google_ai_overview/answers/get/) (`ai_search.get.google_ai_overview`): $0.0025/次
+- [Bing 网页搜索](https://okdata.online/zh/apis/bing/search/) (`bing.search.results`): $0.0025/次
+- [DuckDuckGo 网页搜索](https://okdata.online/zh/apis/duckduckgo/search/) (`duckduckgo.search.results`): $0.0025/次

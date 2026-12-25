@@ -35,3 +35,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Naver News most read](https://okdata.online/apis/naver/news/trending/) (`naver.trending.news`): $0.045 per call · about 50 results per page
 - [Douyin Xingtu trend guides](https://okdata.online/apis/douyin/xingtu/trend_guides/list/) (`douyin.list.xingtu_trend_guides`): $0.005 per call · about 71 results per page
 - [Douyin Xingtu marketing cases](https://okdata.online/apis/douyin/xingtu/marketing_cases/list/) (`douyin.list.xingtu_marketing_cases`): $0.005 per call · about 25 results per page
+- [Google News about a person, company or place](https://okdata.online/apis/google/news/entity/list/) (`google.list.entity_news`): $0.016 per call · about 20 results per page
+- [Google News section](https://okdata.online/apis/google/news/section/list/) (`google.list.section_news`): $0.016 per call · about 20 results per page

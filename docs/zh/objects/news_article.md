@@ -35,3 +35,5 @@
 - [Naver 新闻阅读排行](https://okdata.online/zh/apis/naver/news/trending/) (`naver.trending.news`): $0.045/次 · 每页约 50 条结果
 - [抖音星图内容趋势指南](https://okdata.online/zh/apis/douyin/xingtu/trend_guides/list/) (`douyin.list.xingtu_trend_guides`): $0.005/次 · 每页约 71 条结果
 - [抖音星图营销案例](https://okdata.online/zh/apis/douyin/xingtu/marketing_cases/list/) (`douyin.list.xingtu_marketing_cases`): $0.005/次 · 每页约 25 条结果
+- [Google 新闻：某个人物、公司或地点](https://okdata.online/zh/apis/google/news/entity/list/) (`google.list.entity_news`): $0.016/次 · 每页约 20 条结果
+- [Google 新闻分栏新闻](https://okdata.online/zh/apis/google/news/section/list/) (`google.list.section_news`): $0.016/次 · 每页约 20 条结果

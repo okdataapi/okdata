@@ -1,7 +1,7 @@
 # okdata：社媒数据 API + 远程 MCP / Social data API + remote MCP server for AI agents
 
 Public data from TikTok, YouTube, Instagram, X, Reddit, Amazon, RedNote (Xiaohongshu), Douyin, WeChat and more for AI
-agents and code: 1234 endpoints on 130 platforms, one key, pay per call, no platform accounts or cookies.
+agents and code: 1267 endpoints on 136 platforms, one key, pay per call, no platform accounts or cookies.
 
 [Website](https://okdata.online/?src=gh-okdata) · [Get a key with free trial credit](https://okdata.online/signup/?src=gh-okdata) · [Remote MCP](https://okdata.online/mcp/?src=gh-okdata) · [Prices](https://okdata.online/pricing/?src=gh-okdata)
 
@@ -14,7 +14,7 @@ agents and code: 1234 endpoints on 130 platforms, one key, pay per call, no plat
 [okdata](https://okdata.online/?src=gh-okdata) reads public data from TikTok, YouTube, Instagram, X, Reddit, Amazon, Bluesky, Telegram,
 the Meta and Google ad libraries, Xiaohongshu (RedNote), Douyin, WeChat (Official Accounts, Channels and Search), Kuaishou,
 Bilibili, Weibo and Zhihu: posts, accounts, comments, hot lists, transcripts, creators and ads.
-1234 endpoints on 130 platforms, one key, one response shape. You pay per call or per item returned, from $0.00033,
+1267 endpoints on 136 platforms, one key, one response shape. You pay per call or per item returned, from $0.00033,
 with no subscription. No platform accounts, cookies or QR logins on your side.
 
 This repository holds the source of the two SDKs and the command line, and the documents agents read (one
@@ -163,7 +163,7 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 | [X (Twitter)](docs/apis/x.md) | 22 | $0.00033–$0.06 | Posts, accounts, search and trends, and boards of the top accounts and the most viewed posts of the week. |
 | [Reddit](docs/apis/reddit.md) | 19 | $0.0025–$0.005 | Posts, comments, communities, people and what is trending. |
 | [Meta Ad Library](docs/apis/meta.md) | 5 | $0.005 | Ads running on Facebook and Instagram, by keyword or advertiser. |
-| [Google](docs/apis/google.md) | 29 | $0.0035–$0.19 | Web search results, News, Images, Shopping and Maps places, and advertisers and their ads in the Ads Transparency Center. |
+| [Google](docs/apis/google.md) | 32 | $0.0035–$0.19 | Web search results, News, Images, Shopping and Maps places, and advertisers and their ads in the Ads Transparency Center. |
 | [Telegram](docs/apis/telegram.md) | 7 | $0.0025 | Public channels and their messages. |
 | [Douyin](docs/apis/douyin.md) | 107 | $0.0025–$0.06 | China’s TikTok: videos, accounts, comments, live rooms and the hot search board. |
 | [Xiaohongshu (RedNote)](docs/apis/xiaohongshu.md) | 44 | $0.016–$0.19 | Lifestyle notes, creators and what people search for. |
@@ -188,9 +188,9 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 | [Douyin Shop](docs/apis/douyin_shop.md) | 5 | $0.06–$0.095 | Affiliate-marketplace products with commission rates, sales, reviews and shops. |
 | [Toutiao](docs/apis/toutiao.md) | 12 | $0.0025–$0.06 | China’s news-feed app: full article text, videos, comments and creator accounts. |
 | [Xigua Video](docs/apis/xigua.md) | 6 | $0.0025–$0.06 | Longer videos from China: search, video stats, comments, creators and their uploads. |
-| [Baidu](docs/apis/baidu.md) | 4 | $0.0025–$0.075 | Baidu’s hot search: what China is searching for right now, with heat. |
+| [Baidu](docs/apis/baidu.md) | 6 | $0.0025–$0.075 | China's biggest search engine: the hot search list with heat, Baidu Index for a keyword, how many pages of a site Baidu has indexed, the Tieba hot list, and Baidu Maps place search and one place's details with recent reviews. |
 | [Bluesky](docs/apis/bluesky.md) | 5 | $0.0025 | The open social network: profiles, what an account posts, the replies under a post, and account search. |
-| [App Store](docs/apis/app_store.md) | 2 | $0.0025 | Any iPhone, iPad or Mac app in any country's store: price, ratings, version and developer, and its latest written reviews. |
+| [App Store](docs/apis/app_store.md) | 6 | $0.0025–$0.06 | Any iPhone, iPad or Mac app in any country's store: app search, price, ratings, version and developer, its latest written reviews, version history and privacy labels, and the searches the store suggests. |
 | [Twitch](docs/apis/twitch.md) | 6 | $0.0035–$0.005 | Live streaming: whether a streamer is live now, with viewers, stream title, game and start time, and single clips with views and a playable link. |
 | [Douban Movie](docs/apis/douban.md) | 11 | $0.0025–$0.06 | Films and series as Chinese audiences rate them: titles, ratings, reviews, short comments and the hot lists. |
 | [IMDb](docs/apis/imdb.md) | 17 | $0.022 | Film and TV titles: ratings, credits, plot, box office, awards, the Top 250 and entertainment news. |
@@ -199,7 +199,7 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 | [Xiaoyuzhou (小宇宙)](docs/apis/xiaoyuzhou.md) | 1 | $0.016 | China's podcast app: what is said in a free episode, transcribed with timestamps, with its title, show and length. |
 | [Apple Podcasts](docs/apis/apple_podcasts.md) | 1 | $0.016 | Any show's recent episodes, by episode link: what is said, transcribed with timestamps, with its title, show and length. |
 | [Pipixia (皮皮虾)](docs/apis/pipixia.md) | 8 | $0.0025 | ByteDance's meme and funny-video app: post search, posts, their famous comments and the hot boards. |
-| [NetEase Cloud Music](docs/apis/netease_music.md) | 2 | $0.0025 | China's music streaming app: the rising chart, with song, artists and album. |
+| [NetEase Cloud Music](docs/apis/netease_music.md) | 8 | $0.0025–$0.06 | China's music streaming app: the songs of any official chart and the chart directory, new songs, a song's details with lyrics and its facts card, the popular artists and the artist charts. |
 | [iQiyi](docs/apis/iqiyi.md) | 4 | $0.0035–$0.045 | Chinese long-video platform: video search with heat, likes and comments, and the hot lists by category with each title's heat. |
 | [Hongguo (Hongguo Short Drama)](docs/apis/hongguo.md) | 15 | $0.0035–$0.06 | ByteDance's short-drama app: every series it carries, series by genre with heat and ratings, upcoming releases by reservations, series reviews and episode likes and comments. |
 | [Hupu (虎扑)](docs/apis/hupu.md) | 3 | $0.035–$0.06 | China's sports and men's lifestyle forum: a board's threads, thread details with views and recommendations, and the replies with their lights (亮). |
@@ -215,13 +215,15 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 | [Juejin (稀土掘金)](docs/apis/juejin.md) | 3 | $0.035 | China's developer community: the recommended articles with views, likes and bookmarks, and an article's full text. |
 | [Dewu (得物, POIZON)](docs/apis/dewu.md) | 1 | $0.012 | China's marketplace for authenticated sneakers, streetwear and luxury: a product's lowest price, price range across sizes, retail price, style number and sizes. |
 | [Zhuanzhuan (转转)](docs/apis/zhuanzhuan.md) | 17 | $0.007–$0.06 | China's second-hand marketplace for phones and electronics, with official inspection and trade-in: inspected listings and their reports, sellers' pages, a model's resale prices, buyer reviews, latest purchases and inspection records, trade-in quotes, the trade-in market and price table, completed trade-ins, the most traded-in models, the faults that lower a price, and the gold trade-in price. |
-| [Dongchedi (懂车帝)](docs/apis/dongchedi.md) | 4 | $0.028 | ByteDance's car platform: article and video search, posts with plays and likes, creator search and a creator's posts. |
+| [Baidu Tieba](docs/apis/tieba.md) | 1 | $0.095 | China's long-running forum network, one forum (吧) per topic: a forum's threads by latest reply, newest or featured, with the start of each opening post, pictures, poster, replies and likes. |
+| [Douyu](docs/apis/douyu.md) | 3 | $0.0025–$0.19 | China's game live-streaming site: its live categories, the rooms live now in a category with Douyu's heat, and one room: live or not, title, category, start time and streamer. |
+| [Dongchedi (懂车帝)](docs/apis/dongchedi.md) | 6 | $0.028–$0.095 | ByteDance's car platform: article and video search, posts with plays and likes, creator search and a creator's posts, the new-car calendar, and a car model's dealer prices in a city with what owners paid. |
 | [Autohome (汽车之家)](docs/apis/autohome.md) | 4 | $0.028 | Chinese car news and video site: article search, articles and videos with views and comments, and an author's posts. |
 | [Yiche (易车)](docs/apis/yiche.md) | 5 | $0.028–$0.15 | Car news and video site: articles and videos, account search and an account's posts. |
 | [Baijiahao (百家号)](docs/apis/baijiahao.md) | 4 | $0.028 | Baidu's publishing platform, whose posts show up across Baidu search: post search, videos, account search and account profiles. |
 | [Chinese news](docs/apis/news.md) | 5 | $0.0025–$0.005 | Chinese news by category, keyword or region: headline, source, time, link and picture. |
 | [Chinese companies](docs/apis/company.md) | 2 | $0.016–$0.028 | China's business registry and ICP filings: a company's registration by name or credit code, and a website's ICP filing. |
-| [AI search](docs/apis/ai_search.md) | 8 | $0.028–$0.06 | What Chinese AI assistants answer to a question — Doubao, DeepSeek, Kimi, Yuanbao, Qwen and Baidu AI — with the web pages they cite: for brand visibility in AI answers (GEO). |
+| [AI search](docs/apis/ai_search.md) | 14 | $0.0025–$0.06 | What AI assistants answer to a question — in China Doubao, DeepSeek, Kimi, Yuanbao, Qwen and Baidu AI; abroad ChatGPT, Gemini, Perplexity, Microsoft Copilot and Google's AI Mode and AI Overviews — with the web pages they cite: for brand visibility in AI answers (GEO). |
 | [Shopee](docs/apis/shopee.md) | 3 | $0.0025–$0.075 | The leading marketplace of Southeast Asia, Taiwan and Latin America: product search and details, buyer reviews, shops and trending searches. |
 | [eBay](docs/apis/ebay.md) | 5 | $0.0025–$0.005 | Live listings, listing details, what items actually sold for, and sellers' listings. |
 | [Trustpilot](docs/apis/trustpilot.md) | 2 | $0.0035 | How customers rate a business by its website: TrustScore, star breakdown and the reviews themselves. |
@@ -268,7 +270,7 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 | [Zillow](docs/apis/zillow.md) | 2 | $0.0035 | US homes by city, neighborhood or ZIP code, and one home's Zestimate, rent Zestimate, tax assessment and last sale. No agent contact details. |
 | [Crypto](docs/apis/crypto.md) | 7 | $0.0035–$0.022 | Tokens: a token's price now and its recent price history, the top 20 tokens by market value, 24-hour traded value or change (all tokens or a category such as AI, DeFi, layer 1, layer 2 or meme), a token's supply today and day by day, the exchanges that list it, and crypto news from 13 outlets. |
 | [Polymarket](docs/apis/polymarket.md) | 8 | $0.0025–$0.016 | The prediction market: events and markets with the price of each outcome (the chance the market gives it), traded value and liquidity, a market's latest trades, and every sport and league it has markets on. Who traded is never given. |
-| [Tokopedia](docs/apis/tokopedia.md) | 10 | $0.0025–$0.022 | One of Indonesia's biggest marketplaces: product search with prices and units sold, a product's details, reviews and rating breakdown, a store's profile, ratings, shelves and products, the category tree, and today's deals. |
+| [Tokopedia](docs/apis/tokopedia.md) | 11 | $0.0025–$0.022 | One of Indonesia's biggest marketplaces: product search with prices and units sold, a product's details, reviews and rating breakdown, a store's profile, ratings, shelves and products, the category tree, today's deals and search suggestions. |
 | [Trendyol](docs/apis/trendyol.md) | 12 | $0.0025–$0.022 | Turkey's biggest marketplace: product search, a product's details and every seller's offer for it, reviews, what buyers also bought, the search filters for a word, a store's profile, products and every review of them, a category's or brand's best sellers, a category's top 100, and the trending searches. |
 | [PTT](docs/apis/ptt.md) | 6 | $0.0025–$0.028 | Taiwan's biggest forum: the busiest boards and the board directory, a board's latest posts, search within a board, a post's full text with its pushes and boos, and its comments. |
 | [SEO data](docs/apis/seo.md) | 15 | $0.045–$0.38 | Search and link data for any website: Google keyword figures, ideas and monthly volume; a domain's Google rankings, search competitors and ranked keywords, and the keywords two domains share; a site's backlinks, linking domains, anchor texts, most-linked pages and link history. Domain and page level only. |
@@ -286,6 +288,10 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 | [Gab](docs/apis/gab.md) | 1 | $0.0035 | The social network for short posts: one post by its link, with its text, author, time, likes, reposts, replies and pictures. |
 | [Kalshi](docs/apis/kalshi.md) | 1 | $0.016 | The US-regulated prediction market: a market's price history in minute, hourly or daily bars, with the Yes bid and ask, the volume traded and open interest. Who traded is never given. |
 | [Eventbrite](docs/apis/eventbrite.md) | 3 | $0.0035–$0.035 | The ticketing site for live events: the popular organizers in a city, an organizer's page with how many events it has hosted and its followers, and its events with dates, venues and ticket status. |
+| [Bing](docs/apis/bing.md) | 1 | $0.0025 | Microsoft's search engine: the first page of results for a query in a chosen market, with rank, title, link, the address as Bing prints it, snippet and date where shown. |
+| [DuckDuckGo](docs/apis/duckduckgo.md) | 1 | $0.0025 | The private search engine: results for a query by region, 20 a page, with rank, title, link, displayed address and snippet, optionally only pages from the last day, week, month or year. |
+| [Web pages](docs/apis/web.md) | 2 | $0.005 | Any public web page by its link, read fresh: its text as clean Markdown for AI models and search indexes, or the HTML the site serves. |
+| [Coupang](docs/apis/coupang.md) | 1 | $0.06 | Korea's biggest online store, also selling in Taiwan: the best sellers of a Coupang Taiwan category, with price, instant discounts, Rocket delivery and whether each is sold out. |
 | [All platforms](docs/apis/all.md) | 10 | $0.0025–$0.035 | Hot lists from several platforms in one call: Weibo, Zhihu, Baidu, Toutiao, Douyin, Bilibili, Xiaohongshu and Kuaishou. |
 <!-- okdata:platforms:en:end -->
 
@@ -325,7 +331,7 @@ Questions and bugs: open an issue. MIT licence. okdata is not affiliated with an
 
 [okdata](https://okdata.online/zh/?src=gh-okdata) 是给 AI 智能体和代码用的社媒数据接口：抖音、小红书、微信（公众号、视频号、搜一搜）、
 快手、B站、微博、知乎、TikTok、X、YouTube、Instagram、Reddit、Telegram，以及 Meta 和 Google 的广告库，
-能查公开的内容、账号、评论、热榜、字幕、达人和广告。130 个平台、1234 个接口，一个 key，同一种返回结构。
+能查公开的内容、账号、评论、热榜、字幕、达人和广告。136 个平台、1267 个接口，一个 key，同一种返回结构。
 按次或按返回条数付费，最低 $0.00033，不用订阅。你这边不需要平台账号、Cookie，也不用扫码。
 
 这个仓库放的是两个 SDK 和命令行工具的源码，以及给智能体读的文档（每个接口一页中英文 Markdown、`llms.txt`、
@@ -416,7 +422,7 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 | [X（推特）](docs/zh/apis/x.md) | 22 | $0.00033–$0.06 | 帖子、账号、搜索和趋势，以及热门账号榜和一周浏览量最高的帖子榜。 |
 | [YouTube](docs/zh/apis/youtube.md) | 23 | $0.0025–$0.06 | 视频、评论和字幕，直播观看最多的游戏及其直播，以及 YouTube Music 排行榜和新发行。 |
 | [Meta 广告库](docs/zh/apis/meta.md) | 5 | $0.005 | Facebook 和 Instagram 上在投的广告，按关键词或广告主查。 |
-| [Google](docs/zh/apis/google.md) | 29 | $0.0035–$0.19 | 网页搜索结果、新闻、图片、购物和地图商户，以及广告透明中心里的广告主和广告。 |
+| [Google](docs/zh/apis/google.md) | 32 | $0.0035–$0.19 | 网页搜索结果、新闻、图片、购物和地图商户，以及广告透明中心里的广告主和广告。 |
 | [Instagram](docs/zh/apis/instagram.md) | 29 | $0.0025–$0.022 | 账号、帖子和 Reels、评论、话题，以及 Reel 里说了什么。 |
 | [Reddit](docs/zh/apis/reddit.md) | 19 | $0.0025–$0.005 | 帖子、评论、社区、用户和正在热的内容。 |
 | [快手](docs/zh/apis/kuaishou.md) | 20 | $0.0025–$0.06 | 视频、账号、评论、直播和热榜。 |
@@ -438,9 +444,9 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 | [抖音电商](docs/zh/apis/douyin_shop.md) | 5 | $0.06–$0.095 | 精选联盟商品和佣金比例、销量、评价和店铺。 |
 | [今日头条](docs/zh/apis/toutiao.md) | 12 | $0.0025–$0.06 | 头条文章全文、视频、评论和头条号资料。 |
 | [西瓜视频](docs/zh/apis/xigua.md) | 6 | $0.0025–$0.06 | 西瓜视频的搜索、视频数据、评论、创作者资料和作品列表。 |
-| [百度](docs/zh/apis/baidu.md) | 4 | $0.0025–$0.075 | 百度热搜：全国网民当下在搜什么，带热度。 |
+| [百度](docs/zh/apis/baidu.md) | 6 | $0.0025–$0.075 | 国内最大的搜索引擎：百度热搜（带热度）、关键词的百度指数、网站收录量、贴吧热议榜，以及百度地图地点搜索和地点详情（含最近评价）。 |
 | [Bluesky](docs/zh/apis/bluesky.md) | 5 | $0.0025 | Bluesky 上的公开账号、发帖和帖子下的回复，也能按关键词找人。 |
-| [苹果应用商店](docs/zh/apis/app_store.md) | 2 | $0.0025 | 各国家/地区 App Store 里的应用：价格、评分、版本、开发者，还有用户最新写下的评论。 |
+| [苹果应用商店](docs/zh/apis/app_store.md) | 6 | $0.0025–$0.06 | 各国家/地区 App Store 里的应用：应用搜索、价格、评分、版本、开发者，用户最新写下的评论、版本历史和隐私标签，以及商店的搜索联想词。 |
 | [Twitch](docs/zh/apis/twitch.md) | 6 | $0.0035–$0.005 | 直播平台：主播此刻是否在直播，以及在线人数、直播标题、游戏分类和开播时间；还有单个剪辑的播放量和可播放链接。 |
 | [豆瓣电影](docs/zh/apis/douban.md) | 11 | $0.0025–$0.06 | 中国观众怎么评价影视：条目、评分、影评、短评和近期热门。 |
 | [IMDb](docs/zh/apis/imdb.md) | 17 | $0.022 | 影视条目：评分、演职员、剧情、票房、奖项、Top 250 榜单和娱乐新闻。 |
@@ -449,7 +455,7 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 | [小宇宙](docs/zh/apis/xiaoyuzhou.md) | 1 | $0.016 | 国内播客 App：免费单集的完整文字稿（带时间），以及单集标题、节目名和时长。 |
 | [Apple 播客](docs/zh/apis/apple_podcasts.md) | 1 | $0.016 | 按单集链接取任一节目近期单集的完整文字稿（带时间），以及单集标题、节目名和时长。 |
 | [皮皮虾](docs/zh/apis/pipixia.md) | 8 | $0.0025 | 字节跳动旗下的搞笑短视频社区：作品搜索、作品详情、神评论和热榜。 |
-| [网易云音乐](docs/zh/apis/netease_music.md) | 2 | $0.0025 | 国内音乐平台：飙升榜，带歌名、歌手和专辑。 |
+| [网易云音乐](docs/zh/apis/netease_music.md) | 8 | $0.0025–$0.06 | 国内音乐平台：任意官方榜单里的歌和榜单目录、新歌速递、歌曲详情（含歌词）和音乐百科、热门歌手和歌手榜。 |
 | [爱奇艺](docs/zh/apis/iqiyi.md) | 4 | $0.0035–$0.045 | 国内长视频平台：视频搜索，带热度、点赞和评论；分类热榜，带每部作品的热度。 |
 | [红果短剧](docs/zh/apis/hongguo.md) | 15 | $0.0035–$0.06 | 字节跳动旗下的短剧 App：全站剧目清单、按题材列剧（带热度和评分）、预约上线日历、剧评和单集点赞评论数。 |
 | [虎扑](docs/zh/apis/hupu.md) | 3 | $0.035–$0.06 | 国内体育和男性生活社区：板块帖子、帖子详情（浏览和推荐数）和回复（亮数）。 |
@@ -465,13 +471,15 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 | [稀土掘金](docs/zh/apis/juejin.md) | 3 | $0.035 | 国内开发者技术社区：推荐文章（带阅读、点赞和收藏数）和文章全文。 |
 | [得物](docs/zh/apis/dewu.md) | 1 | $0.012 | 国内潮流和球鞋鉴定交易平台：商品当前最低价、各尺码价格区间、发售价、货号和尺码。 |
 | [转转](docs/zh/apis/zhuanzhuan.md) | 17 | $0.007–$0.06 | 国内二手手机数码交易和回收平台：官方验机商品和验机报告、卖家主页、机型二手行情、买家评价、成交记录和验机记录、回收估价、回收行情和价目表、回收成交记录、回收热门机型、压价瑕疵和黄金回收价。 |
-| [懂车帝](docs/zh/apis/dongchedi.md) | 4 | $0.028 | 字节跳动旗下汽车平台：作品搜索和详情、创作者搜索和作品。 |
+| [百度贴吧](docs/zh/apis/tieba.md) | 1 | $0.095 | 国内老牌兴趣社区，一个话题一个吧：某个吧的帖子，可按最新回复、最新发帖或只看精品帖，带首楼开头文字、图片、发帖人、回复数和点赞数。 |
+| [斗鱼](docs/zh/apis/douyu.md) | 3 | $0.0025–$0.19 | 国内游戏直播平台：直播分区、某个分区正在直播的房间（带斗鱼热度），以及单个直播间：是否在播、标题、分区、开播时间和主播。 |
+| [懂车帝](docs/zh/apis/dongchedi.md) | 6 | $0.028–$0.095 | 字节跳动旗下汽车平台：作品搜索和详情、创作者搜索和作品、新车上市日历，以及车型在某个城市的经销商报价和车主成交价。 |
 | [汽车之家](docs/zh/apis/autohome.md) | 4 | $0.028 | 汽车资讯网站：文章搜索、文章和视频详情（带浏览和评论数），以及作者的作品列表。 |
 | [易车](docs/zh/apis/yiche.md) | 5 | $0.028–$0.15 | 汽车资讯和视频平台：文章和视频详情、账号搜索和账号的作品列表。 |
 | [百家号](docs/zh/apis/baijiahao.md) | 4 | $0.028 | 百度的内容平台：作品搜索、视频详情、账号搜索和账号资料。 |
 | [国内新闻](docs/zh/apis/news.md) | 5 | $0.0025–$0.005 | 国内新闻：按分类、关键词或地区取，标题、来源、时间、链接和配图。 |
 | [企业工商](docs/zh/apis/company.md) | 2 | $0.016–$0.028 | 企业工商登记（按名称或统一社会信用代码查）和网站 ICP 备案。 |
-| [AI 搜索](docs/zh/apis/ai_search.md) | 8 | $0.028–$0.06 | 豆包、DeepSeek、Kimi、元宝、千问和百度 AI 的回答及引用网页，看品牌在 AI 回答里的露出（GEO）。 |
+| [AI 搜索](docs/zh/apis/ai_search.md) | 14 | $0.0025–$0.06 | 豆包、DeepSeek、Kimi、元宝、千问、百度 AI，以及海外的 ChatGPT、Gemini、Perplexity、Microsoft Copilot 和 Google AI 模式、AI 概览的回答及引用网页，看品牌在 AI 回答里的露出（GEO）。 |
 | [Shopee 虾皮](docs/zh/apis/shopee.md) | 3 | $0.0025–$0.075 | 东南亚、台湾和拉美的主流电商平台：商品搜索和详情、买家评价、店铺和热门搜索。 |
 | [eBay](docs/zh/apis/ebay.md) | 5 | $0.0025–$0.005 | 在售商品、商品详情、商品的真实成交价，以及卖家的在售商品。 |
 | [Trustpilot](docs/zh/apis/trustpilot.md) | 2 | $0.0035 | 客户如何评价一家企业（按网站域名）：TrustScore、各星级分布和评论正文。 |
@@ -518,7 +526,7 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 | [Zillow](docs/zh/apis/zillow.md) | 2 | $0.0035 | 美国房源：按城市、街区或邮编找房子，以及单套房子的 Zestimate 估价、租金估价、税务评估和上次成交。不含经纪人联系方式。 |
 | [加密货币](docs/zh/apis/crypto.md) | 7 | $0.0035–$0.022 | 加密货币：代币的现价和近期价格走势，按市值、24 小时成交额或涨跌排的前 20 名代币（可看全部或 AI、DeFi、公链、二层网络、Meme 等分类），代币今天和每天的流通量、上线的交易所，以及 13 家加密媒体的新闻。 |
 | [Polymarket](docs/zh/apis/polymarket.md) | 8 | $0.0025–$0.016 | 预测市场：事件和市场及每个结果的价格（市场给出的概率）、成交额和流动性、某个市场的最新成交，以及有市场的全部体育项目和联赛。不提供交易者信息。 |
-| [Tokopedia](docs/zh/apis/tokopedia.md) | 10 | $0.0025–$0.022 | 印尼头部电商平台之一：商品搜索（含价格和销量）、商品详情、评价和评分分布，店铺资料、评分、货架和在售商品、类目树，以及今日促销。 |
+| [Tokopedia](docs/zh/apis/tokopedia.md) | 11 | $0.0025–$0.022 | 印尼头部电商平台之一：商品搜索（含价格和销量）、商品详情、评价和评分分布，店铺资料、评分、货架和在售商品、类目树、今日促销和搜索联想词。 |
 | [Trendyol](docs/zh/apis/trendyol.md) | 12 | $0.0025–$0.022 | 土耳其最大的电商平台：商品搜索、商品详情及各卖家报价、评价、买了又买、搜索词的筛选项、店铺资料、在售商品及全店评价、类目或品牌的畅销商品、类目榜前 100，以及热搜词。 |
 | [PTT 批踢踢](docs/zh/apis/ptt.md) | 6 | $0.0025–$0.028 | 台湾最大的论坛：热门看板和看板目录、看板最新帖子、看板内搜索、帖子全文及推嘘数，以及帖子的推文。 |
 | [SEO 数据](docs/zh/apis/seo.md) | 15 | $0.045–$0.38 | 任意网站的搜索和外链数据：Google 关键词指标、相关词和逐月搜索量；域名的 Google 排名、搜索竞品、排名关键词以及两个域名的共同关键词；网站的外链、引用域名、锚文本、外链最多的页面和外链历史。只到域名和页面层面。 |
@@ -536,6 +544,10 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 | [Gab](docs/zh/apis/gab.md) | 1 | $0.0035 | 以短帖为主的社交网络：按链接取单条帖子，带内容、作者、时间、点赞数、转发数、回复数和图片。 |
 | [Kalshi](docs/zh/apis/kalshi.md) | 1 | $0.016 | 美国受监管的预测市场：某个市场按分钟、小时或天的价格走势，带 Yes 买卖价、成交量和未平仓量。不提供交易者信息。 |
 | [Eventbrite](docs/zh/apis/eventbrite.md) | 3 | $0.0035–$0.035 | 活动票务平台：某个城市的热门主办方、主办方主页（办过多少场活动、粉丝数），以及它的活动（日期、场地和售票状态）。 |
+| [Bing 必应](docs/zh/apis/bing.md) | 1 | $0.0025 | 微软的搜索引擎：按关键词取某个市场的 Bing 搜索结果第一页，带排名、标题、链接、显示网址、摘要，有的带日期。 |
+| [DuckDuckGo](docs/zh/apis/duckduckgo.md) | 1 | $0.0025 | 注重隐私的搜索引擎：按关键词和地区取搜索结果，每页 20 条，带排名、标题、链接、显示网址和摘要，可只看最近一天、一周、一月或一年的网页。 |
+| [网页](docs/zh/apis/web.md) | 2 | $0.005 | 任意公开网页，按链接现读：正文转成干净的 Markdown（适合 AI 模型和检索索引），或网站返回的 HTML。 |
+| [Coupang 酷澎](docs/zh/apis/coupang.md) | 1 | $0.06 | 韩国最大的电商平台，也在台湾经营：酷澎台湾站某个类目的畅销榜，带价格、立减价、是否火箭配送和是否售罄。 |
 | [全网](docs/zh/apis/all.md) | 10 | $0.0025–$0.035 | 一次拿到多个平台的热榜：微博、知乎、百度、头条、抖音、B站、小红书、快手。 |
 <!-- okdata:platforms:zh:end -->
 

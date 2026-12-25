@@ -1,6 +1,6 @@
 # Meta Ad Library search API
 
-> Search the Meta Ad Library (Facebook, Instagram, Messenger) by keyword: advertiser, copy, headline, images and videos, landing page, where it runs and since when. Can be limited to one country, to image or video ads, and to ads running now or stopped.
+> Search the Meta Ad Library (Facebook, Instagram, Messenger) by keyword: advertiser, copy, headline, images and videos, landing page, where it runs and since when. Can be limited to one country, one language, image or video ads, ads running now or stopped, and ads shown between two days (since, until), and can match the exact phrase.
 
 Canonical page: https://okdata.online/apis/meta/ads/search/
 
@@ -24,6 +24,10 @@ One call costs $0.005 and returns one page of about 30 ads. Collecting 1,000 ads
 | `status` | string: active / inactive / all | no | `active` | Ads running now (the default), stopped ones, or both. |
 | `media` | string: all / image / video | no | `all` | Only image or only video ads; all by default. |
 | `sort` | string: impressions / newest | no | `impressions` | Most impressions first (the default) or newest first. |
+| `since` | string | no |  | Only ads shown on or after this day, as YYYY-MM-DD. (e.g. `2026-11-01`) |
+| `until` | string | no |  | Only ads shown on or before this day, as YYYY-MM-DD. (e.g. `2026-11-30`) |
+| `search_by` | string: words / phrase | no | `words` | Ads with all the words in any order (the default), or with the exact phrase. |
+| `language` | string | no |  | Only ads in this language, as a two-letter code (en, es, fr…); all languages when left out. (e.g. `en`) |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |

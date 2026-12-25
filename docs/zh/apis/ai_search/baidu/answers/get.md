@@ -204,3 +204,9 @@ console.log('cost: $' + body.meta.billing.amount);
 - [千问回答](https://okdata.online/zh/apis/ai_search/qwen/answers/get/)：$0.028/次
 - [千问推荐商品](https://okdata.online/zh/apis/ai_search/qwen/products/list/)：$0.06/次
 - [豆包推荐商品](https://okdata.online/zh/apis/ai_search/doubao/products/list/)：$0.06/次
+- [ChatGPT 回答](https://okdata.online/zh/apis/ai_search/chatgpt/answers/get/)：$0.0025/次
+- [Gemini 回答](https://okdata.online/zh/apis/ai_search/gemini/answers/get/)：$0.0025/次
+- [Perplexity 回答](https://okdata.online/zh/apis/ai_search/perplexity/answers/get/)：$0.0025/次
+- [Microsoft Copilot 回答](https://okdata.online/zh/apis/ai_search/copilot/answers/get/)：$0.0025/次
+- [Google AI 模式回答](https://okdata.online/zh/apis/ai_search/google_ai_mode/answers/get/)：$0.0025/次
+- [Google AI 概览](https://okdata.online/zh/apis/ai_search/google_ai_overview/answers/get/)：$0.0025/次

@@ -1,6 +1,6 @@
 # Google 网页搜索 API
 
-> 按关键词取一页 Google 搜索结果，和该国用户看到的一致：自然结果（标题、链接、摘要、排名）、广告、AI 概览、「其他人还问了」、相关搜索和知识面板。每次一页，约 10 条；用 page 翻页。
+> 按关键词取一页 Google 搜索结果，和该国用户看到的一致：自然结果（标题、链接、摘要、排名）、广告、AI 概览、「其他人还问了」、相关搜索和知识面板。每次一页，约 10 条；用 page 翻页。高峰时个别回答只有自然结果，这时 meta.unavailable 会列出缺的部分。
 
 网页版：https://okdata.online/zh/apis/google/search/
 
@@ -229,3 +229,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Google 新闻上某家媒体的报道](https://okdata.online/zh/apis/google/news/publisher/list/)：$0.016/次 · 每页约 20 条结果
 - [Google 新闻同一事件的报道](https://okdata.online/zh/apis/google/news/story/list/)：$0.016/次 · 每页约 20 条结果
 - [Google 新闻突发](https://okdata.online/zh/apis/google/news/breaking/list/)：$0.016/次 · 每页约 20 条结果
+- [Google 新闻：某个人物、公司或地点](https://okdata.online/zh/apis/google/news/entity/list/)：$0.016/次 · 每页约 20 条结果
+- [Google 新闻话题分栏](https://okdata.online/zh/apis/google/news/topic_sections/list/)：$0.007/次 · 每页约 10 条结果
+- [Google 新闻分栏新闻](https://okdata.online/zh/apis/google/news/section/list/)：$0.016/次 · 每页约 20 条结果

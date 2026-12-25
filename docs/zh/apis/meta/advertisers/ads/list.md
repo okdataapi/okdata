@@ -1,6 +1,6 @@
 # Meta 广告主的广告 API
 
-> 按 Facebook 主页 ID 或品牌名取某个广告主在 Meta 广告库里的广告：文案、素材、落地页、投放平台和日期。看竞品正在投什么，用这个。
+> 按 Facebook 主页 ID 或品牌名取某个广告主在 Meta 广告库里的广告：文案、素材、落地页、投放平台和日期。看竞品正在投什么用这个；加上 since、until 可看它某段日期内投过的广告。
 
 网页版：https://okdata.online/zh/apis/meta/advertisers/ads/list/
 
@@ -25,6 +25,8 @@
 | `status` | string: active / inactive / all | 否 | `active` | 正在投放的广告（默认）、已停投的，或全部。 |
 | `media` | string: all / image / video | 否 | `all` | 只看图片或视频广告；默认全部。 |
 | `sort` | string: impressions / newest | 否 | `impressions` | 按曝光从高到低（默认）或按最新。 |
+| `since` | string | 否 |  | 只看这一天及以后投放过的广告，格式 YYYY-MM-DD。（例：`2026-11-01`） |
+| `until` | string | 否 |  | 只看这一天及以前投放过的广告，格式 YYYY-MM-DD。（例：`2026-11-30`） |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |

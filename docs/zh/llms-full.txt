@@ -1,8 +1,8 @@
 # okdata：全部接口
 
-> 全部 1234 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 1267 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
-接口目录 03e507c23fd36e49，价目表 bd19dc558e26fe4e。 English: https://okdata.online/llms-full.txt
+接口目录 16c4746ecf8d51d2，价目表 13baaa852e945dbc。 English: https://okdata.online/llms-full.txt
 
 ## 抖音
 
@@ -379,9 +379,9 @@
 
 ## Meta 广告库
 
-- [Meta 广告库搜索](https://okdata.online/zh/apis/meta/ads/search.md) `GET /v1/meta/search/ads` $0.005/次 · 每页约 30 条广告。按关键词搜 Meta 广告库（Facebook、Instagram、Messenger）：广告主、文案、标题、图片和视频、落地页、投放位置和开始时间。可限定国家、图片或视频广告，以及在投或已停投。
+- [Meta 广告库搜索](https://okdata.online/zh/apis/meta/ads/search.md) `GET /v1/meta/search/ads` $0.005/次 · 每页约 30 条广告。按关键词搜 Meta 广告库（Facebook、Instagram、Messenger）：广告主、文案、标题、图片和视频、落地页、投放位置和开始时间。可限定国家、语言、图片或视频广告、在投或已停投，以及在某段日期内投放过的广告（since、until），也可按完整短语匹配。
 - [Meta 广告详情](https://okdata.online/zh/apis/meta/ads/get.md) `GET /v1/meta/get/ad` $0.005/次。按广告库 ID 或链接取 Meta 广告库的一条广告：广告主、文案、图片和视频、落地页、投放平台、首次和最近投放日期，以及是否仍在投放。
-- [Meta 广告主的广告](https://okdata.online/zh/apis/meta/advertisers/ads/list.md) `GET /v1/meta/list/advertiser_ads` $0.005/次 · 每页约 30 条广告。按 Facebook 主页 ID 或品牌名取某个广告主在 Meta 广告库里的广告：文案、素材、落地页、投放平台和日期。看竞品正在投什么，用这个。
+- [Meta 广告主的广告](https://okdata.online/zh/apis/meta/advertisers/ads/list.md) `GET /v1/meta/list/advertiser_ads` $0.005/次 · 每页约 30 条广告。按 Facebook 主页 ID 或品牌名取某个广告主在 Meta 广告库里的广告：文案、素材、落地页、投放平台和日期。看竞品正在投什么用这个；加上 since、until 可看它某段日期内投过的广告。
 - [Meta 广告主搜索](https://okdata.online/zh/apis/meta/advertisers/search.md) `GET /v1/meta/search/advertisers` $0.005/次 · 每页约 15 个广告主。按名称在 Meta 广告库里找广告主（Facebook 主页）：主页 ID（给 meta.advertisers.ads.list 用）、类别、点赞数、认证，以及关联的 Instagram 账号和粉丝数。一次最多 15 个。
 - [Meta 广告视频字幕](https://okdata.online/zh/apis/meta/ads/transcript/get.md) `GET /v1/meta/get/ad_transcript` $0.005/次。Meta 广告库里视频广告说的话，纯文本（不带时间戳）。没有人声的广告返回 not_found，不收费。
 
@@ -389,7 +389,7 @@
 
 - [Google 广告透明中心广告主搜索](https://okdata.online/zh/apis/google/advertisers/search.md) `GET /v1/google/search/advertisers` $0.005/次 · 每页约 10 个广告主。按名称在 Google 广告透明中心找广告主：广告主 ID、Google 验证过的名称、注册国家和广告数量估计。验证名称常是公司主体名，不一定是品牌名。
 - [Google 广告主的广告](https://okdata.online/zh/apis/google/advertisers/ads/list.md) `GET /v1/google/list/advertiser_ads` $0.005/次 · 每页约 40 条广告。按广告主 ID 或品牌官网域名取 Google 广告透明中心里的广告（搜索、YouTube、展示、购物、地图、Play）：格式、预览图、首次和最近展示时间。每页 40 条。
-- [Google 网页搜索](https://okdata.online/zh/apis/google/search.md) `GET /v1/google/search` $0.012/次。按关键词取一页 Google 搜索结果，和该国用户看到的一致：自然结果（标题、链接、摘要、排名）、广告、AI 概览、「其他人还问了」、相关搜索和知识面板。每次一页，约 10 条；用 page 翻页。
+- [Google 网页搜索](https://okdata.online/zh/apis/google/search.md) `GET /v1/google/search` $0.012/次。按关键词取一页 Google 搜索结果，和该国用户看到的一致：自然结果（标题、链接、摘要、排名）、广告、AI 概览、「其他人还问了」、相关搜索和知识面板。每次一页，约 10 条；用 page 翻页。高峰时个别回答只有自然结果，这时 meta.unavailable 会列出缺的部分。
 - [Google 新闻搜索](https://okdata.online/zh/apis/google/news/search.md) `GET /v1/google/news/search` $0.007/次 · 每页约 100 条结果。搜 Google 新闻：标题、链接、媒体、作者、发布时间和缩略图，按 Google 的排序。一次最多约 100 篇。
 - [Google 图片搜索](https://okdata.online/zh/apis/google/images/search.md) `GET /v1/google/images/search` $0.012/次 · 每页约 20 条结果。搜 Google 图片：原图链接、缩略图、标题和所在网页。每页约 20 张。
 - [Google 购物搜索](https://okdata.online/zh/apis/google/shopping/search.md) `GET /v1/google/shopping/search` $0.012/次 · 每页约 40 个商品。搜 Google 购物，跨商店比价：商品、现价和原价、卖家店铺、星级、评价数、配送和促销标签。每页约 40 个。
@@ -416,6 +416,9 @@
 - [Google 新闻上某家媒体的报道](https://okdata.online/zh/apis/google/news/publisher/list.md) `GET /v1/google/list/publisher_news` $0.016/次 · 每页约 20 条结果。Google 新闻收录的某家媒体的最新文章，按媒体域名查（如 theverge.com），每页 20 条：标题、打开原文的 Google 新闻链接和发布时间；可只看包含某些词的，或最近一小时、一天、一周、一个月、一年内的。
 - [Google 新闻同一事件的报道](https://okdata.online/zh/apis/google/news/story/list.md) `GET /v1/google/list/story_coverage` $0.016/次 · 每页约 20 条结果。Google 新闻上各家媒体对同一事件的报道，每页 20 篇，共约 50 篇：每篇的标题、原文链接、媒体、发布时间和配图，以及有多少家媒体在报道（ext.publisher_count）。事件用 google.list.news_topics 返回的 id（ext.featured_story_ids）或 news.google.com/stories 链接；事件过去后 id 会失效。
 - [Google 新闻突发](https://okdata.online/zh/apis/google/news/breaking/list.md) `GET /v1/google/list/breaking_news` $0.016/次 · 每页约 20 条结果。Google 新闻最多四个话题（默认 world、business、technology）最近几小时的新闻，从新到旧，每页 20 条：标题、打开原文的 Google 新闻链接、媒体、发布时间，以及报道同一件事的其他媒体（ext.related_count、ext.related）。
+- [Google 新闻：某个人物、公司或地点](https://okdata.online/zh/apis/google/news/entity/list.md) `GET /v1/google/list/entity_news` $0.016/次 · 每页约 20 条结果。Google 新闻上关于某个人物、公司或地点的新闻，按 Google 给它的 ID 查，同名的不会混进来，每页 20 条：标题、原文链接（ext.google_news_url 为 Google 新闻链接）、媒体、发布时间、配图，有署名时还有作者。
+- [Google 新闻话题分栏](https://okdata.online/zh/apis/google/news/topic_sections/list.md) `GET /v1/google/list/topic_sections` $0.007/次 · 每页约 10 条结果。Google 新闻某个话题下的分栏，按话题页的顺序，如商业下的 Latest、Economy、Markets、Jobs：每个分栏的名称、id 和链接；链接（url）可传给 google.list.section_news。标准话题用 category，其他话题用 google.list.news_topics 返回的 id。
+- [Google 新闻分栏新闻](https://okdata.online/zh/apis/google/news/section/list.md) `GET /v1/google/list/section_news` $0.016/次 · 每页约 20 条结果。Google 新闻某个话题分栏里的新闻（如商业下的 Markets），按分栏的顺序，每页 20 条：标题、原文链接（ext.google_news_url 为 Google 新闻链接）、媒体、发布时间、配图，有署名时还有作者。分栏用 google.list.topic_sections 返回的链接指定。
 
 ## Instagram
 
@@ -815,6 +818,8 @@
 - [百度贴吧热议榜](https://okdata.online/zh/apis/baidu/tieba/trends/list.md) `GET /v1/baidu/tieba/trends/list` $0.035/次 · 每页约 30 条榜单。百度贴吧热议榜：当下讨论最多的话题，带排名、热度和链接。
 - [百度收录量查询](https://okdata.online/zh/apis/baidu/get/site_index.md) `GET /v1/baidu/get/site_index` $0.005/次。一个域名当前被百度收录了多少页面。用来做国内站点和竞品的 SEO 检查。
 - [百度热搜](https://okdata.online/zh/apis/baidu/trends/list.md) `GET /v1/baidu/trends/list` $0.0025/次 · 每页约 50 条榜单。百度热搜榜：全国当下搜得最多的 50 个词，带排名和热度。
+- [百度地图地点搜索](https://okdata.online/zh/apis/baidu/maps/places/search.md) `GET /v1/baidu/search/map_places` $0.012/次 · 每页约 10 条结果。在百度地图上按城市（可只看某个区县）和关键词搜商户和地点，每页 10 个，一次搜索最多约 200 个：ID、名称、链接、分类（categories 为分类路径）、地址、电话、坐标（latitude、longitude 为 GCJ-02 坐标，即高德、腾讯地图用的那套；ext 里有百度自己的 BD-09 坐标）、评论数和图片；ext 里有省、市、区县、街道、行政区划代码、页面写的营业时间、标签和更多图片。ID 可传给 baidu.get.map_place。
+- [百度地图地点详情](https://okdata.online/zh/apis/baidu/maps/places/get.md) `GET /v1/baidu/get/map_place` $0.022/次。按 ID（baidu.search.map_places 返回）或 map.baidu.com 链接取百度地图上的一个地点：名称、链接、分类（categories 为分类路径）、地址、电话、坐标（latitude、longitude 为 GCJ-02 坐标，即高德、腾讯地图用的那套；ext 里有百度自己的 BD-09 坐标）、评论数和图片；ext 里有省、市、区县、街道、行政区划代码、页面写的营业时间、标签和更多图片，有显示时还有 5 分制评分和人均消费。ext 里另有最多 10 条最近的公开评价，每条带内容、星级、时间和图片，不含评价人。
 
 ## Bluesky
 
@@ -828,6 +833,10 @@
 
 - [App Store 应用详情](https://okdata.online/zh/apis/app_store/apps/get.md) `GET /v1/app_store/apps/get` $0.0025/次。按 App Store ID 或链接取一个 iPhone、iPad 或 Mac 应用，可选国家/地区商店：名称、价格和币种、平均星级和评分人数（在 reviews 里）、开发者和截图。ext 里还有 Bundle ID、当前版本和更新说明、上架和更新日期、分类、年龄分级、安装包大小、支持语言和当前版本的评分。
 - [App Store 用户评论](https://okdata.online/zh/apis/app_store/apps/reviews/list.md) `GET /v1/app_store/apps/reviews/list` $0.0025/次 · 每页约 50 条评价。某个国家/地区商店里用户写的应用评论，最新或最有帮助的在前，每页 50 条，最多 10 页（每个国家约 500 条）：星级、标题和正文、评论针对的应用版本（在 variant 里）、评论人昵称、日期和"有用"票数（在 likes 里）。
+- [App Store 应用搜索](https://okdata.online/zh/apis/app_store/apps/search.md) `GET /v1/app_store/search/apps` $0.0025/次 · 每页约 20 个商品。按关键词搜某个国家/地区的 App Store，每页 20 个应用，按商店的顺序，最多 10 页：App Store ID、名称、链接、价格和币种、平均星级和评分人数（在 reviews 里）、开发者和截图；ext 里还有 Bundle ID、图标、分类、当前版本和更新日期、安装包大小。拿 id 调 app_store.apps.get 可看简介和更新说明，调 app_store.apps.reviews.list 可看评论。个别回答只有 ID、名称、链接、开发者和图标，这时 meta.unavailable 会列出缺的字段。
+- [App Store 搜索联想词](https://okdata.online/zh/apis/app_store/suggestions/list.md) `GET /v1/app_store/list/search_suggestions` $0.016/次 · 每页约 10 条榜单。在某个国家/地区的 App Store 输入时它给出的搜索联想，约 10 个，按商店的顺序：每个联想词和它的 App Store 搜索链接。用于 ASO 关键词研究。
+- [App Store 版本历史](https://okdata.online/zh/apis/app_store/apps/versions/list.md) `GET /v1/app_store/list/app_versions` $0.06/次 · 每页约 25 条帖子。iPhone、iPad 或 Mac 应用最近 25 个版本，最新的在前，一次返回：每个版本的版本号（title 和 id）、更新说明（text）和发布时间。
+- [App Store 隐私标签](https://okdata.online/zh/apis/app_store/apps/privacy/get.md) `GET /v1/app_store/get/app_privacy` $0.035/次。应用在 App Store 页面上的“App 隐私”部分（隐私标签）：ext.privacy 里是苹果展示的每一部分（用于追踪你的数据、与你关联的数据、未与你关联的数据或未收集数据），带苹果的说明文字和其中的数据类别（联系信息、位置、标识符等）。结果里的应用用 ID 表示。
 
 ## Twitch
 
@@ -907,8 +916,14 @@
 
 ## 网易云音乐
 
-- [网易云音乐榜单](https://okdata.online/zh/apis/netease_music/charts/list.md) `GET /v1/netease_music/charts/list` $0.0025/次 · 每页约 20 条结果。网易云音乐飙升榜前 20 首：歌名、歌手、专辑、时长、封面和链接；榜单播放和收藏数在 ext。
+- [网易云音乐榜单](https://okdata.online/zh/apis/netease_music/charts/list.md) `GET /v1/netease_music/charts/list` $0.0025/次 · 每页约 20 条结果。网易云音乐某个榜单里的歌，每页 20 首：不指定榜单时为飙升榜前 20 首，也可用 netease_music.list.chart_directory 返回的榜单 ID 看任意榜单的前 100 首。每首带歌名、歌手、专辑、时长、封面和链接；排名和榜单的播放、收藏数在 ext。
 - [网易云音乐随机热评](https://okdata.online/zh/apis/netease_music/hot_comments/random.md) `GET /v1/netease_music/get/random_hot_comment` $0.0025/次。随机一条网易云音乐高赞热评（每 15 分钟换一条）：评论内容和所在歌曲（个别是歌手，以来源给出的为准）。不带评论者、点赞数和链接。榜单见 netease_music.charts.list。
+- [网易云音乐歌曲详情](https://okdata.online/zh/apis/netease_music/songs/get.md) `GET /v1/netease_music/get/song` $0.035/次。按 ID 或链接取一首网易云音乐歌曲：歌名、歌手、专辑、时长和封面；ext 里有别名、歌手和专辑 ID、发行时间、网易云热度分（0 到 100，不是播放量）、是否含限制级内容、是否需要会员、MV ID，以及带时间轴的歌词（开头有网易云列出的词曲编等制作信息）和翻译歌词（有的话）。
+- [网易云音乐歌曲百科](https://okdata.online/zh/apis/netease_music/songs/facts/list.md) `GET /v1/netease_music/list/song_facts` $0.035/次 · 每页约 12 条结果。网易云音乐一首歌的“音乐百科”卡片，每行一条：红心数（第一行，数字在 ext.count）、曲风、推荐标签、语种、BPM、获奖成就、用过它的影视节目，然后是相似歌曲和相关歌单。每行带名称（title）、内容（text，列表在 ext.values）和所属分组（source）。有哪些条目因歌而异。
+- [网易云音乐榜单目录](https://okdata.online/zh/apis/netease_music/charts/directory/list.md) `GET /v1/netease_music/list/chart_directory` $0.06/次 · 每页约 70 条结果。网易云音乐全部官方榜单（约 66 个），也可只看名称里有某个词的，按网易云的顺序：每个榜单的 ID、名称（title）、链接和封面；ext 里有简介、播放数、收藏数、歌曲数、更新频率、最近更新时间和前 3 首歌。ID 可传给 netease_music.charts.list 看榜单里的歌。
+- [网易云音乐新歌速递](https://okdata.online/zh/apis/netease_music/songs/new/list.md) `GET /v1/netease_music/list/new_songs` $0.028/次 · 每页约 100 条结果。网易云音乐“新歌速递”的 100 首新歌，可看全部或某个地区，一次返回：歌曲 ID、歌名、歌手、专辑、时长、封面和链接；ext 里有别名、歌手和专辑 ID、网易云热度分（0 到 100，不是播放量）和是否需要会员。
+- [网易云音乐热门歌手](https://okdata.online/zh/apis/netease_music/artists/trending.md) `GET /v1/netease_music/trending/artists` $0.06/次 · 每页约 20 个账号。网易云音乐的热门歌手，共 100 位，每页 20 位，按网易云的顺序：歌手 ID、名字、链接和头像；ext 里有排名、别名、歌曲数和专辑数。
+- [网易云音乐歌手榜](https://okdata.online/zh/apis/netease_music/artists/chart/list.md) `GET /v1/netease_music/list/artist_chart` $0.06/次 · 每页约 100 个账号。网易云音乐歌手榜某个地区（默认华语）的前 100 位，一次返回：歌手 ID、名字、链接和头像；ext 里有排名、上期排名（新上榜的没有上期排名，改为 new_entry）、网易云热度（不是播放量）、别名、歌曲数和专辑数。
 
 ## 爱奇艺
 
@@ -1060,12 +1075,24 @@
 - [转转回收热门机型榜](https://okdata.online/zh/apis/zhuanzhuan/trade_in/models/trending.md) `GET /v1/zhuanzhuan/trending/trade_in_models` $0.06/次 · 每页约 10 条结果。转转上回收最多的机型榜，每页 10 个：全部品牌（默认）、苹果或安卓，每个带机型 ID 和名称；ext 里有排名、转转给的热度值（heat）和图片。榜单不显示价格：用机型 ID 调 zhuanzhuan.get.trade_in_quote 可查。
 - [转转回收瑕疵影响榜](https://okdata.online/zh/apis/zhuanzhuan/trade_in/defects/list.md) `GET /v1/zhuanzhuan/list/trade_in_defects` $0.06/次 · 每页约 8 条结果。转转回收时会压价的瑕疵，按类别看，一次 4 到 8 条：外观（默认）、屏幕显示、维修、功能或规格。每条带瑕疵名称（title）、转转写的类别（source，如 外观类）、产生原因和质检中心的用机建议（text；ext.cause 和 ext.advice 分开给），以及对价格影响的权重（ext.impact_weight，越大压价越多）。
 
+## 百度贴吧
+
+- [百度贴吧吧内帖子](https://okdata.online/zh/apis/tieba/forums/posts/list.md) `GET /v1/tieba/list/forum_posts` $0.095/次 · 每页约 30 条帖子。按吧名取百度贴吧某个吧的帖子，每页约 30 条：按最新回复（默认）、按最新发帖，或只看吧务挑选的精品帖。每条带帖子 ID、链接、标题、首楼开头的文字、图片、发帖时间、发帖人昵称和 ID，有显示时还有回复数和点赞数；ext 里有最后回复时间和是否置顶。某页不满 30 条不代表到底。
+
+## 斗鱼
+
+- [斗鱼直播分区](https://okdata.online/zh/apis/douyu/categories/list.md) `GET /v1/douyu/list/categories` $0.007/次 · 每页约 100 条结果。斗鱼的直播分区（共 3000 多个），每页 100 个，按斗鱼的顺序，也可只找名称或代码里有某个词的：每个带分区代码（id，如 LOL，用于 douyu.list.category_rooms）和名称（label）；ext 里有分区编号、链接、图标和封面图。
+- [斗鱼分区直播间](https://okdata.online/zh/apis/douyu/categories/rooms/list.md) `GET /v1/douyu/list/category_rooms` $0.19/次 · 每页约 100 条结果。斗鱼某个分区正在直播的房间，每页 100 个，按斗鱼的顺序：房间号、链接、直播标题、封面、主播昵称和 ID、分区，以及斗鱼热度（metrics.heat，即斗鱼显示的热度值，不是在线人数）。某页不满 100 个不代表到底。
+- [斗鱼直播间](https://okdata.online/zh/apis/douyu/live/rooms/get.md) `GET /v1/douyu/get/live_room` $0.0025/次。按房间号或链接取一个斗鱼直播间：是否正在直播（status）、直播标题、封面、分区和开播时间，主播昵称和头像，以及斗鱼热度（metrics.heat，即斗鱼显示的热度值，不是在线人数）。
+
 ## 懂车帝
 
 - [懂车帝作品搜索](https://okdata.online/zh/apis/dongchedi/posts/search.md) `GET /v1/dongchedi/posts/search` $0.028/次 · 每页约 10 条帖子。按关键词（车型、品牌或话题）搜懂车帝的文章和视频，每页约 10 条：标题、作者、发布时间、播放、点赞和评论数。
 - [懂车帝作品详情](https://okdata.online/zh/apis/dongchedi/posts/get.md) `GET /v1/dongchedi/posts/get` $0.028/次。按 ID 取懂车帝的一篇文章或一条视频：标题、简介、作者、发布时间、阅读、点赞、评论和分享数。
 - [懂车帝账号搜索](https://okdata.online/zh/apis/dongchedi/users/search.md) `GET /v1/dongchedi/users/search` $0.028/次 · 每页约 10 个账号。按关键词搜懂车帝账号，每页约 10 个：昵称、头像、简介和粉丝数。
 - [懂车帝账号作品列表](https://okdata.online/zh/apis/dongchedi/users/posts/list.md) `GET /v1/dongchedi/users/posts/list` $0.028/次 · 每页约 100 条帖子。按账号 ID 取懂车帝账号最近的作品，一页最多 100 条：标题、类型、发布时间、阅读、点赞、评论、收藏和分享数；每条带账号昵称和头像。
+- [懂车帝新车上市](https://okdata.online/zh/apis/dongchedi/cars/new/list.md) `GET /v1/dongchedi/list/new_cars` $0.095/次 · 每页约 20 个商品。懂车帝新车日历：某个月（默认本月，最早 2026-07）在国内上市的车型，或即将上市的车型，每页最多 20 个：每个车系带 ID、名称、链接、图片和指导价（元；price 为最低价，ext.price_max 为最高价，ext.price_text 为页面写法，如 7.19-8.29万）；ext 里有上市日期和上新类型（tags，如 新增车型、小改款、全新车系）。车系 ID 可传给 dongchedi.list.car_prices。
+- [懂车帝车型本地报价](https://okdata.online/zh/apis/dongchedi/cars/prices/list.md) `GET /v1/dongchedi/list/car_prices` $0.06/次 · 每页约 50 条结果。按车系取懂车帝上这款车每个车型版本在某个城市（默认北京）的报价，一次返回全部：车型 ID 和名称（如 2027款 300TSI 尊享版）、指导价（original_price，已公布时）和本地经销商报价（price），单位元；ext 里有经销商报价比指导价低多少（price_cut）、年款、品牌和车系、城市和省份，当地有车主上报时还有车主平均裸车价（owner_paid_price）、落地价（owner_total_price，含税费保险）和上报数。
 
 ## 汽车之家
 
@@ -1112,6 +1139,12 @@
 - [千问推荐商品](https://okdata.online/zh/apis/ai_search/qwen/products/list.md) `GET /v1/ai_search/qwen/products/list` $0.06/次。千问对一个购物问题推荐的淘宝、天猫商品，每次现问，按它展示的顺序（view=full 时见 ext.rank）：标题、价格、原价、销量、店铺和图片。用来看 AI 购物回答把哪些商品、哪些店铺排在前面（电商 GEO）。回答正文用 ai_search.qwen.answers.get。一次需要 20 到 90 秒。
 - [豆包推荐商品](https://okdata.online/zh/apis/ai_search/doubao/products/list.md) `GET /v1/ai_search/doubao/products/list` $0.06/次。豆包对一个购物问题推荐的抖音商城商品，每次现问，按它展示的顺序（view=full 时见 ext.rank）：标题、店铺、销量和图片。豆包只显示价格的第一位（1??? 表示 1000 到 1999 元），所以 price 为空，ext.price_shown 保留它显示的样子。用来看 AI 购物回答把哪些商品、哪些店铺排在前面（电商 GEO）。回答正文用 ai_search.doubao.answers.get。一次需要 20 到 90 秒。
 - [百度 AI 回答](https://okdata.online/zh/apis/ai_search/baidu/answers/get.md) `GET /v1/ai_search/baidu/answers/get` $0.028/次。百度 AI 对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 20 到 90 秒。
+- [ChatGPT 回答](https://okdata.online/zh/apis/ai_search/chatgpt/answers/get.md) `GET /v1/ai_search/get/chatgpt_answer` $0.0025/次。ChatGPT 对一个问题的回答，每次现问，可选从哪个国家问：完整回答在 ai_overview（Markdown），回答引用的网页按它的顺序在 organic（标题、链接、站点）；ext 里有提问的国家、这次回答有没有联网搜索（web_search_triggered）和回答时间。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答约 2 到 3 分钟。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不重新提问。
+- [Gemini 回答](https://okdata.online/zh/apis/ai_search/gemini/answers/get.md) `GET /v1/ai_search/get/gemini_answer` $0.0025/次。Gemini 对一个问题的回答，每次现问，可选从哪个国家问：完整回答在 ai_overview（Markdown），回答引用的网页按它的顺序在 organic（标题、链接、站点）；ext 里有提问的国家、回答所用的 Gemini 模型（model）和回答时间。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 1 到 5 分钟。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不重新提问。
+- [Perplexity 回答](https://okdata.online/zh/apis/ai_search/perplexity/answers/get.md) `GET /v1/ai_search/get/perplexity_answer` $0.0025/次。Perplexity 对一个问题的回答，每次现问：完整回答在 ai_overview（Markdown），回答引用的网页按它的顺序在 organic（标题、链接、站点）；ext 里有回答时间。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 20 到 90 秒。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不重新提问。
+- [Microsoft Copilot 回答](https://okdata.online/zh/apis/ai_search/copilot/answers/get.md) `GET /v1/ai_search/get/copilot_answer` $0.0025/次。Microsoft Copilot 对一个问题的回答，每次现问：完整回答在 ai_overview（Markdown），回答引用的网页按它的顺序在 organic（标题、链接、站点）；ext 里有回答时间。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 40 秒到 2 分钟。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不重新提问。
+- [Google AI 模式回答](https://okdata.online/zh/apis/ai_search/google_ai_mode/answers/get.md) `GET /v1/ai_search/get/google_ai_mode_answer` $0.0025/次。Google AI 模式对一个问题的回答，每次现问，可选从哪个国家问：完整回答在 ai_overview（Markdown），回答引用的网页按它的顺序在 organic（标题、链接、站点）；ext 里有提问的国家和回答时间。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答约 1 到 2 分钟。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不重新提问。
+- [Google AI 概览](https://okdata.online/zh/apis/ai_search/google_ai_overview/answers/get.md) `GET /v1/ai_search/get/google_ai_overview` $0.0025/次。Google 在一次搜索的结果上方展示的 AI 概览，每次现搜，可选国家和界面语言：完整概览在 ai_overview（Markdown），概览里链接的网站在 organic（标题、链接、站点）；ext 里有国家和读取时间。Google 只在部分搜索上展示概览，这次搜索没有概览时返回 not_found。用来看 Google 的 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次约 1 到 2 分钟。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不重新提问。
 
 ## Shopee 虾皮
 
@@ -1482,6 +1515,7 @@
 - [Tokopedia 店铺货架](https://okdata.online/zh/apis/tokopedia/shops/showcases/list.md) `GET /v1/tokopedia/list/shop_showcases` $0.007/次 · 每页约 40 条结果。Tokopedia 店铺给商品分的货架，一次全部返回：每个货架的 ID、名称和链接；折扣和已售货架还带商品数。数字 ID 可作为 category_id 传给 tokopedia.list.shop_products。
 - [Tokopedia 类目](https://okdata.online/zh/apis/tokopedia/categories/list.md) `GET /v1/tokopedia/list/categories` $0.007/次 · 每页约 30 条结果。Tokopedia 类目树，一次返回：每个一级类目，二级类目在 ext.children（ID、名称、链接）。填 parent_id 则逐行返回某个一级类目的二级类目；query 只留名称含这些词的类目。
 - [Tokopedia 今日促销](https://okdata.online/zh/apis/tokopedia/deals/list.md) `GET /v1/tokopedia/list/deals` $0.012/次 · 每页约 20 个商品。Tokopedia「Promo Hari Ini」（今日促销）页面上的商品，可看全部或其中一栏，每页 20 个（偶尔少几个），最多 50 页：标题、售价（印尼盾），页面有划线价时还有原价和折扣百分比（ext.discount_percent），星级、店铺写法的销量（ext.sold_label，如 250+ terjual，sold 按它读出，是下限）、店铺及所在城市和商品图。ext.total_count 是这一栏的商品总数。
+- [Tokopedia 搜索联想词](https://okdata.online/zh/apis/tokopedia/suggestions/list.md) `GET /v1/tokopedia/list/search_suggestions` $0.007/次 · 每页约 10 条榜单。在 Tokopedia 搜索框输入一个词时它给出的联想，约 10 个，按它的顺序：每个联想词和它在 Tokopedia 上的链接。推广的联想不含在内。
 
 ## Trendyol
 
@@ -1614,6 +1648,23 @@
 - [Eventbrite 城市热门主办方](https://okdata.online/zh/apis/eventbrite/organizers/trending.md) `GET /v1/eventbrite/trending/organizers` $0.035/次 · 每页约 8 个账号。Eventbrite 某个城市的热门主办方，一次约 8 个：排名、名称、粉丝数、标志和主办方主页。把 ID 传给 eventbrite.get.organizer 或 eventbrite.list.organizer_events 可看主页详情和活动。
 - [Eventbrite 主办方主页](https://okdata.online/zh/apis/eventbrite/organizers/get.md) `GET /v1/eventbrite/get/organizer` $0.005/次。按 ID 或链接取一个 Eventbrite 主办方主页：名称、简介（去掉邮箱、电话和街道地址）、标志、认证标记、Eventbrite 取整显示的粉丝数和累计参加人数（如 16k）、办过多少场活动（posts）、即将举办多少场（ext.upcoming_events）、办活动的年数，以及主页上活动的链接（ext.event_urls）。不提供它在其他网站的账号。
 - [Eventbrite 主办方的活动](https://okdata.online/zh/apis/eventbrite/organizers/events/list.md) `GET /v1/eventbrite/list/organizer_events` $0.0035/次 · 每页约 50 条结果。某个 Eventbrite 主办方主页上的活动，一次最多 50 场：名称、开始时间（starts_at 为 UTC，当地日期、时间和时区在 ext）、场地名、是否线上、是否取消、是否售罄、是否免费、是否还有票和售票状态、主办方（host）和封面图。不提供结束时间和票价。
+
+## Bing 必应
+
+- [Bing 网页搜索](https://okdata.online/zh/apis/bing/search.md) `GET /v1/bing/search/results` $0.0025/次。按关键词取 Bing 搜索结果第一页，和该市场的用户看到的一致：约 10 条自然结果，带排名、标题、链接、Bing 显示的网址、摘要，Bing 显示日期的还带日期。引号短语和减号排除词和在 Bing 上一样可用。用来看微软搜索引擎上的排名，Copilot 等 AI 助手也用它的结果。
+
+## DuckDuckGo
+
+- [DuckDuckGo 网页搜索](https://okdata.online/zh/apis/duckduckgo/search.md) `GET /v1/duckduckgo/search/results` $0.0025/次。按关键词取 DuckDuckGo 搜索结果，每页 20 条，最多 20 页：排名、标题、链接、显示网址和摘要，可选地区，也可只看最近一天、一周、一月或一年的网页。用 site: 可把第一页限定在一个网站；不支持引号短语和其他搜索语法。用来看这个注重隐私的搜索引擎上的排名。
+
+## 网页
+
+- [网页转 Markdown](https://okdata.online/zh/apis/web/pages/markdown/get.md) `GET /v1/web/get/page_markdown` $0.005/次。按链接读取任意公开网页，每次现读，转成 Markdown，可直接交给 AI 模型、检索索引或做摘要：正文在 text（保留标题层级、列表、表格和链接），第一个标题作为 title，还有网页地址。需要登录的页面读不到。
+- [网页 HTML 源码](https://okdata.online/zh/apis/web/pages/html/get.md) `GET /v1/web/get/page_html` $0.005/次。按链接读取任意公开网页，每次现读：网站返回的 HTML 在 text，网页的 <title> 作为 title，还有网页地址。适合自己解析页面；要直接可读的正文用 web.get.page_markdown。需要登录的页面读不到。
+
+## Coupang 酷澎
+
+- [Coupang 酷澎台湾畅销榜](https://okdata.online/zh/apis/coupang/bestsellers/list.md) `GET /v1/coupang/list/bestsellers` $0.06/次 · 每页约 30 个商品。Coupang 酷澎台湾站某个类目的畅销榜，一次约 30 个，按商店的顺序：商品 ID、标题、链接、图片和价格（新台币）；ext 里有排名、类目、规格 ID 和卖家上架 ID、有立减时的立减后价格，以及是否火箭配送、是否海外直送、是否售罄、是否为推广位。
 
 ## 全网
 

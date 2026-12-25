@@ -159,3 +159,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [百度指数关键词搜索指数](https://okdata.online/zh/apis/baidu/index/keywords/history/)：$0.075/次
 - [百度贴吧热议榜](https://okdata.online/zh/apis/baidu/tieba/trends/list/)：$0.035/次 · 每页约 30 条榜单
 - [百度热搜](https://okdata.online/zh/apis/baidu/trends/list/)：$0.0025/次 · 每页约 50 条榜单
+- [百度地图地点搜索](https://okdata.online/zh/apis/baidu/maps/places/search/)：$0.012/次 · 每页约 10 条结果
+- [百度地图地点详情](https://okdata.online/zh/apis/baidu/maps/places/get/)：$0.022/次

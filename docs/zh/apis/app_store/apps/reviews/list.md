@@ -191,3 +191,7 @@ console.log('cost: $' + body.meta.billing.amount);
 ## 苹果应用商店的其他接口
 
 - [App Store 应用详情](https://okdata.online/zh/apis/app_store/apps/get/)：$0.0025/次
+- [App Store 应用搜索](https://okdata.online/zh/apis/app_store/apps/search/)：$0.0025/次 · 每页约 20 个商品
+- [App Store 搜索联想词](https://okdata.online/zh/apis/app_store/suggestions/list/)：$0.016/次 · 每页约 10 条榜单
+- [App Store 版本历史](https://okdata.online/zh/apis/app_store/apps/versions/list/)：$0.06/次 · 每页约 25 条帖子
+- [App Store 隐私标签](https://okdata.online/zh/apis/app_store/apps/privacy/get/)：$0.035/次

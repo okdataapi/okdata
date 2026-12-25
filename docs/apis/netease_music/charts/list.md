@@ -1,6 +1,6 @@
 # NetEase Cloud Music charts API
 
-> The top 20 of the NetEase Cloud Music rising chart: song, artists, album, length, cover and link, with the chart's plays and followers in ext.
+> The songs of a NetEase Cloud Music chart, 20 a page: the top 20 of the rising chart when no chart is named, or the first 100 of any chart by its ID from netease_music.list.chart_directory. Each has the song, artists, album, length, cover and link, with its rank and the chart's plays and followers in ext.
 
 Canonical page: https://okdata.online/apis/netease_music/charts/list/
 
@@ -19,6 +19,8 @@ One call costs $0.0025 and returns one page of about 20 results. Collecting 1,00
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
+| `id` | string | no |  | A chart ID from netease_music.list.chart_directory, such as 3778678 for the hot songs chart (热歌榜); the rising chart's top 20 when left out. (e.g. `3778678`) |
+| `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
@@ -47,8 +49,9 @@ Each item is a [Music](https://okdata.online/docs/objects/music/).
 ### cURL
 
 ```bash
-curl "https://api.okdata.online/v1/netease_music/charts/list" \
-  -H "Authorization: Bearer $OKDATA_API_KEY"
+curl -G "https://api.okdata.online/v1/netease_music/charts/list" \
+  -H "Authorization: Bearer $OKDATA_API_KEY" \
+  --data-urlencode 'id=3778678'
 ```
 
 ### Python
@@ -60,7 +63,7 @@ import requests
 resp = requests.get(
     "https://api.okdata.online/v1/netease_music/charts/list",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
-    params={},
+    params={"id": "3778678"},
     timeout=60,
 )
 body = resp.json()
@@ -76,6 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 
 ```ts
 const url = new URL('https://api.okdata.online/v1/netease_music/charts/list');
+url.searchParams.set('id', "3778678");
 
 const res = await fetch(url, {
   headers: {
@@ -97,7 +101,8 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "netease_music.charts.list"
+    "capability": "netease_music.charts.list",
+    "id": "3778678"
   }
 }
 ```
@@ -129,9 +134,9 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": null,
-    "cursor_expires_at": null,
-    "has_more": false,
+    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+    "cursor_expires_at": "2026-11-12T08:00:00Z",
+    "has_more": true,
     "returned": 1
   },
   "warnings": [],
@@ -180,3 +185,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More NetEase Cloud Music endpoints
 
 - [Random NetEase Cloud Music hot comment](https://okdata.online/apis/netease_music/hot_comments/random/): $0.0025 per call
+- [NetEase Cloud Music song](https://okdata.online/apis/netease_music/songs/get/): $0.035 per call
+- [NetEase Cloud Music song facts](https://okdata.online/apis/netease_music/songs/facts/list/): $0.035 per call · about 12 results per page
+- [NetEase Cloud Music chart directory](https://okdata.online/apis/netease_music/charts/directory/list/): $0.06 per call · about 70 results per page
+- [NetEase Cloud Music new songs](https://okdata.online/apis/netease_music/songs/new/list/): $0.028 per call · about 100 results per page
+- [NetEase Cloud Music popular artists](https://okdata.online/apis/netease_music/artists/trending/): $0.06 per call · about 20 accounts per page
+- [NetEase Cloud Music artist chart](https://okdata.online/apis/netease_music/artists/chart/list/): $0.06 per call · about 100 accounts per page

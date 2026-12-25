@@ -204,3 +204,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [懂车帝作品搜索](https://okdata.online/zh/apis/dongchedi/posts/search/)：$0.028/次 · 每页约 10 条帖子
 - [懂车帝作品详情](https://okdata.online/zh/apis/dongchedi/posts/get/)：$0.028/次
 - [懂车帝账号搜索](https://okdata.online/zh/apis/dongchedi/users/search/)：$0.028/次 · 每页约 10 个账号
+- [懂车帝新车上市](https://okdata.online/zh/apis/dongchedi/cars/new/list/)：$0.095/次 · 每页约 20 个商品
+- [懂车帝车型本地报价](https://okdata.online/zh/apis/dongchedi/cars/prices/list/)：$0.06/次 · 每页约 50 条结果

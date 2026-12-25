@@ -56,3 +56,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Xiaohongshu creator inspirations](https://okdata.online/apis/xiaohongshu/inspirations/list/) (`xiaohongshu.list.inspirations`): $0.022 per call · about 30 results per page
 - [A Pipixia hashtag](https://okdata.online/apis/pipixia/hashtags/get/) (`pipixia.get.hashtag`): $0.0025 per call
 - [Polymarket sports and leagues](https://okdata.online/apis/polymarket/sports/list/) (`polymarket.list.sports`): $0.007 per call · about 500 results per page
+- [Google News topic sections](https://okdata.online/apis/google/news/topic_sections/list/) (`google.list.topic_sections`): $0.007 per call · about 10 results per page

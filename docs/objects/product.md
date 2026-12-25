@@ -147,3 +147,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Trendyol bought together](https://okdata.online/apis/trendyol/products/bought_together/list/) (`trendyol.list.bought_together`): $0.009 per call · about 20 products per page
 - [Trendyol category top 100](https://okdata.online/apis/trendyol/categories/rankings/list/) (`trendyol.list.category_rankings`): $0.009 per call · about 20 products per page
 - [1688 custom-made goods](https://okdata.online/apis/alibaba_1688/custom/products/list/) (`alibaba_1688.list.custom_made_products`): $0.009 per call · about 20 products per page
+- [App Store app search](https://okdata.online/apis/app_store/apps/search/) (`app_store.search.apps`): $0.0025 per call · about 20 products per page
+- [Dongchedi new car launches](https://okdata.online/apis/dongchedi/cars/new/list/) (`dongchedi.list.new_cars`): $0.095 per call · about 20 products per page
+- [Coupang Taiwan best sellers](https://okdata.online/apis/coupang/bestsellers/list/) (`coupang.list.bestsellers`): $0.06 per call · about 30 products per page
+- [App Store privacy labels](https://okdata.online/apis/app_store/apps/privacy/get/) (`app_store.get.app_privacy`): $0.035 per call

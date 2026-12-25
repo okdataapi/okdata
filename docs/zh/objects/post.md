@@ -404,3 +404,7 @@
 - [X 一周浏览量榜](https://okdata.online/zh/apis/x/posts/trending/) (`x.trending.posts`): $0.0035/次 · 每页约 20 条帖子
 - [B 站话题动态](https://okdata.online/zh/apis/bilibili/topics/posts/list/) (`bilibili.list.topic_posts`): $0.06/次 · 每页约 20 条帖子
 - [公众号文章库检索](https://okdata.online/zh/apis/wechat_mp/articles/search/) (`wechat_mp.search.articles`): $0.009/次 · 每页约 20 篇文章
+- [网页转 Markdown](https://okdata.online/zh/apis/web/pages/markdown/get/) (`web.get.page_markdown`): $0.005/次
+- [网页 HTML 源码](https://okdata.online/zh/apis/web/pages/html/get/) (`web.get.page_html`): $0.005/次
+- [百度贴吧吧内帖子](https://okdata.online/zh/apis/tieba/forums/posts/list/) (`tieba.list.forum_posts`): $0.095/次 · 每页约 30 条帖子
+- [App Store 版本历史](https://okdata.online/zh/apis/app_store/apps/versions/list/) (`app_store.list.app_versions`): $0.06/次 · 每页约 25 条帖子

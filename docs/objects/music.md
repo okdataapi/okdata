@@ -40,3 +40,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [SoundCloud playlist search](https://okdata.online/apis/soundcloud/playlists/search/) (`soundcloud.search.playlists`): $0.0035 per call · about 20 results per page
 - [Kuaishou music search](https://okdata.online/apis/kuaishou/music/search/) (`kuaishou.search.music`): $0.022 per call · about 48 results per page
 - [YouTube Music new releases](https://okdata.online/apis/youtube/music/releases/list/) (`youtube.list.music_releases`): $0.06 per call · about 50 results per page
+- [NetEase Cloud Music song](https://okdata.online/apis/netease_music/songs/get/) (`netease_music.get.song`): $0.035 per call
+- [NetEase Cloud Music chart directory](https://okdata.online/apis/netease_music/charts/directory/list/) (`netease_music.list.chart_directory`): $0.06 per call · about 70 results per page
+- [NetEase Cloud Music new songs](https://okdata.online/apis/netease_music/songs/new/list/) (`netease_music.list.new_songs`): $0.028 per call · about 100 results per page

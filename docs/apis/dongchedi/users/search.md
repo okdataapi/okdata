@@ -189,3 +189,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Dongchedi post search](https://okdata.online/apis/dongchedi/posts/search/): $0.028 per call · about 10 posts per page
 - [Dongchedi post](https://okdata.online/apis/dongchedi/posts/get/): $0.028 per call
 - [Dongchedi account's posts](https://okdata.online/apis/dongchedi/users/posts/list/): $0.028 per call · about 100 posts per page
+- [Dongchedi new car launches](https://okdata.online/apis/dongchedi/cars/new/list/): $0.095 per call · about 20 products per page
+- [Dongchedi car prices by city](https://okdata.online/apis/dongchedi/cars/prices/list/): $0.06 per call · about 50 results per page

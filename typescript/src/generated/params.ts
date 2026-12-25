@@ -401,6 +401,14 @@ export type MetaSearchAdsParams = CommonParams & {
   media?: 'all' | 'image' | 'video';
   /** Most impressions first (the default) or newest first. Default `impressions`. */
   sort?: 'impressions' | 'newest';
+  /** Only ads shown on or after this day, as YYYY-MM-DD. Example: `2026-11-01`. */
+  since?: string;
+  /** Only ads shown on or before this day, as YYYY-MM-DD. Example: `2026-11-30`. */
+  until?: string;
+  /** Ads with all the words in any order (the default), or with the exact phrase. Default `words`. */
+  search_by?: 'words' | 'phrase';
+  /** Only ads in this language, as a two-letter code (en, es, fr…); all languages when left out. Example: `en`. */
+  language?: string;
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
   cursor?: string;
 };
@@ -427,6 +435,10 @@ export type MetaListAdvertiserAdsParams = CommonParams & {
   media?: 'all' | 'image' | 'video';
   /** Most impressions first (the default) or newest first. Default `impressions`. */
   sort?: 'impressions' | 'newest';
+  /** Only ads shown on or after this day, as YYYY-MM-DD. Example: `2026-11-01`. */
+  since?: string;
+  /** Only ads shown on or before this day, as YYYY-MM-DD. Example: `2026-11-30`. */
+  until?: string;
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
   cursor?: string;
 };
@@ -3048,7 +3060,12 @@ export type PipixiaPostsTrendingParams = CommonParams & {
 };
 
 /** Parameters of NetEase Cloud Music charts (`netease_music.charts.list`). */
-export type NeteaseMusicChartsListParams = CommonParams;
+export type NeteaseMusicChartsListParams = CommonParams & {
+  /** A chart ID from netease_music.list.chart_directory, such as 3778678 for the hot songs chart (热歌榜); the rising chart's top 20 when left out. Example: `3778678`. */
+  id?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
 
 /** Parameters of iQiyi video search (`iqiyi.videos.search`). */
 export type IqiyiVideosSearchParams = CommonParams & {
@@ -10225,6 +10242,279 @@ export type WechatMpSearchArticlesParams = CommonParams & {
   query: string;
 };
 
+/** Parameters of ChatGPT answer (`ai_search.get.chatgpt_answer`). */
+export type AiSearchGetChatgptAnswerParams = CommonParams & {
+  /** The question, as a person would ask the assistant (up to 2,000 characters). Example: `best running shoes for beginners`. */
+  query: string;
+  /** The country to ask from, as a two-letter code (us, gb, de, jp, br…; 40 countries); us when left out. Answers differ by country. Example: `us`. */
+  country?: string;
+};
+
+/** Parameters of Gemini answer (`ai_search.get.gemini_answer`). */
+export type AiSearchGetGeminiAnswerParams = CommonParams & {
+  /** The question, as a person would ask the assistant (up to 2,000 characters). Example: `best running shoes for beginners`. */
+  query: string;
+  /** The country to ask from, as a two-letter code (us, gb, de, jp, br…; 40 countries); us when left out. Answers differ by country. Example: `us`. */
+  country?: string;
+};
+
+/** Parameters of Perplexity answer (`ai_search.get.perplexity_answer`). */
+export type AiSearchGetPerplexityAnswerParams = CommonParams & {
+  /** The question, as a person would ask the assistant (up to 2,000 characters). Example: `best running shoes for beginners`. */
+  query: string;
+};
+
+/** Parameters of Microsoft Copilot answer (`ai_search.get.copilot_answer`). */
+export type AiSearchGetCopilotAnswerParams = CommonParams & {
+  /** The question, as a person would ask the assistant (up to 2,000 characters). Example: `best running shoes for beginners`. */
+  query: string;
+};
+
+/** Parameters of Google AI Mode answer (`ai_search.get.google_ai_mode_answer`). */
+export type AiSearchGetGoogleAiModeAnswerParams = CommonParams & {
+  /** The question, as a person would ask the assistant (up to 2,000 characters). Example: `best running shoes for beginners`. */
+  query: string;
+  /** The country to ask from, as a two-letter code (us, gb, de, jp, br…; 40 countries); us when left out. Answers differ by country. Example: `us`. */
+  country?: string;
+};
+
+/** Parameters of Google AI Overview for a search (`ai_search.get.google_ai_overview`). */
+export type AiSearchGetGoogleAiOverviewParams = CommonParams & {
+  /** The search, as a person would type it into Google (up to 2,000 characters). Example: `best running shoes for beginners`. */
+  query: string;
+  /** The country to ask from, as a two-letter code (us, gb, de, jp, br…; 40 countries); us when left out. Google shows different overviews by country. Example: `us`. */
+  country?: string;
+  /** Google's interface language: en (the default), zh-cn, zh-tw, ja, ko, es, fr, de, it, pt, pt-br, nl, pl, ru, tr, ar, id, th, vi or hi. Use zh-cn for a Chinese search. Example: `en`. */
+  language?: string;
+};
+
+/** Parameters of App Store app search (`app_store.search.apps`). */
+export type AppStoreSearchAppsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `habit tracker`. */
+  query: string;
+  /** Which country's store, as a two-letter code (US, GB, JP, CN…); US when left out. Example: `US`. */
+  country?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bing web search (`bing.search.results`). */
+export type BingSearchResultsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `python asyncio tutorial`. */
+  query: string;
+  /** The market to search, as a two-letter country code (us, gb, de, jp…); results are localised to it. Example: `us`. */
+  country?: string;
+  /** The language to search in, as a two-letter code (en, es, fr…), together with country. Example: `en`. */
+  language?: string;
+};
+
+/** Parameters of DuckDuckGo web search (`duckduckgo.search.results`). */
+export type DuckduckgoSearchResultsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `python asyncio tutorial`. */
+  query: string;
+  /** The region to search, as a two-letter country code (us, gb, de, jp…); all regions when left out or when DuckDuckGo has none for it. Example: `us`. */
+  country?: string;
+  /** For a region with several languages, which one (en or fr for Canada); no effect elsewhere. Example: `fr`. */
+  language?: string;
+  /** Only pages from the last day, week, month or year; any time when left out. */
+  published_within?: 'day' | 'week' | 'month' | 'year';
+  /** Results page, from 1 (1 to 20). Default `1`. Example: `1`. */
+  page?: number;
+};
+
+/** Parameters of Web page as Markdown (`web.get.page_markdown`). */
+export type WebGetPageMarkdownParams = CommonParams & {
+  /** The page's address, http or https, as a browser would open it. Example: `https://docs.python.org/3/library/asyncio.html`. */
+  url: string;
+};
+
+/** Parameters of Web page HTML (`web.get.page_html`). */
+export type WebGetPageHtmlParams = CommonParams & {
+  /** The page's address, http or https, as a browser would open it. Example: `https://docs.python.org/3/library/asyncio.html`. */
+  url: string;
+};
+
+/** Parameters of Baidu Tieba forum threads (`tieba.list.forum_posts`). */
+export type TiebaListForumPostsParams = CommonParams & {
+  /** The forum's name in Chinese without the final 吧, such as 考研. Example: `考研`. */
+  forum: string;
+  /** latest_reply: by latest reply (the default); newest: newest threads first; featured: only the threads the moderators picked. Default `latest_reply`. */
+  sort?: 'latest_reply' | 'newest' | 'featured';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyu live categories (`douyu.list.categories`). */
+export type DouyuListCategoriesParams = CommonParams & {
+  /** Only categories whose Chinese name or code contains this, such as 英雄联盟 or LOL; every category when left out. Example: `英雄联盟`. */
+  query?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyu live rooms in a category (`douyu.list.category_rooms`). */
+export type DouyuListCategoryRoomsParams = CommonParams & {
+  /** The category: its code from douyu.list.categories (such as LOL), its number, or its Chinese name. Example: `LOL`. */
+  category: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Douyu live room (`douyu.get.live_room`). */
+export type DouyuGetLiveRoomParams = CommonParams & {
+  /** The room number, such as 5526219, or the room link (douyu.com/5526219). Example: `5526219`. */
+  id: string;
+};
+
+/** Parameters of Dongchedi new car launches (`dongchedi.list.new_cars`). */
+export type DongchediListNewCarsParams = CommonParams & {
+  /** A month as YYYY-MM, from 2026-07 to this month, or upcoming for the cars about to launch; this month when left out. Example: `2026-12`. */
+  month?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Dongchedi car prices by city (`dongchedi.list.car_prices`). */
+export type DongchediListCarPricesParams = CommonParams & {
+  /** The car model (series) ID, such as 415, from dongchedi.list.new_cars, or its link (dongchedi.com/auto/series/415). Example: `415`. */
+  id: string;
+  /** A city in China, in Chinese, such as 上海; Beijing when left out. Example: `上海`. */
+  city?: string;
+};
+
+/** Parameters of Baidu Maps place search (`baidu.search.map_places`). */
+export type BaiduSearchMapPlacesParams = CommonParams & {
+  /** What to look for, in Chinese, such as 星巴克 or 美容院, up to 200 characters. Example: `星巴克`. */
+  query: string;
+  /** A city in China, in Chinese, such as 广州; county-level cities work too. Example: `广州`. */
+  city: string;
+  /** Only one district of the city, in Chinese, such as 天河区; the whole city when left out. Example: `天河区`. */
+  region?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Baidu Maps place details (`baidu.get.map_place`). */
+export type BaiduGetMapPlaceParams = CommonParams & {
+  /** The 24-character place ID from baidu.search.map_places, or the place's map.baidu.com link. Example: `0adce3e2db5e337880a00c35`. */
+  id: string;
+};
+
+/** Parameters of Coupang Taiwan best sellers (`coupang.list.bestsellers`). */
+export type CoupangListBestsellersParams = CommonParams & {
+  /** Which category: mobile (the default), computer, electronics, food, beauty, health, pets, baby, kitchen, furniture, personal_care, living, hobby, sports, office, men_clothing, women_clothing or baby_fashion. Default `mobile`. */
+  category?: 'mobile' | 'computer' | 'electronics' | 'food' | 'beauty' | 'health' | 'pets' | 'baby' | 'kitchen' | 'furniture' | 'personal_care' | 'living' | 'hobby' | 'sports' | 'office' | 'men_clothing' | 'women_clothing' | 'baby_fashion';
+};
+
+/** Parameters of Tokopedia search suggestions (`tokopedia.list.search_suggestions`). */
+export type TokopediaListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, 1 to 100 characters. Example: `iphone`. */
+  query: string;
+};
+
+/** Parameters of App Store search suggestions (`app_store.list.search_suggestions`). */
+export type AppStoreListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, 1 to 100 characters. Example: `photo`. */
+  query: string;
+  /** Which country's store, as a two-letter code (US, GB, JP, CN…); US when left out. Example: `US`. */
+  country?: string;
+};
+
+/** Parameters of App Store version history (`app_store.list.app_versions`). */
+export type AppStoreListAppVersionsParams = CommonParams & {
+  /** The store, by two-letter country code (US, GB, JP, CN…): price, ratings and reviews are that store's. Default: the country in url, else US. Example: `US`. */
+  country?: string;
+} & ExactlyOne<{
+  /** The app's App Store ID: the digits after id in its apps.apple.com link. Give id or url. Example: `6448311069`. */
+  id: string;
+  /** The app's apps.apple.com link; the ID is read from it, and so is the store's country unless country is given. Example: `https://apps.apple.com/us/app/chatgpt/id6448311069`. */
+  url: string;
+}>;
+
+/** Parameters of App Store privacy labels (`app_store.get.app_privacy`). */
+export type AppStoreGetAppPrivacyParams = CommonParams & {
+  /** The store, by two-letter country code (US, GB, JP, CN…): price, ratings and reviews are that store's. Default: the country in url, else US. Example: `US`. */
+  country?: string;
+} & ExactlyOne<{
+  /** The app's App Store ID: the digits after id in its apps.apple.com link. Give id or url. Example: `6448311069`. */
+  id: string;
+  /** The app's apps.apple.com link; the ID is read from it, and so is the store's country unless country is given. Example: `https://apps.apple.com/us/app/chatgpt/id6448311069`. */
+  url: string;
+}>;
+
+/** Parameters of Google News about a person, company or place (`google.list.entity_news`). */
+export type GoogleListEntityNewsParams = CommonParams & {
+  /** Google's ID for the person, company or place, /m/… or /g/…, such as /m/0dl567 (Taylor Swift); Wikidata gives it as the Freebase ID or the Google Knowledge Graph ID. Example: `/m/0dl567`. */
+  id: string;
+  /** The edition's country, as a two-letter code (us, gb, de, jp, in…); us when left out. Example: `us`. */
+  country?: string;
+  /** The edition's language, for a country Google News has in two (en or fr for ca, en or hi for in); the country's first language when left out. Example: `en`. */
+  language?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google News topic sections (`google.list.topic_sections`). */
+export type GoogleListTopicSectionsParams = CommonParams & {
+  /** The edition's country, as a two-letter code (us, gb, de, jp, in…); us when left out. Example: `us`. */
+  country?: string;
+  /** The edition's language, for a country Google News has in two (en or fr for ca, en or hi for in); the country's first language when left out. Example: `en`. */
+  language?: string;
+} & ExactlyOne<{
+  /** A standard topic: world, nation, business, technology, entertainment, sports, science or health. Give category or id. Example: `business`. */
+  category: 'world' | 'nation' | 'business' | 'technology' | 'entertainment' | 'sports' | 'science' | 'health';
+  /** A topic's id from google.list.news_topics, or its news.google.com/topics link. Give category or id. Example: `CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtVnVHZ0pWVXlnQVAB`. */
+  id: string;
+}>;
+
+/** Parameters of Google News section (`google.list.section_news`). */
+export type GoogleListSectionNewsParams = CommonParams & {
+  /** The section's link (url) from google.list.topic_sections: news.google.com/topics/…/sections/…. Its edition is the link's unless country or language is given. Example: `https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtVnVHZ0pWVXlnQVAB/sections/CAQiSENCQVNNQW9JTDIwdk1EbHpNV1lTQW1WdUdnSlZVeUlQQ0FRYUN3b0pMMjB2TUdkbWNITXpLZ3NTQ1M5dEx6Qm5abkJ6TXlnQSoqCAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtVnVHZ0pWVXlnQVABUAE`. */
+  id: string;
+  /** The edition's country, as a two-letter code (us, gb, de, jp, in…); us when left out. Example: `us`. */
+  country?: string;
+  /** The edition's language, for a country Google News has in two (en or fr for ca, en or hi for in); the country's first language when left out. Example: `en`. */
+  language?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of NetEase Cloud Music song (`netease_music.get.song`). */
+export type NeteaseMusicGetSongParams = CommonParams & {
+  /** The song ID, such as 186016, or the song link (music.163.com/song?id=186016). Example: `186016`. */
+  id: string;
+};
+
+/** Parameters of NetEase Cloud Music song facts (`netease_music.list.song_facts`). */
+export type NeteaseMusicListSongFactsParams = CommonParams & {
+  /** The song ID, such as 186016, or the song link (music.163.com/song?id=186016). Example: `186016`. */
+  id: string;
+};
+
+/** Parameters of NetEase Cloud Music chart directory (`netease_music.list.chart_directory`). */
+export type NeteaseMusicListChartDirectoryParams = CommonParams & {
+  /** Only charts whose name contains this, in Chinese, such as 说唱; every chart when left out. Example: `说唱`. */
+  query?: string;
+};
+
+/** Parameters of NetEase Cloud Music new songs (`netease_music.list.new_songs`). */
+export type NeteaseMusicListNewSongsParams = CommonParams & {
+  /** Which music: all (the default), chinese, western, japanese or korean. Default `all`. */
+  region?: 'all' | 'chinese' | 'western' | 'japanese' | 'korean';
+};
+
+/** Parameters of NetEase Cloud Music popular artists (`netease_music.trending.artists`). */
+export type NeteaseMusicTrendingArtistsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of NetEase Cloud Music artist chart (`netease_music.list.artist_chart`). */
+export type NeteaseMusicListArtistChartParams = CommonParams & {
+  /** Which chart: chinese (the default), western, korean or japanese. Default `chinese`. */
+  region?: 'chinese' | 'western' | 'korean' | 'japanese';
+};
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -13017,3 +13307,102 @@ export type ZhuanzhuanTradeInDefectsListParams = ZhuanzhuanListTradeInDefectsPar
 
 /** @deprecated The previous name of WechatMpSearchArticlesParams (`wechat_mp.articles.search` is now `wechat_mp.search.articles`). */
 export type WechatMpArticlesSearchParams = WechatMpSearchArticlesParams;
+
+/** @deprecated The previous name of AiSearchGetChatgptAnswerParams (`ai_search.chatgpt.answers.get` is now `ai_search.get.chatgpt_answer`). */
+export type AiSearchChatgptAnswersGetParams = AiSearchGetChatgptAnswerParams;
+
+/** @deprecated The previous name of AiSearchGetGeminiAnswerParams (`ai_search.gemini.answers.get` is now `ai_search.get.gemini_answer`). */
+export type AiSearchGeminiAnswersGetParams = AiSearchGetGeminiAnswerParams;
+
+/** @deprecated The previous name of AiSearchGetPerplexityAnswerParams (`ai_search.perplexity.answers.get` is now `ai_search.get.perplexity_answer`). */
+export type AiSearchPerplexityAnswersGetParams = AiSearchGetPerplexityAnswerParams;
+
+/** @deprecated The previous name of AiSearchGetCopilotAnswerParams (`ai_search.copilot.answers.get` is now `ai_search.get.copilot_answer`). */
+export type AiSearchCopilotAnswersGetParams = AiSearchGetCopilotAnswerParams;
+
+/** @deprecated The previous name of AiSearchGetGoogleAiModeAnswerParams (`ai_search.google_ai_mode.answers.get` is now `ai_search.get.google_ai_mode_answer`). */
+export type AiSearchGoogleAiModeAnswersGetParams = AiSearchGetGoogleAiModeAnswerParams;
+
+/** @deprecated The previous name of AiSearchGetGoogleAiOverviewParams (`ai_search.google_ai_overview.answers.get` is now `ai_search.get.google_ai_overview`). */
+export type AiSearchGoogleAiOverviewAnswersGetParams = AiSearchGetGoogleAiOverviewParams;
+
+/** @deprecated The previous name of AppStoreSearchAppsParams (`app_store.apps.search` is now `app_store.search.apps`). */
+export type AppStoreAppsSearchParams = AppStoreSearchAppsParams;
+
+/** @deprecated The previous name of BingSearchResultsParams (`bing.search` is now `bing.search.results`). */
+export type BingSearchParams = BingSearchResultsParams;
+
+/** @deprecated The previous name of DuckduckgoSearchResultsParams (`duckduckgo.search` is now `duckduckgo.search.results`). */
+export type DuckduckgoSearchParams = DuckduckgoSearchResultsParams;
+
+/** @deprecated The previous name of WebGetPageMarkdownParams (`web.pages.markdown.get` is now `web.get.page_markdown`). */
+export type WebPagesMarkdownGetParams = WebGetPageMarkdownParams;
+
+/** @deprecated The previous name of WebGetPageHtmlParams (`web.pages.html.get` is now `web.get.page_html`). */
+export type WebPagesHtmlGetParams = WebGetPageHtmlParams;
+
+/** @deprecated The previous name of TiebaListForumPostsParams (`tieba.forums.posts.list` is now `tieba.list.forum_posts`). */
+export type TiebaForumsPostsListParams = TiebaListForumPostsParams;
+
+/** @deprecated The previous name of DouyuListCategoriesParams (`douyu.categories.list` is now `douyu.list.categories`). */
+export type DouyuCategoriesListParams = DouyuListCategoriesParams;
+
+/** @deprecated The previous name of DouyuListCategoryRoomsParams (`douyu.categories.rooms.list` is now `douyu.list.category_rooms`). */
+export type DouyuCategoriesRoomsListParams = DouyuListCategoryRoomsParams;
+
+/** @deprecated The previous name of DouyuGetLiveRoomParams (`douyu.live.rooms.get` is now `douyu.get.live_room`). */
+export type DouyuLiveRoomsGetParams = DouyuGetLiveRoomParams;
+
+/** @deprecated The previous name of DongchediListNewCarsParams (`dongchedi.cars.new.list` is now `dongchedi.list.new_cars`). */
+export type DongchediCarsNewListParams = DongchediListNewCarsParams;
+
+/** @deprecated The previous name of DongchediListCarPricesParams (`dongchedi.cars.prices.list` is now `dongchedi.list.car_prices`). */
+export type DongchediCarsPricesListParams = DongchediListCarPricesParams;
+
+/** @deprecated The previous name of BaiduSearchMapPlacesParams (`baidu.maps.places.search` is now `baidu.search.map_places`). */
+export type BaiduMapsPlacesSearchParams = BaiduSearchMapPlacesParams;
+
+/** @deprecated The previous name of BaiduGetMapPlaceParams (`baidu.maps.places.get` is now `baidu.get.map_place`). */
+export type BaiduMapsPlacesGetParams = BaiduGetMapPlaceParams;
+
+/** @deprecated The previous name of CoupangListBestsellersParams (`coupang.bestsellers.list` is now `coupang.list.bestsellers`). */
+export type CoupangBestsellersListParams = CoupangListBestsellersParams;
+
+/** @deprecated The previous name of TokopediaListSearchSuggestionsParams (`tokopedia.suggestions.list` is now `tokopedia.list.search_suggestions`). */
+export type TokopediaSuggestionsListParams = TokopediaListSearchSuggestionsParams;
+
+/** @deprecated The previous name of AppStoreListSearchSuggestionsParams (`app_store.suggestions.list` is now `app_store.list.search_suggestions`). */
+export type AppStoreSuggestionsListParams = AppStoreListSearchSuggestionsParams;
+
+/** @deprecated The previous name of AppStoreListAppVersionsParams (`app_store.apps.versions.list` is now `app_store.list.app_versions`). */
+export type AppStoreAppsVersionsListParams = AppStoreListAppVersionsParams;
+
+/** @deprecated The previous name of AppStoreGetAppPrivacyParams (`app_store.apps.privacy.get` is now `app_store.get.app_privacy`). */
+export type AppStoreAppsPrivacyGetParams = AppStoreGetAppPrivacyParams;
+
+/** @deprecated The previous name of GoogleListEntityNewsParams (`google.news.entity.list` is now `google.list.entity_news`). */
+export type GoogleNewsEntityListParams = GoogleListEntityNewsParams;
+
+/** @deprecated The previous name of GoogleListTopicSectionsParams (`google.news.topic_sections.list` is now `google.list.topic_sections`). */
+export type GoogleNewsTopicSectionsListParams = GoogleListTopicSectionsParams;
+
+/** @deprecated The previous name of GoogleListSectionNewsParams (`google.news.section.list` is now `google.list.section_news`). */
+export type GoogleNewsSectionListParams = GoogleListSectionNewsParams;
+
+/** @deprecated The previous name of NeteaseMusicGetSongParams (`netease_music.songs.get` is now `netease_music.get.song`). */
+export type NeteaseMusicSongsGetParams = NeteaseMusicGetSongParams;
+
+/** @deprecated The previous name of NeteaseMusicListSongFactsParams (`netease_music.songs.facts.list` is now `netease_music.list.song_facts`). */
+export type NeteaseMusicSongsFactsListParams = NeteaseMusicListSongFactsParams;
+
+/** @deprecated The previous name of NeteaseMusicListChartDirectoryParams (`netease_music.charts.directory.list` is now `netease_music.list.chart_directory`). */
+export type NeteaseMusicChartsDirectoryListParams = NeteaseMusicListChartDirectoryParams;
+
+/** @deprecated The previous name of NeteaseMusicListNewSongsParams (`netease_music.songs.new.list` is now `netease_music.list.new_songs`). */
+export type NeteaseMusicSongsNewListParams = NeteaseMusicListNewSongsParams;
+
+/** @deprecated The previous name of NeteaseMusicTrendingArtistsParams (`netease_music.artists.trending` is now `netease_music.trending.artists`). */
+export type NeteaseMusicArtistsTrendingParams = NeteaseMusicTrendingArtistsParams;
+
+/** @deprecated The previous name of NeteaseMusicListArtistChartParams (`netease_music.artists.chart.list` is now `netease_music.list.artist_chart`). */
+export type NeteaseMusicArtistsChartListParams = NeteaseMusicListArtistChartParams;

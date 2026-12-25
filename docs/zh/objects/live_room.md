@@ -63,3 +63,5 @@
 - [快手直播搜索](https://okdata.online/zh/apis/kuaishou/live/search/) (`kuaishou.search.live_rooms`): $0.022/次 · 每页约 10 条结果
 - [Odysee 正在直播](https://okdata.online/zh/apis/odysee/streams/trending/) (`odysee.trending.streams`): $0.028/次 · 每页约 20 条结果
 - [YouTube 游戏正在直播](https://okdata.online/zh/apis/youtube/games/lives/list/) (`youtube.list.game_lives`): $0.06/次 · 每页约 50 条结果
+- [斗鱼分区直播间](https://okdata.online/zh/apis/douyu/categories/rooms/list/) (`douyu.list.category_rooms`): $0.19/次 · 每页约 100 条结果
+- [斗鱼直播间](https://okdata.online/zh/apis/douyu/live/rooms/get/) (`douyu.get.live_room`): $0.0025/次

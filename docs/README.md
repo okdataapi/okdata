@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-1234 endpoints on 130 platforms take calls today, catalog revision 03e507c23fd36e49, price book bd19dc558e26fe4e. The 23 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+1267 endpoints on 136 platforms take calls today, catalog revision 16c4746ecf8d51d2, price book 13baaa852e945dbc. The 23 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -14,6 +14,14 @@
 - [catalog.json](catalog.json): every endpoint with its parameters, price and paused flag, as data (what `GET /v1/catalog` answers)
 - [errors.md](errors.md) and [errors.json](errors.json): every error code, whether it is charged and whether to retry
 - Objects: [post](objects/post.md), [account](objects/account.md), [comment](objects/comment.md), [trend](objects/trend.md), [transcript](objects/transcript.md), [creator](objects/creator.md), [creator_rate](objects/creator_rate.md), [ad](objects/ad.md), [advertiser](objects/advertiser.md), [product](objects/product.md), [review](objects/review.md), [community](objects/community.md), [topic](objects/topic.md), [keyword_history](objects/keyword_history.md), [keyword_related](objects/keyword_related.md), [keyword_audience](objects/keyword_audience.md), [account_history](objects/account_history.md), [brand_history](objects/brand_history.md), [brand_metrics](objects/brand_metrics.md), [index_creator_metrics](objects/index_creator_metrics.md), [audience](objects/audience.md), [follower_history](objects/follower_history.md), [xingtu_creator_metrics](objects/xingtu_creator_metrics.md), [xingtu_creator_post](objects/xingtu_creator_post.md), [xingtu_creator_keywords](objects/xingtu_creator_keywords.md), [xingtu_creator_scores](objects/xingtu_creator_scores.md), [xingtu_creator_content_mix](objects/xingtu_creator_content_mix.md), [xingtu_creator_conversion](objects/xingtu_creator_conversion.md), [xingtu_creator_links](objects/xingtu_creator_links.md), [xingtu_creator_commerce](objects/xingtu_creator_commerce.md), [huahuo_creator_metrics](objects/huahuo_creator_metrics.md), [xingtu_campaign](objects/xingtu_campaign.md), [pgy_creator_metrics](objects/pgy_creator_metrics.md), [pgy_creator_post](objects/pgy_creator_post.md), [pgy_note](objects/pgy_note.md), [pgy_creator_costs](objects/pgy_creator_costs.md), [pgy_creator_followers](objects/pgy_creator_followers.md), [pgy_creator_cost_history](objects/pgy_creator_cost_history.md), [channels_collection](objects/channels_collection.md), [channels_share_link](objects/channels_share_link.md), [account_owner](objects/account_owner.md), [miniprogram](objects/miniprogram.md), [live_room](objects/live_room.md), [live_streamer](objects/live_streamer.md), [shop](objects/shop.md), [product_category](objects/product_category.md), [product_media](objects/product_media.md), [product_sales](objects/product_sales.md), [shipping_quote](objects/shipping_quote.md), [question](objects/question.md), [sku](objects/sku.md), [danmaku](objects/danmaku.md), [search_filter](objects/search_filter.md), [review_summary](objects/review_summary.md), [keyword_rank](objects/keyword_rank.md), [stay_availability](objects/stay_availability.md), [price_quote](objects/price_quote.md), [media_title](objects/media_title.md), [box_office](objects/box_office.md), [job](objects/job.md), [media_text](objects/media_text.md), [music](objects/music.md), [post_media](objects/post_media.md), [event](objects/event.md), [serp](objects/serp.md), [news_article](objects/news_article.md), [image_result](objects/image_result.md), [place](objects/place.md), [site_traffic](objects/site_traffic.md), [text_check](objects/text_check.md), [company](objects/company.md), [icp_record](objects/icp_record.md), [site_index](objects/site_index.md), [quote](objects/quote.md), [price_point](objects/price_point.md), [financial_report](objects/financial_report.md), [prediction_market](objects/prediction_market.md), [company_profile](objects/company_profile.md), [property](objects/property.md), [weather](objects/weather.md), [snippet](objects/snippet.md), [traffic_restriction](objects/traffic_restriction.md), [barcode_product](objects/barcode_product.md), [backlink](objects/backlink.md), [link_profile](objects/link_profile.md), [domain_ranking](objects/domain_ranking.md), [search_keyword](objects/search_keyword.md), [mcn_agency](objects/mcn_agency.md), [video_retention](objects/video_retention.md), [pgy_note_components](objects/pgy_note_components.md)
+
+## Answers, comparisons and guides
+
+Copies of the pages on https://okdata.online, each opening with the link to its page:
+
+- [answers/](answers/README.md): 326 answers to questions about social media data, with the endpoints and what they cost
+- [compare/](compare/README.md): 12 comparisons of the ways to get the data
+- [guides/](guides/README.md): 26 step-by-step guides with code
 
 ## Endpoints
 
@@ -233,6 +241,9 @@
 | [A publisher's news on Google News](apis/google/news/publisher/list.md) | `google.list.publisher_news` | $0.016 per call · about 20 results per page |
 | [Google News story coverage](apis/google/news/story/list.md) | `google.list.story_coverage` | $0.016 per call · about 20 results per page |
 | [Google News breaking news](apis/google/news/breaking/list.md) | `google.list.breaking_news` | $0.016 per call · about 20 results per page |
+| [Google News about a person, company or place](apis/google/news/entity/list.md) | `google.list.entity_news` | $0.016 per call · about 20 results per page |
+| [Google News topic sections](apis/google/news/topic_sections/list.md) | `google.list.topic_sections` | $0.007 per call · about 10 results per page |
+| [Google News section](apis/google/news/section/list.md) | `google.list.section_news` | $0.016 per call · about 20 results per page |
 
 **Telegram**
 
@@ -892,6 +903,8 @@
 | [Baidu Tieba hot list](apis/baidu/tieba/trends/list.md) | `baidu.tieba.trends.list` | $0.035 per call · about 30 board entries per page |
 | [Baidu index count for a domain](apis/baidu/get/site_index.md) | `baidu.get.site_index` | $0.005 per call |
 | [Baidu hot search](apis/baidu/trends/list.md) | `baidu.trends.list` | $0.0025 per call · about 50 board entries per page |
+| [Baidu Maps place search](apis/baidu/maps/places/search.md) | `baidu.search.map_places` | $0.012 per call · about 10 results per page |
+| [Baidu Maps place details](apis/baidu/maps/places/get.md) | `baidu.get.map_place` | $0.022 per call |
 
 **Bluesky**
 
@@ -909,6 +922,10 @@
 |---|---|---|
 | [App Store app details](apis/app_store/apps/get.md) | `app_store.apps.get` | $0.0025 per call |
 | [App Store reviews](apis/app_store/apps/reviews/list.md) | `app_store.apps.reviews.list` | $0.0025 per call · about 50 reviews per page |
+| [App Store app search](apis/app_store/apps/search.md) | `app_store.search.apps` | $0.0025 per call · about 20 products per page |
+| [App Store search suggestions](apis/app_store/suggestions/list.md) | `app_store.list.search_suggestions` | $0.016 per call · about 10 board entries per page |
+| [App Store version history](apis/app_store/apps/versions/list.md) | `app_store.list.app_versions` | $0.06 per call · about 25 posts per page |
+| [App Store privacy labels](apis/app_store/apps/privacy/get.md) | `app_store.get.app_privacy` | $0.035 per call |
 
 **Twitch**
 
@@ -1008,6 +1025,12 @@
 |---|---|---|
 | [NetEase Cloud Music charts](apis/netease_music/charts/list.md) | `netease_music.charts.list` | $0.0025 per call · about 20 results per page |
 | [Random NetEase Cloud Music hot comment](apis/netease_music/hot_comments/random.md) | `netease_music.get.random_hot_comment` | $0.0025 per call |
+| [NetEase Cloud Music song](apis/netease_music/songs/get.md) | `netease_music.get.song` | $0.035 per call |
+| [NetEase Cloud Music song facts](apis/netease_music/songs/facts/list.md) | `netease_music.list.song_facts` | $0.035 per call · about 12 results per page |
+| [NetEase Cloud Music chart directory](apis/netease_music/charts/directory/list.md) | `netease_music.list.chart_directory` | $0.06 per call · about 70 results per page |
+| [NetEase Cloud Music new songs](apis/netease_music/songs/new/list.md) | `netease_music.list.new_songs` | $0.028 per call · about 100 results per page |
+| [NetEase Cloud Music popular artists](apis/netease_music/artists/trending.md) | `netease_music.trending.artists` | $0.06 per call · about 20 accounts per page |
+| [NetEase Cloud Music artist chart](apis/netease_music/artists/chart/list.md) | `netease_music.list.artist_chart` | $0.06 per call · about 100 accounts per page |
 
 **iQiyi**
 
@@ -1189,6 +1212,20 @@
 | [Zhuanzhuan hot trade-in models](apis/zhuanzhuan/trade_in/models/trending.md) | `zhuanzhuan.trending.trade_in_models` | $0.06 per call · about 10 results per page |
 | [Zhuanzhuan faults that lower trade-in prices](apis/zhuanzhuan/trade_in/defects/list.md) | `zhuanzhuan.list.trade_in_defects` | $0.06 per call · about 8 results per page |
 
+**Baidu Tieba**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Baidu Tieba forum threads](apis/tieba/forums/posts/list.md) | `tieba.list.forum_posts` | $0.095 per call · about 30 posts per page |
+
+**Douyu**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Douyu live categories](apis/douyu/categories/list.md) | `douyu.list.categories` | $0.007 per call · about 100 results per page |
+| [Douyu live rooms in a category](apis/douyu/categories/rooms/list.md) | `douyu.list.category_rooms` | $0.19 per call · about 100 results per page |
+| [Douyu live room](apis/douyu/live/rooms/get.md) | `douyu.get.live_room` | $0.0025 per call |
+
 **Dongchedi (懂车帝)**
 
 | Endpoint | ID | Price |
@@ -1197,6 +1234,8 @@
 | [Dongchedi post](apis/dongchedi/posts/get.md) | `dongchedi.posts.get` | $0.028 per call |
 | [Dongchedi account search](apis/dongchedi/users/search.md) | `dongchedi.users.search` | $0.028 per call · about 10 accounts per page |
 | [Dongchedi account's posts](apis/dongchedi/users/posts/list.md) | `dongchedi.users.posts.list` | $0.028 per call · about 100 posts per page |
+| [Dongchedi new car launches](apis/dongchedi/cars/new/list.md) | `dongchedi.list.new_cars` | $0.095 per call · about 20 products per page |
+| [Dongchedi car prices by city](apis/dongchedi/cars/prices/list.md) | `dongchedi.list.car_prices` | $0.06 per call · about 50 results per page |
 
 **Autohome (汽车之家)**
 
@@ -1255,6 +1294,12 @@
 | [Qwen product recommendations](apis/ai_search/qwen/products/list.md) | `ai_search.qwen.products.list` | $0.06 per call |
 | [Doubao product recommendations](apis/ai_search/doubao/products/list.md) | `ai_search.doubao.products.list` | $0.06 per call |
 | [Baidu AI answer](apis/ai_search/baidu/answers/get.md) | `ai_search.baidu.answers.get` | $0.028 per call |
+| [ChatGPT answer](apis/ai_search/chatgpt/answers/get.md) | `ai_search.get.chatgpt_answer` | $0.0025 per call |
+| [Gemini answer](apis/ai_search/gemini/answers/get.md) | `ai_search.get.gemini_answer` | $0.0025 per call |
+| [Perplexity answer](apis/ai_search/perplexity/answers/get.md) | `ai_search.get.perplexity_answer` | $0.0025 per call |
+| [Microsoft Copilot answer](apis/ai_search/copilot/answers/get.md) | `ai_search.get.copilot_answer` | $0.0025 per call |
+| [Google AI Mode answer](apis/ai_search/google_ai_mode/answers/get.md) | `ai_search.get.google_ai_mode_answer` | $0.0025 per call |
+| [Google AI Overview for a search](apis/ai_search/google_ai_overview/answers/get.md) | `ai_search.get.google_ai_overview` | $0.0025 per call |
 
 **Shopee**
 
@@ -1719,6 +1764,7 @@
 | [Tokopedia store shelves](apis/tokopedia/shops/showcases/list.md) | `tokopedia.list.shop_showcases` | $0.007 per call · about 40 results per page |
 | [Tokopedia categories](apis/tokopedia/categories/list.md) | `tokopedia.list.categories` | $0.007 per call · about 30 results per page |
 | [Tokopedia today's deals](apis/tokopedia/deals/list.md) | `tokopedia.list.deals` | $0.012 per call · about 20 products per page |
+| [Tokopedia search suggestions](apis/tokopedia/suggestions/list.md) | `tokopedia.list.search_suggestions` | $0.007 per call · about 10 board entries per page |
 
 **Trendyol**
 
@@ -1886,6 +1932,31 @@
 | [Eventbrite organizer profile](apis/eventbrite/organizers/get.md) | `eventbrite.get.organizer` | $0.005 per call |
 | [An Eventbrite organizer's events](apis/eventbrite/organizers/events/list.md) | `eventbrite.list.organizer_events` | $0.0035 per call · about 50 results per page |
 
+**Bing**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Bing web search](apis/bing/search.md) | `bing.search.results` | $0.0025 per call |
+
+**DuckDuckGo**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [DuckDuckGo web search](apis/duckduckgo/search.md) | `duckduckgo.search.results` | $0.0025 per call |
+
+**Web pages**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Web page as Markdown](apis/web/pages/markdown/get.md) | `web.get.page_markdown` | $0.005 per call |
+| [Web page HTML](apis/web/pages/html/get.md) | `web.get.page_html` | $0.005 per call |
+
+**Coupang**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Coupang Taiwan best sellers](apis/coupang/bestsellers/list.md) | `coupang.list.bestsellers` | $0.06 per call · about 30 products per page |
+
 **All platforms**
 
 | Endpoint | ID | Price |
@@ -1907,6 +1978,9 @@
 - [zh/llms.txt](zh/llms.txt)、[zh/llms-full.txt](zh/llms-full.txt)：给 AI 读的全部说明
 - [zh/errors.md](zh/errors.md)：错误码、是否扣费、要不要重试
 - 数据对象：[post](zh/objects/post.md)、[account](zh/objects/account.md)、[comment](zh/objects/comment.md)、[trend](zh/objects/trend.md)、[transcript](zh/objects/transcript.md)、[creator](zh/objects/creator.md)、[creator_rate](zh/objects/creator_rate.md)、[ad](zh/objects/ad.md)、[advertiser](zh/objects/advertiser.md)、[product](zh/objects/product.md)、[review](zh/objects/review.md)、[community](zh/objects/community.md)、[topic](zh/objects/topic.md)、[keyword_history](zh/objects/keyword_history.md)、[keyword_related](zh/objects/keyword_related.md)、[keyword_audience](zh/objects/keyword_audience.md)、[account_history](zh/objects/account_history.md)、[brand_history](zh/objects/brand_history.md)、[brand_metrics](zh/objects/brand_metrics.md)、[index_creator_metrics](zh/objects/index_creator_metrics.md)、[audience](zh/objects/audience.md)、[follower_history](zh/objects/follower_history.md)、[xingtu_creator_metrics](zh/objects/xingtu_creator_metrics.md)、[xingtu_creator_post](zh/objects/xingtu_creator_post.md)、[xingtu_creator_keywords](zh/objects/xingtu_creator_keywords.md)、[xingtu_creator_scores](zh/objects/xingtu_creator_scores.md)、[xingtu_creator_content_mix](zh/objects/xingtu_creator_content_mix.md)、[xingtu_creator_conversion](zh/objects/xingtu_creator_conversion.md)、[xingtu_creator_links](zh/objects/xingtu_creator_links.md)、[xingtu_creator_commerce](zh/objects/xingtu_creator_commerce.md)、[huahuo_creator_metrics](zh/objects/huahuo_creator_metrics.md)、[xingtu_campaign](zh/objects/xingtu_campaign.md)、[pgy_creator_metrics](zh/objects/pgy_creator_metrics.md)、[pgy_creator_post](zh/objects/pgy_creator_post.md)、[pgy_note](zh/objects/pgy_note.md)、[pgy_creator_costs](zh/objects/pgy_creator_costs.md)、[pgy_creator_followers](zh/objects/pgy_creator_followers.md)、[pgy_creator_cost_history](zh/objects/pgy_creator_cost_history.md)、[channels_collection](zh/objects/channels_collection.md)、[channels_share_link](zh/objects/channels_share_link.md)、[account_owner](zh/objects/account_owner.md)、[miniprogram](zh/objects/miniprogram.md)、[live_room](zh/objects/live_room.md)、[live_streamer](zh/objects/live_streamer.md)、[shop](zh/objects/shop.md)、[product_category](zh/objects/product_category.md)、[product_media](zh/objects/product_media.md)、[product_sales](zh/objects/product_sales.md)、[shipping_quote](zh/objects/shipping_quote.md)、[question](zh/objects/question.md)、[sku](zh/objects/sku.md)、[danmaku](zh/objects/danmaku.md)、[search_filter](zh/objects/search_filter.md)、[review_summary](zh/objects/review_summary.md)、[keyword_rank](zh/objects/keyword_rank.md)、[stay_availability](zh/objects/stay_availability.md)、[price_quote](zh/objects/price_quote.md)、[media_title](zh/objects/media_title.md)、[box_office](zh/objects/box_office.md)、[job](zh/objects/job.md)、[media_text](zh/objects/media_text.md)、[music](zh/objects/music.md)、[post_media](zh/objects/post_media.md)、[event](zh/objects/event.md)、[serp](zh/objects/serp.md)、[news_article](zh/objects/news_article.md)、[image_result](zh/objects/image_result.md)、[place](zh/objects/place.md)、[site_traffic](zh/objects/site_traffic.md)、[text_check](zh/objects/text_check.md)、[company](zh/objects/company.md)、[icp_record](zh/objects/icp_record.md)、[site_index](zh/objects/site_index.md)、[quote](zh/objects/quote.md)、[price_point](zh/objects/price_point.md)、[financial_report](zh/objects/financial_report.md)、[prediction_market](zh/objects/prediction_market.md)、[company_profile](zh/objects/company_profile.md)、[property](zh/objects/property.md)、[weather](zh/objects/weather.md)、[snippet](zh/objects/snippet.md)、[traffic_restriction](zh/objects/traffic_restriction.md)、[barcode_product](zh/objects/barcode_product.md)、[backlink](zh/objects/backlink.md)、[link_profile](zh/objects/link_profile.md)、[domain_ranking](zh/objects/domain_ranking.md)、[search_keyword](zh/objects/search_keyword.md)、[mcn_agency](zh/objects/mcn_agency.md)、[video_retention](zh/objects/video_retention.md)、[pgy_note_components](zh/objects/pgy_note_components.md)
+- [zh/answers/](zh/answers/README.md)：326 篇问答
+- [zh/compare/](zh/compare/README.md)：12 篇比较
+- [zh/guides/](zh/guides/README.md)：26 篇操作指南
 
 **抖音**
 
@@ -2340,6 +2414,9 @@
 | [Google 新闻上某家媒体的报道](zh/apis/google/news/publisher/list.md) | `google.list.publisher_news` | $0.016/次 · 每页约 20 条结果 |
 | [Google 新闻同一事件的报道](zh/apis/google/news/story/list.md) | `google.list.story_coverage` | $0.016/次 · 每页约 20 条结果 |
 | [Google 新闻突发](zh/apis/google/news/breaking/list.md) | `google.list.breaking_news` | $0.016/次 · 每页约 20 条结果 |
+| [Google 新闻：某个人物、公司或地点](zh/apis/google/news/entity/list.md) | `google.list.entity_news` | $0.016/次 · 每页约 20 条结果 |
+| [Google 新闻话题分栏](zh/apis/google/news/topic_sections/list.md) | `google.list.topic_sections` | $0.007/次 · 每页约 10 条结果 |
+| [Google 新闻分栏新闻](zh/apis/google/news/section/list.md) | `google.list.section_news` | $0.016/次 · 每页约 20 条结果 |
 
 **Instagram**
 
@@ -2783,6 +2860,8 @@
 | [百度贴吧热议榜](zh/apis/baidu/tieba/trends/list.md) | `baidu.tieba.trends.list` | $0.035/次 · 每页约 30 条榜单 |
 | [百度收录量查询](zh/apis/baidu/get/site_index.md) | `baidu.get.site_index` | $0.005/次 |
 | [百度热搜](zh/apis/baidu/trends/list.md) | `baidu.trends.list` | $0.0025/次 · 每页约 50 条榜单 |
+| [百度地图地点搜索](zh/apis/baidu/maps/places/search.md) | `baidu.search.map_places` | $0.012/次 · 每页约 10 条结果 |
+| [百度地图地点详情](zh/apis/baidu/maps/places/get.md) | `baidu.get.map_place` | $0.022/次 |
 
 **Bluesky**
 
@@ -2800,6 +2879,10 @@
 |---|---|---|
 | [App Store 应用详情](zh/apis/app_store/apps/get.md) | `app_store.apps.get` | $0.0025/次 |
 | [App Store 用户评论](zh/apis/app_store/apps/reviews/list.md) | `app_store.apps.reviews.list` | $0.0025/次 · 每页约 50 条评价 |
+| [App Store 应用搜索](zh/apis/app_store/apps/search.md) | `app_store.search.apps` | $0.0025/次 · 每页约 20 个商品 |
+| [App Store 搜索联想词](zh/apis/app_store/suggestions/list.md) | `app_store.list.search_suggestions` | $0.016/次 · 每页约 10 条榜单 |
+| [App Store 版本历史](zh/apis/app_store/apps/versions/list.md) | `app_store.list.app_versions` | $0.06/次 · 每页约 25 条帖子 |
+| [App Store 隐私标签](zh/apis/app_store/apps/privacy/get.md) | `app_store.get.app_privacy` | $0.035/次 |
 
 **Twitch**
 
@@ -2899,6 +2982,12 @@
 |---|---|---|
 | [网易云音乐榜单](zh/apis/netease_music/charts/list.md) | `netease_music.charts.list` | $0.0025/次 · 每页约 20 条结果 |
 | [网易云音乐随机热评](zh/apis/netease_music/hot_comments/random.md) | `netease_music.get.random_hot_comment` | $0.0025/次 |
+| [网易云音乐歌曲详情](zh/apis/netease_music/songs/get.md) | `netease_music.get.song` | $0.035/次 |
+| [网易云音乐歌曲百科](zh/apis/netease_music/songs/facts/list.md) | `netease_music.list.song_facts` | $0.035/次 · 每页约 12 条结果 |
+| [网易云音乐榜单目录](zh/apis/netease_music/charts/directory/list.md) | `netease_music.list.chart_directory` | $0.06/次 · 每页约 70 条结果 |
+| [网易云音乐新歌速递](zh/apis/netease_music/songs/new/list.md) | `netease_music.list.new_songs` | $0.028/次 · 每页约 100 条结果 |
+| [网易云音乐热门歌手](zh/apis/netease_music/artists/trending.md) | `netease_music.trending.artists` | $0.06/次 · 每页约 20 个账号 |
+| [网易云音乐歌手榜](zh/apis/netease_music/artists/chart/list.md) | `netease_music.list.artist_chart` | $0.06/次 · 每页约 100 个账号 |
 
 **爱奇艺**
 
@@ -3080,6 +3169,20 @@
 | [转转回收热门机型榜](zh/apis/zhuanzhuan/trade_in/models/trending.md) | `zhuanzhuan.trending.trade_in_models` | $0.06/次 · 每页约 10 条结果 |
 | [转转回收瑕疵影响榜](zh/apis/zhuanzhuan/trade_in/defects/list.md) | `zhuanzhuan.list.trade_in_defects` | $0.06/次 · 每页约 8 条结果 |
 
+**百度贴吧**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [百度贴吧吧内帖子](zh/apis/tieba/forums/posts/list.md) | `tieba.list.forum_posts` | $0.095/次 · 每页约 30 条帖子 |
+
+**斗鱼**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [斗鱼直播分区](zh/apis/douyu/categories/list.md) | `douyu.list.categories` | $0.007/次 · 每页约 100 条结果 |
+| [斗鱼分区直播间](zh/apis/douyu/categories/rooms/list.md) | `douyu.list.category_rooms` | $0.19/次 · 每页约 100 条结果 |
+| [斗鱼直播间](zh/apis/douyu/live/rooms/get.md) | `douyu.get.live_room` | $0.0025/次 |
+
 **懂车帝**
 
 | 接口 | ID | 价格 |
@@ -3088,6 +3191,8 @@
 | [懂车帝作品详情](zh/apis/dongchedi/posts/get.md) | `dongchedi.posts.get` | $0.028/次 |
 | [懂车帝账号搜索](zh/apis/dongchedi/users/search.md) | `dongchedi.users.search` | $0.028/次 · 每页约 10 个账号 |
 | [懂车帝账号作品列表](zh/apis/dongchedi/users/posts/list.md) | `dongchedi.users.posts.list` | $0.028/次 · 每页约 100 条帖子 |
+| [懂车帝新车上市](zh/apis/dongchedi/cars/new/list.md) | `dongchedi.list.new_cars` | $0.095/次 · 每页约 20 个商品 |
+| [懂车帝车型本地报价](zh/apis/dongchedi/cars/prices/list.md) | `dongchedi.list.car_prices` | $0.06/次 · 每页约 50 条结果 |
 
 **汽车之家**
 
@@ -3146,6 +3251,12 @@
 | [千问推荐商品](zh/apis/ai_search/qwen/products/list.md) | `ai_search.qwen.products.list` | $0.06/次 |
 | [豆包推荐商品](zh/apis/ai_search/doubao/products/list.md) | `ai_search.doubao.products.list` | $0.06/次 |
 | [百度 AI 回答](zh/apis/ai_search/baidu/answers/get.md) | `ai_search.baidu.answers.get` | $0.028/次 |
+| [ChatGPT 回答](zh/apis/ai_search/chatgpt/answers/get.md) | `ai_search.get.chatgpt_answer` | $0.0025/次 |
+| [Gemini 回答](zh/apis/ai_search/gemini/answers/get.md) | `ai_search.get.gemini_answer` | $0.0025/次 |
+| [Perplexity 回答](zh/apis/ai_search/perplexity/answers/get.md) | `ai_search.get.perplexity_answer` | $0.0025/次 |
+| [Microsoft Copilot 回答](zh/apis/ai_search/copilot/answers/get.md) | `ai_search.get.copilot_answer` | $0.0025/次 |
+| [Google AI 模式回答](zh/apis/ai_search/google_ai_mode/answers/get.md) | `ai_search.get.google_ai_mode_answer` | $0.0025/次 |
+| [Google AI 概览](zh/apis/ai_search/google_ai_overview/answers/get.md) | `ai_search.get.google_ai_overview` | $0.0025/次 |
 
 **Shopee 虾皮**
 
@@ -3610,6 +3721,7 @@
 | [Tokopedia 店铺货架](zh/apis/tokopedia/shops/showcases/list.md) | `tokopedia.list.shop_showcases` | $0.007/次 · 每页约 40 条结果 |
 | [Tokopedia 类目](zh/apis/tokopedia/categories/list.md) | `tokopedia.list.categories` | $0.007/次 · 每页约 30 条结果 |
 | [Tokopedia 今日促销](zh/apis/tokopedia/deals/list.md) | `tokopedia.list.deals` | $0.012/次 · 每页约 20 个商品 |
+| [Tokopedia 搜索联想词](zh/apis/tokopedia/suggestions/list.md) | `tokopedia.list.search_suggestions` | $0.007/次 · 每页约 10 条榜单 |
 
 **Trendyol**
 
@@ -3776,6 +3888,31 @@
 | [Eventbrite 城市热门主办方](zh/apis/eventbrite/organizers/trending.md) | `eventbrite.trending.organizers` | $0.035/次 · 每页约 8 个账号 |
 | [Eventbrite 主办方主页](zh/apis/eventbrite/organizers/get.md) | `eventbrite.get.organizer` | $0.005/次 |
 | [Eventbrite 主办方的活动](zh/apis/eventbrite/organizers/events/list.md) | `eventbrite.list.organizer_events` | $0.0035/次 · 每页约 50 条结果 |
+
+**Bing 必应**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [Bing 网页搜索](zh/apis/bing/search.md) | `bing.search.results` | $0.0025/次 |
+
+**DuckDuckGo**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [DuckDuckGo 网页搜索](zh/apis/duckduckgo/search.md) | `duckduckgo.search.results` | $0.0025/次 |
+
+**网页**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [网页转 Markdown](zh/apis/web/pages/markdown/get.md) | `web.get.page_markdown` | $0.005/次 |
+| [网页 HTML 源码](zh/apis/web/pages/html/get.md) | `web.get.page_html` | $0.005/次 |
+
+**Coupang 酷澎**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [Coupang 酷澎台湾畅销榜](zh/apis/coupang/bestsellers/list.md) | `coupang.list.bestsellers` | $0.06/次 · 每页约 30 个商品 |
 
 **全网**
 

@@ -147,3 +147,7 @@
 - [Trendyol 买了又买](https://okdata.online/zh/apis/trendyol/products/bought_together/list/) (`trendyol.list.bought_together`): $0.009/次 · 每页约 20 个商品
 - [Trendyol 类目榜前 100](https://okdata.online/zh/apis/trendyol/categories/rankings/list/) (`trendyol.list.category_rankings`): $0.009/次 · 每页约 20 个商品
 - [1688 定制货盘](https://okdata.online/zh/apis/alibaba_1688/custom/products/list/) (`alibaba_1688.list.custom_made_products`): $0.009/次 · 每页约 20 个商品
+- [App Store 应用搜索](https://okdata.online/zh/apis/app_store/apps/search/) (`app_store.search.apps`): $0.0025/次 · 每页约 20 个商品
+- [懂车帝新车上市](https://okdata.online/zh/apis/dongchedi/cars/new/list/) (`dongchedi.list.new_cars`): $0.095/次 · 每页约 20 个商品
+- [Coupang 酷澎台湾畅销榜](https://okdata.online/zh/apis/coupang/bestsellers/list/) (`coupang.list.bestsellers`): $0.06/次 · 每页约 30 个商品
+- [App Store 隐私标签](https://okdata.online/zh/apis/app_store/apps/privacy/get/) (`app_store.get.app_privacy`): $0.035/次

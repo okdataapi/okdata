@@ -171,3 +171,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Baidu Index: keyword search index](https://okdata.online/apis/baidu/index/keywords/history/): $0.075 per call
 - [Baidu Tieba hot list](https://okdata.online/apis/baidu/tieba/trends/list/): $0.035 per call · about 30 board entries per page
 - [Baidu index count for a domain](https://okdata.online/apis/baidu/get/site_index/): $0.005 per call
+- [Baidu Maps place search](https://okdata.online/apis/baidu/maps/places/search/): $0.012 per call · about 10 results per page
+- [Baidu Maps place details](https://okdata.online/apis/baidu/maps/places/get/): $0.022 per call

@@ -1,6 +1,6 @@
 # Meta 广告库搜索 API
 
-> 按关键词搜 Meta 广告库（Facebook、Instagram、Messenger）：广告主、文案、标题、图片和视频、落地页、投放位置和开始时间。可限定国家、图片或视频广告，以及在投或已停投。
+> 按关键词搜 Meta 广告库（Facebook、Instagram、Messenger）：广告主、文案、标题、图片和视频、落地页、投放位置和开始时间。可限定国家、语言、图片或视频广告、在投或已停投，以及在某段日期内投放过的广告（since、until），也可按完整短语匹配。
 
 网页版：https://okdata.online/zh/apis/meta/ads/search/
 
@@ -24,6 +24,10 @@
 | `status` | string: active / inactive / all | 否 | `active` | 正在投放的广告（默认）、已停投的，或全部。 |
 | `media` | string: all / image / video | 否 | `all` | 只看图片或视频广告；默认全部。 |
 | `sort` | string: impressions / newest | 否 | `impressions` | 按曝光从高到低（默认）或按最新。 |
+| `since` | string | 否 |  | 只看这一天及以后投放过的广告，格式 YYYY-MM-DD。（例：`2026-11-01`） |
+| `until` | string | 否 |  | 只看这一天及以前投放过的广告，格式 YYYY-MM-DD。（例：`2026-11-30`） |
+| `search_by` | string: words / phrase | 否 | `words` | 包含全部关键词、顺序不限（默认），或包含完整短语。 |
+| `language` | string | 否 |  | 只看这种语言的广告，两位语言代码（en、es、fr……）；不填为全部语言。（例：`en`） |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |

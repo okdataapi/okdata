@@ -57,3 +57,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [TikTok place search](https://okdata.online/apis/tiktok/places/search/) (`tiktok.search.places`): $0.0025 per call · about 20 results per page
 - [Expedia hotel search](https://okdata.online/apis/expedia/hotels/search/) (`expedia.search.hotels`): $0.0035 per call · about 24 results per page
 - [Expedia hotel details](https://okdata.online/apis/expedia/hotels/get/) (`expedia.get.hotel`): $0.0035 per call
+- [Baidu Maps place search](https://okdata.online/apis/baidu/maps/places/search/) (`baidu.search.map_places`): $0.012 per call · about 10 results per page
+- [Baidu Maps place details](https://okdata.online/apis/baidu/maps/places/get/) (`baidu.get.map_place`): $0.022 per call

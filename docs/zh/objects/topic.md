@@ -56,3 +56,4 @@
 - [小红书创作灵感](https://okdata.online/zh/apis/xiaohongshu/inspirations/list/) (`xiaohongshu.list.inspirations`): $0.022/次 · 每页约 30 条结果
 - [皮皮虾话题详情](https://okdata.online/zh/apis/pipixia/hashtags/get/) (`pipixia.get.hashtag`): $0.0025/次
 - [Polymarket 体育项目和联赛](https://okdata.online/zh/apis/polymarket/sports/list/) (`polymarket.list.sports`): $0.007/次 · 每页约 500 条结果
+- [Google 新闻话题分栏](https://okdata.online/zh/apis/google/news/topic_sections/list/) (`google.list.topic_sections`): $0.007/次 · 每页约 10 条结果

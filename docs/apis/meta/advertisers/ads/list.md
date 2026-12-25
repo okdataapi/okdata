@@ -1,6 +1,6 @@
 # Meta advertiser ads API
 
-> The ads one advertiser (a Facebook page) runs in the Meta Ad Library, by the page ID or the brand's name: copy, creative, landing page, platforms and dates. The way to see what a competitor is running now.
+> The ads one advertiser (a Facebook page) runs in the Meta Ad Library, by the page ID or the brand's name: copy, creative, landing page, platforms and dates. The way to see what a competitor is running now, or, with since and until, what it ran between two days.
 
 Canonical page: https://okdata.online/apis/meta/advertisers/ads/list/
 
@@ -25,6 +25,8 @@ One call costs $0.005 and returns one page of about 30 ads. Collecting 1,000 ads
 | `status` | string: active / inactive / all | no | `active` | Ads running now (the default), stopped ones, or both. |
 | `media` | string: all / image / video | no | `all` | Only image or only video ads; all by default. |
 | `sort` | string: impressions / newest | no | `impressions` | Most impressions first (the default) or newest first. |
+| `since` | string | no |  | Only ads shown on or after this day, as YYYY-MM-DD. (e.g. `2026-11-01`) |
+| `until` | string | no |  | Only ads shown on or before this day, as YYYY-MM-DD. (e.g. `2026-11-30`) |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |

@@ -21,3 +21,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Random NetEase Cloud Music hot comment](https://okdata.online/apis/netease_music/hot_comments/random/) (`netease_music.get.random_hot_comment`): $0.0025 per call
 - [Zhuanzhuan model inspection records](https://okdata.online/apis/zhuanzhuan/models/inspections/list/) (`zhuanzhuan.list.model_inspections`): $0.06 per call · about 40 results per page
 - [Zhuanzhuan faults that lower trade-in prices](https://okdata.online/apis/zhuanzhuan/trade_in/defects/list/) (`zhuanzhuan.list.trade_in_defects`): $0.06 per call · about 8 results per page
+- [NetEase Cloud Music song facts](https://okdata.online/apis/netease_music/songs/facts/list/) (`netease_music.list.song_facts`): $0.035 per call · about 12 results per page

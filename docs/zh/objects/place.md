@@ -57,3 +57,5 @@
 - [TikTok 地点搜索](https://okdata.online/zh/apis/tiktok/places/search/) (`tiktok.search.places`): $0.0025/次 · 每页约 20 条结果
 - [Expedia 酒店搜索](https://okdata.online/zh/apis/expedia/hotels/search/) (`expedia.search.hotels`): $0.0035/次 · 每页约 24 条结果
 - [Expedia 酒店详情](https://okdata.online/zh/apis/expedia/hotels/get/) (`expedia.get.hotel`): $0.0035/次
+- [百度地图地点搜索](https://okdata.online/zh/apis/baidu/maps/places/search/) (`baidu.search.map_places`): $0.012/次 · 每页约 10 条结果
+- [百度地图地点详情](https://okdata.online/zh/apis/baidu/maps/places/get/) (`baidu.get.map_place`): $0.022/次

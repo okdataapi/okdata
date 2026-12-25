@@ -1,0 +1,16 @@
+# Baidu Tieba API
+
+> China's long-running forum network, one forum (吧) per topic: a forum's threads by latest reply, newest or featured, with the start of each opening post, pictures, poster, replies and likes.
+
+Canonical page: https://okdata.online/apis/tieba/
+
+1 endpoint, $0.095 per call. Region: Mainland China. No Baidu Tieba login or cookies needed.
+
+| Endpoint | ID | Returns | Price |
+|---|---|---|---|
+| [Baidu Tieba forum threads](https://okdata.online/apis/tieba/forums/posts/list/) | `tieba.list.forum_posts` | Post[] | $0.095 per call · about 30 posts per page |
+
+## Good for
+
+- Content research: `tieba.list.forum_posts`
+- Word of mouth: `tieba.list.forum_posts`

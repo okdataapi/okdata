@@ -67,3 +67,11 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Weibo AI search answer](https://okdata.online/apis/weibo/ai_answers/get/) (`weibo.ai_answers.get`): $0.0025 per call
 - [Xiaohongshu AI answer](https://okdata.online/apis/xiaohongshu/ai_answers/get/) (`xiaohongshu.get.ai_answer`): $0.19 per call
 - [Zhihu AI answer](https://okdata.online/apis/zhihu/ai_answers/get/) (`zhihu.get.ai_answer`): $0.012 per call
+- [ChatGPT answer](https://okdata.online/apis/ai_search/chatgpt/answers/get/) (`ai_search.get.chatgpt_answer`): $0.0025 per call
+- [Gemini answer](https://okdata.online/apis/ai_search/gemini/answers/get/) (`ai_search.get.gemini_answer`): $0.0025 per call
+- [Perplexity answer](https://okdata.online/apis/ai_search/perplexity/answers/get/) (`ai_search.get.perplexity_answer`): $0.0025 per call
+- [Microsoft Copilot answer](https://okdata.online/apis/ai_search/copilot/answers/get/) (`ai_search.get.copilot_answer`): $0.0025 per call
+- [Google AI Mode answer](https://okdata.online/apis/ai_search/google_ai_mode/answers/get/) (`ai_search.get.google_ai_mode_answer`): $0.0025 per call
+- [Google AI Overview for a search](https://okdata.online/apis/ai_search/google_ai_overview/answers/get/) (`ai_search.get.google_ai_overview`): $0.0025 per call
+- [Bing web search](https://okdata.online/apis/bing/search/) (`bing.search.results`): $0.0025 per call
+- [DuckDuckGo web search](https://okdata.online/apis/duckduckgo/search/) (`duckduckgo.search.results`): $0.0025 per call

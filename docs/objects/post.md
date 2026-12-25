@@ -404,3 +404,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [X most viewed posts of the week](https://okdata.online/apis/x/posts/trending/) (`x.trending.posts`): $0.0035 per call · about 20 posts per page
 - [Bilibili topic posts](https://okdata.online/apis/bilibili/topics/posts/list/) (`bilibili.list.topic_posts`): $0.06 per call · about 20 posts per page
 - [Official Account article archive search](https://okdata.online/apis/wechat_mp/articles/search/) (`wechat_mp.search.articles`): $0.009 per call · about 20 articles per page
+- [Web page as Markdown](https://okdata.online/apis/web/pages/markdown/get/) (`web.get.page_markdown`): $0.005 per call
+- [Web page HTML](https://okdata.online/apis/web/pages/html/get/) (`web.get.page_html`): $0.005 per call
+- [Baidu Tieba forum threads](https://okdata.online/apis/tieba/forums/posts/list/) (`tieba.list.forum_posts`): $0.095 per call · about 30 posts per page
+- [App Store version history](https://okdata.online/apis/app_store/apps/versions/list/) (`app_store.list.app_versions`): $0.06 per call · about 25 posts per page
