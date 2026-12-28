@@ -12,7 +12,7 @@ The first question about Douyin data is usually whether there is an official API
 
 ## What okdata returns and what it costs
 
-okdata is a per-call data API: 146 platforms and 1408 endpoints behind one key, with no Douyin account needed. For Douyin:
+okdata is a per-call data API: 148 platforms and 1412 endpoints behind one key, with no Douyin account needed. For Douyin:
 
 - [Video search](https://okdata.online/apis/douyin/videos/search/): public videos by keyword, $0.022 a page.
 - [Video comments](https://okdata.online/apis/douyin/videos/comments/list/): about 20 comments a page for $0.0025, each with likes, reply count, time and IP location; about $0.125 per 1,000.

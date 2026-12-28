@@ -31,9 +31,9 @@ Each item is a [IcpRecord](https://okdata.online/docs/objects/icp_record/).
 
 | Field | Type | Description |
 |---|---|---|
-| `domain` | string | The domain asked about. |
+| `domain` | string | The domain asked about; empty for an app's filing (its package name is in ext). |
 | `icp_number` | string \| null | The filing number. |
-| `site_name` | string \| null | Site name as filed. |
+| `site_name` | string \| null | Site or app name as filed. |
 | `owner` | string \| null | Who filed it, as the registry shows it. |
 | `owner_type` | string \| null | Owner type: 企业, 个人, 事业单位… |
 | `approved_at` | string \| null | When the filing was approved (ISO). |
@@ -163,3 +163,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Chinese companies endpoints
 
 - [Chinese company registration](https://okdata.online/apis/company/get/registration/): $0.028 per call
+- [App ICP filings by company](https://okdata.online/apis/company/app_filings/list/): $0.028 per call · about 20 results per page

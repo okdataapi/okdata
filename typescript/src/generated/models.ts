@@ -768,11 +768,11 @@ export interface HuahuoCreatorMetrics {
 }
 
 export interface IcpRecord {
-  /** The domain asked about. */
+  /** The domain asked about; empty for an app's filing (its package name is in ext). */
   domain: string;
   /** The filing number. */
   icp_number: string | null;
-  /** Site name as filed. */
+  /** Site or app name as filed. */
   site_name: string | null;
   /** Who filed it, as the registry shows it. */
   owner: string | null;

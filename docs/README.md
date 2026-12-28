@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-1406 endpoints on 144 platforms take calls today, catalog revision 5f58b948bbfd749f, price book 392698685d43a152. The 27 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+1410 endpoints on 145 platforms take calls today, catalog revision 015056855dfb6312, price book 6075290e4dfe8967. The 30 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -921,7 +921,6 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | [Douyin Shop product search](apis/douyin_shop/products/search.md) | `douyin_shop.products.search` | $0.095 per call · about 30 products per page |
 | [Douyin Shop product details](apis/douyin_shop/products/get.md) | `douyin_shop.products.get` | $0.06 per call |
 | [Douyin Shop product reviews](apis/douyin_shop/products/reviews/list.md) | `douyin_shop.products.reviews.list` | $0.06 per call · about 20 reviews per page |
-| [Douyin Shop store products](apis/douyin_shop/shops/products/list.md) | `douyin_shop.shops.products.list` | $0.075 per call · about 10 products per page |
 | [Douyin Shop product variants](apis/douyin_shop/products/skus/list.md) | `douyin_shop.products.skus.list` | $0.095 per call · about 8 results per page |
 
 **Toutiao**
@@ -1261,6 +1260,8 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | Endpoint | ID | Price |
 |---|---|---|
 | [Dewu product price summary](apis/dewu/products/get.md) | `dewu.get.product` | $0.012 per call |
+| [Dewu product search](apis/dewu/products/search.md) | `dewu.search.products` | $0.022 per call · about 20 products per page |
+| [Dewu product details and size prices](apis/dewu/products/sizes/get.md) | `dewu.get.product_sizes` | $0.0025 per call |
 
 **Zhuanzhuan (转转)**
 
@@ -1359,6 +1360,7 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 |---|---|---|
 | [Chinese company registration](apis/company/get/registration.md) | `company.get.registration` | $0.028 per call |
 | [Website ICP filing](apis/company/get/icp.md) | `company.get.icp` | $0.016 per call |
+| [App ICP filings by company](apis/company/app_filings/list.md) | `company.list.app_filings` | $0.028 per call · about 20 results per page |
 
 **AI search**
 
@@ -2134,6 +2136,13 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 |---|---|---|
 | [Ozon product search](apis/ozon/products/search.md) | `ozon.search.products` | $0.035 per call · about 20 products per page |
 | [Ozon product details](apis/ozon/products/get.md) | `ozon.get.product` | $0.0035 per call |
+
+**Amap (高德地图)**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Amap place search](apis/amap/places/search.md) | `amap.search.places` | $0.12 per call · about 20 results per page |
+| [Amap nearby place search](apis/amap/places/search_nearby.md) | `amap.search.nearby_places` | $0.12 per call · about 20 results per page |
 
 **All platforms**
 
@@ -3057,7 +3066,6 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | [抖音电商商品搜索](zh/apis/douyin_shop/products/search.md) | `douyin_shop.products.search` | $0.095/次 · 每页约 30 个商品 |
 | [抖音电商商品详情](zh/apis/douyin_shop/products/get.md) | `douyin_shop.products.get` | $0.06/次 |
 | [抖音电商商品评价](zh/apis/douyin_shop/products/reviews/list.md) | `douyin_shop.products.reviews.list` | $0.06/次 · 每页约 20 条评价 |
-| [抖音电商店铺商品](zh/apis/douyin_shop/shops/products/list.md) | `douyin_shop.shops.products.list` | $0.075/次 · 每页约 10 个商品 |
 | [抖音电商商品规格](zh/apis/douyin_shop/products/skus/list.md) | `douyin_shop.products.skus.list` | $0.095/次 · 每页约 8 条结果 |
 
 **今日头条**
@@ -3397,6 +3405,8 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | 接口 | ID | 价格 |
 |---|---|---|
 | [得物商品价格概要](zh/apis/dewu/products/get.md) | `dewu.get.product` | $0.012/次 |
+| [得物商品搜索](zh/apis/dewu/products/search.md) | `dewu.search.products` | $0.022/次 · 每页约 20 个商品 |
+| [得物商品详情和各尺码价格](zh/apis/dewu/products/sizes/get.md) | `dewu.get.product_sizes` | $0.0025/次 |
 
 **转转**
 
@@ -3495,6 +3505,7 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 |---|---|---|
 | [企业工商信息](zh/apis/company/get/registration.md) | `company.get.registration` | $0.028/次 |
 | [网站 ICP 备案查询](zh/apis/company/get/icp.md) | `company.get.icp` | $0.016/次 |
+| [企业 App 备案查询](zh/apis/company/app_filings/list.md) | `company.list.app_filings` | $0.028/次 · 每页约 20 条结果 |
 
 **AI 搜索**
 
@@ -4270,6 +4281,13 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 |---|---|---|
 | [Ozon 商品搜索](zh/apis/ozon/products/search.md) | `ozon.search.products` | $0.035/次 · 每页约 20 个商品 |
 | [Ozon 商品详情](zh/apis/ozon/products/get.md) | `ozon.get.product` | $0.0035/次 |
+
+**高德地图**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [高德地图地点搜索](zh/apis/amap/places/search.md) | `amap.search.places` | $0.12/次 · 每页约 20 条结果 |
+| [高德地图周边搜索](zh/apis/amap/places/search_nearby.md) | `amap.search.nearby_places` | $0.12/次 · 每页约 20 条结果 |
 
 **全网**
 

@@ -191,5 +191,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [抖音电商商品搜索](https://okdata.online/zh/apis/douyin_shop/products/search/)：$0.095/次 · 每页约 30 个商品
 - [抖音电商商品详情](https://okdata.online/zh/apis/douyin_shop/products/get/)：$0.06/次
-- [抖音电商店铺商品](https://okdata.online/zh/apis/douyin_shop/shops/products/list/)：$0.075/次 · 每页约 10 个商品
 - [抖音电商商品规格](https://okdata.online/zh/apis/douyin_shop/products/skus/list/)：$0.095/次 · 每页约 8 条结果

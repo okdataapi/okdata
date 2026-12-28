@@ -12,7 +12,7 @@ X now sells its own API per use, so the official route and the alternatives are 
 
 ## What okdata returns and what it costs
 
-okdata is a read-only data API billed per call: 146 platforms behind one key, with no X account or developer app needed. For X:
+okdata is a read-only data API billed per call: 148 platforms behind one key, with no X account or developer app needed. For X:
 
 - [Post search](https://okdata.online/apis/x/posts/search/): latest or top, and X's search operators work, such as quoted phrases, `lang:`, `since:` and `until:` ([which operators work](https://okdata.online/answers/x-search-operators-api/)). $0.006 a page of about 20 posts, about $0.30 per 1,000.
 - [Account posts](https://okdata.online/apis/x/users/posts/list/): an account's posts, newest first, $0.0025 a page.

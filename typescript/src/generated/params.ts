@@ -11647,6 +11647,79 @@ export type OzonGetProductParams = CommonParams & ExactlyOne<{
   url: string;
 }>;
 
+/** Parameters of Dewu product search (`dewu.search.products`). */
+export type DewuSearchProductsParams = CommonParams & {
+  /** Search words, a style number such as DD1391-100 or a brand, 1 to 120 characters, in Chinese or English. Example: `空军一号`. */
+  query: string;
+  /** The order: recommended (the default, the site's own order), best_selling, newest (latest release first), price_asc (cheapest first) or price_desc (dearest first). Default `recommended`. */
+  sort?: 'recommended' | 'best_selling' | 'newest' | 'price_asc' | 'price_desc';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Dewu product details and size prices (`dewu.get.product_sizes`). */
+export type DewuGetProductSizesParams = CommonParams & ExactlyOne<{
+  /** The product's ID on POIZON, Dewu's international site, as dewu.search.products gives it (not the SPU ID of Dewu China). Give id or url. Example: `60400827`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://kr.poizon.com/product/60400827`. */
+  url: string;
+}>;
+
+/** Parameters of Lazada product search (`lazada.search.products`). */
+export type LazadaSearchProductsParams = CommonParams & {
+  /** Search words, 1 to 120 characters, in English or the store's language. Example: `wireless earbuds`. */
+  query: string;
+  /** The Lazada store: sg (Singapore, the default), vn (Vietnam) or ph (the Philippines). Prices come in that store's currency. Default `sg`. */
+  country?: 'sg' | 'vn' | 'ph';
+  /** The order: relevance (the default), price_asc (cheapest first) or price_desc (dearest first). Default `relevance`. */
+  sort?: 'relevance' | 'price_asc' | 'price_desc';
+  /** Lowest listed price, a whole number in the store's currency. Example: `20`. */
+  price_min?: string;
+  /** Highest listed price, a whole number in the store's currency, not below price_min. Example: `100`. */
+  price_max?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Lazada product details (`lazada.get.product`). */
+export type LazadaGetProductParams = CommonParams & {
+  /** The Lazada store: sg (Singapore, the default), vn (Vietnam) or ph (the Philippines). A link names its own store, so country is only for an ID. Default `sg`. */
+  country?: 'sg' | 'vn' | 'ph';
+} & ExactlyOne<{
+  /** The product ID, as lazada.search.products gives it. Give id or url. Example: `3574406320`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.lazada.sg/products/pdp-i3574406320.html`. */
+  url: string;
+}>;
+
+/** Parameters of Amap place search (`amap.search.places`). */
+export type AmapSearchPlacesParams = CommonParams & {
+  /** What to look for, such as 火锅 or 药店, up to 60 characters; Chinese finds the most, English works too. Example: `火锅`. */
+  query: string;
+  /** A city or district in mainland China, such as 深圳 or 上海; a district can follow its city, and English names work too. Example: `深圳`. */
+  city: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Amap nearby place search (`amap.search.nearby_places`). */
+export type AmapSearchNearbyPlacesParams = CommonParams & {
+  /** What to look for, such as 咖啡 or 药店, up to 60 characters; Chinese finds the most, English works too. Example: `咖啡`. */
+  query: string;
+  /** The point to search around, as longitude,latitude (longitude first) in GCJ-02, the system Amap uses, such as 121.4737,31.2304: the longitude and latitude amap.search.places returns work here. Example: `121.4737,31.2304`. */
+  location: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of App ICP filings by company (`company.list.app_filings`). */
+export type CompanyListAppFilingsParams = CommonParams & {
+  /** The company's full registered name in Chinese, as on its business licence, 4 to 60 characters; short, group and English names are not matched. Example: `杭州网易云音乐科技有限公司`. */
+  company: string;
+  /** Up to 5 of its brand or app names, separated by commas, each up to 30 characters, such as 微信,QQ: they find more of its apps. Example: `网易云音乐`. */
+  brand?: string;
+};
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -14967,3 +15040,24 @@ export type OzonProductsSearchParams = OzonSearchProductsParams;
 
 /** @deprecated The previous name of OzonGetProductParams (`ozon.products.get` is now `ozon.get.product`). */
 export type OzonProductsGetParams = OzonGetProductParams;
+
+/** @deprecated The previous name of DewuSearchProductsParams (`dewu.products.search` is now `dewu.search.products`). */
+export type DewuProductsSearchParams = DewuSearchProductsParams;
+
+/** @deprecated The previous name of DewuGetProductSizesParams (`dewu.products.sizes.get` is now `dewu.get.product_sizes`). */
+export type DewuProductsSizesGetParams = DewuGetProductSizesParams;
+
+/** @deprecated The previous name of LazadaSearchProductsParams (`lazada.products.search` is now `lazada.search.products`). */
+export type LazadaProductsSearchParams = LazadaSearchProductsParams;
+
+/** @deprecated The previous name of LazadaGetProductParams (`lazada.products.get` is now `lazada.get.product`). */
+export type LazadaProductsGetParams = LazadaGetProductParams;
+
+/** @deprecated The previous name of AmapSearchPlacesParams (`amap.places.search` is now `amap.search.places`). */
+export type AmapPlacesSearchParams = AmapSearchPlacesParams;
+
+/** @deprecated The previous name of AmapSearchNearbyPlacesParams (`amap.places.search_nearby` is now `amap.search.nearby_places`). */
+export type AmapPlacesSearchNearbyParams = AmapSearchNearbyPlacesParams;
+
+/** @deprecated The previous name of CompanyListAppFilingsParams (`company.app_filings.list` is now `company.list.app_filings`). */
+export type CompanyAppFilingsListParams = CompanyListAppFilingsParams;

@@ -12,7 +12,7 @@ TikTok has three official APIs that touch public data, and a brand, agency or se
 
 ## What okdata returns and what it costs
 
-okdata is a read-only data API billed per call: 146 platforms behind one key, with no TikTok account, developer app or application needed. For TikTok:
+okdata is a read-only data API billed per call: 148 platforms behind one key, with no TikTok account, developer app or application needed. For TikTok:
 
 - [Video search](https://okdata.online/apis/tiktok/videos/search/) by keyword, by relevance, latest or most liked, optionally limited to the last day, week, month, three months or half year. $0.0025 a page of about 30 videos, about $0.085 per 1,000.
 - [Comments](https://okdata.online/apis/tiktok/videos/comments/list/) on any public video, with likes and reply counts: $0.0025 a page of about 50, about $0.05 per 1,000.

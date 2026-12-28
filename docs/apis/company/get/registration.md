@@ -193,3 +193,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Chinese companies endpoints
 
 - [Website ICP filing](https://okdata.online/apis/company/get/icp/): $0.016 per call
+- [App ICP filings by company](https://okdata.online/apis/company/app_filings/list/): $0.028 per call · about 20 results per page

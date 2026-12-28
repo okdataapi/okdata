@@ -182,5 +182,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.095 per call · about 30 products per page
 - [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/): $0.06 per call · about 20 reviews per page
-- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/): $0.075 per call · about 10 products per page
 - [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.095 per call · about 8 results per page

@@ -43,7 +43,7 @@ print(f"{items} 篇笔记，花费 {spent} USD；为空的字段：{sorted(nulls
 
 ## 拿同一张清单，老实说说 okdata
 
-- **覆盖：** 146 个平台 1408 个接口，包括[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)、[TikTok 视频评论](/zh/apis/tiktok/videos/comments/list/)、[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)（每页 $0.028）。
+- **覆盖：** 148 个平台 1412 个接口，包括[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)、[TikTok 视频评论](/zh/apis/tiktok/videos/comments/list/)、[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)（每页 $0.028）。
 - **计费：** 按次付费，最低 $0.00033；请求到了平台的调用，为空或出错也照常计费，参数错误这类被拦下的不扣费；24 小时内幂等重放；余额不过期。
 - **状态：** 所有接口目前标注为 beta，还没有书面的 SLA。
 - **数据：** 只有公开数据；为空的字段列在 `meta.unavailable`；读取时间在 `meta.fetched_at`。

@@ -12,7 +12,7 @@ okdata 用一个 API key 读抖音公开数据，不需要抖音账号：视频�
 
 ## okdata 能拿到什么，多少钱
 
-okdata 是按次计费的数据 API：146 个平台、1408 个接口，用同一个 key 调用，不需要抖音账号。抖音这一块：
+okdata 是按次计费的数据 API：148 个平台、1412 个接口，用同一个 key 调用，不需要抖音账号。抖音这一块：
 
 - [视频搜索](https://okdata.online/zh/apis/douyin/videos/search/)：按关键词搜公开视频，每页 $0.022。
 - [视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/)：每页约 20 条，$0.0025，每条带点赞数、回复数、时间和 IP 属地；1,000 条约 $0.125。

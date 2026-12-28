@@ -181,3 +181,8 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if Dewu (得物, POIZON) does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Dewu (得物, POIZON) endpoints
+
+- [Dewu product search](https://okdata.online/apis/dewu/products/search/): $0.022 per call · about 20 products per page
+- [Dewu product details and size prices](https://okdata.online/apis/dewu/products/sizes/get/): $0.0025 per call

@@ -12,7 +12,7 @@ okdata 用一个 key 读 TikTok 公开的视频、评论、账号和话题，不
 
 ## okdata 能拿到什么，多少钱
 
-okdata 是按次计费的只读数据 API：146 个平台用同一个 key，不需要 TikTok 账号，也不用申请开发者应用。TikTok 这一块：
+okdata 是按次计费的只读数据 API：148 个平台用同一个 key，不需要 TikTok 账号，也不用申请开发者应用。TikTok 这一块：
 
 - [视频搜索](https://okdata.online/zh/apis/tiktok/videos/search/)：按关键词搜，可以按相关度、最新或最多点赞排，也能只看最近一天、一周、一个月、三个月或半年。每页约 30 条 $0.0025，折合每千条约 $0.085。
 - [视频评论](https://okdata.online/zh/apis/tiktok/videos/comments/list/)：任意公开视频的评论，带点赞数和回复数，每页约 50 条 $0.0025，折合每千条约 $0.05。

@@ -61,3 +61,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Baidu Maps place search](https://okdata.online/apis/baidu/maps/places/search/) (`baidu.search.map_places`): $0.012 per call · about 10 results per page
 - [Baidu Maps place details](https://okdata.online/apis/baidu/maps/places/get/) (`baidu.get.map_place`): $0.022 per call
 - [Agoda hotel search](https://okdata.online/apis/agoda/hotels/search/) (`agoda.search.hotels`): $0.0025 per call · about 20 results per page
+- [Amap place search](https://okdata.online/apis/amap/places/search/) (`amap.search.places`): $0.12 per call · about 20 results per page
+- [Amap nearby place search](https://okdata.online/apis/amap/places/search_nearby/) (`amap.search.nearby_places`): $0.12 per call · about 20 results per page

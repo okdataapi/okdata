@@ -1,8 +1,8 @@
 {
-  "revision": "5f58b948bbfd749f",
-  "priceBook": "392698685d43a152",
+  "revision": "015056855dfb6312",
+  "priceBook": "6075290e4dfe8967",
   "prices": {
-    "version": "392698685d43a152",
+    "version": "6075290e4dfe8967",
     "effectiveAt": null,
     "currency": "USD"
   },
@@ -688,8 +688,8 @@
       },
       "region": "cn",
       "summary": {
-        "en": "China's marketplace for authenticated sneakers, streetwear and luxury: a product's lowest price, price range across sizes, retail price, style number and sizes.",
-        "zh": "国内潮流和球鞋鉴定交易平台：商品当前最低价、各尺码价格区间、发售价、货号和尺码。"
+        "en": "China's marketplace for authenticated sneakers, streetwear and luxury: a product's lowest price, price range across sizes, retail price, style number and sizes, and from its international site (POIZON) product search and every size's price in Korean won.",
+        "zh": "国内潮流和球鞋鉴定交易平台：商品当前最低价、各尺码价格区间、发售价、货号和尺码，以及国际站（POIZON）的商品搜索和每个尺码的韩元价格。"
       }
     },
     {
@@ -796,8 +796,8 @@
       },
       "region": "cn",
       "summary": {
-        "en": "China's business registry and ICP filings: a company's registration by name or credit code, and a website's ICP filing.",
-        "zh": "企业工商登记（按名称或统一社会信用代码查）和网站 ICP 备案。"
+        "en": "China's business registry and ICP filings: a company's registration by name or credit code, a website's ICP filing, and the apps a company has filed.",
+        "zh": "企业工商登记（按名称或统一社会信用代码查）、网站 ICP 备案和企业名下 App 的备案。"
       }
     },
     {
@@ -1746,6 +1746,30 @@
       "summary": {
         "en": "One of Russia's biggest online marketplaces (ozon.ru): product search with prices in rubles, discounts, ratings and how many are left, and one product's prices with and without the Ozon Card, stock, specifications, variants, description, photos and the seller's rating and orders.",
         "zh": "俄罗斯最大的电商平台之一（ozon.ru）：按关键词搜商品（卢布价格、折扣、评分和剩余库存），以及单个商品的用卡价和不用卡价、是否有货、规格参数、可选款式、描述、图片，以及卖家的评分和订单数。"
+      }
+    },
+    {
+      "id": "lazada",
+      "name": {
+        "en": "Lazada",
+        "zh": "Lazada 来赞达"
+      },
+      "region": "global",
+      "summary": {
+        "en": "Southeast Asia's marketplace, on its Singapore, Vietnam and Philippines stores: product search with prices in the store's currency, discounts, units sold, ratings and sellers, and one product's photos and description.",
+        "zh": "东南亚电商平台，覆盖新加坡、越南和菲律宾站：按关键词搜商品（站点币种价格、折扣、销量、评分和卖家），以及单个商品的全部图片和描述。"
+      }
+    },
+    {
+      "id": "amap",
+      "name": {
+        "en": "Amap (高德地图)",
+        "zh": "高德地图"
+      },
+      "region": "cn",
+      "summary": {
+        "en": "One of China's main map apps: shops and places by keyword in a city or around a point, with the rating, reviews, spend per person, opening hours, how many people viewed and visited them, the dishes or services ordered most, what visitors mention and photos.",
+        "zh": "国内主流地图 App 之一：按城市或坐标周边、按关键词搜商户和地点，带评分、点评数、人均消费、营业时间、看过和去过的人数、点得最多的菜或服务、来过的人提得最多的特点和图片。"
       }
     },
     {
@@ -29219,7 +29243,7 @@
       "cursorTtlSeconds": 86400,
       "snapshotSeconds": null,
       "waitSeconds": null,
-      "paused": false,
+      "paused": true,
       "id": "douyin_shop.shops.products.list",
       "platform": "douyin_shop",
       "object": "product",
@@ -160209,6 +160233,897 @@
         "ozon.products.get"
       ],
       "path": "/v1/ozon/get/product"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.022",
+      "minimum": null,
+      "chargeWhenEmpty": "0.022",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Dewu product search",
+        "zh": "得物商品搜索"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "dewu search api",
+          "poizon product search",
+          "poizon api",
+          "sneaker resale price data"
+        ],
+        "zh": [
+          "得物",
+          "得物搜索",
+          "毒 App",
+          "得物商品搜索",
+          "得物国际站",
+          "按货号搜得物"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "dewu.search.products",
+      "platform": "dewu",
+      "object": "product",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.022",
+      "title": {
+        "en": "Dewu product search",
+        "zh": "得物商品搜索"
+      },
+      "summary": {
+        "en": "Dewu (POIZON) products by keyword, style number or brand, in Chinese or English, 20 a page and about 1,200 a search at most, from POIZON, Dewu's international site: product ID (POIZON's own, not the SPU ID of Dewu China), English title, link, main photo, the lowest price across sizes in Korean won (KRW) and the units sold the site shows (rounded when large); ext has the style number (货号), brand and its ID, the category and its path, and the release date. Sort by the site's own order, best selling, newest release or price. A word that matches nothing still returns other products. dewu.get.product_sizes takes the ID for each size's price and the SPU ID that dewu.get.product prices in yuan.",
+        "zh": "按关键词、货号或品牌（中文或英文）搜得物的商品，每页 20 件，一次搜索最多约 1,200 件，结果来自得物国际站（POIZON）：商品 ID（国际站自己的编号，不是国内得物的 SPU ID）、英文标题、链接、主图、各尺码中的最低价（韩元，KRW）和站上显示的已售件数（数量大时为约数）；ext 里有货号、品牌及品牌 ID、类目及类目路径和发售日期。可按站内默认、销量、最新发售或价格排序。没有匹配的词也会返回其他商品。把 ID 传给 dewu.get.product_sizes 可查每个尺码的价格，以及可传给 dewu.get.product 查人民币价格的 SPU ID。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "example": "空军一号",
+          "description": {
+            "en": "Search words, a style number such as DD1391-100 or a brand, 1 to 120 characters, in Chinese or English.",
+            "zh": "搜索词、货号（如 DD1391-100）或品牌，1 到 120 个字符，中文或英文均可。"
+          }
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "recommended",
+            "best_selling",
+            "newest",
+            "price_asc",
+            "price_desc"
+          ],
+          "default": "recommended",
+          "description": {
+            "en": "The order: recommended (the default, the site's own order), best_selling, newest (latest release first), price_asc (cheapest first) or price_desc (dearest first).",
+            "zh": "排序：recommended（默认，站内自己的排序）、best_selling 销量最高在前、newest 最新发售在前、price_asc 最便宜在前或 price_desc 最贵在前。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "dewu.products.search"
+      ],
+      "path": "/v1/dewu/search/products"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Dewu product details and size prices",
+        "zh": "得物商品详情和各尺码价格"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "dewu size prices",
+          "poizon size price api",
+          "poizon product details"
+        ],
+        "zh": [
+          "得物尺码价格",
+          "得物各尺码价",
+          "得物 SKU 价格",
+          "得物商品详情",
+          "毒 App 尺码价"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [
+        [
+          "id",
+          "url"
+        ]
+      ],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "dewu.get.product_sizes",
+      "platform": "dewu",
+      "object": "product",
+      "list": false,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Dewu product details and size prices",
+        "zh": "得物商品详情和各尺码价格"
+      },
+      "summary": {
+        "en": "One Dewu product on POIZON, Dewu's international site, by the ID dewu.search.products gives or its poizon.com link: English title, link, all photos, the lowest price across sizes in Korean won (KRW), and the rating out of 5 and number of reviews where the site shows them; ext.sizes has every size (or other option) with its SKU ID on Dewu China, its price in won, whether it can be bought now, labels such as Selling out and the delivery options (days and price), and one that cannot be bought now has no price. ext also has the highest price across sizes, the style number (货号), brand, category, release date, gender, how many saved it, the site's size advice, specifications, the IDs of the other colourways, the description's images and the product's SPU ID on Dewu China (spu_id), which dewu.get.product takes for the price in yuan.",
+        "zh": "按 dewu.search.products 返回的 ID 或 poizon.com 链接取得物国际站（POIZON）上的一件商品：英文标题、链接、全部图片、各尺码中的最低价（韩元，KRW），以及站上显示时的评分（满分 5）和评价数；ext.sizes 是每个尺码（或其他选项）：它在国内得物的 SKU ID、韩元价格、现在能否购买、标签（如 Selling out 快卖完）和配送选项（几天到、多少钱），现在买不了的没有价格。ext 里还有各尺码中的最高价、货号、品牌、类目、发售日期、适用性别、收藏人数、站上的选码建议、规格参数、其他配色的 ID、介绍图片，以及这件商品在国内得物的 SPU ID（spu_id），传给 dewu.get.product 可查人民币价格。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": false,
+          "example": "60400827",
+          "description": {
+            "en": "The product's ID on POIZON, Dewu's international site, as dewu.search.products gives it (not the SPU ID of Dewu China). Give id or url.",
+            "zh": "得物国际站（POIZON）的商品 ID，即 dewu.search.products 返回的 ID（不是国内得物的 SPU ID）。id 和 url 二选一。"
+          }
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "required": false,
+          "example": "https://kr.poizon.com/product/60400827",
+          "description": {
+            "en": "A share link or page URL; the ID is read from it.",
+            "zh": "分享链接或网页地址，会从中解析出 ID。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "dewu.products.sizes.get"
+      ],
+      "path": "/v1/dewu/get/product_sizes"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.012",
+      "minimum": null,
+      "chargeWhenEmpty": "0.012",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Lazada product search",
+        "zh": "Lazada 商品搜索"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "lazada api",
+          "lazada search api",
+          "lazada product data",
+          "lazada singapore",
+          "southeast asia ecommerce data"
+        ],
+        "zh": [
+          "Lazada",
+          "Lazada 来赞达",
+          "来赞达",
+          "Lazada 搜索",
+          "东南亚电商数据",
+          "Lazada 新加坡"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": true,
+      "id": "lazada.search.products",
+      "platform": "lazada",
+      "object": "product",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.012",
+      "title": {
+        "en": "Lazada product search",
+        "zh": "Lazada 商品搜索"
+      },
+      "summary": {
+        "en": "Products on Lazada, Southeast Asia's marketplace, by keyword on its Singapore, Vietnam or Philippines store, 20 a page: product ID, title, link, main photo, the price after discounts and vouchers in the store's currency (SGD, VND or PHP), the list price before the discount (original_price), the units sold the page shows (rounded when large), the rating out of 5, the number of reviews and the seller's ID and shop name; ext has the store, the discount the page shows, the brand (No Brand for unbranded goods), where it ships from and whether it is in stock. Sort by relevance or price and narrow by price in whole units of the store's currency: Lazada filters on its listed price, so a price after vouchers can be below price_min. lazada.get.product takes the ID for all photos and the description.",
+        "zh": "在 Lazada（东南亚电商平台）的新加坡、越南或菲律宾站按关键词搜商品，每页 20 件：商品 ID、标题、链接、主图、打折和用券后的价格（站点币种：SGD、VND 或 PHP）、打折前的标价（original_price）、页面上显示的销量（数量大时为约数）、评分（满分 5）、评价数，以及卖家 ID 和店铺名；ext 里有站点、页面上标的折扣、品牌（无品牌商品为 No Brand）、发货地和是否有货。可按相关度或价格排序，按站点币种的整数价格区间筛选：Lazada 按标价筛选，所以用券后的价格可能低于 price_min。把 ID 传给 lazada.get.product 可查全部图片和商品描述。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "example": "wireless earbuds",
+          "description": {
+            "en": "Search words, 1 to 120 characters, in English or the store's language.",
+            "zh": "搜索词，1 到 120 个字符，英文或站点当地语言。"
+          }
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "sg",
+            "vn",
+            "ph"
+          ],
+          "default": "sg",
+          "description": {
+            "en": "The Lazada store: sg (Singapore, the default), vn (Vietnam) or ph (the Philippines). Prices come in that store's currency.",
+            "zh": "Lazada 站点：sg 新加坡（默认）、vn 越南或 ph 菲律宾。价格为该站点币种。"
+          }
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "relevance",
+            "price_asc",
+            "price_desc"
+          ],
+          "default": "relevance",
+          "description": {
+            "en": "The order: relevance (the default), price_asc (cheapest first) or price_desc (dearest first).",
+            "zh": "排序：relevance 相关度（默认）、price_asc 最便宜在前或 price_desc 最贵在前。"
+          }
+        },
+        {
+          "name": "price_min",
+          "type": "string",
+          "required": false,
+          "example": "20",
+          "description": {
+            "en": "Lowest listed price, a whole number in the store's currency.",
+            "zh": "最低标价，站点币种的整数。"
+          }
+        },
+        {
+          "name": "price_max",
+          "type": "string",
+          "required": false,
+          "example": "100",
+          "description": {
+            "en": "Highest listed price, a whole number in the store's currency, not below price_min.",
+            "zh": "最高标价，站点币种的整数，不低于 price_min。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "lazada.products.search"
+      ],
+      "path": "/v1/lazada/search/products"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Lazada product details",
+        "zh": "Lazada 商品详情"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "lazada product api",
+          "lazada product details",
+          "lazada price api"
+        ],
+        "zh": [
+          "Lazada 商品详情",
+          "Lazada 价格",
+          "来赞达商品详情"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [
+        [
+          "id",
+          "url"
+        ]
+      ],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": true,
+      "id": "lazada.get.product",
+      "platform": "lazada",
+      "object": "product",
+      "list": false,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Lazada product details",
+        "zh": "Lazada 商品详情"
+      },
+      "summary": {
+        "en": "One Lazada product by its ID or link, on the Singapore, Vietnam or Philippines store: title, link, all photos, the price after discounts and vouchers in the store's currency, the list price before the discount (original_price), the units sold, the rating out of 5, the number of reviews and the seller's ID and shop name; ext has the store, the discount, the brand and the description as text. A link names its store; with an ID from Vietnam or the Philippines, set country.",
+        "zh": "按商品 ID 或链接取 Lazada 新加坡、越南或菲律宾站的一件商品：标题、链接、全部图片、打折和用券后的价格（站点币种）、打折前的标价（original_price）、销量、评分（满分 5）、评价数，以及卖家 ID 和店铺名；ext 里有站点、折扣、品牌和商品描述（纯文本）。链接自带站点；越南或菲律宾站的 ID 要同时填 country。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": false,
+          "example": "3574406320",
+          "description": {
+            "en": "The product ID, as lazada.search.products gives it. Give id or url.",
+            "zh": "商品 ID，即 lazada.search.products 返回的 ID。id 和 url 二选一。"
+          }
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "required": false,
+          "example": "https://www.lazada.sg/products/pdp-i3574406320.html",
+          "description": {
+            "en": "A share link or page URL; the ID is read from it.",
+            "zh": "分享链接或网页地址，会从中解析出 ID。"
+          }
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "sg",
+            "vn",
+            "ph"
+          ],
+          "default": "sg",
+          "description": {
+            "en": "The Lazada store: sg (Singapore, the default), vn (Vietnam) or ph (the Philippines). A link names its own store, so country is only for an ID.",
+            "zh": "Lazada 站点：sg 新加坡（默认）、vn 越南或 ph 菲律宾。链接自带站点，country 只对 ID 有用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "lazada.products.get"
+      ],
+      "path": "/v1/lazada/get/product"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.12",
+      "minimum": null,
+      "chargeWhenEmpty": "0.12",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Amap place search",
+        "zh": "高德地图地点搜索"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "amap api",
+          "gaode maps api",
+          "amap poi search",
+          "china store locator data",
+          "china local business data"
+        ],
+        "zh": [
+          "高德",
+          "高德地图",
+          "高德地图搜索",
+          "高德 POI",
+          "高德商户",
+          "门店数据",
+          "本地商户数据"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "amap.search.places",
+      "platform": "amap",
+      "object": "place",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.12",
+      "title": {
+        "en": "Amap place search",
+        "zh": "高德地图地点搜索"
+      },
+      "summary": {
+        "en": "Shops and places on Amap (Gaode Maps) for a keyword in a city or district of mainland China, in Amap's order, 20 a page and 100 a search at most: Amap's place ID, name, link, category (categories has the path), address, coordinates (latitude and longitude in GCJ-02, the system Amap uses), the rating out of 5, the number of reviews, the spend per person in yuan (price_level) and a photo; ext has the province, city, district, area code, business area, floor, brand, tags, Amap's category code, the opening hours as one line, how many people viewed it on Amap in a week and visited it in a month, how many saved it, the dishes or services ordered most, what visitors mention most, up to 10 photos and how many there are. Phone numbers are not included. A page takes about 10 to 30 seconds. amap.search.nearby_places searches around a point instead.",
+        "zh": "在高德地图上按城市（或区县）和关键词搜中国大陆的商户和地点，按高德的排序，每页 20 个，一次搜索最多 100 个：高德地点 ID、名称、链接、分类（categories 为分类路径）、地址、坐标（latitude、longitude 为 GCJ-02 坐标，即高德用的那套）、评分（满分 5）、点评数、人均消费（price_level，元）和图片；ext 里有省、市、区县、行政区划代码、商圈、楼层、品牌、标签、高德分类编码、营业时间（一行文字）、一周在高德上看过它的人数、一个月去过它的人数、收藏人数、点得最多的菜或服务、来过的人提得最多的特点、最多 10 张图片和图片总数。不含电话号码。每页约 10 到 30 秒。要按坐标搜周边用 amap.search.nearby_places。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "example": "火锅",
+          "description": {
+            "en": "What to look for, such as 火锅 or 药店, up to 60 characters; Chinese finds the most, English works too.",
+            "zh": "要找什么，如 火锅、药店，最多 60 个字符；用中文结果最多，英文也可以。"
+          }
+        },
+        {
+          "name": "city",
+          "type": "string",
+          "required": true,
+          "example": "深圳",
+          "description": {
+            "en": "A city or district in mainland China, such as 深圳 or 上海; a district can follow its city, and English names work too.",
+            "zh": "中国大陆的城市或区县，如 深圳、上海；区县可以跟在城市后面，英文名也可以。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "product-research"
+      ],
+      "previousIds": [
+        "amap.places.search"
+      ],
+      "path": "/v1/amap/search/places"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.12",
+      "minimum": null,
+      "chargeWhenEmpty": "0.12",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Amap nearby place search",
+        "zh": "高德地图周边搜索"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "amap nearby search",
+          "gaode nearby places",
+          "china poi near coordinates"
+        ],
+        "zh": [
+          "高德周边搜索",
+          "附近门店",
+          "附近商户",
+          "周边 POI",
+          "按坐标搜商户"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "amap.search.nearby_places",
+      "platform": "amap",
+      "object": "place",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.12",
+      "title": {
+        "en": "Amap nearby place search",
+        "zh": "高德地图周边搜索"
+      },
+      "summary": {
+        "en": "Shops and places on Amap (Gaode Maps) for a keyword around a point in mainland China, in Amap's order (not nearest first), 20 a page and 100 a search at most, each with how far it is from the point in metres (ext.distance_m) and the rest as amap.search.places gives it: Amap's place ID, name, link, category (categories has the path), address, coordinates (latitude and longitude in GCJ-02, the system Amap uses), the rating out of 5, the number of reviews, the spend per person in yuan (price_level) and a photo; ext has the province, city, district, area code, business area, floor, brand, tags, Amap's category code, the opening hours as one line, how many people viewed it on Amap in a week and visited it in a month, how many saved it, the dishes or services ordered most, what visitors mention most, up to 10 photos and how many there are. Phone numbers are not included. Give the point as longitude,latitude in GCJ-02, such as the coordinates amap.search.places returns.",
+        "zh": "在高德地图上按坐标和关键词搜中国大陆某一点周边的商户和地点，按高德的排序（不是由近到远），每页 20 个，一次搜索最多 100 个；每个都带离中心点的距离（ext.distance_m，米），其余与 amap.search.places 相同：高德地点 ID、名称、链接、分类（categories 为分类路径）、地址、坐标（latitude、longitude 为 GCJ-02 坐标，即高德用的那套）、评分（满分 5）、点评数、人均消费（price_level，元）和图片；ext 里有省、市、区县、行政区划代码、商圈、楼层、品牌、标签、高德分类编码、营业时间（一行文字）、一周在高德上看过它的人数、一个月去过它的人数、收藏人数、点得最多的菜或服务、来过的人提得最多的特点、最多 10 张图片和图片总数。不含电话号码。中心点写成 经度,纬度（GCJ-02），amap.search.places 返回的坐标可以直接用。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "example": "咖啡",
+          "description": {
+            "en": "What to look for, such as 咖啡 or 药店, up to 60 characters; Chinese finds the most, English works too.",
+            "zh": "要找什么，如 咖啡、药店，最多 60 个字符；用中文结果最多，英文也可以。"
+          }
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "required": true,
+          "example": "121.4737,31.2304",
+          "description": {
+            "en": "The point to search around, as longitude,latitude (longitude first) in GCJ-02, the system Amap uses, such as 121.4737,31.2304: the longitude and latitude amap.search.places returns work here.",
+            "zh": "搜索中心点，写成 经度,纬度（经度在前），GCJ-02 坐标系（高德用的那套），如 121.4737,31.2304：amap.search.places 返回的经纬度可以直接用。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "product-research"
+      ],
+      "previousIds": [
+        "amap.places.search_nearby"
+      ],
+      "path": "/v1/amap/search/nearby_places"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.028",
+      "minimum": null,
+      "chargeWhenEmpty": "0.028",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "App ICP filings by company",
+        "zh": "企业 App 备案查询"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "china app icp filing",
+          "app icp lookup",
+          "miit app filing",
+          "company apps china"
+        ],
+        "zh": [
+          "App 备案查询",
+          "APP备案",
+          "工信部 App 备案",
+          "企业 App 查询",
+          "应用备案号",
+          "公司名下 App"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": 160,
+      "paused": false,
+      "id": "company.list.app_filings",
+      "platform": "company",
+      "object": "icp_record",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.028",
+      "title": {
+        "en": "App ICP filings by company",
+        "zh": "企业 App 备案查询"
+      },
+      "summary": {
+        "en": "The apps a Chinese company has on public app stores and the ICP filing number of each, by the company's full registered name, up to 20 in one answer: the app's name (site_name), its filing number (icp_number, where the store shows it) and the company that filed it (owner), with domain left empty; ext has the package name, the company that publishes it on the store, whether the filer is another company than the one asked about, when the app was last updated (not the filing date) and the main filing number. An app held by a subsidiary is found under the subsidiary's full name. Name up to 5 of the company's brands or apps in brand to find more: with the full name alone, the main app is found for about half of companies. When nothing is found, the answer names similar companies to try; that does not mean the company has no filing. Filing dates and mini programs are not included. A call takes from a few seconds to over a minute.",
+        "zh": "按企业全称查一家国内企业在公开应用商店上架的 App 及每个 App 的 ICP 备案号，一次最多 20 个：App 名称（site_name）、备案号（icp_number，商店上写了才有）和备案主体（owner），domain 为空；ext 里有包名、在商店上架的公司、备案主体是否与所查企业不同、App 最近更新时间（不是备案日期）和主体备案号。子公司名下的 App 要用子公司全称查。在 brand 里填最多 5 个品牌或 App 名可以找到更多：只填企业全称时，约一半企业能找到其主要 App。查不到时会给出名称相近的企业供换名再查；查不到不代表没有备案。不含备案日期和小程序。每次查询几秒到一分多钟不等。"
+      },
+      "params": [
+        {
+          "name": "company",
+          "type": "string",
+          "required": true,
+          "example": "杭州网易云音乐科技有限公司",
+          "description": {
+            "en": "The company's full registered name in Chinese, as on its business licence, 4 to 60 characters; short, group and English names are not matched.",
+            "zh": "企业全称（中文，与营业执照一致），4 到 60 个字符；简称、集团名和英文名查不到。"
+          }
+        },
+        {
+          "name": "brand",
+          "type": "string",
+          "required": false,
+          "example": "网易云音乐",
+          "description": {
+            "en": "Up to 5 of its brand or app names, separated by commas, each up to 30 characters, such as 微信,QQ: they find more of its apps.",
+            "zh": "最多 5 个品牌或 App 名，用逗号分隔，每个最多 30 个字符，如 微信,QQ：能找到更多 App。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "company.app_filings.list"
+      ],
+      "path": "/v1/company/list/app_filings"
     }
   ]
 }

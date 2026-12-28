@@ -5,8 +5,8 @@ from typing import Dict
 
 from .._types import EndpointInfo
 
-CATALOG_REVISION = "5f58b948bbfd749f"
-PRICE_BOOK = "392698685d43a152"
+CATALOG_REVISION = "015056855dfb6312"
+PRICE_BOOK = "6075290e4dfe8967"
 
 # public id: (id, path, list, post, batch_max, unit, price, max_charge, page_size, params, object, title, paused, wait_seconds)
 ENDPOINTS: Dict[str, EndpointInfo] = {
@@ -256,7 +256,7 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "douyin_shop.products.search": EndpointInfo("douyin_shop.products.search", "/v1/douyin_shop/products/search", True, False, None, "call", "0.095", "0.095", 30, {"query": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Douyin Shop product search", False, 190),
     "douyin_shop.products.get": EndpointInfo("douyin_shop.products.get", "/v1/douyin_shop/products/get", False, False, None, "call", "0.06", "0.06", None, {"id": "string", "view": "string", "fields": "string[]"}, "product", "Douyin Shop product details", False, None),
     "douyin_shop.products.reviews.list": EndpointInfo("douyin_shop.products.reviews.list", "/v1/douyin_shop/products/reviews/list", True, False, None, "call", "0.06", "0.06", 20, {"id": "string", "sort": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "review", "Douyin Shop product reviews", False, None),
-    "douyin_shop.shops.products.list": EndpointInfo("douyin_shop.shops.products.list", "/v1/douyin_shop/shops/products/list", True, False, None, "call", "0.075", "0.075", 10, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Douyin Shop store products", False, None),
+    "douyin_shop.shops.products.list": EndpointInfo("douyin_shop.shops.products.list", "/v1/douyin_shop/shops/products/list", True, False, None, "call", "0.075", "0.075", 10, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Douyin Shop store products", True, None),
     "jd.products.search": EndpointInfo("jd.products.search", "/v1/jd/products/search", True, False, None, "call", "0.06", "0.06", 48, {"query": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "JD.com product search", False, None),
     "jd.products.get": EndpointInfo("jd.products.get", "/v1/jd/products/get", False, False, None, "call", "0.15", "0.15", None, {"id": "string", "view": "string", "fields": "string[]"}, "product", "JD.com product details", False, None),
     "jd.products.description.get": EndpointInfo("jd.products.description.get", "/v1/jd/products/description/get", False, False, None, "call", "0.06", "0.06", None, {"id": "string", "view": "string", "fields": "string[]"}, "product_media", "JD.com product description", False, None),
@@ -1443,6 +1443,13 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "mercari.get.product": EndpointInfo("mercari.get.product", "/v1/mercari/get/product", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "product", "Mercari US item details", False, None),
     "ozon.search.products": EndpointInfo("ozon.search.products", "/v1/ozon/search/products", True, False, None, "call", "0.035", "0.035", 20, {"query": "string", "sort": "string", "view": "string", "fields": "string[]"}, "product", "Ozon product search", False, None),
     "ozon.get.product": EndpointInfo("ozon.get.product", "/v1/ozon/get/product", False, False, None, "call", "0.0035", "0.0035", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "product", "Ozon product details", False, None),
+    "dewu.search.products": EndpointInfo("dewu.search.products", "/v1/dewu/search/products", True, False, None, "call", "0.022", "0.022", 20, {"query": "string", "sort": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Dewu product search", False, None),
+    "dewu.get.product_sizes": EndpointInfo("dewu.get.product_sizes", "/v1/dewu/get/product_sizes", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "product", "Dewu product details and size prices", False, None),
+    "lazada.search.products": EndpointInfo("lazada.search.products", "/v1/lazada/search/products", True, False, None, "call", "0.012", "0.012", 20, {"query": "string", "country": "string", "sort": "string", "price_min": "string", "price_max": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Lazada product search", True, None),
+    "lazada.get.product": EndpointInfo("lazada.get.product", "/v1/lazada/get/product", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "country": "string", "view": "string", "fields": "string[]"}, "product", "Lazada product details", True, None),
+    "amap.search.places": EndpointInfo("amap.search.places", "/v1/amap/search/places", True, False, None, "call", "0.12", "0.12", 20, {"query": "string", "city": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "place", "Amap place search", False, None),
+    "amap.search.nearby_places": EndpointInfo("amap.search.nearby_places", "/v1/amap/search/nearby_places", True, False, None, "call", "0.12", "0.12", 20, {"query": "string", "location": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "place", "Amap nearby place search", False, None),
+    "company.list.app_filings": EndpointInfo("company.list.app_filings", "/v1/company/list/app_filings", True, False, None, "call", "0.028", "0.028", 20, {"company": "string", "brand": "string", "view": "string", "fields": "string[]"}, "icp_record", "App ICP filings by company", False, 160),
 }
 
 # Ids endpoints had before their public ids, each with the public id it is now; they keep working.
@@ -2554,4 +2561,11 @@ ALIASES: Dict[str, str] = {
     "mercari.products.get": "mercari.get.product",
     "ozon.products.search": "ozon.search.products",
     "ozon.products.get": "ozon.get.product",
+    "dewu.products.search": "dewu.search.products",
+    "dewu.products.sizes.get": "dewu.get.product_sizes",
+    "lazada.products.search": "lazada.search.products",
+    "lazada.products.get": "lazada.get.product",
+    "amap.places.search": "amap.search.places",
+    "amap.places.search_nearby": "amap.search.nearby_places",
+    "company.app_filings.list": "company.list.app_filings",
 }

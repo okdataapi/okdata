@@ -4,7 +4,7 @@
 
 > 给 LangChain 或 LangGraph 智能体接上抖音、小红书、X 等社媒数据：手写工具，或用 langchain-mcp-adapters 加载 MCP 服务。代码、费用和注意事项。
 
-**简短回答：**两种做法：把需要的接口包成 LangChain 工具，通过 HTTP 调 okdata；或者用 langchain-mcp-adapters 加载 okdata 的 MCP 服务，一次拿到覆盖全部 1408 个接口的 find、describe、call、read_more、account 工具。只有取数据的调用计费，比如小红书搜索每页 $0.045，X 搜索每页 $0.006。
+**简短回答：**两种做法：把需要的接口包成 LangChain 工具，通过 HTTP 调 okdata；或者用 langchain-mcp-adapters 加载 okdata 的 MCP 服务，一次拿到覆盖全部 1412 个接口的 find、describe、call、read_more、account 工具。只有取数据的调用计费，比如小红书搜索每页 $0.045，X 搜索每页 $0.006。
 
 选哪种，看任务有多开放。固定流程，比如每天早上在小红书搜三个产品名、总结新笔记，最适合手写一两个工具：提示词短，调用可预期，模型没什么可探索的。开放式的调研智能体，今天要抖音、明天要 X，用 MCP 服务更合适，它可以自己发现有哪些接口、各要多少钱。
 

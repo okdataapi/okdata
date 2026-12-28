@@ -1,7 +1,7 @@
 # okdata MCP server for Claude Desktop, Cursor and other local clients
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 1406 endpoints on 144
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 1410 endpoints on 145
 platforms behind one key. This package is the okdata MCP server as a local stdio command, for clients that
 only start local servers (Claude Desktop, some IDEs and agent frameworks): it passes every request to the
 hosted server at `https://api.okdata.online/mcp` with your key. The agent looks up an endpoint and its price
@@ -22,7 +22,7 @@ No key yet? Sign up at [okdata.online](https://okdata.online/signup/?src=npm-okd
 
 ## 中文
 
-okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 144 个平台、1406 个接口；新 key 自带 $0.20 试用额度。
+okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 145 个平台、1410 个接口；新 key 自带 $0.20 试用额度。
 
 一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、

@@ -775,11 +775,11 @@ class HuahuoCreatorMetrics(TypedDict, total=False):
 
 class IcpRecord(TypedDict, total=False):
     domain: str
-    """The domain asked about."""
+    """The domain asked about; empty for an app's filing (its package name is in ext)."""
     icp_number: Optional[str]
     """The filing number."""
     site_name: Optional[str]
-    """Site name as filed."""
+    """Site or app name as filed."""
     owner: Optional[str]
     """Who filed it, as the registry shows it."""
     owner_type: Optional[str]

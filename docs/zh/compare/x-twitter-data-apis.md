@@ -12,7 +12,7 @@ okdata 用一个 key 读 X 公开数据，不需要 X 开发者应用：帖子�
 
 ## okdata 能拿到什么，多少钱
 
-okdata 是按次计费的只读数据 API：146 个平台用同一个 key，不需要 X 账号，也不用申请开发者应用。X 这一块：
+okdata 是按次计费的只读数据 API：148 个平台用同一个 key，不需要 X 账号，也不用申请开发者应用。X 这一块：
 
 - [帖子搜索](https://okdata.online/zh/apis/x/posts/search/)：按最新或热门排，支持 X 的搜索语法，比如带引号的短语、`lang:`、`since:`、`until:`（[哪些语法能用](https://okdata.online/zh/answers/x-search-operators-api/)）。每页约 20 条 $0.006，折合每千条约 $0.30。
 - [账号帖子](https://okdata.online/zh/apis/x/users/posts/list/)：某个账号发的帖子，从新到旧，每页 $0.0025。

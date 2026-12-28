@@ -1,25 +1,26 @@
-# Douyin Shop store products API
+# Dewu product search API
 
-> The products a Douyin Shop store sells, by shop ID: title, price, monthly sales, cover image and service tags.
+> Dewu (POIZON) products by keyword, style number or brand, in Chinese or English, 20 a page and about 1,200 a search at most, from POIZON, Dewu's international site: product ID (POIZON's own, not the SPU ID of Dewu China), English title, link, main photo, the lowest price across sizes in Korean won (KRW) and the units sold the site shows (rounded when large); ext has the style number (货号), brand and its ID, the category and its path, and the release date. Sort by the site's own order, best selling, newest release or price. A word that matches nothing still returns other products. dewu.get.product_sizes takes the ID for each size's price and the SPU ID that dewu.get.product prices in yuan.
 
-Canonical page: https://okdata.online/apis/douyin_shop/shops/products/list/
+Canonical page: https://okdata.online/apis/dewu/products/search/
 
-- **Endpoint**: `GET /v1/douyin_shop/shops/products/list`
-- **ID**: `douyin_shop.shops.products.list`
-- **Price**: $0.075 per call · about 10 products per page
-- **Returns**: a page of about 10 products (`data.items`, Product objects)
+- **Endpoint**: `GET /v1/dewu/search/products`
+- **ID**: `dewu.search.products`
+- **Price**: $0.022 per call · about 20 products per page
+- **Returns**: a page of about 20 products (`data.items`, Product objects)
 - **Status**: preview
-- **Good for**: Competitor monitoring, Product research
+- **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.075 and returns one page of about 10 products. Collecting 1,000 products takes about 100 calls, $7.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $1.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
-| `id` | string | yes |  | The shop ID: the shop.id in search results or product details. (e.g. `284912688`) |
+| `query` | string | yes |  | Search words, a style number such as DD1391-100 or a brand, 1 to 120 characters, in Chinese or English. (e.g. `空军一号`) |
+| `sort` | string: recommended / best_selling / newest / price_asc / price_desc | no | `recommended` | The order: recommended (the default, the site's own order), best_selling, newest (latest release first), price_asc (cheapest first) or price_desc (dearest first). |
 | `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `full` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
@@ -50,9 +51,9 @@ Each item is a [Product](https://okdata.online/docs/objects/product/).
 ### cURL
 
 ```bash
-curl -G "https://api.okdata.online/v1/douyin_shop/shops/products/list" \
+curl -G "https://api.okdata.online/v1/dewu/search/products" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
-  --data-urlencode 'id=284912688'
+  --data-urlencode 'query=空军一号'
 ```
 
 ### Python
@@ -62,9 +63,9 @@ import os
 import requests
 
 resp = requests.get(
-    "https://api.okdata.online/v1/douyin_shop/shops/products/list",
+    "https://api.okdata.online/v1/dewu/search/products",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
-    params={"id": "284912688"},
+    params={"query": "空军一号"},
     timeout=60,
 )
 body = resp.json()
@@ -79,8 +80,8 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 ### TypeScript
 
 ```ts
-const url = new URL('https://api.okdata.online/v1/douyin_shop/shops/products/list');
-url.searchParams.set('id', "284912688");
+const url = new URL('https://api.okdata.online/v1/dewu/search/products');
+url.searchParams.set('query', "空军一号");
 
 const res = await fetch(url, {
   headers: {
@@ -102,15 +103,15 @@ console.log('cost: $' + body.meta.billing.amount);
 {
   "name": "call",
   "arguments": {
-    "capability": "douyin_shop.shops.products.list",
-    "id": "284912688"
+    "capability": "dewu.search.products",
+    "query": "空军一号"
   }
 }
 ```
 
 Or ask an agent that has the MCP server connected:
 
-> Use Douyin Shop store products and show the price range and the five best sellers, with links.
+> Use Dewu product search and show the price range and the five best sellers, with links.
 
 ## Response example
 
@@ -121,22 +122,34 @@ Or ask an agent that has the MCP server connected:
   "data": {
     "items": [
       {
-        "id": "3750620912119054828",
-        "url": "https://haohuo.jinritemai.com/ecommerce/trade/detail/index.html?id=3750620912119054828",
-        "title": "CLITON三档调速充电款手持电动打奶器",
-        "price": 17.9,
+        "id": "60914373",
+        "url": "https://kr.poizon.com/product/nike-air-force-1-low-time-capsule-pack-60914373",
+        "title": "Nike Air Force 1 Low Time Capsule Pack",
+        "price": 618217,
         "original_price": null,
-        "currency": "CNY",
-        "sold": 33199,
+        "currency": "KRW",
+        "sold": 6100,
         "rating": null,
         "reviews": null,
         "images": [
-          "https://cdn.example.com/product/1.jpg"
+          "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/ae737c1109c647c38dbf70bd699077b4.jpg"
         ],
         "shop": {
-          "id": "1367551",
-          "name": "CLITON餐饮具旗舰店",
+          "id": null,
+          "name": null,
           "url": null
+        },
+        "ext": {
+          "article_number": "CT1620-100",
+          "brand": "Nike",
+          "brand_id": "144",
+          "category": "Skate Shoes",
+          "category_path": [
+            "Shoes",
+            "Trendy Sneakers & Casual Shoes",
+            "Skate Shoes"
+          ],
+          "released_at": "2019-08-15"
         }
       }
     ]
@@ -149,12 +162,12 @@ Or ask an agent that has the MCP server connected:
   },
   "warnings": [],
   "meta": {
-    "capability": "douyin_shop.shops.products.list",
+    "capability": "dewu.search.products",
     "result_status": "complete",
     "billing": {
-      "amount": "0.075",
+      "amount": "0.022",
       "currency": "USD",
-      "balance_after": "9.925"
+      "balance_after": "9.978"
     },
     "unavailable": {},
     "cached": false,
@@ -170,29 +183,27 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ## Questions
 
-### How much does the Douyin Shop store products API cost?
+### How much does the Dewu product search API cost?
 
-One call costs $0.075 and returns one page of about 10 products. Collecting 1,000 products takes about 100 calls, $7.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one page of about 20 products. Collecting 1,000 products takes about 50 calls, $1.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.075.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.022.
 
-### Do I need a Douyin Shop account, cookies or a QR login?
+### Do I need a Dewu (得物, POIZON) account, cookies or a QR login?
 
-No. You send only your okdata API key. The data is public data from Douyin Shop; nothing is fetched with your own Douyin Shop account.
+No. You send only your okdata API key. The data is public data from Dewu (得物, POIZON); nothing is fetched with your own Dewu (得物, POIZON) account.
 
 ### Am I charged when a call fails?
 
 Yes, once, when the call reached the platform: an empty answer, a not_found, a failure or a timeout on the platform's side costs one call (one item for per-item endpoints), and the error says charged: true with amount. Calls refused before reaching the platform, such as bad parameters or a low balance, cost nothing.
 
-### What if Douyin Shop does not show a field?
+### What if Dewu (得物, POIZON) does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
 
-## More Douyin Shop endpoints
+## More Dewu (得物, POIZON) endpoints
 
-- [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/): $0.095 per call · about 30 products per page
-- [Douyin Shop product details](https://okdata.online/apis/douyin_shop/products/get/): $0.06 per call
-- [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/): $0.06 per call · about 20 reviews per page
-- [Douyin Shop product variants](https://okdata.online/apis/douyin_shop/products/skus/list/): $0.095 per call · about 8 results per page
+- [Dewu product price summary](https://okdata.online/apis/dewu/products/get/): $0.012 per call
+- [Dewu product details and size prices](https://okdata.online/apis/dewu/products/sizes/get/): $0.0025 per call

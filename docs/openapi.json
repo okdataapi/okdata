@@ -2,14 +2,14 @@
   "openapi": "3.1.0",
   "info": {
     "title": "okdata API",
-    "version": "5f58b948bbfd749f",
+    "version": "015056855dfb6312",
     "x-price-book": {
-      "version": "392698685d43a152",
+      "version": "6075290e4dfe8967",
       "effective_at": null,
       "currency": "USD"
     },
-    "summary": "Public social data from 144 platforms, paid per call.",
-    "description": "1406 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, NodeSeek, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dewu (得物, POIZON), Zhuanzhuan (转转), Baidu Tieba, Douyu, Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, Truth Social, Snapchat, Kick, Yahoo Finance, Stock Analysis, Nasdaq, Company data, Realtor.com, Zillow, Crypto, Polymarket, Tokopedia, Trendyol, PTT, SEO data, Craigslist, Expedia, Nextdoor, XING, Lemmy, Mastodon, LowEndTalk, Odysee, Rumble, Tumblr, Dribbble, Gab, Kalshi, Eventbrite, Bing, DuckDuckGo, Web pages, Fanqie Novel (番茄小说), Weidian (微店), Coupang, Wildberries, Agoda, Behance, Roblox, Mercari, Ozon, All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book 392698685d43a152.",
+    "summary": "Public social data from 145 platforms, paid per call.",
+    "description": "1410 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, NodeSeek, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dewu (得物, POIZON), Zhuanzhuan (转转), Baidu Tieba, Douyu, Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, Truth Social, Snapchat, Kick, Yahoo Finance, Stock Analysis, Nasdaq, Company data, Realtor.com, Zillow, Crypto, Polymarket, Tokopedia, Trendyol, PTT, SEO data, Craigslist, Expedia, Nextdoor, XING, Lemmy, Mastodon, LowEndTalk, Odysee, Rumble, Tumblr, Dribbble, Gab, Kalshi, Eventbrite, Bing, DuckDuckGo, Web pages, Fanqie Novel (番茄小说), Weidian (微店), Coupang, Wildberries, Agoda, Behance, Roblox, Mercari, Ozon, Amap (高德地图), All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book 6075290e4dfe8967.",
     "contact": {
       "name": "okdata",
       "url": "https://okdata.online"
@@ -256,7 +256,7 @@
     },
     {
       "name": "dewu",
-      "description": "Dewu (得物, POIZON). China's marketplace for authenticated sneakers, streetwear and luxury: a product's lowest price, price range across sizes, retail price, style number and sizes."
+      "description": "Dewu (得物, POIZON). China's marketplace for authenticated sneakers, streetwear and luxury: a product's lowest price, price range across sizes, retail price, style number and sizes, and from its international site (POIZON) product search and every size's price in Korean won."
     },
     {
       "name": "zhuanzhuan",
@@ -292,7 +292,7 @@
     },
     {
       "name": "company",
-      "description": "Chinese companies. China's business registry and ICP filings: a company's registration by name or credit code, and a website's ICP filing."
+      "description": "Chinese companies. China's business registry and ICP filings: a company's registration by name or credit code, a website's ICP filing, and the apps a company has filed."
     },
     {
       "name": "ai_search",
@@ -601,6 +601,10 @@
     {
       "name": "ozon",
       "description": "Ozon. One of Russia's biggest online marketplaces (ozon.ru): product search with prices in rubles, discounts, ratings and how many are left, and one product's prices with and without the Ozon Card, stock, specifications, variants, description, photos and the seller's rating and orders."
+    },
+    {
+      "name": "amap",
+      "description": "Amap (高德地图). One of China's main map apps: shops and places by keyword in a city or around a point, with the rating, reviews, spend per person, opening hours, how many people viewed and visited them, the dishes or services ordered most, what visitors mention and photos."
     },
     {
       "name": "all",
@@ -53990,212 +53994,6 @@
             "抖音商品评价",
             "抖店评价",
             "差评分析"
-          ]
-        },
-        "x-category": "commerce",
-        "x-role": null,
-        "x-one-of": [],
-        "x-post": false,
-        "x-batch-max": null,
-        "x-cursor-ttl-seconds": 86400,
-        "x-snapshot-seconds": null
-      }
-    },
-    "/v1/douyin_shop/shops/products/list": {
-      "get": {
-        "operationId": "douyin_shop_shops_products_list",
-        "summary": "Douyin Shop store products",
-        "description": "The products a Douyin Shop store sells, by shop ID: title, price, monthly sales, cover image and service tags.\n\nPrice: $0.075 per call. 1,000 items take about 100 calls: $7.50. A call that reached the platform is charged even when it is empty, not found or failed.",
-        "tags": [
-          "douyin_shop"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "query",
-            "required": true,
-            "description": "The shop ID: the shop.id in search results or product details.",
-            "schema": {
-              "type": "string",
-              "description": "The shop ID: the shop.id in search results or product details.",
-              "examples": [
-                "284912688"
-              ]
-            }
-          },
-          {
-            "name": "cursor",
-            "in": "query",
-            "required": false,
-            "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
-            "schema": {
-              "type": "string",
-              "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call."
-            }
-          },
-          {
-            "name": "view",
-            "in": "query",
-            "required": false,
-            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
-            "schema": {
-              "type": "string",
-              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
-              "enum": [
-                "brief",
-                "compact",
-                "standard",
-                "full"
-              ],
-              "default": "full"
-            }
-          },
-          {
-            "name": "fields",
-            "in": "query",
-            "required": false,
-            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
-            "schema": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              },
-              "minItems": 1,
-              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
-              "examples": [
-                [
-                  "id",
-                  "text",
-                  "metrics.likes"
-                ]
-              ]
-            },
-            "style": "form",
-            "explode": false
-          },
-          {
-            "$ref": "#/components/parameters/IdempotencyKey"
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "A page of product objects.",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProductListResponse"
-                },
-                "example": {
-                  "code": "ok",
-                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
-                  "data": {
-                    "items": [
-                      {
-                        "id": "3750620912119054828",
-                        "url": "https://haohuo.jinritemai.com/ecommerce/trade/detail/index.html?id=3750620912119054828",
-                        "title": "CLITON三档调速充电款手持电动打奶器",
-                        "price": 17.9,
-                        "original_price": null,
-                        "currency": "CNY",
-                        "sold": 33199,
-                        "rating": null,
-                        "reviews": null,
-                        "images": [
-                          "https://cdn.example.com/product/1.jpg"
-                        ],
-                        "shop": {
-                          "id": "1367551",
-                          "name": "CLITON餐饮具旗舰店",
-                          "url": null
-                        }
-                      }
-                    ]
-                  },
-                  "page": {
-                    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
-                    "cursor_expires_at": "2026-11-12T08:00:00Z",
-                    "has_more": true,
-                    "returned": 1
-                  },
-                  "warnings": [],
-                  "meta": {
-                    "capability": "douyin_shop.shops.products.list",
-                    "result_status": "complete",
-                    "billing": {
-                      "amount": "0.075",
-                      "currency": "USD",
-                      "balance_after": "9.925"
-                    },
-                    "unavailable": {},
-                    "cached": false,
-                    "replayed": false,
-                    "fetched_at": "2026-11-11T08:00:00Z"
-                  }
-                }
-              }
-            }
-          },
-          "400": {
-            "$ref": "#/components/responses/E400"
-          },
-          "401": {
-            "$ref": "#/components/responses/E401"
-          },
-          "402": {
-            "$ref": "#/components/responses/E402"
-          },
-          "403": {
-            "$ref": "#/components/responses/E403"
-          },
-          "404": {
-            "$ref": "#/components/responses/E404"
-          },
-          "409": {
-            "$ref": "#/components/responses/E409"
-          },
-          "410": {
-            "$ref": "#/components/responses/E410"
-          },
-          "429": {
-            "$ref": "#/components/responses/E429"
-          },
-          "500": {
-            "$ref": "#/components/responses/E500"
-          },
-          "502": {
-            "$ref": "#/components/responses/E502"
-          },
-          "503": {
-            "$ref": "#/components/responses/E503"
-          },
-          "504": {
-            "$ref": "#/components/responses/E504"
-          }
-        },
-        "externalDocs": {
-          "url": "https://okdata.online/apis/douyin_shop/shops/products/list/"
-        },
-        "x-price": {
-          "unit": "call",
-          "amount": "0.075",
-          "max_per_call": "0.075",
-          "currency": "USD"
-        },
-        "x-charges": {
-          "minimum": null,
-          "when_empty": "0.075",
-          "when_not_found": "0"
-        },
-        "x-status": "preview",
-        "x-short": "Douyin Shop store products",
-        "x-group": null,
-        "x-aliases": {
-          "en": [
-            "douyin shop store items api"
-          ],
-          "zh": [
-            "抖店店铺商品",
-            "竞品店铺"
           ]
         },
         "x-category": "commerce",
@@ -300616,6 +300414,1197 @@
         "x-snapshot-seconds": null
       }
     },
+    "/v1/dewu/search/products": {
+      "get": {
+        "operationId": "dewu_search_products",
+        "summary": "Dewu product search",
+        "description": "Dewu (POIZON) products by keyword, style number or brand, in Chinese or English, 20 a page and about 1,200 a search at most, from POIZON, Dewu's international site: product ID (POIZON's own, not the SPU ID of Dewu China), English title, link, main photo, the lowest price across sizes in Korean won (KRW) and the units sold the site shows (rounded when large); ext has the style number (货号), brand and its ID, the category and its path, and the release date. Sort by the site's own order, best selling, newest release or price. A word that matches nothing still returns other products. dewu.get.product_sizes takes the ID for each size's price and the SPU ID that dewu.get.product prices in yuan.\n\nPrice: $0.022 per call. 1,000 items take about 50 calls: $1.10. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "dewu"
+        ],
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "description": "Search words, a style number such as DD1391-100 or a brand, 1 to 120 characters, in Chinese or English.",
+            "schema": {
+              "type": "string",
+              "description": "Search words, a style number such as DD1391-100 or a brand, 1 to 120 characters, in Chinese or English.",
+              "examples": [
+                "空军一号"
+              ]
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "The order: recommended (the default, the site's own order), best_selling, newest (latest release first), price_asc (cheapest first) or price_desc (dearest first).",
+            "schema": {
+              "type": "string",
+              "description": "The order: recommended (the default, the site's own order), best_selling, newest (latest release first), price_asc (cheapest first) or price_desc (dearest first).",
+              "enum": [
+                "recommended",
+                "best_selling",
+                "newest",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "recommended"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "schema": {
+              "type": "string",
+              "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call."
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of product objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "id": "60914373",
+                        "url": "https://kr.poizon.com/product/nike-air-force-1-low-time-capsule-pack-60914373",
+                        "title": "Nike Air Force 1 Low Time Capsule Pack",
+                        "price": 618217,
+                        "original_price": null,
+                        "currency": "KRW",
+                        "sold": 6100,
+                        "rating": null,
+                        "reviews": null,
+                        "images": [
+                          "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/ae737c1109c647c38dbf70bd699077b4.jpg"
+                        ],
+                        "shop": {
+                          "id": null,
+                          "name": null,
+                          "url": null
+                        },
+                        "ext": {
+                          "article_number": "CT1620-100",
+                          "brand": "Nike",
+                          "brand_id": "144",
+                          "category": "Skate Shoes",
+                          "category_path": [
+                            "Shoes",
+                            "Trendy Sneakers & Casual Shoes",
+                            "Skate Shoes"
+                          ],
+                          "released_at": "2019-08-15"
+                        }
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+                    "cursor_expires_at": "2026-11-12T08:00:00Z",
+                    "has_more": true,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "dewu.search.products",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.022",
+                      "currency": "USD",
+                      "balance_after": "9.978"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/dewu/products/search/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.022",
+          "max_per_call": "0.022",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.022",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Dewu product search",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "dewu search api",
+            "poizon product search",
+            "poizon api",
+            "sneaker resale price data"
+          ],
+          "zh": [
+            "得物",
+            "得物搜索",
+            "毒 App",
+            "得物商品搜索",
+            "得物国际站",
+            "按货号搜得物"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": 86400,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/dewu/get/product_sizes": {
+      "get": {
+        "operationId": "dewu_get_product_sizes",
+        "summary": "Dewu product details and size prices",
+        "description": "One Dewu product on POIZON, Dewu's international site, by the ID dewu.search.products gives or its poizon.com link: English title, link, all photos, the lowest price across sizes in Korean won (KRW), and the rating out of 5 and number of reviews where the site shows them; ext.sizes has every size (or other option) with its SKU ID on Dewu China, its price in won, whether it can be bought now, labels such as Selling out and the delivery options (days and price), and one that cannot be bought now has no price. ext also has the highest price across sizes, the style number (货号), brand, category, release date, gender, how many saved it, the site's size advice, specifications, the IDs of the other colourways, the description's images and the product's SPU ID on Dewu China (spu_id), which dewu.get.product takes for the price in yuan. Give id or url.\n\nPrice: $0.0025 per call. 1,000 calls cost $2.50. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "dewu"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "The product's ID on POIZON, Dewu's international site, as dewu.search.products gives it (not the SPU ID of Dewu China). Give id or url.",
+            "schema": {
+              "type": "string",
+              "description": "The product's ID on POIZON, Dewu's international site, as dewu.search.products gives it (not the SPU ID of Dewu China). Give id or url.",
+              "examples": [
+                "60400827"
+              ]
+            }
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "A share link or page URL; the ID is read from it.",
+            "schema": {
+              "type": "string",
+              "description": "A share link or page URL; the ID is read from it.",
+              "examples": [
+                "https://kr.poizon.com/product/60400827"
+              ]
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One product object.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "item": {
+                      "id": "60400827",
+                      "url": "https://kr.poizon.com/product/60400827",
+                      "title": "Nike Air Force 1 Low Gore Tex Triple White",
+                      "price": 163900,
+                      "original_price": null,
+                      "currency": "KRW",
+                      "sold": null,
+                      "rating": null,
+                      "reviews": null,
+                      "images": [
+                        "https://cdn.poizon.com/pro-img/origin-img/20251206/f421158129854f0d9977a4f38eca68e9.jpg"
+                      ],
+                      "shop": {
+                        "id": null,
+                        "name": null,
+                        "url": null
+                      },
+                      "ext": {
+                        "article_number": "DJ7968-100",
+                        "brand": "Nike",
+                        "brand_id": "144",
+                        "category": "Sneakers",
+                        "released_at": "2021-02-01",
+                        "spu_id": "1456074",
+                        "highest_price": 396000,
+                        "in_stock": true,
+                        "gender": "unisex",
+                        "favorites": 13000,
+                        "size_advice": "Runs big, consider 0.5 size down.",
+                        "specs": [
+                          {
+                            "name": "Upper Material",
+                            "value": "Synthetic Leather"
+                          }
+                        ],
+                        "sizes": [
+                          {
+                            "sku_id": "602836543",
+                            "options": [
+                              {
+                                "name": "Size",
+                                "value": "265"
+                              }
+                            ],
+                            "price": 167200,
+                            "in_stock": true,
+                            "labels": [],
+                            "delivery": [
+                              {
+                                "type": "Local",
+                                "min_days": 7,
+                                "max_days": 10,
+                                "price": 167200
+                              }
+                            ]
+                          },
+                          {
+                            "sku_id": "602836550",
+                            "options": [
+                              {
+                                "name": "Size",
+                                "value": "310"
+                              }
+                            ],
+                            "price": 396000,
+                            "in_stock": true,
+                            "labels": [
+                              "Selling out"
+                            ],
+                            "delivery": [
+                              {
+                                "type": "Local",
+                                "min_days": 7,
+                                "max_days": 10,
+                                "price": 396000
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "dewu.get.product_sizes",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.0025",
+                      "currency": "USD",
+                      "balance_after": "9.9975"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/dewu/products/sizes/get/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.0025",
+          "max_per_call": "0.0025",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Dewu product details and size prices",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "dewu size prices",
+            "poizon size price api",
+            "poizon product details"
+          ],
+          "zh": [
+            "得物尺码价格",
+            "得物各尺码价",
+            "得物 SKU 价格",
+            "得物商品详情",
+            "毒 App 尺码价"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [
+          [
+            "id",
+            "url"
+          ]
+        ],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": null,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/amap/search/places": {
+      "get": {
+        "operationId": "amap_search_places",
+        "summary": "Amap place search",
+        "description": "Shops and places on Amap (Gaode Maps) for a keyword in a city or district of mainland China, in Amap's order, 20 a page and 100 a search at most: Amap's place ID, name, link, category (categories has the path), address, coordinates (latitude and longitude in GCJ-02, the system Amap uses), the rating out of 5, the number of reviews, the spend per person in yuan (price_level) and a photo; ext has the province, city, district, area code, business area, floor, brand, tags, Amap's category code, the opening hours as one line, how many people viewed it on Amap in a week and visited it in a month, how many saved it, the dishes or services ordered most, what visitors mention most, up to 10 photos and how many there are. Phone numbers are not included. A page takes about 10 to 30 seconds. amap.search.nearby_places searches around a point instead.\n\nPrice: $0.12 per call. 1,000 items take about 50 calls: $6.00. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "amap"
+        ],
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "description": "What to look for, such as 火锅 or 药店, up to 60 characters; Chinese finds the most, English works too.",
+            "schema": {
+              "type": "string",
+              "description": "What to look for, such as 火锅 or 药店, up to 60 characters; Chinese finds the most, English works too.",
+              "examples": [
+                "火锅"
+              ]
+            }
+          },
+          {
+            "name": "city",
+            "in": "query",
+            "required": true,
+            "description": "A city or district in mainland China, such as 深圳 or 上海; a district can follow its city, and English names work too.",
+            "schema": {
+              "type": "string",
+              "description": "A city or district in mainland China, such as 深圳 or 上海; a district can follow its city, and English names work too.",
+              "examples": [
+                "深圳"
+              ]
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "schema": {
+              "type": "string",
+              "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call."
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "standard"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of place objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlaceListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "id": "B0KUZSHTQC",
+                        "name": "八合里潮汕鲜牛肉火锅(深圳中心书城店)",
+                        "url": "https://www.amap.com/place/B0KUZSHTQC",
+                        "category": "火锅店",
+                        "categories": [
+                          "餐饮服务",
+                          "中餐厅",
+                          "火锅店"
+                        ],
+                        "address": "福中路206号",
+                        "phone": null,
+                        "website": null,
+                        "rating": 4.4,
+                        "reviews": 78,
+                        "price_level": "¥98/人",
+                        "latitude": 22.545622,
+                        "longitude": 114.059358,
+                        "hours": null,
+                        "open_state": null,
+                        "description": null,
+                        "thumbnail_url": "https://store.is.autonavi.com/showpic/7591d4086c68b46974ea11cb97eecfef?operate=original",
+                        "rank": 1
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+                    "cursor_expires_at": "2026-11-12T08:00:00Z",
+                    "has_more": true,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "amap.search.places",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.12",
+                      "currency": "USD",
+                      "balance_after": "9.88"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/amap/places/search/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.12",
+          "max_per_call": "0.12",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.12",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Amap place search",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "amap api",
+            "gaode maps api",
+            "amap poi search",
+            "china store locator data",
+            "china local business data"
+          ],
+          "zh": [
+            "高德",
+            "高德地图",
+            "高德地图搜索",
+            "高德 POI",
+            "高德商户",
+            "门店数据",
+            "本地商户数据"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": 86400,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/amap/search/nearby_places": {
+      "get": {
+        "operationId": "amap_search_nearby_places",
+        "summary": "Amap nearby place search",
+        "description": "Shops and places on Amap (Gaode Maps) for a keyword around a point in mainland China, in Amap's order (not nearest first), 20 a page and 100 a search at most, each with how far it is from the point in metres (ext.distance_m) and the rest as amap.search.places gives it: Amap's place ID, name, link, category (categories has the path), address, coordinates (latitude and longitude in GCJ-02, the system Amap uses), the rating out of 5, the number of reviews, the spend per person in yuan (price_level) and a photo; ext has the province, city, district, area code, business area, floor, brand, tags, Amap's category code, the opening hours as one line, how many people viewed it on Amap in a week and visited it in a month, how many saved it, the dishes or services ordered most, what visitors mention most, up to 10 photos and how many there are. Phone numbers are not included. Give the point as longitude,latitude in GCJ-02, such as the coordinates amap.search.places returns.\n\nPrice: $0.12 per call. 1,000 items take about 50 calls: $6.00. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "amap"
+        ],
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "description": "What to look for, such as 咖啡 or 药店, up to 60 characters; Chinese finds the most, English works too.",
+            "schema": {
+              "type": "string",
+              "description": "What to look for, such as 咖啡 or 药店, up to 60 characters; Chinese finds the most, English works too.",
+              "examples": [
+                "咖啡"
+              ]
+            }
+          },
+          {
+            "name": "location",
+            "in": "query",
+            "required": true,
+            "description": "The point to search around, as longitude,latitude (longitude first) in GCJ-02, the system Amap uses, such as 121.4737,31.2304: the longitude and latitude amap.search.places returns work here.",
+            "schema": {
+              "type": "string",
+              "description": "The point to search around, as longitude,latitude (longitude first) in GCJ-02, the system Amap uses, such as 121.4737,31.2304: the longitude and latitude amap.search.places returns work here.",
+              "examples": [
+                "121.4737,31.2304"
+              ]
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "schema": {
+              "type": "string",
+              "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call."
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "standard"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of place objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlaceListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "id": "B0KUZSHTQC",
+                        "name": "八合里潮汕鲜牛肉火锅(深圳中心书城店)",
+                        "url": "https://www.amap.com/place/B0KUZSHTQC",
+                        "category": "火锅店",
+                        "categories": [
+                          "餐饮服务",
+                          "中餐厅",
+                          "火锅店"
+                        ],
+                        "address": "福中路206号",
+                        "phone": null,
+                        "website": null,
+                        "rating": 4.4,
+                        "reviews": 78,
+                        "price_level": "¥98/人",
+                        "latitude": 22.545622,
+                        "longitude": 114.059358,
+                        "hours": null,
+                        "open_state": null,
+                        "description": null,
+                        "thumbnail_url": "https://store.is.autonavi.com/showpic/7591d4086c68b46974ea11cb97eecfef?operate=original",
+                        "rank": 1
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+                    "cursor_expires_at": "2026-11-12T08:00:00Z",
+                    "has_more": true,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "amap.search.nearby_places",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.12",
+                      "currency": "USD",
+                      "balance_after": "9.88"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/amap/places/search_nearby/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.12",
+          "max_per_call": "0.12",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.12",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Amap nearby place search",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "amap nearby search",
+            "gaode nearby places",
+            "china poi near coordinates"
+          ],
+          "zh": [
+            "高德周边搜索",
+            "附近门店",
+            "附近商户",
+            "周边 POI",
+            "按坐标搜商户"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": 86400,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/company/list/app_filings": {
+      "get": {
+        "operationId": "company_list_app_filings",
+        "summary": "App ICP filings by company",
+        "description": "The apps a Chinese company has on public app stores and the ICP filing number of each, by the company's full registered name, up to 20 in one answer: the app's name (site_name), its filing number (icp_number, where the store shows it) and the company that filed it (owner), with domain left empty; ext has the package name, the company that publishes it on the store, whether the filer is another company than the one asked about, when the app was last updated (not the filing date) and the main filing number. An app held by a subsidiary is found under the subsidiary's full name. Name up to 5 of the company's brands or apps in brand to find more: with the full name alone, the main app is found for about half of companies. When nothing is found, the answer names similar companies to try; that does not mean the company has no filing. Filing dates and mini programs are not included. A call takes from a few seconds to over a minute.\n\nPrice: $0.028 per call. 1,000 items take about 50 calls: $1.40. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "company"
+        ],
+        "parameters": [
+          {
+            "name": "company",
+            "in": "query",
+            "required": true,
+            "description": "The company's full registered name in Chinese, as on its business licence, 4 to 60 characters; short, group and English names are not matched.",
+            "schema": {
+              "type": "string",
+              "description": "The company's full registered name in Chinese, as on its business licence, 4 to 60 characters; short, group and English names are not matched.",
+              "examples": [
+                "杭州网易云音乐科技有限公司"
+              ]
+            }
+          },
+          {
+            "name": "brand",
+            "in": "query",
+            "required": false,
+            "description": "Up to 5 of its brand or app names, separated by commas, each up to 30 characters, such as 微信,QQ: they find more of its apps.",
+            "schema": {
+              "type": "string",
+              "description": "Up to 5 of its brand or app names, separated by commas, each up to 30 characters, such as 微信,QQ: they find more of its apps.",
+              "examples": [
+                "网易云音乐"
+              ]
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "standard"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of icp_record objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IcpRecordListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "domain": "",
+                        "icp_number": "浙ICP备15006616号-14A",
+                        "site_name": "网易云音乐",
+                        "owner": "杭州乐读科技有限公司",
+                        "owner_type": null,
+                        "approved_at": null,
+                        "ext": {
+                          "package_name": "com.netease.cloudmusic",
+                          "publisher": "杭州乐读科技有限公司",
+                          "filer_differs": true,
+                          "app_updated_at": "2026-12-28T10:04:40.000Z",
+                          "main_number": "浙ICP备15006616号"
+                        }
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": null,
+                    "cursor_expires_at": null,
+                    "has_more": false,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "company.list.app_filings",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.028",
+                      "currency": "USD",
+                      "balance_after": "9.972"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/company/app_filings/list/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.028",
+          "max_per_call": "0.028",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.028",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "App ICP filings by company",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "china app icp filing",
+            "app icp lookup",
+            "miit app filing",
+            "company apps china"
+          ],
+          "zh": [
+            "App 备案查询",
+            "APP备案",
+            "工信部 App 备案",
+            "企业 App 查询",
+            "应用备案号",
+            "公司名下 App"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": null,
+        "x-snapshot-seconds": null
+      }
+    },
     "/v1/catalog": {
       "get": {
         "operationId": "catalog_get",
@@ -309603,7 +310592,7 @@
         "properties": {
           "domain": {
             "type": "string",
-            "description": "The domain asked about.",
+            "description": "The domain asked about; empty for an app's filing (its package name is in ext).",
             "x-view": "compact"
           },
           "icp_number": {
@@ -309619,7 +310608,7 @@
               "string",
               "null"
             ],
-            "description": "Site name as filed.",
+            "description": "Site or app name as filed.",
             "x-view": "compact"
           },
           "owner": {

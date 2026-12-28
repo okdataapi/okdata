@@ -20,7 +20,7 @@ One API key, no WeChat or WeChat Reading account, and any public Official Accoun
 - [Article counts](https://okdata.online/apis/wechat_mp/articles/metrics/) returns reads, likes, Wows, shares, saves and comments by link, $0.045 a call. This is where the numbers come from, one article at a time.
 - [Article comments](https://okdata.online/apis/wechat_mp/articles/comments/list/) returns the featured public comments, $0.035 a call.
 
-A call that reaches the platform is charged even when it comes back empty, not found or failed; calls stopped before that, such as bad parameters, are free. The same key reads Douyin, Xiaohongshu, Weibo and the rest of okdata's 146 platforms, and the [MCP server](https://okdata.online/mcp/) gives it to an AI agent.
+A call that reaches the platform is charged even when it comes back empty, not found or failed; calls stopped before that, such as bad parameters, are free. The same key reads Douyin, Xiaohongshu, Weibo and the rest of okdata's 148 platforms, and the [MCP server](https://okdata.online/mcp/) gives it to an AI agent.
 
 A worked bill: checking 30 accounts once a day is 900 history calls a month, $25.20. Pull text and counts only for the articles you want to look at closely.
 

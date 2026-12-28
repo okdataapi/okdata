@@ -61,3 +61,5 @@
 - [百度地图地点搜索](https://okdata.online/zh/apis/baidu/maps/places/search/) (`baidu.search.map_places`): $0.012/次 · 每页约 10 条结果
 - [百度地图地点详情](https://okdata.online/zh/apis/baidu/maps/places/get/) (`baidu.get.map_place`): $0.022/次
 - [Agoda 酒店搜索](https://okdata.online/zh/apis/agoda/hotels/search/) (`agoda.search.hotels`): $0.0025/次 · 每页约 20 条结果
+- [高德地图地点搜索](https://okdata.online/zh/apis/amap/places/search/) (`amap.search.places`): $0.12/次 · 每页约 20 条结果
+- [高德地图周边搜索](https://okdata.online/zh/apis/amap/places/search_nearby/) (`amap.search.nearby_places`): $0.12/次 · 每页约 20 条结果

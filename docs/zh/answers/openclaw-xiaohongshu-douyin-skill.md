@@ -21,7 +21,7 @@ openclaw skills install @conn-ho/okdata-wechat-mp
 openclaw skills install @conn-ho/okdata
 ```
 
-最后一个是总入口，龙虾可以拿它在全部 146 个平台、1408 个接口里自己找；只用这三个平台的话可以不装。默认装进当前工作区的 `skills/` 目录，加 `--global` 会装到 `~/.openclaw/skills`，这台电脑上的智能体都能用。如果命令不认 `@conn-ho/` 这个前缀，去掉它，写成 `openclaw skills install okdata-xiaohongshu`。
+最后一个是总入口，龙虾可以拿它在全部 148 个平台、1412 个接口里自己找；只用这三个平台的话可以不装。默认装进当前工作区的 `skills/` 目录，加 `--global` 会装到 `~/.openclaw/skills`，这台电脑上的智能体都能用。如果命令不认 `@conn-ho/` 这个前缀，去掉它，写成 `openclaw skills install okdata-xiaohongshu`。
 
 抖音和公众号这两个在 ClawHub 上显示为「抖音数据助手 okdata」「公众号数据助手 okdata」，用中文搜「抖音」「公众号」，前几条就能看到。小红书那个用中文搜排得靠后，按名字直接装更快。装之前可以在 ClawHub 页面上看说明、版本和安全扫描结果。我们 11 月 18 日用 `clawhub inspect` 查过，本文提到的几个，扫描结论都是 clean。
 

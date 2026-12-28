@@ -53,7 +53,6 @@
 - [闲鱼首页推荐](https://okdata.online/zh/apis/xianyu/home/products/list/) (`xianyu.list.home_products`): $0.005/次 · 每页约 20 个商品
 - [抖音电商商品搜索](https://okdata.online/zh/apis/douyin_shop/products/search/) (`douyin_shop.products.search`): $0.095/次 · 每页约 30 个商品
 - [抖音电商商品详情](https://okdata.online/zh/apis/douyin_shop/products/get/) (`douyin_shop.products.get`): $0.06/次
-- [抖音电商店铺商品](https://okdata.online/zh/apis/douyin_shop/shops/products/list/) (`douyin_shop.shops.products.list`): $0.075/次 · 每页约 10 个商品
 - [京东商品搜索](https://okdata.online/zh/apis/jd/products/search/) (`jd.products.search`): $0.06/次 · 每页约 48 个商品
 - [京东商品详情](https://okdata.online/zh/apis/jd/products/get/) (`jd.products.get`): $0.15/次
 - [京东查价](https://okdata.online/zh/apis/jd/products/prices/get/) (`jd.products.prices.get`): $0.48/次 · 每页约 1 个商品
@@ -184,3 +183,5 @@
 - [Mercari 美国站商品详情](https://okdata.online/zh/apis/mercari/products/get/) (`mercari.get.product`): $0.0025/次
 - [Ozon 商品搜索](https://okdata.online/zh/apis/ozon/products/search/) (`ozon.search.products`): $0.035/次 · 每页约 20 个商品
 - [Ozon 商品详情](https://okdata.online/zh/apis/ozon/products/get/) (`ozon.get.product`): $0.0035/次
+- [得物商品搜索](https://okdata.online/zh/apis/dewu/products/search/) (`dewu.search.products`): $0.022/次 · 每页约 20 个商品
+- [得物商品详情和各尺码价格](https://okdata.online/zh/apis/dewu/products/sizes/get/) (`dewu.get.product_sizes`): $0.0025/次

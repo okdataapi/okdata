@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/compare/chinese-social-media-data-apis/
 
 > Douyin, Xiaohongshu, WeChat, Weibo, Bilibili, Kuaishou, Zhihu: five checks before you pick a Chinese social media data API, and one keyword searched on nine platforms.
 
-No official API covers Chinese social media. Each platform's open platform serves its own merchants, its advertisers or the users who sign in to your app, so other accounts' public posts, comments and creators come either from crawlers you run or from a third-party data API. Choose the API that goes deep enough on your platforms, returns engagement numbers, can sort by newest and needs no platform login. okdata reads 49 Chinese platforms with one API key and no platform account, from $0.00033 a call. On 25 December 2026 a search for 咖啡 (coffee) on nine of them, with two reruns and one article's read count, came to $0.3115 at the listed prices.
+No official API covers Chinese social media. Each platform's open platform serves its own merchants, its advertisers or the users who sign in to your app, so other accounts' public posts, comments and creators come either from crawlers you run or from a third-party data API. Choose the API that goes deep enough on your platforms, returns engagement numbers, can sort by newest and needs no platform login. okdata reads 50 Chinese platforms with one API key and no platform account, from $0.00033 a call. On 25 December 2026 a search for 咖啡 (coffee) on nine of them, with two reruns and one article's read count, came to $0.3115 at the listed prices.
 
 Updated 2026-12-25 · Other options checked on 2026-11-12
 
@@ -68,7 +68,7 @@ All nine answers had the same shape, a list of posts with `text`, `author`, `pub
 | Open-source crawlers you run | Whatever the project supports, until the platform changes | Usually your own account, by QR code or cookie | Depends on the project | Free code; you pay for servers, proxies and accounts |
 | General-purpose scraping marketplaces | Depends on each scraper | Check whether a scraper asks for your cookies | Check the provider's docs | Per result or per run; check the pricing page |
 | Other per-call Chinese data APIs | Compare the endpoint lists; depth varies most on WeChat and on creator data | Usually an API key | Check the provider's docs | Often a CNY balance; check the smallest top-up and the currency |
-| okdata | 1408 endpoints on 146 platforms, 49 of them Chinese: search, comments, profiles, a creator's posts, Xingtu and Pugongying creator listings | None: one API key | Hosted MCP server at `https://api.okdata.online/mcp`; `find` and `describe` are free | A US-dollar balance, $0.20 trial credit, top-ups from $15 by card, Alipay or WeChat Pay |
+| okdata | 1412 endpoints on 148 platforms, 50 of them Chinese: search, comments, profiles, a creator's posts, Xingtu and Pugongying creator listings | None: one API key | Hosted MCP server at `https://api.okdata.online/mcp`; `find` and `describe` are free | A US-dollar balance, $0.20 trial credit, top-ups from $15 by card, Alipay or WeChat Pay |
 
 ## Where okdata differs
 

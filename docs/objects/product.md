@@ -53,7 +53,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Xianyu home feed](https://okdata.online/apis/xianyu/home/products/list/) (`xianyu.list.home_products`): $0.005 per call · about 20 products per page
 - [Douyin Shop product search](https://okdata.online/apis/douyin_shop/products/search/) (`douyin_shop.products.search`): $0.095 per call · about 30 products per page
 - [Douyin Shop product details](https://okdata.online/apis/douyin_shop/products/get/) (`douyin_shop.products.get`): $0.06 per call
-- [Douyin Shop store products](https://okdata.online/apis/douyin_shop/shops/products/list/) (`douyin_shop.shops.products.list`): $0.075 per call · about 10 products per page
 - [JD.com product search](https://okdata.online/apis/jd/products/search/) (`jd.products.search`): $0.06 per call · about 48 products per page
 - [JD.com product details](https://okdata.online/apis/jd/products/get/) (`jd.products.get`): $0.15 per call
 - [JD.com price](https://okdata.online/apis/jd/products/prices/get/) (`jd.products.prices.get`): $0.48 per call · about 1 products per page
@@ -184,3 +183,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Mercari US item details](https://okdata.online/apis/mercari/products/get/) (`mercari.get.product`): $0.0025 per call
 - [Ozon product search](https://okdata.online/apis/ozon/products/search/) (`ozon.search.products`): $0.035 per call · about 20 products per page
 - [Ozon product details](https://okdata.online/apis/ozon/products/get/) (`ozon.get.product`): $0.0035 per call
+- [Dewu product search](https://okdata.online/apis/dewu/products/search/) (`dewu.search.products`): $0.022 per call · about 20 products per page
+- [Dewu product details and size prices](https://okdata.online/apis/dewu/products/sizes/get/) (`dewu.get.product_sizes`): $0.0025 per call

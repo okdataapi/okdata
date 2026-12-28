@@ -193,3 +193,4 @@ console.log('cost: $' + body.meta.billing.amount);
 ## 企业工商的其他接口
 
 - [网站 ICP 备案查询](https://okdata.online/zh/apis/company/get/icp/)：$0.016/次
+- [企业 App 备案查询](https://okdata.online/zh/apis/company/app_filings/list/)：$0.028/次 · 每页约 20 条结果

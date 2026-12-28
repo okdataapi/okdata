@@ -8,6 +8,8 @@ from typing import Dict, Tuple
 _BY_WAIT: Dict[int, Tuple[str, ...]] = {
     160: (
         "aliexpress.products.get",
+        "company.app_filings.list",
+        "company.list.app_filings",
         "coupang.products.search_korea",
         "coupang.search.korea_products",
         "dianping.search.shops",

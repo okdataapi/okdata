@@ -181,3 +181,8 @@ console.log('cost: $' + body.meta.billing.amount);
 ### 得物不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## 得物的其他接口
+
+- [得物商品搜索](https://okdata.online/zh/apis/dewu/products/search/)：$0.022/次 · 每页约 20 个商品
+- [得物商品详情和各尺码价格](https://okdata.online/zh/apis/dewu/products/sizes/get/)：$0.0025/次

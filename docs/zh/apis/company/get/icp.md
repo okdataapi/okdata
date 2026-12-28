@@ -31,9 +31,9 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 
 | 字段 | 类型 | 说明 |
 |---|---|---|
-| `domain` | string | 查询的域名。 |
+| `domain` | string | 查询的域名；App 的备案为空（包名在 ext 里）。 |
 | `icp_number` | string \| null | 备案号。 |
-| `site_name` | string \| null | 网站名称。 |
+| `site_name` | string \| null | 网站或 App 名称。 |
 | `owner` | string \| null | 主办单位名称。 |
 | `owner_type` | string \| null | 主办单位性质：企业、个人、事业单位等。 |
 | `approved_at` | string \| null | 审核通过时间（ISO）。 |
@@ -163,3 +163,4 @@ console.log('cost: $' + body.meta.billing.amount);
 ## 企业工商的其他接口
 
 - [企业工商信息](https://okdata.online/zh/apis/company/get/registration/)：$0.028/次
+- [企业 App 备案查询](https://okdata.online/zh/apis/company/app_filings/list/)：$0.028/次 · 每页约 20 条结果
