@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/xiaohongshu-comments-collection-le
 
 > General information, not legal advice: how China's PIPL treats public Xiaohongshu and Douyin comments and information people made public, and how to collect less.
 
-**Short answer: **China's PIPL lets you handle personal information that people made public themselves, but only within a reasonable scope, not where the person has clearly refused, and with consent where the handling significantly affects them. This is general information, so check your project with a lawyer. For aggregate research the lower-risk pattern is to keep comment text without identities: Xiaohongshu comments cost $0.045 a page on okdata, and a fields filter leaves authors out.
+**Short answer: **China's PIPL lets you handle personal information that people made public themselves, but only within a reasonable scope, not where the person has clearly refused, and with consent where the handling significantly affects them. This is general information, so check your project with a lawyer. For aggregate research the lower-risk pattern is to keep comment text without identities: Xiaohongshu comments cost $0.06 a page on okdata, and a fields filter leaves authors out.
 
 The question comes up whenever someone plans a study of what Xiaohongshu users say about a product, a city or a policy. A V2EX thread asks it in exactly those words: [is scraping Xiaohongshu comments legal?](https://www.v2ex.com/t/1138599) What follows is general information about the law, not legal advice.
 
@@ -39,7 +39,7 @@ body = requests.get(URL, headers=H, timeout=60, params={
 comments = body["data"]["items"]
 ```
 
-The same filter works on [Douyin video comments](/apis/douyin/videos/comments/list/), $0.0025 a page. On [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/), 1,000 comments cost $4.50.
+The same filter works on [Douyin video comments](/apis/douyin/videos/comments/list/), $0.0025 a page. On [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/), 1,000 comments cost $6.00.
 
 ## Where okdata sits
 
@@ -47,7 +47,7 @@ It returns public data, and you never sign in to Xiaohongshu or hand over a cook
 
 ## Endpoints used
 
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 
 ## More about Xiaohongshu (RedNote)
@@ -65,7 +65,7 @@ It returns public data, and you never sign in to Xiaohongshu or hand over a cook
 - [How do I install Xiaohongshu, Douyin and WeChat data skills in OpenClaw?](https://okdata.online/answers/openclaw-xiaohongshu-douyin-skill/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
 - [How can Doubao read Douyin and Xiaohongshu data?](https://okdata.online/answers/doubao-douyin-xiaohongshu-data/)
-- [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 
 ## Sources
 

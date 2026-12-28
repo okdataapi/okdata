@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/douyin-xiaohongshu-wechat-channels
 
 > Search Douyin, Xiaohongshu (RedNote) and WeChat Channels with one key and get posts back in one shape. What each search returns, where counts are missing, weekly cost and code.
 
-**Short answer: **Yes. okdata searches all three with one key and returns every result as the same post object: Douyin video search $0.022 a page, Xiaohongshu note search $0.045 a page and WeChat Channels video search $0.095 a page. Channels search leaves likes and comments empty, so fetch the videos you keep with Channels video detail at $0.022 each. A weekly sweep of 5 keywords on all three, with counts for 20 Channels videos and the comments of the top 10 posts on each platform, costs $2.755.
+**Short answer: **Yes. okdata searches all three with one key and returns every result as the same post object: Douyin video search $0.022 a page, Xiaohongshu note search $0.045 a page and WeChat Channels video search $0.095 a page. Channels search leaves likes and comments empty, so fetch the videos you keep with Channels video detail at $0.022 each. A weekly sweep of 5 keywords on all three, with counts for 20 Channels videos and the comments of the top 10 posts on each platform, costs $2.905.
 
 A coffee brand wants one weekly sheet of what people posted about freeze-dried coffee (冻干咖啡) on Douyin, Xiaohongshu (RedNote) and WeChat Channels (视频号), with likes and comments side by side. Each platform's official open platform is its own application and review, built around accounts that log in and authorise your app (see [official APIs vs third-party data](/answers/official-api-vs-third-party-social-data/)). Popular open-source crawlers handle Douyin and Xiaohongshu, but Channels support was still an open feature request on one of them in November 2026. One data API with one key covers all three.
 
@@ -70,8 +70,8 @@ Search in Chinese: 冻干咖啡 finds far more than "freeze-dried coffee". Agent
 |---|---|---|
 | 5 keywords, 2 pages, on each of the three | 30 | $1.62 |
 | Counts for the 20 Channels videos you keep | 20 | $0.44 |
-| First comment page of the top 10 posts on each platform | 30 | $0.695 |
-| The whole week | 80 | $2.755 |
+| First comment page of the top 10 posts on each platform | 30 | $0.845 |
+| The whole week | 80 | $2.905 |
 
 Prices are in US dollars, prepaid by card, Alipay or WeChat Pay, and a new key comes with $0.20 of free credit.
 
@@ -108,10 +108,10 @@ To follow competitors rather than a topic, list each account's newest posts: [Do
 - [Xiaohongshu API in Python: notes, profiles and comments (2026)](https://okdata.online/guides/xiaohongshu-api-python/)
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
-- [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
-- [How do I get Douyin and Xiaohongshu data into a Coze or Dify workflow without cookies?](https://okdata.online/answers/coze-dify-douyin-xiaohongshu-data/)
-- [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
+- [Is there one API to monitor competitors on Douyin, RedNote and Bilibili?](https://okdata.online/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
 
 ## Sources
 

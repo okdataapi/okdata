@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/tiktok-shop-product-review-api/
 
 > TikTok Shop's official API only reads your own shop. How to get competitors' TikTok Shop prices, units sold, ratings and buyer reviews by API, with cost and code.
 
-**Short answer: **Not through TikTok: the TikTok Shop Partner API serves sellers, and apps they authorize, for their own shops only. okdata reads public listings instead: a product search returns 30 products for $0.005, one product's detail costs $0.0035, and reviews come 20 a page for $0.005.
+**Short answer: **Not through TikTok: the TikTok Shop Partner API serves sellers, and apps they authorize, for their own shops only. okdata reads public listings instead: a product search returns 30 products for $0.005, one product's detail costs $0.005, and reviews come 20 a page for $0.005.
 
 A small brand is about to launch a portable blender on TikTok Shop in the US. Before setting a price it wants to know three things about the 30 listings it will compete with: what they charge, how fast they sell, and what buyers complain about. Checking each listing in the app every morning is not a plan; a daily snapshot in a spreadsheet is.
 
@@ -23,9 +23,9 @@ The TikTok Shop Partner API is built for sellers and for developers whose apps a
 | Job | Calls | Cost |
 |---|---|---|
 | Map the field: 3 keyword searches | 3 | $0.015 |
-| Daily detail for 30 products, 30 days | 900 | $3.15 |
+| Daily detail for 30 products, 30 days | 900 | $4.50 |
 | 100 reviews for each of the 30 products | 150 | $0.75 |
-| Total | 1,053 | $3.915 |
+| Total | 1,053 | $5.265 |
 
 ## Daily snapshot in Python
 
@@ -69,7 +69,7 @@ For your own shop, Seller Center and the Partner API are the right tools. Subscr
 ## Endpoints used
 
 - [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/) `tiktok.shop.products.search`: $0.005 per call · about 30 products per page
-- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) `tiktok.shop.products.get`: $0.0035 per call
+- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) `tiktok.shop.products.get`: $0.005 per call
 - [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/) `tiktok.shop.products.reviews.list`: $0.005 per call · about 20 reviews per page
 
 ## More about TikTok

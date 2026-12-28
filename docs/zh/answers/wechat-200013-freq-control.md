@@ -4,7 +4,7 @@
 
 > 200013（freq control）是微信对你登录的公众号后台账号限流。为什么会触发、怎么不靠自己的账号抓取公众号文章，以及批量回溯的费用。
 
-**简短回答：**200013 是微信对你工具所用的公众号后台账号限流，放慢速度或轮换账号只能推迟它。改用 API key 抓取，你自己的账号就不在请求链路里了：okdata 的公众号历史文章每页 10 篇，每页 $0.022，回溯 40 个号、每个 300 篇共 1,200 次调用，$26.40。
+**简短回答：**200013 是微信对你工具所用的公众号后台账号限流，放慢速度或轮换账号只能推迟它。改用 API key 抓取，你自己的账号就不在请求链路里了：okdata 的公众号历史文章每页 10 篇，每页 $0.028，回溯 40 个号、每个 300 篇共 1,200 次调用，$33.60。
 
 开始回溯 40 个公众号的历史文章，前二十分钟一切正常，然后每个请求都回 `ret=200013, freq control`，接下来到第二天都动不了。真正管用的办法，是别再用你自己的微信账号发这些请求。用[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)接口按页拉每个号的文章，只需要 API key，你这边没有后台登录，也就没有账号可被限流。
 
@@ -50,9 +50,9 @@ def history(gh):
 
 | 任务 | 调用次数 | 费用 |
 |---|---|---|
-| 1 个号，300 篇，只要列表 | 30 | $0.66 |
-| 40 个号，每个 300 篇，只要列表 | 1,200 | $26.40 |
-| 同上，再取其中 2,000 篇全文 | 1,200 + 2,000 | $70.40 |
+| 1 个号，300 篇，只要列表 | 30 | $0.84 |
+| 40 个号，每个 300 篇，只要列表 | 1,200 | $33.60 |
+| 同上，再取其中 2,000 篇全文 | 1,200 + 2,000 | $77.60 |
 
 请求到了平台的调用，出错也照常计费，上面脚本会重试的繁忙和超时也算，每重试一次就是一次新的调用。全文用[公众号文章详情](/zh/apis/wechat_mp/articles/get/)取。
 
@@ -60,7 +60,7 @@ def history(gh):
 
 - 每个 key 有自己的限速。超了会返回 `rate_limited` 并告诉你等几秒，响应头 `X-RateLimit-Remaining` 能看出还剩多少余量。全部错误码见[错误说明](/zh/docs/errors/)。
 - 平台繁忙时返回 `busy`，请求到了平台的照常计一次费，稍后重试即可。
-- 只能拿到公开文章。历史文章列表里一般不带阅读数和点赞数，要的话用[公众号文章互动数据](/zh/apis/wechat_mp/articles/metrics/)逐篇查，每篇 $0.035。
+- 只能拿到公开文章。历史文章列表里一般不带阅读数和点赞数，要的话用[公众号文章互动数据](/zh/apis/wechat_mp/articles/metrics/)逐篇查，每篇 $0.045。
 
 ## 想继续自己抓的话
 
@@ -68,9 +68,9 @@ def history(gh):
 
 ## 用到的接口
 
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`：$0.022/次
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.035/次
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.045/次
 
 ## 更多微信公众号内容
 
@@ -82,12 +82,12 @@ def history(gh):
 - [公众号次条、第三条以后的文章，阅读比头条少多少？（2026 实测）](https://okdata.online/zh/answers/wechat-headline-vs-secondary-article-reads/)
 - [怎么不登录导出一个公众号的全部历史文章？](https://okdata.online/zh/answers/export-wechat-official-account-articles/)
 - [怎么监控竞品公众号每天发了什么？](https://okdata.online/zh/answers/monitor-competitor-wechat-official-accounts/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 - [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [公众号文章和阅读数接口有哪些？官方接口、第三方 API、开源工具、数据平台 4 类方案怎么选（2026）](https://okdata.online/zh/compare/wechat-article-data-apis/)
 - [获取微信公众号数据的几种办法：官方接口、RSS 桥接和数据接口](https://okdata.online/zh/compare/wechat-official-account-data-apis/)
-- [账号作品列表接口](https://okdata.online/zh/roles/accounts-posts-list/)
 
 ## 资料来源
 

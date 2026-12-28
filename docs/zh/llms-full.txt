@@ -1,8 +1,8 @@
 # okdata：全部接口
 
-> 全部 1267 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 1393 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
-接口目录 16c4746ecf8d51d2，价目表 13baaa852e945dbc。 English: https://okdata.online/llms-full.txt
+接口目录 274b67da605447ac，价目表 d634d425f018f9a5。 English: https://okdata.online/llms-full.txt
 
 ## 抖音
 
@@ -17,7 +17,7 @@
 - [抖音评论回复](https://okdata.online/zh/apis/douyin/comments/replies/list.md) `GET /v1/douyin/list/comment_replies` $0.0025/次 · 每页约 20 条评论。按一级评论 ID 和所在视频 ID 取评论下的回复，一页一页取：内容、回复者、点赞、发布时间和 IP 属地。评论不存在时和没有回复一样，返回空结果，不报 404。
 - [抖音话题视频](https://okdata.online/zh/apis/douyin/hashtags/videos/list.md) `GET /v1/douyin/list/hashtag_videos` $0.0025/次 · 每页约 10 条视频。按话题 ID 取带这个话题的视频，可按抖音综合排序、最多点赞或最新发布：文案、作者、点赞、评论、分享、收藏和发布时间。
 - [抖音账号搜索](https://okdata.online/zh/apis/douyin/users/search.md) `GET /v1/douyin/search/users` $0.0025/次 · 每页约 30 个账号。按关键词找抖音账号，每页约 30 个：账号 ID（douyin.users.get 用的 sec_uid）、名称、头像、粉丝数、作品数和获赞总数。这里没有简介和认证，账号信息接口里有。
-- [抖音视频播放量](https://okdata.online/zh/apis/douyin/videos/metrics.md) `GET /v1/douyin/metrics/video` $0.0025/次。按 ID 或链接取一条视频此刻的数字：播放、点赞和分享。播放数是抖音多数接口不给的。不返回视频的其他信息；published_at 由视频 ID 推出（误差在一分钟内）。
+- [抖音视频播放量](https://okdata.online/zh/apis/douyin/videos/metrics.md) `GET /v1/douyin/metrics/video` $0.0025/次。按 ID 或链接取一条视频此刻的数字：播放、点赞和分享（偶尔不含分享数，这时 meta.unavailable 会注明）。播放数是抖音多数接口不给的。不返回视频的其他信息；published_at 由视频 ID 推出（误差在一分钟内）。
 - [抖音相关视频](https://okdata.online/zh/apis/douyin/videos/related.md) `GET /v1/douyin/related/videos` $0.0025/次 · 每页约 10 条视频。按视频 ID 取抖音在这条视频旁推荐的相关视频，一次约 10 条：文案、作者、点赞、评论、分享和收藏。推荐每次可能不同；不存在的视频 ID 也会得到一批无关的推荐。
 - [抖音视频榜](https://okdata.online/zh/apis/douyin/videos/trending.md) `GET /v1/douyin/trending/videos` $0.0025/次 · 每页约 9 条视频。抖音近 24 小时的视频榜之一：低粉爆款、高点赞率、高完播率、高涨粉率或视频总榜。每条带文案、播放、点赞、作者名称和粉丝数，以及这条视频带来的新粉丝。
 - [抖音搜索框联想词](https://okdata.online/zh/apis/douyin/keywords/related.md) `GET /v1/douyin/related/keywords` $0.022/次 · 每页约 10 条结果。在抖音搜索框输入一个词时下拉给出的联想词（自动补全），按抖音列出的顺序，一次约 10 个。只有词和名次，没有指数。没有联想词时返回空列表。
@@ -35,7 +35,7 @@
 - [抖音星图达人资料](https://okdata.online/zh/apis/douyin/xingtu/creators/get.md) `GET /v1/douyin/get/xingtu_creator` $0.005/次。按星图达人 ID 取这位抖音达人在星图上的资料：昵称、头像、所在地、性别、粉丝数和内容类目。取一个时带抖音账号 ID（sec_uid）、抖音号、签约机构和内容标签；一次取多个（最多 50 个）时改为带植入和定制视频报价、预期 CPM（元）和预估播放量。
 - [抖音星图达人粉丝画像](https://okdata.online/zh/apis/douyin/xingtu/creators/audience/get.md) `GET /v1/douyin/get/xingtu_creator_audience` $0.005/次。按星图达人 ID 取这位抖音达人的粉丝画像：性别、年龄、省份、城市（前十）、城市等级、兴趣、手机品牌、八大人群、消费品类和客单价各段的人数和占比，以及星图最近一次统计的时间。占比是这一段的人数除以所列各段的合计。
 - [抖音星图达人传播数据](https://okdata.online/zh/apis/douyin/xingtu/creators/metrics.md) `GET /v1/douyin/metrics/xingtu_creator` $0.005/次。按星图达人 ID 取这位抖音达人近 30 天或 90 天视频的传播数据：视频数、播放中位数、平均点赞评论分享、互动率和完播率及其排名，以及预期千次播放成本和单次互动成本（元）。数据算的是全部视频，星图不单给商单视频的数。
-- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list.md) `GET /v1/douyin/list/xingtu_creator_videos` $0.005/次 · 每页约 20 条视频。按星图达人 ID 取这位抖音达人的视频，从新到旧，每页 20 条，带星图给的数据：播放、点赞、评论、完播率、互动率和时长。商单和日常视频混在一起，不做标注。达人不存在时和没有作品一样，返回空结果。
+- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list.md) `GET /v1/douyin/list/xingtu_creator_videos` $0.009/次 · 每页约 20 条视频。按星图达人 ID 取这位抖音达人的视频，从新到旧，每页 20 条，带星图给的数据：播放、点赞、评论、完播率、互动率和时长。商单和日常视频混在一起，不做标注。达人不存在时和没有作品一样，返回空结果。
 - [抖音星图达人内容热词](https://okdata.online/zh/apis/douyin/xingtu/creators/keywords/get.md) `GET /v1/douyin/get/xingtu_creator_keyword` $0.0025/次。按星图达人 ID 取星图从这位抖音达人少量近期视频里提出的词，最多约 20 个，每个带出现次数（通常是个位数）。这些词常只来自一两条视频，可能是商单，不代表达人的整体内容；看内容方向请用内容分布接口。
 - [抖音星图达人星图指数](https://okdata.online/zh/apis/douyin/xingtu/creators/scores/get.md) `GET /v1/douyin/get/xingtu_creator_score` $0.009/次。按星图达人 ID 取星图给这位抖音达人的六项指数：星图指数（综合）和传播、种草、转化、合作、性价比五个分项，每项带得分、同类达人平均分、名次和名次所在的前百分比。
 - [抖音星图达人内容分布](https://okdata.online/zh/apis/douyin/xingtu/creators/content_mix/get.md) `GET /v1/douyin/get/xingtu_creator_content_mix` $0.005/次。按星图达人 ID 取这位抖音达人近期视频的内容分类：每一类的视频数和占比，用来看达人的内容是否集中在某个品类。
@@ -50,15 +50,16 @@
 - [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get.md) `GET /v1/douyin/live/rooms/get` $0.0025/次。按直播间号或 live.douyin.com 链接取抖音直播间此刻的情况：是否在播、标题、主播、开播时间、当前在线人数、累计观看人数、点赞数、小黄车里的商品数和封面。没在播的直播间返回 status 为 offline。
 - [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get.md) `GET /v1/douyin/live/users/get` $0.005/次。按账号 ID（sec_uid）或主页链接查抖音账号此刻是否在直播。在播时带直播间号和链接、标题、开播时间、当前在线和累计观看人数、封面；点赞和小黄车商品数在 douyin.live.rooms.get 里。没在播时返回 status 为 offline 和账号信息。
 - [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending.md) `GET /v1/douyin/live/streamers/trending` $0.007/次 · 每页约 100 条结果。星图发布的抖音直播达人榜，可选最新一期的日榜、周榜或月榜，每榜 100 位：按商品类目的带货榜（销售额和 GPM 区间、带货商品数）、娱乐和游戏主播的头部榜（场次、场均观看、互动率），以及涨粉最快的黑马榜（涨粉数）。每位带名次、昵称、头像、粉丝数和星图达人 ID（可传给 douyin.xingtu.creators.get）。
-- [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics.md) `GET /v1/douyin/live/streamers/metrics` $0.045/次。按星图达人 ID 取这位抖音主播近 30 天或 90 天的直播数据：直播场次，以及平均每场的观看次数、观看人数、平均和最高同时在线、观众停留秒数和互动率；带货的还有场均销售额和 GPM 区间、所卖商品的平均价格和商品数。可以只看带货、游戏或其他类型的场次。
+- [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics.md) `GET /v1/douyin/live/streamers/metrics` $0.06/次。按星图达人 ID 取这位抖音主播近 30 天或 90 天的直播数据：直播场次，以及平均每场的观看次数、观看人数、平均和最高同时在线、观众停留秒数和互动率；带货的还有场均销售额和 GPM 区间、所卖商品的平均价格和商品数。可以只看带货、游戏或其他类型的场次。
 - [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search.md) `GET /v1/douyin/image_posts/search` $0.045/次 · 每页约 10 条帖子。按关键词搜抖音图文（多图轮播）：文案、全部图片、点赞、评论、分享和收藏、作者和话题。视频搜索不含这类内容。
+- [抖音直播搜索](https://okdata.online/zh/apis/douyin/live/rooms/search.md) `GET /v1/douyin/live/rooms/search` $0.075/次 · 每页约 10 条结果。按关键词找抖音正在直播的直播间，每页 10 个，可一页页翻：宽泛的关键词有几十个，最多约 85 到 90 个。不能按城市筛选：把城市写进关键词（如 成都 露营），主播显示城市时 ext.host_city 里有。每个直播间带标题、链接、封面、在结果中的名次、开播时间、当前在线人数、累计观看人数和点赞数，以及主播的昵称、sec_uid（host.id，可用于 douyin.live.users.get，它会给出直播间号）、抖音号（host.username）和粉丝数；ext 里有场次 ID、主播的数字用户 ID，以及是否在卖货（开了购物车）。不含直播间号本身（id 为空）。某页不满 10 个不代表到底。
 - [抖音视频转文字](https://okdata.online/zh/apis/douyin/videos/transcript/get.md) `GET /v1/douyin/get/video_transcript` $0.06/次。按视频 ID 或分享链接取抖音视频里说的话：全文和带时间的分段，由语音识别从视频声音转写。支持 30 分钟以内的视频，更长的会被拒绝。同一个视频再次查询直接返回已转好的文字。
 - [抖音图文作品图片取文字](https://okdata.online/zh/apis/douyin/notes/text/get.md) `GET /v1/douyin/notes/text/get` $0.009/次。按作品 ID 读出抖音图文作品图片上的文字：每张图的文字（最多前 18 张）和合并后的全文，由文字识别读取，附作品自带的文案。同一个作品再次查询直接返回已读好的文字。
 - [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get.md) `GET /v1/douyin/videos/screen_text/get` $0.016/次。按视频 ID 读出抖音视频画面上出现的文字：烧录字幕、花字和标题，从画面中抽帧读取（每 2 秒一帧；更长的视频均匀取 60 帧），带出现时间，重复的合并。说的话请用 douyin.videos.transcript.get。再次查询直接返回已读好的文字。
 - [抖音话题搜索](https://okdata.online/zh/apis/douyin/hashtags/search.md) `GET /v1/douyin/search/hashtags` $0.022/次 · 每页约 20 条结果。按关键词搜抖音 #话题#，每页约 20 个：话题 ID（douyin.hashtags.videos.list 直接用）、名称、简介、播放量和参与人数。
 - [抖音音乐搜索](https://okdata.online/zh/apis/douyin/music/search.md) `GET /v1/douyin/search/music` $0.022/次 · 每页约 10 条结果。按关键词搜抖音视频用的音乐和原声，每页约 10 首：音乐 ID、标题、作者、时长、封面、音频地址和使用它的作品数。
 - [抖音音乐详情](https://okdata.online/zh/apis/douyin/music/get.md) `GET /v1/douyin/get/music` $0.0025/次。按音乐 ID 取一首抖音音乐或原声：标题、作者、专辑、时长、封面、音频地址、是否原声和使用它的作品数。
-- [抖音视频/图集文件地址](https://okdata.online/zh/apis/douyin/videos/media/get.md) `GET /v1/douyin/get/video_media` $0.0025/次。按作品 ID 或分享链接取抖音作品的文件地址：视频的各个清晰度（宽高、码率、大小；不需要 Referer 的 CDN 链接排在前面），视频自带的原声音频，或图集的全部图片，以及封面和时长。链接会过期，多数几小时内失效，请拿到后尽快下载。
+- [抖音视频/图集文件地址](https://okdata.online/zh/apis/douyin/videos/media/get.md) `GET /v1/douyin/get/video_media` $0.0025/次。按作品 ID 或分享链接取抖音作品的文件地址：视频的各个清晰度（宽高、码率、大小；不需要 Referer 的 CDN 链接排在前面），视频自带的原声音频，或图集的全部图片，以及封面和时长（时长可能为空）。链接会过期，多数几小时内失效，请拿到后尽快下载。
 - [抖音热点榜](https://okdata.online/zh/apis/douyin/hotspots/list.md) `GET /v1/douyin/hotspots/list` $0.0025/次 · 每页约 50 条榜单。抖音热点榜之一，每几分钟更新：热点总榜、上升热点榜、挑战热榜、近 24 小时搜索热榜、搜索飙升榜、热门内容词，或某个城市的热点榜。每条带排名、名称和热度（搜索类榜单为搜索量）。
 - [抖音话题热榜](https://okdata.online/zh/apis/douyin/hashtags/trending.md) `GET /v1/douyin/hashtags/trending` $0.0025/次 · 每页约 20 条结果。抖音近 24 小时话题热榜，按热度排，或（board=rising）上升最快的话题：话题 ID 和名称、总播放、投稿数、榜单热度值和平均每条播放。
 - [抖音热门账号榜](https://okdata.online/zh/apis/douyin/users/trending.md) `GET /v1/douyin/users/trending` $0.0025/次 · 每页约 20 个账号。抖音近 24 小时热门账号榜：账号 ID（douyin.users.get 用的 sec_uid）、名称、头像、粉丝、获赞总数和作品数，以及新增粉丝和新增点赞。
@@ -118,14 +119,14 @@
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search.md) `GET /v1/xiaohongshu/search/notes` $0.045/次 · 每页约 20 篇笔记。按关键词搜笔记，可按最新或最热，带图片和作者。
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get.md) `GET /v1/xiaohongshu/get/note` $0.045/次。一篇笔记的全文、全部图片（视频笔记只给封面，不含视频文件链接）、点赞、收藏和评论数。
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list.md) `GET /v1/xiaohongshu/list/note_comments` $0.045/次 · 每页约 10 条评论。笔记下的评论，带点赞和回复数。
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list.md) `GET /v1/xiaohongshu/list/note_comments` $0.06/次 · 每页约 10 条评论。笔记下的评论，带点赞和回复数。
 - [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get.md) `GET /v1/xiaohongshu/get/user` $0.022/次。博主的粉丝、获赞与收藏、笔记数和简介。
 - [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list.md) `GET /v1/xiaohongshu/list/user_notes` $0.035/次 · 每页约 20 篇笔记。博主发布的笔记，从新到旧。
 - [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list.md) `GET /v1/xiaohongshu/list/trends` $0.035/次 · 每页约 20 条榜单。小红书当前推荐给创作者的热点话题，带热度。
 - [小红书蒲公英达人搜索](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/search.md) `GET /v1/xiaohongshu/search/pgy_creators` $0.045/次 · 每页约 20 位达人。在小红书官方达人广场「蒲公英」按笔记内容或昵称找达人，可按粉丝数和笔记类型筛选，按粉丝、互动、阅读或报价排序。返回粉丝数、日常笔记阅读和互动中位数、内容类目，以及图文和视频笔记报价（元）。
 - [小红书蒲公英达人详情](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/get.md) `GET /v1/xiaohongshu/get/pgy_creator` $0.045/次。达人在蒲公英上的资料：粉丝数、获赞与收藏、阅读和互动中位数、内容和特色标签，以及图文和视频笔记的报价（元）和是否开放接单。
-- [小红书商城商品搜索](https://okdata.online/zh/apis/xiaohongshu/shop/products/search.md) `GET /v1/xiaohongshu/search/shop_products` $0.022/次 · 每页约 20 个商品。按关键词搜小红书商城商品：标题、现价和原价（元）、图片和店铺。销量不以数字显示。
-- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list.md) `GET /v1/xiaohongshu/list/shop_product_reviews` $0.022/次 · 每页约 12 条评价。小红书商城商品买家评价的第一页：星级、内容、购买的款式、晒图和点赞数。App 不提供后续页。
+- [小红书商城商品搜索](https://okdata.online/zh/apis/xiaohongshu/shop/products/search.md) `GET /v1/xiaohongshu/search/shop_products` $0.022/次 · 每页约 20 个商品。按关键词搜小红书商城商品，每页最多 20 件：标题、现价和原价（元）、图片、已售件数和店铺。部分页面没有已售件数。某页不满 20 件不代表到底。
+- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list.md) `GET /v1/xiaohongshu/list/shop_product_reviews` $0.022/次 · 每页约 20 条评价。小红书商城商品的买家评价，每页最多 20 条：星级、内容、购买的款式、晒图、点赞数和发布日期；ext 里有买家给服务和物流的评分以及评价标签（有则给出）。部分情况只有第一页。
 - [小红书图片搜索](https://okdata.online/zh/apis/xiaohongshu/images/search.md) `GET /v1/xiaohongshu/search/images` $0.022/次 · 每页约 20 条帖子。按关键词搜图片，每条是一张图片和它所在的笔记：原图、笔记标题、正文、作者、点赞、评论和收藏。这里没有分享数，笔记详情里有。
 - [小红书评论回复](https://okdata.online/zh/apis/xiaohongshu/comments/replies/list.md) `GET /v1/xiaohongshu/list/comment_replies` $0.035/次 · 每页约 5 条评论。按一级评论 ID 和所在笔记 ID 取评论下的回复：内容、回复者、点赞和发布时间。评论不存在时和没有回复一样，返回空结果。
 - [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list.md) `GET /v1/xiaohongshu/list/topic_notes` $0.035/次 · 每页约 10 篇笔记。话题（标签）页下最热的笔记，一次约 10 篇：标题、正文、作者、点赞、评论、收藏、分享、图片和话题标签。
@@ -164,17 +165,13 @@
 ## 微信公众号
 
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search.md) `GET /v1/wechat_mp/search/accounts` $0.064/条 · 每次最多 $0.64。按名称或关键词找公众号，返回原始 ID（gh_…）。按返回的账号数计费；余额不够一整页时，第一页按余额能付的条数返回。
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list.md) `GET /v1/wechat_mp/list/account_articles` $0.022/次 · 每页约 10 篇文章。公众号已发布的文章，从新到旧，不用扫码登录：默认是主页的“文章”栏，也可取“视频”或“贴图”栏。
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list.md) `GET /v1/wechat_mp/list/account_articles` $0.028/次 · 每页约 10 篇文章。公众号已发布的文章，从新到旧，不用扫码登录：默认是主页的“文章”栏，也可取“视频”或“贴图”栏。
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get.md) `GET /v1/wechat_mp/get/article` $0.022/次。文章全文（纯文本），带公众号和发布时间。
 - [公众号资料](https://okdata.online/zh/apis/wechat_mp/accounts/get.md) `GET /v1/wechat_mp/get/account` $0.022/次。按原始 ID 取公众号资料：名称、IP 属地、原创文章数、关联的视频号和是否被封禁。这里微信不给简介、头像和粉丝数。
 - [公众号文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list.md) `GET /v1/wechat_mp/list/article_comments` $0.035/次 · 每页约 20 条评论。按文章链接取公众号文章的精选评论：内容、评论者、点赞、回复数、发布时间、IP 属地和是否置顶。评论的 id 可传给 wechat_mp.comments.replies.list 取回复。
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics.md) `GET /v1/wechat_mp/metrics/article` $0.035/次。按文章链接取这篇文章此刻的数字：阅读、点赞、在看（view=full 时见 ext.recommends）、分享、收藏和评论。只有数字：标题和正文用 wechat_mp.articles.get 取。
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics.md) `GET /v1/wechat_mp/metrics/article` $0.045/次。按文章链接取这篇文章此刻的数字：阅读、点赞、在看（view=full 时见 ext.recommends）、分享和评论。一般不含收藏数：这时没有 metrics.favorites，meta.unavailable 会注明；收藏数用 wechat_mp.articles.full.get 取。只有数字：标题和正文用 wechat_mp.articles.get 取。
 - [公众号评论回复](https://okdata.online/zh/apis/wechat_mp/comments/replies/list.md) `GET /v1/wechat_mp/list/comment_replies` $0.035/次 · 每页约 3 条评论。按评论 ID 和文章链接取公众号文章一条评论下面的回复：内容、回复者、点赞、发布时间和 IP 属地。只返回第一批，不翻页。
 - [公众号主体信息](https://okdata.online/zh/apis/wechat_mp/accounts/owner/get.md) `GET /v1/wechat_mp/get/account_owner` $0.19/次。按原始 ID 取公众号背后的主体：公司、机构或个人的名称、类型、登记证照号码和国家或地区，认证状态、认证类型和日期，公众号注册日期，以及授权过的第三方服务商。
-- [互选公众号达人搜索](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/search.md) `GET /v1/wechat_mp/huxuan/creators/search` $0.19/次 · 每页约 30 位达人。在腾讯互选里按关键词和粉丝范围搜公众号：粉丝量级、近 30 天平均阅读、点赞和评论，以及报价（元）。
-- [互选公众号达人详情](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/get.md) `GET /v1/wechat_mp/huxuan/creators/get` $0.095/次。腾讯互选里一个公众号给广告主看的资料：粉丝、类目、阅读数据和报价。
-- [互选公众号文章](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/articles/list.md) `GET /v1/wechat_mp/huxuan/creators/articles/list` $0.19/次 · 每页约 20 篇文章。互选公众号在一段日期内的文章，可选全部或互选订单，可按标题关键词：标题、链接、时间、阅读、点赞和转发。
-- [互选公众号文章详情](https://okdata.online/zh/apis/wechat_mp/huxuan/articles/get.md) `GET /v1/wechat_mp/huxuan/articles/get` $0.095/次。按文章 ID 取腾讯互选里一篇公众号文章：标题、链接、时间、阅读、点赞和转发。
 - [公众号文章详情（含阅读数）](https://okdata.online/zh/apis/wechat_mp/articles/full/get.md) `GET /v1/wechat_mp/get/article_full` $0.075/次。按文章长链接一次取文章和数据：标题、全文、HTML（ext.html）、公众号、发布时间、封面和图片，以及阅读、点赞、在看（view=full 时见 ext.recommends）、分享、收藏和评论数。相当于 wechat_mp.articles.get 加 wechat_mp.articles.metrics 一次拿到。
 - [公众号热门文章榜](https://okdata.online/zh/apis/wechat_mp/articles/trending.md) `GET /v1/wechat_mp/trending/articles` $0.075/次 · 每页约 50 篇文章。近三天公众号热门文章榜，每天更新，每页 50 篇，按名次：标题、链接、公众号、发布时间、阅读数（10万+ 记为 100001）、点赞、在看、转发、评论、热度和分类。ext.board_date 是榜单日期；翻页时日期变了请从第一页重新取。
 - [公众号绑定的视频号](https://okdata.online/zh/apis/wechat_mp/accounts/channel/get.md) `GET /v1/wechat_mp/get/account_channel` $0.38/次。按原始 ID（gh_ 开头）或公众号任一篇文章的链接，取这个公众号绑定的视频号：视频号 ID（v2_…@finder，视频号相关接口都用它）和名称；ext 里是公众号本身的原始 ID、名称、头像、简介和 IP 属地。没有绑定视频号的公众号返回 not_found。
@@ -238,6 +235,18 @@
 - [B 站番剧更新时间表](https://okdata.online/zh/apis/bilibili/bangumi/schedule/list.md) `GET /v1/bilibili/list/bangumi_schedule` $0.095/次 · 每页约 50 条结果。B 站番剧更新时间表，一次最多 50 条：从 6 天前到 6 天后的 13 天，或只看今天（北京时间）。每条是一部番剧（季 ID ss…、链接、标题、封面），ext 里是这次更新的分集：分集 ID（ep…）、第几话、更新时间和日期、星期几，以及是否今天更新、是否已放出、是否推迟。
 - [B 站漫画榜](https://okdata.online/zh/apis/bilibili/manga/trending.md) `GET /v1/bilibili/trending/manga` $0.095/次 · 每页约 50 条结果。B 站漫画的一个榜单，一次最多 50 部：新作（默认）、国漫、日漫、免费、飙升、畅销或完结。每部带排名、ID（mc…）、标题、链接、封面、简介和风格（genres）；ext 里有作者（按页面所列，含出版方）、标签、上期排名、追漫人数、话数、最新一话，以及是否完结、是否等就免费。
 - [B 站话题动态](https://okdata.online/zh/apis/bilibili/topics/posts/list.md) `GET /v1/bilibili/list/topic_posts` $0.06/次 · 每页约 20 条帖子。B 站某个话题下的动态，按最新排或只看 B 站选出的热门，每页约 20 条：视频、图文、文字和转发动态，每条带文字、图片或视频（BV 号、标题、时长）、时间、发布者、点赞、评论和转发数。小话题的热门可能为空；某页不满 20 条不代表到底。
+- [B站排行榜](https://okdata.online/zh/apis/bilibili/videos/ranking/list.md) `GET /v1/bilibili/list/video_ranking` $0.016/次 · 每页约 100 条帖子。B站排行榜：全站或某个分区的前 100 个视频，可看全部稿件、原创或新人榜，按 B站的顺序：标题、简介、UP 主、时长、播放、评论、弹幕和收藏数，以及点赞、投币和分享；ext 里有排名、aid 和 cid，以及 UP 主的 IP 属地。B站按视频近期的数据综合排出，一天内会更新。
+- [B站分区视频](https://okdata.online/zh/apis/bilibili/categories/videos/list.md) `GET /v1/bilibili/list/category_videos` $0.028/次 · 每页约 50 条视频。B站某个子分区在一段日期内发布的视频，每页 50 个：不填 since 或 until 时为最近 7 天，可按播放最多（默认）、最新、收藏、弹幕或评论最多排。每个带标题、简介、UP 主、时长、播放、评论、弹幕和收藏数；ext 里有在列表中的名次和该分区的视频总数。不含点赞数。某页不满 50 个不代表到底。
+- [B站正在直播的直播间](https://okdata.online/zh/apis/bilibili/live/rooms/list.md) `GET /v1/bilibili/list/live_rooms` $0.028/次 · 每页约 30 条结果。B站正在直播的直播间，每页 30 个，默认人气最高的在前，也可按最近开播排，可看全站、某个大区或某个子分区：房间号、链接、标题、封面、主播昵称、ID 和头像、分区、在本页的名次（rank）和 B站的人气值（metrics.heat，不是在线人数）；ext 里有大区和分区编号、直播画面截图。某页不满 30 个不代表到底。
+- [B站话题搜索](https://okdata.online/zh/apis/bilibili/topics/search.md) `GET /v1/bilibili/search/topics` $0.06/次 · 每页约 20 条结果。按关键词搜 B站话题，最多 20 个：话题 ID、名称、简介、链接和浏览量，ext 里有讨论数。B站的匹配比较宽，请核对名称。单个话题见 bilibili.get.topic，话题下的动态见 bilibili.list.topic_posts。
+- [B站话题详情](https://okdata.online/zh/apis/bilibili/topics/get.md) `GET /v1/bilibili/get/topic` $0.0025/次。按话题 ID 或链接取一个 B站话题：名称、简介、浏览量和动态数；ext 里有讨论数、点赞、收藏、分享、创建时间和封面。
+- [B站搜索联想词](https://okdata.online/zh/apis/bilibili/keywords/related.md) `GET /v1/bilibili/related/keywords` $0.0025/次 · 每页约 10 条结果。B站搜索框对已输入内容给出的联想词，最多 10 个，按 B站的顺序。
+- [B站会员购演出和展览](https://okdata.online/zh/apis/bilibili/events/list.md) `GET /v1/bilibili/list/events` $0.028/次 · 每页约 16 条结果。B站会员购上的前 16 场活动，按会员购的顺序，可看全国或某个城市、省份：演出、漫展和展览，或主题店等本地活动。每场带 ID、链接、名称、场馆和城市、开始时间、封面和想看人数（interested）；ext 里有类别、区县、页面显示的日期、售票状态和起止时间，以及最低和最高票价（元）。票档和详细地址见 bilibili.get.event。
+- [B站会员购活动场次和票档](https://okdata.online/zh/apis/bilibili/events/get.md) `GET /v1/bilibili/get/event` $0.0025/次。按活动 ID 或链接取会员购上的一场活动：名称、场馆、地址和城市、开始和结束时间、封面和想看人数；ext 里有每个场次的全部票档，带票价（元）、售票状态和起止时间，以及最低和最高票价、售票时间段。没有列出票档的活动（如已取消的），ext 里没有票档。
+- [B 站番剧分集列表](https://okdata.online/zh/apis/bilibili/bangumi/episodes/list.md) `GET /v1/bilibili/list/bangumi_episodes` $0.028/次 · 每页约 20 条帖子。按季 ID（ss…）或链接取 B 站一部番剧、电影或剧集这一季的全部分集，再长的剧也一次返回：每集的分集 ID（ep…，可用于 bilibili.list.episode_comments）、链接、标题（如 第1话 各自的誓言）、封面和上线时间；ext 里有在列表中的序号、集数和分集标题、BV 号、aid 和 cid、b23.tv 短链、时长、角标（如 会员）和是否会员专享，所属季的 ID、media ID 和标题，以及 B 站写法的全季播放量（如 已观看1.7亿次，每集都一样）。scope 为 all 时还带预告片和花絮，各自带所属栏目（ext.section，如 PV）。不存在的季返回空。
+- [B 站番剧影视片库](https://okdata.online/zh/apis/bilibili/bangumi/library/list.md) `GET /v1/bilibili/list/bangumi_library` $0.045/次 · 每页约 20 条结果。浏览 B 站片库：番剧（默认）、国创、电影、电视剧、纪录片或综艺，每页 20 部，可一页页翻；可按追番最多（默认）、播放最多、评分最高、最新上线（按上线日期）或最近更新排，也可反过来排（追番最少、播放最少、最早上线、最久未更新；评分最高没有反向）。每部带季 ID（ss…）、链接、标题、类型、封面，有评分时带 10 分制评分；ext 里有 media ID（可用于 bilibili.list.all_bangumi_reviews）、标题下的一句话、所选排序对应的 B 站数字（sort_label，如 554.2万追番、2.2亿次播放）、最新一集或上映信息（如 全11话、2022年6月30日上映）、是否完结、角标（如 大会员、独家）、是否会员专享、第一集的分集 ID（ep…）和片库里的总部数。某页不满 20 部不代表到底。
+- [B 站番剧影视热门榜](https://okdata.online/zh/apis/bilibili/bangumi/ranking/list.md) `GET /v1/bilibili/list/bangumi_ranking` $0.095/次 · 每页约 100 条结果。B 站热门榜之一，一次返回整个榜单：番剧（默认，约 100 部）、国创、电影、纪录片或电视剧（各 45 到 50 部），按最近 3 天（默认）或 7 天统计。每部带名次、季 ID（ss…，可用于 bilibili.get.bangumi 和 bilibili.list.bangumi_episodes）、链接、标题、封面和 10 分制评分（评分人数不够时没有）；ext 里有播放量、追番数、整个系列的追番数、弹幕数、最新一集（如 更新至第1284话）、角标、是否会员专享和横版封面。
+- [B 站番剧全部点评](https://okdata.online/zh/apis/bilibili/bangumi/reviews/all/list.md) `GET /v1/bilibili/list/all_bangumi_reviews` $0.022/次 · 每页约 20 条评价。按 media ID（md…）取 B 站某部番剧、电影或剧集的全部短评或长评，每页 20 条，可一直翻到最后一条，按最热（默认）或最新排。每条带内容、星级（rating，1 到 5；ext.score 是 B 站的 10 分制分数）、时间和点赞数；ext 里有短评或长评、长评标题、看到第几话（如 看到第12话）和回复数。不含点评人。bilibili.list.bangumi_reviews 只给作品页上展示的 3 条短评和 3 条长评（带总数），这个接口给全部。没人点评的作品返回空。某页不满 20 条不代表到底。
 
 ## 微博
 
@@ -267,6 +276,23 @@
 - [微博相似搜索词](https://okdata.online/zh/apis/weibo/keywords/related.md) `GET /v1/weibo/related/keywords` $0.0025/次 · 每页约 50 条结果。按关键词取微博推荐的相似搜索词，最多约 50 个，按微博给的顺序，每个带排名和微博给它的分值（ext.score）。
 - [微博图片搜索](https://okdata.online/zh/apis/weibo/images/search.md) `GET /v1/weibo/search/images` $0.0025/次 · 每页约 20 条结果。按关键词搜微博帖子里的图片，每页约 20 张，按微博的排序：原图、缩略图、所在帖子，标题是帖子第一行；ext 里有帖子 ID、作者昵称和 UID，以及发布时间。
 - [微博用户相册](https://okdata.online/zh/apis/weibo/users/photos/list.md) `GET /v1/weibo/list/user_photos` $0.0025/次 · 每页约 20 条结果。按 UID 取微博用户相册里的图片，每页约 20 张，按相册顺序：原图和所在帖子（ext.post_id）。
+- [微博视频搜索](https://okdata.online/zh/apis/weibo/videos/search.md) `GET /v1/weibo/search/videos` $0.0025/次 · 每页约 10 条视频。按关键词搜带视频的微博，每页 10 条：默认看热门，也可以看全部。每条带微博 ID、链接、正文、发布时间、作者昵称和头像，以及点赞、评论和转发数；ext 里有发布来源。
+- [微博视频频道](https://okdata.online/zh/apis/weibo/videos/channels/list.md) `GET /v1/weibo/list/video_channels` $0.007/次 · 每页约 95 条结果。微博视频站的频道，一次返回 17 个（美食、游戏、音乐、体育……），每个后面跟着它的子频道，共 95 条：ID（作为 id 传给 weibo.list.channel_videos）、名称（label）、分组（频道或子频道），子频道还带所属频道的名称（parent）。
+- [微博视频频道的视频](https://okdata.online/zh/apis/weibo/channels/videos/list.md) `GET /v1/weibo/list/channel_videos` $0.0025/次 · 每页约 20 条视频。按 weibo.list.video_channels 返回的 ID 取微博视频站某个频道或子频道的视频：最热（频道的默认，每页约 12 条）或最新（每页最多 20 条；子频道只有最新）。每条有链接、正文（有的话）、发布时间、作者昵称和头像、播放数（metrics.views，超过 1 万时微博给的是约数，原文在 ext.views_label）、时长和封面。不含作者 UID、点赞、评论、转发和视频文件：把 id 传给 weibo.get.post 取互动数，传给 weibo.get.post_media 取视频文件。一页不满 20 条不代表到底。
+- [微博用户的音频](https://okdata.online/zh/apis/weibo/users/audios/list.md) `GET /v1/weibo/list/user_audios` $0.0025/次 · 每页约 20 条帖子。按 UID 取微博账号发的音频（播客和其他有声内容），从新到旧，每页最多 20 条：节目标题（title）、微博正文、发布时间、点赞、评论、转发和播放数（metrics.views）；ext 里有 MP3 链接（audio_url，约 1 小时内有效，过期再调一次拿新的）、时长、封面、微博生成的 AI 摘要和章节（含起止秒数，有的话）以及所属节目名（series）。长微博是截短的（ext.text_truncated 标明），全文用 weibo.get.post 取。没有音频的账号返回空列表。一页不满 20 条不代表到底。
+- [微博账号的超话](https://okdata.online/zh/apis/weibo/users/super_topic/get.md) `GET /v1/weibo/get/user_super_topic` $0.0025/次。按 UID 取关于某个微博账号的超话（粉丝社区），不是这个账号关注的超话：超话 ID、名称、主页链接、简介、图标和粉丝数（metrics.members，微博给的是约数，原文在 ext.members_label）；ext 里有最多 2 条精华微博和约 7 条热门微博，含正文、作者、发布时间、点赞、评论和转发。粉丝只给人数，不列出名单。没有超话的账号返回未找到（not_found）。
+- [微博正在直播的直播间](https://okdata.online/zh/apis/weibo/live/rooms/list.md) `GET /v1/weibo/list/live_rooms` $0.06/次 · 每页约 50 条结果。微博此刻推荐的直播间，约 50 个，从新到旧一次返回：是微博自己挑的，不是所有正在播的直播间。每个有直播间 ID（作为 id 传给 weibo.get.live_room 取标题、观看量和直播流地址）、链接、封面以及主播昵称和 UID。
+- [微博直播间](https://okdata.online/zh/apis/weibo/live/rooms/get.md) `GET /v1/weibo/get/live_room` $0.035/次。按直播间 ID（weibo.list.live_rooms 返回的）或链接取一个微博直播间：标题、封面、是否在播（status；微博自己的状态 scheduled 未开始、live 直播中、ended 已结束在 ext.state）、开播和结束时间（未开始的给预告时间，在 ext.scheduled_at）、开播以来的累计观看量（metrics.total_viewers，不是此刻在看的人数）、点赞数，以及主播昵称、UID、头像、粉丝数和是否认证；ext 里有评论数、转发数、发这场直播的微博、画面尺寸，直播中有直播流地址（FLV 和 HLS），结束后主播保留了回放时有回放地址（HLS）。
+- [微博头条文章](https://okdata.online/zh/apis/weibo/articles/get.md) `GET /v1/weibo/get/article` $0.035/次。按 22 位文章 ID（2309 开头）或链接取一篇微博头条文章，比如 weibo.list.user_articles 结果里的 ext.article_url：标题、全文（HTML 在 ext.html）、图片（封面在前）、阅读数（metrics.views，超过 10 万时微博给的是约数，原文在 ext.views_label）、发布时间，以及发文账号的昵称、UID、头像、粉丝数和是否认证；ext 里有文中的链接和发这篇文章的那条微博（post_id 和 post_url：点赞、评论、转发属于那条微博，用 weibo.get.post 取）。仅粉丝可见或付费的文章，正文停在未登录读者看到的地方（ext.text_truncated 标明，ext.followers_only 或 ext.paid 说明原因）。
+- [微博今日热搜](https://okdata.online/zh/apis/weibo/trends/today/list.md) `GET /v1/weibo/list/today_trends` $0.0025/次 · 每页约 50 条榜单。微博「今日热搜」页上的 50 条热搜，已经下榜的也在内，按页面的顺序：排名、热搜词、热度和搜索链接；ext 里有上榜时间（listed_at）、微博的标签（如「热」，有的话），话题类热搜还有带 # 的搜索写法（query）。排名和热度是这张页面上的，不是此刻热搜榜上的；此刻的热搜榜见 weibo.list.trends。一天刚开始时有些条目还是前一天的，看 listed_at。
+- [微博单条热搜记录](https://okdata.online/zh/apis/weibo/trends/get.md) `GET /v1/weibo/get/trend` $0.035/次。按热搜词的原文取一条微博热搜的记录（weibo.list.trends 或 weibo.list.today_trends 结果里的 name 可以直接用），都在 ext 里：现在是否在榜和榜上名次、最高名次、上榜和下榜时间、在榜分钟数（中途掉榜不计）、热度（在榜时是此刻榜上的数，不在榜时是走势最后一格的）、微博的热搜指数和搜索、讨论、传播三项热度，以及从上榜前后起最多 24 格的走势（history，每格带名次、热度和三项热度；名次大于 50 说明那时还没进榜）。还没进榜、正在上升的词有 is_rising 和 rising_rank。早几天的词没有走势。不含阅读量和讨论量。最近 30 天没上过热搜总榜、或只上过分类榜的词，返回未找到。
+- [微博每日热搜简报](https://okdata.online/zh/apis/weibo/trends/briefs/list.md) `GET /v1/weibo/list/trend_briefs` $0.0025/次 · 每页约 20 条结果。微博每天的热搜简报：约 20 件事，按简报的顺序，每件带标题、微博 AI 写的摘要（description）和搜索链接；ext 里有在简报中的位次、分类、微博标的热度说明（highlights，如「TOP1热搜×5」「热搜霸榜16小时」）、这件事背后的热搜词（related_queries）、摘要引用的微博（citations：微博 ID 和作者昵称；按 ID 取一条微博见 weibo.get.post）、配图及各自出自哪条微博（images），以及摘要的更新时间。有的事件没有热度说明或热搜词。不含阅读量和讨论量。
+- [微博话题数据](https://okdata.online/zh/apis/weibo/topics/get.md) `GET /v1/weibo/get/topic` $0.035/次。按话题名或搜索链接取一个微博 #话题# 的数据：话题名、导语（有的话）、链接，以及从有这个话题起的阅读量和讨论量（metrics.views、metrics.posts）。ext 里有分类、封面、总互动量、原创微博数和原创作者数；最近 24 小时和最近 30 天的阅读、讨论、互动和原创微博数（一些是微博给的约数：旁边的 _label 字段保留微博的原文，如「2608.8万」）；实时热度（0～10，按最近 3 小时算）和星级（0～5）；发过这个话题的媒体数；主持人（UID、昵称、主页链接和主持起始日，有的话）；现在所在的榜单和名次（current_ranks）；最近 30 天每个榜单一条的上榜记录（最高名次、上榜和下榜时间、在榜分钟数）；以及微博给的各项热度评分（满分 10）。不存在的话题返回未找到。
+- [微博话题走势](https://okdata.online/zh/apis/weibo/topics/history.md) `GET /v1/weibo/history/topic` $0.06/次。一个微博 #话题# 的走势，逐格给出：每格新增的阅读（views）、互动（engagements）和原创微博数（notes），每格新增的讨论量在 ext.discussions。period 为 24h（默认）时是 24 个小时格，1h 是 6 个 10 分钟格，7d 和 30d 每天一格。最后一格通常还没走完（ext.latest_partial 为 true），做累计或对比时去掉它。这段时间没有阅读和发博、或不存在的话题，返回未找到。
+- [微博关键词声量](https://okdata.online/zh/apis/weibo/keywords/metrics.md) `GET /v1/weibo/metrics/keyword` $0.035/次。一个词在微博上的声量，按提到它的微博算：最近 30 天的阅读量和讨论量（metrics.views、metrics.posts）；ext 里有最近 24 小时和最近 30 天的阅读、讨论、互动、原创微博数和视频播放量（一些是微博给的约数：旁边的 _label 字段保留微博的原文，如「5.3亿」）、提到它的媒体数，有的话还有现在所在的榜单、最近 30 天的上榜记录和微博的热度评分。词按微博的写法给出（英文为小写）。微博只为品牌、人物、产品和常见行业词记这些数，其他词返回未找到。
+- [微博关键词走势](https://okdata.online/zh/apis/weibo/keywords/history.md) `GET /v1/weibo/history/keyword` $0.06/次。一个词在微博上的走势，按提到它的微博逐格给出：每格新增的阅读（views）、互动（engagements）和原创微博数（notes），每格新增的讨论量和视频播放量在 ext.discussions 和 ext.video_views。period 为 24h（默认）时是 24 个小时格，1h 是 6 个 10 分钟格，7d 和 30d 每天一格。最后一格通常还没走完（ext.latest_partial 为 true），做累计或对比时去掉它。微博只为品牌、人物、产品和常见行业词记这些数，其他词返回未找到。
+- [微博智搜指数](https://okdata.online/zh/apis/weibo/ai_search/index/history.md) `GET /v1/weibo/history/ai_search_index` $0.012/次。按全名取一位公众人物在微博的智搜指数：约 30 个按天的点（search_index），到北京时间昨天为止；ext 里有最近一小时的指数、上周平均（带微博给的约数原文，如「1580万」）、最近一天逐小时的 24 个点（hourly）、微博给的排名说明（有的话），以及此人的微博 UID 和昵称。微博只给影视明星、歌手、运动员等公众人物算这个指数，其他人返回未找到。指数是微博按搜索热度算的分，不是次数。
+- [微博智搜相关问题](https://okdata.online/zh/apis/weibo/questions/related.md) `GET /v1/weibo/related/questions` $0.0025/次 · 每页约 3 条结果。微博智搜对一个词或一句话给出的相关追问，通常 3 个，按微博的顺序，每个带搜索链接（ext.url）。问题跟着近期的微博变，同一个词过段时间可能不同。微博没法据此生成问题的内容，返回空列表。智搜的回答本身见 weibo.ai_answers.get。
 
 ## TikTok
 
@@ -277,7 +303,7 @@
 - [TikTok 广告库搜索](https://okdata.online/zh/apis/tiktok/ads/search.md) `GET /v1/tiktok/search/ads` $0.005/次 · 每页约 12 条广告。按关键词或广告主名称搜 TikTok 公开广告库（在欧洲投放的广告）：广告主、标题、视频和图片、首次和最近投放日期，以及广告库给出的触达人数区间。这是全部广告的透明记录，不是创意中心的精选。
 - [TikTok 创意中心热门广告](https://okdata.online/zh/apis/tiktok/creative_center/ads/search.md) `GET /v1/tiktok/search/creative_center_ads` $0.0025/次 · 每页约 20 条广告。按关键词搜 TikTok 创意中心的热门广告：广告视频、文案和品牌，按国家和近 7、30 或 180 天。view=full 时另有点赞、点击率、预算档位、投放目标和行业。这是表现好的广告精选，没有投放日期。
 - [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search.md) `GET /v1/tiktok/search/shop_products` $0.005/次 · 每页约 30 个商品。按关键词搜 TikTok Shop 商品：标题、现价和原价、销量、评分、评价数、图片和店铺。
-- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get.md) `GET /v1/tiktok/get/shop_product` $0.0035/次。按 ID 或链接取一个 TikTok Shop 商品：标题、价格和折扣、销量、评分、评价数、全部图片，以及店铺和店铺评分、粉丝数。
+- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get.md) `GET /v1/tiktok/get/shop_product` $0.005/次。按 ID 或链接取一个 TikTok Shop 商品：标题、价格和折扣、销量、评分、评价数、全部图片，以及店铺和店铺评分、粉丝数。
 - [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list.md) `GET /v1/tiktok/list/shop_product_reviews` $0.005/次 · 每页约 20 条评价。TikTok Shop 商品的买家评价：星级、内容、购买的款式、晒图，以及是否为已验证购买。
 - [TikTok 视频字幕](https://okdata.online/zh/apis/tiktok/videos/transcript/get.md) `GET /v1/tiktok/get/video_transcript` $0.0025/次。按视频 ID 或链接取 TikTok 视频里说的话：全文和带时间的分段，来自视频的字幕（TikTok 自己的，多为自动生成）。lang 指定字幕语言；视频没有这种语言的字幕时按找不到处理，和其他查询一样计费。
 - [TikTok 评论回复](https://okdata.online/zh/apis/tiktok/comments/replies/list.md) `GET /v1/tiktok/list/comment_replies` $0.0025/次 · 每页约 20 条评论。按评论 ID 和所在视频 ID 取这条评论下的回复，每页 20 条：内容、回复者、点赞、发布时间，以及每条回的是哪一条。评论不存在时和没有回复一样，返回空结果，不报 404。
@@ -325,15 +351,16 @@
 - [TikTok Shop 搜索联想词](https://okdata.online/zh/apis/tiktok/shop/suggestions/list.md) `GET /v1/tiktok/list/shop_search_suggestions` $0.0025/次 · 每页约 20 条榜单。TikTok Shop 搜索框对一个关键词给出的联想词，按它的顺序，常有 20 个，即买家从这个词出发会搜的词。TikTok 主站搜索框的联想词见 tiktok.suggestions.list。
 - [TikTok 热门广告逐秒分析](https://okdata.online/zh/apis/tiktok/creative_center/ads/metrics.md) `GET /v1/tiktok/metrics/creative_center_ad` $0.0025/次。TikTok 创意中心的一条热门广告，用 tiktok.creative_center.ads.search 给出的 ID，取它详情页近 180 天的逐秒图表：观众留存（默认）、点击率、转化率、点击数或转化数。ext.curve 是视频每一秒的数值（0 到 1，留存即仍在观看的观众占比），ext.highlights 是图表标出的秒数，ext.duration_s 是视频时长，ext.percentile 是这条广告在热门广告里的位置（0.99 即超过 99%）。广告文案、视频和数据见 tiktok.creative_center.ads.get。
 - [TikTok 视频评论关键词](https://okdata.online/zh/apis/tiktok/videos/comment_keywords/list.md) `GET /v1/tiktok/list/video_comment_keywords` $0.0025/次 · 每页约 20 条榜单。按视频 ID 取 TikTok 从这条视频评论里提炼的词和短语，最多约 20 个，用得多的在前：heat 是它读到的评论里用了这个词的条数。不含评论原文，评论用 tiktok.videos.comments.list 取。
+- [TikTok 账号粉丝国家分布](https://okdata.online/zh/apis/tiktok/users/audience/get.md) `GET /v1/tiktok/get/user_audience` $0.12/次。TikTok 账号的粉丝分布在哪些国家（ext.countries，从多到少）：每个国家的名称和两位代码、统计到的粉丝里有多少在那里，以及占比。按抽样的一部分粉丝统计，不是全部粉丝。只有人数，不含任何粉丝个人。
 
 ## X（推特）
 
 - [X 帖子详情](https://okdata.online/zh/apis/x/posts/get.md) `GET /v1/x/get/post` $0.0025/次。按 ID 或链接取一条帖子：正文、媒体、浏览、点赞、转发和回复。
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search.md) `GET /v1/x/search/posts` $0.006/次 · 每页约 20 条帖子。按查询词搜帖子（支持 X 的搜索语法），可按最新或热门。
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get.md) `GET /v1/x/get/user` $0.0025/条 · 每次最多 $0.25。按用户名或数字 ID 取一个账号，或一次按 ID 取最多 100 个：粉丝、关注、发帖数、简介和认证。批量查时每个账号给用户名、名称、认证、头像和注册时间，粉丝等数字和简介要按用户名或单个 ID 查。没找到的 ID 列在 data.missing 里，不收费；一个都没找到时按 1 个收费。
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get.md) `GET /v1/x/get/user` $0.0035/条 · 每次最多 $0.35。按用户名或数字 ID 取一个账号，或一次按 ID 取最多 100 个：粉丝、关注、发帖数、简介和认证。批量查时每个账号给用户名、名称、认证、头像和注册时间，粉丝等数字和简介要按用户名或单个 ID 查。没找到的 ID 列在 data.missing 里，不收费；一个都没找到时按 1 个收费。
 - [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list.md) `GET /v1/x/list/user_posts` $0.0025/次 · 每页约 20 条帖子。账号发布的帖子，从新到旧。
 - [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list.md) `GET /v1/x/list/post_replies` $0.0035/次 · 每页约 35 条帖子。一条帖子下面的回复，按 X 自己的相关度排，每页约 35 条。X 的回复本身就是帖子，所以按帖子返回：正文、作者、发布时间、浏览、点赞和它自己的回复数。
-- [X 帖子引用](https://okdata.online/zh/apis/x/posts/quotes/list.md) `GET /v1/x/list/post_quotes` $0.00033/条 · 每次最多 $0.0066。引用了某条帖子的帖子，按最新或最热排，每页 20 条：别人加了什么话、是谁、传播得怎样。
+- [X 帖子引用](https://okdata.online/zh/apis/x/posts/quotes/list.md) `GET /v1/x/list/post_quotes` $0.00033/条 · 每次最多 $0.0066。引用了某条帖子的帖子，按最新或最热排，每页 20 条：别人加了什么话、是谁、传播得怎样。按最新一般只有一页（最近约 20 条）；按最热可以一页页往下翻。
 - [X 长文](https://okdata.online/zh/apis/x/posts/article/get.md) `GET /v1/x/get/post_article` $0.0025/次。按帖子 ID 取它所附的 X 长文（Article）：标题、全文、作者、发布时间、浏览、点赞和回复。
 - [X 对话串](https://okdata.online/zh/apis/x/threads/posts/list.md) `GET /v1/x/list/thread_posts` $0.005/次 · 每页约 100 条帖子。给串里任意一条帖子的 ID，按顺序取作者的整串帖子：首帖和作者陆续补上的续帖，一次最多 100 条，含正文、发布时间、浏览、点赞、回复、转发、引用和收藏。不含别人的回复。
 - [X 账号搜索](https://okdata.online/zh/apis/x/users/search.md) `GET /v1/x/search/users` $0.00044/条 · 每次最多 $0.0088。按关键词找账号，每页 20 个：用户名、名称、简介、粉丝、关注、发帖数和认证。
@@ -354,7 +381,7 @@
 ## YouTube
 
 - [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search.md) `GET /v1/youtube/search/videos` $0.005/次 · 每页约 20 条视频。按关键词搜视频，带播放量、时长和频道。发布时间是近似值（YouTube 搜索只给「1 年前」这类相对时间），精确时间请调 youtube.videos.get。most_viewed 用的是 YouTube 的热门筛选：每页条数较少（常见 5 条），按播放量在每页内排序；latest 按相关度返回。
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get.md) `GET /v1/youtube/get/video` $0.0025/次。按 ID 或链接取一个视频：标题、简介、播放、点赞、评论数、发布时间和频道，都是精确数字。YouTube 不显示的数（关了评论的视频没有评论数），或这次没能读到的部分，返回 null 并列在 meta.unavailable 里。
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get.md) `GET /v1/youtube/get/video` $0.005/次。按 ID 或链接取一个视频：标题、简介、播放、点赞、评论数、发布时间和频道，都是精确数字。YouTube 不显示的数（关了评论的视频没有评论数），或这次没能读到的部分，返回 null 并列在 meta.unavailable 里。
 - [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list.md) `GET /v1/youtube/list/video_comments` $0.0025/次 · 每页约 20 条评论。视频评论，按热门或最新。
 - [YouTube 视频字幕](https://okdata.online/zh/apis/youtube/videos/transcript/get.md) `GET /v1/youtube/get/video_transcript` $0.005/次。视频字幕，带时间戳，原语言或指定语言。
 - [YouTube 评论回复](https://okdata.online/zh/apis/youtube/comments/replies/list.md) `GET /v1/youtube/list/comment_replies` $0.0025/次 · 每页约 10 条评论。用评论的回复标识取这条评论下的回复，每次约 10 条：内容、回复者（用户名、头像、认证）、点赞，以及大约的发布时间（YouTube 只说“6 年前”）。post_id 和 parent_id 从回复标识里读出。
@@ -376,6 +403,9 @@
 - [YouTube 游戏正在直播](https://okdata.online/zh/apis/youtube/games/lives/list.md) `GET /v1/youtube/list/game_lives` $0.06/次 · 每页约 50 条结果。YouTube 上某个游戏此刻正在直播的内容，最多 50 个，按 YouTube 的顺序：直播标题、链接和封面、当前观看人数（metrics.viewers；YouTube 只显示取整数时 ext.viewers_rounded 为 true），以及开播的频道：ID、handle、名称、是否认证，频道链接在 ext.channel_url。游戏用 youtube.trending.games 给的页面链接或频道 ID。这里没有开播时间。
 - [YouTube Music 排行榜](https://okdata.online/zh/apis/youtube/music/charts/list.md) `GET /v1/youtube/list/music_charts` $0.06/次 · 每页约 20 条结果。YouTube Music 某个国家的排行榜，一次返回，如该国的热门歌曲 100、热门 MV 100、全球的同类榜、飙升 20 和各曲风的热门 MV。每个榜单是一个播放列表：ID、名称、封面、YouTube 原文写的更新时间（ext.updated，如 Updated today）、链接和维护它的频道。榜单里的歌曲按名次从 youtube.playlists.videos.list 取，传榜单的 id。
 - [YouTube Music 新发行](https://okdata.online/zh/apis/youtube/music/releases/list.md) `GET /v1/youtube/list/music_releases` $0.06/次 · 每页约 50 条结果。YouTube Music「新发行」页面上的新内容，一次返回：新专辑、单曲和 EP（ext.kind 为 album、single 或 ep；id 是播放列表 ID，传给 youtube.playlists.videos.list 可看曲目），以及新 MV（ext.kind 为 music_video，ext.views 是 YouTube 取整后的播放数）。每个都有标题、歌手、封面、链接和歌手的频道 ID（ext.channel_id）。
+- [YouTube 话题标签视频](https://okdata.online/zh/apis/youtube/hashtags/videos/list.md) `GET /v1/youtube/list/hashtag_videos` $0.0025/次 · 每页约 36 条视频。YouTube 某个话题标签页（youtube.com/hashtag/<标签>）上的视频和 Shorts，按 YouTube 的顺序，每页最多约 36 条：标题、播放数、时长、封面、频道，以及大约的发布时间（YouTube 只说“6 小时前”，原文在 ext.published_text）。ext 里还有用这个标签的视频数和频道数（hashtag_videos、hashtag_channels，YouTube 取整后的数）。
+- [YouTube 频道内搜索](https://okdata.online/zh/apis/youtube/channels/videos/search.md) `GET /v1/youtube/search/channel_videos` $0.0025/次 · 每页约 30 条视频。在某个频道里按关键词搜视频和 Shorts，和频道页上的搜索框一样，按 YouTube 的相关度排序，每页约 30 条：标题、简介片段、播放数、时长、封面，以及大约的发布时间（YouTube 只说“8 个月前”）。结果里的播放列表不返回。要单个视频精确的播放数、点赞和发布时间，调用 youtube.get.video。
+- [YouTube 热门 Shorts](https://okdata.online/zh/apis/youtube/shorts/trending.md) `GET /v1/youtube/trending/shorts` $0.005/次 · 每页约 35 条帖子。YouTube 上此刻热门的 Shorts，一次约 35 条，每次调用给的组合都不一样：标题、简介、播放、点赞、评论、时长、发布时间、关键词、分类和频道。
 
 ## Meta 广告库
 
@@ -419,6 +449,8 @@
 - [Google 新闻：某个人物、公司或地点](https://okdata.online/zh/apis/google/news/entity/list.md) `GET /v1/google/list/entity_news` $0.016/次 · 每页约 20 条结果。Google 新闻上关于某个人物、公司或地点的新闻，按 Google 给它的 ID 查，同名的不会混进来，每页 20 条：标题、原文链接（ext.google_news_url 为 Google 新闻链接）、媒体、发布时间、配图，有署名时还有作者。
 - [Google 新闻话题分栏](https://okdata.online/zh/apis/google/news/topic_sections/list.md) `GET /v1/google/list/topic_sections` $0.007/次 · 每页约 10 条结果。Google 新闻某个话题下的分栏，按话题页的顺序，如商业下的 Latest、Economy、Markets、Jobs：每个分栏的名称、id 和链接；链接（url）可传给 google.list.section_news。标准话题用 category，其他话题用 google.list.news_topics 返回的 id。
 - [Google 新闻分栏新闻](https://okdata.online/zh/apis/google/news/section/list.md) `GET /v1/google/list/section_news` $0.016/次 · 每页约 20 条结果。Google 新闻某个话题分栏里的新闻（如商业下的 Markets），按分栏的顺序，每页 20 条：标题、原文链接（ext.google_news_url 为 Google 新闻链接）、媒体、发布时间、配图，有署名时还有作者。分栏用 google.list.topic_sections 返回的链接指定。
+- [Google News 版本列表](https://okdata.online/zh/apis/google/news/editions/list.md) `GET /v1/google/list/news_editions` $0.007/次 · 每页约 50 条结果。Google News 的全部版本，约 50 个，一次返回：每个版本的国家名、ceid 代码（id，如 US:en）和链接，ext 里有 Google News 各接口所用的国家和语言（country 如 us，language 如 en），以及该版本的栏目（world、business、technology……）。
+- [Google 地图搜索联想词](https://okdata.online/zh/apis/google/maps/suggestions/list.md) `GET /v1/google/list/maps_suggestions` $0.0025/次 · 每页约 5 条榜单。在 Google 地图搜索框输入时它给出的联想，约 5 个，按它的顺序：搜索词和地点，每个带 Google 地图搜索链接。给出 coordinates 可看某个位置附近的联想。
 
 ## Instagram
 
@@ -496,6 +528,10 @@
 - [快手热搜人物榜](https://okdata.online/zh/apis/kuaishou/users/trending.md) `GET /v1/kuaishou/trending/users` $0.0025/次 · 每页约 50 个账号。快手热搜人物榜：当前被搜得最多的 50 个账号，按榜单顺序，每个带用户 ID（即 kuaishou.get.user 用的那个）和昵称；ext 里有榜单名次、热度和上榜原因（作品更新、搜索量飙升等）。
 - [快手精选推荐](https://okdata.online/zh/apis/kuaishou/home/videos/list.md) `GET /v1/kuaishou/list/home_videos` $0.0025/次 · 每页约 4 条视频。快手「精选」推荐流给访客推的视频，每次几条：文案、链接、作者、播放数、点赞数、评论数、分享数和发布时间。内容由快手挑选。
 - [快手音乐搜索](https://okdata.online/zh/apis/kuaishou/music/search.md) `GET /v1/kuaishou/search/music` $0.022/次 · 每页约 48 条结果。按关键词（歌名或歌手）搜快手音乐，每页约 48 首：音乐 ID、歌名、歌手、时长、封面、音频文件和使用它的作品数。音乐榜用 kuaishou.music.trending。
+- [快手图文作品搜索](https://okdata.online/zh/apis/kuaishou/images/search.md) `GET /v1/kuaishou/search/images` $0.022/次 · 每页约 20 条帖子。按关键词搜快手的图文作品（图集，一条里有多张图），每页约 20 条：文案、作品的全部图片（WebP）、播放、点赞、评论、分享和收藏数、发布时间和作者；ext 里有图片张数。
+- [快手小店商品详情](https://okdata.online/zh/apis/kuaishou/products/get.md) `GET /v1/kuaishou/get/product` $0.035/次。按商品 ID 或 app.kwaixiaodian.com 链接取一个快手小店商品：标题、链接、价格（元，有划线价时带划线价）、销量和评价人数、主图，以及所属店铺的卖家 ID、店名和链接（shop.id 可传给 kuaishou.get.shop）。快手会把大数取整（如 237.6万），ext.sold_estimated、ext.reviews_estimated 为 true 时即取整过。ext 里还有卖点、几条评价摘录（只有文字），以及店铺头像、店铺体验分和等级、快手写法的店铺销量和粉丝数（如 1564.3万）。不含各规格价格、库存和评分。商品 ID 即 kuaishou.live.products.trending 结果里的 id。
+- [快手小店商品带图评价](https://okdata.online/zh/apis/kuaishou/products/reviews/list.md) `GET /v1/kuaishou/list/product_reviews` $0.035/次 · 每页约 10 条评价。某个快手小店商品带图或带视频的评价，每页 10 条，可一页页翻：评价内容、图片、所购规格和点赞数；ext 里有视频链接和封面、评价标签（如 很满意、味道好）和规格的 SKU ID。只有文字的评价不在其中，评价不带星级和时间，也不含评价人。没有这类评价的商品返回空。某页不满 10 条不代表到底。
+- [快手小店店铺资料](https://okdata.online/zh/apis/kuaishou/shops/get.md) `GET /v1/kuaishou/get/shop` $0.012/次。按卖家用户 ID 或链接取一个快手小店：店名、链接、头像、粉丝数、店铺体验分（ratings.店铺体验分，满分 5）和买家给的标签；ext 里有体验分等级（如 优秀）、店铺星级、总销量、快手写法的回头客人数（如 273.3万）、每个标签的买家人数，以及店内热搜词。销量和粉丝数快手会取整，ext.sold_estimated、ext.followers_estimated 为 true 时即取整过。没有小店的账号按找不到处理。卖家 ID 即商品的 shop.id（kuaishou.get.product），也是 kuaishou.get.user 用的用户 ID。
 
 ## 知乎
 
@@ -550,15 +586,12 @@
 - [视频号账号合集](https://okdata.online/zh/apis/wechat_channels/users/collections/list.md) `GET /v1/wechat_channels/list/user_collections` $0.022/次 · 每页约 7 条结果。视频号账号公开的全部合集，一次返回：名称、简介、封面、视频数和最近更新时间。合集的 id 传给 wechat_channels.collections.videos.list 取里面的视频。
 - [视频号合集视频](https://okdata.online/zh/apis/wechat_channels/collections/videos/list.md) `GET /v1/wechat_channels/list/collection_videos` $0.022/次 · 每页约 20 条视频。视频号合集里的视频，按合集自己的顺序（从最早的开始），每页 20 条：描述、账号、发布时间、点赞、评论、转发和收藏、时长。url 是视频文件地址（已加密，用同一次返回的 ext.decode_key 解密）。
 - [视频号作品互动数据](https://okdata.online/zh/apis/wechat_channels/videos/metrics.md) `GET /v1/wechat_channels/metrics/video` $0.022/次。按作品 ID 取视频号作品最近的数字：点赞、评论、转发和收藏，带作品描述和发布账号。数字可能是几小时前的，ext.counted_at 写明取数时间。比取整个作品（wechat_channels.videos.get）便宜。
-- [互选视频号达人详情](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/get.md) `GET /v1/wechat_channels/huxuan/creators/get` $0.095/次。腾讯互选里一位视频号达人给广告主看的资料：粉丝、类目、近期表现和报价。
-- [互选视频号达人作品](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/videos/list.md) `GET /v1/wechat_channels/huxuan/creators/videos/list` $0.19/次 · 每页约 20 条视频。互选视频号达人在一段日期内的视频：正文、封面、播放、点赞、评论、转发和收藏；可选全部、互选订单、热门或个人作品。
-- [互选视频号视频数据](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/get.md) `GET /v1/wechat_channels/huxuan/videos/get` $0.095/次。按 export ID 取腾讯互选里一条视频号视频的数据：播放、点赞、评论、转发和收藏。
-- [互选视频号热门内容](https://okdata.online/zh/apis/wechat_channels/huxuan/videos/trending.md) `GET /v1/wechat_channels/huxuan/videos/trending` $0.095/次 · 每页约 48 条视频。腾讯互选的视频号月度热门内容榜，可按类目，按互动、播放、点赞、评论或转发排序。
 - [视频号开播状态](https://okdata.online/zh/apis/wechat_channels/live/users/get.md) `GET /v1/wechat_channels/live/users/get` $0.022/次。按账号 ID 查视频号此刻是否在直播。在播时带直播 ID、标题、开播时间、点赞数、累计观看人数和封面。以往的直播见 wechat_channels.users.live_replays.list。
 - [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get.md) `GET /v1/wechat_channels/live/rooms/get` $0.022/次。按直播 ID（wechat_channels.live.users.get 返回的 id）取视频号直播间：是否还在播、开播时间、点赞数、主播和封面，直播结束后还有回放观看人数。微信在这里标为「在线」的数其实是开播以来进过直播间的累计人数，所以放在 total_viewers；此刻在线的人数微信不给，viewers 为 null。微信查不到的直播 ID 返回 not_found，照常收费。
 - [视频号号内搜索](https://okdata.online/zh/apis/wechat_channels/users/videos/search.md) `GET /v1/wechat_channels/search/user_videos` $0.022/次 · 每页约 20 条视频。在一个视频号内按关键词搜它发过的视频：每条带文案、封面、发布时间、时长和点赞数。账号用视频号 ID（v2_…@finder）指定，可从 wechat_channels.search.users 取得。视频 ID（export/…）过一段时间会失效。
 - [视频号视频文件地址](https://okdata.online/zh/apis/wechat_channels/videos/media/get.md) `GET /v1/wechat_channels/get/video_media` $0.022/次。按分享链接取视频号视频的下载地址：视频文件（MP4）、封面和标题。链接带签名，几小时内会失效，取到后请尽快下载。
 - [视频号视频转文字](https://okdata.online/zh/apis/wechat_channels/videos/transcript/get.md) `GET /v1/wechat_channels/get/video_transcript` $0.19/次。按分享链接取视频号视频里说的话：全文和带时间的分段，由视频声音转写。一般 10 到 60 秒出结果，长视频更久；没有人声的视频返回空文本。
+- [视频号账号主体信息](https://okdata.online/zh/apis/wechat_channels/users/owner/get.md) `GET /v1/wechat_channels/get/account_owner` $0.022/次。按账号 ID 查视频号账号的认证主体，即账号“更多信息”页的内容：已认证的机构（企业、媒体、政府单位等）给出主体名称、微信标注的主体类型和认证日期，ext 里有新闻类账号的互联网新闻信息服务许可证编号和服务类别，或企业的经营范围和商标。页面有显示时，ext 里还有 IP 属地、资料所在地、sph 开头的视频号 ID 和页面上的其他信息。没有认证的账号，主体字段为 null。
 
 ## 微信搜一搜
 
@@ -584,6 +617,9 @@
 - [Facebook 活动详情](https://okdata.online/zh/apis/facebook/events/get.md) `GET /v1/facebook/get/event` $0.0025/次。按 ID 或链接取一场公开的 Facebook 活动：名称、介绍、开始和结束时间、场地及地址、是否线上、是否取消、主办方、响应人数和封面图；ext 里有 Facebook 原文写的日期、时长，活动写了的话还有价格和购票链接。
 - [Facebook 活动搜索](https://okdata.online/zh/apis/facebook/events/search.md) `GET /v1/facebook/search/events` $0.0025/次 · 每页约 10 条结果。按关键词搜公开的 Facebook 活动（关键词里可以带地名，如 yoga Singapore），每页约 10 场：名称、开始日期和时间、场地、是否线上、是否已结束、感兴趣和要去的人数以及封面图。
 - [Facebook 主页活动](https://okdata.online/zh/apis/facebook/pages/events/list.md) `GET /v1/facebook/list/page_events` $0.0025/次 · 每页约 8 条结果。按主页 ID、用户名或链接取一个公开 Facebook 主页办的活动，即将举办的和已结束的都有，每页最多 8 场：名称、开始时间、场地和城市、主办方、是否线上、是否已结束或取消以及封面图。
+- [Facebook 主页评价](https://okdata.online/zh/apis/facebook/pages/reviews/list.md) `GET /v1/facebook/list/page_reviews` $0.0035/次 · 每页约 20 条评价。商家 Facebook 主页上的公开评价，每页 20 条：是否推荐（ext.recommended；Facebook 评价没有星级）、内容、发布时间、点赞数和评论数（ext.comments）。不含评价者的信息。
+- [Facebook Answers 问答页](https://okdata.online/zh/apis/facebook/answers/get.md) `GET /v1/facebook/get/answer` $0.005/次。Facebook Answers 页面（facebook.com/fb-answers/…）：Facebook 对公开小组里大家关于某个话题的说法所做的汇总。按链接取：摘要和各小节（ai_overview，Markdown 格式；[n] 对应 organic 第 n 条）、它引用的小组帖子和评论（organic：小组名、原文和链接），以及相关话题（related_searches，链接在 ext.related，view=full）。不含发帖人。
+- [Facebook 主页视频](https://okdata.online/zh/apis/facebook/pages/videos/list.md) `GET /v1/facebook/list/page_videos` $0.005/次 · 每页约 10 条视频。Facebook 公开主页“视频”栏里的视频，从新到旧，每页约 10 条：文案、播放数、回应数、时长、链接和发布时间。
 
 ## LinkedIn
 
@@ -595,7 +631,7 @@
 - [LinkedIn 公司动态](https://okdata.online/zh/apis/linkedin/companies/posts/list.md) `GET /v1/linkedin/list/company_posts` $0.12/次 · 每页约 10 条帖子。公司主页发布的动态，每页 10 条，按最新或最热：正文、图片或视频封面、发布时间、点赞、评论和分享数，以及公司和关注者数。
 - [LinkedIn 帖子详情](https://okdata.online/zh/apis/linkedin/posts/get.md) `GET /v1/linkedin/get/post` $0.022/次。按链接或 activity 编号取一条公开的 LinkedIn 帖子或文章：正文、标题、话题、链接、图片或视频、发布时间、点赞和评论数，以及作者和关注者数。
 - [LinkedIn 帖子搜索](https://okdata.online/zh/apis/linkedin/posts/search.md) `GET /v1/linkedin/search/posts` $0.005/次 · 每页约 10 条帖子。按关键词搜 LinkedIn 公开帖子和文章，每页 10 条，最多 11 页，可只看近期：正文、图片或视频、发布时间、点赞和评论数，以及发帖人和关注者数。通过网页搜索索引查找，尽力而为，不保证覆盖 LinkedIn 上的全部内容。
-- [LinkedIn 帖子评论](https://okdata.online/zh/apis/linkedin/posts/comments/list.md) `GET /v1/linkedin/list/post_comments` $0.12/次 · 每页约 10 条评论。LinkedIn 公开帖子下的评论，每页 10 条，按相关度或最新：内容、时间、回应数（总数和各类型）和回复数，不含评论者信息。
+- [LinkedIn 帖子评论](https://okdata.online/zh/apis/linkedin/posts/comments/list.md) `GET /v1/linkedin/list/post_comments` $0.12/次 · 每页约 10 条评论。LinkedIn 公开帖子下的评论，每页 10 条，按相关度或最新：内容、时间和回应数。按相关度一般只有一页（最相关的 10 条），回应只有总数；按最新可以一页页往下翻，带各类型回应数和回复数。不含评论者信息。
 - [LinkedIn 广告库搜索](https://okdata.online/zh/apis/linkedin/ads/search.md) `GET /v1/linkedin/search/ads` $0.005/次 · 每页约 24 条广告。按广告主名称或关键词搜 LinkedIn 广告库，每页 24 条，可按国家和投放日期筛：广告主、标题、文案、图片或视频、行动按钮和广告类型。
 - [LinkedIn 广告详情](https://okdata.online/zh/apis/linkedin/ads/get.md) `GET /v1/linkedin/get/ad` $0.005/次。LinkedIn 广告库里的一条广告：广告主、标题、文案、图片或视频文件、行动按钮、出资方，以及 LinkedIn 公开的定向（语言、地区、受众）。
 - [LinkedIn 视频字幕](https://okdata.online/zh/apis/linkedin/posts/transcript/get.md) `GET /v1/linkedin/get/post_transcript` $0.005/次。LinkedIn 公开帖子里视频说的话，纯文本（不带时间戳）。没有视频或人声的帖子返回 not_found，不收费。
@@ -616,6 +652,9 @@
 - [Threads 推荐帖子](https://okdata.online/zh/apis/threads/posts/recommended/list.md) `GET /v1/threads/list/recommended_posts` $0.0025/次 · 每页约 10 条帖子。Threads 推荐给未登录访客的帖子，每页 10 条：正文、图片、发布时间、点赞、回复、转发、分享、引用数（ext.quotes）和发帖账号。
 - [Threads 账号转发](https://okdata.online/zh/apis/threads/users/reposts/list.md) `GET /v1/threads/list/user_reposts` $0.0025/次 · 每页约 10 条帖子。某个账号转发过的帖子，每页 10 条：每条帖子的原作者、正文、时间和各项数据，以及转发时间（ext.reposted_at）。
 - [Threads 账号回复](https://okdata.online/zh/apis/threads/users/replies/list.md) `GET /v1/threads/list/user_replies` $0.0025/次 · 每页约 10 条帖子。某个账号回复别人帖子的内容，从新到旧，每页 10 条：正文、时间、点赞和回复数，以及所回复帖子的 ID（ext.reply_to），可直接传给 threads.get.post。
+- [Threads 账号图片和视频帖](https://okdata.online/zh/apis/threads/users/media/list.md) `GET /v1/threads/list/user_media` $0.0025/次 · 每页约 10 条帖子。某个账号带图片或视频的帖子（主页的“媒体”栏），从新到旧，每页 10 条：正文、图片、视频链接、时间、点赞、回复、转发、引用和分享数。
+- [Threads 串帖](https://okdata.online/zh/apis/threads/threads/posts/list.md) `GET /v1/threads/list/thread_posts` $0.0025/次 · 每页约 20 条帖子。某条帖子所在的整个串帖，按作者发布的顺序：作者这一串里的每条帖子，各有正文、图片、时间和各项数据。给串里任意一条帖子都行。
+- [Threads 搜索联想词](https://okdata.online/zh/apis/threads/suggestions/list.md) `GET /v1/threads/list/search_suggestions` $0.0025/次 · 每页约 10 条榜单。在 Threads 搜索框输入时它给出的联想搜索词，按它的顺序，每个带 Threads 搜索链接。只有词，它同时推荐的账号不返回。
 
 ## Telegram
 
@@ -695,11 +734,18 @@
 - [亚马逊卖家反馈](https://okdata.online/zh/apis/amazon/sellers/reviews/list.md) `GET /v1/amazon/list/seller_reviews` $0.0035/次 · 每页约 5 条评价。amazon.com 第三方卖家收到的买家反馈，从新到旧，每页 5 条，最多 100 条：星级、内容、日期和亚马逊显示的买家名，亚马逊显示时还有卖家回复（ext.seller_reply）和商品 ASIN（ext.asin）。product_id 为卖家 ID。没有反馈的卖家返回空列表。仅限 amazon.com。
 - [亚马逊达人店铺](https://okdata.online/zh/apis/amazon/creators/storefront/get.md) `GET /v1/amazon/get/creator_storefront` $0.005/次。达人在亚马逊上的店铺（amazon.com/shop/<名称>）：店铺名、亚马逊标注的 Top creator 标签（tags），ext 里有首页的推荐清单（标题、商品数、链接）、热门推荐商品（ASIN、价格、折扣、图片、链接）和合集（标题、内容数、链接）。链接去掉了达人的推广标记。
 - [亚马逊今日特价](https://okdata.online/zh/apis/amazon/deals/list.md) `GET /v1/amazon/list/deals` $0.0025/次 · 每页约 30 个商品。亚马逊某个站点「今日特价」页面上的前 30 件商品，按亚马逊的顺序，可看全部大类或其中一个，一次返回：特价和划线原价、折扣百分比和亚马逊显示的标签（ext.discount_percent、ext.discount_label、ext.deal_label）、品牌、星级、评分数、是否有货和商品图。页面上有显示时，还有特价截止时间（ext.ends_at）和秒杀已抢百分比（ext.claimed_percent）。
+- [亚马逊搜索联想词](https://okdata.online/zh/apis/amazon/suggestions/list.md) `GET /v1/amazon/list/search_suggestions` $0.0025/次 · 每页约 10 条榜单。在 amazon.com 搜索框输入时它给出的联想词，约 10 个，按亚马逊的顺序，每个带搜索链接。只有词，没有搜索量。仅限美国站。
+- [亚马逊畅销榜类目](https://okdata.online/zh/apis/amazon/bestsellers/categories/list.md) `GET /v1/amazon/list/bestseller_categories` $0.0025/次 · 每页约 40 条结果。amazon.com 畅销榜类目树的一层：每个类目的 ID、名称、上级和层级。不填 id 返回一级类目（约 40 个）；填某个类目的 id 返回它的下一层，最末一层之下为空。id 就是畅销榜链接里的类目写法（electronics、electronics/281407），可作为 category 传给 amazon.bestsellers.list。仅限美国站。
+- [亚马逊商品评价概览](https://okdata.online/zh/apis/amazon/products/review_summary/get.md) `GET /v1/amazon/get/product_review_summary` $0.035/次。亚马逊商品的评分汇总：平均分、评分数、各星级所占百分比（整数）；商品页有时，还有亚马逊对买家评价的 AI 总结和它提到的话题，每个话题的提及数、其中正面的条数、倾向和一句话概括（在 ext）。21 个亚马逊站点都可以，用商品链接；只给 ASIN 时读 amazon.com。
+- [亚马逊卖家资料](https://okdata.online/zh/apis/amazon/sellers/get.md) `GET /v1/amazon/get/seller` $0.0025/次。amazon.com 上的一个第三方卖家：名称、卖家页链接，有时还有“关于卖家”介绍；ratings 里是近 12 个月的平均评分，ext 里有近 12 个月的评分数和好评率（0 到 100），以及近 30 天、90 天和开店以来的同样数据。亚马逊不显示卖家的商品数和销量。限美国站卖家。
 
 ## 速卖通
 
-- [速卖通商品搜索](https://okdata.online/zh/apis/aliexpress/products/search.md) `GET /v1/aliexpress/products/search` $0.0025/次 · 每页约 20 个商品。按关键词搜速卖通商品：标题、美元价格、销量、星级和图片，按速卖通默认顺序或按销量、价格排序。
+- [速卖通商品搜索](https://okdata.online/zh/apis/aliexpress/products/search.md) `GET /v1/aliexpress/products/search` $0.022/次 · 每页约 20 个商品。按关键词搜速卖通商品：标题、美元价格、销量、星级和图片，按速卖通默认顺序或按销量、价格排序。
+- [速卖通商品详情](https://okdata.online/zh/apis/aliexpress/products/get.md) `GET /v1/aliexpress/products/get` $0.0035/次。按 ID 取一个速卖通商品：标题、售价和原价、销量、星级、评价数、图片和店铺。ext 里有价格区间、每个款式的价格和库存（skus）、总库存、运输方式、商品属性、详情文字和详情图、有视频时的视频、类目，以及店铺所在国家、开店日期、好评率、评分和近 180 天销量。ext.ship_to 是价格和库存所对应的市场，偶尔与请求的国家不同。
 - [速卖通商品评价](https://okdata.online/zh/apis/aliexpress/products/reviews/list.md) `GET /v1/aliexpress/products/reviews/list` $0.0025/次 · 每页约 20 条评价。速卖通商品的买家评价：星级、内容（附英文翻译）、日期、购买的款式、晒图和"有用"票数。
+- [速卖通商品评价概览](https://okdata.online/zh/apis/aliexpress/products/review_summary/get.md) `GET /v1/aliexpress/get/product_review_summary` $0.0035/次。速卖通商品的评分汇总：文字评价数、平均星级、好评率，以及每个星级的评分数；ext 里有差评率。星级计数也包含只打星不写字的评分，所以加起来通常比评价数多。没人评过的商品评价数为 0。
+- [速卖通店铺评分](https://okdata.online/zh/apis/aliexpress/shops/get.md) `GET /v1/aliexpress/get/shop` $0.0035/次。速卖通的一家店铺：店名和链接，以及满分 5 分的三项评分（商品描述相符、沟通、发货速度）；ext 里有给店铺打分的人数和卖家 ID。没人打过分的店铺没有评分。
 
 ## 淘宝天猫
 
@@ -711,6 +757,8 @@
 - [淘宝商品问大家](https://okdata.online/zh/apis/taobao/products/questions/list.md) `GET /v1/taobao/products/questions/list` $0.06/次 · 每页约 10 条结果。淘宝或天猫商品「问大家」里的提问和显示的回答，只有文字，带提问时间和回答数。不含昵称和账号。
 - [淘宝商品详情图](https://okdata.online/zh/apis/taobao/products/detail_images/get.md) `GET /v1/taobao/products/detail_images/get` $0.035/次。淘宝或天猫商品详情页里的全部图片，从上到下。
 - [淘宝商品销量](https://okdata.online/zh/apis/taobao/products/sales/get.md) `GET /v1/taobao/products/sales/get` $0.06/次。淘宝或天猫商品近 30 天的销量。
+- [淘宝热搜词](https://okdata.online/zh/apis/taobao/trends/list.md) `GET /v1/taobao/list/trends` $0.007/次 · 每页约 10 条榜单。淘宝首页搜索框里的热搜词，一般 10 个，按淘宝给出的顺序，每个带搜索链接。淘宝会轮换，同一组大约保持 10 分钟。只有词和名次，没有搜索量。
+- [淘宝类目商品](https://okdata.online/zh/apis/taobao/categories/products/list.md) `GET /v1/taobao/list/category_products` $0.045/次 · 每页约 20 个商品。淘宝某个类目页的前 20 个商品，按淘宝的顺序，不能翻页或排序，没有销量和库存：商品 ID、链接、标题、价格（元）、商品图，以及店铺名和店铺链接；ext 里有店铺 ID、商品的类目 ID，有显示时的是否包邮、促销标签和宝贝与描述相符评分，以及该类目的名称、在售商品数和上级类目。
 
 ## 1688
 
@@ -758,6 +806,8 @@
 - [1688 商品评价概览](https://okdata.online/zh/apis/alibaba_1688/products/review_summary/get.md) `GET /v1/alibaba_1688/get/product_review_summary` $0.0035/次。1688 商品的评价汇总：评价总数、平均分、好评率，好评、中评、差评各多少条，带图评价数，以及概括买家评价的印象标签。总数可能含淘宝的评价，含的时候 ext.includes_taobao 为 true。
 - [1688 定制货盘类目](https://okdata.online/zh/apis/alibaba_1688/custom/categories/list.md) `GET /v1/alibaba_1688/list/custom_made_categories` $0.007/次 · 每页约 48 条结果。1688 哇噢定制频道的一级类目，一次返回全部：ID 和名称。类目 ID 用于 alibaba_1688.list.custom_made_products。
 - [1688 定制货盘](https://okdata.online/zh/apis/alibaba_1688/custom/products/list.md) `GET /v1/alibaba_1688/list/custom_made_products` $0.009/次 · 每页约 20 个商品。1688 哇噢定制频道里工厂按需定制的商品，可看推荐或热销、全部类目或某个一级类目，每页约 20 个：标题、链接、价格（元）、商品图、近一年销量（sold），有显示时还有评分和评价数；ext 里有计价单位、起订量、定制周期（天）、可定制项（如印 LOGO、包装、颜色，带可选款数）、近 90 天销量、近一年加购、收藏和想要数、180 天回购买家数、好评率、店内热销名次和是否推广位。每次读取的顺序会变；不含店铺信息。
+- [1688 热搜词](https://okdata.online/zh/apis/alibaba_1688/trends/list.md) `GET /v1/alibaba_1688/list/trends` $0.007/次 · 每页约 10 条榜单。1688 搜索框下的热搜词，一次返回整份列表（常常不到 10 个），按 1688 的顺序。只有词和名次，没有搜索量。
+- [1688 搜索联想词](https://okdata.online/zh/apis/alibaba_1688/suggestions/list.md) `GET /v1/alibaba_1688/list/search_suggestions` $0.012/次 · 每页约 14 条榜单。在 1688 搜索框输入一个词时它给出的联想，一次返回整份列表（约 14 个），按它的顺序。只有词，没有搜索量。
 
 ## 闲鱼
 
@@ -765,6 +815,8 @@
 - [闲鱼商品详情](https://okdata.online/zh/apis/xianyu/products/get.md) `GET /v1/xianyu/products/get` $0.035/次。按 ID 取一个闲鱼商品：完整描述、标价和原价、成色、全部图片、浏览/想要/收藏数、运费，以及卖家、所在城市和已卖出件数。
 - [闲鱼首页推荐](https://okdata.online/zh/apis/xianyu/home/products/list.md) `GET /v1/xianyu/list/home_products` $0.005/次 · 每页约 20 个商品。闲鱼首页给访客推荐的商品，约 20 个，按平台顺序：标题、标价、封面图、想要人数和所在城市；ext 里有排名、类目 ID，以及有的话包邮和发布时间。每次调用推荐都不一样。一次返回全部。
 - [闲鱼首页频道](https://okdata.online/zh/apis/xianyu/channels/products/list.md) `GET /v1/xianyu/list/channel_products` $0.06/次 · 每页约 30 个商品。闲鱼首页某个频道的一页，约 30 个商品，按闲鱼给出的顺序：服饰、动漫潮玩、手机数码、卡券、捡漏。每个商品：ID、标题、价格（元）、图片、卖家（打码后的名字），ext 里有城市、想要数、标签、发货说明和频道名。每个频道只有一页。
+- [闲鱼热搜词](https://okdata.online/zh/apis/xianyu/trends/list.md) `GET /v1/xianyu/list/trends` $0.0025/次 · 每页约 10 条榜单。闲鱼搜索框里轮换推荐的搜索词，一般约 10 个，按闲鱼的顺序，每个带搜索链接。只有词和名次，没有搜索量。
+- [闲鱼搜索联想词](https://okdata.online/zh/apis/xianyu/suggestions/list.md) `GET /v1/xianyu/list/search_suggestions` $0.007/次 · 每页约 10 条榜单。在闲鱼搜索框输入一个词时它给出的联想，一般约 10 个，按闲鱼的顺序，每个带搜索链接；没有联想时返回空列表。只有词，没有搜索量。
 
 ## 京东
 
@@ -779,6 +831,8 @@
 - [京东商品问答](https://okdata.online/zh/apis/jd/products/questions/list.md) `GET /v1/jd/list/product_questions` $0.005/次 · 每页约 10 条评论。按商品 ID 取京东商品的「问大家」提问，每页 10 条：问题内容、提问时间、提问者（京东打码后的昵称）和 IP 属地，以及回答数；ext 里有其中商家回答数和前几条回答。某个问题的全部回答用 jd.list.question_answers。
 - [京东问题的全部回答](https://okdata.online/zh/apis/jd/questions/answers/list.md) `GET /v1/jd/list/question_answers` $0.005/次 · 每页约 10 条评论。按问题 ID 取京东商品某个「问大家」问题下的全部回答：回答内容、回答时间、回答者（商家，或京东打码后的买家昵称）和点赞数；ext 标明是否为商家回答。parent_id 是这个问题，post_id 是商品。
 - [京东商品评价概览](https://okdata.online/zh/apis/jd/products/review_summary/get.md) `GET /v1/jd/get/product_review_summary` $0.035/次。京东商品的评价汇总：评价总数、平均分、好评率、中评率、差评率，以及好评、差评、追评、带图、带视频的评价各多少条。京东的计数是约数（如“200万+”），这里取去掉加号后的数（至少这么多），京东的原文在 ext.labels。没有评价的商品，或 ID 对不上任何商品时，各项计数为 0。
+- [京东搜索联想词](https://okdata.online/zh/apis/jd/suggestions/list.md) `GET /v1/jd/list/search_suggestions` $0.007/次 · 每页约 13 条榜单。在京东搜索框输入一个词时它给出的联想，一般约 13 个，按京东的顺序，每个带搜索链接。只有词，没有搜索量。
+- [京东商品评价](https://okdata.online/zh/apis/jd/products/reviews/list.md) `GET /v1/jd/list/product_reviews` $0.035/次 · 每页约 10 条评价。京东某个商品的买家评价，每页 10 条：星级、内容、时间、购买的款式、图片和觉得有用的人数；ext 里有回复数、是否置顶、有追评时的追评内容和时间，以及该商品各类评价的数量（全部、好评、中评、差评，有显示时还有有图、有视频、追评）和好评率。可只看好评、中评、差评或有图、有视频、有追评的评价，也可按最新排序。同一商品其他款式的评价也会出现（product_id 是被评价的款式）。不提供评价人的信息。
 
 ## 抖音电商
 
@@ -811,6 +865,7 @@
 - [西瓜视频创作者资料](https://okdata.online/zh/apis/xigua/users/get.md) `GET /v1/xigua/users/get` $0.0025/次。按用户 ID 或主页链接取西瓜视频创作者：名称、简介、头像、认证、西瓜上显示的粉丝数、视频数和获赞总数。ext 里分别列出头条和西瓜的粉丝数，还有总转发数和 IP 属地。
 - [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list.md) `GET /v1/xigua/users/videos/list` $0.0025/次 · 每页约 30 条视频。创作者发布的视频，从新到旧，每页约 30 条：标题、播放、点赞、评论、转发、收藏、时长、封面和发布时间。
 - [西瓜视频转文字](https://okdata.online/zh/apis/xigua/videos/transcript/get.md) `GET /v1/xigua/videos/transcript/get` $0.06/次。按视频 ID 或链接取西瓜视频里说的话：全文和带时间的分段，由语音识别从视频声音转写。支持 30 分钟以内的视频，更长的会被拒绝。同一个视频再次查询直接返回已转好的文字。
+- [西瓜视频文件地址](https://okdata.online/zh/apis/xigua/videos/media/get.md) `GET /v1/xigua/get/video_media` $0.0025/次。按视频 ID 或链接取西瓜视频的文件地址：视频提供的各个清晰度（如 360p、480p、720p），带宽高、码率和大小，以及封面和时长。链接会过期，多数几小时内失效，请拿到后尽快下载。
 
 ## 百度
 
@@ -837,6 +892,9 @@
 - [App Store 搜索联想词](https://okdata.online/zh/apis/app_store/suggestions/list.md) `GET /v1/app_store/list/search_suggestions` $0.016/次 · 每页约 10 条榜单。在某个国家/地区的 App Store 输入时它给出的搜索联想，约 10 个，按商店的顺序：每个联想词和它的 App Store 搜索链接。用于 ASO 关键词研究。
 - [App Store 版本历史](https://okdata.online/zh/apis/app_store/apps/versions/list.md) `GET /v1/app_store/list/app_versions` $0.06/次 · 每页约 25 条帖子。iPhone、iPad 或 Mac 应用最近 25 个版本，最新的在前，一次返回：每个版本的版本号（title 和 id）、更新说明（text）和发布时间。
 - [App Store 隐私标签](https://okdata.online/zh/apis/app_store/apps/privacy/get.md) `GET /v1/app_store/get/app_privacy` $0.035/次。应用在 App Store 页面上的“App 隐私”部分（隐私标签）：ext.privacy 里是苹果展示的每一部分（用于追踪你的数据、与你关联的数据、未与你关联的数据或未收集数据），带苹果的说明文字和其中的数据类别（联系信息、位置、标识符等）。结果里的应用用 ID 表示。
+- [App Store 排行榜](https://okdata.online/zh/apis/app_store/charts/apps/list.md) `GET /v1/app_store/list/chart_apps` $0.007/次 · 每页约 100 个商品。任一国家/地区 App Store 的排行榜，一次返回前 100 名：免费榜（默认）、付费榜或畅销榜，可看全部应用或某个分类（6014 游戏、6005 社交、6015 财务……），可选 iPhone（默认）、iPad 或 Mac。按名次给每个应用：名称、开发者、价格、星级和评分人数；ext 里有名次、分类、版本、年龄分级、上架和更新日期。
+- [App Store 相似应用](https://okdata.online/zh/apis/app_store/apps/related.md) `GET /v1/app_store/related/apps` $0.007/次 · 每页约 10 个商品。App Store 在某个应用页面上展示的相似应用（“你可能也喜欢”），约 10 个，按它的顺序：名称、开发者、价格、星级和评分人数；ext 里有分类、版本、上架和更新日期。该国家/地区商店里没有这个应用时返回空列表。
+- [App Store 开发者的应用](https://okdata.online/zh/apis/app_store/developers/apps/list.md) `GET /v1/app_store/list/developer_apps` $0.007/次 · 每页约 50 个商品。某个开发者在某个国家/地区商店里的全部应用，一次返回：名称、价格、星级和评分人数，ext 里有分类、版本和年龄分级。开发者 ID 是 apps.apple.com/<国家>/developer/<名称>/id<编号> 链接里的数字。
 
 ## Twitch
 
@@ -852,14 +910,13 @@
 - [豆瓣近期热门电影](https://okdata.online/zh/apis/douban/movies/trending.md) `GET /v1/douban/movies/trending` $0.035/次 · 每页约 20 条结果。豆瓣近期热门电影：片名、评分、评分人数、年份、国家、类型、导演和主演。
 - [豆瓣近期热门剧集](https://okdata.online/zh/apis/douban/tv/trending.md) `GET /v1/douban/tv/trending` $0.035/次 · 每页约 20 条结果。豆瓣近期热门电视剧：剧名、评分、评分人数、年份、国家、类型和主演。
 - [豆瓣条目详情](https://okdata.online/zh/apis/douban/titles/get.md) `GET /v1/douban/titles/get` $0.035/次。按条目 ID 取豆瓣电影或剧集：评分和评分人数、年份、类型、国家、片长、导演、主演和简介。
-- [豆瓣影评](https://okdata.online/zh/apis/douban/titles/reviews/list.md) `GET /v1/douban/titles/reviews/list` $0.035/次 · 每页约 20 条评价。豆瓣电影或剧集的长影评：标题和摘要、星级、时间和有用数，按最新或最热。不含评论者信息。
 - [豆瓣影评全文](https://okdata.online/zh/apis/douban/reviews/get.md) `GET /v1/douban/reviews/get` $0.035/次。按影评 ID 取一篇豆瓣长影评全文，带星级、时间和有用数。不含评论者信息。
-- [豆瓣短评](https://okdata.online/zh/apis/douban/titles/comments/list.md) `GET /v1/douban/titles/comments/list` $0.035/次 · 每页约 20 条评价。豆瓣电影或剧集的短评：内容、星级、时间和有用数，按最新或最新评分。不含评论者信息。
 - [豆瓣官方榜单](https://okdata.online/zh/apis/douban/charts/titles/list.md) `GET /v1/douban/list/chart_titles` $0.016/次 · 每页约 20 条结果。豆瓣官方榜单，按榜单顺序每页 20 条：电影 Top250、正在热映、热门电影和剧集、图书畅销榜等。每条有名次、片名或书名、10 分制评分、评分人数、封面和一句话短评；电影和剧集还有年份、国家地区、类型、导演和主演。
 - [豆瓣小组资料](https://okdata.online/zh/apis/douban/groups/get.md) `GET /v1/douban/get/group` $0.0025/次。按编号或链接取一个豆瓣小组：名称、简介、头像、成员数和创建时间；ext 里有小组口号、帖子数、成员称呼和小组标签。
 - [豆瓣小组帖子](https://okdata.online/zh/apis/douban/groups/topics/list.md) `GET /v1/douban/list/group_topics` $0.06/次 · 每页约 20 条帖子。豆瓣某个小组里的帖子，每页 20 条，按最新回应排，第一页最前面是置顶帖：标题、链接、发帖人、发帖时间、回应数和点赞数；ext 里有封面图和是否精华。
 - [豆瓣小组帖子详情](https://okdata.online/zh/apis/douban/groups/topics/get.md) `GET /v1/douban/get/group_topic` $0.0035/次。按帖子 ID 取豆瓣小组帖子：标题、正文、作者、发帖时间、回复数和所在小组。回复用 douban.list.topic_replies。
 - [豆瓣小组帖子回复](https://okdata.online/zh/apis/douban/groups/topics/replies/list.md) `GET /v1/douban/list/topic_replies` $0.0035/次 · 每页约 100 条评论。豆瓣小组帖子下的前 100 条回复，按页面顺序：内容、回复者昵称和主页、点赞数和回复时间。
+- [豆瓣条目搜索](https://okdata.online/zh/apis/douban/titles/search.md) `GET /v1/douban/search/titles` $0.0035/次 · 每页约 20 条结果。按名称或关键词搜豆瓣的影视、图书或音乐条目：每个带条目 ID、链接、名称、类型、年份、10 分制评分和评分人数、封面、导演和演员，ext.info 里是豆瓣列在下方的那行信息（国家地区、类型、主创）。单个条目的详情见 douban.titles.get。
 
 ## IMDb
 
@@ -886,6 +943,7 @@
 - [优酷视频搜索](https://okdata.online/zh/apis/youku/videos/search.md) `GET /v1/youku/videos/search` $0.035/次 · 每页约 30 条视频。按关键词搜优酷视频：标题、封面、时长、上传者和发布时间（优酷显示的「3天前」这类，放在 ext）。
 - [优酷视频详情](https://okdata.online/zh/apis/youku/videos/get.md) `GET /v1/youku/videos/get` $0.035/次。按 ID 取一个优酷视频：标题、简介、封面、时长、播放、点赞和评论数（有显示的话）、上传者和发布时间。
 - [优酷创作者账号](https://okdata.online/zh/apis/youku/users/get.md) `GET /v1/youku/users/get` $0.035/次。按 UID 取优酷创作者的公开账号：昵称、头像、简介、粉丝数和视频数。
+- [优酷搜索联想词](https://okdata.online/zh/apis/youku/keywords/related.md) `GET /v1/youku/related/keywords` $0.007/次 · 每页约 20 条结果。优酷搜索框对输入内容给出的联想词，最多 20 个，按优酷的顺序。
 
 ## Lemon8
 
@@ -894,6 +952,7 @@
 - [Lemon8 帖子评论](https://okdata.online/zh/apis/lemon8/posts/comments/list.md) `GET /v1/lemon8/posts/comments/list` $0.005/次 · 每页约 20 条评论。Lemon8 帖子下的评论，每页 20 条：内容、发布时间、点赞和回复数。不含评论者。传 author_id（帖子的 ext.author_id）可省去查帖子这一步；价格已包含这一步。
 - [Lemon8 热搜](https://okdata.online/zh/apis/lemon8/trends/list.md) `GET /v1/lemon8/trends/list` $0.0025/次 · 每页约 10 条榜单。Lemon8 当前的热搜词，约 10 个，按名次排列。不显示热度数值。
 - [Lemon8 话题](https://okdata.online/zh/apis/lemon8/topics/get.md) `GET /v1/lemon8/topics/get` $0.0025/次。按话题 ID 取一个 Lemon8 话题：名称、简介、链接、总浏览量，以及关注数（在 ext 里）。
+- [Lemon8 账号信息](https://okdata.online/zh/apis/lemon8/users/get.md) `GET /v1/lemon8/get/user` $0.0025/次。按用户 ID（帖子里的 author.id）取 Lemon8 账号：名称、用户名、简介、头像、粉丝数、关注数、帖子数、获赞数，以及被收藏数（ext.saves，view=full）。
 
 ## 小宇宙
 
@@ -913,6 +972,8 @@
 - [皮皮虾热搜词](https://okdata.online/zh/apis/pipixia/trends/list.md) `GET /v1/pipixia/list/trends` $0.0025/次 · 每页约 10 条榜单。皮皮虾的热搜词，即搜索框里给出的那几个，按皮皮虾的顺序，每条带排名。皮皮虾不给热度值和链接。
 - [皮皮虾话题详情](https://okdata.online/zh/apis/pipixia/hashtags/get.md) `GET /v1/pipixia/get/hashtag` $0.0025/次。按话题 ID 取皮皮虾话题：名称、简介、作品数和浏览数，ext 里有关注数、访问数和图标。话题下的作品用 pipixia.list.hashtag_posts。
 - [皮皮虾话题下的作品](https://okdata.online/zh/apis/pipixia/hashtags/posts/list.md) `GET /v1/pipixia/list/hashtag_posts` $0.0025/次 · 每页约 12 条帖子。按话题 ID 取皮皮虾话题下的作品，每页约 12 条，热门在前：正文、链接、作者、播放数、点赞数、评论数、分享数和发布时间。
+- [皮皮虾用户资料](https://okdata.online/zh/apis/pipixia/users/get.md) `GET /v1/pipixia/get/user` $0.0025/次。按用户 ID 查皮皮虾创作者：昵称、简介、头像、粉丝数、关注数和获赞数；ext 里有注册时间、神评数和创作者等级。皮皮虾网页上没有个人主页，所以 url 是皮皮虾网站首页。
+- [皮皮虾用户作品](https://okdata.online/zh/apis/pipixia/users/posts/list.md) `GET /v1/pipixia/list/user_posts` $0.0025/次 · 每页约 20 条帖子。皮皮虾某个用户发布的作品，最新的在前，每页 20 条：文案、图片或封面、播放、点赞、评论、分享和收藏数，以及发布时间；ext 里有视频时长和曝光数。
 
 ## 网易云音乐
 
@@ -931,6 +992,10 @@
 - [爱奇艺国际版片库搜索](https://okdata.online/zh/apis/iqiyi/titles/search.md) `GET /v1/iqiyi/search/titles` $0.0035/次 · 每页约 10 条结果。按片名或演员名搜爱奇艺国际版（iq.com）的片库，每页 10 部：片名、类型（剧集、电影、动漫等）、年份、海报、主演和导演；ext 里有上线日期、总集数和已上线集数，以及第一集的播放链接。
 - [爱奇艺视频详情](https://okdata.online/zh/apis/iqiyi/videos/get.md) `GET /v1/iqiyi/get/video` $0.0035/次。按播放页链接（www.iqiyi.com/v_….html）取爱奇艺视频：标题、简介、上线时间、点赞、评论和封面；ext 里有频道分类、热度、评分和评分人数、所属剧集或专辑，以及演员。
 - [爱奇艺分类热榜](https://okdata.online/zh/apis/iqiyi/titles/trending.md) `GET /v1/iqiyi/trending/titles` $0.045/次 · 每页约 20 条结果。爱奇艺搜索页的 11 个分类热榜之一，一次 20 部：热搜（默认）、电视剧、短剧、免费、电影、综艺、动漫、少儿、漫剧、纪录片或知识。每部带排名、专辑 ID、片名、海报、类型，榜单有显示时还有年份或爱奇艺 10 分制评分和主演；ext 里有爱奇艺热度值（不是播放量）、榜单在片名旁显示的说明（更新时间如 今日19:30更新，或标记如 荣誉殿堂）和榜单原有的标签。url 是在爱奇艺站内搜索这个片名的页面。
+- [爱奇艺热搜词](https://okdata.online/zh/apis/iqiyi/trends/list.md) `GET /v1/iqiyi/list/trends` $0.007/次 · 每页约 20 条榜单。爱奇艺当前最热的 20 个搜索词，按爱奇艺的顺序：每个词带爱奇艺排名依据的热度数值和对应剧集的链接（没有对应剧集时是搜索结果页）。
+- [爱奇艺搜索联想词](https://okdata.online/zh/apis/iqiyi/keywords/related.md) `GET /v1/iqiyi/related/keywords` $0.007/次 · 每页约 20 条结果。爱奇艺搜索框对输入内容给出的联想词，最多 20 个，按爱奇艺的顺序。联想到具体剧集或电影时，ext 里有专辑 ID、链接、频道、海报、年份、导演和演员；其余是普通搜索词。
+- [爱奇艺片库筛选](https://okdata.online/zh/apis/iqiyi/titles/list.md) `GET /v1/iqiyi/list/titles` $0.095/次 · 每页约 48 条结果。按频道、上映年份和观看权限筛爱奇艺片库，可按最热、最新或评分排，每页最多 48 部：专辑 ID、片名、简介、链接、海报、10 分制评分（爱奇艺有评分时）和主演；ext 里有看点、上线日期、总集数和已更新集数，以及是否 VIP 专享。某页不满 48 部不代表到底。
+- [爱奇艺剧集分集列表](https://okdata.online/zh/apis/iqiyi/titles/episodes/list.md) `GET /v1/iqiyi/list/title_episodes` $0.0035/次 · 每页约 50 条帖子。爱奇艺某部剧的分集，从第 1 集起每页 50 集：每集的播放页链接、标题、剧情简介、剧照和上线时间；ext 里有集数、副标题、时长、全剧集数，以及是否 VIP 专享或独播。电影没有分集。
 
 ## 红果短剧
 
@@ -949,6 +1014,9 @@
 - [红果社区评论回复](https://okdata.online/zh/apis/hongguo/community/comments/replies/list.md) `GET /v1/hongguo/list/community_comment_replies` $0.035/次 · 每页约 10 条评论。红果短剧社区某条评论下的回复，每页 5 到 10 条：内容、时间、点赞数和回复的是哪一条（parent_id）。二创视频下只显示第一页。不含回复者信息。
 - [红果短剧评论回复](https://okdata.online/zh/apis/hongguo/comments/replies/list.md) `GET /v1/hongguo/list/comment_replies` $0.016/次 · 每页约 20 条评论。红果短剧剧评或单集评论下的回复，每页 20 条，各级回复在同一个列表里：内容、点赞数、回复时间，以及回复的是哪条（parent_id）。剧评用 hongguo.list.series_reviews，单集评论用 hongguo.list.episode_comments。
 - [红果短剧演员作品](https://okdata.online/zh/apis/hongguo/performers/series/list.md) `GET /v1/hongguo/list/performer_series` $0.016/次 · 每页约 70 条结果。一位演员（或导演）参演的红果短剧，最多为平台列出的 70 部：剧名、封面、简介、标签、评分、集数、热度和是否完结。
+- [红果短剧榜单](https://okdata.online/zh/apis/hongguo/series/trending.md) `GET /v1/hongguo/trending/series` $0.016/次 · 每页约 20 条结果。红果短剧七个榜单之一，按榜单顺序取前 100 部，每页 20 部：热播榜（按热度，默认）、好评榜、预约榜（未上线）、新剧榜、热搜榜、必看榜或收藏榜。每部带名次、剧名、简介、封面、标签、10 分制评分和评分人数；ext 里有集数、热度值（红果不公开播放量）、准确的点赞、收藏和分享数、是否完结和付费、榜单排序依据的数值和榜单更新说明。预约榜给的是预约人数和预计上线时间。
+- [红果短剧详情](https://okdata.online/zh/apis/hongguo/series/get.md) `GET /v1/hongguo/get/series` $0.0035/次。按 ID 查一部红果短剧：剧名、简介、封面、标签、10 分制评分和评分人数、演员名；ext 里有总集数和已更新集数、热度值、点赞和收藏数（App 显示的约数）、剧评数、是否完结、上线时间、备案号、当前所在榜单和演员饰演的角色。漫剧和 AI 剧通常没有演员。还在预约中的剧查不到。
+- [红果短剧搜索联想词](https://okdata.online/zh/apis/hongguo/keywords/related.md) `GET /v1/hongguo/related/keywords` $0.0035/次 · 每页约 10 条结果。红果短剧搜索框对输入内容给出的联想词，约 10 个，按平台顺序。ext 里标明每个词的类型（如短剧、普通搜索词、题材或演员），是短剧的还带短剧 ID、封面、集数、热度值和是否完结。
 
 ## 虎扑
 
@@ -1004,6 +1072,7 @@
 ## 大众点评
 
 - [大众点评店铺详情](https://okdata.online/zh/apis/dianping/shops/get.md) `GET /v1/dianping/get/shop` $0.007/次。按 ID 或链接取一家大众点评店铺：店名、品类、5 分制评分、人均消费、坐标（GCJ-02，国内地图用的坐标系）和门头图；ext 里有营业时间和菜单图片。以下几项要店铺页面上有才会返回：当前是否营业，以及 ext 里的口味、环境、服务分，所在榜单（rank_key 可传给 dianping.list.ranking_shops），图片、视频和团购数，推荐菜和分店。
+- [大众点评按店名找店铺](https://okdata.online/zh/apis/dianping/shops/search.md) `GET /v1/dianping/search/shops` $0.06/次 · 每页约 5 条结果。按店名和城市找大众点评店铺的 ID：一次最多 5 家，最符合的排第一，每家有店铺 ID、带分店名的店名、链接和名次；ext 里有分店名、match，不确定的行还有 uncertain_reason。店名、分店和城市都对得上，match 是 exact；否则是 uncertain，原因有三种：city_unconfirmed（店名对上了，城市没能确认）、no_branch_given（只给了品牌，这是它在该城市的一家店）、branch_name_differs（同一品牌，但不是你给的分店）。连锁店请在店名后用括号写分店，和大众点评上的写法一样。店铺 ID 或链接可传给 dianping.get.shop 查评分、人均、坐标和营业时间；uncertain 的行先在那里核对再用。
 - [大众点评探店笔记](https://okdata.online/zh/apis/dianping/notes/get.md) `GET /v1/dianping/get/note` $0.035/次。按 ID 或链接取一篇大众点评探店笔记：标题、正文、图片、点赞数、评论数和发布时间，不含作者信息；ext 里有笔记关联的店铺、页面推荐的其他笔记和视频（有的话）。
 - [大众点评必吃榜](https://okdata.online/zh/apis/dianping/must_eat/shops/list.md) `GET /v1/dianping/list/must_eat_shops` $0.06/次 · 每页约 157 条结果。某个城市某一年大众点评必吃榜上的全部餐厅，一次返回：店名、链接、品类、5 分制评分、人均消费和上榜理由；ext 里有星级、所在商圈、附近地标、上榜年数、标签和图片。人均是人民币，海外城市也一样；海外城市排在最前面的至多 10 家餐厅，ext 里另有当地货币的人均（local_avg_price，币种见 local_currency，如 JPY、GBP）。
 - [大众点评必吃榜城市](https://okdata.online/zh/apis/dianping/must_eat/cities/list.md) `GET /v1/dianping/list/must_eat_cities` $0.007/次 · 每页约 264 条结果。某一年有大众点评必吃榜的国内外城市，一次返回：城市 ID（作为 city_id 传给 dianping.list.must_eat_shops）和城市名；ext 里有拼音、上榜餐厅数，以及是否新上榜城市或热门城市。2025 年只有城市和上榜家数，dianping.list.must_eat_shops 没有 2025 年的榜单。
@@ -1043,7 +1112,7 @@
 - [拼多多首页推荐](https://okdata.online/zh/apis/pinduoduo/home/products/list.md) `GET /v1/pinduoduo/list/home_products` $0.022/次 · 每页约 20 个商品。拼多多手机端首页的商品列表，每页约 20 个、一共 80 到 90 个，所有人看到的都一样，几个小时才慢慢变：标题、链接、拼单价（元）、划线价和商品图；ext 里有单买价、几人成团、原样的销量标签（多半是全店的销量，所以不当作这个商品的销量）和标签。这个列表没有店铺、评价和类目信息。前面出现过的商品不再重复，所以一页可能不满 20 个。
 - [拼多多商品评价](https://okdata.online/zh/apis/pinduoduo/products/reviews/list.md) `GET /v1/pinduoduo/list/product_reviews` $0.035/次 · 每页约 10 条评价。拼多多某个商品的买家评价，按平台的顺序每页 10 条：内容、星级、时间、购买的规格、晒图、点赞数，以及平台是否标为已购买；ext 里有评价下的回复数、买家给店铺的描述、物流、服务评分、SKU，以及追评和视频（有的话）。可以只看带图评价，或看按规格分的评价。不含评价人信息。
 - [拼多多店铺详情](https://okdata.online/zh/apis/pinduoduo/shops/get.md) `GET /v1/pinduoduo/get/shop` $0.012/次。按店铺 ID（mall_id）或链接取一家拼多多店铺：店名、店铺头像、链接、粉丝数和荣誉标签；ext 里有店铺简介、是否营业和有没有商品、店铺显示的已拼件数、在售商品数、开店年限、服务保障，以及店内分类和每个分类的商品数。以万或亿显示的粉丝数是约数（ext 里保留原文）。店铺不存在或已关闭时返回未找到。
-- [拼多多店铺商品](https://okdata.online/zh/apis/pinduoduo/shops/products/list.md) `GET /v1/pinduoduo/list/shop_products` $0.012/次 · 每页约 20 个商品。某家店铺的热销和在售商品，每页 20 个：标题、链接、拼单价（元）、划线价和商品图；ext 里有单买价、活动价（有的话）、几人成团和原样的销量标签（多半是全店的销量，所以不当作这个商品的销量）。没有公开商品列表的店铺返回空列表。
+- [拼多多店铺商品](https://okdata.online/zh/apis/pinduoduo/shops/products/list.md) `GET /v1/pinduoduo/list/shop_products` $0.012/次 · 每页约 20 个商品。某家店铺的热销和在售商品，每家店最多 20 个，不能翻页：标题、链接、拼单价（元）、划线价和商品图；ext 里有单买价、活动价（有的话）、几人成团和原样的销量标签（多半是全店的销量，所以不当作这个商品的销量）。没有公开商品列表的店铺返回空列表。
 
 ## 稀土掘金
 
@@ -1074,10 +1143,16 @@
 - [转转机型回收参考价](https://okdata.online/zh/apis/zhuanzhuan/trade_in/quote/get.md) `GET /v1/zhuanzhuan/get/trade_in_quote` $0.035/次。转转回收某个机型的价格（元）：回收参考价（price，最近 4 个完整自然周回收成交的加权均价；ext.explanation 是计算说明）和近 16 周每周的均价、最低价和最高价（history）。ext 里有价格和热度的涨跌比例、热度指数和每天的热度（往前看多少天由 days 定，7 到 365）、热度超过同类目百分之多少的机型（lead_pct）、回收机各部位最常见的成色、最近最多 20 笔回收价，以及存储容量、颜色等可选规格和对应的 attr_pair，传进 filters 可按某个配置报价。没有回收行情的机型（如相机）返回 not_found。
 - [转转回收热门机型榜](https://okdata.online/zh/apis/zhuanzhuan/trade_in/models/trending.md) `GET /v1/zhuanzhuan/trending/trade_in_models` $0.06/次 · 每页约 10 条结果。转转上回收最多的机型榜，每页 10 个：全部品牌（默认）、苹果或安卓，每个带机型 ID 和名称；ext 里有排名、转转给的热度值（heat）和图片。榜单不显示价格：用机型 ID 调 zhuanzhuan.get.trade_in_quote 可查。
 - [转转回收瑕疵影响榜](https://okdata.online/zh/apis/zhuanzhuan/trade_in/defects/list.md) `GET /v1/zhuanzhuan/list/trade_in_defects` $0.06/次 · 每页约 8 条结果。转转回收时会压价的瑕疵，按类别看，一次 4 到 8 条：外观（默认）、屏幕显示、维修、功能或规格。每条带瑕疵名称（title）、转转写的类别（source，如 外观类）、产生原因和质检中心的用机建议（text；ext.cause 和 ext.advice 分开给），以及对价格影响的权重（ext.impact_weight，越大压价越多）。
+- [转转热销机型榜](https://okdata.online/zh/apis/zhuanzhuan/bestsellers/list.md) `GET /v1/zhuanzhuan/list/bestsellers` $0.06/次 · 每页约 20 条结果。转转某个品类近 30 天卖得最多的机型，最多 20 个，按转转的顺序，每天北京时间中午 12 点更新：机型 ID、名称和当前在售最低价（price，元，在售报价）；ext 里有名次、30 天销量和显示的销量文字、有显示时比新机便宜多少、品牌和类目 ID、图片和榜单名称。第一行的 ext 里还有更细的榜单（按品牌、价位和亮点）及各自的 ID（传给 list）。
+- [转转新上架商品](https://okdata.online/zh/apis/zhuanzhuan/products/new/list.md) `GET /v1/zhuanzhuan/list/new_products` $0.06/次 · 每页约 10 个商品。转转新上架的商品，每页 10 个，可看全部品类或某个品类：商品 ID、链接、标题、平台优惠后的价格（元）、原价和图片；ext 里有成色、机型、品牌和类目 ID、标签、是否有货或已售出，以及平台显示的近期上新数量。
+- [转转同款在售](https://okdata.online/zh/apis/zhuanzhuan/products/offers/list.md) `GET /v1/zhuanzhuan/list/product_offers` $0.06/次 · 每页约 10 个商品。与某个商品同型号的其他在售商品，一次最多 10 个，第一个是该商品本身：商品 ID、链接、价格（元）和图片，没有标题；ext 里有成色、比所查商品贵或便宜多少、是否就是所查商品、机型和类目 ID，以及该机型的在售数量、评价数和满意度。没有其他同款在售时返回空列表。
+- [转转品类、品牌和机型](https://okdata.online/zh/apis/zhuanzhuan/categories/list.md) `GET /v1/zhuanzhuan/list/categories` $0.007/次 · 每页约 100 条结果。转转的商品目录，每次一层：全部品类、某个品类的品牌，或某个品类（可限某个品牌）的机型：ID、名称和上级；ext 里有分组、是否热门、图片，限定品牌时机型还带转转回收的最高价（元）。品牌和机型只有手机、平板、笔记本、耳机、相机和电脑硬件有。品类 ID 可传给 zhuanzhuan.list.new_products 和 zhuanzhuan.search.products 的 category_id。
 
 ## 百度贴吧
 
 - [百度贴吧吧内帖子](https://okdata.online/zh/apis/tieba/forums/posts/list.md) `GET /v1/tieba/list/forum_posts` $0.095/次 · 每页约 30 条帖子。按吧名取百度贴吧某个吧的帖子，每页约 30 条：按最新回复（默认）、按最新发帖，或只看吧务挑选的精品帖。每条带帖子 ID、链接、标题、首楼开头的文字、图片、发帖时间、发帖人昵称和 ID，有显示时还有回复数和点赞数；ext 里有最后回复时间和是否置顶。某页不满 30 条不代表到底。
+- [百度贴吧帖子搜索](https://okdata.online/zh/apis/tieba/posts/search.md) `GET /v1/tieba/search/posts` $0.06/次 · 每页约 20 条帖子。按关键词搜贴吧帖子，可搜全吧或指定一个吧，每页约 20 条，可按相关度（默认）、最新发帖、回复最多、最新回复或热门排：标题、摘要、所在吧、发帖人、发帖时间、回复数和点赞数。某页不满 20 条不代表到底。
+- [百度贴吧帖子楼层](https://okdata.online/zh/apis/tieba/posts/comments/list.md) `GET /v1/tieba/list/post_comments` $0.035/次 · 每页约 20 条评论。按楼层读一个贴吧帖子，每页最多 20 层：1 楼是帖子正文，其余是回复，每层带内容、时间和点赞数；ext 里有楼层号、是否楼主所发、图片和楼中楼回复（内容和时间）。不含发帖人和回复人信息。filter=poster 只看楼主。
 
 ## 斗鱼
 
@@ -1091,8 +1166,8 @@
 - [懂车帝作品详情](https://okdata.online/zh/apis/dongchedi/posts/get.md) `GET /v1/dongchedi/posts/get` $0.028/次。按 ID 取懂车帝的一篇文章或一条视频：标题、简介、作者、发布时间、阅读、点赞、评论和分享数。
 - [懂车帝账号搜索](https://okdata.online/zh/apis/dongchedi/users/search.md) `GET /v1/dongchedi/users/search` $0.028/次 · 每页约 10 个账号。按关键词搜懂车帝账号，每页约 10 个：昵称、头像、简介和粉丝数。
 - [懂车帝账号作品列表](https://okdata.online/zh/apis/dongchedi/users/posts/list.md) `GET /v1/dongchedi/users/posts/list` $0.028/次 · 每页约 100 条帖子。按账号 ID 取懂车帝账号最近的作品，一页最多 100 条：标题、类型、发布时间、阅读、点赞、评论、收藏和分享数；每条带账号昵称和头像。
-- [懂车帝新车上市](https://okdata.online/zh/apis/dongchedi/cars/new/list.md) `GET /v1/dongchedi/list/new_cars` $0.095/次 · 每页约 20 个商品。懂车帝新车日历：某个月（默认本月，最早 2026-07）在国内上市的车型，或即将上市的车型，每页最多 20 个：每个车系带 ID、名称、链接、图片和指导价（元；price 为最低价，ext.price_max 为最高价，ext.price_text 为页面写法，如 7.19-8.29万）；ext 里有上市日期和上新类型（tags，如 新增车型、小改款、全新车系）。车系 ID 可传给 dongchedi.list.car_prices。
-- [懂车帝车型本地报价](https://okdata.online/zh/apis/dongchedi/cars/prices/list.md) `GET /v1/dongchedi/list/car_prices` $0.06/次 · 每页约 50 条结果。按车系取懂车帝上这款车每个车型版本在某个城市（默认北京）的报价，一次返回全部：车型 ID 和名称（如 2027款 300TSI 尊享版）、指导价（original_price，已公布时）和本地经销商报价（price），单位元；ext 里有经销商报价比指导价低多少（price_cut）、年款、品牌和车系、城市和省份，当地有车主上报时还有车主平均裸车价（owner_paid_price）、落地价（owner_total_price，含税费保险）和上报数。
+- [懂车帝新车上市](https://okdata.online/zh/apis/dongchedi/cars/new/list.md) `GET /v1/dongchedi/list/new_cars` $0.095/次 · 每页约 20 个商品。懂车帝新车日历：某个月（默认本月，最早 2026-07）在国内上市的车型，或即将上市的车型，每页最多 20 个（有的页只有 10 个左右）：每个车系带 ID、名称、链接、图片和指导价（元；price 为最低价，ext.price_max 为最高价，ext.price_text 为页面写法，如 7.19-8.29万）；ext 里有上市日期和上新类型（tags，如 新增车型、小改款、全新车系）。车系 ID 可传给 dongchedi.list.car_prices。
+- [懂车帝车型本地报价](https://okdata.online/zh/apis/dongchedi/cars/prices/list.md) `GET /v1/dongchedi/list/car_prices` $0.06/次 · 每页约 50 条结果。按车系取懂车帝上这款车每个车型版本在某个城市（默认北京）的报价，一次返回全部：车型 ID 和名称（如 2027款 300TSI 尊享版）、指导价（original_price，已公布时）和本地经销商报价（price），单位元；ext 里有经销商报价比指导价低多少（price_cut）、年款、品牌和车系、城市和省份，有车主上报时还有车主平均裸车价（owner_paid_price）、落地价（owner_total_price，含税费保险）和上报数。车主价来自全国车主上报，不只算当地：各城市的上报数一样，均价只差一点，比较城市差价请看经销商报价。
 
 ## 汽车之家
 
@@ -1131,11 +1206,10 @@
 
 ## AI 搜索
 
-- [豆包回答](https://okdata.online/zh/apis/ai_search/doubao/answers/get.md) `GET /v1/ai_search/doubao/answers/get` $0.028/次。豆包对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答一般要 1 到 3 分钟，最长约 5 分钟。
+- [豆包回答](https://okdata.online/zh/apis/ai_search/doubao/answers/get.md) `GET /v1/ai_search/doubao/answers/get` $0.028/次。豆包对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答一般要 1 到 3 分钟，最长约 5 分钟。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不重新提问。
 - [DeepSeek 回答](https://okdata.online/zh/apis/ai_search/deepseek/answers/get.md) `GET /v1/ai_search/deepseek/answers/get` $0.035/次。DeepSeek 对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 20 到 90 秒。
 - [Kimi 回答](https://okdata.online/zh/apis/ai_search/kimi/answers/get.md) `GET /v1/ai_search/kimi/answers/get` $0.028/次。Kimi 对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 20 到 90 秒。
 - [元宝回答](https://okdata.online/zh/apis/ai_search/yuanbao/answers/get.md) `GET /v1/ai_search/yuanbao/answers/get` $0.028/次。元宝对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 20 到 90 秒。
-- [千问回答](https://okdata.online/zh/apis/ai_search/qwen/answers/get.md) `GET /v1/ai_search/qwen/answers/get` $0.028/次。千问对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 20 到 90 秒。
 - [千问推荐商品](https://okdata.online/zh/apis/ai_search/qwen/products/list.md) `GET /v1/ai_search/qwen/products/list` $0.06/次。千问对一个购物问题推荐的淘宝、天猫商品，每次现问，按它展示的顺序（view=full 时见 ext.rank）：标题、价格、原价、销量、店铺和图片。用来看 AI 购物回答把哪些商品、哪些店铺排在前面（电商 GEO）。回答正文用 ai_search.qwen.answers.get。一次需要 20 到 90 秒。
 - [豆包推荐商品](https://okdata.online/zh/apis/ai_search/doubao/products/list.md) `GET /v1/ai_search/doubao/products/list` $0.06/次。豆包对一个购物问题推荐的抖音商城商品，每次现问，按它展示的顺序（view=full 时见 ext.rank）：标题、店铺、销量和图片。豆包只显示价格的第一位（1??? 表示 1000 到 1999 元），所以 price 为空，ext.price_shown 保留它显示的样子。用来看 AI 购物回答把哪些商品、哪些店铺排在前面（电商 GEO）。回答正文用 ai_search.doubao.answers.get。一次需要 20 到 90 秒。
 - [百度 AI 回答](https://okdata.online/zh/apis/ai_search/baidu/answers/get.md) `GET /v1/ai_search/baidu/answers/get` $0.028/次。百度 AI 对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答要 20 到 90 秒。
@@ -1148,9 +1222,17 @@
 
 ## Shopee 虾皮
 
+- [Shopee 商品搜索](https://okdata.online/zh/apis/shopee/products/search.md) `GET /v1/shopee/products/search` $0.016/次 · 每页约 20 个商品。按关键词搜 Shopee 某个站点的商品，按所选排序返回前 20 个：标题、链接、售价和币种、主图，以及店铺 ID 和店铺链接；ext 里有商品显示的所在地。可按相关度（默认）、销量、最新或价格排序。不含销量、评分和店铺名，不能翻页。
+- [Shopee 商品详情](https://okdata.online/zh/apis/shopee/products/get.md) `GET /v1/shopee/products/get` $0.0035/次。按链接取一个 Shopee 商品：标题、售价和币种、评分和评分数、主图，以及店铺名和店铺链接；ext 里有商品描述。Shopee 对访客隐藏部分数据，个别商品可能没有售价或评分。不含销量和规格。
+- [Shopee 商品评价](https://okdata.online/zh/apis/shopee/products/reviews/list.md) `GET /v1/shopee/products/reviews/list` $0.035/次 · 每页约 20 条评价。按链接取某个 Shopee 商品的买家评价，每页约 20 条：星级、内容（买家写了的话）、日期、购买的规格和晒图；ext 里有商品质量、卖家服务和物流三项星级、买家选的标签、视频，以及店铺回复和回复时间。可看全部星级（默认）或只看某一星级。印度尼西亚站最新的在前，最多约 100 条；其他站点按 Shopee 自己的顺序。不含评价人信息。
+- [Shopee 店铺资料](https://okdata.online/zh/apis/shopee/shops/get.md) `GET /v1/shopee/shops/get` $0.0025/次。按店铺账号名、店铺 ID 或店铺链接取一家 Shopee 店铺：店名、头像、链接、粉丝数、评分，以及是否为官方店；ext 里有账号名、商品数、好评/中评/差评数、回复率和平均回复用时（秒）、取消率、开店时间和最近在线时间、店铺简介、封面图，以及店铺主推的商品。
+- [Shopee 店铺商品](https://okdata.online/zh/apis/shopee/shops/products/list.md) `GET /v1/shopee/shops/products/list` $0.0035/次 · 每页约 20 个商品。某家 Shopee 店铺在售的商品，每页 20 个、最多 100 个：标题、链接、售价和原价、币种、评分和评分数、主图，以及店铺 ID 和店铺链接；ext 里有折扣百分比、显示的所在地，以及是否为 Shopee Mall 商品。不含销量。
 - [Shopee 热门搜索](https://okdata.online/zh/apis/shopee/trends/list.md) `GET /v1/shopee/trends/list` $0.0025/次 · 每页约 35 条榜单。Shopee 新加坡站当前的热门搜索词，按 Shopee 给出的顺序。
 - [Shopee 各规格评价数](https://okdata.online/zh/apis/shopee/products/reviews/variants/list.md) `GET /v1/shopee/list/review_counts_by_variant` $0.075/次 · 每页约 200 条结果。Shopee 商品的评价在各规格上的分布，按 Shopee 评价筛选里的计数：每个选项一行（ext.variant，如 {"顏色": "黑色"}，用店铺自己的写法）；商品有两组选项时，每种组合也各一行；reviews 是评价数，ext.image_url 是选项图片。Shopee 的这些计数加起来不一定等于商品的评价总数。仅限 Shopee 台湾、印尼和泰国站。
 - [Shopee 店铺分类](https://okdata.online/zh/apis/shopee/shops/categories/list.md) `GET /v1/shopee/list/shop_categories` $0.075/次 · 每页约 50 条结果。Shopee 店铺自己设置的商品分类，按店铺的排列顺序，用店铺链接或商品链接查：每个分类的名称（label）、分类下的商品数（ext.products）和分类图片（ext.image_url）。仅限 Shopee 台湾、印尼和泰国站。
+- [Shopee 搜索联想词](https://okdata.online/zh/apis/shopee/suggestions/list.md) `GET /v1/shopee/list/search_suggestions` $0.0025/次 · 每页约 10 条榜单。在某个 Shopee 站点的搜索框输入时它给出的联想词，约 10 个，按 Shopee 的顺序，每个带搜索链接。只有词，没有搜索量。请用该站点的语言输入；同一个词的联想大约每小时更新一次。
+- [Shopee 限时抢购](https://okdata.online/zh/apis/shopee/flash_sales/list.md) `GET /v1/shopee/list/flash_sales` $0.035/次 · 每页约 16 个商品。Shopee 某个站点首页的限时抢购：当前场次（或指定场次）最多 16 个商品（不是该场全部商品），每个商品的抢购价和原价、币种、5 分制评分和评分人数、累计销量（不是本场销量）、图片，以及店铺 ID 和店铺链接；ext 里有折扣百分比、是否有规格有货、场次开始和结束时间、场次 ID、是否为官方店，以及站点当前列出的全部场次（ext.sessions，每个场次的 id 可作为 id 参数传入）。场次开始前价格可能为空；站点已不再列出的场次返回空结果。
+- [Shopee 官方店名录（Shopee Mall）](https://okdata.online/zh/apis/shopee/shops/official/list.md) `GET /v1/shopee/list/official_shops` $0.06/次 · 每页约 100 条结果。Shopee 某个站点的官方店名录（Shopee Mall），每页最多 100 家，按 Shopee 的顺序（品牌首字母；某页不足 100 家不代表已到最后）：店铺 ID 和链接、店铺的 Shopee 账号名（name），ext 里有店铺列在哪些品牌名下（一家店有多个品牌时合为一行）和该站点官方店总数（ext.total_shops）。要看店铺评分、粉丝数和商品，把 ID 连同同一个 country 传给 shopee.shops.get 或 shopee.shops.products.list。
 
 ## eBay
 
@@ -1159,6 +1241,8 @@
 - [eBay 已售商品](https://okdata.online/zh/apis/ebay/products/sold/list.md) `GET /v1/ebay/products/sold/list` $0.0035/次 · 每页约 20 个商品。按关键词查 eBay 上实际成交的商品：成交价、运费、合计、成交日期，以及是拍卖、一口价还是接受议价成交。是真实成交价，不是挂牌价。
 - [eBay 卖家资料](https://okdata.online/zh/apis/ebay/sellers/get.md) `GET /v1/ebay/get/seller` $0.0025/次。按账号名取 eBay 卖家的公开资料：店铺名称和链接、头像、国家、关注人数、好评率和各项卖家评分（ratings）、是否 Top Rated，ext 里还有信用分、已售件数、注册时间，以及最近 1、6、12 个月的好评、中评和差评数。
 - [eBay 卖家已售商品](https://okdata.online/zh/apis/ebay/sellers/sold/list.md) `GET /v1/ebay/list/seller_sold_products` $0.005/次 · 每页约 100 个商品。eBay 某个卖家卖出过什么，从其成交的评价里读出，每页 100 条：商品标题、链接和成交价、多久之前卖出（ext.sold：Past month、Past 6 months……），以及本页成交价的中位数、最低和最高价（ext）。可只看标题包含某些词的，或最近 1、6、12 个月的。不含买家信息。
+- [eBay 搜索联想词](https://okdata.online/zh/apis/ebay/suggestions/list.md) `GET /v1/ebay/list/search_suggestions` $0.007/次 · 每页约 10 条榜单。在 eBay 搜索框输入时它给出的联想词，约 10 个，按 eBay 的顺序，每个带所选站点的搜索链接（不填 domain 为 ebay.com）。只有词，没有搜索量。
+- [eBay 卖家收到的评价](https://okdata.online/zh/apis/ebay/sellers/reviews/list.md) `GET /v1/ebay/list/seller_reviews` $0.0025/次 · 每页约 25 条评价。eBay 卖家收到的买家评价，每页最多 25 条：评价内容，ext 里有好评、中评还是差评（feedback）、是否是买家没写时 eBay 自动给的（automated）、eBay 写法的时间（time_label，如 Past month）、卖家回复，以及所买商品的 ID、标题、链接和价格；total_count 是符合条件的评价数。product_id 为卖家账号名。可按好中差评或最近 1、6、12 个月筛选。不含买家的名字。
 
 ## Trustpilot
 
@@ -1197,6 +1281,7 @@
 - [Google Play 图书评论](https://okdata.online/zh/apis/google_play/books/reviews/list.md) `GET /v1/google_play/list/book_reviews` $0.035/次 · 每页约 1000 条评价。读者对 Google Play 上一本书的评论，每页最多 1000 条，默认按相关度排序，也可最新在前，还可只看某个星级：星级、正文、日期和点赞数。不含评论者昵称和头像。
 - [Google Play 图书分类](https://okdata.online/zh/apis/google_play/books/categories/list.md) `GET /v1/google_play/list/book_categories` $0.007/次 · 每页约 70 条结果。Google Play 图书的分类树，一次返回：电子书、有声书、漫画和童书，以及各自的子分类（ID、名称、层级、上级）。分类随商店国家变化，比如日本有漫画子分类。
 - [Google Play 分类图书](https://okdata.online/zh/apis/google_play/categories/books/list.md) `GET /v1/google_play/list/category_books` $0.007/次 · 每页约 100 个商品。Google Play 图书某个分类页上的书：第一页是每个栏目（畅销、新书、主题推荐）的前 20 本，之后每页是一个榜单或栏目里的书，每页最多 100 本。每本有书名、作者、电子书或有声书、价格和促销价、星级、封面和简介；ext 里有所在栏目和名次。
+- [Google Play 搜索联想词](https://okdata.online/zh/apis/google_play/suggestions/list.md) `GET /v1/google_play/list/search_suggestions` $0.016/次 · 每页约 5 条榜单。在 Google Play 输入时它给出的搜索联想，约 5 个，按商店的顺序，可选应用（默认）或图书，每个带 Google Play 搜索链接。用于 ASO 关键词研究。
 
 ## Similarweb
 
@@ -1212,6 +1297,10 @@
 - [Walmart 类目商品](https://okdata.online/zh/apis/walmart/categories/products/list.md) `GET /v1/walmart/categories/products/list` $0.0035/次 · 每页约 40 个商品。Walmart.com 某个类目下的商品，每页约 40 个，最多 25 页：标题、售价和划线价、星级、评论数、是否有货、卖家和图片。可按畅销、评分、价格或最新排序。
 - [Walmart 畅销榜](https://okdata.online/zh/apis/walmart/products/bestsellers/list.md) `GET /v1/walmart/products/bestsellers/list` $0.0035/次 · 每页约 40 个商品。Walmart.com 某个类目的畅销榜，按名次排，每页约 40 个，最多 25 页：标题、售价和划线价、星级、评论数、是否有货、卖家和图片；ext 里有名次，翻页接着往下数。
 - [Walmart 商品卖家报价](https://okdata.online/zh/apis/walmart/products/offers/list.md) `GET /v1/walmart/list/product_offers` $0.12/次 · 每页约 10 条结果。Walmart.com 上一件商品的全部卖家报价，一次返回：价格和币种、成色（ext.condition，是 Walmart 页面上的原词，目前见过 New 和 Open Box）、是否有货（ext.in_stock），以及 Walmart 附带显示的说明，如 90 天免费退货（ext.note）。id 是卖家 ID；ext.seller_name 和 ext.seller_url 是卖家名称和它在 Walmart 的卖家页，Walmart 显示时才有。商品可用 walmart.products.search 查找。
+- [Walmart 搜索联想词](https://okdata.online/zh/apis/walmart/suggestions/list.md) `GET /v1/walmart/list/search_suggestions` $0.0025/次 · 每页约 10 条榜单。在 walmart.com 搜索框输入时它给出的联想词，约 10 个，按 Walmart 的顺序，每个带搜索链接。只有词，没有搜索量。仅限美国站。
+- [Walmart 商品评价概览](https://okdata.online/zh/apis/walmart/products/review_summary/get.md) `GET /v1/walmart/get/product_review_summary` $0.0035/次。Walmart.com 商品的评分汇总：平均分、评分数和文字评价数，以及各星级所占百分比（整数）。仅限美国站。
+- [Walmart 卖家资料](https://okdata.online/zh/apis/walmart/sellers/get.md) `GET /v1/walmart/get/seller` $0.005/次。walmart.com 上的一个第三方卖家：名称、卖家页链接，有时还有介绍和 logo，以及平均评分；ext 里有评分数。Walmart 自营没有卖家页。限美国站卖家。
+- [Walmart 卖家在售商品](https://okdata.online/zh/apis/walmart/sellers/products/list.md) `GET /v1/walmart/list/seller_products` $0.0035/次 · 每页约 40 个商品。第三方卖家在 walmart.com 在售的商品，每页约 40 个，最多 25 页：标题、售价和划线价、星级、评论数、是否有货、卖家和图片；ext 里有是否为推广位。可按相关度、畅销、评分、价格或最新排序。某页不满 40 个不代表到底。限美国站卖家。
 
 ## Etsy
 
@@ -1293,6 +1382,8 @@
 - [Naver 新闻评论](https://okdata.online/zh/apis/naver/news/comments/list.md) `GET /v1/naver/list/news_comments` $0.0025/次 · 每页约 50 条评论。Naver 新闻某篇文章下最多 50 条评论，默认按点赞最多排：正文、Naver 打码后的评论者名称（author.name）、点赞、踩（ext.dislikes）、回复数和时间，以及文章共有多少条评论（ext.total）。
 - [Naver 新闻阅读排行](https://okdata.online/zh/apis/naver/news/trending.md) `GET /v1/naver/trending/news` $0.045/次 · 每页约 50 条结果。Naver 新闻阅读排行：各家媒体各自的前五名，共 50 篇，或按名称（source）只看一家媒体的排行：标题、链接、媒体和缩略图，按名次排列。
 - [Naver 知识iN 问答搜索](https://okdata.online/zh/apis/naver/questions/search.md) `GET /v1/naver/search/questions` $0.009/次 · 每页约 10 条帖子。搜 Naver 知识iN（韩国的问答社区），每页 10 条，按相关度（默认）或最新排序：问题的标题和链接、回答摘要、分类、回答数（metrics.comments）、点赞数（metrics.likes）和日期。不含提问者和回答者。
+- [Naver 搜索联想词](https://okdata.online/zh/apis/naver/suggestions/list.md) `GET /v1/naver/list/search_suggestions` $0.0035/次 · 每页约 10 条榜单。在 Naver 搜索框输入时它给出的联想搜索词，约 10 个，按它的顺序，每个带 Naver 搜索链接。只有词，没有搜索量。
+- [Naver 地点评价](https://okdata.online/zh/apis/naver/places/reviews/list.md) `GET /v1/naver/list/place_reviews` $0.0035/次 · 每页约 50 条评价。Naver 地图上某个地点（餐厅、咖啡馆、商店……）的访客评价，从新到旧，每页 50 条：星级、内容、是否凭小票或支付记录证明到店（verified_purchase），ext 里有地点名、Naver 写法的评价时间和到店时间（posted_label、visited_label，如 12.19.토）、评价者到店次数和评价被阅读次数。不含评价者的信息。
 
 ## Booking.com 缤客
 
@@ -1326,6 +1417,7 @@
 - [Product Hunt 产品详情](https://okdata.online/zh/apis/producthunt/products/get.md) `GET /v1/producthunt/products/get` $0.007/次。按链接取 Product Hunt 上的一个产品：名称、一句话介绍、简介、评论数、评分和评价数、关注人数、话题、官网，以及最近一次发布及其时间。
 - [Product Hunt 产品评价](https://okdata.online/zh/apis/producthunt/products/reviews/list.md) `GET /v1/producthunt/products/reviews/list` $0.0035/次 · 每页约 20 条评价。Product Hunt 上用户对产品的评价：星级、正文、"有帮助"票数和日期。不含评价者姓名。
 - [Product Hunt 分类新品](https://okdata.online/zh/apis/producthunt/categories/products/list.md) `GET /v1/producthunt/list/category_products` $0.06/次 · 每页约 50 个商品。Product Hunt 某个分类里最近的 50 个新品，按分类页的顺序：产品名称、一句话介绍、链接和发布时间，以及发布卡片和徽章图片（ext.card_url、ext.badge_url）。这个列表里没有点赞数。
+- [Product Hunt 周榜、月榜和年榜](https://okdata.online/zh/apis/producthunt/leaderboard/list.md) `GET /v1/producthunt/list/leaderboard` $0.06/次 · 每页约 50 条帖子。Product Hunt 排行榜上某一周（默认）、某月或某年的前 50 名新品，可取当期，也可取 2026 年以来的往期：名次（ext.rank，并列的名次相同）、名称、一句话介绍、链接、官网链接（ext.website）、图片、点赞数（metrics.likes）和评论数（统计时刻见 ext.counted_at，所以名次不一定按点赞数排）、发布时间，以及周期名称（ext.period_label）。producthunt.products.trending 给的是最近 1、7 或 30 天的新品，不含点赞、评论和图片；这里是 Product Hunt 按自然周、月、年出的官方榜单。不提供制作者和点赞者。
 
 ## Hugging Face
 
@@ -1435,7 +1527,8 @@
 ## Snapchat
 
 - [Snapchat 创作者资料](https://okdata.online/zh/apis/snapchat/users/get.md) `GET /v1/snapchat/get/user` $0.0035/次。按用户名取 Snapchat 公开创作者资料：昵称、订阅数（followers）、认证状态、头像，有填写时带简介；ext 里有 Spotlight 视频数、精选快拍数、滤镜数、此刻是否有快拍、主页类型和分类、有填写时的网站，以及创建时间。私密账号不提供。
-- [Snapchat 公开快拍](https://okdata.online/zh/apis/snapchat/users/stories/list.md) `GET /v1/snapchat/list/user_stories` $0.0035/次 · 每页约 50 条帖子。公开创作者此刻在 Snapchat 上展示的快拍，来自公开快拍和精选快拍：每条快拍的图片或视频链接、缩略图，以及所属快拍或精选的标题（ext.story_title）。Snapchat 不给这些快拍的时间。
+- [Snapchat 公开快拍](https://okdata.online/zh/apis/snapchat/users/stories/list.md) `GET /v1/snapchat/list/user_stories` $0.0035/次 · 每页约 50 条帖子。公开创作者此刻在 Snapchat 上的快拍（快拍发出后保留 24 小时）：每条快拍的图片或视频链接、有提供时的缩略图、发布时间，以及有标题时所属快拍的标题（ext.story_title）。此刻没有快拍时返回空列表；主页上保存的精选快拍用 snapchat.list.user_highlights 查。
+- [Snapchat 精选快拍](https://okdata.online/zh/apis/snapchat/users/highlights/list.md) `GET /v1/snapchat/list/user_highlights` $0.0035/次 · 每页约 32 条帖子。公开创作者保存在 Snapchat 主页上的精选快拍，每个一行：标题、链接、发布时间、封面图（images）和创作者，以及包含的快拍数（ext.snap_count）和其中的每一条快拍（ext.snaps：id、类型 image 或 video、文件链接和缩略图）。此刻在线的快拍用 snapchat.list.user_stories 查。私密账号不提供。
 - [Snapchat 创作者 Spotlight 视频](https://okdata.online/zh/apis/snapchat/users/videos/list.md) `GET /v1/snapchat/list/user_videos` $0.005/次 · 每页约 20 条视频。公开创作者 Snapchat 主页上展示的 Spotlight 视频：标题、描述、链接、播放、分享、评论和推荐数（ext.recommends）、上传时间和缩略图。单条视频用 snapchat.get.video 按链接查。
 - [Snapchat Spotlight 视频详情](https://okdata.online/zh/apis/snapchat/videos/get.md) `GET /v1/snapchat/get/video` $0.0035/次。按链接取一条 Snapchat Spotlight 视频：文案、话题标签、播放和分享数、时长（ext.duration_seconds）、上传时间、缩略图和可播放的视频链接，以及创作者。
 
@@ -1502,6 +1595,7 @@
 - [Polymarket 单个事件](https://okdata.online/zh/apis/polymarket/events/get.md) `GET /v1/polymarket/get/event` $0.0025/次。Polymarket 上的一个事件及其全部市场：标题、结算规则、状态、标签、每个市场的结果和价格（outcomes，各自注明所属市场）、市场数量、累计和最近 24 小时成交额、流动性、未平仓额和时间。polymarket.list.events 每个事件只列 10 个市场。
 - [Polymarket 标签](https://okdata.online/zh/apis/polymarket/tags/list.md) `GET /v1/polymarket/list/tags` $0.007/次 · 每页约 50 条结果。Polymarket 的话题标签，每页 50 个：名称、slug（id）和标签最近一次更新的时间（ext.updated_at）。事件的 tags 用的就是这些标签（polymarket.list.events、polymarket.get.event）。
 - [Polymarket 体育项目和联赛](https://okdata.online/zh/apis/polymarket/sports/list.md) `GET /v1/polymarket/list/sports` $0.007/次 · 每页约 500 条结果。Polymarket 上的全部体育项目和联赛，约 500 个，一次返回：代码（id，如 nba、ufl）、名称、结果依据的网站（ext.resolution_source）、图标，以及它的事件所带的标签 ID（ext.tag_ids），与 polymarket.list.tags 的 ID 是同一种。
+- [Polymarket 系列](https://okdata.online/zh/apis/polymarket/series/list.md) `GET /v1/polymarket/list/series` $0.016/次 · 每页约 20 条结果。Polymarket 的事件系列，如某个联赛或每天重新开盘的市场，每页最多 20 个（某页不足 20 个不代表已到最后）：slug（id）、标题、有简介时的简介，ext 里有 Polymarket 的数字 ID、多久开一期（ext.frequency：daily、weekly 或 monthly）、状态（open 或 closed）、是否在展示（ext.active）、图片，以及 Polymarket 给出时的成交额和流动性（美元，ext.volume、ext.liquidity）。
 
 ## Tokopedia
 
@@ -1515,6 +1609,11 @@
 - [Tokopedia 店铺货架](https://okdata.online/zh/apis/tokopedia/shops/showcases/list.md) `GET /v1/tokopedia/list/shop_showcases` $0.007/次 · 每页约 40 条结果。Tokopedia 店铺给商品分的货架，一次全部返回：每个货架的 ID、名称和链接；折扣和已售货架还带商品数。数字 ID 可作为 category_id 传给 tokopedia.list.shop_products。
 - [Tokopedia 类目](https://okdata.online/zh/apis/tokopedia/categories/list.md) `GET /v1/tokopedia/list/categories` $0.007/次 · 每页约 30 条结果。Tokopedia 类目树，一次返回：每个一级类目，二级类目在 ext.children（ID、名称、链接）。填 parent_id 则逐行返回某个一级类目的二级类目；query 只留名称含这些词的类目。
 - [Tokopedia 今日促销](https://okdata.online/zh/apis/tokopedia/deals/list.md) `GET /v1/tokopedia/list/deals` $0.012/次 · 每页约 20 个商品。Tokopedia「Promo Hari Ini」（今日促销）页面上的商品，可看全部或其中一栏，每页 20 个（偶尔少几个），最多 50 页：标题、售价（印尼盾），页面有划线价时还有原价和折扣百分比（ext.discount_percent），星级、店铺写法的销量（ext.sold_label，如 250+ terjual，sold 按它读出，是下限）、店铺及所在城市和商品图。ext.total_count 是这一栏的商品总数。
+- [Tokopedia 类目商品](https://okdata.online/zh/apis/tokopedia/categories/products/list.md) `GET /v1/tokopedia/list/category_products` $0.012/次 · 每页约 20 个商品。Tokopedia 某个类目的商品，每页 20 个：标题、售价和原价（印尼盾）、首图、星级、Tokopedia 写法的销量（ext.sold_label，如 500+ terjual）、店铺及所在城市，以及该类目的商品总数（ext.total_count）。类目 ID 来自 tokopedia.list.categories；可按价格筛选，按销量、评价数、价格或最新排序。
+- [Tokopedia 相关商品](https://okdata.online/zh/apis/tokopedia/products/related.md) `GET /v1/tokopedia/related/products` $0.007/次 · 每页约 12 个商品。Tokopedia 在某个商品下推荐的商品，一次 12 个：同店的其他商品（默认），或同类商品（type 填 similar，多来自别的店）。每个有标题、售价和原价（印尼盾）、折扣、首图、星级、评价数、Tokopedia 写法的销量，以及店铺 ID 和链接；店铺名称和城市只在 similar 时给出。
+- [Tokopedia 商品规格](https://okdata.online/zh/apis/tokopedia/products/skus/list.md) `GET /v1/tokopedia/list/product_skus` $0.0025/次 · 每页约 10 条结果。一个 Tokopedia 商品的全部规格（SKU），一次返回：它自己的商品 ID（id）、组成它的选项（如 warna: Hitam）、售价和原价（印尼盾）、库存、图片，ext 里有它的链接、折扣、卖家 SKU 编码、能否购买、起订和限购数量，以及所在的促销活动。没有规格选项的商品返回空列表。
+- [Tokopedia 店铺商品评价](https://okdata.online/zh/apis/tokopedia/shops/reviews/list.md) `GET /v1/tokopedia/list/shop_reviews` $0.009/次 · 每页约 20 条评价。Tokopedia 某个店铺全部商品的买家评价，从新到旧，每页 20 条：星级、内容、购买的规格、晒图、点赞数，以及被评的商品（product_id，标题、链接和图片在 ext）；ext 里还有视频、差评时选的原因、店铺回复、Tokopedia 写法的评价时间（posted_label，如 Hari ini 即今天），以及符合条件的评价数（total_reviews，10000 表示 1 万条以上）。rating 可只看某个星级。不含评价者的名字。
+- [Tokopedia 店铺搜索](https://okdata.online/zh/apis/tokopedia/shops/search.md) `GET /v1/tokopedia/search/shops` $0.005/次 · 每页约 10 条结果。名称匹配关键词的 Tokopedia 店铺，每页 10 个：名称、链接、logo、所在城市，ext 里有链接里的店铺名（domain）、标语、简介、官方店和 Power Merchant 标记、最多 3 个商品（preview_products：ID、标题、价格、链接），以及匹配的店铺总数（total_count）。domain 可作为 shop 传给 tokopedia.get.shop、tokopedia.list.shop_products 和 tokopedia.list.shop_reviews。
 - [Tokopedia 搜索联想词](https://okdata.online/zh/apis/tokopedia/suggestions/list.md) `GET /v1/tokopedia/list/search_suggestions` $0.007/次 · 每页约 10 条榜单。在 Tokopedia 搜索框输入一个词时它给出的联想，约 10 个，按它的顺序：每个联想词和它在 Tokopedia 上的链接。推广的联想不含在内。
 
 ## Trendyol
@@ -1531,6 +1630,11 @@
 - [Trendyol 买了又买](https://okdata.online/zh/apis/trendyol/products/bought_together/list.md) `GET /v1/trendyol/list/bought_together` $0.009/次 · 每页约 20 个商品。Trendyol 上买了某个商品的人还买了什么（Bu Ürünü Alanlar Bunları da Aldı），每页 20 个，共约 24 个：标题、售价和原价（里拉）、星级、评价数、品牌、类目、卖家 ID、全部图片、是否有货、包邮和快速配送、官方卖家标记，以及收藏人数（ext.favorites）。
 - [Trendyol 类目榜前 100](https://okdata.online/zh/apis/trendyol/categories/rankings/list.md) `GET /v1/trendyol/list/category_rankings` $0.009/次 · 每页约 20 个商品。Trendyol 某个类目的前 100 名商品，每页 20 个，共 5 页：畅销榜（默认）、浏览最多、收藏最多或评价最多。每个商品有榜上名次（ext.rank）、标题、售价（里拉）及打折时的原价、星级、评价数、品牌、卖家 ID、全部图片、是否有货和配送标记；名次在上升的商品 ext.badges 里有 rank_increased。
 - [Trendyol 店铺商品评价](https://okdata.online/zh/apis/trendyol/shops/product_reviews/list.md) `GET /v1/trendyol/list/shop_product_reviews` $0.007/次 · 每页约 20 条评价。Trendyol 某个店铺全部商品的买家评价，每页 20 条：星级、内容、日期、晒图、点赞数、是否已验证购买，以及被评的商品（product_id，标题、链接、图片和价格在 ext）。每条评价还带整个店铺的平均分、评分数和评价数，以及各星级数量（ext.shop_rating、ext.shop_ratings、ext.shop_reviews、ext.shop_score_counts）。评价者名字是 Trendyol 打码后的样子。
+- [Trendyol 类目](https://okdata.online/zh/apis/trendyol/categories/list.md) `GET /v1/trendyol/list/categories` $0.007/次 · 每页约 19 条结果。Trendyol 的类目树，约 4000 个类目：什么都不填时返回 19 个一级类目；parent_id 列出某个类目下的直接子类目，query 按名称在整棵树里找类目（土耳其语或英语）。每个有 ID、名称、链接、层级、下面是否还有类目，ext 里有子类目数（child_count）和它有哪些榜单（ranking_types）。ID 可作为 category_id 传给 trendyol.list.category_products 和 trendyol.list.category_rankings。
+- [Trendyol 每日价格走势](https://okdata.online/zh/apis/trendyol/products/prices/history.md) `GET /v1/trendyol/history/product_prices` $0.035/次。一个 Trendyol 商品到今天为止的每日价格（里拉），取 Trendyol 默认展示的卖家：最新价、期间最低价和最高价，以及每天的价格（history），覆盖最近 11、15 或 31 天，即商品页上"10、14 或 30 天最低价"标签背后的那段时间；ext.change_percent 是这段时间的涨跌幅。不扣优惠券和满减。只有售价低于划线价的商品才有价格走势，其他商品返回 not_found。
+- [Trendyol 商品问答](https://okdata.online/zh/apis/trendyol/products/questions/list.md) `GET /v1/trendyol/list/product_questions` $0.012/次 · 每页约 20 条结果。Trendyol 上购物者对某个商品提的问题和卖家的回答，每页 20 条：问题、回答（answers）、提问时间，ext 里有 Trendyol 写法的回复速度（answered_label）、回答的店铺（shop_id、shop_name）和提问者是否买过（verified_purchase）。每条还带这个商品的问题总数（total_questions）和问题涉及的话题及数量（question_tags）。不含提问者的名字。
+- [Trendyol 相似商品](https://okdata.online/zh/apis/trendyol/products/related.md) `GET /v1/trendyol/related/products` $0.009/次 · 每页约 20 个商品。Trendyol 商品页上的相似商品（Benzer Ürünler），每页 20 个，共约 24 个：标题、售价和原价（里拉）、星级、评价数、品牌、类目、卖家 ID、全部图片、是否有货、包邮和快速配送、官方卖家标记，以及收藏人数（ext.favorites）。
+- [Trendyol 店铺服务评价](https://okdata.online/zh/apis/trendyol/shops/reviews/list.md) `GET /v1/trendyol/list/shop_reviews` $0.007/次 · 每页约 20 条评价。买家对 Trendyol 某个店铺服务和配送的评分，从新到旧，每页 20 条：卖家评分（满分 5，rating）、内容、发布时间，ext 里有配送评分（delivery_rating）、两项各自选的原因、修改时间和收货时间。每条还带店铺卖家评分和配送评分的平均分、评分数和各星级数量（shop_rating、shop_ratings、shop_score_counts、delivery_average、delivery_ratings、delivery_score_counts）。product_id 为店铺编号；买家对商品本身的评价在 trendyol.list.shop_product_reviews。不含评价者的名字。
 
 ## PTT 批踢踢
 
@@ -1662,9 +1766,45 @@
 - [网页转 Markdown](https://okdata.online/zh/apis/web/pages/markdown/get.md) `GET /v1/web/get/page_markdown` $0.005/次。按链接读取任意公开网页，每次现读，转成 Markdown，可直接交给 AI 模型、检索索引或做摘要：正文在 text（保留标题层级、列表、表格和链接），第一个标题作为 title，还有网页地址。需要登录的页面读不到。
 - [网页 HTML 源码](https://okdata.online/zh/apis/web/pages/html/get.md) `GET /v1/web/get/page_html` $0.005/次。按链接读取任意公开网页，每次现读：网站返回的 HTML 在 text，网页的 <title> 作为 title，还有网页地址。适合自己解析页面；要直接可读的正文用 web.get.page_markdown。需要登录的页面读不到。
 
+## 番茄小说
+
+- [番茄小说榜单](https://okdata.online/zh/apis/fanqie/books/trending.md) `GET /v1/fanqie/trending/books` $0.06/次 · 每页约 20 条结果。番茄小说某个分类的前 100 本，按榜单顺序每页 20 本，可看男频或女频的阅读榜或新书榜：书名和封面，ext 里有作者、分类、在读人数和字数，以及名次。分类编号用 fanqie.list.categories 查。
+- [番茄小说榜单分类](https://okdata.online/zh/apis/fanqie/categories/list.md) `GET /v1/fanqie/list/categories` $0.007/次 · 每页约 40 条结果。番茄小说榜单的全部分类，男频、女频各一套：分类编号（作为 category 传给 fanqie.trending.books）、名称、所属频道（group），ext 里有它出现的榜单和榜单页链接。
+- [番茄小说详情](https://okdata.online/zh/apis/fanqie/books/get.md) `GET /v1/fanqie/get/book` $0.035/次。按编号或链接查一本番茄小说：书名和封面，ext 里有作者、分类、在读人数和字数，以及标签和简介；ext 里还有是否完结、章节数、最新章节和最近更新时间。
+
+## 微店
+
+- [微店商品详情](https://okdata.online/zh/apis/weidian/products/get.md) `GET /v1/weidian/get/product` $0.0025/次。按商品 ID 或链接取一个微店商品：标题、链接、最低价及对应的原价（元）和商品图；ext 里有价格区间、库存和是否有货、每个规格的价格、原价和库存，以及商品描述和描述图片。卖家写在描述里的电话、微信号和地址会去掉。
+- [微店商品评价](https://okdata.online/zh/apis/weidian/products/reviews/list.md) `GET /v1/weidian/list/product_reviews` $0.045/次 · 每页约 20 条评价。微店某个商品的买家评价，每页 20 条：星级、内容、图片、时间和购买的规格；ext 里有卖家回复及回复时间（有的话）。可只看好评、中评、差评、有图评价或追评。不提供评价人的信息。
+- [微店店铺资料](https://okdata.online/zh/apis/weidian/shops/get.md) `GET /v1/weidian/get/shop` $0.012/次。一个微店店铺的公开资料：店名、链接、头像、所在地和买家给的标签；ext 里有封面图、店铺公告、开店时间和每个标签的买家人数。公告里的电话、微信号和地址会去掉。
+- [微店店铺商品](https://okdata.online/zh/apis/weidian/shops/products/list.md) `GET /v1/weidian/list/shop_products` $0.022/次 · 每页约 20 个商品。某个微店店铺的在售商品，每页 20 个，销量高的在前：商品 ID、链接、标题、价格和原价（元）、销量和商品图；ext 里有库存、是否有货和上架时间。
+
 ## Coupang 酷澎
 
+- [Coupang 酷澎韩国类目商品](https://okdata.online/zh/apis/coupang/categories/products/list.md) `GET /v1/coupang/list/category_products` $0.06/次 · 每页约 32 个商品。Coupang 酷澎韩国站某个一级类目的商品，每页约 32 个，按商店的顺序：商品 ID、标题、链接、图片、价格（韩元）和星级；ext 里有排名、规格 ID 和卖家上架 ID、折扣百分比、是否为历史最低价、是否即将售罄。部分商品带评价数。某页不满 32 个不代表到底。
+- [Coupang 酷澎韩国热销和降价商品](https://okdata.online/zh/apis/coupang/products/popular/list.md) `GET /v1/coupang/list/popular_products` $0.06/次 · 每页约 32 个商品。Coupang 酷澎韩国站当下的热销商品（一页）、刚降价的商品，或低于平时价格的商品，每页约 32 个：商品 ID、标题、链接、图片、价格（韩元）和星级；ext 里有排名、规格 ID 和卖家上架 ID、折扣百分比、是否为历史最低价、是否即将售罄。部分商品带评价数。
+- [Coupang 酷澎韩国商品和价格走势](https://okdata.online/zh/apis/coupang/products/get.md) `GET /v1/coupang/get/product` $0.005/次。按链接取 Coupang 酷澎韩国站的一个商品：标题、价格（韩元）、图片、星级、评价数和卖家名；ext 里有库存状态、单位价格、配送标签和是否火箭配送，以及价格走势：历史最低价和最高价、近 3 周均价和当前价相对它的涨跌百分比、是否为历史最低价、最近一次调价和一句话价格总结（韩文）。
+- [Coupang 酷澎台湾商品搜索](https://okdata.online/zh/apis/coupang/products/search.md) `GET /v1/coupang/search/products` $0.06/次 · 每页约 25 个商品。按关键词搜 Coupang 酷澎台湾站的商品，每页约 25 个：商品 ID、标题、链接、图片和价格（新台币）；ext 里有排名、规格 ID 和卖家上架 ID、各规格的最低价和最高价、是否已下架。按价格排序时只有一页 30 个。某页不满 25 个不代表到底。
+- [Coupang 酷澎韩国商品搜索](https://okdata.online/zh/apis/coupang/products/search_korea.md) `GET /v1/coupang/search/korea_products` $0.0035/次 · 每页约 60 个商品。按关键词搜 Coupang 酷澎韩国站的商品，一次最多 60 个：商品 ID、标题、链接、图片、价格和原价（韩元）、星级和评价数；ext 里有排名、规格 ID 和卖家上架 ID、折扣百分比、单位价格、配送标签（ROCKET、TOMORROW 等）、配送和预计送达说明（韩文）、可得积分，以及是否海外直送（火箭直购）、是否售罄、是否为广告位。可按相关度、价格、销量或最新排序，可限定价格区间或只看火箭配送。没有第二页：换个排序或价格区间能看到其他商品。搜不到时 Coupang 会用其他热门商品填满页面，请核对标题。商品链接可传给 coupang.get.product 查价格走势。
 - [Coupang 酷澎台湾畅销榜](https://okdata.online/zh/apis/coupang/bestsellers/list.md) `GET /v1/coupang/list/bestsellers` $0.06/次 · 每页约 30 个商品。Coupang 酷澎台湾站某个类目的畅销榜，一次约 30 个，按商店的顺序：商品 ID、标题、链接、图片和价格（新台币）；ext 里有排名、类目、规格 ID 和卖家上架 ID、有立减时的立减后价格，以及是否火箭配送、是否海外直送、是否售罄、是否为推广位。
+
+## Wildberries
+
+- [Wildberries 商品详情](https://okdata.online/zh/apis/wildberries/products/get.md) `GET /v1/wildberries/get/product` $0.0025/次。按编号或链接取一个 Wildberries 商品的页面信息：标题、全部图片、卖家 ID（shop.id），ext 里有品牌、类目和一级类目、卖家货号、商品描述、参数、尺码表、是否有视频，以及有几种颜色。不含价格、库存、评分和销量。
+- [Wildberries 商品评价](https://okdata.online/zh/apis/wildberries/products/reviews/list.md) `GET /v1/wildberries/list/product_reviews` $0.012/次 · 每页约 20 条评价。Wildberries 某个商品及其其他颜色的买家评价，默认从新到旧，每页 20 条：星级、内容、日期、购买的颜色和尺码（variant）、"有用"票数，ext 里有正文之外单独写的优点和缺点、"没用"票数、卖家回复，以及评价总数（total_reviews）。每条的 product_id 是被评的那个颜色。rating 可只看某个星级。不含评价者的名字。
+- [Wildberries 商品问答](https://okdata.online/zh/apis/wildberries/products/questions/list.md) `GET /v1/wildberries/list/product_questions` $0.012/次 · 每页约 20 条结果。Wildberries 上买家对某个商品提的问题和卖家的回答，从新到旧，每页 20 条，最多 500 条：问题、回答（answers）、提问时间，ext 里有回答时间（answered_at）和问题总数（total_questions）。不含提问者的名字。
+
+## Agoda 安可达
+
+- [Agoda 城市搜索](https://okdata.online/zh/apis/agoda/cities/search.md) `GET /v1/agoda/search/cities` $0.0025/次 · 每页约 20 条结果。Agoda 对城市、区域、机场或车站名称（中英文均可）的匹配结果（有时也含酒店），最多 20 个：每个结果所在城市的 Agoda 城市 ID（id，即 agoda.search.hotels 的 city 参数）、Agoda 显示的名称（label，机场和车站带代码）和国家或地区代码（group）。区域、机场和酒店给的是所在城市的 ID，所以几行的 id 可能相同。
+- [Agoda 酒店搜索](https://okdata.online/zh/apis/agoda/hotels/search.md) `GET /v1/agoda/search/hotels` $0.0025/次 · 每页约 20 条结果。按城市和日期搜 Agoda 酒店，每页 20 家：酒店 ID（agoda.list.hotel_reviews 用的就是它）、名称、链接、图片、地图位置、住客评分（换算为 5 星制，10 分制原分在 ext.score）、评价数，ext 里有酒店星级、所在片区和城市、每间每晚的税前和含税价格（美元，ext.price_per_night、ext.price_per_night_with_tax）、入住和退房日期及晚数，以及符合条件的酒店总数（ext.total_hotels）。价格按 2 位成人 1 间房；不填 start_date 时按 14 天后住一晚查。这几天没有报价的酒店不带价格。
+- [Agoda 酒店评价](https://okdata.online/zh/apis/agoda/hotels/reviews/list.md) `GET /v1/agoda/list/hotel_reviews` $0.0025/次 · 每页约 20 条评价。Agoda 上某家酒店的住客评价，每页 20 条，可按最新（默认）、评分从高到低、从低到高或最有帮助排序：评分（换算为 5 星制，10 分制原分在 ext.score）、标题和正文、图片、发表时间、所订房型（variant）、入住日期（ext.stayed）、出行类型（ext.traveler_type，如 Couple 情侣、Business traveler 商务出行）、酒店的回复（ext.response），以及酒店的评价总数（ext.total_reviews）。Agoda 页面上转自 Booking.com 的评价不包括在内。不含评价人。
+
+## Behance
+
+- [Behance 作品搜索](https://okdata.online/zh/apis/behance/projects/search.md) `GET /v1/behance/search/projects` $0.022/次 · 每页约 24 条帖子。按关键词搜 Behance 上的设计作品，每页 24 个，按 Behance 自己的排序：标题、封面图、浏览量、赞赏数（作 likes）、发布时间，以及作品所属的设计师或工作室；ext 里有全部合作作者及主页链接、最近更新时间、主色调、是否获 Behance 推荐（featured），以及是否部分内容仅限订阅者查看（premium）。评论数、标签、所用工具和作品内容看 behance.get.project。
+- [Behance 作品详情](https://okdata.online/zh/apis/behance/projects/get.md) `GET /v1/behance/get/project` $0.0025/次。按 ID 或链接取一个 Behance 作品：标题、简介、封面和作品里的全部图片、作者、发布时间、浏览量、赞赏数（作 likes）、评论数和标签；ext 里有全部合作作者及主页链接、所用工具（如 Adobe Photoshop）、主色调、版权许可、是否获 Behance 推荐，以及按页面顺序排列的作品内容（modules：文字块的文字和图片块的链接，最多前 60 块；module_count 是总块数）。
+- [Behance 设计师的作品](https://okdata.online/zh/apis/behance/users/projects/list.md) `GET /v1/behance/list/user_projects` $0.012/次 · 每页约 12 条帖子。Behance 上某个主页（设计师或工作室）的作品，每页 12 个，按主页上的顺序：标题、封面图、浏览量、赞赏数（作 likes）、发布时间和作者；ext 里有全部合作作者及主页链接、最近更新时间、主色调、是否获 Behance 推荐（featured），以及是否部分内容仅限订阅者查看（premium）。评论数、标签、所用工具和作品内容看 behance.get.project。
 
 ## 全网
 
@@ -1678,3 +1818,4 @@
 - [银行外汇牌价](https://okdata.online/zh/apis/all/exchange_rates/list.md) `GET /v1/all/list/bank_exchange_rates` $0.0025/次 · 每页约 50 条结果。中国一家银行的外汇牌价：每种外币的现汇买入价（bid）、现汇卖出价（ask）、银行公布的中间价（有的话）和更新时间，单位是每 100 外币合多少人民币。现钞买入价、现钞卖出价和银行折算价在 ext。
 - [商品条码查询](https://okdata.online/zh/apis/all/barcodes/get.md) `GET /v1/all/get/barcode_product` $0.007/次。查商品条码在中国条码登记里对应的商品：名称、品牌、规格（比如 250毫升）、分类、注册条码的企业及其地址和注册状态，以及登记了的尺寸和重量。没有登记的条码返回 not_found。
 - [城市机动车尾号限行](https://okdata.online/zh/apis/all/traffic_restrictions/list.md) `GET /v1/all/list/traffic_restrictions` $0.007/次 · 每页约 10 条结果。中国某城市某天的机动车尾号限行（不填 date 为今天），每条规则一行：当天是否限行、限行尾号（比如 1和6）、按车牌哪一位算、限行时段、区域和规则原文，按城市的写法。收录约 60 个城市，包括北京、天津、成都、杭州、武汉、西安，以及河北、河南的很多城市；其他城市会返回错误说明。
+- [全网内容搜索](https://okdata.online/zh/apis/all/posts/search.md) `GET /v1/all/search/posts` $0.06/次 · 每页约 10 条帖子。一次按关键词搜新闻和自媒体网站（今日头条、西瓜视频、搜狐号、百家号等）、微博、微信公众号、知乎、抖音、小红书、B站和快手（也可只搜其中一个）在一段时间内的内容，每页 10 条，从时间段开头按时间先后排：链接、标题、正文、图片、发布时间和作者名；ext 里有结果标注的来源，以及对应的平台 ID（有的话）。query 支持 A && B、A || B、-A、括号和 "精确词"。不含点赞等互动数；冷门词可能搜不全。不填 since 和 until 时搜最近 24 小时。

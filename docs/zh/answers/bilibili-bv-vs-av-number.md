@@ -94,6 +94,7 @@ curl -G "https://api.okdata.online/v1/bilibili/get/video" \
 - [怎么抓取 B 站视频下面的评论？](https://okdata.online/zh/answers/bilibili-video-comments-api/)
 - [B 站的 mid（UID）是什么，从哪里拿到？](https://okdata.online/zh/answers/bilibili-mid-uid/)
 - [B站搜索接口老是返回 -412，有没有更省事的搜视频办法？](https://okdata.online/zh/answers/bilibili-search-api-412-error/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
 - [B站热搜榜：今日榜单](https://okdata.online/zh/tools/hot-search/bilibili/)

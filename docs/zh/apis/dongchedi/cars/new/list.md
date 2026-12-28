@@ -1,6 +1,6 @@
 # 懂车帝新车上市 API
 
-> 懂车帝新车日历：某个月（默认本月，最早 2026-07）在国内上市的车型，或即将上市的车型，每页最多 20 个：每个车系带 ID、名称、链接、图片和指导价（元；price 为最低价，ext.price_max 为最高价，ext.price_text 为页面写法，如 7.19-8.29万）；ext 里有上市日期和上新类型（tags，如 新增车型、小改款、全新车系）。车系 ID 可传给 dongchedi.list.car_prices。
+> 懂车帝新车日历：某个月（默认本月，最早 2026-07）在国内上市的车型，或即将上市的车型，每页最多 20 个（有的页只有 10 个左右）：每个车系带 ID、名称、链接、图片和指导价（元；price 为最低价，ext.price_max 为最高价，ext.price_text 为页面写法，如 7.19-8.29万）；ext 里有上市日期和上新类型（tags，如 新增车型、小改款、全新车系）。车系 ID 可传给 dongchedi.list.car_prices。
 
 网页版：https://okdata.online/zh/apis/dongchedi/cars/new/list/
 

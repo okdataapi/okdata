@@ -64,5 +64,21 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Zhihu hot searches with heat](https://okdata.online/apis/zhihu/hot_searches/list/) (`zhihu.list.hot_searches`): $0.022 per call · about 30 board entries per page
 - [Craigslist search suggestions](https://okdata.online/apis/craigslist/suggestions/list/) (`craigslist.list.search_suggestions`): $0.0025 per call · about 12 board entries per page
 - [YouTube top games](https://okdata.online/apis/youtube/games/trending/) (`youtube.trending.games`): $0.06 per call · about 50 board entries per page
+- [Taobao trending searches](https://okdata.online/apis/taobao/trends/list/) (`taobao.list.trends`): $0.007 per call · about 10 board entries per page
+- [1688 trending searches](https://okdata.online/apis/alibaba_1688/trends/list/) (`alibaba_1688.list.trends`): $0.007 per call · about 10 board entries per page
+- [1688 search suggestions](https://okdata.online/apis/alibaba_1688/suggestions/list/) (`alibaba_1688.list.search_suggestions`): $0.012 per call · about 14 board entries per page
+- [JD.com search suggestions](https://okdata.online/apis/jd/suggestions/list/) (`jd.list.search_suggestions`): $0.007 per call · about 13 board entries per page
+- [Xianyu trending searches](https://okdata.online/apis/xianyu/trends/list/) (`xianyu.list.trends`): $0.0025 per call · about 10 board entries per page
+- [Xianyu search suggestions](https://okdata.online/apis/xianyu/suggestions/list/) (`xianyu.list.search_suggestions`): $0.007 per call · about 10 board entries per page
+- [Amazon search suggestions](https://okdata.online/apis/amazon/suggestions/list/) (`amazon.list.search_suggestions`): $0.0025 per call · about 10 board entries per page
+- [Walmart search suggestions](https://okdata.online/apis/walmart/suggestions/list/) (`walmart.list.search_suggestions`): $0.0025 per call · about 10 board entries per page
+- [Shopee search suggestions](https://okdata.online/apis/shopee/suggestions/list/) (`shopee.list.search_suggestions`): $0.0025 per call · about 10 board entries per page
+- [eBay search suggestions](https://okdata.online/apis/ebay/suggestions/list/) (`ebay.list.search_suggestions`): $0.007 per call · about 10 board entries per page
 - [Tokopedia search suggestions](https://okdata.online/apis/tokopedia/suggestions/list/) (`tokopedia.list.search_suggestions`): $0.007 per call · about 10 board entries per page
 - [App Store search suggestions](https://okdata.online/apis/app_store/suggestions/list/) (`app_store.list.search_suggestions`): $0.016 per call · about 10 board entries per page
+- [iQIYI trending searches](https://okdata.online/apis/iqiyi/trends/list/) (`iqiyi.list.trends`): $0.007 per call · about 20 board entries per page
+- [Threads search suggestions](https://okdata.online/apis/threads/suggestions/list/) (`threads.list.search_suggestions`): $0.0025 per call · about 10 board entries per page
+- [Google Play search suggestions](https://okdata.online/apis/google_play/suggestions/list/) (`google_play.list.search_suggestions`): $0.016 per call · about 5 board entries per page
+- [Naver search suggestions](https://okdata.online/apis/naver/suggestions/list/) (`naver.list.search_suggestions`): $0.0035 per call · about 10 board entries per page
+- [Google Maps search suggestions](https://okdata.online/apis/google/maps/suggestions/list/) (`google.list.maps_suggestions`): $0.0025 per call · about 5 board entries per page
+- [Weibo hot searches of today](https://okdata.online/apis/weibo/trends/today/list/) (`weibo.list.today_trends`): $0.0025 per call · about 50 board entries per page

@@ -81,6 +81,7 @@ More on batch transcript work is on the [video transcript solution page](/soluti
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Transcript API](https://okdata.online/roles/transcripts-get/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

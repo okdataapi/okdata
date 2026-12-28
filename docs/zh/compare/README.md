@@ -4,6 +4,7 @@
 
 几种拿社媒数据的办法放在一起比：平台官方接口、自己写爬虫、按次付费的数据 API。每篇都是 https://okdata.online/zh/compare/ 下对应网页的副本，内容以网页版为准。[English](../../compare/README.md)
 
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](chinese-social-media-data-apis.md)：抖音、小红书、公众号、视频号、微博、B站、快手、知乎、头条：选国内社媒数据 API 之前要看的五件事，加上同一个关键词在九个平台的实测结果。
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](tiktok-data-apis.md)：拿 TikTok 公开数据的几条路：官方 Research API、Display API、商业内容 API，自己爬，第三方按次付费接口，按谁能用、数据多新、价格和条款限制对比，附一次实测。
 - [平台官方 API 和第三方数据接口怎么选（2026）](official-apis-vs-data-apis.md)：X、YouTube、TikTok、抖音、微信都有官方 API。各自能拿到什么、谁能申请、有什么限额和价格，以及什么时候第三方数据接口更合适。
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](x-twitter-data-apis.md)：拿 X（推特）公开数据的几条路：X 官方按量付费 API、自己爬、第三方按次付费接口，按每千条价格、能搜多早、条款限制和维护成本对比，附一次实测。

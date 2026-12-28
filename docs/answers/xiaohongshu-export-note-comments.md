@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/xiaohongshu-export-note-comments/
 
 > Page through every top-level comment on a Xiaohongshu note by API and save it as CSV: the fields, the cost per 1,000 comments, and why counts differ from the app.
 
-**Short answer: **Call the okdata Xiaohongshu note comments endpoint with the note ID and keep passing the cursor until it runs out; each page of about 10 comments costs $0.045. 1,000 comments take 100 calls and cost $4.50, with text, time, likes, reply count and IP location for each.
+**Short answer: **Call the okdata Xiaohongshu note comments endpoint with the note ID and keep passing the cursor until it runs out; each page of about 10 comments costs $0.06. 1,000 comments take 100 calls and cost $6.00, with text, time, likes, reply count and IP location for each.
 
 A competitor's product note has 2,000 comments and you want them in a spreadsheet to read what people actually complain about. Scrolling in the app stops loading after a while, and scrapers often return only the first ten comments or time out halfway. Here is the approach that runs to the end. The comments endpoint pages through all of them for you, and a short script writes the CSV.
 
@@ -18,9 +18,9 @@ The note ID is the 24-character string after `/explore/` in the link. If you onl
 
 | Comments | Calls | Cost |
 |---|---|---|
-| 200 | 20 | $0.90 |
-| 1,000 | 100 | $4.50 |
-| 2,000 | 200 | $9.00 |
+| 200 | 20 | $1.20 |
+| 1,000 | 100 | $6.00 |
+| 2,000 | 200 | $12.00 |
 
 Every page is charged when it comes back. Set a page cap if you only want a sample.
 
@@ -60,7 +60,7 @@ For one note, copying by hand is fine. MediaCrawler can collect comments and rep
 
 ## Endpoints used
 
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`: $0.045 per call
 
 ## More about Xiaohongshu (RedNote)
@@ -70,15 +70,15 @@ For one note, copying by hand is fine. MediaCrawler can collect comments and rep
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
 - [How much does a Xiaohongshu (RedNote) note search API cost, per 1,000 notes and comments?](https://okdata.online/answers/xiaohongshu-note-search-api-price/)
 - [Is there a Xiaohongshu MCP server that doesn't need a QR code login?](https://okdata.online/answers/xiaohongshu-mcp-qr-login-expires/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
-- [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
-- [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 
 ## Sources
 

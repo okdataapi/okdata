@@ -62,13 +62,13 @@ Subscriptions hide overage fees and quotas that reset unused. Pay-per-call hides
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
 - [What does it cost to pull 1,000 posts from X, TikTok, Weibo or Xiaohongshu through an API?](https://okdata.online/answers/social-media-posts-cost-per-1000/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 - [Is there an MCP or API version of MediaCrawler for AI agents?](https://okdata.online/answers/mediacrawler-mcp-for-ai-agents/)
 - [How do I call a social media data API from a Python agent with function calling?](https://okdata.online/answers/python-agent-function-calling-social-data/)
 - [What should a social media monitoring job cost per month?](https://okdata.online/answers/social-listening-monthly-budget/)
-- [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
-- [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 
 ## Sources
 

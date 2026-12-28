@@ -58,7 +58,7 @@ resp = requests.get(
     "https://api.okdata.online/v1/toutiao/videos/transcript/get",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "7709296912726114854"},
-    timeout=60,
+    timeout=330,
 )
 body = resp.json()
 if body["code"] != "ok":

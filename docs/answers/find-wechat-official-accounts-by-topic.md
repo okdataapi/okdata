@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/find-wechat-official-accounts-by-t
 
 > Build a shortlist of WeChat Official Accounts in a niche: search by keyword, compare headline reads and posting rate, then check recent articles. Cost and code.
 
-**Short answer: **Search a few niche keywords with okdata's Official Account search, which returns up to 10 accounts per call with average headline reads and posting rate (view=full), charged $0.064 per account returned. Then read the last 10 articles of your shortlist with article history at $0.022 per account; the list usually has no reads, so each article's reads cost $0.035 more with article stats. Five keywords and 15 shortlisted accounts cost at most $3.53, or $8.78 with the reads of all 150 articles.
+**Short answer: **Search a few niche keywords with okdata's Official Account search, which returns up to 10 accounts per call with average headline reads and posting rate (view=full), charged $0.064 per account returned. Then read the last 10 articles of your shortlist with article history at $0.028 per account; the list usually has no reads, so each article's reads cost $0.045 more with article stats. Five keywords and 15 shortlisted accounts cost at most $3.62, or $10.37 with the reads of all 150 articles.
 
 A camping gear brand has a budget for six Official Account placements and needs a list of accounts its buyers actually read. The first pass is a keyword search: [Official Account search](/apis/wechat_mp/accounts/search/) with words like 露营, 户外装备 or 徒步 returns matching accounts, and with `view=full` each comes with the numbers you sort on, average headline reads, average likes, articles per week and the last time it published. The second pass reads what the best candidates actually publish, through [article history](/apis/wechat_mp/accounts/articles/list/), and checks how those articles did with [article stats](/apis/wechat_mp/articles/metrics/).
 
@@ -41,10 +41,10 @@ for a in ranked[:15]:
 | Step | Calls | Cost, at most |
 |---|---|---|
 | 5 keyword searches, a full page each | 5 | $3.20 |
-| Last 10 articles of 15 shortlisted accounts | 15 | $0.33 |
-| Search and lists | 20 | $3.53 |
-| Reads of those 150 articles | 150 | $5.25 |
-| All of it | 170 | $8.78 |
+| Last 10 articles of 15 shortlisted accounts | 15 | $0.42 |
+| Search and lists | 20 | $3.62 |
+| Reads of those 150 articles | 150 | $6.75 |
+| All of it | 170 | $10.37 |
 
 Search is charged per account returned, so a narrow keyword that returns four accounts costs less than a broad one that fills the page. Further pages of the same keyword are separate calls.
 
@@ -61,8 +61,8 @@ WeChat's own search in the app (搜一搜) is free and good for a quick look at 
 ## Endpoints used
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`: $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
 
 ## More about WeChat Official Accounts
 
@@ -74,12 +74,12 @@ WeChat's own search in the app (搜一搜) is free and good for a quick look at 
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
 - [we-mp-rss keeps asking me to rescan the QR code. How do I keep a WeChat feed running?](https://okdata.online/answers/wechat-mp-login-expired-keep-feed-running/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

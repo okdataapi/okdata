@@ -15,7 +15,7 @@
 | X 官方全量历史搜索，按量付费 | 100 美元 | 可回溯到 2006 年，用官方语法，需要 X 开发者账号 |
 | 这里的 [X 帖子搜索](/zh/apis/x/posts/search/) | $6.00 | 用 X 搜索框语法，每页约 20 条 |
 
-涉及账号层面的分析，可以用 [X 账号帖子列表](/zh/apis/x/users/posts/list/)（每页 $0.0025）和 [X 账号信息](/zh/apis/x/users/get/)（每个账号 $0.0025），比如在采集时记录每位作者当时的粉丝数。
+涉及账号层面的分析，可以用 [X 账号帖子列表](/zh/apis/x/users/posts/list/)（每页 $0.0025）和 [X 账号信息](/zh/apis/x/users/get/)（每个账号 $0.0035），比如在采集时记录每位作者当时的粉丝数。
 
 ## 按月采集
 
@@ -59,7 +59,7 @@ with open("corpus.jsonl", "a", encoding="utf-8") as out:
 
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/) `x.posts.search`：$0.006/次 · 每页约 20 条帖子
 - [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/) `x.users.posts.list`：$0.0025/次 · 每页约 20 条帖子
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0035/条 · 每次最多 $0.35
 
 ## 更多X（推特）内容
 

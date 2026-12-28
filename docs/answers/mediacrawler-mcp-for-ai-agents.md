@@ -27,8 +27,8 @@ Say the agent is asked how Douyin and Xiaohongshu users talk about a product, an
 | Douyin search, 2 pages | 2 | $0.044 |
 | Xiaohongshu search, 2 pages | 2 | $0.09 |
 | Douyin comments, 5 videos × 2 pages | 10 | $0.025 |
-| Xiaohongshu comments, 5 notes × 2 pages | 10 | $0.45 |
-| Total | 24 | $0.609 |
+| Xiaohongshu comments, 5 notes × 2 pages | 10 | $0.60 |
+| Total | 24 | $0.759 |
 
 ## Wiring it
 
@@ -70,7 +70,7 @@ For a one-time crawl of 100,000 comments, for Kuaishou, Tieba or Zhihu, or when 
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/) `bilibili.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [Weibo post search](https://okdata.online/apis/weibo/posts/search/) `weibo.posts.search`: $0.0025 per call · about 10 posts per page
 

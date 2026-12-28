@@ -32,7 +32,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 ## Endpoints that return a Product
 
 - [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/) (`tiktok.search.shop_products`): $0.005 per call · about 30 products per page
-- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) (`tiktok.get.shop_product`): $0.0035 per call
+- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) (`tiktok.get.shop_product`): $0.005 per call
 - [Xiaohongshu shop product search](https://okdata.online/apis/xiaohongshu/shop/products/search/) (`xiaohongshu.search.shop_products`): $0.022 per call · about 20 products per page
 - [Xiaohongshu shop product detail](https://okdata.online/apis/xiaohongshu/shop/products/get/) (`xiaohongshu.get.shop_product`): $0.022 per call
 - [TikTok Shop seller products](https://okdata.online/apis/tiktok/shop/sellers/products/list/) (`tiktok.list.shop_seller_products`): $0.0025 per call · about 20 products per page
@@ -40,7 +40,8 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Amazon product details](https://okdata.online/apis/amazon/products/get/) (`amazon.products.get`): $0.022 per call
 - [Amazon Best Sellers](https://okdata.online/apis/amazon/bestsellers/list/) (`amazon.bestsellers.list`): $0.022 per call · about 50 products per page
 - [Amazon category products](https://okdata.online/apis/amazon/categories/products/list/) (`amazon.categories.products.list`): $0.035 per call · about 48 products per page
-- [AliExpress product search](https://okdata.online/apis/aliexpress/products/search/) (`aliexpress.products.search`): $0.0025 per call · about 20 products per page
+- [AliExpress product search](https://okdata.online/apis/aliexpress/products/search/) (`aliexpress.products.search`): $0.022 per call · about 20 products per page
+- [AliExpress product details](https://okdata.online/apis/aliexpress/products/get/) (`aliexpress.products.get`): $0.0035 per call
 - [Taobao product search](https://okdata.online/apis/taobao/products/search/) (`taobao.products.search`): $0.075 per call · about 10 products per page
 - [Taobao product details](https://okdata.online/apis/taobao/products/get/) (`taobao.products.get`): $0.06 per call
 - [Taobao shop products](https://okdata.online/apis/taobao/shops/products/list/) (`taobao.shops.products.list`): $0.075 per call · about 60 products per page
@@ -78,6 +79,9 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Google Shopping search](https://okdata.online/apis/google/shopping/search/) (`google.shopping.search`): $0.012 per call · about 40 products per page
 - [TikTok Shop hot sellers](https://okdata.online/apis/tiktok/shop/products/trending/) (`tiktok.shop.products.trending`): $0.0025 per call · about 20 products per page
 - [TikTok Shop category products](https://okdata.online/apis/tiktok/shop/categories/products/list/) (`tiktok.shop.categories.products.list`): $0.0025 per call · about 15 products per page
+- [Shopee product search](https://okdata.online/apis/shopee/products/search/) (`shopee.products.search`): $0.016 per call · about 20 products per page
+- [Shopee product details](https://okdata.online/apis/shopee/products/get/) (`shopee.products.get`): $0.0035 per call
+- [Shopee shop products](https://okdata.online/apis/shopee/shops/products/list/) (`shopee.shops.products.list`): $0.0035 per call · about 20 products per page
 - [eBay listing search](https://okdata.online/apis/ebay/products/search/) (`ebay.products.search`): $0.0035 per call · about 20 products per page
 - [eBay listing details](https://okdata.online/apis/ebay/products/get/) (`ebay.products.get`): $0.0025 per call
 - [eBay sold listings](https://okdata.online/apis/ebay/products/sold/list/) (`ebay.products.sold.list`): $0.0035 per call · about 20 products per page
@@ -148,6 +152,26 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Trendyol category top 100](https://okdata.online/apis/trendyol/categories/rankings/list/) (`trendyol.list.category_rankings`): $0.009 per call · about 20 products per page
 - [1688 custom-made goods](https://okdata.online/apis/alibaba_1688/custom/products/list/) (`alibaba_1688.list.custom_made_products`): $0.009 per call · about 20 products per page
 - [App Store app search](https://okdata.online/apis/app_store/apps/search/) (`app_store.search.apps`): $0.0025 per call · about 20 products per page
+- [Taobao category products](https://okdata.online/apis/taobao/categories/products/list/) (`taobao.list.category_products`): $0.045 per call · about 20 products per page
+- [Zhuanzhuan new arrivals](https://okdata.online/apis/zhuanzhuan/products/new/list/) (`zhuanzhuan.list.new_products`): $0.06 per call · about 10 products per page
+- [Zhuanzhuan same model on sale](https://okdata.online/apis/zhuanzhuan/products/offers/list/) (`zhuanzhuan.list.product_offers`): $0.06 per call · about 10 products per page
+- [Weidian product](https://okdata.online/apis/weidian/products/get/) (`weidian.get.product`): $0.0025 per call
+- [Weidian shop products](https://okdata.online/apis/weidian/shops/products/list/) (`weidian.list.shop_products`): $0.022 per call · about 20 products per page
+- [Walmart seller products](https://okdata.online/apis/walmart/sellers/products/list/) (`walmart.list.seller_products`): $0.0035 per call · about 40 products per page
+- [Coupang Korea category products](https://okdata.online/apis/coupang/categories/products/list/) (`coupang.list.category_products`): $0.06 per call · about 32 products per page
+- [Coupang Korea popular and price-drop products](https://okdata.online/apis/coupang/products/popular/list/) (`coupang.list.popular_products`): $0.06 per call · about 32 products per page
+- [Coupang Korea product and price history](https://okdata.online/apis/coupang/products/get/) (`coupang.get.product`): $0.005 per call
+- [Coupang Taiwan product search](https://okdata.online/apis/coupang/products/search/) (`coupang.search.products`): $0.06 per call · about 25 products per page
+- [Coupang Korea product search](https://okdata.online/apis/coupang/products/search_korea/) (`coupang.search.korea_products`): $0.0035 per call · about 60 products per page
+- [Tokopedia category products](https://okdata.online/apis/tokopedia/categories/products/list/) (`tokopedia.list.category_products`): $0.012 per call · about 20 products per page
+- [Tokopedia related products](https://okdata.online/apis/tokopedia/products/related/) (`tokopedia.related.products`): $0.007 per call · about 12 products per page
+- [Trendyol similar products](https://okdata.online/apis/trendyol/products/related/) (`trendyol.related.products`): $0.009 per call · about 20 products per page
+- [Wildberries product details](https://okdata.online/apis/wildberries/products/get/) (`wildberries.get.product`): $0.0025 per call
 - [Dongchedi new car launches](https://okdata.online/apis/dongchedi/cars/new/list/) (`dongchedi.list.new_cars`): $0.095 per call · about 20 products per page
 - [Coupang Taiwan best sellers](https://okdata.online/apis/coupang/bestsellers/list/) (`coupang.list.bestsellers`): $0.06 per call · about 30 products per page
 - [App Store privacy labels](https://okdata.online/apis/app_store/apps/privacy/get/) (`app_store.get.app_privacy`): $0.035 per call
+- [App Store top charts](https://okdata.online/apis/app_store/charts/apps/list/) (`app_store.list.chart_apps`): $0.007 per call · about 100 products per page
+- [App Store similar apps](https://okdata.online/apis/app_store/apps/related/) (`app_store.related.apps`): $0.007 per call · about 10 products per page
+- [An App Store developer's apps](https://okdata.online/apis/app_store/developers/apps/list/) (`app_store.list.developer_apps`): $0.007 per call · about 50 products per page
+- [Kuaishou shop product](https://okdata.online/apis/kuaishou/products/get/) (`kuaishou.get.product`): $0.035 per call
+- [Shopee flash sale](https://okdata.online/apis/shopee/flash_sales/list/) (`shopee.list.flash_sales`): $0.035 per call · about 16 products per page

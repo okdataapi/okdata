@@ -47,6 +47,7 @@ The CSVs are free to download from each board's page; the latest translated week
 - [Is the heat number on a hot search list a count of searches?](https://okdata.online/answers/hot-search-heat-value-meaning/)
 - [How long do trending topics stay on China's hot search lists?](https://okdata.online/answers/china-trending-topics-how-long/)
 - [How do I let DeepSeek read today's Weibo and Douyin hot search?](https://okdata.online/answers/deepseek-weibo-douyin-hot-search/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Weibo hot search: today’s list](https://okdata.online/tools/hot-search/weibo/)
 

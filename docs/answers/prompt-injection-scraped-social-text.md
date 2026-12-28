@@ -49,7 +49,7 @@ def check(labels):  # run on the model's reply before anything downstream sees i
 | Platform | Per 1,000 comments | Calls per 1,000 |
 |---|---|---|
 | [Douyin video comments](/apis/douyin/videos/comments/list/) | $0.125 | 50 |
-| [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/) | $4.50 | 100 |
+| [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/) | $6.00 | 100 |
 | [YouTube video comments](/apis/youtube/videos/comments/list/) | $0.125 | 50 |
 
 ## Limits of all this
@@ -59,7 +59,7 @@ No prompt wording blocks injection completely; the guardrails above limit the da
 ## Endpoints used
 
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`: $0.0025 per call · about 20 comments per page
 
 ## More about Douyin
@@ -76,8 +76,8 @@ No prompt wording blocks injection completely; the guardrails above limit the da
 - [How do I connect Douyin, Xiaohongshu and WeChat data in WorkBuddy?](https://okdata.online/answers/workbuddy-douyin-xiaohongshu-wechat-data/)
 - [How do I install Xiaohongshu, Douyin and WeChat data skills in OpenClaw?](https://okdata.online/answers/openclaw-xiaohongshu-douyin-skill/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
-- [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 
 ## Sources
 

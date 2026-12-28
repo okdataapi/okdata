@@ -1,10 +1,10 @@
 # Threads API
 
-> Top posts by keyword, single posts, an account's latest posts and the replies under a post.
+> Top posts by keyword and the searches it suggests, single posts and whole threads, an account's latest and media posts, and the replies under a post.
 
 Canonical page: https://okdata.online/apis/threads/
 
-13 endpoints, $0.0025 to $0.005 per call. Region: Global. No Threads login or cookies needed.
+16 endpoints, $0.0025 to $0.005 per call. Region: Global. No Threads login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -21,11 +21,14 @@ Canonical page: https://okdata.online/apis/threads/
 | [Threads recommended posts](https://okdata.online/apis/threads/posts/recommended/list/) | `threads.list.recommended_posts` | Post[] | $0.0025 per call · about 10 posts per page |
 | [Threads account reposts](https://okdata.online/apis/threads/users/reposts/list/) | `threads.list.user_reposts` | Post[] | $0.0025 per call · about 10 posts per page |
 | [Threads account replies](https://okdata.online/apis/threads/users/replies/list/) | `threads.list.user_replies` | Post[] | $0.0025 per call · about 10 posts per page |
+| [Threads account media posts](https://okdata.online/apis/threads/users/media/list/) | `threads.list.user_media` | Post[] | $0.0025 per call · about 10 posts per page |
+| [Threads thread](https://okdata.online/apis/threads/threads/posts/list/) | `threads.list.thread_posts` | Post[] | $0.0025 per call · about 20 posts per page |
+| [Threads search suggestions](https://okdata.online/apis/threads/suggestions/list/) | `threads.list.search_suggestions` | Trend[] | $0.0025 per call · about 10 board entries per page |
 
 ## Good for
 
-- Content research: `threads.search.posts`, `threads.get.post`, `threads.list.user_posts`, `threads.topics.posts.list`, `threads.list.communities`, `threads.list.recommended_posts`, `threads.list.user_reposts`, `threads.list.user_replies`
-- Trend research: `threads.search.posts`, `threads.trends.list`, `threads.topics.posts.list`, `threads.list.communities`, `threads.list.recommended_posts`
-- Competitor monitoring: `threads.get.post`, `threads.list.user_posts`, `threads.get.user`, `threads.metrics.user`, `threads.list.user_reposts`, `threads.list.user_replies`
+- Content research: `threads.search.posts`, `threads.get.post`, `threads.list.user_posts`, `threads.topics.posts.list`, `threads.list.communities`, `threads.list.recommended_posts`, `threads.list.user_reposts`, `threads.list.user_replies`, `threads.list.user_media`, `threads.list.thread_posts`, `threads.list.search_suggestions`
+- Trend research: `threads.search.posts`, `threads.trends.list`, `threads.topics.posts.list`, `threads.list.communities`, `threads.list.recommended_posts`, `threads.list.search_suggestions`
+- Competitor monitoring: `threads.get.post`, `threads.list.user_posts`, `threads.get.user`, `threads.metrics.user`, `threads.list.user_reposts`, `threads.list.user_replies`, `threads.list.user_media`
 - Word of mouth: `threads.posts.comments.list`
 - Creator discovery: `threads.get.user`, `threads.search.users`, `threads.metrics.user`

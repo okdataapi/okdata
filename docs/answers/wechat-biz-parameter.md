@@ -34,7 +34,7 @@ None can be computed from another. You map them by looking them up; [finding an 
 |---|---|---|
 | One article link to full text and gh_ ID | 1 | $0.022 |
 | One account name to gh_ ID and biz | 1 | up to $0.64, $0.064 per account found |
-| Latest 10 articles by gh_ ID | 1 | $0.022 |
+| Latest 10 articles by gh_ ID | 1 | $0.028 |
 
 ## Example: read __biz from any article link
 
@@ -61,7 +61,7 @@ print(item["author"]["id"], biz, base64.b64decode(biz).decode() if biz else None
 ## Endpoints used
 
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`: $0.064 per account · at most $0.64 per call
 
 ## More about WeChat Official Accounts
@@ -74,12 +74,12 @@ print(item["author"]["id"], biz, base64.b64decode(biz).decode() if biz else None
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
 - [What is a WeChat Official Account's original ID (gh_…)?](https://okdata.online/answers/wechat-gh-original-id/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

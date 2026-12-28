@@ -22,9 +22,12 @@ from mcp.shared.exceptions import MCPError
 
 from ._config import KEYS_URL, Settings, remote_headers
 from ._version import __version__
+from ._waits import WAIT_SECONDS
 
 CALL_TIMEOUT = 180.0
 """Seconds a tool call may take: the remote may retry automatically on its side before it answers."""
+MAX_CALL_TIMEOUT = 330.0
+"""The longest any call is waited for: the slowest endpoints' wait_seconds."""
 CONNECT_TIMEOUT = 30.0
 NO_ANSWER = -32050
 """The JSON-RPC error code this bridge gives a request the remote server did not answer."""
@@ -32,6 +35,15 @@ NO_ANSWER = -32050
 
 class ConnectError(Exception):
     """The remote server could not be reached at start."""
+
+
+def call_timeout(tool: str, args: Optional[Mapping[str, Any]]) -> float:
+    """Seconds this tool call is waited for: a `call` to a slow endpoint (AI answers, transcripts) as long as the
+    catalog says it can take (wait_seconds, at most MAX_CALL_TIMEOUT), anything else CALL_TIMEOUT. Giving up
+    sooner leaves a call that still runs on the API and is charged."""
+    capability = args.get("capability") if tool == "call" and args is not None else None
+    wait = float(WAIT_SECONDS.get(capability.strip(), 0)) if isinstance(capability, str) else 0.0
+    return min(max(CALL_TIMEOUT, wait), MAX_CALL_TIMEOUT)
 
 
 def why(exc: BaseException) -> str:
@@ -83,7 +95,8 @@ async def connect_remote(settings: Settings) -> AsyncIterator[Client]:
     """Connects to the remote server (initialize); raises ConnectError when it cannot be reached."""
     http = httpx2.AsyncClient(
         headers=remote_headers(settings),
-        timeout=httpx2.Timeout(CONNECT_TIMEOUT, read=CALL_TIMEOUT),
+        # Shared by every call: the slowest call's wait. Each call's own limit is set where it is sent (forward_call).
+        timeout=httpx2.Timeout(CONNECT_TIMEOUT, read=MAX_CALL_TIMEOUT),
         transport=_AlwaysAnswer(httpx2.AsyncHTTPTransport()),
     )
     client = Client(
@@ -136,7 +149,7 @@ def _tool_error(text: str) -> types.CallToolResult:
 async def forward_call(remote: Client, settings: Settings, tool: str, arguments: Optional[Mapping[str, Any]]) -> types.CallToolResult:
     args = with_idempotency_key(tool, arguments)
     try:
-        return await remote.call_tool(tool, args, read_timeout_seconds=CALL_TIMEOUT + 10)
+        return await remote.call_tool(tool, args, read_timeout_seconds=call_timeout(tool, args) + 10)
     except MCPError as err:
         if err.code in (NO_ANSWER, types.REQUEST_TIMEOUT):
             return _tool_error(no_answer(settings, tool, args, why(err)))

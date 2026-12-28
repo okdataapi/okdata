@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/xiaohongshu/notes/comments/list/
 
 - **Endpoint**: `GET /v1/xiaohongshu/list/note_comments`
 - **ID**: `xiaohongshu.list.note_comments`
-- **Price**: $0.045 per call · about 10 comments per page
+- **Price**: $0.06 per call · about 10 comments per page
 - **Returns**: a page of about 10 comments (`data.items`, Comment objects)
 - **Status**: preview
 - **Good for**: Word of mouth
 
 ## Price
 
-One call costs $0.045 and returns one page of about 10 comments. Collecting 1,000 comments takes about 100 calls, $4.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one page of about 10 comments. Collecting 1,000 comments takes about 100 calls, $6.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -150,9 +150,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "xiaohongshu.list.note_comments",
     "result_status": "complete",
     "billing": {
-      "amount": "0.045",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.955"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -170,11 +170,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xiaohongshu note comments API cost?
 
-One call costs $0.045 and returns one page of about 10 comments. Collecting 1,000 comments takes about 100 calls, $4.50 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one page of about 10 comments. Collecting 1,000 comments takes about 100 calls, $6.00 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.045.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.06.
 
 ### Do I need a Xiaohongshu (RedNote) account, cookies or a QR login?
 
@@ -198,7 +198,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xiaohongshu PGY creator search](https://okdata.online/apis/xiaohongshu/pgy/creators/search/): $0.045 per call · about 20 creators per page
 - [Xiaohongshu PGY creator detail](https://okdata.online/apis/xiaohongshu/pgy/creators/get/): $0.045 per call
 - [Xiaohongshu shop product search](https://okdata.online/apis/xiaohongshu/shop/products/search/): $0.022 per call · about 20 products per page
-- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/): $0.022 per call · about 12 reviews per page
+- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/): $0.022 per call · about 20 reviews per page
 - [Xiaohongshu image search](https://okdata.online/apis/xiaohongshu/images/search/): $0.022 per call · about 20 posts per page
 - [Xiaohongshu comment replies](https://okdata.online/apis/xiaohongshu/comments/replies/list/): $0.035 per call · about 5 comments per page
 - [Xiaohongshu topic notes](https://okdata.online/apis/xiaohongshu/topics/notes/list/): $0.035 per call · about 10 notes per page

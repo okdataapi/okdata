@@ -1,6 +1,6 @@
 # Pinduoduo shop products API
 
-> The best-selling and on-sale products of one shop, 20 a page: title, link, the group-buy price in yuan, the list price and pictures; ext has the single-buy price, the promotion price where there is one, how many a group buy needs and units sold as the label shows them (mostly counted for the whole shop, so not taken as this product's sales). A shop without a public product list gives an empty answer.
+> Up to 20 best-selling and on-sale products of one shop, in one answer with no further pages: title, link, the group-buy price in yuan, the list price and pictures; ext has the single-buy price, the promotion price where there is one, how many a group buy needs and units sold as the label shows them (mostly counted for the whole shop, so not taken as this product's sales). A shop without a public product list gives an empty answer.
 
 Canonical page: https://okdata.online/apis/pinduoduo/shops/products/list/
 
@@ -20,7 +20,6 @@ One call costs $0.012 and returns one page of about 20 products. Collecting 1,00
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
 | `id` | string | yes |  | The shop ID (mall_id, digits: host.id in pinduoduo.list.live_rooms) or a shop link with mall_id in it. (e.g. `815566846`) |
-| `cursor` | string | no |  | Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. |
 | `view` | string: brief / compact / standard / full | no | `full` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
@@ -142,9 +141,9 @@ Or ask an agent that has the MCP server connected:
     ]
   },
   "page": {
-    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
-    "cursor_expires_at": "2026-11-12T08:00:00Z",
-    "has_more": true,
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
     "returned": 1
   },
   "warnings": [],

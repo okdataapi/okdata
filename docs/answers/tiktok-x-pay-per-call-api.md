@@ -16,7 +16,7 @@ Most teams that need TikTok and X data need it in bursts: a campaign check this 
 | X posts for a query (search operators work), about 20 a page | [X post search](/apis/x/posts/search/) | $0.006 |
 | One TikTok video by link: views, likes, comments, shares | [TikTok video](/apis/tiktok/videos/get/) | $0.0025 |
 | One X post by link: views, likes, replies, reposts | [X post](/apis/x/posts/get/) | $0.0025 |
-| Account profile and follower count | [TikTok user](/apis/tiktok/users/get/), [X user](/apis/x/users/get/) | $0.0025, $0.0025 |
+| Account profile and follower count | [TikTok user](/apis/tiktok/users/get/), [X user](/apis/x/users/get/) | $0.0025, $0.0035 |
 
 Both platforms come back in the same shape: `text`, `published_at`, `author`, and `metrics.views`, `likes`, `comments`. One parser handles both.
 
@@ -47,7 +47,7 @@ Add the okdata MCP server to Claude, Cursor or any MCP client and ask in plain w
 - [TikTok video detail](https://okdata.online/apis/tiktok/videos/get/) `tiktok.videos.get`: $0.0025 per call
 - [X post detail](https://okdata.online/apis/x/posts/get/) `x.posts.get`: $0.0025 per call
 - [TikTok account profile](https://okdata.online/apis/tiktok/users/get/) `tiktok.users.get`: $0.0025 per call
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 
 ## More about TikTok
 

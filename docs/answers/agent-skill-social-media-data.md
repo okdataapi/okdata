@@ -85,7 +85,7 @@ A Xiaohongshu skill works the same way: swap the paths for [Xiaohongshu note sea
 
 ## Skill or MCP server?
 
-A skill suits a fixed procedure you repeat: one platform, one shape of output, the same cap every time. If you want Claude to choose among all 1248 endpoints on its own, connect the [MCP server](/mcp/) instead; both can live in the same project. A browser-based skill still has a place for personal, occasional use: it costs nothing and sees what your own account sees, as long as you are around to log in again.
+A skill suits a fixed procedure you repeat: one platform, one shape of output, the same cap every time. If you want Claude to choose among all 1395 endpoints on its own, connect the [MCP server](/mcp/) instead; both can live in the same project. A browser-based skill still has a place for personal, occasional use: it costs nothing and sees what your own account sees, as long as you are around to log in again.
 
 ## Endpoints used
 
@@ -107,8 +107,8 @@ A skill suits a fixed procedure you repeat: one platform, one shape of output, t
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
 - [Am I charged when a data API call fails or finds nothing?](https://okdata.online/answers/failed-api-calls-charged-refund/)
 - [Can ChatGPT or Claude watch a Douyin video? (2026)](https://okdata.online/answers/can-ai-watch-douyin-video/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
-- [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 
 ## Sources
 

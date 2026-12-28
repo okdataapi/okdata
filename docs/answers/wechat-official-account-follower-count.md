@@ -33,12 +33,12 @@ curl -G "https://api.okdata.online/v1/wechat_mp/search/accounts" \
 
 ## Cost
 
-Search is charged per account returned: $0.064 each, at most $0.64 per call. An exact name usually returns one or two accounts. To verify the averages against real articles, one [article history](/apis/wechat_mp/accounts/articles/list/) call lists the last 10 articles for $0.022. The list usually has no reads, so check each article you care about with [article stats](/apis/wechat_mp/articles/metrics/), $0.035 per article; the headlines are the ones to compare with `ext.avg_top_read`.
+Search is charged per account returned: $0.064 each, at most $0.64 per call. An exact name usually returns one or two accounts. To verify the averages against real articles, one [article history](/apis/wechat_mp/accounts/articles/list/) call lists the last 10 articles for $0.028. The list usually has no reads, so check each article you care about with [article stats](/apis/wechat_mp/articles/metrics/), $0.045 per article; the headlines are the ones to compare with `ext.avg_top_read`.
 
 | Check | Calls | Cost, at most |
 |---|---|---|
 | 1 account, estimate and averages | 1 search | $0.64 |
-| Same, plus last 30 articles' reads | 1 search + 3 history + 30 stats | $1.756 |
+| Same, plus last 30 articles' reads | 1 search + 3 history + 30 stats | $2.074 |
 
 ## Caveats
 
@@ -53,8 +53,8 @@ The account owner can export the real follower count and its trend from the back
 ## Endpoints used
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`: $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
 
 ## More about WeChat Official Accounts
 
@@ -67,11 +67,11 @@ The account owner can export the real follower count and its trend from the back
 - [How do I find WeChat Official Accounts in a niche to advertise with?](https://okdata.online/answers/find-wechat-official-accounts-by-topic/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
 - [we-mp-rss keeps asking me to rescan the QR code. How do I keep a WeChat feed running?](https://okdata.online/answers/wechat-mp-login-expired-keep-feed-running/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
-- [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
 
 ## Sources
 

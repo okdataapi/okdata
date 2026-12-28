@@ -203,3 +203,8 @@ console.log('cost: $' + body.meta.billing.amount);
 ### 百度贴吧不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## 百度贴吧的其他接口
+
+- [百度贴吧帖子搜索](https://okdata.online/zh/apis/tieba/posts/search/)：$0.06/次 · 每页约 20 条帖子
+- [百度贴吧帖子楼层](https://okdata.online/zh/apis/tieba/posts/comments/list/)：$0.035/次 · 每页约 20 条评论

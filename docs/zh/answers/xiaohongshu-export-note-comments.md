@@ -4,7 +4,7 @@
 
 > 用 API 翻完一篇小红书笔记下的全部一级评论并存成 CSV：能拿到哪些字段、每 1,000 条评论多少钱，以及条数为什么和 App 里显示的不一样。
 
-**简短回答：**用笔记 ID 调 okdata 的小红书笔记评论接口，一直把游标传回去直到翻完；每页约 10 条，$0.045 一次。1,000 条评论需要 100 次调用，共 $4.50，每条带内容、时间、点赞、回复数和 IP 属地。
+**简短回答：**用笔记 ID 调 okdata 的小红书笔记评论接口，一直把游标传回去直到翻完；每页约 10 条，$0.06 一次。1,000 条评论需要 100 次调用，共 $6.00，每条带内容、时间、点赞、回复数和 IP 属地。
 
 竞品有一篇种草笔记下面有 2,000 条评论，你想把它们放进表格，看看用户到底在吐槽什么。App 里往下刷，刷一阵就加载不出来了；用爬虫，常常只拿到前 10 条，或者翻到一半就超时。下面这个办法能稳稳翻到底。评论接口会帮你一页页翻完，再用一小段脚本写成 CSV。
 
@@ -18,9 +18,9 @@
 
 | 评论数 | 调用次数 | 费用 |
 |---|---|---|
-| 200 | 20 | $0.90 |
-| 1,000 | 100 | $4.50 |
-| 2,000 | 200 | $9.00 |
+| 200 | 20 | $1.20 |
+| 1,000 | 100 | $6.00 |
+| 2,000 | 200 | $12.00 |
 
 每一页返回时单独扣费。只想抽样的话，给翻页次数设个上限。
 
@@ -60,7 +60,7 @@ with open("comments.csv", "w", newline="", encoding="utf-8-sig") as f:
 
 ## 用到的接口
 
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`：$0.045/次
 
 ## 更多小红书内容
@@ -70,15 +70,15 @@ with open("comments.csv", "w", newline="", encoding="utf-8-sig") as f:
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [小红书笔记搜索 API 多少钱？笔记和评论每 1,000 条怎么算](https://okdata.online/zh/answers/xiaohongshu-note-search-api-price/)
 - [有没有不用扫码登录的小红书 MCP？](https://okdata.online/zh/answers/xiaohongshu-mcp-qr-login-expires/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
-- [腾讯元宝能读抖音、小红书的数据吗？](https://okdata.online/zh/answers/yuanbao-douyin-xiaohongshu-data/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
-- [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 
 ## 资料来源
 

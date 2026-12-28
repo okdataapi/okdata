@@ -68,7 +68,7 @@ X 官方的全量历史搜索可以回溯到 2006 年，按量付费账号就能
 
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/) `x.posts.search`：$0.006/次 · 每页约 20 条帖子
 - [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/) `x.users.posts.list`：$0.0025/次 · 每页约 20 条帖子
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0035/条 · 每次最多 $0.35
 - [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list/) `x.posts.replies.list`：$0.0035/次 · 每页约 35 条帖子
 
 ## 更多X（推特）内容

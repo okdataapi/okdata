@@ -28,5 +28,5 @@
 
 ## 返回 XingtuCreatorPost 的接口
 
-- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/) (`douyin.list.xingtu_creator_videos`): $0.005/次 · 每页约 20 条视频
+- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/) (`douyin.list.xingtu_creator_videos`): $0.009/次 · 每页约 20 条视频
 - [抖音星图达人转化视频](https://okdata.online/zh/apis/douyin/xingtu/creators/conversion_videos/list/) (`douyin.list.xingtu_creator_conversion_videos`): $0.005/次 · 每页约 10 条结果

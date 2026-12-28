@@ -4,7 +4,7 @@
 
 > 自建抖音、小红书爬虫的完整成本（人力、账号、代理、服务器），和按次付费接口的账单放在一起比，附一张可以填自己数字的盈亏平衡表。
 
-**简短回答：**大多数团队每月要几千到几万次调用，把人力算进去，按次买通常更便宜。每月 3000 次小红书搜索加 2000 页评论，在 okdata 上是 $225.00；自建爬虫做同样的事，要准备登录账号、代理、服务器，还得有人在平台每次改版后去修。量特别大，或者需要接口不提供的数据时，自建才划算。
+**简短回答：**大多数团队每月要几千到几万次调用，把人力算进去，按次买通常更便宜。每月 3000 次小红书搜索加 2000 页评论，在 okdata 上是 $255.00；自建爬虫做同样的事，要准备登录账号、代理、服务器，还得有人在平台每次改版后去修。量特别大，或者需要接口不提供的数据时，自建才划算。
 
 爬虫代码本身不要钱，抖音、小红书的开源项目 `git clone` 一下就有。所以 V2EX 上这个问题反复出现，有人[请教怎么爬小红书、抖音的内容](https://www.v2ex.com/t/1048151)，也有团队[做 Agent 卡在数据这一环](https://www.v2ex.com/t/1243007)。真正花钱的是代码之外的那些东西。
 
@@ -25,7 +25,7 @@
 | 每月任务 | 接口 | 次数 | 费用 |
 |---|---|---|---|
 | 搜索 3000 次 | [小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/) | 3000 | $135.00 |
-| 评论 2000 页 | [小红书笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | 2000 | $90.00 |
+| 评论 2000 页 | [小红书笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | 2000 | $120.00 |
 | 抖音搜索 3000 次 | [抖音视频搜索](/zh/apis/douyin/videos/search/) | 3000 | $66.00 |
 
 你这边不需要账号、Cookie 或代理：
@@ -53,7 +53,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 
 ## 更多抖音内容
 
@@ -70,7 +70,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 - [怎么让豆包读到抖音、小红书的数据？](https://okdata.online/zh/answers/doubao-douyin-xiaohongshu-data/)
 - [腾讯元宝能读抖音、小红书的数据吗？](https://okdata.online/zh/answers/yuanbao-douyin-xiaohongshu-data/)
 - [怎么用大模型从抖音、小红书评论里提炼用户痛点？](https://okdata.online/zh/answers/llm-comment-pain-points-douyin-xiaohongshu/)
-- [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 
 ## 资料来源
 

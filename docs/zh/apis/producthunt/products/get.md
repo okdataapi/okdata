@@ -198,3 +198,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Product Hunt 热门新品](https://okdata.online/zh/apis/producthunt/products/trending/)：$0.0035/次 · 每页约 20 个商品
 - [Product Hunt 产品评价](https://okdata.online/zh/apis/producthunt/products/reviews/list/)：$0.0035/次 · 每页约 20 条评价
 - [Product Hunt 分类新品](https://okdata.online/zh/apis/producthunt/categories/products/list/)：$0.06/次 · 每页约 50 个商品
+- [Product Hunt 周榜、月榜和年榜](https://okdata.online/zh/apis/producthunt/leaderboard/list/)：$0.06/次 · 每页约 50 条帖子

@@ -14,7 +14,7 @@
 |---|---|---|
 | `api.search(query)` | [X 帖子搜索](/zh/apis/x/posts/search/) | 每页 $0.006 |
 | `api.user_tweets(uid)` | [X 账号帖子列表](/zh/apis/x/users/posts/list/) | 每页 $0.0025 |
-| `api.user_by_login(login)` | [X 账号信息](/zh/apis/x/users/get/) | $0.0025 |
+| `api.user_by_login(login)` | [X 账号信息](/zh/apis/x/users/get/) | $0.0035 |
 | `api.tweet_details(id)` | [X 帖子详情](/zh/apis/x/posts/get/) | $0.0025 |
 
 搜索的 query 和你在 X 搜索框里输入的一样，高级语法照常可用，`sort` 选 `latest` 或 `top`。账号相关的接口传用户名，不传数字 ID。
@@ -64,7 +64,7 @@ for p in search('"向量数据库" -filter:replies lang:zh'):
 
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/) `x.posts.search`：$0.006/次 · 每页约 20 条帖子
 - [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/) `x.users.posts.list`：$0.0025/次 · 每页约 20 条帖子
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0035/条 · 每次最多 $0.35
 - [X 帖子详情](https://okdata.online/zh/apis/x/posts/get/) `x.posts.get`：$0.0025/次
 - [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list/) `x.posts.replies.list`：$0.0035/次 · 每页约 35 条帖子
 

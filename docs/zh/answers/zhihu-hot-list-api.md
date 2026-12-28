@@ -48,6 +48,7 @@
 - [知乎 API](https://okdata.online/zh/apis/zhihu/)
 - [知乎一个问题下的回答怎么批量导出？能拿到全部吗？](https://okdata.online/zh/answers/zhihu-question-answers-export/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [热榜接口](https://okdata.online/zh/roles/trends-list/)
 - [知乎热榜：今日榜单](https://okdata.online/zh/tools/hot-search/zhihu/)
 

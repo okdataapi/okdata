@@ -217,3 +217,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [快手直播搜索](https://okdata.online/zh/apis/kuaishou/live/search/)：$0.022/次 · 每页约 10 条结果
 - [快手热搜人物榜](https://okdata.online/zh/apis/kuaishou/users/trending/)：$0.0025/次 · 每页约 50 个账号
 - [快手音乐搜索](https://okdata.online/zh/apis/kuaishou/music/search/)：$0.022/次 · 每页约 48 条结果
+- [快手图文作品搜索](https://okdata.online/zh/apis/kuaishou/images/search/)：$0.022/次 · 每页约 20 条帖子
+- [快手小店商品详情](https://okdata.online/zh/apis/kuaishou/products/get/)：$0.035/次
+- [快手小店商品带图评价](https://okdata.online/zh/apis/kuaishou/products/reviews/list/)：$0.035/次 · 每页约 10 条评价
+- [快手小店店铺资料](https://okdata.online/zh/apis/kuaishou/shops/get/)：$0.012/次

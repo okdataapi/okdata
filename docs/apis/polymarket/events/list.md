@@ -217,3 +217,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Polymarket event](https://okdata.online/apis/polymarket/events/get/): $0.0025 per call
 - [Polymarket tags](https://okdata.online/apis/polymarket/tags/list/): $0.007 per call · about 50 results per page
 - [Polymarket sports and leagues](https://okdata.online/apis/polymarket/sports/list/): $0.007 per call · about 500 results per page
+- [Polymarket series](https://okdata.online/apis/polymarket/series/list/): $0.016 per call · about 20 results per page

@@ -199,3 +199,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [银行外汇牌价](https://okdata.online/zh/apis/all/exchange_rates/list/)：$0.0025/次 · 每页约 50 条结果
 - [商品条码查询](https://okdata.online/zh/apis/all/barcodes/get/)：$0.007/次
 - [城市机动车尾号限行](https://okdata.online/zh/apis/all/traffic_restrictions/list/)：$0.007/次 · 每页约 10 条结果
+- [全网内容搜索](https://okdata.online/zh/apis/all/posts/search/)：$0.06/次 · 每页约 10 条帖子

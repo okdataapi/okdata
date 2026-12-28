@@ -57,3 +57,11 @@
 - [皮皮虾话题详情](https://okdata.online/zh/apis/pipixia/hashtags/get/) (`pipixia.get.hashtag`): $0.0025/次
 - [Polymarket 体育项目和联赛](https://okdata.online/zh/apis/polymarket/sports/list/) (`polymarket.list.sports`): $0.007/次 · 每页约 500 条结果
 - [Google 新闻话题分栏](https://okdata.online/zh/apis/google/news/topic_sections/list/) (`google.list.topic_sections`): $0.007/次 · 每页约 10 条结果
+- [B站话题搜索](https://okdata.online/zh/apis/bilibili/topics/search/) (`bilibili.search.topics`): $0.06/次 · 每页约 20 条结果
+- [B站话题详情](https://okdata.online/zh/apis/bilibili/topics/get/) (`bilibili.get.topic`): $0.0025/次
+- [Google News 版本列表](https://okdata.online/zh/apis/google/news/editions/list/) (`google.list.news_editions`): $0.007/次 · 每页约 50 条结果
+- [微博单条热搜记录](https://okdata.online/zh/apis/weibo/trends/get/) (`weibo.get.trend`): $0.035/次
+- [微博每日热搜简报](https://okdata.online/zh/apis/weibo/trends/briefs/list/) (`weibo.list.trend_briefs`): $0.0025/次 · 每页约 20 条结果
+- [微博话题数据](https://okdata.online/zh/apis/weibo/topics/get/) (`weibo.get.topic`): $0.035/次
+- [微博关键词声量](https://okdata.online/zh/apis/weibo/keywords/metrics/) (`weibo.metrics.keyword`): $0.035/次
+- [Polymarket 系列](https://okdata.online/zh/apis/polymarket/series/list/) (`polymarket.list.series`): $0.016/次 · 每页约 20 条结果

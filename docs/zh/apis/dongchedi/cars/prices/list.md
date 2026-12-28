@@ -1,6 +1,6 @@
 # 懂车帝车型本地报价 API
 
-> 按车系取懂车帝上这款车每个车型版本在某个城市（默认北京）的报价，一次返回全部：车型 ID 和名称（如 2027款 300TSI 尊享版）、指导价（original_price，已公布时）和本地经销商报价（price），单位元；ext 里有经销商报价比指导价低多少（price_cut）、年款、品牌和车系、城市和省份，当地有车主上报时还有车主平均裸车价（owner_paid_price）、落地价（owner_total_price，含税费保险）和上报数。
+> 按车系取懂车帝上这款车每个车型版本在某个城市（默认北京）的报价，一次返回全部：车型 ID 和名称（如 2027款 300TSI 尊享版）、指导价（original_price，已公布时）和本地经销商报价（price），单位元；ext 里有经销商报价比指导价低多少（price_cut）、年款、品牌和车系、城市和省份，有车主上报时还有车主平均裸车价（owner_paid_price）、落地价（owner_total_price，含税费保险）和上报数。车主价来自全国车主上报，不只算当地：各城市的上报数一样，均价只差一点，比较城市差价请看经销商报价。
 
 网页版：https://okdata.online/zh/apis/dongchedi/cars/prices/list/
 

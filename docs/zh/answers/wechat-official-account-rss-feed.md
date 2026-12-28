@@ -4,7 +4,7 @@
 
 > 微信不提供 RSS。用公众号的文章列表生成一个标准 RSS 源，放在任何地方，用任何阅读器订阅。费用和代码。
 
-**简短回答：**微信没有 RSS，只能自己生成：调用 okdata 的公众号历史文章接口（每次 $0.022，返回最新 10 篇），把结果写成 RSS 文件让阅读器去拉。一个号每天刷新两次，每月 $1.32；二十个号是 $26.40。
+**简短回答：**微信没有 RSS，只能自己生成：调用 okdata 的公众号历史文章接口（每次 $0.028，返回最新 10 篇），把结果写成 RSS 文件让阅读器去拉。一个号每天刷新两次，每月 $1.68；二十个号是 $33.60。
 
 别的订阅都在 Reeder、Inoreader 或 Folo 里看，唯独关心的那几个公众号只能在微信里刷。微信从来没提供过 RSS，所以订阅源得自己生成。真正需要数据的部分很小：[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)返回一个号最新的 10 篇文章，带标题、链接、摘要和发布时间，正好一一对应 RSS 的 item。脚本把它写进 `feed.xml`，阅读器像订阅普通网站一样去拉这个文件。
 
@@ -49,9 +49,9 @@ open("feed.xml", "w", encoding="utf-8").write(rss)
 
 | 订阅数 | 每天刷新 | 每月调用 | 每月费用 |
 |---|---|---|---|
-| 1 | 2 次 | 60 | $1.32 |
-| 20 | 2 次 | 1,200 | $26.40 |
-| 20 | 6 次 | 3,600 | $79.20 |
+| 1 | 2 次 | 60 | $1.68 |
+| 20 | 2 次 | 1,200 | $33.60 |
+| 20 | 6 次 | 3,600 | $100.80 |
 
 搜索时加 `view=full`，每个号都会带 `ext.articles_per_week`（每周发文数）。一周发两次的号用不着一天刷六次，刷一次就够了。
 
@@ -71,7 +71,7 @@ wewe-rss、we-mp-rss 这类自部署项目也能生成公众号 RSS，不花钱�
 
 ## 用到的接口
 
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`：$0.064/条 · 每次最多 $0.64
 
 ## 更多微信公众号内容
@@ -84,12 +84,12 @@ wewe-rss、we-mp-rss 这类自部署项目也能生成公众号 RSS，不花钱�
 - [为什么 ChatGPT、Claude 打不开公众号文章链接？怎么让 AI 读到全文？](https://okdata.online/zh/answers/ai-read-wechat-article-link/)
 - [怎么不登录导出一个公众号的全部历史文章？](https://okdata.online/zh/answers/export-wechat-official-account-articles/)
 - [怎么查一个公众号的 biz 和原始 ID（gh_ 开头）？](https://okdata.online/zh/answers/find-wechat-official-account-id/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 - [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [公众号文章和阅读数接口有哪些？官方接口、第三方 API、开源工具、数据平台 4 类方案怎么选（2026）](https://okdata.online/zh/compare/wechat-article-data-apis/)
 - [获取微信公众号数据的几种办法：官方接口、RSS 桥接和数据接口](https://okdata.online/zh/compare/wechat-official-account-data-apis/)
-- [账号作品列表接口](https://okdata.online/zh/roles/accounts-posts-list/)
 
 ## 资料来源
 

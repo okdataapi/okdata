@@ -48,7 +48,7 @@ So re-checking 30 failed videos costs $0.15 at most. Budget for all 30: a video 
 
 - **Recent uploads:** try again in a day. Automatic captions often appear later.
 - **Talks and podcasts:** run Whisper or another speech model on audio you are allowed to download. That is the only way to get words out of a video with no track.
-- **Tutorials:** look at the description. Many creators paste a script or chapter list there; [YouTube video detail](/apis/youtube/videos/get/) returns it as `text` for $0.0025.
+- **Tutorials:** look at the description. Many creators paste a script or chapter list there; [YouTube video detail](/apis/youtube/videos/get/) returns it as `text` for $0.005.
 - **Your own channel:** upload captions in YouTube Studio, then fetch them again.
 
 ## Keep the batch honest
@@ -75,6 +75,7 @@ Batch patterns and costs for whole lists are on the [video transcript solution p
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Transcript API](https://okdata.online/roles/transcripts-get/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

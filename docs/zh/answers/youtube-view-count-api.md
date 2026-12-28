@@ -4,7 +4,7 @@
 
 > 不用建 Google Cloud 项目，根据链接读取任意公开 YouTube 视频的播放、点赞和评论数。每次查询的价格、curl 示例，以及官方 API 什么时候更省。
 
-**简短回答：**把链接交给 okdata 的 YouTube 视频详情接口（/v1/youtube/get/video），读 metrics.views、metrics.likes 和 metrics.comments：每个视频 $0.0025，普通链接、youtu.be 短链和 Shorts 链接都能用，不需要 Google key。已经有 Google Cloud 项目的话，官方 videos.list 返回同样的数字，只消耗 1 个配额单位。
+**简短回答：**把链接交给 okdata 的 YouTube 视频详情接口（/v1/youtube/get/video），读 metrics.views、metrics.likes 和 metrics.comments：每个视频 $0.005，普通链接、youtu.be 短链和 Shorts 链接都能用，不需要 Google key。已经有 Google Cloud 项目的话，官方 videos.list 返回同样的数字，只消耗 1 个配额单位。
 
 一家代理公司给客户投了 40 条 YouTube 合作视频，每天早上要报播放量。现在是有人挨个点开链接，把数字抄进表格。头一周还行，后来总有哪天会忘。给每个链接定时调用一次接口，就不用再靠人记了。
 
@@ -25,9 +25,9 @@ curl -s -G "https://api.okdata.online/v1/youtube/get/video" \
 
 | 任务 | 调用次数 | 费用 |
 |---|---|---|
-| 查一个视频一次 | 1 | $0.0025 |
-| 40 个视频，每天一次，持续 30 天 | 1,200 | $3.00 |
-| 1,000 次查询 | 1000 | $2.50 |
+| 查一个视频一次 | 1 | $0.005 |
+| 40 个视频，每天一次，持续 30 天 | 1,200 | $6.00 |
+| 1,000 次查询 | 1000 | $5.00 |
 
 视频已经不存在（`not_found`）或调用出错，只要请求到了平台，都照常计费。
 
@@ -53,7 +53,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/get/video" \
 
 ## 用到的接口
 
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 
 ## 更多YouTube内容
 
@@ -69,6 +69,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/get/video" \
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

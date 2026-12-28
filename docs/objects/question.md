@@ -20,3 +20,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 ## Endpoints that return a Question
 
 - [Taobao product Q&A](https://okdata.online/apis/taobao/products/questions/list/) (`taobao.products.questions.list`): $0.06 per call · about 10 results per page
+- [Trendyol product questions](https://okdata.online/apis/trendyol/products/questions/list/) (`trendyol.list.product_questions`): $0.012 per call · about 20 results per page
+- [Wildberries product questions](https://okdata.online/apis/wildberries/products/questions/list/) (`wildberries.list.product_questions`): $0.012 per call · about 20 results per page

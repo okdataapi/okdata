@@ -18,7 +18,7 @@ Chinese consumer conversation is spread over more apps than in the West, and eac
 - **Weibo, Bilibili, Kuaishou, Zhihu**: news and public debate, long-form video, lower-tier cities, Q&A.
 - **E-commerce**: Taobao and Tmall, 1688, Xianyu and Douyin Shop listings and reviews.
 
-Write down the five or six calls your job needs (for example "search RedNote notes for a keyword, then read the comments of the top 20") and check each one is offered, not just the platform's name on a logo strip. On okdata these are [RedNote note search](/apis/xiaohongshu/notes/search/), [Douyin video search](/apis/douyin/videos/search/), [WeChat Official Account articles](/apis/wechat_mp/accounts/articles/list/) and [Xingtu creator search](/apis/douyin/xingtu/creators/search/), among 1248 endpoints on 135 platforms.
+Write down the five or six calls your job needs (for example "search RedNote notes for a keyword, then read the comments of the top 20") and check each one is offered, not just the platform's name on a logo strip. On okdata these are [RedNote note search](/apis/xiaohongshu/notes/search/), [Douyin video search](/apis/douyin/videos/search/), [WeChat Official Account articles](/apis/wechat_mp/accounts/articles/list/) and [Xingtu creator search](/apis/douyin/xingtu/creators/search/), among 1395 endpoints on 143 platforms.
 
 ## 2. Does it work from outside China, with no Chinese account?
 
@@ -65,7 +65,7 @@ To see the six checks against a real job, the [RedNote data guide for agents out
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Douyin Xingtu creator search](https://okdata.online/apis/douyin/xingtu/creators/search/) `douyin.xingtu.creators.search`: $0.005 per call · about 20 creators per page
 
 ## More about Xiaohongshu (RedNote)
@@ -83,7 +83,7 @@ To see the six checks against a real job, the [RedNote data guide for agents out
 - [What does it cost to pull 1,000 posts from X, TikTok, Weibo or Xiaohongshu through an API?](https://okdata.online/answers/social-media-posts-cost-per-1000/)
 - [How do I install Xiaohongshu, Douyin and WeChat data skills in OpenClaw?](https://okdata.online/answers/openclaw-xiaohongshu-douyin-skill/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
-- [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 
 ## Sources
 

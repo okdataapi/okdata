@@ -50,6 +50,7 @@ You pay per call, with no subscription. A new key comes with $0.20 of trial cred
 - [How do I get a 1688 offer's tiered wholesale prices, minimum order and shipping fee through an API?](https://okdata.online/answers/1688-tiered-price-moq-shipping-fee/)
 - [How much cheaper is 1688 than AliExpress for the same product, and how do I check it by API?](https://okdata.online/answers/aliexpress-vs-1688-price-gap/)
 - [Product detail API](https://okdata.online/roles/products-get/)
+- [1688 trending searches: today’s list](https://okdata.online/tools/hot-search/1688/)
 
 ## Sources
 

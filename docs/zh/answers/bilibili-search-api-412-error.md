@@ -78,6 +78,7 @@ for v in page["data"]["items"]:
 - [怎么抓取 B 站视频下面的评论？](https://okdata.online/zh/answers/bilibili-video-comments-api/)
 - [B 站 BV 号和 AV 号是什么关系，数据库里该存哪个？](https://okdata.online/zh/answers/bilibili-bv-vs-av-number/)
 - [B 站的 mid（UID）是什么，从哪里拿到？](https://okdata.online/zh/answers/bilibili-mid-uid/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
 - [B站热搜榜：今日榜单](https://okdata.online/zh/tools/hot-search/bilibili/)

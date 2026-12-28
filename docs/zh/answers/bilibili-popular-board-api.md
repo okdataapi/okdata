@@ -85,6 +85,7 @@ json.dump(top, open(f"bili-popular-{stamp}.json", "w", encoding="utf-8"), ensure
 - [怎么做一个每天早上把微博、抖音、B站、小红书热榜用 AI 总结后推到群里的机器人？](https://okdata.online/zh/answers/ai-hot-search-digest-bot/)
 - [有没有一个接口能拿到微博、B站、抖音、小红书的热榜？](https://okdata.online/zh/answers/china-hot-lists-one-api/)
 - [怎么让 DeepSeek 读到今天的微博热搜和抖音热搜？](https://okdata.online/zh/answers/deepseek-weibo-douyin-hot-search/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [评论接口](https://okdata.online/zh/roles/posts-comments-list/)
 - [热榜接口](https://okdata.online/zh/roles/trends-list/)
 - [热门内容接口](https://okdata.online/zh/roles/posts-trending/)

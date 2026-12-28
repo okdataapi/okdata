@@ -53,9 +53,19 @@ def make_config(
     return Config(url, key or None, timeout, RetryPolicy(max_retries, retry_base_delay, max_retry_delay), headers)
 
 
-def call_request(endpoint_id: str, params: Mapping[str, Any], idempotency_key: Optional[str], timeout: Optional[float]) -> Send:
-    req = build_request(endpoint_id, endpoint(endpoint_id), params)
-    return Send(req.method, req.path, tuple(req.query), req.body, idempotency_key or str(uuid.uuid4()), True, timeout)
+def slow_wait(info: Optional[EndpointInfo], client_timeout: Optional[float]) -> Optional[float]:
+    """A slow endpoint's wait (catalog wait_seconds: AI answers, transcripts) when it is longer than the client's
+    timeout: giving up sooner leaves a call that still runs on the API and is charged. Else None (the client's)."""
+    wait = float(info.wait_seconds) if info is not None and info.wait_seconds else 0.0
+    return wait if client_timeout is not None and wait > client_timeout else None
+
+
+def call_request(endpoint_id: str, params: Mapping[str, Any], idempotency_key: Optional[str], timeout: Optional[float],
+                 client_timeout: Optional[float] = None) -> Send:
+    info = endpoint(endpoint_id)
+    req = build_request(endpoint_id, info, params)
+    wait = timeout if timeout is not None else slow_wait(info, client_timeout)
+    return Send(req.method, req.path, tuple(req.query), req.body, idempotency_key or str(uuid.uuid4()), True, wait)
 
 
 def merge_params(params: Optional[Mapping[str, Any]], kwargs: Mapping[str, Any]) -> Dict[str, Any]:

@@ -190,16 +190,12 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More WeChat Official Accounts endpoints
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/): $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/): $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/): $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/): $0.022 per call
 - [Official Account profile](https://okdata.online/apis/wechat_mp/accounts/get/): $0.022 per call
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/): $0.035 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/): $0.045 per call
 - [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/): $0.035 per call · about 3 comments per page
 - [Official Account owner](https://okdata.online/apis/wechat_mp/accounts/owner/get/): $0.19 per call
-- [Huxuan Official Account search](https://okdata.online/apis/wechat_mp/huxuan/creators/search/): $0.19 per call · about 30 creators per page
-- [Huxuan Official Account profile](https://okdata.online/apis/wechat_mp/huxuan/creators/get/): $0.095 per call
-- [Huxuan Official Account articles](https://okdata.online/apis/wechat_mp/huxuan/creators/articles/list/): $0.19 per call · about 20 articles per page
-- [Huxuan Official Account article](https://okdata.online/apis/wechat_mp/huxuan/articles/get/): $0.095 per call
 - [Official Account article with stats](https://okdata.online/apis/wechat_mp/articles/full/get/): $0.075 per call
 - [WeChat popular articles](https://okdata.online/apis/wechat_mp/articles/trending/): $0.075 per call · about 50 articles per page
 - [WeChat Official Account: its Channels account](https://okdata.online/apis/wechat_mp/accounts/channel/get/): $0.38 per call

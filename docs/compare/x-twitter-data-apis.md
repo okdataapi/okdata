@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/compare/x-twitter-data-apis/
 
 > Ways to get public X (Twitter) data in 2026: X's own pay-per-use API, scraping and third-party pay-per-call APIs, compared on cost per 1,000 posts, search depth, terms and upkeep.
 
-okdata reads public X data with one key and no X developer app: post search costs $0.006 a page of about 20 posts, about $0.30 per 1,000, profiles $0.0025 each and trends $0.012 a call. X's own API is pay-per-use with no subscription: $5 per 1,000 posts read, $10 per 1,000 users and 1 cent per trends request; recent search covers 7 days, full-archive search is open to pay-per-use accounts, post reads are capped at 3 million a month, and it is the route for posting, DMs and your own account's data. Scraping X yourself costs nothing in code but breaks X's terms, which set liquidated damages of $15,000 per million posts above a million in 24 hours; third-party pay-per-call APIs differ in page size, search depth and coverage.
+okdata reads public X data with one key and no X developer app: post search costs $0.006 a page of about 20 posts, about $0.30 per 1,000, profiles $0.0035 each and trends $0.012 a call. X's own API is pay-per-use with no subscription: $5 per 1,000 posts read, $10 per 1,000 users and 1 cent per trends request; recent search covers 7 days, full-archive search is open to pay-per-use accounts, post reads are capped at 3 million a month, and it is the route for posting, DMs and your own account's data. Scraping X yourself costs nothing in code but breaks X's terms, which set liquidated damages of $15,000 per million posts above a million in 24 hours; third-party pay-per-call APIs differ in page size, search depth and coverage.
 
 Updated 2026-12-18 · Other options checked on 2026-12-17
 
@@ -12,11 +12,11 @@ X now sells its own API per use, so the official route and the alternatives are 
 
 ## What okdata returns and what it costs
 
-okdata is a read-only data API billed per call: 135 platforms behind one key, with no X account or developer app needed. For X:
+okdata is a read-only data API billed per call: 143 platforms behind one key, with no X account or developer app needed. For X:
 
 - [Post search](https://okdata.online/apis/x/posts/search/): latest or top, and X's search operators work, such as quoted phrases, `lang:`, `since:` and `until:` ([which operators work](https://okdata.online/answers/x-search-operators-api/)). $0.006 a page of about 20 posts, about $0.30 per 1,000.
 - [Account posts](https://okdata.online/apis/x/users/posts/list/): an account's posts, newest first, $0.0025 a page.
-- [Profiles](https://okdata.online/apis/x/users/get/): followers, following, post count and bio by handle or ID, or up to 100 IDs in one call, $0.0025 per account.
+- [Profiles](https://okdata.online/apis/x/users/get/): followers, following, post count and bio by handle or ID, or up to 100 IDs in one call, $0.0035 per account.
 - [One post](https://okdata.online/apis/x/posts/get/) by ID or link, with views, likes, reposts and replies: $0.0025.
 - [Replies](https://okdata.online/apis/x/posts/replies/list/) at $0.0035 a page of about 35, and [quote posts](https://okdata.online/apis/x/posts/quotes/list/) at $0.00033 each.
 - [Trends](https://okdata.online/apis/x/trends/list/), worldwide or for one country, $0.012 a call. The [X trends board](https://okdata.online/tools/hot-search/x/) shows them for free, no key.
@@ -31,10 +31,10 @@ On 17 December 2026, between 03:42 and 03:45 UTC, we ran a small job through okd
 |---|---|---|---|
 | Latest posts for `"claude code"`, 5 pages | 100 posts from 82 accounts, all written in the previous 12.4 minutes: 49 in Japanese, 25 in English, 24 in Chinese | $0.03 | $0.50 for 100 post reads |
 | The same phrase with `since:2025-06-01 until:2025-06-02`, sorted by top | 20 posts from 1–3 June 2025 | $0.006 | $0.10 for 20 post reads, through full-archive search |
-| Profiles of the 18 accounts on the first page, in one call | 18 profiles, from 59 to 21,665 followers | $0.045 | $0.18 for 18 user reads |
+| Profiles of the 18 accounts on the first page, in one call | 18 profiles, from 59 to 21,665 followers | $0.063 | $0.18 for 18 user reads |
 | The most-replied of those June posts, then one page of its replies | The post (130,243 views, 1,021 likes, 55 replies) and 35 of the replies | $0.006 | $0.18 for 36 post reads |
 | United States trends | 29 topics | $0.012 | 1 cent |
-| All of it | | $0.099 | $0.97 |
+| All of it | | $0.117 | $0.97 |
 
 Two things stand out. Volume sets the bill more than any unit price: the newest 100 posts for one product name covered 12.4 minutes, so following that phrase around the clock means thousands of posts a day, at $5 per 1,000 on X's API and about $0.30 per 1,000 here. And trends are the one read in this job that costs more here than on X's API: $0.012 a call against 1 cent. X does not charge twice for the same post within a UTC day, which changes nothing in this run but helps a job that rereads the same posts.
 
@@ -47,7 +47,7 @@ The X API row comes from X's own pricing, search, rate-limit and policy pages, r
 | X API, pay-per-use (official) | Recent search (last 7 days) and full-archive search back to March 2006, users, trends, post counts, likes, lists and Spaces; posting, DMs and your own account's data | $5 per 1,000 posts read, $10 per 1,000 users, 1 cent per trends request, $1 per 1,000 for your own data; post reads capped at 3 million a month; up to $70 of one-time credit for new paying accounts | An X account, the developer console, an app, a card and prepaid credits | Sanctioned by X; what you pass on to others is limited to post and user IDs | Products that post or manage accounts, full-archive research, anything that must run on X's own terms |
 | Scraping X yourself | What a logged-in browser sees | Free in code; you supply accounts, proxies and time | Logged-in X accounts | Against X's terms, with liquidated damages above a million posts a day; accounts get locked and scrapers break when X changes | One-off checks and learning |
 | Third-party pay-per-call APIs | Public posts, search, profiles, replies, trends; coverage varies | Per post, per page or per call; page sizes and search depth differ | An API key; no X developer app | No scraper to maintain; depends on the service and its terms | Public X data in code or an AI agent |
-| okdata | Search with X operators (back to June 2025 in our run), account posts, profiles in batches of up to 100, posts with views, replies, quotes, trends by country | Search $0.006 a page (about $0.30 per 1,000 posts), profiles $0.0025 each, trends $0.012 a call; a new key comes with $0.20 of trial credit | A key; no X account | Read-only | Monitoring, research and AI agents that read public X data |
+| okdata | Search with X operators (back to June 2025 in our run), account posts, profiles in batches of up to 100, posts with views, replies, quotes, trends by country | Search $0.006 a page (about $0.30 per 1,000 posts), profiles $0.0035 each, trends $0.012 a call; a new key comes with $0.20 of trial credit | A key; no X account | Read-only | Monitoring, research and AI agents that read public X data |
 
 ## Price per 1,000, by job
 
@@ -58,7 +58,7 @@ What 1,000 items of each kind cost on X's API (rates on X's pricing page, read 1
 | Posts from a search | $5.00 (billed per post read) | $0.006 | 20 | $0.30 |
 | Posts from one account's timeline | $5.00 (billed per post read; $1.00 for your own account's posts under Owned Reads) | $0.0025 | 16 (first page for @OpenAI) | about $0.16 |
 | Replies to one post | $5.00 (replies are post reads) | $0.0035 | 36 (a post with 1,378 replies) | about $0.07 |
-| Profiles | $10.00 (billed per user read) | $0.0025 a profile, up to 100 in one call | 1 a profile | $2.50 |
+| Profiles | $10.00 (billed per user read) | $0.0035 a profile, up to 100 in one call | 1 a profile | $3.50 |
 
 Search fills its page of 20; a timeline page can come back short, as the first @OpenAI page did with 16 of 20, so budget timelines by the posts you actually receive. The same runs on [TikTok](https://okdata.online/answers/tiktok-api-cost-per-1000/), [YouTube](https://okdata.online/answers/youtube-api-cost-per-1000/) and [Instagram](https://okdata.online/answers/instagram-api-cost-per-1000/) have their own pages, and [the cross-platform table](https://okdata.online/answers/social-media-posts-cost-per-1000/) puts X next to the rest.
 
@@ -147,7 +147,7 @@ Not without X's written consent. Its terms prohibit crawling or scraping in any 
 ## Endpoints mentioned
 
 - [X post search](https://okdata.online/apis/x/posts/search/) `x.search.posts`: $0.006 per call · about 20 posts per page
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.get.user`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.get.user`: $0.0035 per account · at most $0.35 per call
 - [X account posts](https://okdata.online/apis/x/users/posts/list/) `x.list.user_posts`: $0.0025 per call · about 20 posts per page
 - [X post detail](https://okdata.online/apis/x/posts/get/) `x.get.post`: $0.0025 per call
 - [X post replies](https://okdata.online/apis/x/posts/replies/list/) `x.list.post_replies`: $0.0035 per call · about 35 posts per page
@@ -182,6 +182,7 @@ Not without X's written consent. Its terms prohibit crawling or scraping in any 
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)

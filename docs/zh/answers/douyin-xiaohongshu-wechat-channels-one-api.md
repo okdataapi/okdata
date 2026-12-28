@@ -4,7 +4,7 @@
 
 > 一个 Key 搜抖音、小红书和视频号，返回同一种帖子结构。三个搜索各给什么、哪些数字是空的、每周花多少钱，附 Python 代码。
 
-**简短回答：**有。okdata 用一个 Key 就能搜这三个平台，结果都是同一种帖子对象：抖音视频搜索 $0.022 一页，小红书笔记搜索 $0.045 一页，视频号视频搜索 $0.095 一页。视频号搜索结果里没有点赞、评论数，要的那几条再用视频号视频详情补，$0.022 一条。每周 5 个关键词三个平台各搜一遍，补 20 条视频号的数字，再拉每个平台前 10 条的评论，共 $2.755。
+**简短回答：**有。okdata 用一个 Key 就能搜这三个平台，结果都是同一种帖子对象：抖音视频搜索 $0.022 一页，小红书笔记搜索 $0.045 一页，视频号视频搜索 $0.095 一页。视频号搜索结果里没有点赞、评论数，要的那几条再用视频号视频详情补，$0.022 一条。每周 5 个关键词三个平台各搜一遍，补 20 条视频号的数字，再拉每个平台前 10 条的评论，共 $2.905。
 
 一个做咖啡的品牌，每周要一张表：抖音、小红书、视频号上这周大家发了哪些“冻干咖啡”的内容，点赞和评论放在一起比。三个平台的开放平台各自要单独申请、单独审核，而且主要服务登录并授权给你应用的账号（区别见[官方 API 和第三方数据接口](/zh/answers/official-api-vs-third-party-social-data/)）。常用的开源爬虫能抓抖音和小红书，视频号到 2026 年 11 月在其中一个项目里还是待实现的功能建议。用一个数据接口、一个 Key，三个平台都能拿。
 
@@ -70,8 +70,8 @@ for platform, path in SEARCH.items():
 |---|---|---|
 | 5 个关键词，三个平台各翻 2 页 | 30 | $1.62 |
 | 补 20 条视频号视频的数字 | 20 | $0.44 |
-| 每个平台前 10 条内容的第一页评论 | 30 | $0.695 |
-| 一周合计 | 80 | $2.755 |
+| 每个平台前 10 条内容的第一页评论 | 30 | $0.845 |
+| 一周合计 | 80 | $2.905 |
 
 价格以美元计，预付，支持银行卡、支付宝和微信支付，新 Key 有免费试用（$0.20 额度）。
 
@@ -108,10 +108,10 @@ for platform, path in SEARCH.items():
 - [小红书 API Python 教程：笔记、博主和评论（2026）](https://okdata.online/zh/guides/xiaohongshu-api-python/)
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
-- [view=compact 和 fields= 是做什么的，会影响价格吗？](https://okdata.online/zh/answers/api-view-fields-params/)
-- [扣子（Coze）或 Dify 工作流里，怎么不用 Cookie 拿到抖音、小红书数据？](https://okdata.online/zh/answers/coze-dify-douyin-xiaohongshu-data/)
-- [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
+- [做竞品监控，有没有能同时拿抖音、小红书、B站数据的 API 服务？](https://okdata.online/zh/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
 
 ## 资料来源
 

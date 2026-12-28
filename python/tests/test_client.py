@@ -260,6 +260,31 @@ class TestRetries:
             OkData(KEY, base_url=api.url, max_retries=0, timeout=0.1, sleep=slept.append).x.get.post(id="1")
         assert info.value.code == "client_timeout" and info.value.retry == "same_key"
 
+    def test_slow_endpoint_waits_its_wait_seconds_unless_the_call_sets_a_timeout(self, api: MockApi, slept: List[float]) -> None:
+        doubao = endpoint("ai_search.doubao.answers.get")
+        assert doubao is not None and doubao.wait_seconds == 330
+        assert endpoint("douyin.search.videos").wait_seconds is None  # type: ignore[union-attr]
+        api.handle(lambda req, n: Reply(body=item_body({"id": "1"}), delay=0.5))
+        short = OkData(KEY, base_url=api.url, max_retries=0, timeout=0.1, sleep=slept.append)
+        assert short.call("ai_search.doubao.answers.get", query="露营装备推荐").item["id"] == "1"
+        with pytest.raises(OkDataConnectionError) as info:
+            short.call("ai_search.doubao.answers.get", query="露营装备推荐", timeout=0.1)
+        assert info.value.code == "client_timeout"
+
+    def test_waits_160_s_by_default_longer_than_the_api_takes_to_answer_a_call(self) -> None:
+        from okdata._transport import DEFAULT_TIMEOUT
+        assert DEFAULT_TIMEOUT == 160.0
+        assert OkData(KEY)._cfg.timeout == 160.0 and AsyncOkData(KEY)._cfg.timeout == 160.0
+
+    def test_async_slow_endpoint_waits_its_wait_seconds(self, api: MockApi) -> None:
+        api.handle(lambda req, n: Reply(body=item_body({"id": "1"}), delay=0.5))
+
+        async def run() -> str:
+            async with AsyncOkData(KEY, base_url=api.url, max_retries=0, timeout=0.1) as short:
+                return str((await short.call("ai_search.doubao.answers.get", query="露营装备推荐")).item["id"])
+
+        assert asyncio.run(run()) == "1"
+
     def test_garbled_200_is_resent_with_the_same_key(self, api: MockApi, slept: List[float]) -> None:
         api.handle(lambda req, n: Reply(200, text='{"code":"ok","data":') if n == 0 else Reply(body=item_body({"id": "1"}, replayed=True, amount="0")))
         assert OkData(KEY, base_url=api.url, sleep=slept.append).x.get.post(id="1").replayed

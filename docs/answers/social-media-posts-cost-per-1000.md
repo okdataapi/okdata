@@ -21,7 +21,7 @@ Say you are writing a launch report and want 1,000 posts per platform that menti
 | Bilibili: [video search](/apis/bilibili/videos/search/) | Not checked for this page | $0.0025 | 20 | $0.125 |
 | Douyin: [video search](/apis/douyin/videos/search/) | Search needs a separate permission and is not for data services ([details](/answers/douyin-open-platform-api-access/)) | $0.022 | 7 | $3.146 |
 | Xiaohongshu: [note search](/apis/xiaohongshu/notes/search/) | No notes API; the open platform serves shops ([details](/answers/xiaohongshu-open-platform-api/)) | $0.045 | 9, then 19 | about $3.21 (28 notes for two calls) |
-| WeChat: [account articles](/apis/wechat_mp/accounts/articles/list/) | Only your own account's published articles ([details](/answers/wechat-mp-api-limits/)) | $0.022 | 10 | $2.20 |
+| WeChat: [account articles](/apis/wechat_mp/accounts/articles/list/) | Only your own account's published articles ([details](/answers/wechat-mp-api-limits/)) | $0.028 | 10 | $2.80 |
 
 The queries were "standing desk" and "standing desk review" for X, TikTok, YouTube and Reddit, #desksetup on Instagram, 露营装备 on Weibo, Bilibili and Douyin, 防晒霜 推荐 on Xiaohongshu, and one large news account on WeChat. Xiaohongshu is the one platform whose pages came back short: a full page holds up to 20 notes, so $2.25 is the floor, and a first page of 9 put our run above it. WeChat's list gives titles, links and times; the full text of an article is a [separate call](/apis/wechat_mp/articles/get/) at $0.022.
 
@@ -70,7 +70,7 @@ If the posts feed a trend report, the [trend research guide](/solutions/trend-re
 - [Bilibili video search](https://okdata.online/apis/bilibili/videos/search/) `bilibili.videos.search`: $0.0025 per call · about 20 videos per page
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 
 ## More about X (Twitter)
 

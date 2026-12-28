@@ -185,3 +185,11 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if Coupang does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Coupang endpoints
+
+- [Coupang Korea category products](https://okdata.online/apis/coupang/categories/products/list/): $0.06 per call · about 32 products per page
+- [Coupang Korea popular and price-drop products](https://okdata.online/apis/coupang/products/popular/list/): $0.06 per call · about 32 products per page
+- [Coupang Korea product and price history](https://okdata.online/apis/coupang/products/get/): $0.005 per call
+- [Coupang Taiwan product search](https://okdata.online/apis/coupang/products/search/): $0.06 per call · about 25 products per page
+- [Coupang Korea product search](https://okdata.online/apis/coupang/products/search_korea/): $0.0035 per call · about 60 products per page

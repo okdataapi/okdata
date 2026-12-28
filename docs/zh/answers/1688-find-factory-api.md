@@ -53,6 +53,7 @@
 - [人在海外，如何凭一张图片在 1688 找到同款货源？](https://okdata.online/zh/answers/1688-search-by-image-same-product/)
 - [1688 一个店铺的全部商品怎么导出？能按销量排吗？](https://okdata.online/zh/answers/1688-shop-all-products-export/)
 - [如何通过接口获取 1688 商品的阶梯批发价、起批量和运费？](https://okdata.online/zh/answers/1688-tiered-price-moq-shipping-fee/)
+- [1688 热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/1688/)
 
 ## 资料来源
 

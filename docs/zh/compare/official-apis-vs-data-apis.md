@@ -32,7 +32,7 @@
 | YouTube | YouTube Data API v3 | 有 Google Cloud 项目即可；部分方法要 OAuth | 搜索和视频详情可以；字幕下载只限你有编辑权限的视频 | 默认每天 100 次 search.list、100 次上传，其余方法合计 10,000 单位；下载一次字幕 200 单位 | [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/)：每页 $0.005，按次计费，不占每日配额；有字幕的公开视频都能取字幕 |
 | TikTok | Research API | 通过审批的研究者：美国、欧洲经济区、英国、加拿大、瑞士的学术机构，欧盟的非营利研究机构，以及研究青少年网络安全的巴西机构；要求独立于商业利益 | 按研究条款使用公开的账号和内容数据 | 需提交研究计划、伦理审查证明并披露资金来源；一般 4 周内答复；页面未写价格 | [TikTok 视频搜索](https://okdata.online/zh/apis/tiktok/videos/search/)：每页约 30 条 $0.0025 |
 | 抖音 | 抖音开放平台 | 应用逐项申请能力；涉及用户的数据还要该用户授权 | 授权过你的应用的用户的粉丝列表和粉丝画像（粉丝列表最多 5,000）；获得该能力的应用可用视频搜索接口（scope 为 `aweme.dy.video_search`） | 按能力审批；搜索文档列出了“应用未获得该能力”和“quota 已用完”等错误码 | [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/)：每页约 7 条 $0.022 |
-| 微信公众号 | 公众号接口 | 账号本身（用它的 AppID 和 AppSecret 换 access_token，并从白名单 IP 调用），或它授权过的第三方平台 | 只有调用方账号自己发布的文章，每次 1 到 20 篇 | access_token 有效期 7,200 秒；所读页面未写价格 | [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：用 `gh_` 原始 ID 查任意公开账号，最新 10 篇 $0.022 |
+| 微信公众号 | 公众号接口 | 账号本身（用它的 AppID 和 AppSecret 换 access_token，并从白名单 IP 调用），或它授权过的第三方平台 | 只有调用方账号自己发布的文章，每次 1 到 20 篇 | access_token 有效期 7,200 秒；所读页面未写价格 | [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：用 `gh_` 原始 ID 查任意公开账号，最新 10 篇 $0.028 |
 
 ## okdata 的不同之处
 
@@ -96,7 +96,7 @@ Agent 也可以通过 [MCP 服务器](https://okdata.online/zh/mcp/)做同样的
 - [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/) `youtube.search.videos`：$0.005/次 · 每页约 20 条视频
 - [TikTok 视频搜索](https://okdata.online/zh/apis/tiktok/videos/search/) `tiktok.search.videos`：$0.0025/次 · 每页约 30 条视频
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.search.videos`：$0.022/次 · 每页约 7 条视频
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`：$0.028/次 · 每页约 10 篇文章
 
 ## 更多X（推特）内容
 
@@ -128,6 +128,7 @@ Agent 也可以通过 [MCP 服务器](https://okdata.online/zh/mcp/)做同样的
 
 ## 其他对比
 
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/x-twitter-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)

@@ -37,3 +37,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Craigslist categories](https://okdata.online/apis/craigslist/categories/list/) (`craigslist.list.categories`): $0.0025 per call · about 178 results per page
 - [Shopee shop categories](https://okdata.online/apis/shopee/shops/categories/list/) (`shopee.list.shop_categories`): $0.075 per call · about 50 results per page
 - [Douyu live categories](https://okdata.online/apis/douyu/categories/list/) (`douyu.list.categories`): $0.007 per call · about 100 results per page
+- [Fanqie Novel chart categories](https://okdata.online/apis/fanqie/categories/list/) (`fanqie.list.categories`): $0.007 per call · about 40 results per page
+- [Weibo's video channels](https://okdata.online/apis/weibo/videos/channels/list/) (`weibo.list.video_channels`): $0.007 per call · about 95 results per page
+- [Agoda city search](https://okdata.online/apis/agoda/cities/search/) (`agoda.search.cities`): $0.0025 per call · about 20 results per page

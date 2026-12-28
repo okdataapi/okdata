@@ -1,19 +1,19 @@
 # Official Account article stats API
 
-> The counts of an article right now, by its link: reads, likes, recommends (在看, ext.recommends with view=full), shares, saves and comments. Only the counts: title and text come from wechat_mp.articles.get.
+> The counts of an article right now, by its link: reads, likes, recommends (在看, ext.recommends with view=full), shares and comments. Saves are usually not included: metrics.favorites is then left out and meta.unavailable says so; wechat_mp.articles.full.get has them. Only the counts: title and text come from wechat_mp.articles.get.
 
 Canonical page: https://okdata.online/apis/wechat_mp/articles/metrics/
 
 - **Endpoint**: `GET /v1/wechat_mp/metrics/article`
 - **ID**: `wechat_mp.metrics.article`
-- **Price**: $0.035 per call
+- **Price**: $0.045 per call
 - **Returns**: one Post object (`data.item`)
 - **Status**: preview
 - **Good for**: Competitor monitoring, Content research
 
 ## Price
 
-One call costs $0.035 and returns one post. 1,000 lookups cost $35.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.045 and returns one post. 1,000 lookups cost $45.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -138,7 +138,7 @@ Or ask an agent that has the MCP server connected:
         "likes": 48200,
         "comments": 1312,
         "shares": 2210,
-        "favorites": 9650,
+        "favorites": null,
         "reposts": null
       },
       "images": null,
@@ -150,11 +150,12 @@ Or ask an agent that has the MCP server connected:
     "capability": "wechat_mp.metrics.article",
     "result_status": "complete",
     "billing": {
-      "amount": "0.035",
+      "amount": "0.045",
       "currency": "USD",
-      "balance_after": "9.965"
+      "balance_after": "9.955"
     },
     "unavailable": {
+      "metrics.favorites": "capability",
       "metrics.reposts": "platform"
     },
     "cached": false,
@@ -172,7 +173,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Official Account article stats API cost?
 
-One call costs $0.035 and returns one post. 1,000 lookups cost $35.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.045 and returns one post. 1,000 lookups cost $45.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -193,16 +194,12 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More WeChat Official Accounts endpoints
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/): $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/): $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/): $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/): $0.022 per call
 - [Official Account profile](https://okdata.online/apis/wechat_mp/accounts/get/): $0.022 per call
 - [Official Account article comments](https://okdata.online/apis/wechat_mp/articles/comments/list/): $0.035 per call · about 20 comments per page
 - [Official Account comment replies](https://okdata.online/apis/wechat_mp/comments/replies/list/): $0.035 per call · about 3 comments per page
 - [Official Account owner](https://okdata.online/apis/wechat_mp/accounts/owner/get/): $0.19 per call
-- [Huxuan Official Account search](https://okdata.online/apis/wechat_mp/huxuan/creators/search/): $0.19 per call · about 30 creators per page
-- [Huxuan Official Account profile](https://okdata.online/apis/wechat_mp/huxuan/creators/get/): $0.095 per call
-- [Huxuan Official Account articles](https://okdata.online/apis/wechat_mp/huxuan/creators/articles/list/): $0.19 per call · about 20 articles per page
-- [Huxuan Official Account article](https://okdata.online/apis/wechat_mp/huxuan/articles/get/): $0.095 per call
 - [Official Account article with stats](https://okdata.online/apis/wechat_mp/articles/full/get/): $0.075 per call
 - [WeChat popular articles](https://okdata.online/apis/wechat_mp/articles/trending/): $0.075 per call · about 50 articles per page
 - [WeChat Official Account: its Channels account](https://okdata.online/apis/wechat_mp/accounts/channel/get/): $0.38 per call

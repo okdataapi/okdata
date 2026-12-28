@@ -32,7 +32,7 @@
 ## 返回 Product 的接口
 
 - [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search/) (`tiktok.search.shop_products`): $0.005/次 · 每页约 30 个商品
-- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) (`tiktok.get.shop_product`): $0.0035/次
+- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) (`tiktok.get.shop_product`): $0.005/次
 - [小红书商城商品搜索](https://okdata.online/zh/apis/xiaohongshu/shop/products/search/) (`xiaohongshu.search.shop_products`): $0.022/次 · 每页约 20 个商品
 - [小红书商城商品详情](https://okdata.online/zh/apis/xiaohongshu/shop/products/get/) (`xiaohongshu.get.shop_product`): $0.022/次
 - [TikTok Shop 店铺商品](https://okdata.online/zh/apis/tiktok/shop/sellers/products/list/) (`tiktok.list.shop_seller_products`): $0.0025/次 · 每页约 20 个商品
@@ -40,7 +40,8 @@
 - [亚马逊商品详情](https://okdata.online/zh/apis/amazon/products/get/) (`amazon.products.get`): $0.022/次
 - [亚马逊畅销榜](https://okdata.online/zh/apis/amazon/bestsellers/list/) (`amazon.bestsellers.list`): $0.022/次 · 每页约 50 个商品
 - [亚马逊类目商品](https://okdata.online/zh/apis/amazon/categories/products/list/) (`amazon.categories.products.list`): $0.035/次 · 每页约 48 个商品
-- [速卖通商品搜索](https://okdata.online/zh/apis/aliexpress/products/search/) (`aliexpress.products.search`): $0.0025/次 · 每页约 20 个商品
+- [速卖通商品搜索](https://okdata.online/zh/apis/aliexpress/products/search/) (`aliexpress.products.search`): $0.022/次 · 每页约 20 个商品
+- [速卖通商品详情](https://okdata.online/zh/apis/aliexpress/products/get/) (`aliexpress.products.get`): $0.0035/次
 - [淘宝商品搜索](https://okdata.online/zh/apis/taobao/products/search/) (`taobao.products.search`): $0.075/次 · 每页约 10 个商品
 - [淘宝商品详情](https://okdata.online/zh/apis/taobao/products/get/) (`taobao.products.get`): $0.06/次
 - [淘宝店铺商品](https://okdata.online/zh/apis/taobao/shops/products/list/) (`taobao.shops.products.list`): $0.075/次 · 每页约 60 个商品
@@ -78,6 +79,9 @@
 - [Google 购物搜索](https://okdata.online/zh/apis/google/shopping/search/) (`google.shopping.search`): $0.012/次 · 每页约 40 个商品
 - [TikTok Shop 热卖榜](https://okdata.online/zh/apis/tiktok/shop/products/trending/) (`tiktok.shop.products.trending`): $0.0025/次 · 每页约 20 个商品
 - [TikTok Shop 类目商品](https://okdata.online/zh/apis/tiktok/shop/categories/products/list/) (`tiktok.shop.categories.products.list`): $0.0025/次 · 每页约 15 个商品
+- [Shopee 商品搜索](https://okdata.online/zh/apis/shopee/products/search/) (`shopee.products.search`): $0.016/次 · 每页约 20 个商品
+- [Shopee 商品详情](https://okdata.online/zh/apis/shopee/products/get/) (`shopee.products.get`): $0.0035/次
+- [Shopee 店铺商品](https://okdata.online/zh/apis/shopee/shops/products/list/) (`shopee.shops.products.list`): $0.0035/次 · 每页约 20 个商品
 - [eBay 商品搜索](https://okdata.online/zh/apis/ebay/products/search/) (`ebay.products.search`): $0.0035/次 · 每页约 20 个商品
 - [eBay 商品详情](https://okdata.online/zh/apis/ebay/products/get/) (`ebay.products.get`): $0.0025/次
 - [eBay 已售商品](https://okdata.online/zh/apis/ebay/products/sold/list/) (`ebay.products.sold.list`): $0.0035/次 · 每页约 20 个商品
@@ -148,6 +152,26 @@
 - [Trendyol 类目榜前 100](https://okdata.online/zh/apis/trendyol/categories/rankings/list/) (`trendyol.list.category_rankings`): $0.009/次 · 每页约 20 个商品
 - [1688 定制货盘](https://okdata.online/zh/apis/alibaba_1688/custom/products/list/) (`alibaba_1688.list.custom_made_products`): $0.009/次 · 每页约 20 个商品
 - [App Store 应用搜索](https://okdata.online/zh/apis/app_store/apps/search/) (`app_store.search.apps`): $0.0025/次 · 每页约 20 个商品
+- [淘宝类目商品](https://okdata.online/zh/apis/taobao/categories/products/list/) (`taobao.list.category_products`): $0.045/次 · 每页约 20 个商品
+- [转转新上架商品](https://okdata.online/zh/apis/zhuanzhuan/products/new/list/) (`zhuanzhuan.list.new_products`): $0.06/次 · 每页约 10 个商品
+- [转转同款在售](https://okdata.online/zh/apis/zhuanzhuan/products/offers/list/) (`zhuanzhuan.list.product_offers`): $0.06/次 · 每页约 10 个商品
+- [微店商品详情](https://okdata.online/zh/apis/weidian/products/get/) (`weidian.get.product`): $0.0025/次
+- [微店店铺商品](https://okdata.online/zh/apis/weidian/shops/products/list/) (`weidian.list.shop_products`): $0.022/次 · 每页约 20 个商品
+- [Walmart 卖家在售商品](https://okdata.online/zh/apis/walmart/sellers/products/list/) (`walmart.list.seller_products`): $0.0035/次 · 每页约 40 个商品
+- [Coupang 酷澎韩国类目商品](https://okdata.online/zh/apis/coupang/categories/products/list/) (`coupang.list.category_products`): $0.06/次 · 每页约 32 个商品
+- [Coupang 酷澎韩国热销和降价商品](https://okdata.online/zh/apis/coupang/products/popular/list/) (`coupang.list.popular_products`): $0.06/次 · 每页约 32 个商品
+- [Coupang 酷澎韩国商品和价格走势](https://okdata.online/zh/apis/coupang/products/get/) (`coupang.get.product`): $0.005/次
+- [Coupang 酷澎台湾商品搜索](https://okdata.online/zh/apis/coupang/products/search/) (`coupang.search.products`): $0.06/次 · 每页约 25 个商品
+- [Coupang 酷澎韩国商品搜索](https://okdata.online/zh/apis/coupang/products/search_korea/) (`coupang.search.korea_products`): $0.0035/次 · 每页约 60 个商品
+- [Tokopedia 类目商品](https://okdata.online/zh/apis/tokopedia/categories/products/list/) (`tokopedia.list.category_products`): $0.012/次 · 每页约 20 个商品
+- [Tokopedia 相关商品](https://okdata.online/zh/apis/tokopedia/products/related/) (`tokopedia.related.products`): $0.007/次 · 每页约 12 个商品
+- [Trendyol 相似商品](https://okdata.online/zh/apis/trendyol/products/related/) (`trendyol.related.products`): $0.009/次 · 每页约 20 个商品
+- [Wildberries 商品详情](https://okdata.online/zh/apis/wildberries/products/get/) (`wildberries.get.product`): $0.0025/次
 - [懂车帝新车上市](https://okdata.online/zh/apis/dongchedi/cars/new/list/) (`dongchedi.list.new_cars`): $0.095/次 · 每页约 20 个商品
 - [Coupang 酷澎台湾畅销榜](https://okdata.online/zh/apis/coupang/bestsellers/list/) (`coupang.list.bestsellers`): $0.06/次 · 每页约 30 个商品
 - [App Store 隐私标签](https://okdata.online/zh/apis/app_store/apps/privacy/get/) (`app_store.get.app_privacy`): $0.035/次
+- [App Store 排行榜](https://okdata.online/zh/apis/app_store/charts/apps/list/) (`app_store.list.chart_apps`): $0.007/次 · 每页约 100 个商品
+- [App Store 相似应用](https://okdata.online/zh/apis/app_store/apps/related/) (`app_store.related.apps`): $0.007/次 · 每页约 10 个商品
+- [App Store 开发者的应用](https://okdata.online/zh/apis/app_store/developers/apps/list/) (`app_store.list.developer_apps`): $0.007/次 · 每页约 50 个商品
+- [快手小店商品详情](https://okdata.online/zh/apis/kuaishou/products/get/) (`kuaishou.get.product`): $0.035/次
+- [Shopee 限时抢购](https://okdata.online/zh/apis/shopee/flash_sales/list/) (`shopee.list.flash_sales`): $0.035/次 · 每页约 16 个商品

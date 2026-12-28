@@ -66,12 +66,12 @@ New accounts get $0.20 of free credit, enough to pull this board many times.
 - [How do I find Douyin videos with the highest completion rate?](https://okdata.online/answers/douyin-high-completion-rate-videos/)
 - [How do I find Douyin videos that went viral from small accounts?](https://okdata.online/answers/douyin-low-fan-viral-videos/)
 - [How do I find viral Douyin videos in a product category?](https://okdata.online/answers/douyin-category-viral-videos/)
-- [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
+- [Is there one API to monitor competitors on Douyin, RedNote and Bilibili?](https://okdata.online/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

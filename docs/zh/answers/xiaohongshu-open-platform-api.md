@@ -4,7 +4,7 @@
 
 > 小红书开放平台是电商开放平台：订单、商品、库存、物流、财务接口，只对企业服务商和企业店铺开放，服务商按类目交 1–2 万元保证金，没有笔记搜索和评论接口。
 
-**简短回答：**小红书开放平台（open.xiaohongshu.com）是电商开放平台，接口覆盖订单、售后、商品、库存、物流、财务等店铺经营数据，只对企业资质的软件服务商和企业店铺开放，接口列表里没有搜索笔记、读取评论的接口；要拿公开笔记和评论，okdata 按次收费，笔记搜索每页 $0.045，评论每页 $0.045。入驻服务市场的服务商还要按类目缴存保证金，比如打单工具 1 万元、企业 ERP 2 万元，多款应用累加；新对接的服务商默认限流为每个应用 100 次/秒。
+**简短回答：**小红书开放平台（open.xiaohongshu.com）是电商开放平台，接口覆盖订单、售后、商品、库存、物流、财务等店铺经营数据，只对企业资质的软件服务商和企业店铺开放，接口列表里没有搜索笔记、读取评论的接口；要拿公开笔记和评论，okdata 按次收费，笔记搜索每页 $0.045，评论每页 $0.06。入驻服务市场的服务商还要按类目缴存保证金，比如打单工具 1 万元、企业 ERP 2 万元，多款应用累加；新对接的服务商默认限流为每个应用 100 次/秒。
 
 不少人第一次听说“小红书有开放平台”，是在想批量看笔记、导出评论的时候。打开 open.xiaohongshu.com，页面标题写的是“电商开放平台”：它服务的是店铺经营，ERP、打单、搬家上货、进销存，和笔记、评论、达人数据不是一回事。下面按官方文档整理它的接口范围、入驻条件、限流和保证金，读取日期 2026-12-18。
 
@@ -38,7 +38,7 @@ okdata 按次收费，不用资质审核，不交保证金，新 key 自带 $0.2
 |---|---|---|
 | 一个关键词搜一页笔记 | [笔记搜索](/zh/apis/xiaohongshu/notes/search/) | $0.045，每页最多 20 条 |
 | 10 个关键词各搜一页 | 笔记搜索 ×10 | $0.45 |
-| 一篇笔记的 100 条评论 | [笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) ×10 | $0.45 |
+| 一篇笔记的 100 条评论 | [笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) ×10 | $0.60 |
 | 一个博主最近 100 篇笔记 | [博主笔记列表](/zh/apis/xiaohongshu/users/notes/list/) ×5 | $0.175 |
 
 2026-12-18 实测：搜“防晒霜 推荐”，第一页返回 9 条，第二页 19 条，每页都是 $0.045。每 1,000 条笔记和评论怎么算，见[小红书笔记搜索 API 多少钱？](/zh/answers/xiaohongshu-note-search-api-price/)。
@@ -64,7 +64,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 ## 用到的接口
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/) `xiaohongshu.users.notes.list`：$0.035/次 · 每页约 20 篇笔记
 
 ## 更多小红书内容
@@ -74,15 +74,15 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
 - [小红书笔记搜索 API 多少钱？笔记和评论每 1,000 条怎么算](https://okdata.online/zh/answers/xiaohongshu-note-search-api-price/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
-- [小红书有没有官方 API 可以搜笔记、读评论？](https://okdata.online/zh/answers/xiaohongshu-official-api/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
-- [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## 资料来源
 

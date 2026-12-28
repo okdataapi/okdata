@@ -111,6 +111,7 @@ A new key comes with $0.20 of trial credit, enough to check a shortlist before y
 - [How do I get a 1688 offer's tiered wholesale prices, minimum order and shipping fee through an API?](https://okdata.online/answers/1688-tiered-price-moq-shipping-fee/)
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [1688 trending searches: today’s list](https://okdata.online/tools/hot-search/1688/)
 
 ## Sources
 

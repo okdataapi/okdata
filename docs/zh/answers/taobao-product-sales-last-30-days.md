@@ -92,6 +92,7 @@ for sold_30d, label, price, title, shop in sorted(rows, reverse=True):
 - [闲鱼二手价和淘宝新品价怎么对比？](https://okdata.online/zh/answers/xianyu-used-vs-taobao-new-price/)
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
 - [商品搜索接口](https://okdata.online/zh/roles/products-search/)
+- [淘宝热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/taobao/)
 
 ## 资料来源
 

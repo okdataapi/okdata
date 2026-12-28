@@ -4,7 +4,7 @@
 
 > 用自己账号登录的自部署 MCP、浏览器自动化 MCP 和托管的数据 MCP 对比：要不要登录、能不能发帖评论、覆盖哪些平台、跑在哪里、失败了谁买单。
 
-okdata 的托管 MCP 服务器地址是 https://api.okdata.online/mcp，只要一个 API key，读 135 个平台的公开数据：find 和 describe 免费，call 按接口价格收费，$0.00033 起；请求到了平台的调用，返回为空或出错也照常计费。用自己账号登录的开源自部署 MCP 还能发笔记、发评论，代价是你得在一台机器上一直保持登录。核对于 2026-11-12。
+okdata 的托管 MCP 服务器地址是 https://api.okdata.online/mcp，只要一个 API key，读 143 个平台的公开数据：find 和 describe 免费，call 按接口价格收费，$0.00033 起；请求到了平台的调用，返回为空或出错也照常计费。用自己账号登录的开源自部署 MCP 还能发笔记、发评论，代价是你得在一台机器上一直保持登录。核对于 2026-11-12。
 
 更新于 2026-12-11 · 其他方案核对于 2026-11-12
 
@@ -32,7 +32,7 @@ Claude、Cursor、ChatGPT 这类 AI 客户端，靠 MCP 服务器拿到自己原
 | 浏览器自动化 MCP（开源） | 浏览器里登录了什么就能用什么：持久化 profile 会保存登录信息，也可以连接你已经打开的标签页 | 浏览器里你能做的它都能做 | 本机，一般用 Node.js 启动 | 任意网站 | 免费；无障碍树（accessibility tree）这类网页快照放进模型上下文会很占篇幅 |
 | 自己的爬虫包一层 MCP | 一般要用爬虫需要的平台账号 | 看你怎么实现 | 你部署在哪就在哪 | 爬虫覆盖什么就是什么 | 服务器、代理和维护都是你的 |
 | 其他托管的社媒数据 MCP | 一般是 API key | 查看服务商的工具列表 | 服务商的地址 | 查看服务商的接口列表 | 查看服务商的价格和计费条款 |
-| okdata | 不需要，`Authorization` 请求头里放一个 API key | 不能，只读公开数据 | 托管，Streamable HTTP，地址 `https://api.okdata.online/mcp` | 135 个平台、1248 个接口，含抖音、小红书和微信 | `find`、`describe` 免费；`call` 按接口价格计费，请求到了平台的空结果和出错也计费 |
+| okdata | 不需要，`Authorization` 请求头里放一个 API key | 不能，只读公开数据 | 托管，Streamable HTTP，地址 `https://api.okdata.online/mcp` | 143 个平台、1395 个接口，含抖音、小红书和微信 | `find`、`describe` 免费；`call` 按接口价格计费，请求到了平台的空结果和出错也计费 |
 
 ## okdata 的不同之处
 
@@ -103,9 +103,9 @@ Claude、Cursor、ChatGPT 这类 AI 客户端，靠 MCP 服务器拿到自己原
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 - [view=compact 和 fields= 是做什么的，会影响价格吗？](https://okdata.online/zh/answers/api-view-fields-params/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
-- [通过 API 拿 1000 条 X、TikTok、微博或小红书的帖子要多少钱？](https://okdata.online/zh/answers/social-media-posts-cost-per-1000/)
 
 ## 资料来源
 
@@ -116,6 +116,7 @@ Claude、Cursor、ChatGPT 这类 AI 客户端，靠 MCP 服务器拿到自己原
 
 ## 其他对比
 
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/x-twitter-data-apis/)

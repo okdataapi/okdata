@@ -193,3 +193,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Amazon seller feedback](https://okdata.online/apis/amazon/sellers/reviews/list/): $0.0035 per call · about 5 reviews per page
 - [Amazon creator storefront](https://okdata.online/apis/amazon/creators/storefront/get/): $0.005 per call
 - [Amazon Today's Deals](https://okdata.online/apis/amazon/deals/list/): $0.0025 per call · about 30 products per page
+- [Amazon search suggestions](https://okdata.online/apis/amazon/suggestions/list/): $0.0025 per call · about 10 board entries per page
+- [Amazon Best Sellers categories](https://okdata.online/apis/amazon/bestsellers/categories/list/): $0.0025 per call · about 40 results per page
+- [Amazon product review summary](https://okdata.online/apis/amazon/products/review_summary/get/): $0.035 per call
+- [Amazon seller profile](https://okdata.online/apis/amazon/sellers/get/): $0.0025 per call

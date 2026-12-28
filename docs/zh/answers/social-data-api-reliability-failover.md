@@ -13,7 +13,7 @@
 - **自动重试。** 遇到平台出错、繁忙或超时，我们这边会先自动重试，你这边感觉不到。
 - **失败只计一次费。** 重试后仍失败时，返回 `fetch_failed`（502）或 `busy`（503），`retry: "yes"`。请求到了平台的话，这次按接口价格计一次费，返回体里 `charged` 为 true，并给出 `amount`；我们这边重试多少次都只算一次。一次失败的[抖音搜索](/zh/apis/douyin/videos/search/)收 $0.022，你再重试是新的调用，照常 $0.022。
 - **字段不变。** 每个平台都映射到同一套对象上。暂时取不到的字段为 null，`meta.unavailable` 会说明原因，你的解析代码不会因此出错。
-- **状态可查。** `GET https://api.okdata.online/v1/catalog/status` 不需要 key：哪些接口暂停或降级（最近一小时大部分调用失败），事故记录及计费说明，以及最近 30 天调用成功返回的比例；[状态页](/zh/status/)上也能看到。
+- **状态可查。** `GET https://api.okdata.online/v1/catalog/status` 不需要 key：哪些接口暂停或降级（最近的调用有一半以上失败），事故记录及计费说明，以及最近 30 天调用成功返回的比例；[状态页](/zh/status/)上也能看到。
 
 有一个限制：翻页用的 cursor 有时效，翻到一半遇到故障，下一页可能也会失败；等一会儿重试，或者从第一页重新开始。
 
@@ -72,9 +72,9 @@ posts = call("/v1/x/search/posts", query="你的品牌", sort="latest")
 - [智能体超时后重试工具调用，会不会被重复扣费？](https://okdata.online/zh/answers/agent-retry-charged-twice/)
 - [按次计费的数据接口，会不会项目做到一半突然涨价？](https://okdata.online/zh/answers/data-api-price-changes/)
 - [抓取社交媒体上的公开数据合法吗？](https://okdata.online/zh/answers/is-scraping-public-social-media-data-legal/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/x-twitter-data-apis/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 
 ## 资料来源
 

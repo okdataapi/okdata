@@ -1,6 +1,6 @@
 # Snapchat public stories API
 
-> The snaps a public creator shows on Snapchat now, from their public story and saved highlights: each snap's picture or video link and thumbnail, and the title of the story or highlight it belongs to (ext.story_title). Snapchat gives no time for these snaps.
+> The snaps in a public creator's Snapchat story right now (a story stays up for 24 hours): each snap's picture or video link, its thumbnail where given, when it was posted, and the story's title where given (ext.story_title). A creator with no story up answers an empty list; the highlights saved on the profile are snapchat.list.user_highlights.
 
 Canonical page: https://okdata.online/apis/snapchat/users/stories/list/
 
@@ -19,7 +19,7 @@ One call costs $0.0035 and returns one page of about 50 posts. Collecting 1,000 
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
-| `username` | string | yes |  | The Snapchat handle (the part after snapchat.com/add/ or snapchat.com/@), with or without @, or the profile link. (e.g. `mrbeast`) |
+| `username` | string | yes |  | The Snapchat handle (the part after snapchat.com/add/ or snapchat.com/@), with or without @, or the profile link. (e.g. `nba`) |
 | `view` | string: brief / compact / standard / full | no | `standard` | How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext. |
 | `fields` | string[] | no |  | Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated. |
 
@@ -51,7 +51,7 @@ Each item is a [Post](https://okdata.online/docs/objects/post/).
 ```bash
 curl -G "https://api.okdata.online/v1/snapchat/list/user_stories" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
-  --data-urlencode 'username=mrbeast'
+  --data-urlencode 'username=nba'
 ```
 
 ### Python
@@ -63,7 +63,7 @@ import requests
 resp = requests.get(
     "https://api.okdata.online/v1/snapchat/list/user_stories",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
-    params={"username": "mrbeast"},
+    params={"username": "nba"},
     timeout=60,
 )
 body = resp.json()
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 
 ```ts
 const url = new URL('https://api.okdata.online/v1/snapchat/list/user_stories');
-url.searchParams.set('username', "mrbeast");
+url.searchParams.set('username', "nba");
 
 const res = await fetch(url, {
   headers: {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "name": "call",
   "arguments": {
     "capability": "snapchat.list.user_stories",
-    "username": "mrbeast"
+    "username": "nba"
   }
 }
 ```
@@ -208,5 +208,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Snapchat endpoints
 
 - [Snapchat creator profile](https://okdata.online/apis/snapchat/users/get/): $0.0035 per call
+- [Snapchat story highlights](https://okdata.online/apis/snapchat/users/highlights/list/): $0.0035 per call · about 32 posts per page
 - [Snapchat creator Spotlight videos](https://okdata.online/apis/snapchat/users/videos/list/): $0.005 per call · about 20 videos per page
 - [Snapchat Spotlight video](https://okdata.online/apis/snapchat/videos/get/): $0.0035 per call

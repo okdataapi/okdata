@@ -223,3 +223,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [A Chinese bank's exchange rates](https://okdata.online/apis/all/exchange_rates/list/): $0.0025 per call · about 50 results per page
 - [Product by barcode](https://okdata.online/apis/all/barcodes/get/): $0.007 per call
 - [Plate-number traffic restrictions in a Chinese city](https://okdata.online/apis/all/traffic_restrictions/list/): $0.007 per call · about 10 results per page
+- [Search posts across Chinese platforms](https://okdata.online/apis/all/posts/search/): $0.06 per call · about 10 posts per page

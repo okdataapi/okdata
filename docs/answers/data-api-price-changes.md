@@ -63,10 +63,10 @@ Current prices and the rules for what is never charged are on the [pricing page]
 - [What happens to a social data API when the platform changes or an endpoint breaks?](https://okdata.online/answers/social-data-api-reliability-failover/)
 - [If my agent retries a tool call after a timeout, will I be charged twice?](https://okdata.online/answers/agent-retry-charged-twice/)
 - [How do I give a LangChain or LangGraph agent social media data tools?](https://okdata.online/answers/langchain-mcp-social-data-tools/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
-- [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 
 ## Sources
 

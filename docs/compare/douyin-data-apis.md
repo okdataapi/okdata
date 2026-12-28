@@ -12,7 +12,7 @@ The first question about Douyin data is usually whether there is an official API
 
 ## What okdata returns and what it costs
 
-okdata is a per-call data API: 135 platforms and 1248 endpoints behind one key, with no Douyin account needed. For Douyin:
+okdata is a per-call data API: 143 platforms and 1395 endpoints behind one key, with no Douyin account needed. For Douyin:
 
 - [Video search](https://okdata.online/apis/douyin/videos/search/): public videos by keyword, $0.022 a page.
 - [Video comments](https://okdata.online/apis/douyin/videos/comments/list/): about 20 comments a page for $0.0025, each with likes, reply count, time and IP location; about $0.125 per 1,000.
@@ -143,10 +143,10 @@ Public data is still covered by the platform's terms and by the Personal Informa
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
 - [How can a company outside China get Douyin data in English?](https://okdata.online/answers/douyin-data-outside-china-english/)
 - [My Douyin scraper stopped working after a signature change. Should I fix it or switch to an API?](https://okdata.online/answers/douyin-scraper-broke-signature/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
-- [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 
 ## Sources
 
@@ -159,6 +159,7 @@ Public data is still covered by the platform's terms and by the Personal Informa
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)

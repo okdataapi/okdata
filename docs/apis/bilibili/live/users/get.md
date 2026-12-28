@@ -235,3 +235,15 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Bilibili anime schedule](https://okdata.online/apis/bilibili/bangumi/schedule/list/): $0.095 per call · about 50 results per page
 - [Bilibili Manga charts](https://okdata.online/apis/bilibili/manga/trending/): $0.095 per call · about 50 results per page
 - [Bilibili topic posts](https://okdata.online/apis/bilibili/topics/posts/list/): $0.06 per call · about 20 posts per page
+- [Bilibili rankings](https://okdata.online/apis/bilibili/videos/ranking/list/): $0.016 per call · about 100 posts per page
+- [Bilibili videos in a sub-section](https://okdata.online/apis/bilibili/categories/videos/list/): $0.028 per call · about 50 videos per page
+- [Bilibili live rooms now](https://okdata.online/apis/bilibili/live/rooms/list/): $0.028 per call · about 30 results per page
+- [Bilibili topic search](https://okdata.online/apis/bilibili/topics/search/): $0.06 per call · about 20 results per page
+- [Bilibili topic](https://okdata.online/apis/bilibili/topics/get/): $0.0025 per call
+- [Bilibili search suggestions](https://okdata.online/apis/bilibili/keywords/related/): $0.0025 per call · about 10 results per page
+- [Bilibili's ticketed events](https://okdata.online/apis/bilibili/events/list/): $0.028 per call · about 16 results per page
+- [Bilibili event and its tickets](https://okdata.online/apis/bilibili/events/get/): $0.0025 per call
+- [Bilibili season episodes](https://okdata.online/apis/bilibili/bangumi/episodes/list/): $0.028 per call · about 20 posts per page
+- [Bilibili anime and film library](https://okdata.online/apis/bilibili/bangumi/library/list/): $0.045 per call · about 20 results per page
+- [Bilibili anime and film charts](https://okdata.online/apis/bilibili/bangumi/ranking/list/): $0.095 per call · about 100 results per page
+- [Bilibili anime reviews, all of them](https://okdata.online/apis/bilibili/bangumi/reviews/all/list/): $0.022 per call · about 20 reviews per page

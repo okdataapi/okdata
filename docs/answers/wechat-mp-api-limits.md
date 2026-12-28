@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/wechat-mp-api-limits/
 
 > WeChat's daily API quotas for a new Official Account (2,000 access tokens, 100 calls to the published list at 20 items each), who may call them, and why none reads other accounts.
 
-**Short answer: **WeChat caps each Official Account's API calls per day, so a new account gets 2,000 access-token requests and 100 calls to its published-articles list at up to 20 items a call, and that list only covers the calling account (or accounts that authorized your third-party platform), so no official endpoint reads another account's articles, while okdata reads any public account's article list for $0.022 a page of 10 and an article's full text for $0.022. Going over a cap returns error 45009, and a verified account can reset its counts 10 times a month. Since July 2025 personal and unverified accounts have lost access to the published-list endpoint.
+**Short answer: **WeChat caps each Official Account's API calls per day, so a new account gets 2,000 access-token requests and 100 calls to its published-articles list at up to 20 items a call, and that list only covers the calling account (or accounts that authorized your third-party platform), so no official endpoint reads another account's articles, while okdata reads any public account's article list for $0.028 a page of 10 and an article's full text for $0.022. Going over a cap returns error 45009, and a verified account can reset its counts 10 times a month. Since July 2025 personal and unverified accounts have lost access to the published-list endpoint.
 
 If you track Chinese brands, media or competitors, their WeChat Official Accounts (公众号) are where the long-form content lives, and the natural first stop is WeChat's own API. It works for an account you run, within daily quotas and only once the account is verified. It does not work for anyone else's account. These are the numbers from WeChat's documentation, read on 18 December 2026.
 
@@ -52,11 +52,11 @@ okdata reads public articles from any Official Account, per call, without a veri
 
 | Job | Endpoint | Cost |
 |---|---|---|
-| An account's latest page of articles (title, link, publish time) | [Official Account articles](/apis/wechat_mp/accounts/articles/list/) | $0.022 for 10 articles |
+| An account's latest page of articles (title, link, publish time) | [Official Account articles](/apis/wechat_mp/accounts/articles/list/) | $0.028 for 10 articles |
 | One article's full text | [Article text](/apis/wechat_mp/articles/get/) | $0.022 |
-| One article's reads, likes and other counts | [Article metrics](/apis/wechat_mp/articles/metrics/) | $0.035 |
-| 20 accounts, one page each, daily for 30 days | article list ×600 | $13.20 |
-| 1,000 articles with full text | list ×100 + text ×1,000 | $24.20 |
+| One article's reads, likes and other counts | [Article metrics](/apis/wechat_mp/articles/metrics/) | $0.045 |
+| 20 accounts, one page each, daily for 30 days | article list ×600 | $16.80 |
+| 1,000 articles with full text | list ×100 + text ×1,000 | $24.80 |
 
 On 18 December 2026 one call to the article list returned 10 articles with titles, links and publish times; the body text is a separate call. The full per-1,000 pricing is on [How much does a WeChat Official Account article API cost?](/answers/wechat-official-account-api-price/).
 
@@ -80,9 +80,9 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 
 ## Endpoints used
 
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
 
 ## More about WeChat Official Accounts
 
@@ -94,12 +94,12 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
 - [How do I get past WeChat's 200013 freq control error when fetching Official Account articles?](https://okdata.online/answers/wechat-200013-freq-control/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

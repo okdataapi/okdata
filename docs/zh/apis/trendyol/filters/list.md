@@ -185,3 +185,8 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Trendyol 买了又买](https://okdata.online/zh/apis/trendyol/products/bought_together/list/)：$0.009/次 · 每页约 20 个商品
 - [Trendyol 类目榜前 100](https://okdata.online/zh/apis/trendyol/categories/rankings/list/)：$0.009/次 · 每页约 20 个商品
 - [Trendyol 店铺商品评价](https://okdata.online/zh/apis/trendyol/shops/product_reviews/list/)：$0.007/次 · 每页约 20 条评价
+- [Trendyol 类目](https://okdata.online/zh/apis/trendyol/categories/list/)：$0.007/次 · 每页约 19 条结果
+- [Trendyol 每日价格走势](https://okdata.online/zh/apis/trendyol/products/prices/history/)：$0.035/次
+- [Trendyol 商品问答](https://okdata.online/zh/apis/trendyol/products/questions/list/)：$0.012/次 · 每页约 20 条结果
+- [Trendyol 相似商品](https://okdata.online/zh/apis/trendyol/products/related/)：$0.009/次 · 每页约 20 个商品
+- [Trendyol 店铺服务评价](https://okdata.online/zh/apis/trendyol/shops/reviews/list/)：$0.007/次 · 每页约 20 条评价

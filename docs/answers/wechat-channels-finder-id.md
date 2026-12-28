@@ -68,6 +68,7 @@ Then pass the returned `id`, `@finder` and all, as `id` to the profile or video 
 - [Why do WeChat Channels likes stop at 100,000+, and how do you compare viral videos?](https://okdata.online/answers/wechat-channels-likes-100k-cap/)
 - [How do I export comments from WeChat Channels videos?](https://okdata.online/answers/wechat-channels-export-comments/)
 - [How do I search WeChat Channels videos by keyword and get their views, likes and comment counts?](https://okdata.online/answers/wechat-channels-video-search-likes-comments/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)

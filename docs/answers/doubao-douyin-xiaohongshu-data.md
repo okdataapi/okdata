@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/doubao-douyin-xiaohongshu-data/
 
 > Doubao shows Douyin search results and summarizes the page you have open, but has no documented way to pull comments or Xiaohongshu notes in bulk. Add a custom connector in Doubao Work.
 
-**Short answer: **On its own, Doubao can show Douyin search results and summarize the page you are viewing, but its official docs describe no way to pull comments or Xiaohongshu notes in bulk. Add okdata's https://api.okdata.online/mcp with your key as a custom connector in Doubao Work and it can search Douyin videos ($0.022 a page), read Douyin comments ($0.0025 a page) and search Xiaohongshu notes ($0.045 a page). Reading this week's comments on a product's ten top Douyin videos plus five Xiaohongshu notes costs about $0.956.
+**Short answer: **On its own, Doubao can show Douyin search results and summarize the page you are viewing, but its official docs describe no way to pull comments or Xiaohongshu notes in bulk. Add okdata's https://api.okdata.online/mcp with your key as a custom connector in Doubao Work and it can search Douyin videos ($0.022 a page), read Douyin comments ($0.0025 a page) and search Xiaohongshu notes ($0.045 a page). Reading this week's comments on a product's ten top Douyin videos plus five Xiaohongshu notes costs about $1.181.
 
 An e-commerce operator keeps Doubao open all day. Before Monday's meeting she wants to know what people complained about this week under Douyin videos of her air fryer. Asked directly, Doubao writes a plausible summary, but there is no telling which videos or comments it looked at, and the counts cannot be checked. To make it work from real comments, the comments have to reach it.
 
@@ -31,8 +31,8 @@ Then ask: search Douyin for the product sorted by latest, three pages; keep the 
 | [Douyin search](/apis/douyin/videos/search/), 3 pages | 3 | $0.066 |
 | [Douyin comments](/apis/douyin/videos/comments/list/), 10 videos × 5 pages | 50 | $0.125 |
 | [Xiaohongshu search](/apis/xiaohongshu/notes/search/), 2 pages | 2 | $0.09 |
-| [Xiaohongshu comments](/apis/xiaohongshu/notes/comments/list/), 5 notes × 3 pages | 15 | $0.675 |
-| Total | 70 | $0.956 |
+| [Xiaohongshu comments](/apis/xiaohongshu/notes/comments/list/), 5 notes × 3 pages | 15 | $0.90 |
+| Total | 70 | $1.181 |
 
 The [Douyin hot search](/apis/douyin/trends/list/) is $0.0025 a call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped earlier, such as bad parameters or low balance, are free, and find, describe, read_more and account cost nothing.
 
@@ -78,7 +78,7 @@ Drop `comments.txt` into the Doubao chat and ask for complaint themes with count
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Douyin hot search board](https://okdata.online/apis/douyin/trends/list/) `douyin.trends.list`: $0.0025 per call · about 50 board entries per page
 
 ## More about Douyin
@@ -95,8 +95,8 @@ Drop `comments.txt` into the Doubao chat and ask for complaint themes with count
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
 - [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
 - [How do I use an LLM to find customer pain points in Douyin and Xiaohongshu comments?](https://okdata.online/answers/llm-comment-pain-points-douyin-xiaohongshu/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
-- [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 
 ## Sources
 

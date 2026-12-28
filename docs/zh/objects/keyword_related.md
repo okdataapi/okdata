@@ -32,3 +32,8 @@
 - [阿里巴巴国际站搜索联想词](https://okdata.online/zh/apis/alibaba_intl/keywords/related/) (`alibaba_intl.related.keywords`): $0.007/次 · 每页约 10 条结果
 - [拼多多搜索联想词](https://okdata.online/zh/apis/pinduoduo/keywords/related/) (`pinduoduo.related.keywords`): $0.007/次 · 每页约 20 条结果
 - [微博相似搜索词](https://okdata.online/zh/apis/weibo/keywords/related/) (`weibo.related.keywords`): $0.0025/次 · 每页约 50 条结果
+- [B站搜索联想词](https://okdata.online/zh/apis/bilibili/keywords/related/) (`bilibili.related.keywords`): $0.0025/次 · 每页约 10 条结果
+- [红果短剧搜索联想词](https://okdata.online/zh/apis/hongguo/keywords/related/) (`hongguo.related.keywords`): $0.0035/次 · 每页约 10 条结果
+- [爱奇艺搜索联想词](https://okdata.online/zh/apis/iqiyi/keywords/related/) (`iqiyi.related.keywords`): $0.007/次 · 每页约 20 条结果
+- [优酷搜索联想词](https://okdata.online/zh/apis/youku/keywords/related/) (`youku.related.keywords`): $0.007/次 · 每页约 20 条结果
+- [微博智搜相关问题](https://okdata.online/zh/apis/weibo/questions/related/) (`weibo.related.questions`): $0.0025/次 · 每页约 3 条结果

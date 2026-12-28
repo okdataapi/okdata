@@ -211,3 +211,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Pipixia home feed](https://okdata.online/apis/pipixia/home/posts/list/): $0.0025 per call · about 12 posts per page
 - [Pipixia hot searches](https://okdata.online/apis/pipixia/trends/list/): $0.0025 per call · about 10 board entries per page
 - [A Pipixia hashtag](https://okdata.online/apis/pipixia/hashtags/get/): $0.0025 per call
+- [Pipixia creator profile](https://okdata.online/apis/pipixia/users/get/): $0.0025 per call
+- [A Pipixia creator's posts](https://okdata.online/apis/pipixia/users/posts/list/): $0.0025 per call · about 20 posts per page

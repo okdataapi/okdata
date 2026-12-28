@@ -65,7 +65,7 @@ resp = requests.get(
     "https://api.okdata.online/v1/wechat/search/accounts",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "36氪"},
-    timeout=60,
+    timeout=190,
 )
 body = resp.json()
 if body["code"] != "ok":

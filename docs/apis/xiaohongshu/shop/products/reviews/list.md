@@ -1,19 +1,19 @@
 # Xiaohongshu shop product reviews API
 
-> The first page of buyers' reviews of a product in Xiaohongshu's shop: stars, text, the variant bought, photos and likes. The app gives no further page.
+> Buyers' reviews of a product in Xiaohongshu's shop, up to 20 a page: stars, text, the variant bought, photos, likes and when it was posted; ext has the buyer's scores for service and delivery and the review's tags where given. Some answers have the first page only.
 
 Canonical page: https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/
 
 - **Endpoint**: `GET /v1/xiaohongshu/list/shop_product_reviews`
 - **ID**: `xiaohongshu.list.shop_product_reviews`
-- **Price**: $0.022 per call · about 12 reviews per page
-- **Returns**: a page of about 12 reviews (`data.items`, Review objects)
+- **Price**: $0.022 per call · about 20 reviews per page
+- **Returns**: a page of about 20 reviews (`data.items`, Review objects)
 - **Status**: preview
 - **Good for**: Product research, Word of mouth
 
 ## Price
 
-One call costs $0.022 and returns one page of about 12 reviews. Collecting 1,000 reviews takes about 84 calls, $1.848 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $1.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -169,7 +169,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Xiaohongshu shop product reviews API cost?
 
-One call costs $0.022 and returns one page of about 12 reviews. Collecting 1,000 reviews takes about 84 calls, $1.848 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.022 and returns one page of about 20 reviews. Collecting 1,000 reviews takes about 50 calls, $1.10 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
@@ -191,7 +191,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/): $0.045 per call · about 20 notes per page
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/): $0.045 per call
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/): $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/): $0.06 per call · about 10 comments per page
 - [Xiaohongshu account profile](https://okdata.online/apis/xiaohongshu/users/get/): $0.022 per call
 - [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/): $0.035 per call · about 20 notes per page
 - [Xiaohongshu hot topics](https://okdata.online/apis/xiaohongshu/trends/list/): $0.035 per call · about 20 board entries per page

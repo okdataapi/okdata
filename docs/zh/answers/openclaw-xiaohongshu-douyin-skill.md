@@ -4,7 +4,7 @@
 
 > 从 ClawHub 装好 okdata 的小红书、抖音、公众号 Skill，把 Key 放进 ~/.openclaw/.env，之后一句话就能让龙虾搜笔记、拉评论、看热搜，不用平台账号，也不用扫码。
 
-**简短回答：**在 OpenClaw 里运行 `openclaw skills install @conn-ho/okdata-xiaohongshu`，抖音和公众号把名字换成 okdata-douyin、okdata-wechat-mp；再把 okdata 的 Key 以 OKDATA_API_KEY 写进 ~/.openclaw/.env，重启 Gateway。之后直接说「用 okdata 搜小红书露营装备，取一页最热笔记」：搜一页笔记 $0.045，约 20 篇；抖音热搜一次 $0.0025。一个小团队第一周 46 次调用，约 $1.238。
+**简短回答：**在 OpenClaw 里运行 `openclaw skills install @conn-ho/okdata-xiaohongshu`，抖音和公众号把名字换成 okdata-douyin、okdata-wechat-mp；再把 okdata 的 Key 以 OKDATA_API_KEY 写进 ~/.openclaw/.env，重启 Gateway。之后直接说「用 okdata 搜小红书露营装备，取一页最热笔记」：搜一页笔记 $0.045，约 20 篇；抖音热搜一次 $0.0025。一个小团队第一周 46 次调用，约 $1.406。
 
 有位用户在 OpenClaw 的 GitHub 上提过一个需求：龙虾收到抖音、小红书链接，默认是开浏览器去读，他每次都得补一句「用 Skill 处理」。前提是手上得有一个靠得住的数据 Skill。okdata 在 ClawHub 上给小红书、抖音、公众号各发了一个，走接口取公开数据，不用平台账号和 Cookie，也不用扫码登录。装好以后，提问时点一下 Skill 的名字就行。
 
@@ -21,7 +21,7 @@ openclaw skills install @conn-ho/okdata-wechat-mp
 openclaw skills install @conn-ho/okdata
 ```
 
-最后一个是总入口，龙虾可以拿它在全部 135 个平台、1248 个接口里自己找；只用这三个平台的话可以不装。默认装进当前工作区的 `skills/` 目录，加 `--global` 会装到 `~/.openclaw/skills`，这台电脑上的智能体都能用。如果命令不认 `@conn-ho/` 这个前缀，去掉它，写成 `openclaw skills install okdata-xiaohongshu`。
+最后一个是总入口，龙虾可以拿它在全部 143 个平台、1395 个接口里自己找；只用这三个平台的话可以不装。默认装进当前工作区的 `skills/` 目录，加 `--global` 会装到 `~/.openclaw/skills`，这台电脑上的智能体都能用。如果命令不认 `@conn-ho/` 这个前缀，去掉它，写成 `openclaw skills install okdata-xiaohongshu`。
 
 抖音和公众号这两个在 ClawHub 上显示为「抖音数据助手 okdata」「公众号数据助手 okdata」，用中文搜「抖音」「公众号」，前几条就能看到。小红书那个用中文搜排得靠后，按名字直接装更快。装之前可以在 ClawHub 页面上看说明、版本和安全扫描结果。我们 11 月 18 日用 `clawhub inspect` 查过，本文提到的几个，扫描结论都是 clean。
 
@@ -53,10 +53,10 @@ OpenClaw 启动时会读这个文件，已经设过的同名变量不会被它�
 | 你说 | 它调的接口 | 花多少 |
 |---|---|---|
 | 「用 okdata-xiaohongshu 搜“露营 装备”，按最热取一页，列出点赞最高的 5 篇和链接」 | [小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)，每页约 20 篇 | $0.045 |
-| 「这篇笔记底下大家在说什么？<笔记链接>。用 okdata 读两页评论，归纳成五条」 | [小红书笔记评论](/zh/apis/xiaohongshu/notes/comments/list/)，每页约 10 条 | $0.09 |
+| 「这篇笔记底下大家在说什么？<笔记链接>。用 okdata 读两页评论，归纳成五条」 | [小红书笔记评论](/zh/apis/xiaohongshu/notes/comments/list/)，每页约 10 条 | $0.12 |
 | 「用 okdata-douyin 看今天抖音热搜前 20」 | [抖音热搜榜](/zh/apis/douyin/trends/list/)，一次约 50 条 | $0.0025 |
 | 「用 okdata 搜抖音“露营 装备”，挑点赞最高的 3 条，各读一页评论」 | [抖音视频搜索](/zh/apis/douyin/videos/search/)，再调 3 次[抖音视频评论](/zh/apis/douyin/videos/comments/list/) | $0.0295 |
-| 「用 okdata-wechat-mp 列出公众号 gh_xxxx 最新一页文章，挑两篇读全文」 | [公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)，再调 2 次[文章详情](/zh/apis/wechat_mp/articles/get/) | $0.066 |
+| 「用 okdata-wechat-mp 列出公众号 gh_xxxx 最新一页文章，挑两篇读全文」 | [公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)，再调 2 次[文章详情](/zh/apis/wechat_mp/articles/get/) | $0.072 |
 
 公众号要给原始 ID（gh_ 开头）或者微信号。只知道名字的，让它先用[公众号实时查找](/zh/apis/wechat/accounts/search/)按名字查一次，$0.022。
 
@@ -68,13 +68,13 @@ OpenClaw 启动时会读这个文件，已经设过的同名变量不会被它�
 |---|---|---|
 | 抖音热搜，每天一次 | 7 | $0.0175 |
 | 小红书：5 个关键词，各搜 2 页 | 10 | $0.45 |
-| 小红书：挑 10 篇，各读一页评论 | 10 | $0.45 |
+| 小红书：挑 10 篇，各读一页评论 | 10 | $0.60 |
 | 抖音：3 个关键词，各搜 1 页 | 3 | $0.066 |
 | 抖音：点赞最高的 5 条，各读一页评论 | 5 | $0.0125 |
 | 公众号：按名字查 3 个号的 ID，只做一次 | 3 | $0.066 |
-| 公众号：3 个号各取最新一页文章 | 3 | $0.066 |
+| 公众号：3 个号各取最新一页文章 | 3 | $0.084 |
 | 公众号：挑 5 篇读全文 | 5 | $0.11 |
-| 第一周合计 | 46 | $1.238 |
+| 第一周合计 | 46 | $1.406 |
 
 钱主要花在小红书和公众号上。抖音热搜看一整周才 $0.0175，评论也便宜，想多看评论，先在抖音上加页数。按次付费，没有月费，每个接口单价不同，见[价格页](/zh/pricing/)。这张表只算 okdata 的数据费，龙虾背后的大模型按你自己配的另算。
 
@@ -92,7 +92,8 @@ spent = Decimal("0")
 
 def get(path, **params):
     global spent
-    body = requests.get(API + path, headers=H, params=params, timeout=60).json()
+    # 公众号实时查找最慢，最长要等 190 秒
+    body = requests.get(API + path, headers=H, params=params, timeout=190).json()
     if body["code"] != "ok":
         raise RuntimeError(f"{path}: {body['code']} {body['message']}")
     spent += Decimal(body["meta"]["billing"]["amount"])
@@ -143,12 +144,12 @@ Claude Code、Codex 这类同样读 SKILL.md 的智能体，运行 `npx skills a
 ## 用到的接口
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [抖音热搜榜](https://okdata.online/zh/apis/douyin/trends/list/) `douyin.trends.list`：$0.0025/次 · 每页约 50 条榜单
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [微信公众号实时查找](https://okdata.online/zh/apis/wechat/accounts/search/) `wechat.accounts.search`：$0.022/次 · 每页约 12 个账号
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`：$0.022/次
 
 ## 更多小红书内容

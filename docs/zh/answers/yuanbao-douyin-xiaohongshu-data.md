@@ -4,7 +4,7 @@
 
 > 元宝联网搜索主打公众号、视频号，对话里没有接 MCP 或插件的入口，元器也已停服。想让腾讯系 AI 读抖音、小红书，用 WorkBuddy 接 MCP，或用接口取数后交给元宝。
 
-**简短回答：**目前没法直接接。腾讯对元宝的官方介绍里，联网搜索的信源是公众号、视频号等腾讯生态内容，没有提抖音和小红书，元宝对话里也没有添加 MCP 或插件的入口说明。能走通的办法是在腾讯云的 WorkBuddy 里把 okdata 加成自定义 MCP 连接器，或者用接口把数据取出来再交给元宝。抖音搜索每页 $0.022，小红书搜索每页 $0.045，一份两个平台带评论的周报约 $0.609。
+**简短回答：**目前没法直接接。腾讯对元宝的官方介绍里，联网搜索的信源是公众号、视频号等腾讯生态内容，没有提抖音和小红书，元宝对话里也没有添加 MCP 或插件的入口说明。能走通的办法是在腾讯云的 WorkBuddy 里把 okdata 加成自定义 MCP 连接器，或者用接口把数据取出来再交给元宝。抖音搜索每页 $0.022，小红书搜索每页 $0.045，一份两个平台带评论的周报约 $0.759。
 
 一个做冻干咖啡的小品牌，运营每天都在元宝里写文案。周一例会前，老板想知道这周抖音、小红书上的人怎么聊冻干咖啡，吐槽最多的是什么。最顺手的做法是直接问元宝。能不能问出来，要看元宝拿不拿得到这两个平台的数据。
 
@@ -100,8 +100,8 @@ print("\n".join(lines))
 | [抖音视频搜索](/zh/apis/douyin/videos/search/)，按点赞排，2 页 | 2 | $0.044 |
 | [小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)，按最热，2 页 | 2 | $0.09 |
 | 5 条抖音视频，各读 2 页[评论](/zh/apis/douyin/videos/comments/list/) | 10 | $0.025 |
-| 5 篇小红书笔记，各读 2 页[评论](/zh/apis/xiaohongshu/notes/comments/list/) | 10 | $0.45 |
-| 合计 | 24 | $0.609 |
+| 5 篇小红书笔记，各读 2 页[评论](/zh/apis/xiaohongshu/notes/comments/list/) | 10 | $0.60 |
+| 合计 | 24 | $0.759 |
 
 搜索每页约 7 条；评论每页抖音约 20 条，小红书约 10 条。手里只有一条分享链接时，[抖音视频详情](/zh/apis/douyin/videos/get/)一次 $0.0025，[小红书笔记详情](/zh/apis/xiaohongshu/notes/get/)一次 $0.045，直接传链接就行。
 
@@ -119,7 +119,7 @@ print("\n".join(lines))
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [抖音视频详情](https://okdata.online/zh/apis/douyin/videos/get/) `douyin.videos.get`：$0.0025/次
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`：$0.045/次
 
@@ -137,8 +137,8 @@ print("\n".join(lines))
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
 - [怎么让豆包读到抖音、小红书的数据？](https://okdata.online/zh/answers/doubao-douyin-xiaohongshu-data/)
 - [怎么用大模型从抖音、小红书评论里提炼用户痛点？](https://okdata.online/zh/answers/llm-comment-pain-points-douyin-xiaohongshu/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 
 ## 资料来源
 

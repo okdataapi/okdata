@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/guides/wechat-official-account-api-python/
 
 > A Python client that finds a WeChat Official Account, lists its recent articles and saves each one as a Markdown file with front matter, ready for chunking and embedding.
 
-WeChat's own API only serves accounts you administer, so for any public account this guide calls three okdata endpoints from Python: Official Account search, Official Account article history and Official Account article detail. The worked example is 14 calls and costs $0.926, with the search counted at a full page; a call that reaches the platform is charged even when it comes back empty, not found or failed.
+WeChat's own API only serves accounts you administer, so for any public account this guide calls three okdata endpoints from Python: Official Account search, Official Account article history and Official Account article detail. The worked example is 14 calls and costs $0.944, with the search counted at a full page; a call that reaches the platform is charged even when it comes back empty, not found or failed.
 
 Updated 2026-11-12
 
@@ -39,7 +39,7 @@ curl -G "https://api.okdata.online/v1/wechat_mp/search/accounts" \
 
 ### Step 3: list recent articles
 
-[Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) takes the gh_ ID or WeChat ID as `id` and returns 10 articles per call, newest first, for $0.022. Each item has `id`, `title`, `url`, `published_at` and a summary in `text`. Page with `cursor` until `page.has_more` is false or your page cap is reached.
+[Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) takes the gh_ ID or WeChat ID as `id` and returns 10 articles per call, newest first, for $0.028. Each item has `id`, `title`, `url`, `published_at` and a summary in `text`. Page with `cursor` until `page.has_more` is false or your page cap is reached.
 
 ### Step 4: fetch each article as text
 
@@ -151,7 +151,7 @@ if __name__ == "__main__":
     main("少数派")
 ```
 
-The first run is the worked example: 1 search, 3 history pages, 10 articles. Backfilling the same account's last 300 articles would add $7.26.
+The first run is the worked example: 1 search, 3 history pages, 10 articles. Backfilling the same account's last 300 articles would add $7.44.
 
 ### Step 6: chunk and index
 
@@ -175,9 +175,9 @@ One search for 少数派 (sspai), three history pages (about 30 articles), then 
 | Endpoint | Calls | Price | Subtotal |
 |---|---|---|---|
 | [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) | 1 | $0.064 | $0.64 |
-| [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) | 3 | $0.022 | $0.066 |
+| [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) | 3 | $0.028 | $0.084 |
 | [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) | 10 | $0.022 | $0.22 |
-| Total | 14 |  | $0.926 |
+| Total | 14 |  | $0.944 |
 
 Prices in force when this page was built. A call that reached the platform is charged even when it comes back empty or fails.
 
@@ -202,7 +202,7 @@ MCP: `https://api.okdata.online/mcp`
 ## Endpoints in this guide
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.search.accounts`: $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.get.article`: $0.022 per call
 
 ## More about WeChat Official Accounts
@@ -215,12 +215,12 @@ MCP: `https://api.okdata.online/mcp`
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
 - [What is __biz in a WeChat article link?](https://okdata.online/answers/wechat-biz-parameter/)
 - [What is a WeChat Official Account's original ID (gh_…)?](https://okdata.online/answers/wechat-gh-original-id/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

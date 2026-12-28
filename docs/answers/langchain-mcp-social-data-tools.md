@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/langchain-mcp-social-data-tools/
 
 > Add Douyin, Xiaohongshu, X and other social data to a LangChain or LangGraph agent, as a hand-written tool or through langchain-mcp-adapters. Code, costs, limits.
 
-**Short answer: **Either wrap the endpoints you need as LangChain tools that call okdata over HTTP, or load the okdata MCP server with langchain-mcp-adapters and get the find, describe, call, read_more and account tools for all 1248 endpoints at once. Only data calls are billed, for example $0.045 per Xiaohongshu search page and $0.006 per X search page.
+**Short answer: **Either wrap the endpoints you need as LangChain tools that call okdata over HTTP, or load the okdata MCP server with langchain-mcp-adapters and get the find, describe, call, read_more and account tools for all 1395 endpoints at once. Only data calls are billed, for example $0.045 per Xiaohongshu search page and $0.006 per X search page.
 
 Pick the shape by how open the task is. A fixed pipeline, say "every morning, search Xiaohongshu for our three product names and summarize the new notes", is best served by one or two hand-written tools: small prompts, predictable calls, nothing for the model to explore. An open research agent that might need Douyin today and X tomorrow is better off with the MCP server, which lets it discover endpoints and prices by itself.
 
@@ -88,10 +88,10 @@ LangChain's community loaders, such as the YouTube loader, are free and fine on 
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
 - [What does it cost to pull 1,000 posts from X, TikTok, Weibo or Xiaohongshu through an API?](https://okdata.online/answers/social-media-posts-cost-per-1000/)
 - [What should a social media monitoring job cost per month?](https://okdata.online/answers/social-listening-monthly-budget/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 - [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
-- [Should I use a platform's official API or a third-party social data API?](https://okdata.online/answers/official-api-vs-third-party-social-data/)
-- [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 
 ## Sources
 

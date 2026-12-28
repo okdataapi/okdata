@@ -13,7 +13,7 @@
 GPT 的 Actions 能调用 OpenAPI 文档描述的外部接口。okdata 的文档地址是 `https://okdata.online/openapi.json`。
 
 1. 在 GPT 编辑器里新增一个 Action，从这个地址导入文档。
-2. 删掉用不到的接口，只留三到五个，比如[微博热搜](/zh/apis/weibo/trends/list/)、[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)和[抖音视频搜索](/zh/apis/douyin/videos/search/)。别让 GPT 在全部 1248 个接口里猜。
+2. 删掉用不到的接口，只留三到五个，比如[微博热搜](/zh/apis/weibo/trends/list/)、[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)和[抖音视频搜索](/zh/apis/douyin/videos/search/)。别让 GPT 在全部 1395 个接口里猜。
 3. 认证方式选 API Key，类型选 Bearer，填入你的 key。
 4. 在指令里写明：每次调用都带 `fields`，超过五次调用先报预估费用。
 
@@ -85,11 +85,11 @@ curl -s "https://api.okdata.online/v1/weibo/list/trends" -H "Authorization: Bear
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
 - [做一个社媒舆情监测，每个月大概要花多少钱？](https://okdata.online/zh/answers/social-listening-monthly-budget/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 - [view=compact 和 fields= 是做什么的，会影响价格吗？](https://okdata.online/zh/answers/api-view-fields-params/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
-- [通过 API 拿 1000 条 X、TikTok、微博或小红书的帖子要多少钱？](https://okdata.online/zh/answers/social-media-posts-cost-per-1000/)
-- [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 
 ## 资料来源
 

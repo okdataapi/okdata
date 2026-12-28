@@ -139,6 +139,7 @@ MCP: `https://api.okdata.online/mcp`
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Post search API](https://okdata.online/roles/posts-search/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

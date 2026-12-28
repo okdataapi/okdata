@@ -1,7 +1,7 @@
 {
   "name": "okdata",
-  "version": "0.1.5",
-  "description": "Command line for okdata, the social data API and MCP server for AI agents: TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call. Find and call endpoints, check your balance, log in from the terminal and set up the okdata MCP server in Claude Code, Cursor or Codex.",
+  "version": "0.1.6",
+  "description": "Command line for okdata, the social data API and MCP server for AI agents: TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call. Find and call endpoints, check your balance, log in from the terminal and set up the okdata MCP server in Claude Code, Cursor or Codex. 中文：okdata 社媒数据 API 命令行，按次付费读取抖音、小红书、公众号、视频号、B 站、微博、快手、淘宝、1688 等平台的公开数据，一条命令配好 MCP。",
   "type": "module",
   "bin": {
     "okdata": "./dist/bin.js"
@@ -63,7 +63,7 @@
   "license": "MIT",
   "author": "okdata <hello@okdata.online>",
   "dependencies": {
-    "@okdata/sdk": "^0.1.5"
+    "@okdata/sdk": "^0.1.6"
   },
   "devDependencies": {
     "@types/node": "22.20.5",

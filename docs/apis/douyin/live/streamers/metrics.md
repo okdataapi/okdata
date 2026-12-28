@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douyin/live/streamers/metrics/
 
 - **Endpoint**: `GET /v1/douyin/live/streamers/metrics`
 - **ID**: `douyin.live.streamers.metrics`
-- **Price**: $0.045 per call
+- **Price**: $0.06 per call
 - **Returns**: one LiveStreamer object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery
 
 ## Price
 
-One call costs $0.045 and returns one live_streamer. 1,000 lookups cost $45.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one live_streamer. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -176,9 +176,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "douyin.live.streamers.metrics",
     "result_status": "complete",
     "billing": {
-      "amount": "0.045",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.955"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -190,13 +190,13 @@ Or ask an agent that has the MCP server connected:
 
 ## Errors
 
-Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged; not_found here costs at least $0.045. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
+Errors share one shape: code, request_id, message and message_zh (a fixed sentence per code), charged, retry, retry_after_seconds, param and docs_url, with the specifics in problems. An error from a call that reached the platform (not found, a failure or a timeout on the platform's side) is charged once at this endpoint's price, with charged: true and amount; errors before that, such as bad parameters, are not charged; not_found here costs at least $0.06. Only settlement_unknown is unknown until looked up. The full table: https://okdata.online/docs/errors/
 
 ## Questions
 
 ### How much does the Douyin streamer live figures API cost?
 
-One call costs $0.045 and returns one live_streamer. 1,000 lookups cost $45.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.06 and returns one live_streamer. 1,000 lookups cost $60.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Do I need a Douyin account, cookies or a QR login?
 
@@ -241,7 +241,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin Xingtu creator profile](https://okdata.online/apis/douyin/xingtu/creators/get/): $0.005 per call
 - [Douyin Xingtu creator audience](https://okdata.online/apis/douyin/xingtu/creators/audience/get/): $0.005 per call
 - [Douyin Xingtu creator reach](https://okdata.online/apis/douyin/xingtu/creators/metrics/): $0.005 per call
-- [Douyin Xingtu creator videos](https://okdata.online/apis/douyin/xingtu/creators/videos/list/): $0.005 per call · about 20 videos per page
+- [Douyin Xingtu creator videos](https://okdata.online/apis/douyin/xingtu/creators/videos/list/): $0.009 per call · about 20 videos per page
 - [Douyin Xingtu creator keywords](https://okdata.online/apis/douyin/xingtu/creators/keywords/get/): $0.0025 per call
 - [Douyin Xingtu creator scores](https://okdata.online/apis/douyin/xingtu/creators/scores/get/): $0.009 per call
 - [Douyin Xingtu creator content mix](https://okdata.online/apis/douyin/xingtu/creators/content_mix/get/): $0.005 per call
@@ -257,6 +257,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin account live status](https://okdata.online/apis/douyin/live/users/get/): $0.005 per call
 - [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/): $0.007 per call · about 100 results per page
 - [Douyin image post search](https://okdata.online/apis/douyin/image_posts/search/): $0.045 per call · about 10 posts per page
+- [Douyin live search](https://okdata.online/apis/douyin/live/rooms/search/): $0.075 per call · about 10 results per page
 - [Douyin video transcript](https://okdata.online/apis/douyin/videos/transcript/get/): $0.06 per call
 - [Douyin image post text](https://okdata.online/apis/douyin/notes/text/get/): $0.009 per call
 - [Douyin video on-screen text](https://okdata.online/apis/douyin/videos/screen_text/get/): $0.016 per call

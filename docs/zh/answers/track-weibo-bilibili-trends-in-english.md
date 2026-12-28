@@ -68,6 +68,7 @@ B 站热门榜之外的搜索、评论、UP 主资料和报价，见[海外团�
 - [有没有一个接口能拿到微博、B站、抖音、小红书的热榜？](https://okdata.online/zh/answers/china-hot-lists-one-api/)
 - [怎么让 DeepSeek 读到今天的微博热搜和抖音热搜？](https://okdata.online/zh/answers/deepseek-weibo-douyin-hot-search/)
 - [热搜榜上的热度值，是搜索次数吗？](https://okdata.online/zh/answers/hot-search-heat-value-meaning/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [热榜接口](https://okdata.online/zh/roles/trends-list/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
 - [热门内容接口](https://okdata.online/zh/roles/posts-trending/)

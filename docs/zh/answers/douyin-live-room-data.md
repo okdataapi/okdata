@@ -13,7 +13,7 @@
 1. **查直播间。** [抖音直播间信息](/zh/apis/douyin/live/rooms/get/)传直播间号或 `live.douyin.com/…` 链接，直播间号就是链接里那串数字，每场直播都不变。返回 `status`（`live` 或 `offline`）、标题、主播、开播时间，以及 `metrics` 里的 `viewers`（当前在线）、`total_viewers`（开播以来累计观看）、`likes` 和 `products`（小黄车商品数）。
 2. **按账号查。** 只有主播的抖音主页链接或 sec_uid（`MS4wLjAB` 开头）时，用[抖音账号开播状态](/zh/apis/douyin/live/users/get/)。在播时返回直播间号、标题、开播时间、在线和累计观看；点赞和小黄车商品数要再拿直播间号查一次直播间信息。
 3. **看榜单。** [抖音直播达人榜](/zh/apis/douyin/live/streamers/trending/)是星图发布的榜，`board` 默认 `sales`（带货榜），`category` 选类目（服装、美妆、休闲食品等 10 个），`period` 选 `day`、`week` 或 `month`。一次返回 100 位主播，带名次、昵称、粉丝数、类目、销售额区间 `gmv`、带货商品数和星图达人 ID。
-4. **需要的话看主播近期表现。** 拿榜单里的星图达人 ID 调[抖音主播直播数据](/zh/apis/douyin/live/streamers/metrics/)，返回近 30 天或 90 天的直播场次，以及平均每场的观看次数、观看人数、平均和最高同时在线、观众停留秒数和互动率；带货主播还有销售额、GPM 和商品均价的区间，以及商品数。每次 $0.045。
+4. **需要的话看主播近期表现。** 拿榜单里的星图达人 ID 调[抖音主播直播数据](/zh/apis/douyin/live/streamers/metrics/)，返回近 30 天或 90 天的直播场次，以及平均每场的观看次数、观看人数、平均和最高同时在线、观众停留秒数和互动率；带货主播还有销售额、GPM 和商品均价的区间，以及商品数。每次 $0.06。
 
 ## 实测示例
 
@@ -49,7 +49,7 @@
 | 查 1 个直播间 1 次 | 1 | $0.0025 |
 | 盯 20 个直播间，每 10 分钟查一次，播 4 小时 | 480 | $1.20 |
 | 10 个类目的带货日榜，每天一次 | 10 | $0.07 |
-| 1 张榜，再看前 10 位的近 30 天数据 | 11 | $0.457 |
+| 1 张榜，再看前 10 位的近 30 天数据 | 11 | $0.607 |
 
 直播间信息本身就能看出在不在播。盯播时先每半小时查一次，确认开播了再调高频率，比全天高频查便宜得多。
 
@@ -74,7 +74,7 @@
 - [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get/) `douyin.live.rooms.get`：$0.0025/次
 - [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get/) `douyin.live.users.get`：$0.005/次
 - [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending/) `douyin.live.streamers.trending`：$0.007/次 · 每页约 100 条结果
-- [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics/) `douyin.live.streamers.metrics`：$0.045/次
+- [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics/) `douyin.live.streamers.metrics`：$0.06/次
 
 ## 更多抖音内容
 
@@ -82,16 +82,16 @@
 - [抖音 API Python 教程：搜索、视频、账号和评论（2026）](https://okdata.online/zh/guides/douyin-api-python/)
 - [怎么批量导出抖音视频评论](https://okdata.online/zh/guides/douyin-video-comments/)
 - [怎么在抖音星图按条件找达人并拿到报价单](https://okdata.online/zh/guides/douyin-xingtu-creator-rates/)
+- [做竞品监控，有没有能同时拿抖音、小红书、B站数据的 API 服务？](https://okdata.online/zh/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 - [view=compact 和 fields= 是做什么的，会影响价格吗？](https://okdata.online/zh/answers/api-view-fields-params/)
 - [扣子（Coze）或 Dify 工作流里，怎么不用 Cookie 拿到抖音、小红书数据？](https://okdata.online/zh/answers/coze-dify-douyin-xiaohongshu-data/)
 - [怎么做一个每天早上把微博、抖音、B站、小红书热榜用 AI 总结后推到群里的机器人？](https://okdata.online/zh/answers/ai-hot-search-digest-bot/)
-- [有没有一个接口能拿到微博、B站、抖音、小红书的热榜？](https://okdata.online/zh/answers/china-hot-lists-one-api/)
-- [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
-- [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## 资料来源
 

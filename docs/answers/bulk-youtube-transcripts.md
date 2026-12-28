@@ -86,6 +86,7 @@ If the batch is small and occasional, youtube-transcript-api from a home connect
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Transcript API](https://okdata.online/roles/transcripts-get/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

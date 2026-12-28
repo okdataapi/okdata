@@ -1,10 +1,10 @@
 # Kuaishou API
 
-> Videos, accounts, comments, live rooms and the hot list.
+> Videos, accounts, comments, live rooms and the hot list, and shop products with their photo reviews and shops.
 
 Canonical page: https://okdata.online/apis/kuaishou/
 
-20 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Kuaishou login or cookies needed.
+24 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No Kuaishou login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -28,13 +28,17 @@ Canonical page: https://okdata.online/apis/kuaishou/
 | [Kuaishou hot people board](https://okdata.online/apis/kuaishou/users/trending/) | `kuaishou.trending.users` | Account[] | $0.0025 per call · about 50 accounts per page |
 | [Kuaishou featured feed](https://okdata.online/apis/kuaishou/home/videos/list/) | `kuaishou.list.home_videos` | Post[] | $0.0025 per call · about 4 videos per page |
 | [Kuaishou music search](https://okdata.online/apis/kuaishou/music/search/) | `kuaishou.search.music` | Music[] | $0.022 per call · about 48 results per page |
+| [Kuaishou picture post search](https://okdata.online/apis/kuaishou/images/search/) | `kuaishou.search.images` | Post[] | $0.022 per call · about 20 posts per page |
+| [Kuaishou shop product](https://okdata.online/apis/kuaishou/products/get/) | `kuaishou.get.product` | Product | $0.035 per call |
+| [Kuaishou product photo reviews](https://okdata.online/apis/kuaishou/products/reviews/list/) | `kuaishou.list.product_reviews` | Review[] | $0.035 per call · about 10 reviews per page |
+| [Kuaishou shop profile](https://okdata.online/apis/kuaishou/shops/get/) | `kuaishou.get.shop` | Shop | $0.012 per call |
 
 ## Good for
 
-- Content research: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.video_transcript`, `kuaishou.get.video_media`, `kuaishou.music.trending`, `kuaishou.list.home_videos`, `kuaishou.search.music`
-- Competitor monitoring: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.list.user_videos`, `kuaishou.live.users.get`, `kuaishou.brands.trending`, `kuaishou.search.live_rooms`
-- Word of mouth: `kuaishou.list.video_comments`, `kuaishou.list.comment_replies`
+- Content research: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.video_transcript`, `kuaishou.get.video_media`, `kuaishou.music.trending`, `kuaishou.list.home_videos`, `kuaishou.search.music`, `kuaishou.search.images`
+- Competitor monitoring: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.list.user_videos`, `kuaishou.live.users.get`, `kuaishou.brands.trending`, `kuaishou.search.live_rooms`, `kuaishou.get.product`, `kuaishou.get.shop`
+- Word of mouth: `kuaishou.list.video_comments`, `kuaishou.list.comment_replies`, `kuaishou.list.product_reviews`
 - Creator discovery: `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.live.rooms.trending`, `kuaishou.search.live_rooms`, `kuaishou.trending.users`
 - Trend research: `kuaishou.list.trends`, `kuaishou.live.rooms.trending`, `kuaishou.live.products.trending`, `kuaishou.hotspots.list`, `kuaishou.brands.trending`, `kuaishou.music.trending`, `kuaishou.trending.users`, `kuaishou.list.home_videos`, `kuaishou.search.music`
-- Product research: `kuaishou.live.products.trending`
+- Product research: `kuaishou.live.products.trending`, `kuaishou.get.product`, `kuaishou.list.product_reviews`, `kuaishou.get.shop`
 - Transcripts: `kuaishou.get.video_transcript`

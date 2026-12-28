@@ -81,6 +81,7 @@ Published academic Weibo datasets fit historical topics you can no longer collec
 - [How do I get a Weibo user's follower count and profile from their UID?](https://okdata.online/answers/weibo-user-profile-by-uid/)
 - [How do I get IP location (IP属地) data from Weibo posts and Bilibili comments?](https://okdata.online/answers/weibo-bilibili-ip-location-data/)
 - [Does Weibo still have an open API for reading posts in 2026?](https://okdata.online/answers/weibo-official-api-2026/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Weibo hot search: today’s list](https://okdata.online/tools/hot-search/weibo/)

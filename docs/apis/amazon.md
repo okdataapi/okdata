@@ -1,10 +1,10 @@
 # Amazon API
 
-> Product search, details, reviews and Best Sellers lists in 22 Amazon stores, and Today's Deals in 18.
+> Product search, details, reviews and Best Sellers lists in 22 Amazon stores, review summaries, Today's Deals in 18, and amazon.com sellers and search suggestions.
 
 Canonical page: https://okdata.online/apis/amazon/
 
-14 endpoints, $0.0025 to $0.60 per call. Region: Global. No Amazon login or cookies needed.
+18 endpoints, $0.0025 to $0.60 per call. Region: Global. No Amazon login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -22,11 +22,15 @@ Canonical page: https://okdata.online/apis/amazon/
 | [Amazon seller feedback](https://okdata.online/apis/amazon/sellers/reviews/list/) | `amazon.list.seller_reviews` | Review[] | $0.0035 per call · about 5 reviews per page |
 | [Amazon creator storefront](https://okdata.online/apis/amazon/creators/storefront/get/) | `amazon.get.creator_storefront` | Shop | $0.005 per call |
 | [Amazon Today's Deals](https://okdata.online/apis/amazon/deals/list/) | `amazon.list.deals` | Product[] | $0.0025 per call · about 30 products per page |
+| [Amazon search suggestions](https://okdata.online/apis/amazon/suggestions/list/) | `amazon.list.search_suggestions` | Trend[] | $0.0025 per call · about 10 board entries per page |
+| [Amazon Best Sellers categories](https://okdata.online/apis/amazon/bestsellers/categories/list/) | `amazon.list.bestseller_categories` | ProductCategory[] | $0.0025 per call · about 40 results per page |
+| [Amazon product review summary](https://okdata.online/apis/amazon/products/review_summary/get/) | `amazon.get.product_review_summary` | ReviewSummary | $0.035 per call |
+| [Amazon seller profile](https://okdata.online/apis/amazon/sellers/get/) | `amazon.get.seller` | Shop | $0.0025 per call |
 
 ## Good for
 
-- Product research: `amazon.products.search`, `amazon.products.get`, `amazon.products.reviews.list`, `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.keywords.volume.list`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.get.creator_storefront`, `amazon.list.deals`
-- Competitor monitoring: `amazon.products.search`, `amazon.products.get`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.list.seller_reviews`, `amazon.list.deals`
-- Word of mouth: `amazon.products.reviews.list`, `amazon.list.seller_reviews`
-- Trend research: `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.keywords.volume.list`
+- Product research: `amazon.products.search`, `amazon.products.get`, `amazon.products.reviews.list`, `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.keywords.volume.list`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.get.creator_storefront`, `amazon.list.deals`, `amazon.list.search_suggestions`, `amazon.list.bestseller_categories`, `amazon.get.product_review_summary`
+- Competitor monitoring: `amazon.products.search`, `amazon.products.get`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.list.seller_reviews`, `amazon.list.deals`, `amazon.get.seller`
+- Word of mouth: `amazon.products.reviews.list`, `amazon.list.seller_reviews`, `amazon.get.product_review_summary`
+- Trend research: `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.keywords.volume.list`, `amazon.list.search_suggestions`
 - Creator discovery: `amazon.get.creator_storefront`

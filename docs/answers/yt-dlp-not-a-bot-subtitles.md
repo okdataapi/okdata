@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/yt-dlp-not-a-bot-subtitles/
 
 > When yt-dlp is bot-challenged on a VPS, get YouTube subtitles and video metadata over an API instead, with no cookies or account at risk. Cost, code and limits.
 
-**Short answer: **If you only need the words and the numbers, skip the download: the YouTube transcript endpoint returns the subtitles with timestamps for $0.005, and okdata's YouTube video detail returns title, description, tags, views and likes for $0.0025. No cookies, no signed-in account, nothing runs from your server's IP.
+**Short answer: **If you only need the words and the numbers, skip the download: the YouTube transcript endpoint returns the subtitles with timestamps for $0.005, and okdata's YouTube video detail returns title, description, tags, views and likes for $0.005. No cookies, no signed-in account, nothing runs from your server's IP.
 
 A nightly job runs `yt-dlp --write-auto-subs --skip-download` on a VPS to collect subtitles for a research corpus. One morning every video fails with *Sign in to confirm you're not a bot*. The usual fix is `--cookies-from-browser`, and yt-dlp's own maintainers have discussed warning users that the account behind those cookies can be banned. For a subtitle job, putting a real Google account at risk is a poor trade.
 
@@ -15,8 +15,8 @@ Most subtitle jobs never needed the video file. They need the text and a few fac
 | yt-dlp gives you | Use instead | Price |
 |---|---|---|
 | `.vtt` / `.srt` subtitles | [YouTube video transcript](/apis/youtube/videos/transcript/get/) | $0.005 |
-| `title`, `description`, `tags`, `view_count`, `like_count`, `duration` | [YouTube video detail](/apis/youtube/videos/get/) | $0.0025 |
-| Both, for 100 videos | 200 calls | $0.75 |
+| `title`, `description`, `tags`, `view_count`, `like_count`, `duration` | [YouTube video detail](/apis/youtube/videos/get/) | $0.005 |
+| Both, for 100 videos | 200 calls | $1.00 |
 
 Detail returns tags as `hashtags`. Add `view=full` to get `ext.duration_ms`.
 
@@ -65,7 +65,7 @@ For whole lists and costs, see the [video transcript solution page](/solutions/t
 ## Endpoints used
 
 - [YouTube video transcript](https://okdata.online/apis/youtube/videos/transcript/get/) `youtube.videos.transcript.get`: $0.005 per call
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 
 ## More about YouTube
 
@@ -81,6 +81,7 @@ For whole lists and costs, see the [video transcript solution page](/solutions/t
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Transcript API](https://okdata.online/roles/transcripts-get/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

@@ -197,3 +197,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [eBay 商品详情](https://okdata.online/zh/apis/ebay/products/get/)：$0.0025/次
 - [eBay 卖家资料](https://okdata.online/zh/apis/ebay/sellers/get/)：$0.0025/次
 - [eBay 卖家已售商品](https://okdata.online/zh/apis/ebay/sellers/sold/list/)：$0.005/次 · 每页约 100 个商品
+- [eBay 搜索联想词](https://okdata.online/zh/apis/ebay/suggestions/list/)：$0.007/次 · 每页约 10 条榜单
+- [eBay 卖家收到的评价](https://okdata.online/zh/apis/ebay/sellers/reviews/list/)：$0.0025/次 · 每页约 25 条评价

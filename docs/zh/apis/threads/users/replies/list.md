@@ -215,3 +215,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Threads 社区](https://okdata.online/zh/apis/threads/communities/list/)：$0.0025/次 · 每页约 20 个账号
 - [Threads 推荐帖子](https://okdata.online/zh/apis/threads/posts/recommended/list/)：$0.0025/次 · 每页约 10 条帖子
 - [Threads 账号转发](https://okdata.online/zh/apis/threads/users/reposts/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Threads 账号图片和视频帖](https://okdata.online/zh/apis/threads/users/media/list/)：$0.0025/次 · 每页约 10 条帖子
+- [Threads 串帖](https://okdata.online/zh/apis/threads/threads/posts/list/)：$0.0025/次 · 每页约 20 条帖子
+- [Threads 搜索联想词](https://okdata.online/zh/apis/threads/suggestions/list/)：$0.0025/次 · 每页约 10 条榜单

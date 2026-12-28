@@ -19,7 +19,7 @@ Your colleague drops 200 mp.weixin.qq.com links into a spreadsheet and asks for 
 | `images` | Cover image URL |
 | `ext` (with `view=full`) | Author byline, summary, and the Read more (阅读原文) link if the article has one |
 
-Inline images are not included, and neither are reads or likes. Those come from [article stats](/apis/wechat_mp/articles/metrics/), which takes the same link and returns reads, likes, 在看, shares, saves and comments for $0.035. Whether the article is original or a reprint (`ext.copyright`) is usually not included either, so don't build a filter on it.
+Inline images are not included, and neither are reads or likes. Those come from [article stats](/apis/wechat_mp/articles/metrics/), which takes the same link and returns reads, likes, 在看, shares, saves and comments for $0.045. Whether the article is original or a reprint (`ext.copyright`) is usually not included either, so don't build a filter on it.
 
 ## One link
 
@@ -56,7 +56,7 @@ For a few dozen links a week from a home connection, a plain HTTP request plus p
 ## Endpoints used
 
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
 
 ## More about WeChat Official Accounts
 
@@ -69,11 +69,11 @@ For a few dozen links a week from a home connection, a plain HTTP request plus p
 - [Why do Jina Reader and other web readers fail on WeChat article links?](https://okdata.online/answers/ai-cant-read-wechat-article-link/)
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
-- [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
 
 ## Sources
 

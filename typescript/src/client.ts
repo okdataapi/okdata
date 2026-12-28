@@ -10,13 +10,22 @@ import { VERSION } from './version.js';
 export const DEFAULT_BASE_URL = 'https://api.okdata.online';
 export const ENV_API_KEY = 'OKDATA_API_KEY';
 export const ENV_BASE_URL = 'OKDATA_BASE_URL';
+/**
+ * How long one attempt waits by default: the API answers within 125 s, retries on its side included, plus 35 s
+ * for the trip (was 65 s until 2026-12-26, which gave up on calls the API was still working on and charged).
+ */
+export const DEFAULT_TIMEOUT_MS = 160_000;
 
 export interface OkDataOptions {
   /** Defaults to the OKDATA_API_KEY environment variable. Keys start with okd_. */
   apiKey?: string;
   /** Defaults to OKDATA_BASE_URL, then https://api.okdata.online. */
   baseUrl?: string;
-  /** Per attempt. Default 65 000 (the API gives up on a source well before that). */
+  /**
+   * Per attempt. Default 160 000 (DEFAULT_TIMEOUT_MS): the API answers a call within 125 s, retries on its side
+   * included, and 35 s is left for the trip. Endpoints that can take longer (AI answers, transcripts: waitSeconds
+   * in the catalog, up to 330 s) wait at least that long.
+   */
   timeoutMs?: number;
   /** Retries after the first attempt, when the error says retry. Default 2; 0 turns them off. */
   maxRetries?: number;
@@ -63,6 +72,15 @@ function nonNegativeInt(n: number, name: string): number {
 
 const has = (table: object, id: string): boolean => Object.prototype.hasOwnProperty.call(table, id);
 
+/**
+ * A slow endpoint's wait (catalog waitSeconds: AI answers, transcripts) when it is longer than the client's
+ * timeoutMs: giving up sooner leaves a call that still runs on the API and is charged. Else undefined.
+ */
+function slowWaitMs(info: EndpointInfo | undefined, clientMs: number): number | undefined {
+  const ms = info?.waitSeconds ? info.waitSeconds * 1000 : 0;
+  return ms > clientMs ? ms : undefined;
+}
+
 /** By public id, or by an id an endpoint had before (an alias). */
 function endpointInfo(id: string): EndpointInfo | undefined {
   const publicId = has(ALIASES, id) ? (ALIASES as Record<string, string>)[id]! : id;
@@ -106,7 +124,7 @@ export class OkData {
     this.#cfg = {
       baseUrl: base,
       apiKey: key || undefined,
-      timeoutMs: options.timeoutMs ?? 65_000,
+      timeoutMs: options.timeoutMs ?? DEFAULT_TIMEOUT_MS,
       maxRetries: nonNegativeInt(options.maxRetries ?? 2, 'maxRetries'),
       baseDelayMs: options.retryBaseMs ?? 500,
       maxDelayMs: options.maxRetryDelayMs ?? 20_000,
@@ -183,11 +201,12 @@ export class OkData {
   }
 
   async #call(id: string, params: Json, options: CallOptions = {}): Promise<AnyResult> {
-    const req = buildRequest(id, endpointInfo(id), params);
+    const info = endpointInfo(id);
+    const req = buildRequest(id, info, params);
     const idempotencyKey = options.idempotencyKey ?? crypto.randomUUID();
     const body = await send(this.#cfg, {
       method: req.method, path: req.path, query: req.query, body: req.body,
-      idempotencyKey, signal: options.signal, timeoutMs: options.timeoutMs,
+      idempotencyKey, signal: options.signal, timeoutMs: options.timeoutMs ?? slowWaitMs(info, this.#cfg.timeoutMs),
     });
     return toResult(body as unknown as Envelope, idempotencyKey);
   }

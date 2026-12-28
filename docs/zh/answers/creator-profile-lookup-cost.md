@@ -4,7 +4,7 @@
 
 > 批量查询 TikTok、X、抖音、微博、小红书 1000 个博主的粉丝、获赞和简介分别多少钱，表格到结果的脚本，以及怎么避免同一个博主重复付费。
 
-**简短回答：**在 okdata 上查一个博主就是一次调用，所以 1000 个博主在 X 上是 $2.50，TikTok $2.50，抖音 $2.50，微博 $2.50，小红书 $22.00。每次返回粉丝数、获赞、作品数、简介和认证（以平台展示为准）；账号已注销的返回 not_found，也照常计费。
+**简短回答：**在 okdata 上查一个博主就是一次调用，所以 1000 个博主在 X 上是 $3.50，TikTok $2.50，抖音 $2.50，微博 $2.50，小红书 $22.00。每次返回粉丝数、获赞、作品数、简介和认证（以平台展示为准）；账号已注销的返回 not_found，也照常计费。
 
 常见场景是这样的：客户发来一份投放 brief，附了一张几个月前整理的博主表，1000 个账号，要先按最新粉丝数分好档位再去建联。查博主信息是单对象接口，一次查一个，账很好算。
 
@@ -12,7 +12,7 @@
 
 | 平台 | 接口 | 每个博主 | 1000 个 | 用什么定位博主 |
 |---|---|---|---|---|
-| X | [X 账号信息](/zh/apis/x/users/get/) | $0.0025 | $2.50 | 用户名 |
+| X | [X 账号信息](/zh/apis/x/users/get/) | $0.0035 | $3.50 | 用户名 |
 | TikTok | [TikTok 账号信息](/zh/apis/tiktok/users/get/) | $0.0025 | $2.50 | 用户名 |
 | 抖音 | [抖音账号信息](/zh/apis/douyin/users/get/) | $0.0025 | $2.50 | sec_uid 或主页链接 |
 | 微博 | [微博账号信息](/zh/apis/weibo/users/get/) | $0.0025 | $2.50 | 用户 ID |
@@ -54,7 +54,7 @@ with open("handles.csv") as f, open("followers.csv", "w", newline="") as out:
 ## 用到的接口
 
 - [TikTok 账号信息](https://okdata.online/zh/apis/tiktok/users/get/) `tiktok.users.get`：$0.0025/次
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0035/条 · 每次最多 $0.35
 - [抖音账号信息](https://okdata.online/zh/apis/douyin/users/get/) `douyin.users.get`：$0.0025/次
 - [微博账号信息](https://okdata.online/zh/apis/weibo/users/get/) `weibo.users.get`：$0.0025/次
 - [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/) `xiaohongshu.users.get`：$0.022/次
@@ -70,9 +70,9 @@ with open("handles.csv") as f, open("followers.csv", "w", newline="") as out:
 - [小红书 API Python 教程：笔记、博主和评论（2026）](https://okdata.online/zh/guides/xiaohongshu-api-python/)
 - [有没有按次付费、能拿 TikTok 和 X（推特）公开数据的 API？](https://okdata.online/zh/answers/tiktok-x-pay-per-call-api/)
 - [怎么用 AI 每天自动生成竞品在小红书、抖音的发布日报？](https://okdata.online/zh/answers/ai-competitor-daily-report/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
+- [小红书用户 ID 和小红书号有什么区别，接口要哪个？](https://okdata.online/zh/answers/xiaohongshu-user-id-vs-red-id/)
 - [扣子（Coze）或 Dify 工作流里，怎么不用 Cookie 拿到抖音、小红书数据？](https://okdata.online/zh/answers/coze-dify-douyin-xiaohongshu-data/)
-- [抖音开放平台的官方 API 能拿到别人的视频和评论吗？](https://okdata.online/zh/answers/douyin-open-platform-api/)
-- [抖音开放平台接口怎么申请？调用额度多少，要收费吗？](https://okdata.online/zh/answers/douyin-open-platform-api-access/)
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 

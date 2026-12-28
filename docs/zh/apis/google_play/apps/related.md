@@ -205,3 +205,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Google Play 图书评论](https://okdata.online/zh/apis/google_play/books/reviews/list/)：$0.035/次 · 每页约 1000 条评价
 - [Google Play 图书分类](https://okdata.online/zh/apis/google_play/books/categories/list/)：$0.007/次 · 每页约 70 条结果
 - [Google Play 分类图书](https://okdata.online/zh/apis/google_play/categories/books/list/)：$0.007/次 · 每页约 100 个商品
+- [Google Play 搜索联想词](https://okdata.online/zh/apis/google_play/suggestions/list/)：$0.016/次 · 每页约 5 条榜单

@@ -217,3 +217,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Facebook 活动详情](https://okdata.online/zh/apis/facebook/events/get/)：$0.0025/次
 - [Facebook 活动搜索](https://okdata.online/zh/apis/facebook/events/search/)：$0.0025/次 · 每页约 10 条结果
 - [Facebook 主页活动](https://okdata.online/zh/apis/facebook/pages/events/list/)：$0.0025/次 · 每页约 8 条结果
+- [Facebook 主页评价](https://okdata.online/zh/apis/facebook/pages/reviews/list/)：$0.0035/次 · 每页约 20 条评价
+- [Facebook Answers 问答页](https://okdata.online/zh/apis/facebook/answers/get/)：$0.005/次
+- [Facebook 主页视频](https://okdata.online/zh/apis/facebook/pages/videos/list/)：$0.005/次 · 每页约 10 条视频

@@ -32,7 +32,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/search/videos" \
 
 这里的搜索结果不带 `metrics.likes` 和 `metrics.comments`（为 null，并写在 `meta.unavailable` 里）。需要的话，把视频 ID 交给官方 `videos.list`，一次最多 50 个 ID，只花 1 个单位。每天 150 次搜索换算过来，大约用掉 10,000 单位里的 60 个，搜索配额桶则一次都不用碰。
 
-不想维护 Google key 的，[YouTube 视频详情](/zh/apis/youtube/videos/get/)也能返回点赞和评论数，每个视频 $0.0025。
+不想维护 Google key 的，[YouTube 视频详情](/zh/apis/youtube/videos/get/)也能返回点赞和评论数，每个视频 $0.005。
 
 ## 要注意的地方
 
@@ -64,6 +64,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/search/videos" \
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

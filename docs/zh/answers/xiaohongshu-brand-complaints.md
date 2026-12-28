@@ -4,7 +4,7 @@
 
 > 找出小红书上关于某个品牌或产品的负面笔记和评论：用户真正会用的搜索词、评论怎么拉，以及一份报告的成本。
 
-**简短回答：**用品牌名加上小红书用户描述糟糕体验的词（避雷、踩雷、翻车、拔草）按最新排序去搜，再把讨论最多的几篇笔记的评论拉下来筛一遍。用 okdata 做一份周报，搜索 10 页加评论 30 页，共 $1.80。
+**简短回答：**用品牌名加上小红书用户描述糟糕体验的词（避雷、踩雷、翻车、拔草）按最新排序去搜，再把讨论最多的几篇笔记的评论拉下来筛一遍。用 okdata 做一份周报，搜索 10 页加评论 30 页，共 $2.25。
 
 小红书上的差评很少直接写“投诉”两个字。它可能是一篇标题叫“避雷！这款面霜千万别买”的笔记，下面 300 条评论都在附和；也可能是一篇语气平和的测评，真正的问题藏在评论区里。品牌团队如果只搜品牌名，看到的多半是广告和粉丝帖。窍门在于，按不满意的用户会怎么写去搜。
 
@@ -25,8 +25,8 @@
 | 步骤 | 调用次数 | 费用 |
 |---|---|---|
 | 5 种吐槽说法 × 2 页 | 10 | $0.45 |
-| 前 10 篇笔记 × 3 页评论 | 30 | $1.35 |
-| 每周合计 | 40 | $1.80 |
+| 前 10 篇笔记 × 3 页评论 | 30 | $1.80 |
+| 每周合计 | 40 | $2.25 |
 
 ## 示例
 
@@ -53,7 +53,7 @@ done
 ## 用到的接口
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`：$0.045/次
 
 ## 更多小红书内容
@@ -63,15 +63,15 @@ done
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [小红书笔记搜索 API 多少钱？笔记和评论每 1,000 条怎么算](https://okdata.online/zh/answers/xiaohongshu-note-search-api-price/)
 - [有没有不用扫码登录的小红书 MCP？](https://okdata.online/zh/answers/xiaohongshu-mcp-qr-login-expires/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
-- [腾讯元宝能读抖音、小红书的数据吗？](https://okdata.online/zh/answers/yuanbao-douyin-xiaohongshu-data/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
-- [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 
 ## 资料来源
 

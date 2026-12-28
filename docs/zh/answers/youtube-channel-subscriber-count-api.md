@@ -71,7 +71,7 @@ with open("channels.csv", "a", newline="", encoding="utf-8") as f:
 ## 局限
 
 - 订阅数按 YouTube 的方式取整。频道隐藏了订阅数的，就没有公开的数字，比较频道前先判断 `followers` 是不是 null。
-- 视频列表里的发布时间是估算的，因为 YouTube 只显示“3 周前”。要某条视频的准确日期和点赞数，用 [YouTube 视频详情](/zh/apis/youtube/videos/get/)，每条 $0.0025。
+- 视频列表里的发布时间是估算的，因为 YouTube 只显示“3 周前”。要某条视频的准确日期和点赞数，用 [YouTube 视频详情](/zh/apis/youtube/videos/get/)，每条 $0.005。
 - 视频列表只有从新到旧一种排序，不能按播放量排。
 - 没有历史数据。像脚本那样每月存一行带日期的记录，才能画出增长曲线。
 
@@ -97,6 +97,7 @@ with open("channels.csv", "a", newline="", encoding="utf-8") as f:
 - [YouTube Data API 免费吗？每个接口扣多少配额？](https://okdata.online/zh/answers/youtube-data-api-quota-cost/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

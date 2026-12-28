@@ -59,12 +59,12 @@ The creator center in the app is free and fine for a person checking once a week
 - [How can an AI agent outside China read Xiaohongshu instead of being sent to RedNote?](https://okdata.online/answers/xiaohongshu-data-for-agents-outside-china/)
 - [How do I build a swipe file of high-performing Xiaohongshu (RedNote) notes to find topics and study what works?](https://okdata.online/answers/xiaohongshu-viral-notes-library/)
 - [How do I get Xiaohongshu (RedNote) trending topics and notes by category or industry from outside China?](https://okdata.online/answers/xiaohongshu-trending-topics-by-category/)
-- [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
-- [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

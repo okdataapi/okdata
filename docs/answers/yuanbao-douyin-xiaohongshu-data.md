@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/
 
 > Yuanbao's search is built on WeChat Official Accounts and Channels, it has no documented MCP or plugin slot, and Yuanqi has shut down. What works instead, with costs.
 
-**Short answer: **Not directly. Tencent describes Yuanbao's web search as drawing on WeChat Official Accounts, Channels and other Tencent sources, with no mention of Douyin or Xiaohongshu, and we found no documented way to add an MCP server or plugin to a Yuanbao chat. What works: add okdata as a custom MCP connector in Tencent Cloud's WorkBuddy, or pull the data through the API and paste it into Yuanbao. Douyin search is $0.022 a page and Xiaohongshu search $0.045; a two-platform comment digest costs about $0.609.
+**Short answer: **Not directly. Tencent describes Yuanbao's web search as drawing on WeChat Official Accounts, Channels and other Tencent sources, with no mention of Douyin or Xiaohongshu, and we found no documented way to add an MCP server or plugin to a Yuanbao chat. What works: add okdata as a custom MCP connector in Tencent Cloud's WorkBuddy, or pull the data through the API and paste it into Yuanbao. Douyin search is $0.022 a page and Xiaohongshu search $0.045; a two-platform comment digest costs about $0.759.
 
 A small freeze-dried coffee brand writes its copy in Yuanbao every day. Before Monday's meeting the boss wants to know what people on Douyin and Xiaohongshu said about freeze-dried coffee this week, and what they complained about most. Whether Yuanbao can answer depends on whether it can reach those two platforms.
 
@@ -54,8 +54,8 @@ for p in posts[:5]:
 | [Douyin video search](/apis/douyin/videos/search/), most liked, 2 pages | 2 | $0.044 |
 | [Xiaohongshu note search](/apis/xiaohongshu/notes/search/), popular, 2 pages | 2 | $0.09 |
 | Comments on 5 Douyin videos, 2 pages each | 10 | $0.025 |
-| Comments on 5 Xiaohongshu notes, 2 pages each | 10 | $0.45 |
-| Total | 24 | $0.609 |
+| Comments on 5 Xiaohongshu notes, 2 pages each | 10 | $0.60 |
+| Total | 24 | $0.759 |
 
 One share link costs $0.0025 on [Douyin video detail](/apis/douyin/videos/get/) or $0.045 on [Xiaohongshu note detail](/apis/xiaohongshu/notes/get/). A call that reached the platform is charged even if it comes back empty or fails; calls stopped earlier (bad parameters, low balance) are free, as are find, describe, read_more and account over MCP. New keys come with $0.20 of trial credit.
 
@@ -64,7 +64,7 @@ One share link costs $0.0025 on [Douyin video detail](/apis/douyin/videos/get/) 
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Douyin video detail](https://okdata.online/apis/douyin/videos/get/) `douyin.videos.get`: $0.0025 per call
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`: $0.045 per call
 
@@ -82,8 +82,8 @@ One share link costs $0.0025 on [Douyin video detail](/apis/douyin/videos/get/) 
 - [How do I install Xiaohongshu, Douyin and WeChat data skills in OpenClaw?](https://okdata.online/answers/openclaw-xiaohongshu-douyin-skill/)
 - [How can Doubao read Douyin and Xiaohongshu data?](https://okdata.online/answers/doubao-douyin-xiaohongshu-data/)
 - [How do I use an LLM to find customer pain points in Douyin and Xiaohongshu comments?](https://okdata.online/answers/llm-comment-pain-points-douyin-xiaohongshu/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
-- [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 
 ## Sources
 

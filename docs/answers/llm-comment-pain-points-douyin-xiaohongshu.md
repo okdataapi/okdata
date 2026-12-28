@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/llm-comment-pain-points-douyin-xia
 
 > Collect comments from the most-discussed Douyin videos and Xiaohongshu notes on a product, then have an LLM tag complaints and questions with real quotes. Costs and code.
 
-**Short answer: **Search the product on both platforms with okdata, pull comments from the most-discussed posts, have the LLM tag each comment with a fixed list of labels, and count the tags yourself instead of trusting one big summary. 1,000 Douyin comments cost $0.125 and 1,000 Xiaohongshu comments $4.50, plus a few searches at $0.022 each.
+**Short answer: **Search the product on both platforms with okdata, pull comments from the most-discussed posts, have the LLM tag each comment with a fixed list of labels, and count the tags yourself instead of trusting one big summary. 1,000 Douyin comments cost $0.125 and 1,000 Xiaohongshu comments $6.00, plus a few searches at $0.022 each.
 
 An air fryer brand is planning a revision and wants to know what owners actually complain about. The answers are sitting in comments under review videos on Douyin and "worth it or not" notes on Xiaohongshu: noise, the basket coating, the size of the drawer. Pasting 3,000 comments into a chat and asking "what are the pain points?" gives a confident, vague paragraph. Tagging each comment and counting gives a ranked list you can defend in a meeting, with quotes.
 
@@ -21,8 +21,8 @@ An air fryer brand is planning a revision and wants to know what owners actually
 | Sample | Calls | Cost |
 |---|---|---|
 | 1,000 Douyin comments | 50 | $0.125 |
-| 1,000 Xiaohongshu comments | 100 | $4.50 |
-| 2 searches each + 10 posts × 5 pages on Douyin + 10 notes × 10 pages on Xiaohongshu | 154 | $4.759 |
+| 1,000 Xiaohongshu comments | 100 | $6.00 |
+| 2 searches each + 10 posts × 5 pages on Douyin + 10 notes × 10 pages on Xiaohongshu | 154 | $6.259 |
 
 Xiaohongshu pages are smaller and priced higher, so its comments cost more per thousand. Budget for it.
 
@@ -79,7 +79,7 @@ MediaCrawler is free and can pull comments, including some replies, if you run i
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 
 ## More about Douyin
 
@@ -95,8 +95,8 @@ MediaCrawler is free and can pull comments, including some replies, if you run i
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
 - [How can Doubao read Douyin and Xiaohongshu data?](https://okdata.online/answers/doubao-douyin-xiaohongshu-data/)
 - [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
-- [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 
 ## Sources
 

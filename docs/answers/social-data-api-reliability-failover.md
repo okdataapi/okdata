@@ -13,7 +13,7 @@ Platforms change constantly. Douyin rotates request signatures, endpoints get [r
 - **Automatic retries.** A platform error, overload or timeout is retried on our side before you see anything.
 - **Failures billed once.** If it still fails, you get `fetch_failed` (502) or `busy` (503) with `retry: "yes"`. A call that reached the platform is charged once at the endpoint's price, however many times we retried, and the error body says `charged: true` with the `amount`. A [Douyin search](/apis/douyin/videos/search/) that fails costs $0.022, and the retry is a new call at the same price.
 - **The same fields.** Every platform maps onto the same objects. A field we cannot fill right now is null, and `meta.unavailable` says why, so your parser does not break.
-- **Visible status.** `GET https://api.okdata.online/v1/catalog/status` needs no key. It says which endpoints are paused or degraded (most calls in the last hour failed at the platform), lists incidents with a note on billing, and gives the share of calls served over the last 30 days; the same is on the [status page](/status/).
+- **Visible status.** `GET https://api.okdata.online/v1/catalog/status` needs no key. It says which endpoints are paused or degraded (at least half of their recent calls failed at the platform), lists incidents with a note on billing, and gives the share of calls served over the last 30 days; the same is on the [status page](/status/).
 
 One limit: page cursors expire. If something breaks mid-listing, the next page may fail too; wait and retry, or start the listing again.
 
@@ -72,9 +72,9 @@ Endpoints such as [X post search](/apis/x/posts/search/) and [YouTube video comm
 - [If my agent retries a tool call after a timeout, will I be charged twice?](https://okdata.online/answers/agent-retry-charged-twice/)
 - [Can a pay-per-call data API change its prices in the middle of my project?](https://okdata.online/answers/data-api-price-changes/)
 - [Is it legal to scrape public social media data?](https://okdata.online/answers/is-scraping-public-social-media-data-legal/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)
-- [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 
 ## Sources
 

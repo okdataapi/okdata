@@ -33,7 +33,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 ## Endpoints that return a Comment
 
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) (`douyin.list.video_comments`): $0.0025 per call · about 20 comments per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) (`xiaohongshu.list.note_comments`): $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) (`xiaohongshu.list.note_comments`): $0.06 per call · about 10 comments per page
 - [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/) (`bilibili.list.video_comments`): $0.0025 per call · about 20 comments per page
 - [Bilibili dynamic comments](https://okdata.online/apis/bilibili/dynamics/comments/list/) (`bilibili.list.dynamic_comments`): $0.0035 per call · about 20 comments per page
 - [TikTok video comments](https://okdata.online/apis/tiktok/videos/comments/list/) (`tiktok.list.video_comments`): $0.0025 per call · about 50 comments per page
@@ -99,3 +99,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [LowEndTalk discussion replies](https://okdata.online/apis/lowendtalk/posts/comments/list/) (`lowendtalk.list.post_comments`): $0.0025 per call · about 30 comments per page
 - [NodeSeek post replies](https://okdata.online/apis/nodeseek/posts/comments/list/) (`nodeseek.list.post_comments`): $0.0025 per call · about 10 comments per page
 - [Rumble video comments](https://okdata.online/apis/rumble/videos/comments/list/) (`rumble.list.video_comments`): $0.0035 per call · about 25 comments per page
+- [Baidu Tieba post floors](https://okdata.online/apis/tieba/posts/comments/list/) (`tieba.list.post_comments`): $0.035 per call · about 20 comments per page

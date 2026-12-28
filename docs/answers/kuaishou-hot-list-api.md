@@ -45,11 +45,12 @@ Poll hourly, store each board with a timestamp, and after a few days you can see
 
 - [Kuaishou API](https://okdata.online/apis/kuaishou/)
 - [Kuaishou API in Python: videos, accounts and comments (2026)](https://okdata.online/guides/kuaishou-api-python/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 - [How long do trending topics stay on China's hot search lists?](https://okdata.online/answers/china-trending-topics-how-long/)
 - [How can a team outside China get Kuaishou creator and video data?](https://okdata.online/answers/kuaishou-data-outside-china-english/)
 - [How do I search Kuaishou videos by keyword and export their comments?](https://okdata.online/answers/kuaishou-search-export-comments/)
 - [What is a Kuaishou video ID, and how do I use a v.kuaishou.com link?](https://okdata.online/answers/kuaishou-video-id-short-link/)
-- [How do I export all of a Kuaishou creator's videos with play counts?](https://okdata.online/answers/kuaishou-creator-videos-export/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Kuaishou hot list: today’s list](https://okdata.online/tools/hot-search/kuaishou/)

@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/guides/wechat-official-account-articles/
 
 > Find a WeChat Official Account by name, page through its article history newest first, then fetch the full text of the articles you need. No QR login; parameters, cost and code.
 
-Four endpoints in order: Official Account search to turn a name into its original ID (gh_…), Official Account article history to list its articles 10 per call, Official Account article stats for each article's reads and likes, which the list usually leaves out, and Official Account article detail for the full text. The worked example below is 59 calls and costs $2.566, with the search counted at a full page; a call that reaches the platform is charged even when it comes back empty, not found or failed.
+Four endpoints in order: Official Account search to turn a name into its original ID (gh_…), Official Account article history to list its articles 10 per call, Official Account article stats for each article's reads and likes, which the list usually leaves out, and Official Account article detail for the full text. The worked example below is 59 calls and costs $3.096, with the search counted at a full page; a call that reaches the platform is charged even when it comes back empty, not found or failed.
 
 Updated 2026-11-12
 
@@ -32,7 +32,7 @@ Check `name` before you keep an `id`; the right account is not always first. If 
 
 ### Step 2: list its articles
 
-[Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) takes `id`, the gh_ ID from step 1 or the WeChat ID, and returns 10 articles per call, newest first, for $0.022. Each has `title`, `url` (the mp.weixin.qq.com link), `published_at`, the summary in `text` and the cover in `images`. With `view=full`, `ext.position` tells you where the article sat in that day's push: 1 is the headline. Reads and likes are usually not included in the list: `metrics.views` and `metrics.likes` come back null, and step 3 fills them in.
+[Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) takes `id`, the gh_ ID from step 1 or the WeChat ID, and returns 10 articles per call, newest first, for $0.028. Each has `title`, `url` (the mp.weixin.qq.com link), `published_at`, the summary in `text` and the cover in `images`. With `view=full`, `ext.position` tells you where the article sat in that day's push: 1 is the headline. Reads and likes are usually not included in the list: `metrics.views` and `metrics.likes` come back null, and step 3 fills them in.
 
 ```bash
 curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
@@ -44,7 +44,7 @@ For older articles, send `page.next_cursor` back as `cursor`, unchanged, until `
 
 ### Step 3: get reads and likes
 
-[Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) takes one article link as `url` and returns its numbers at that moment for $0.035: `metrics.views` (reads), `metrics.likes`, `metrics.shares`, `metrics.favorites` (saves) and `metrics.comments`. With `view=full`, `ext.recommends` is the 在看 count. It returns only numbers; the title and link you already have from the list.
+[Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) takes one article link as `url` and returns its numbers at that moment for $0.045: `metrics.views` (reads), `metrics.likes`, `metrics.shares`, `metrics.favorites` (saves) and `metrics.comments`. With `view=full`, `ext.recommends` is the 在看 count. It returns only numbers; the title and link you already have from the list.
 
 ```bash
 curl -G "https://api.okdata.online/v1/wechat_mp/metrics/article" \
@@ -118,7 +118,7 @@ for a in sorted(articles, key=lambda a: stats[a["url"]]["views"] or 0, reverse=T
         f.write(f"{full['title']}\n{full['published_at']}\n{full['url']}\n\n{full['text']}\n")
 ```
 
-The 50 stats calls are $1.75 of the total. Without them you can still sort by date and take the newest, for $0.176 after the search. A whole 500-article history with reads, likes and full text would be $29.60 after the search.
+The 50 stats calls are $2.25 of the total. Without them you can still sort by date and take the newest, for $0.206 after the search. A whole 500-article history with reads, likes and full text would be $34.90 after the search.
 
 ## Good to know
 
@@ -138,10 +138,10 @@ One name search for 极客公园 (GeekPark), five pages of its article history (
 | Endpoint | Calls | Price | Subtotal |
 |---|---|---|---|
 | [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) | 1 | $0.064 | $0.64 |
-| [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) | 5 | $0.022 | $0.11 |
-| [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) | 50 | $0.035 | $1.75 |
+| [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) | 5 | $0.028 | $0.14 |
+| [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) | 50 | $0.045 | $2.25 |
 | [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) | 3 | $0.022 | $0.066 |
-| Total | 59 |  | $2.566 |
+| Total | 59 |  | $3.096 |
 
 Prices in force when this page was built. A call that reached the platform is charged even when it comes back empty or fails.
 
@@ -166,8 +166,8 @@ MCP: `https://api.okdata.online/mcp`
 ## Endpoints in this guide
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.search.accounts`: $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.022 per call · about 10 articles per page
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.metrics.article`: $0.035 per call
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.028 per call · about 10 articles per page
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.metrics.article`: $0.045 per call
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.get.article`: $0.022 per call
 
 ## More about WeChat Official Accounts
@@ -180,9 +180,9 @@ MCP: `https://api.okdata.online/mcp`
 - [Is there an MCP server for WeChat Official Account articles?](https://okdata.online/answers/wechat-official-account-mcp-server/)
 - [Is there an API for WeChat article read counts and likes?](https://okdata.online/answers/wechat-article-read-count-api/)
 - [What are the WeChat Official Account API call limits, and can it read other accounts' articles?](https://okdata.online/answers/wechat-mp-api-limits/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)

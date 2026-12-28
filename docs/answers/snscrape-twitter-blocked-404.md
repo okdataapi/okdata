@@ -68,7 +68,7 @@ X's official full-archive search goes back to 2006 and is open to pay-per-use ac
 
 - [X post search](https://okdata.online/apis/x/posts/search/) `x.posts.search`: $0.006 per call · about 20 posts per page
 - [X account posts](https://okdata.online/apis/x/users/posts/list/) `x.users.posts.list`: $0.0025 per call · about 20 posts per page
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 - [X post replies](https://okdata.online/apis/x/posts/replies/list/) `x.posts.replies.list`: $0.0035 per call · about 35 posts per page
 
 ## More about X (Twitter)

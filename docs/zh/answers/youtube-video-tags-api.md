@@ -4,7 +4,7 @@
 
 > 读取任意公开 YouTube 视频隐藏的标签和完整简介，再统计同领域热门视频都在用哪些标签。单个视频的价格和 Python 示例。
 
-**简短回答：**okdata 的 YouTube 视频详情接口在 hashtags 字段返回作者设置的标签，在 text 字段返回完整简介，每个视频 $0.0025。要研究一个领域，先搜索：一页搜索结果加上前 20 个视频的详情，共 $0.055。
+**简短回答：**okdata 的 YouTube 视频详情接口在 hashtags 字段返回作者设置的标签，在 text 字段返回完整简介，每个视频 $0.005。要研究一个领域，先搜索：一页搜索结果加上前 20 个视频的详情，共 $0.105。
 
 YouTube 不向观众显示视频标签，所以能把标签翻出来的浏览器插件才那么受欢迎。假如你在策划家用意式咖啡的选题，想看看播放量最高的 20 个视频都用了哪些标签、简介怎么写，用插件就得点 20 次、抄一大堆。写个循环调两个接口，几秒钟就完事。
 
@@ -46,9 +46,9 @@ for tag, n in tags.most_common(25):
 
 | 任务 | 调用次数 | 费用 |
 |---|---|---|
-| 一个视频的标签 | 1 | $0.0025 |
-| 一个主题的前 20 个视频 | 1 次搜索 + 20 | $0.055 |
-| 5 个主题，每个 20 个视频 | 5 + 100 | $0.275 |
+| 一个视频的标签 | 1 | $0.005 |
+| 一个主题的前 20 个视频 | 1 次搜索 + 20 | $0.105 |
+| 5 个主题，每个 20 个视频 | 5 + 100 | $0.525 |
 
 搜索结果里没有标签，真正起作用的是详情这一次调用。
 
@@ -69,7 +69,7 @@ for tag, n in tags.most_common(25):
 
 ## 用到的接口
 
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 - [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/) `youtube.videos.search`：$0.005/次 · 每页约 20 条视频
 
 ## 更多YouTube内容
@@ -86,6 +86,7 @@ for tag, n in tags.most_common(25):
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

@@ -42,3 +42,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Tokopedia store shelves](https://okdata.online/apis/tokopedia/shops/showcases/list/) (`tokopedia.list.shop_showcases`): $0.007 per call · about 40 results per page
 - [Tokopedia categories](https://okdata.online/apis/tokopedia/categories/list/) (`tokopedia.list.categories`): $0.007 per call · about 30 results per page
 - [1688 custom-made categories](https://okdata.online/apis/alibaba_1688/custom/categories/list/) (`alibaba_1688.list.custom_made_categories`): $0.007 per call · about 48 results per page
+- [Zhuanzhuan categories, brands and models](https://okdata.online/apis/zhuanzhuan/categories/list/) (`zhuanzhuan.list.categories`): $0.007 per call · about 100 results per page
+- [Amazon Best Sellers categories](https://okdata.online/apis/amazon/bestsellers/categories/list/) (`amazon.list.bestseller_categories`): $0.0025 per call · about 40 results per page
+- [Trendyol categories](https://okdata.online/apis/trendyol/categories/list/) (`trendyol.list.categories`): $0.007 per call · about 19 results per page

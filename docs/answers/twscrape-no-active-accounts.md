@@ -14,7 +14,7 @@ The usual story: a nightly job pulls posts for 40 keywords through twscrape, X l
 |---|---|---|
 | `api.search(query)` | [X post search](/apis/x/posts/search/) | $0.006 per page |
 | `api.user_tweets(uid)` | [X account posts](/apis/x/users/posts/list/) | $0.0025 per page |
-| `api.user_by_login(login)` | [X account profile](/apis/x/users/get/) | $0.0025 |
+| `api.user_by_login(login)` | [X account profile](/apis/x/users/get/) | $0.0035 |
 | `api.tweet_details(id)` | [X post detail](/apis/x/posts/get/) | $0.0025 |
 
 Search takes the same query you would type into X, operators included, and `sort` is `latest` or `top`. Account calls take the handle, not the numeric user ID.
@@ -64,7 +64,7 @@ If you need the graph data or a very large daily volume, a carefully paced twscr
 
 - [X post search](https://okdata.online/apis/x/posts/search/) `x.posts.search`: $0.006 per call · about 20 posts per page
 - [X account posts](https://okdata.online/apis/x/users/posts/list/) `x.users.posts.list`: $0.0025 per call · about 20 posts per page
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 - [X post detail](https://okdata.online/apis/x/posts/get/) `x.posts.get`: $0.0025 per call
 - [X post replies](https://okdata.online/apis/x/posts/replies/list/) `x.posts.replies.list`: $0.0035 per call · about 35 posts per page
 

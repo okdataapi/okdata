@@ -4,7 +4,7 @@
 
 > 给 LangChain 或 LangGraph 智能体接上抖音、小红书、X 等社媒数据：手写工具，或用 langchain-mcp-adapters 加载 MCP 服务。代码、费用和注意事项。
 
-**简短回答：**两种做法：把需要的接口包成 LangChain 工具，通过 HTTP 调 okdata；或者用 langchain-mcp-adapters 加载 okdata 的 MCP 服务，一次拿到覆盖全部 1248 个接口的 find、describe、call、read_more、account 工具。只有取数据的调用计费，比如小红书搜索每页 $0.045，X 搜索每页 $0.006。
+**简短回答：**两种做法：把需要的接口包成 LangChain 工具，通过 HTTP 调 okdata；或者用 langchain-mcp-adapters 加载 okdata 的 MCP 服务，一次拿到覆盖全部 1395 个接口的 find、describe、call、read_more、account 工具。只有取数据的调用计费，比如小红书搜索每页 $0.045，X 搜索每页 $0.006。
 
 选哪种，看任务有多开放。固定流程，比如每天早上在小红书搜三个产品名、总结新笔记，最适合手写一两个工具：提示词短，调用可预期，模型没什么可探索的。开放式的调研智能体，今天要抖音、明天要 X，用 MCP 服务更合适，它可以自己发现有哪些接口、各要多少钱。
 
@@ -88,10 +88,10 @@ LangChain 社区自带的加载器，比如 YouTube 那个，免费，在自己�
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
 - [通过 API 拿 1000 条 X、TikTok、微博或小红书的帖子要多少钱？](https://okdata.online/zh/answers/social-media-posts-cost-per-1000/)
 - [做一个社媒舆情监测，每个月大概要花多少钱？](https://okdata.online/zh/answers/social-listening-monthly-budget/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 - [view=compact 和 fields= 是做什么的，会影响价格吗？](https://okdata.online/zh/answers/api-view-fields-params/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
-- [用平台官方 API 还是第三方社媒数据接口？](https://okdata.online/zh/answers/official-api-vs-third-party-social-data/)
-- [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 
 ## 资料来源
 

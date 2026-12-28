@@ -200,4 +200,5 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [Snapchat 创作者资料](https://okdata.online/zh/apis/snapchat/users/get/)：$0.0035/次
 - [Snapchat 公开快拍](https://okdata.online/zh/apis/snapchat/users/stories/list/)：$0.0035/次 · 每页约 50 条帖子
+- [Snapchat 精选快拍](https://okdata.online/zh/apis/snapchat/users/highlights/list/)：$0.0035/次 · 每页约 32 条帖子
 - [Snapchat 创作者 Spotlight 视频](https://okdata.online/zh/apis/snapchat/users/videos/list/)：$0.005/次 · 每页约 20 条视频

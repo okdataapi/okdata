@@ -1,10 +1,10 @@
 # TikTok API
 
-> 全球的视频、账号、评论和直播。
+> 全球的视频、账号、评论和直播，以及账号粉丝的国家分布。
 
 网页版：https://okdata.online/zh/apis/tiktok/
 
-55 个接口，每次 $0.0025 到 $0.06。地区：海外。不需要TikTok账号或 Cookie。
+56 个接口，每次 $0.0025 到 $0.12。地区：海外。不需要TikTok账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -15,7 +15,7 @@
 | [TikTok 广告库搜索](https://okdata.online/zh/apis/tiktok/ads/search/) | `tiktok.search.ads` | Ad[] | $0.005/次 · 每页约 12 条广告 |
 | [TikTok 创意中心热门广告](https://okdata.online/zh/apis/tiktok/creative_center/ads/search/) | `tiktok.search.creative_center_ads` | Ad[] | $0.0025/次 · 每页约 20 条广告 |
 | [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search/) | `tiktok.search.shop_products` | Product[] | $0.005/次 · 每页约 30 个商品 |
-| [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) | `tiktok.get.shop_product` | Product | $0.0035/次 |
+| [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) | `tiktok.get.shop_product` | Product | $0.005/次 |
 | [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/) | `tiktok.list.shop_product_reviews` | Review[] | $0.005/次 · 每页约 20 条评价 |
 | [TikTok 视频字幕](https://okdata.online/zh/apis/tiktok/videos/transcript/get/) | `tiktok.get.video_transcript` | Transcript | $0.0025/次 |
 | [TikTok 评论回复](https://okdata.online/zh/apis/tiktok/comments/replies/list/) | `tiktok.list.comment_replies` | Comment[] | $0.0025/次 · 每页约 20 条评论 |
@@ -63,6 +63,7 @@
 | [TikTok Shop 搜索联想词](https://okdata.online/zh/apis/tiktok/shop/suggestions/list/) | `tiktok.list.shop_search_suggestions` | Trend[] | $0.0025/次 · 每页约 20 条榜单 |
 | [TikTok 热门广告逐秒分析](https://okdata.online/zh/apis/tiktok/creative_center/ads/metrics/) | `tiktok.metrics.creative_center_ad` | Ad | $0.0025/次 |
 | [TikTok 视频评论关键词](https://okdata.online/zh/apis/tiktok/videos/comment_keywords/list/) | `tiktok.list.video_comment_keywords` | Trend[] | $0.0025/次 · 每页约 20 条榜单 |
+| [TikTok 账号粉丝国家分布](https://okdata.online/zh/apis/tiktok/users/audience/get/) | `tiktok.get.user_audience` | Audience | $0.12/次 |
 
 ## 适合做什么
 
@@ -70,7 +71,7 @@
 - 热点研究: `tiktok.search.videos`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.live.streamers.trending`, `tiktok.shop.products.trending`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.list.music_videos`, `tiktok.trends.keywords.list`, `tiktok.trending.videos`, `tiktok.search.places`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.trending_hashtag`, `tiktok.list.recommended_lives`, `tiktok.list.shop_search_suggestions`
 - 竞品监控: `tiktok.get.video`, `tiktok.get.user`, `tiktok.search.ads`, `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.search.users`, `tiktok.list.user_videos`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.list.user_reposts`, `tiktok.list.user_playlists`, `tiktok.list.playlist_videos`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.live.users.get`, `tiktok.live.rooms.products.list`, `tiktok.get.ad`, `tiktok.metrics.video`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`
 - 口碑分析: `tiktok.list.video_comments`, `tiktok.list.shop_product_reviews`, `tiktok.list.comment_replies`, `tiktok.list.video_comment_keywords`
-- 找博主: `tiktok.get.user`, `tiktok.search.users`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.get.shop_creator`, `tiktok.live.streamers.trending`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`, `tiktok.list.recommended_lives`
+- 找博主: `tiktok.get.user`, `tiktok.search.users`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.get.shop_creator`, `tiktok.live.streamers.trending`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`, `tiktok.list.recommended_lives`, `tiktok.get.user_audience`
 - 广告情报: `tiktok.search.ads`, `tiktok.search.creative_center_ads`, `tiktok.get.creative_center_ad`, `tiktok.get.ad`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.creative_center_ad`
 - 选品定价: `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.list.shop_product_reviews`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.get.shop_creator`, `tiktok.live.rooms.products.list`, `tiktok.shop.products.trending`, `tiktok.shop.categories.list`, `tiktok.shop.categories.products.list`, `tiktok.list.shop_search_suggestions`
 - 视频转文字: `tiktok.get.video_transcript`, `tiktok.videos.asr.get`

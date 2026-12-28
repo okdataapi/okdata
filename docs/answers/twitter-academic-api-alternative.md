@@ -15,7 +15,7 @@ A PhD student studying how a policy debate unfolded on X needs about 20,000 post
 | X full-archive search, pay-per-use | $100 | back to 2006, X's own operators, X developer account |
 | [X post search](/apis/x/posts/search/) here | $6.00 | X search-box operators, about 20 posts per page |
 
-Account-level work uses [X account posts](/apis/x/users/posts/list/) ($0.0025 per page) and [X account profile](/apis/x/users/get/) ($0.0025 per account), for example to record each author's follower count at collection time.
+Account-level work uses [X account posts](/apis/x/users/posts/list/) ($0.0025 per page) and [X account profile](/apis/x/users/get/) ($0.0035 per account), for example to record each author's follower count at collection time.
 
 ## Collect month by month
 
@@ -59,7 +59,7 @@ In the EU, Article 40 of the Digital Services Act gives vetted researchers a leg
 
 - [X post search](https://okdata.online/apis/x/posts/search/) `x.posts.search`: $0.006 per call · about 20 posts per page
 - [X account posts](https://okdata.online/apis/x/users/posts/list/) `x.users.posts.list`: $0.0025 per call · about 20 posts per page
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 
 ## More about X (Twitter)
 

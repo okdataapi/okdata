@@ -52,6 +52,7 @@ Pay per call; a new key comes with $0.20 of trial credit.
 - [How can I see how many units a Taobao or Tmall product sold in the last 30 days?](https://okdata.online/answers/taobao-product-sales-last-30-days/)
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [Taobao trending searches: today’s list](https://okdata.online/tools/hot-search/taobao/)
 
 ## Sources
 

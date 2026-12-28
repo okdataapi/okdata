@@ -196,11 +196,10 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Douban hot movies](https://okdata.online/apis/douban/movies/trending/): $0.035 per call · about 20 results per page
 - [Douban hot TV series](https://okdata.online/apis/douban/tv/trending/): $0.035 per call · about 20 results per page
-- [Douban long reviews](https://okdata.online/apis/douban/titles/reviews/list/): $0.035 per call · about 20 reviews per page
 - [Douban review full text](https://okdata.online/apis/douban/reviews/get/): $0.035 per call
-- [Douban short comments](https://okdata.online/apis/douban/titles/comments/list/): $0.035 per call · about 20 reviews per page
 - [Douban official charts](https://okdata.online/apis/douban/charts/titles/list/): $0.016 per call · about 20 results per page
 - [Douban group profile](https://okdata.online/apis/douban/groups/get/): $0.0025 per call
 - [Douban group topics](https://okdata.online/apis/douban/groups/topics/list/): $0.06 per call · about 20 posts per page
 - [Douban group topic](https://okdata.online/apis/douban/groups/topics/get/): $0.0035 per call
 - [Douban group topic replies](https://okdata.online/apis/douban/groups/topics/replies/list/): $0.0035 per call · about 100 comments per page
+- [Douban title search](https://okdata.online/apis/douban/titles/search/): $0.0035 per call · about 20 results per page

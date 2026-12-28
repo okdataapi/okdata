@@ -38,6 +38,7 @@ Put the account IDs in a list, call once per account and append each result to a
 ## More about Toutiao
 
 - [Toutiao API](https://okdata.online/apis/toutiao/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Post detail API](https://okdata.online/roles/posts-get/)

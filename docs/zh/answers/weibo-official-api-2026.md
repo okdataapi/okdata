@@ -67,6 +67,7 @@ curl -G "https://api.okdata.online/v1/weibo/search/posts" \
 - [知道微博 UID，怎么拿到粉丝数和账号资料？](https://okdata.online/zh/answers/weibo-user-profile-by-uid/)
 - [微博和 B 站评论的 IP 属地，能通过接口拿到吗？](https://okdata.online/zh/answers/weibo-bilibili-ip-location-data/)
 - [做舆情分析，怎么批量采集某个话题的微博？](https://okdata.online/zh/answers/weibo-public-opinion-dataset/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [账号信息接口](https://okdata.online/zh/roles/accounts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
 - [微博热搜：今日榜单](https://okdata.online/zh/tools/hot-search/weibo/)

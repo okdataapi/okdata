@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "okdata-mcp"
 dynamic = ["version"]
-description = "okdata MCP server over stdio, for Claude Desktop, Cursor and other local MCP clients: the social data API and MCP server for AI agents. TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call. Run it with uvx okdata-mcp."
+description = "okdata MCP server over stdio, for Claude Desktop, Cursor and other local MCP clients: the social data API and MCP server for AI agents. TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call. Run it with uvx okdata-mcp. 中文：okdata 社媒数据 MCP（Python 版），让 Claude、Cursor 等 AI 直接查抖音、小红书、公众号、视频号、B 站、微博等平台的公开数据，按次付费。"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

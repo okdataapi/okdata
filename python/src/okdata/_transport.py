@@ -10,12 +10,16 @@ import httpx
 from ._errors import OkDataConnectionError, OkDataError
 from ._result import RetryPolicy, leaves_outcome_open, parse_answer, retry_delay
 
+DEFAULT_TIMEOUT = 160.0
+"""Seconds one attempt waits by default: the API answers within 125 s, retries on its side included, plus 35 s
+for the trip (65 s until 2026-12-26, which gave up on calls the API was still working on and charged)."""
+
 
 @dataclass(frozen=True)
 class Config:
     base_url: str
     api_key: Optional[str] = field(repr=False)  # never in a repr, a log line or a traceback
-    timeout: float = field(default=65.0)
+    timeout: float = field(default=DEFAULT_TIMEOUT)
     policy: RetryPolicy = field(default_factory=lambda: RetryPolicy(2, 0.5, 20.0))
     headers: Dict[str, str] = field(default_factory=dict)
 

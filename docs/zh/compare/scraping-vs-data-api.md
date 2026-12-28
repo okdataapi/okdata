@@ -41,9 +41,9 @@
 | 每月任务 | 调用次数 | okdata 费用 |
 |---|---|---|
 | [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/)，每页约 20 篇 | 3,000 | $135.00 |
-| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)，每页约 10 条 | 2,000 | $90.00 |
+| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)，每页约 10 条 | 2,000 | $120.00 |
 | [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/)，每页约 20 条 | 10,000 | $25.00 |
-| 合计 | 15,000 | $250.00 |
+| 合计 | 15,000 | $280.00 |
 
 自建那一列给不出一个统一的数字，因为它全是你自己的成本：一台服务器，按流量计费的住宅或移动代理，几个绑了手机号的平台账号，再加上每次登录失效、签名变化、页面改版时工程师花的时间。把你自己的数字填在上面合计旁边比一比。如果修爬虫每月要占掉一个工程师一天，就拿这一天的成本和账单比。更细的算法见[自建爬虫和 API 的成本对比](https://okdata.online/zh/answers/self-hosted-scraper-vs-api-cost/)。
 
@@ -98,7 +98,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/list/note_comments" \
 ## 提到的接口
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.search.notes`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.06/次 · 每页约 10 条评论
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.list.video_comments`：$0.0025/次 · 每页约 20 条评论
 
 ## 更多小红书内容
@@ -116,7 +116,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/list/note_comments" \
 - [怎么让豆包读到抖音、小红书的数据？](https://okdata.online/zh/answers/doubao-douyin-xiaohongshu-data/)
 - [腾讯元宝能读抖音、小红书的数据吗？](https://okdata.online/zh/answers/yuanbao-douyin-xiaohongshu-data/)
 - [怎么用大模型从抖音、小红书评论里提炼用户痛点？](https://okdata.online/zh/answers/llm-comment-pain-points-douyin-xiaohongshu/)
-- [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 
 ## 资料来源
 
@@ -126,6 +126,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/list/note_comments" \
 
 ## 其他对比
 
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/x-twitter-data-apis/)

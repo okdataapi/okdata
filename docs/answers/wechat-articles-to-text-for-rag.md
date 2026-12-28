@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/wechat-articles-to-text-for-rag/
 
 > Load WeChat Official Account articles into a RAG index as clean text with title, account, date and link for citations. Endpoints, cost per 300 articles, code.
 
-**Short answer: **List the account's articles with okdata's Official Account article history ($0.022 per 10), then fetch each one with article detail ($0.022), which returns the body as plain text plus title, account and publish time. A 300-article account costs $7.26; you add the Markdown header and chunk it yourself.
+**Short answer: **List the account's articles with okdata's Official Account article history ($0.028 per 10), then fetch each one with article detail ($0.022), which returns the body as plain text plus title, account and publish time. A 300-article account costs $7.44; you add the Markdown header and chunk it yourself.
 
 An internal assistant that answers questions about your industry is only as good as what it has read, and in China a lot of that lives in Official Accounts. To get an account into your RAG index, list its articles with [Official Account article history](/apis/wechat_mp/accounts/articles/list/), then send each link to [article detail](/apis/wechat_mp/articles/get/). Detail returns the body as plain text with paragraph breaks kept, plus the title, account, author byline and publish time, which is everything a citation needs.
 
@@ -16,8 +16,8 @@ The article HTML is reduced to text: paragraphs and headings become their own li
 
 | Job | Calls | Cost |
 |---|---|---|
-| 1 account, 300 articles | 30 list + 300 detail | $7.26 |
-| 10 accounts, newest 50 each | 50 list + 500 detail | $12.10 |
+| 1 account, 300 articles | 30 list + 300 detail | $7.44 |
+| 10 accounts, newest 50 each | 50 list + 500 detail | $12.40 |
 | Links your team pastes in, 1,000 | 1,000 detail | $22.00 |
 
 Deleted articles come back as `not_found` and are charged like any article, so the table is what the job costs even when some links are dead.
@@ -60,7 +60,7 @@ Open-source exporters such as wechat-article-exporter save articles as HTML or M
 ## Endpoints used
 
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 
 ## More about WeChat Official Accounts
 
@@ -73,11 +73,11 @@ Open-source exporters such as wechat-article-exporter save articles as HTML or M
 - [How do I connect Douyin, Xiaohongshu and WeChat data in WorkBuddy?](https://okdata.online/answers/workbuddy-douyin-xiaohongshu-wechat-data/)
 - [How many fewer reads do the second and later articles in a WeChat push get?](https://okdata.online/answers/wechat-headline-vs-secondary-article-reads/)
 - [How do I install Xiaohongshu, Douyin and WeChat data skills in OpenClaw?](https://okdata.online/answers/openclaw-xiaohongshu-douyin-skill/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
-- [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
 
 ## Sources
 

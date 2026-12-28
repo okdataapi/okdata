@@ -32,7 +32,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/search/videos" \
 
 Search results here leave `metrics.likes` and `metrics.comments` empty (null, listed in `meta.unavailable`). If you need them, pass the IDs to the official `videos.list`, which costs 1 unit for up to 50 IDs. The 150 daily searches turn into about 60 units of the 10,000 you have, and the search bucket goes unused.
 
-If you would rather not hold a Google key at all, [YouTube video detail](/apis/youtube/videos/get/) returns likes and comment counts for $0.0025 per video.
+If you would rather not hold a Google key at all, [YouTube video detail](/apis/youtube/videos/get/) returns likes and comment counts for $0.005 per video.
 
 ## Gotchas
 
@@ -64,6 +64,7 @@ Every method's quota cost, and when the free quota is enough, are on [YouTube Da
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Post search API](https://okdata.online/roles/posts-search/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

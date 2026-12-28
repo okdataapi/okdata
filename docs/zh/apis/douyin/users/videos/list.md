@@ -19,7 +19,7 @@
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
-| `id` | string | 是 |  | 账号 ID（平台自己的 sec_uid 或 user id）。（例：`MS4wLjABAAAA...`） |
+| `id` | string | 是 |  | 账号 ID（平台自己的 sec_uid 或 user id）。（例：`MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4`） |
 | `sort` | string: latest / most_liked | 否 | `latest` | 排序方式：latest 从新到旧，most_liked 按点赞从高到低。 |
 | `app` | string: standard / lite | 否 | `lite` | 从哪个抖音版本读取作品列表：lite 为抖音极速版（默认），standard 为抖音。极速版能完整获取最新作品；抖音版可能更新滞后或只展示部分作品。 |
 | `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
@@ -54,7 +54,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ```bash
 curl -G "https://api.okdata.online/v1/douyin/list/user_videos" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
-  --data-urlencode 'id=MS4wLjABAAAA...'
+  --data-urlencode 'id=MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4'
 ```
 
 ### Python
@@ -66,7 +66,7 @@ import requests
 resp = requests.get(
     "https://api.okdata.online/v1/douyin/list/user_videos",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
-    params={"id": "MS4wLjABAAAA..."},
+    params={"id": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"},
     timeout=60,
 )
 body = resp.json()
@@ -82,7 +82,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 
 ```ts
 const url = new URL('https://api.okdata.online/v1/douyin/list/user_videos');
-url.searchParams.set('id', "MS4wLjABAAAA...");
+url.searchParams.set('id', "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4");
 
 const res = await fetch(url, {
   headers: {
@@ -105,7 +105,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "name": "call",
   "arguments": {
     "capability": "douyin.list.user_videos",
-    "id": "MS4wLjABAAAA..."
+    "id": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"
   }
 }
 ```
@@ -236,7 +236,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音星图达人资料](https://okdata.online/zh/apis/douyin/xingtu/creators/get/)：$0.005/次
 - [抖音星图达人粉丝画像](https://okdata.online/zh/apis/douyin/xingtu/creators/audience/get/)：$0.005/次
 - [抖音星图达人传播数据](https://okdata.online/zh/apis/douyin/xingtu/creators/metrics/)：$0.005/次
-- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/)：$0.005/次 · 每页约 20 条视频
+- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/)：$0.009/次 · 每页约 20 条视频
 - [抖音星图达人内容热词](https://okdata.online/zh/apis/douyin/xingtu/creators/keywords/get/)：$0.0025/次
 - [抖音星图达人星图指数](https://okdata.online/zh/apis/douyin/xingtu/creators/scores/get/)：$0.009/次
 - [抖音星图达人内容分布](https://okdata.online/zh/apis/douyin/xingtu/creators/content_mix/get/)：$0.005/次
@@ -251,8 +251,9 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get/)：$0.0025/次
 - [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get/)：$0.005/次
 - [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending/)：$0.007/次 · 每页约 100 条结果
-- [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics/)：$0.045/次
+- [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics/)：$0.06/次
 - [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search/)：$0.045/次 · 每页约 10 条帖子
+- [抖音直播搜索](https://okdata.online/zh/apis/douyin/live/rooms/search/)：$0.075/次 · 每页约 10 条结果
 - [抖音视频转文字](https://okdata.online/zh/apis/douyin/videos/transcript/get/)：$0.06/次
 - [抖音图文作品图片取文字](https://okdata.online/zh/apis/douyin/notes/text/get/)：$0.009/次
 - [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get/)：$0.016/次

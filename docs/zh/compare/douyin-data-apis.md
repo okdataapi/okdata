@@ -12,7 +12,7 @@ okdata 用一个 API key 读抖音公开数据，不需要抖音账号：视频�
 
 ## okdata 能拿到什么，多少钱
 
-okdata 是按次计费的数据 API：135 个平台、1248 个接口，用同一个 key 调用，不需要抖音账号。抖音这一块：
+okdata 是按次计费的数据 API：143 个平台、1395 个接口，用同一个 key 调用，不需要抖音账号。抖音这一块：
 
 - [视频搜索](https://okdata.online/zh/apis/douyin/videos/search/)：按关键词搜公开视频，每页 $0.022。
 - [视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/)：每页约 20 条，$0.0025，每条带点赞数、回复数、时间和 IP 属地；1,000 条约 $0.125。
@@ -143,10 +143,10 @@ curl -G "https://api.okdata.online/v1/douyin/list/video_comments" \
 - [海外公司怎么拿到抖音数据，还要英文的？](https://okdata.online/zh/answers/douyin-data-outside-china-english/)
 - [抖音的 a_bogus 参数是什么？要拿抖音数据一定得自己生成吗？](https://okdata.online/zh/answers/douyin-a-bogus-signature/)
 - [抖音爬虫的签名又失效了，是继续修还是换数据接口？](https://okdata.online/zh/answers/douyin-scraper-broke-signature/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
-- [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 
 ## 资料来源
 
@@ -159,6 +159,7 @@ curl -G "https://api.okdata.online/v1/douyin/list/video_comments" \
 
 ## 其他对比
 
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/x-twitter-data-apis/)

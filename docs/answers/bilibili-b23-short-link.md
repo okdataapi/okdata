@@ -79,11 +79,13 @@ Douyin and Xiaohongshu have the same pattern with their own short domains; see [
 
 - [Bilibili API](https://okdata.online/apis/bilibili/)
 - [Bilibili API in Python: videos, comments, popular board (2026)](https://okdata.online/guides/bilibili-api-python/)
+- [Is there one API to monitor competitors on Douyin, RedNote and Bilibili?](https://okdata.online/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
 - [How can a team outside China get Bilibili data in English?](https://okdata.online/answers/bilibili-data-outside-china-english/)
 - [How do I find Bilibili creators (UP主) in a niche for sponsorships?](https://okdata.online/answers/bilibili-find-up-creators-for-sponsorship/)
 - [How do I scrape the comments on a Bilibili video?](https://okdata.online/answers/bilibili-video-comments-api/)
 - [How can I tell whether a Bilibili creator's audience is really engaged, beyond views and likes?](https://okdata.online/answers/bilibili-coins-vs-likes-engagement/)
 - [Can ChatGPT or Claude summarize a Bilibili video? (2026)](https://okdata.online/answers/can-ai-summarize-bilibili-video/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Bilibili hot searches: today’s list](https://okdata.online/tools/hot-search/bilibili/)
 

@@ -4,7 +4,7 @@
 
 > 直接用 /shorts/ 链接读取任意公开 YouTube Shorts 的播放、点赞和评论数，每天跟踪一次达人投放，再拉评论。价格和代码。
 
-**简短回答：**把 /shorts/ 链接交给 okdata 的 YouTube 视频详情接口，它会像普通视频一样返回这条 Shorts 的播放、点赞和评论数，每查一次 $0.0025。25 条 Shorts 每天查一次、连查一周共 $0.4375；Shorts 下面的评论用 YouTube 视频评论接口拉，每页 $0.0025。
+**简短回答：**把 /shorts/ 链接交给 okdata 的 YouTube 视频详情接口，它会像普通视频一样返回这条 Shorts 的播放、点赞和评论数，每查一次 $0.005。25 条 Shorts 每天查一次、连查一周共 $0.875；Shorts 下面的评论用 YouTube 视频评论接口拉，每页 $0.0025。
 
 一个护肤品牌找了 8 位达人发了 25 条 Shorts，投放结束前每天都要一张播放量表。链接都长这样：`youtube.com/shorts/abc123XYZ00`。官方的数据报告接口只覆盖你自己的频道，达人也不会把账号交出来。你能读到的是公开数字，也就是任何人在 Shorts 下面都能看到的那个数。
 
@@ -29,8 +29,8 @@ curl -s -G "https://api.okdata.online/v1/youtube/get/video" \
 
 | 任务 | 调用次数 | 费用 |
 |---|---|---|
-| 一条 Shorts 查一次 | 1 | $0.0025 |
-| 25 条 Shorts，每天一次，连续 7 天 | 175 | $0.4375 |
+| 一条 Shorts 查一次 | 1 | $0.005 |
+| 25 条 Shorts，每天一次，连续 7 天 | 175 | $0.875 |
 | 25 条各拉前 2 页评论 | 50 | $0.125 |
 
 ## 怎么看这些数字才公平
@@ -50,7 +50,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/get/video" \
 
 ## 用到的接口
 
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 - [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 
 ## 更多YouTube内容
@@ -67,6 +67,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/get/video" \
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [评论接口](https://okdata.online/zh/roles/posts-comments-list/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

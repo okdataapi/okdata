@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
-import { ALIASES, OkData, OkDataConnectionError, OkDataError, endpoint } from '../src/index.js';
+import { ALIASES, DEFAULT_TIMEOUT_MS, ENDPOINTS, OkData, OkDataConnectionError, OkDataError, endpoint } from '../src/index.js';
 import { batchBody, errorReply, itemBody, pageBody, plainBody, startMock, type MockApi } from './mock-server.js';
 
 let api: MockApi;
@@ -277,6 +277,22 @@ describe('retries', () => {
     const e = (await client({ maxRetries: 0, timeoutMs: 50 }).x.get.post({ id: '1' }).catch((x: unknown) => x)) as OkDataError;
     expect(e.code).toBe('client_timeout');
     expect(e.retry).toBe('same_key');
+  });
+
+  it('waits 160 s by default: longer than the API takes to answer a call, its own retries included (125 s)', () => {
+    expect(DEFAULT_TIMEOUT_MS).toBe(160_000);
+    // Every slow endpoint's own wait is longer than the default, or the default already covers it.
+    expect(Object.values(ENDPOINTS).every((e) => e.waitSeconds === null || e.waitSeconds >= 160)).toBe(true);
+  });
+
+  it('waits a slow endpoint\'s waitSeconds over a shorter client timeout, unless the call sets its own', async () => {
+    expect(endpoint('ai_search.doubao.answers.get')?.waitSeconds).toBe(330);
+    expect(endpoint('douyin.search.videos')?.waitSeconds).toBeNull();
+    api.handle(() => ({ delayMs: 300, body: itemBody({ id: '1' }) }));
+    const short = client({ maxRetries: 0, timeoutMs: 50 });
+    await expect(short.call('ai_search.doubao.answers.get', { query: '露营装备推荐' })).resolves.toMatchObject({ item: { id: '1' } });
+    const e = (await short.call('ai_search.doubao.answers.get', { query: '露营装备推荐' }, { timeoutMs: 50 }).catch((x: unknown) => x)) as OkDataError;
+    expect(e.code).toBe('client_timeout');
   });
 
   it('does not retry when the caller aborts', async () => {

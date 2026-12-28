@@ -31,3 +31,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [1688 product review summary](https://okdata.online/apis/alibaba_1688/products/review_summary/get/) (`alibaba_1688.get.product_review_summary`): $0.0035 per call
 - [JD.com product review summary](https://okdata.online/apis/jd/products/review_summary/get/) (`jd.get.product_review_summary`): $0.035 per call
 - [Xiaohongshu shop product review summary](https://okdata.online/apis/xiaohongshu/shop/products/review_summary/get/) (`xiaohongshu.get.shop_product_review_summary`): $0.022 per call
+- [Amazon product review summary](https://okdata.online/apis/amazon/products/review_summary/get/) (`amazon.get.product_review_summary`): $0.035 per call
+- [AliExpress product review summary](https://okdata.online/apis/aliexpress/products/review_summary/get/) (`aliexpress.get.product_review_summary`): $0.0035 per call
+- [Walmart product review summary](https://okdata.online/apis/walmart/products/review_summary/get/) (`walmart.get.product_review_summary`): $0.0035 per call

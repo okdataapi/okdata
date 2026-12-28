@@ -173,5 +173,13 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## Shopee 虾皮的其他接口
 
+- [Shopee 商品搜索](https://okdata.online/zh/apis/shopee/products/search/)：$0.016/次 · 每页约 20 个商品
+- [Shopee 商品详情](https://okdata.online/zh/apis/shopee/products/get/)：$0.0035/次
+- [Shopee 商品评价](https://okdata.online/zh/apis/shopee/products/reviews/list/)：$0.035/次 · 每页约 20 条评价
+- [Shopee 店铺资料](https://okdata.online/zh/apis/shopee/shops/get/)：$0.0025/次
+- [Shopee 店铺商品](https://okdata.online/zh/apis/shopee/shops/products/list/)：$0.0035/次 · 每页约 20 个商品
 - [Shopee 热门搜索](https://okdata.online/zh/apis/shopee/trends/list/)：$0.0025/次 · 每页约 35 条榜单
 - [Shopee 各规格评价数](https://okdata.online/zh/apis/shopee/products/reviews/variants/list/)：$0.075/次 · 每页约 200 条结果
+- [Shopee 搜索联想词](https://okdata.online/zh/apis/shopee/suggestions/list/)：$0.0025/次 · 每页约 10 条榜单
+- [Shopee 限时抢购](https://okdata.online/zh/apis/shopee/flash_sales/list/)：$0.035/次 · 每页约 16 个商品
+- [Shopee 官方店名录（Shopee Mall）](https://okdata.online/zh/apis/shopee/shops/official/list/)：$0.06/次 · 每页约 100 条结果

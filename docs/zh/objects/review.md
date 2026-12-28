@@ -24,18 +24,17 @@
 ## 返回 Review 的接口
 
 - [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/) (`tiktok.list.shop_product_reviews`): $0.005/次 · 每页约 20 条评价
-- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) (`xiaohongshu.list.shop_product_reviews`): $0.022/次 · 每页约 12 条评价
+- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) (`xiaohongshu.list.shop_product_reviews`): $0.022/次 · 每页约 20 条评价
 - [亚马逊商品评论](https://okdata.online/zh/apis/amazon/products/reviews/list/) (`amazon.products.reviews.list`): $0.022/次 · 每页约 10 条评价
 - [速卖通商品评价](https://okdata.online/zh/apis/aliexpress/products/reviews/list/) (`aliexpress.products.reviews.list`): $0.0025/次 · 每页约 20 条评价
 - [淘宝商品评价](https://okdata.online/zh/apis/taobao/products/reviews/list/) (`taobao.products.reviews.list`): $0.075/次 · 每页约 20 条评价
 - [1688 商品评价](https://okdata.online/zh/apis/alibaba_1688/products/reviews/list/) (`alibaba_1688.products.reviews.list`): $0.035/次 · 每页约 10 条评价
 - [抖音电商商品评价](https://okdata.online/zh/apis/douyin_shop/products/reviews/list/) (`douyin_shop.products.reviews.list`): $0.06/次 · 每页约 20 条评价
 - [1688 工厂评价](https://okdata.online/zh/apis/alibaba_1688/factories/reviews/list/) (`alibaba_1688.list.factory_reviews`): $0.035/次 · 每页约 10 条评价
-- [豆瓣影评](https://okdata.online/zh/apis/douban/titles/reviews/list/) (`douban.titles.reviews.list`): $0.035/次 · 每页约 20 条评价
 - [豆瓣影评全文](https://okdata.online/zh/apis/douban/reviews/get/) (`douban.reviews.get`): $0.035/次
-- [豆瓣短评](https://okdata.online/zh/apis/douban/titles/comments/list/) (`douban.titles.comments.list`): $0.035/次 · 每页约 20 条评价
 - [红果短剧剧评](https://okdata.online/zh/apis/hongguo/series/reviews/list/) (`hongguo.list.series_reviews`): $0.016/次 · 每页约 20 条评价
 - [App Store 用户评论](https://okdata.online/zh/apis/app_store/apps/reviews/list/) (`app_store.apps.reviews.list`): $0.0025/次 · 每页约 50 条评价
+- [Shopee 商品评价](https://okdata.online/zh/apis/shopee/products/reviews/list/) (`shopee.products.reviews.list`): $0.035/次 · 每页约 20 条评价
 - [Trustpilot 评论](https://okdata.online/zh/apis/trustpilot/companies/reviews/list/) (`trustpilot.companies.reviews.list`): $0.0035/次 · 每页约 20 条评价
 - [G2 软件评论](https://okdata.online/zh/apis/g2/products/reviews/list/) (`g2.products.reviews.list`): $0.0035/次 · 每页约 20 条评价
 - [Yelp 评论](https://okdata.online/zh/apis/yelp/places/reviews/list/) (`yelp.places.reviews.list`): $0.0035/次 · 每页约 10 条评价
@@ -61,3 +60,14 @@
 - [Expedia 酒店评价](https://okdata.online/zh/apis/expedia/hotels/reviews/list/) (`expedia.list.hotel_reviews`): $0.0035/次 · 每页约 20 条评价
 - [Trendyol 店铺商品评价](https://okdata.online/zh/apis/trendyol/shops/product_reviews/list/) (`trendyol.list.shop_product_reviews`): $0.007/次 · 每页约 20 条评价
 - [B 站番剧点评](https://okdata.online/zh/apis/bilibili/bangumi/reviews/list/) (`bilibili.list.bangumi_reviews`): $0.005/次 · 每页约 6 条评价
+- [京东商品评价](https://okdata.online/zh/apis/jd/products/reviews/list/) (`jd.list.product_reviews`): $0.035/次 · 每页约 10 条评价
+- [微店商品评价](https://okdata.online/zh/apis/weidian/products/reviews/list/) (`weidian.list.product_reviews`): $0.045/次 · 每页约 20 条评价
+- [Tokopedia 店铺商品评价](https://okdata.online/zh/apis/tokopedia/shops/reviews/list/) (`tokopedia.list.shop_reviews`): $0.009/次 · 每页约 20 条评价
+- [eBay 卖家收到的评价](https://okdata.online/zh/apis/ebay/sellers/reviews/list/) (`ebay.list.seller_reviews`): $0.0025/次 · 每页约 25 条评价
+- [Trendyol 店铺服务评价](https://okdata.online/zh/apis/trendyol/shops/reviews/list/) (`trendyol.list.shop_reviews`): $0.007/次 · 每页约 20 条评价
+- [Wildberries 商品评价](https://okdata.online/zh/apis/wildberries/products/reviews/list/) (`wildberries.list.product_reviews`): $0.012/次 · 每页约 20 条评价
+- [Facebook 主页评价](https://okdata.online/zh/apis/facebook/pages/reviews/list/) (`facebook.list.page_reviews`): $0.0035/次 · 每页约 20 条评价
+- [Naver 地点评价](https://okdata.online/zh/apis/naver/places/reviews/list/) (`naver.list.place_reviews`): $0.0035/次 · 每页约 50 条评价
+- [快手小店商品带图评价](https://okdata.online/zh/apis/kuaishou/products/reviews/list/) (`kuaishou.list.product_reviews`): $0.035/次 · 每页约 10 条评价
+- [B 站番剧全部点评](https://okdata.online/zh/apis/bilibili/bangumi/reviews/all/list/) (`bilibili.list.all_bangumi_reviews`): $0.022/次 · 每页约 20 条评价
+- [Agoda 酒店评价](https://okdata.online/zh/apis/agoda/hotels/reviews/list/) (`agoda.list.hotel_reviews`): $0.0025/次 · 每页约 20 条评价

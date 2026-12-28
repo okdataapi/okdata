@@ -1,7 +1,7 @@
 {
   "name": "@okdata/mcp",
-  "version": "0.1.4",
-  "description": "okdata MCP server over stdio, for Claude Desktop, Cursor and other local MCP clients: the social data API and MCP server for AI agents. TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call. Forwards to the hosted server at https://api.okdata.online/mcp.",
+  "version": "0.1.5",
+  "description": "okdata MCP server over stdio, for Claude Desktop, Cursor and other local MCP clients: the social data API and MCP server for AI agents. TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call. Forwards to the hosted server at https://api.okdata.online/mcp. 中文：okdata 社媒数据 MCP，让 Claude、Cursor 等 AI 直接查抖音、小红书、公众号、视频号、B 站、微博等平台的公开数据，按次付费。",
   "type": "module",
   "bin": {
     "okdata-mcp": "./dist/bin.js"

@@ -4,7 +4,7 @@
 
 > 用一个 API key，按链接读 TikTok、YouTube Shorts、Instagram Reels 和 X 上每条切片的公开播放量，每周读几次，算出按千次播放该付多少。附费用和代码。
 
-**简短回答：**按链接读每条切片的公开播放量就行，一个 key 管四个平台。okdata 每个平台都有一个详情接口，传链接就返回播放量：TikTok 每条 $0.0025，YouTube Shorts 每条 $0.0025，Instagram Reels 每条 $0.005，X 每条 $0.0025。按固定日子存快照，只给上次结算之后新增的播放付钱。200 条切片每周读两次、连读四周，再每周两次查 40 个剪辑手账号有没有发新切片，一个月共 $5.80。
+**简短回答：**按链接读每条切片的公开播放量就行，一个 key 管四个平台。okdata 每个平台都有一个详情接口，传链接就返回播放量：TikTok 每条 $0.0025，YouTube Shorts 每条 $0.005，Instagram Reels 每条 $0.005，X 每条 $0.0025。按固定日子存快照，只给上次结算之后新增的播放付钱。200 条切片每周读两次、连读四周，再每周两次查 40 个剪辑手账号有没有发新切片，一个月共 $6.80。
 
 做出海切片分发的团队常遇到这种局面：一档播客找了 40 个剪辑手，大家把切片发到 TikTok、YouTube Shorts、Instagram Reels 和 X，按每千次播放给钱。一周下来表格里攒了 200 个链接，每隔几天就得有人挨个点开、抄下播放数、算每人该拿多少。剪辑手不会把账号交出来，各平台的数据后台也只有号主自己看得到。所有人都看得到的，是每条帖子下面那个公开播放数，用接口读的就是它。
 
@@ -24,7 +24,7 @@
 | 切片 | 接口 | `metrics.views` 是什么 | 价格 |
 |---|---|---|---|
 | TikTok 视频，完整链接或短链 | [TikTok 视频详情](/zh/apis/tiktok/videos/get/) | 播放数 | $0.0025 |
-| YouTube Shorts（`/shorts/` 链接） | [YouTube 视频详情](/zh/apis/youtube/videos/get/) | 观看数 | $0.0025 |
+| YouTube Shorts（`/shorts/` 链接） | [YouTube 视频详情](/zh/apis/youtube/videos/get/) | 观看数 | $0.005 |
 | Instagram Reels（`/reel/` 或 `/p/` 链接） | [Instagram 帖子详情](/zh/apis/instagram/posts/get/) | 播放数 | $0.005 |
 | X 帖子 | [X 帖子详情](/zh/apis/x/posts/get/) | 浏览数 | $0.0025 |
 
@@ -37,11 +37,11 @@
 | 任务 | 调用次数 | 费用 |
 |---|---|---|
 | 80 条 TikTok，各读 8 次 | 640 | $1.60 |
-| 50 条 YouTube Shorts，各读 8 次 | 400 | $1.00 |
+| 50 条 YouTube Shorts，各读 8 次 | 400 | $2.00 |
 | 40 条 Instagram Reels，各读 8 次 | 320 | $1.60 |
 | 30 条 X 帖子，各读 8 次 | 240 | $0.60 |
 | 40 个剪辑手账号，各读最新一页 8 次 | 320 | $1.00 |
-| 一个月合计 | 1,920 | $5.80 |
+| 一个月合计 | 1,920 | $6.80 |
 
 按次付费，不用订阅，每个接口单独定价。最低充 $10，余额不过期；新 key 自带 $0.20 试用额度。
 
@@ -114,7 +114,7 @@ print(f"{len(out)} 条切片，应付 {sum(r['payout'] for r in out):.2f}")
 ## 用到的接口
 
 - [TikTok 视频详情](https://okdata.online/zh/apis/tiktok/videos/get/) `tiktok.videos.get`：$0.0025/次
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 - [Instagram 帖子详情](https://okdata.online/zh/apis/instagram/posts/get/) `instagram.posts.get`：$0.005/次
 - [X 帖子详情](https://okdata.online/zh/apis/x/posts/get/) `x.posts.get`：$0.0025/次
 - [TikTok 账号作品](https://okdata.online/zh/apis/tiktok/users/videos/list/) `tiktok.users.videos.list`：$0.0025/次 · 每页约 10 条视频

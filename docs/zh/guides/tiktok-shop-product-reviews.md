@@ -4,7 +4,7 @@
 
 > 按关键词搜 TikTok Shop 商品，读每个商品的价格、销量和评分，再把买家评价一页页拉进表格：country 参数怎么填、Python 代码和花费。
 
-按顺序用三个接口：TikTok Shop 商品搜索、商品详情，再逐页拉商品评价。下面的示例一共 10 次调用，花费 $0.0455；请求到了平台的调用，返回为空、查不到或出错也照常计费。
+按顺序用三个接口：TikTok Shop 商品搜索、商品详情，再逐页拉商品评价。下面的示例一共 10 次调用，花费 $0.05；请求到了平台的调用，返回为空、查不到或出错也照常计费。
 
 更新于 2026-11-12
 
@@ -29,7 +29,7 @@ curl -G "https://api.okdata.online/v1/tiktok/search/shop_products" \
 
 ### 第二步：查每个商品的详情
 
-[TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/)用商品 `id`，或者用 `url` 传商品页链接（比如 `https://www.tiktok.com/shop/pdp/1731859027465331722`），再加上 `country`。每次 $0.0035，返回当前价格和折扣、销量、评分、评价数和全部图片。加上 `view=full`，`ext` 里还有 `shop_rating`、`shop_followers` 和商品的 `specifications`，材质、尺寸这类信息就列在那里。
+[TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/)用商品 `id`，或者用 `url` 传商品页链接（比如 `https://www.tiktok.com/shop/pdp/1731859027465331722`），再加上 `country`。每次 $0.005，返回当前价格和折扣、销量、评分、评价数和全部图片。加上 `view=full`，`ext` 里还有 `shop_rating`、`shop_followers` 和商品的 `specifications`，材质、尺寸这类信息就列在那里。
 
 ```bash
 curl -G "https://api.okdata.online/v1/tiktok/get/shop_product" \
@@ -109,7 +109,7 @@ with open("shop_reviews.csv", "w", newline="", encoding="utf-8-sig") as f:
                       len(r["images"] or []), r["verified_purchase"], r["published_at"]])
 ```
 
-按默认值跑就是上面的示例：10 次调用，约 120 条评价。10 个商品、每个读 5 页评价的话，一共是 $0.29。
+按默认值跑就是上面的示例：10 次调用，约 120 条评价。10 个商品、每个读 5 页评价的话，一共是 $0.305。
 
 ## 注意事项
 
@@ -130,9 +130,9 @@ with open("shop_reviews.csv", "w", newline="", encoding="utf-8-sig") as f:
 | 接口 | 调用次数 | 单价 | 小计 |
 |---|---|---|---|
 | [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search/) | 1 | $0.005 | $0.005 |
-| [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) | 3 | $0.0035 | $0.0105 |
+| [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) | 3 | $0.005 | $0.015 |
 | [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/) | 6 | $0.005 | $0.03 |
-| 合计 | 10 |  | $0.0455 |
+| 合计 | 10 |  | $0.05 |
 
 按本页生成时的价格计算。请求到了平台的调用，返回为空或出错也照常计费。
 
@@ -157,7 +157,7 @@ MCP：`https://api.okdata.online/mcp`
 ## 本指南用到的接口
 
 - [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search/) `tiktok.search.shop_products`：$0.005/次 · 每页约 30 个商品
-- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) `tiktok.get.shop_product`：$0.0035/次
+- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) `tiktok.get.shop_product`：$0.005/次
 - [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/) `tiktok.list.shop_product_reviews`：$0.005/次 · 每页约 20 条评价
 
 ## 更多TikTok内容

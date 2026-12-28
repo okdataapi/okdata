@@ -70,12 +70,13 @@ with open("views.csv", "a", newline="") as f:
 
 - [B站 API](https://okdata.online/zh/apis/bilibili/)
 - [B站 API Python 教程：搜索、视频数据、评论和热门榜（2026）](https://okdata.online/zh/guides/bilibili-api-python/)
+- [做竞品监控，有没有能同时拿抖音、小红书、B站数据的 API 服务？](https://okdata.online/zh/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
 - [海外团队怎么拿到 B 站数据，还要英文的？](https://okdata.online/zh/answers/bilibili-data-outside-china-english/)
 - [想找某个领域的 B 站 UP 主做推广，怎么筛？](https://okdata.online/zh/answers/bilibili-find-up-creators-for-sponsorship/)
 - [怎么抓取 B 站视频下面的评论？](https://okdata.online/zh/answers/bilibili-video-comments-api/)
 - [B 站 UP 主的粉丝是不是真认他，除了播放和点赞还能看什么？](https://okdata.online/zh/answers/bilibili-coins-vs-likes-engagement/)
 - [ChatGPT 或 Claude 能总结 B 站视频吗？（2026）](https://okdata.online/zh/answers/can-ai-summarize-bilibili-video/)
-- [b23.tv 短链是什么，怎么从里面拿到 B 站视频 ID？](https://okdata.online/zh/answers/bilibili-b23-short-link/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [B站热搜榜：今日榜单](https://okdata.online/zh/tools/hot-search/bilibili/)
 

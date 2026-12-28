@@ -257,3 +257,15 @@ console.log('cost: $' + body.meta.billing.amount);
 - [B 站番剧更新时间表](https://okdata.online/zh/apis/bilibili/bangumi/schedule/list/)：$0.095/次 · 每页约 50 条结果
 - [B 站漫画榜](https://okdata.online/zh/apis/bilibili/manga/trending/)：$0.095/次 · 每页约 50 条结果
 - [B 站话题动态](https://okdata.online/zh/apis/bilibili/topics/posts/list/)：$0.06/次 · 每页约 20 条帖子
+- [B站排行榜](https://okdata.online/zh/apis/bilibili/videos/ranking/list/)：$0.016/次 · 每页约 100 条帖子
+- [B站分区视频](https://okdata.online/zh/apis/bilibili/categories/videos/list/)：$0.028/次 · 每页约 50 条视频
+- [B站正在直播的直播间](https://okdata.online/zh/apis/bilibili/live/rooms/list/)：$0.028/次 · 每页约 30 条结果
+- [B站话题搜索](https://okdata.online/zh/apis/bilibili/topics/search/)：$0.06/次 · 每页约 20 条结果
+- [B站话题详情](https://okdata.online/zh/apis/bilibili/topics/get/)：$0.0025/次
+- [B站搜索联想词](https://okdata.online/zh/apis/bilibili/keywords/related/)：$0.0025/次 · 每页约 10 条结果
+- [B站会员购演出和展览](https://okdata.online/zh/apis/bilibili/events/list/)：$0.028/次 · 每页约 16 条结果
+- [B站会员购活动场次和票档](https://okdata.online/zh/apis/bilibili/events/get/)：$0.0025/次
+- [B 站番剧分集列表](https://okdata.online/zh/apis/bilibili/bangumi/episodes/list/)：$0.028/次 · 每页约 20 条帖子
+- [B 站番剧影视片库](https://okdata.online/zh/apis/bilibili/bangumi/library/list/)：$0.045/次 · 每页约 20 条结果
+- [B 站番剧影视热门榜](https://okdata.online/zh/apis/bilibili/bangumi/ranking/list/)：$0.095/次 · 每页约 100 条结果
+- [B 站番剧全部点评](https://okdata.online/zh/apis/bilibili/bangumi/reviews/all/list/)：$0.022/次 · 每页约 20 条评价

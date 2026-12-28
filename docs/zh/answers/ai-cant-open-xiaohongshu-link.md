@@ -4,7 +4,7 @@
 
 > 小红书网页有登录墙和反爬校验，AI 联网读到的基本是空页面。改成按链接把笔记正文、图片和评论交给 AI：用哪个接口、多少钱、怎么写。
 
-**简短回答：**小红书网页前面有登录弹窗和反爬校验，笔记内容又是靠 JavaScript 渲染出来的，所以 AI 联网打开链接，多半只看到登录墙或空白页。换个思路，给 AI 一个按链接取笔记的工具：okdata 的小红书笔记详情返回全文、图片链接、点赞、收藏和评论数，每篇 $0.045；评论每页 $0.045。
+**简短回答：**小红书网页前面有登录弹窗和反爬校验，笔记内容又是靠 JavaScript 渲染出来的，所以 AI 联网打开链接，多半只看到登录墙或空白页。换个思路，给 AI 一个按链接取笔记的工具：okdata 的小红书笔记详情返回全文、图片链接、点赞、收藏和评论数，每篇 $0.045；评论每页 $0.06。
 
 代理商发来 15 个小红书链接，都是竞品这波投放的笔记。你把链接贴给 ChatGPT 或 Claude，问哪几篇收藏最多、为什么。得到的要么是一句道歉，要么是对着登录页一本正经的总结。AI 本身没坏：它的浏览器不带小红书登录态，打开就是登录弹窗或验证，笔记正文又要跑完脚本才出来，它根本没跑。绕过去的办法，是给 AI 一个按链接取笔记的工具，返回的是数据，不是网页。
 
@@ -45,9 +45,9 @@ for _ in range(2):
 | 任务 | 调用次数 | 费用 |
 |---|---|---|
 | 一篇笔记 | 1 | $0.045 |
-| 一篇笔记加 2 页评论 | 3 | $0.135 |
+| 一篇笔记加 2 页评论 | 3 | $0.165 |
 | 那 15 篇投放笔记，只要正文 | 15 | $0.675 |
-| 15 篇笔记，每篇再加 2 页评论 | 45 | $2.025 |
+| 15 篇笔记，每篇再加 2 页评论 | 45 | $2.475 |
 
 已删除或设为私密的笔记返回 `not_found`，这次调用照常计费。
 
@@ -65,7 +65,7 @@ for _ in range(2):
 ## 用到的接口
 
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`：$0.045/次
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 
 ## 更多小红书内容
 
@@ -74,15 +74,15 @@ for _ in range(2):
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [小红书笔记搜索 API 多少钱？笔记和评论每 1,000 条怎么算](https://okdata.online/zh/answers/xiaohongshu-note-search-api-price/)
 - [有没有不用扫码登录的小红书 MCP？](https://okdata.online/zh/answers/xiaohongshu-mcp-qr-login-expires/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
-- [腾讯元宝能读抖音、小红书的数据吗？](https://okdata.online/zh/answers/yuanbao-douyin-xiaohongshu-data/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
-- [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 
 ## 资料来源
 

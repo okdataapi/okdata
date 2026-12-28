@@ -14,7 +14,7 @@
 |---|---|---|---|---|
 | 抖音：[视频搜索](/zh/apis/douyin/videos/search/) | 搜索要单独申请权限，且不允许做数据服务（[详情](/zh/answers/douyin-open-platform-api-access/)） | $0.022 | 7 | $3.146 |
 | 小红书：[笔记搜索](/zh/apis/xiaohongshu/notes/search/) | 没有笔记接口，开放平台只服务电商商家（[详情](/zh/answers/xiaohongshu-open-platform-api/)） | $0.045 | 9，第二页 19 | 约 $3.21（两次 28 条） |
-| 公众号：[账号文章列表](/zh/apis/wechat_mp/accounts/articles/list/) | 只能拿自己账号已发表的文章（[详情](/zh/answers/wechat-mp-api-limits/)） | $0.022 | 10 | $2.20 |
+| 公众号：[账号文章列表](/zh/apis/wechat_mp/accounts/articles/list/) | 只能拿自己账号已发表的文章（[详情](/zh/answers/wechat-mp-api-limits/)） | $0.028 | 10 | $2.80 |
 | 微博：[帖子搜索](/zh/apis/weibo/posts/search/) | 关键词搜索只在面向签约企业的付费数据接口里（[详情](/zh/answers/weibo-official-api-2026/)） | $0.0025 | 10 | $0.25 |
 | B站：[视频搜索](/zh/apis/bilibili/videos/search/) | 本页未核对 | $0.0025 | 20 | $0.125 |
 | X：[帖子搜索](/zh/apis/x/posts/search/) | $5.00（每读一条 $0.005） | $0.006 | 20 | $0.30 |
@@ -62,7 +62,7 @@ curl -G "https://api.okdata.online/v1/douyin/search/videos" \
 
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [微博搜索](https://okdata.online/zh/apis/weibo/posts/search/) `weibo.posts.search`：$0.0025/次 · 每页约 10 条帖子
 - [B站视频搜索](https://okdata.online/zh/apis/bilibili/videos/search/) `bilibili.videos.search`：$0.0025/次 · 每页约 20 条视频
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/) `x.posts.search`：$0.006/次 · 每页约 20 条帖子

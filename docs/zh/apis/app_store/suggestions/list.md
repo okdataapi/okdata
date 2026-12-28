@@ -178,3 +178,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [App Store 应用搜索](https://okdata.online/zh/apis/app_store/apps/search/)：$0.0025/次 · 每页约 20 个商品
 - [App Store 版本历史](https://okdata.online/zh/apis/app_store/apps/versions/list/)：$0.06/次 · 每页约 25 条帖子
 - [App Store 隐私标签](https://okdata.online/zh/apis/app_store/apps/privacy/get/)：$0.035/次
+- [App Store 排行榜](https://okdata.online/zh/apis/app_store/charts/apps/list/)：$0.007/次 · 每页约 100 个商品
+- [App Store 相似应用](https://okdata.online/zh/apis/app_store/apps/related/)：$0.007/次 · 每页约 10 个商品
+- [App Store 开发者的应用](https://okdata.online/zh/apis/app_store/developers/apps/list/)：$0.007/次 · 每页约 50 个商品

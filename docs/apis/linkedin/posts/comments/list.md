@@ -1,6 +1,6 @@
 # LinkedIn post comments API
 
-> Comments under a public LinkedIn post, 10 a page, most relevant or newest first: text, time, reactions (total and by kind) and reply count. Commenters are not named.
+> Comments under a public LinkedIn post, 10 a page, most relevant or newest first: text, time and reactions. Most relevant usually comes as one page, the top 10, with the reactions as a total; newest first goes on page by page, with reactions by kind and reply counts. Commenters are not named.
 
 Canonical page: https://okdata.online/apis/linkedin/posts/comments/list/
 

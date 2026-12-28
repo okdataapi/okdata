@@ -78,6 +78,7 @@ The community docs in bilibili-API-collect explain wbi signing step by step, and
 - [How do I scrape the comments on a Bilibili video?](https://okdata.online/answers/bilibili-video-comments-api/)
 - [How do Bilibili BV and AV numbers relate, and which one should I store?](https://okdata.online/answers/bilibili-bv-vs-av-number/)
 - [What is a Bilibili mid (UID), and where do I get it?](https://okdata.online/answers/bilibili-mid-uid/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Bilibili hot searches: today’s list](https://okdata.online/tools/hot-search/bilibili/)

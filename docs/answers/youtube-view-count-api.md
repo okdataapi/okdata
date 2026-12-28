@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/youtube-view-count-api/
 
 > Read views, likes and comments of any public YouTube video from its link, with no Google Cloud project. Price per check, curl, and when the official API is cheaper.
 
-**Short answer: **Send the link to okdata's YouTube video detail (/v1/youtube/get/video) and read metrics.views, metrics.likes and metrics.comments: $0.0025 per video, any watch, youtu.be or Shorts link works, and no Google key is needed. If you already have a Google Cloud project, the official videos.list returns the same counts for 1 quota unit.
+**Short answer: **Send the link to okdata's YouTube video detail (/v1/youtube/get/video) and read metrics.views, metrics.likes and metrics.comments: $0.005 per video, any watch, youtu.be or Shorts link works, and no Google key is needed. If you already have a Google Cloud project, the official videos.list returns the same counts for 1 quota unit.
 
 An agency runs 40 sponsored videos for a client and reports their views every morning. Someone opens each link and types the number into a sheet. That works for a week, then someone forgets a day. A scheduled call per link takes the person out of it.
 
@@ -25,9 +25,9 @@ The response also has `meta.fetched_at`. Store it next to the numbers; a view co
 
 | Job | Calls | Cost |
 |---|---|---|
-| One check of one video | 1 | $0.0025 |
-| 40 videos, once a day for 30 days | 1,200 | $3.00 |
-| 1,000 checks | 1000 | $2.50 |
+| One check of one video | 1 | $0.005 |
+| 40 videos, once a day for 30 days | 1,200 | $6.00 |
+| 1,000 checks | 1000 | $5.00 |
 
 Videos that no longer exist (`not_found`) and calls that fail at the platform are charged like any call.
 
@@ -53,7 +53,7 @@ For a fuller monitoring setup, see the [competitor monitoring solution page](/so
 
 ## Endpoints used
 
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 
 ## More about YouTube
 
@@ -69,6 +69,7 @@ For a fuller monitoring setup, see the [competitor monitoring solution page](/so
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

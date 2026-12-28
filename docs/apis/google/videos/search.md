@@ -231,3 +231,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Google News about a person, company or place](https://okdata.online/apis/google/news/entity/list/): $0.016 per call · about 20 results per page
 - [Google News topic sections](https://okdata.online/apis/google/news/topic_sections/list/): $0.007 per call · about 10 results per page
 - [Google News section](https://okdata.online/apis/google/news/section/list/): $0.016 per call · about 20 results per page
+- [Google News editions](https://okdata.online/apis/google/news/editions/list/): $0.007 per call · about 50 results per page
+- [Google Maps search suggestions](https://okdata.online/apis/google/maps/suggestions/list/): $0.0025 per call · about 5 board entries per page

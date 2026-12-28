@@ -4,7 +4,7 @@
 
 > 微信官方接口、基于微信读书的开源 RSS 桥接、按次计费的第三方数据接口对比：能拿哪些账号、要维持什么登录、有没有全文、怎么找账号、花多少钱。
 
-在 okdata，一个 API key 就能读任意公开的公众号：一个号最近 10 篇文章 $0.022，一篇文章全文 $0.022，按名称搜号每个 $0.064，不用微信登录；请求到了平台的调用，返回为空或出错也照常计费。自己管理的公众号，用微信官方接口，能列出已发布的文章和内容。别人的公众号，开源的 RSS 桥接要靠一个一直在线的微信读书登录，第三方数据接口只要一个 key。官方部分核对于 2026-11-12。
+在 okdata，一个 API key 就能读任意公开的公众号：一个号最近 10 篇文章 $0.028，一篇文章全文 $0.022，按名称搜号每个 $0.064，不用微信登录；请求到了平台的调用，返回为空或出错也照常计费。自己管理的公众号，用微信官方接口，能列出已发布的文章和内容。别人的公众号，开源的 RSS 桥接要靠一个一直在线的微信读书登录，第三方数据接口只要一个 key。官方部分核对于 2026-11-12。
 
 更新于 2026-11-12 · 其他方案核对于 2026-11-12
 
@@ -32,15 +32,15 @@
 | 基于微信读书的开源 RSS 桥接 | 能用文章分享链接订阅的任意公众号 | 微信扫码登录一个微信读书账号；请求太多时账号会被临时封控（常见是一天），登录失效后要重新扫码 | 有的项目提供全文模式，代价是响应变慢、占用更多内存 | 一般从一篇文章的分享链接入手 | 免费，自己出服务器；刷新太频繁会被封控，所以默认每天只刷新几次；依赖微信的非公开接口，有的项目已经停止维护 |
 | 在微信里看、手动复制 | 任意 | 你自己的微信 | 有，靠复制粘贴 | 微信搜索框 | 你的时间 |
 | 其他按次计费的第三方数据接口 | 一般是任意公开账号 | 一般是 API key | 查看接口列表 | 看有没有按名称搜索 | 查看价格页；文章列表、正文、阅读数、留言的覆盖，以及失败和空结果扣不扣费，各家不同 |
-| okdata | 任意公开账号 | 不需要，一个 API key | 有：[文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)返回纯文本正文，带公众号和发布时间，每篇 $0.022 | [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/)按名称或关键词返回 `gh_` 原始 ID，按返回的账号数计费，每个 $0.064，每次最多 $0.64 | [历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：每次最新 10 篇，$0.022；请求到了平台的空结果和出错也计费 |
+| okdata | 任意公开账号 | 不需要，一个 API key | 有：[文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)返回纯文本正文，带公众号和发布时间，每篇 $0.022 | [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/)按名称或关键词返回 `gh_` 原始 ID，按返回的账号数计费，每个 $0.064，每次最多 $0.64 | [历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)：每次最新 10 篇，$0.028；请求到了平台的空结果和出错也计费 |
 
 ## okdata 的不同之处
 
 - **不需要微信或微信读书账号。** 不用扫码，不会被封控一天，也不用在登录掉线后重新登录，参见[公众号登录过期后怎么让订阅不断](https://okdata.online/zh/answers/wechat-mp-login-expired-keep-feed-running/)。
 - **能按名称搜。** 用名称或话题找到公众号，再用 `gh_` 原始 ID 订阅，参见[怎么找公众号的原始 ID](https://okdata.online/zh/answers/find-wechat-official-account-id/)。
 - **正文直接能喂给模型。** 文章详情返回纯文本，做摘要、建 RAG 索引都不用再去清洗 HTML。
-- **成本好估算。** 30 个号每天查一次，一个月 900 次历史文章调用，$19.80。只对要留的文章再取全文。
-- **任意文章的数据和留言。** [文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)按链接返回文章当前的阅读、点赞、分享、收藏和评论数，[文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)返回精选留言，每次分别是 $0.035 和 $0.035。
+- **成本好估算。** 30 个号每天查一次，一个月 900 次历史文章调用，$25.20。只对要留的文章再取全文。
+- **任意文章的数据和留言。** [文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)按链接返回文章当前的阅读、点赞、分享、收藏和评论数，[文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)返回精选留言，每次分别是 $0.045 和 $0.035。
 - **一个 key 管多个平台。** 公众号文章可以和抖音、小红书、微博的数据放进同一份报表。
 
 ## 什么时候不该选 okdata
@@ -85,7 +85,7 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 ## 提到的接口
 
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/) `wechat_mp.search.accounts`：$0.064/条 · 每次最多 $0.64
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.get.article`：$0.022/次
 
 ## 更多微信公众号内容
@@ -99,11 +99,11 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 - [怎么监控竞品公众号每天发了什么？](https://okdata.online/zh/answers/monitor-competitor-wechat-official-accounts/)
 - [公众号文章链接里的 __biz 是什么？](https://okdata.online/zh/answers/wechat-biz-parameter/)
 - [公众号的原始 ID（gh_ 开头）是什么？](https://okdata.online/zh/answers/wechat-gh-original-id/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 - [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [公众号文章和阅读数接口有哪些？官方接口、第三方 API、开源工具、数据平台 4 类方案怎么选（2026）](https://okdata.online/zh/compare/wechat-article-data-apis/)
-- [账号作品列表接口](https://okdata.online/zh/roles/accounts-posts-list/)
 
 ## 资料来源
 
@@ -113,6 +113,7 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 
 ## 其他对比
 
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/x-twitter-data-apis/)

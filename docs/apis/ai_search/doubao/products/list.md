@@ -65,7 +65,7 @@ resp = requests.get(
     "https://api.okdata.online/v1/ai_search/doubao/products/list",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "洗烘一体机推荐"},
-    timeout=60,
+    timeout=225,
 )
 body = resp.json()
 if body["code"] != "ok":
@@ -196,7 +196,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [DeepSeek answer](https://okdata.online/apis/ai_search/deepseek/answers/get/): $0.035 per call
 - [Kimi answer](https://okdata.online/apis/ai_search/kimi/answers/get/): $0.028 per call
 - [Yuanbao answer](https://okdata.online/apis/ai_search/yuanbao/answers/get/): $0.028 per call
-- [Qwen answer](https://okdata.online/apis/ai_search/qwen/answers/get/): $0.028 per call
 - [Qwen product recommendations](https://okdata.online/apis/ai_search/qwen/products/list/): $0.06 per call
 - [Baidu AI answer](https://okdata.online/apis/ai_search/baidu/answers/get/): $0.028 per call
 - [ChatGPT answer](https://okdata.online/apis/ai_search/chatgpt/answers/get/): $0.0025 per call

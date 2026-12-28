@@ -11,7 +11,7 @@
 ## 两个接口
 
 - [小红书商城商品搜索](/zh/apis/xiaohongshu/shop/products/search/)：按买家会输入的关键词搜，每页 20 个商品，带标题、现价和原价（元）、图片和店铺。商城不以数字显示销量，所以 `sold` 为 null。
-- [小红书商城商品评价](/zh/apis/xiaohongshu/shop/products/reviews/list/)：传搜索结果里 24 位的商品 ID，返回买家的星级、评价内容、购买的款式、晒图和点赞数。App 只给第一页，大约 12 条，没有后续页可翻。
+- [小红书商城商品评价](/zh/apis/xiaohongshu/shop/products/reviews/list/)：传搜索结果里 24 位的商品 ID，返回买家的星级、评价内容、购买的款式、晒图和点赞数。App 只给第一页，大约 20 条，没有后续页可翻。
 
 有个办法能多拿一些：同一个商品分别用 `sort=relevance` 和 `sort=latest` 各取一次。两份第一页只有部分重叠，最新的评价还能看出最近一批货有没有出问题。
 
@@ -62,7 +62,7 @@ for p in products[:30]:
 ## 用到的接口
 
 - [小红书商城商品搜索](https://okdata.online/zh/apis/xiaohongshu/shop/products/search/) `xiaohongshu.shop.products.search`：$0.022/次 · 每页约 20 个商品
-- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) `xiaohongshu.shop.products.reviews.list`：$0.022/次 · 每页约 12 条评价
+- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) `xiaohongshu.shop.products.reviews.list`：$0.022/次 · 每页约 20 条评价
 
 ## 更多小红书内容
 
@@ -72,14 +72,14 @@ for p in products[:30]:
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
 - [怎么批量分析竞品的买家评价，找出差评痛点来选品？](https://okdata.online/zh/answers/product-review-mining/)
-- [view=compact 和 fields= 是做什么的，会影响价格吗？](https://okdata.online/zh/answers/api-view-fields-params/)
-- [扣子（Coze）或 Dify 工作流里，怎么不用 Cookie 拿到抖音、小红书数据？](https://okdata.online/zh/answers/coze-dify-douyin-xiaohongshu-data/)
-- [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
-- [怎么做一个每天早上把微博、抖音、B站、小红书热榜用 AI 总结后推到群里的机器人？](https://okdata.online/zh/answers/ai-hot-search-digest-bot/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
+- [做竞品监控，有没有能同时拿抖音、小红书、B站数据的 API 服务？](https://okdata.online/zh/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
+- [小红书用户 ID 和小红书号有什么区别，接口要哪个？](https://okdata.online/zh/answers/xiaohongshu-user-id-vs-red-id/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
-- [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## 资料来源
 

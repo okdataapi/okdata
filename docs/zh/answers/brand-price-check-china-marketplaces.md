@@ -71,6 +71,7 @@
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
 - [商品评价接口](https://okdata.online/zh/roles/products-reviews-list/)
 - [商品搜索接口](https://okdata.online/zh/roles/products-search/)
+- [淘宝热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/taobao/)
 
 ## 资料来源
 

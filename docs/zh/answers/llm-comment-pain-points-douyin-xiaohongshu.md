@@ -4,7 +4,7 @@
 
 > 从讨论最多的抖音视频和小红书笔记里收集评论，让大模型逐条打标签，再按点赞加权统计，产出带原话的痛点排行。费用、提示词思路和代码。
 
-**简短回答：**先用 okdata 在两个平台搜产品，挑讨论最多的内容拉评论，让大模型给每条评论从固定标签里选一个，最后自己统计标签，别指望一段大总结。抖音评论每 1,000 条 $0.125，小红书评论每 1,000 条 $4.50，另加几次搜索，每次 $0.022。
+**简短回答：**先用 okdata 在两个平台搜产品，挑讨论最多的内容拉评论，让大模型给每条评论从固定标签里选一个，最后自己统计标签，别指望一段大总结。抖音评论每 1,000 条 $0.125，小红书评论每 1,000 条 $6.00，另加几次搜索，每次 $0.022。
 
 一个空气炸锅品牌准备改款，想知道用户到底在吐槽什么。答案就在抖音测评视频和小红书"值不值得买"笔记下面的评论里：噪音大、炸篮涂层掉、抽屉太小。把 3,000 条评论一股脑贴进对话框问"痛点是什么"，得到的是一段很自信但很空的话。逐条打标签再计数，得到的是一份能在会上拿出来、带原话的排行。
 
@@ -21,8 +21,8 @@
 | 样本 | 调用次数 | 费用 |
 |---|---|---|
 | 抖音评论 1,000 条 | 50 | $0.125 |
-| 小红书评论 1,000 条 | 100 | $4.50 |
-| 各搜 2 次 + 抖音 10 条视频 × 5 页 + 小红书 10 篇笔记 × 10 页 | 154 | $4.759 |
+| 小红书评论 1,000 条 | 100 | $6.00 |
+| 各搜 2 次 + 抖音 10 条视频 × 5 页 + 小红书 10 篇笔记 × 10 页 | 154 | $6.259 |
 
 小红书每页条数少、单价高，所以每千条评论更贵，预算要算进去。
 
@@ -79,7 +79,7 @@ MediaCrawler 免费，本地运行、用自己的账号登录就能拉评论，�
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 
 ## 更多抖音内容
 
@@ -95,8 +95,8 @@ MediaCrawler 免费，本地运行、用自己的账号登录就能拉评论，�
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
 - [怎么让豆包读到抖音、小红书的数据？](https://okdata.online/zh/answers/doubao-douyin-xiaohongshu-data/)
 - [腾讯元宝能读抖音、小红书的数据吗？](https://okdata.online/zh/answers/yuanbao-douyin-xiaohongshu-data/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 
 ## 资料来源
 

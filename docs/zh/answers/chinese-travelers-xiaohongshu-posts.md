@@ -4,7 +4,7 @@
 
 > 人在海外、没有国内账号：按目的地、景点或酒店的中文名搜小红书，拿到每篇笔记的点赞、收藏、评论数和发布时间，再看评论区里游客在问什么。
 
-**简短回答：**用okdata按目的地、景点或酒店的中文名搜小红书笔记，海外服务器也能调，不用国内账号和手机号。搜一次 $0.045，一页约 20 篇公开笔记，带点赞、收藏、评论数和发布时间；评论区一页 $0.045。12 月 18 日搜「冰岛」，最热的 20 篇里有 13 篇是 10 月以后发的，当天上午又新发了 5 篇。
+**简短回答：**用okdata按目的地、景点或酒店的中文名搜小红书笔记，海外服务器也能调，不用国内账号和手机号。搜一次 $0.045，一页约 20 篇公开笔记，带点赞、收藏、评论数和发布时间；评论区一页 $0.06。12 月 18 日搜「冰岛」，最热的 20 篇里有 13 篇是 10 月以后发的，当天上午又新发了 5 篇。
 
 中国游客出境玩，攻略多半是在小红书上做的：去哪个景点、住哪家酒店、哪里要避雷，出发前刷一遍，回来再发一篇。Rest of World 2024 年的报道里也说，很多年轻的中国游客把小红书当成[首选的旅行指南](https://restofworld.org/2024/xiaohongshu-southeast-asia-tourism/)。
 
@@ -15,7 +15,7 @@
 | 想知道 | 接口 | 价格 |
 |---|---|---|
 | 某个地方的笔记，按热度或按最新 | [笔记搜索](/zh/apis/xiaohongshu/notes/search/) | $0.045 |
-| 笔记下面游客在问什么 | [笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | 一页 $0.045 |
+| 笔记下面游客在问什么 | [笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | 一页 $0.06 |
 | 某一篇的全文和图片 | [笔记详情](/zh/apis/xiaohongshu/notes/get/) | $0.045 |
 | 抖音上的同类视频和评论 | [视频搜索](/zh/apis/douyin/videos/search/)、[视频评论](/zh/apis/douyin/videos/comments/list/) | $0.022、$0.0025 |
 
@@ -23,7 +23,7 @@
 
 ## 真实跑一次是什么样
 
-2026 年 12 月 18 日上午，我们搜了两遍「冰岛」，一遍按热度、一遍按最新，又读了两篇笔记的第一页评论，4 次调用共 $0.18。
+2026 年 12 月 18 日上午，我们搜了两遍「冰岛」，一遍按热度、一遍按最新，又读了两篇笔记的第一页评论，4 次调用共 $0.21。
 
 | | 按热度 | 按最新 |
 |---|---|---|
@@ -47,14 +47,14 @@
 4. 评论最多的几篇，各读一两页评论，把提问和吐槽挑出来。
 5. 交给 AI 翻成英文、写成周报，发给海外总部。
 
-10 个关键词每周两种排序各搜一次，再加每周 10 页评论，一个月 $5.40。同样的调用在 Claude、Cursor 等支持 MCP 的工具里也能用，接上 [okdata 的 MCP 服务](/zh/mcp/)后，市场同事可以直接问：「这周中国游客在小红书上怎么说黄金瀑布？都在问什么？」
+10 个关键词每周两种排序各搜一次，再加每周 10 页评论，一个月 $6.00。同样的调用在 Claude、Cursor 等支持 MCP 的工具里也能用，接上 [okdata 的 MCP 服务](/zh/mcp/)后，市场同事可以直接问：「这周中国游客在小红书上怎么说黄金瀑布？都在问什么？」
 
 想先看一篇，把笔记链接贴进免费的[小红书评论导出](/zh/tools/xiaohongshu-comment-export/)，不用登录就能导前 30 条。新 key 自带 $0.20 试用额度。
 
 ## 用到的接口
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`：$0.045/次
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
@@ -73,8 +73,8 @@
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
 - [怎么让豆包读到抖音、小红书的数据？](https://okdata.online/zh/answers/doubao-douyin-xiaohongshu-data/)
 - [怎么用大模型从抖音、小红书评论里提炼用户痛点？](https://okdata.online/zh/answers/llm-comment-pain-points-douyin-xiaohongshu/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 
 ## 资料来源
 

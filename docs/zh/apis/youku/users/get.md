@@ -174,3 +174,4 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [优酷视频搜索](https://okdata.online/zh/apis/youku/videos/search/)：$0.035/次 · 每页约 30 条视频
 - [优酷视频详情](https://okdata.online/zh/apis/youku/videos/get/)：$0.035/次
+- [优酷搜索联想词](https://okdata.online/zh/apis/youku/keywords/related/)：$0.007/次 · 每页约 20 条结果

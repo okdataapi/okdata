@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/x-follower-count-api/
 
 > Look up follower counts, following, post totals and verification for a list of X (Twitter) handles with one API key, no X developer account. Cost and a CSV script.
 
-**Short answer: **Send each handle to okdata's X account profile: it returns followers, following, total posts, bio, verification and avatar for $0.0025 per account, with no X developer account. Ranking a list of 300 handles costs $0.75; refreshing it weekly for a quarter is $9.75.
+**Short answer: **Send each handle to okdata's X account profile: it returns followers, following, total posts, bio, verification and avatar for $0.0035 per account, with no X developer account. Ranking a list of 300 handles costs $1.05; refreshing it weekly for a quarter is $13.65.
 
 You have a spreadsheet of 300 X handles, creators you might sponsor, and you want them sorted by followers before Monday's meeting. [X account profile](/apis/x/users/get/) takes a handle, with or without the @, and returns the numbers on the profile page as clean fields. Old Stack Overflow answers suggest no-token tricks such as reading the profile page or a widget URL. Most of them stopped working once X locked down logged-out access, so expect them to fail.
 
@@ -48,9 +48,9 @@ with open("ranked.csv", "w", newline="", encoding="utf-8") as f:
 
 | Job | Calls | Cost |
 |---|---|---|
-| One account | 1 | $0.0025 |
-| 300 accounts | 300 | $0.75 |
-| 300 accounts weekly for 13 weeks | 3,900 | $9.75 |
+| One account | 1 | $0.0035 |
+| 300 accounts | 300 | $1.05 |
+| 300 accounts weekly for 13 weeks | 3,900 | $13.65 |
 
 A handle that does not exist returns `not_found`, which is still charged as one call.
 
@@ -67,7 +67,7 @@ X's official API returns the same counts in a user's public metrics, at $0.010 p
 
 ## Endpoints used
 
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 
 ## More about X (Twitter)
 

@@ -31,6 +31,7 @@
 - [1688 找工厂推荐](https://okdata.online/zh/apis/alibaba_1688/factories/recommended/list/) (`alibaba_1688.list.recommended_factories`): $0.06/次 · 每页约 20 条结果
 - [1688 相似工厂](https://okdata.online/zh/apis/alibaba_1688/factories/similar/list/) (`alibaba_1688.related.factories`): $0.06/次 · 每页约 15 条结果
 - [1688 必采好店榜](https://okdata.online/zh/apis/alibaba_1688/shops/picks/list/) (`alibaba_1688.list.must_buy_shops`): $0.06/次 · 每页约 12 条结果
+- [Shopee 店铺资料](https://okdata.online/zh/apis/shopee/shops/get/) (`shopee.shops.get`): $0.0025/次
 - [Trustpilot 企业评分](https://okdata.online/zh/apis/trustpilot/companies/get/) (`trustpilot.companies.get`): $0.0035/次
 - [Etsy 店铺资料](https://okdata.online/zh/apis/etsy/shops/get/) (`etsy.shops.get`): $0.0035/次
 - [Glassdoor 企业搜索](https://okdata.online/zh/apis/glassdoor/companies/search/) (`glassdoor.companies.search`): $0.0035/次 · 每页约 10 条结果
@@ -46,3 +47,10 @@
 - [Tokopedia 店铺评分](https://okdata.online/zh/apis/tokopedia/shops/ratings/get/) (`tokopedia.get.shop_ratings`): $0.0035/次
 - [Trendyol 店铺资料](https://okdata.online/zh/apis/trendyol/shops/get/) (`trendyol.get.shop`): $0.009/次
 - [京东店铺信息](https://okdata.online/zh/apis/jd/shops/get/) (`jd.get.shop`): $0.005/次
+- [微店店铺资料](https://okdata.online/zh/apis/weidian/shops/get/) (`weidian.get.shop`): $0.012/次
+- [亚马逊卖家资料](https://okdata.online/zh/apis/amazon/sellers/get/) (`amazon.get.seller`): $0.0025/次
+- [速卖通店铺评分](https://okdata.online/zh/apis/aliexpress/shops/get/) (`aliexpress.get.shop`): $0.0035/次
+- [Walmart 卖家资料](https://okdata.online/zh/apis/walmart/sellers/get/) (`walmart.get.seller`): $0.005/次
+- [Tokopedia 店铺搜索](https://okdata.online/zh/apis/tokopedia/shops/search/) (`tokopedia.search.shops`): $0.005/次 · 每页约 10 条结果
+- [快手小店店铺资料](https://okdata.online/zh/apis/kuaishou/shops/get/) (`kuaishou.get.shop`): $0.012/次
+- [Shopee 官方店名录（Shopee Mall）](https://okdata.online/zh/apis/shopee/shops/official/list/) (`shopee.list.official_shops`): $0.06/次 · 每页约 100 条结果

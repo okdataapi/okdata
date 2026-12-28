@@ -200,3 +200,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [爱奇艺视频搜索](https://okdata.online/zh/apis/iqiyi/videos/search/)：$0.0035/次 · 每页约 20 条视频
 - [爱奇艺国际版片库搜索](https://okdata.online/zh/apis/iqiyi/titles/search/)：$0.0035/次 · 每页约 10 条结果
 - [爱奇艺视频详情](https://okdata.online/zh/apis/iqiyi/videos/get/)：$0.0035/次
+- [爱奇艺热搜词](https://okdata.online/zh/apis/iqiyi/trends/list/)：$0.007/次 · 每页约 20 条榜单
+- [爱奇艺搜索联想词](https://okdata.online/zh/apis/iqiyi/keywords/related/)：$0.007/次 · 每页约 20 条结果
+- [爱奇艺片库筛选](https://okdata.online/zh/apis/iqiyi/titles/list/)：$0.095/次 · 每页约 48 条结果
+- [爱奇艺剧集分集列表](https://okdata.online/zh/apis/iqiyi/titles/episodes/list/)：$0.0035/次 · 每页约 50 条帖子

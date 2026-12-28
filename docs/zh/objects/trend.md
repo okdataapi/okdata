@@ -64,5 +64,21 @@
 - [知乎热搜（带热度）](https://okdata.online/zh/apis/zhihu/hot_searches/list/) (`zhihu.list.hot_searches`): $0.022/次 · 每页约 30 条榜单
 - [Craigslist 搜索联想词](https://okdata.online/zh/apis/craigslist/suggestions/list/) (`craigslist.list.search_suggestions`): $0.0025/次 · 每页约 12 条榜单
 - [YouTube 热门游戏](https://okdata.online/zh/apis/youtube/games/trending/) (`youtube.trending.games`): $0.06/次 · 每页约 50 条榜单
+- [淘宝热搜词](https://okdata.online/zh/apis/taobao/trends/list/) (`taobao.list.trends`): $0.007/次 · 每页约 10 条榜单
+- [1688 热搜词](https://okdata.online/zh/apis/alibaba_1688/trends/list/) (`alibaba_1688.list.trends`): $0.007/次 · 每页约 10 条榜单
+- [1688 搜索联想词](https://okdata.online/zh/apis/alibaba_1688/suggestions/list/) (`alibaba_1688.list.search_suggestions`): $0.012/次 · 每页约 14 条榜单
+- [京东搜索联想词](https://okdata.online/zh/apis/jd/suggestions/list/) (`jd.list.search_suggestions`): $0.007/次 · 每页约 13 条榜单
+- [闲鱼热搜词](https://okdata.online/zh/apis/xianyu/trends/list/) (`xianyu.list.trends`): $0.0025/次 · 每页约 10 条榜单
+- [闲鱼搜索联想词](https://okdata.online/zh/apis/xianyu/suggestions/list/) (`xianyu.list.search_suggestions`): $0.007/次 · 每页约 10 条榜单
+- [亚马逊搜索联想词](https://okdata.online/zh/apis/amazon/suggestions/list/) (`amazon.list.search_suggestions`): $0.0025/次 · 每页约 10 条榜单
+- [Walmart 搜索联想词](https://okdata.online/zh/apis/walmart/suggestions/list/) (`walmart.list.search_suggestions`): $0.0025/次 · 每页约 10 条榜单
+- [Shopee 搜索联想词](https://okdata.online/zh/apis/shopee/suggestions/list/) (`shopee.list.search_suggestions`): $0.0025/次 · 每页约 10 条榜单
+- [eBay 搜索联想词](https://okdata.online/zh/apis/ebay/suggestions/list/) (`ebay.list.search_suggestions`): $0.007/次 · 每页约 10 条榜单
 - [Tokopedia 搜索联想词](https://okdata.online/zh/apis/tokopedia/suggestions/list/) (`tokopedia.list.search_suggestions`): $0.007/次 · 每页约 10 条榜单
 - [App Store 搜索联想词](https://okdata.online/zh/apis/app_store/suggestions/list/) (`app_store.list.search_suggestions`): $0.016/次 · 每页约 10 条榜单
+- [爱奇艺热搜词](https://okdata.online/zh/apis/iqiyi/trends/list/) (`iqiyi.list.trends`): $0.007/次 · 每页约 20 条榜单
+- [Threads 搜索联想词](https://okdata.online/zh/apis/threads/suggestions/list/) (`threads.list.search_suggestions`): $0.0025/次 · 每页约 10 条榜单
+- [Google Play 搜索联想词](https://okdata.online/zh/apis/google_play/suggestions/list/) (`google_play.list.search_suggestions`): $0.016/次 · 每页约 5 条榜单
+- [Naver 搜索联想词](https://okdata.online/zh/apis/naver/suggestions/list/) (`naver.list.search_suggestions`): $0.0035/次 · 每页约 10 条榜单
+- [Google 地图搜索联想词](https://okdata.online/zh/apis/google/maps/suggestions/list/) (`google.list.maps_suggestions`): $0.0025/次 · 每页约 5 条榜单
+- [微博今日热搜](https://okdata.online/zh/apis/weibo/trends/today/list/) (`weibo.list.today_trends`): $0.0025/次 · 每页约 50 条榜单

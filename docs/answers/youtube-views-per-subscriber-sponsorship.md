@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/youtube-views-per-subscriber-spons
 
 > Subscriber count is a lifetime number. Divide the median views of a channel's newest videos by its subscribers to see who watches now. Real numbers from six tech channels, plus the cost.
 
-**Short answer: **Pull the channel's subscriber count and its 12 newest videos, take the median views, and divide by subscribers. In our December 2026 run across six big tech channels the result ran from 4.7 to 50.1 views per 100 subscribers: a 25.7M-subscriber channel had the same median as one with 3.68M. With okdata one channel costs $0.0375, with no Google Cloud project or quota.
+**Short answer: **Pull the channel's subscriber count and its 12 newest videos, take the median views, and divide by subscribers. In our December 2026 run across six big tech channels the result ran from 4.7 to 50.1 views per 100 subscribers: a 25.7M-subscriber channel had the same median as one with 3.68M. With okdata one channel costs $0.0675, with no Google Cloud project or quota.
 
 A sponsorship rate card usually starts from subscribers. But a subscriber count adds up everyone who ever clicked Subscribe, minus closed and spam accounts, and YouTube only shows a shortened figure publicly. It says nothing about how many of those people still watch. The quickest check is to compare what the channel's recent videos actually get with that headline number.
 
@@ -37,8 +37,8 @@ The channel with the most subscribers had the same median as one with a seventh 
 
 | What | Calls | Cost |
 |---|---|---|
-| One channel, 12 newest videos | 14 | $0.0375 |
-| A shortlist of 20 channels | 280 | $0.75 |
+| One channel, 12 newest videos | 14 | $0.0675 |
+| A shortlist of 20 channels | 280 | $1.35 |
 
 ## Example
 
@@ -52,7 +52,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/list/channel_videos" \
 
 - [YouTube channel profile](https://okdata.online/apis/youtube/channels/get/) `youtube.channels.get`: $0.005 per call
 - [YouTube channel videos](https://okdata.online/apis/youtube/channels/videos/list/) `youtube.channels.videos.list`: $0.0025 per call · about 30 videos per page
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 
 ## More about YouTube
 
@@ -67,6 +67,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/list/channel_videos" \
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

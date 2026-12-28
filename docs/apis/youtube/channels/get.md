@@ -174,7 +174,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More YouTube endpoints
 
 - [YouTube video search](https://okdata.online/apis/youtube/videos/search/): $0.005 per call · about 20 videos per page
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/): $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/): $0.005 per call
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/): $0.0025 per call · about 20 comments per page
 - [YouTube video transcript](https://okdata.online/apis/youtube/videos/transcript/get/): $0.005 per call
 - [YouTube comment replies](https://okdata.online/apis/youtube/comments/replies/list/): $0.0025 per call · about 10 comments per page
@@ -195,3 +195,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [A YouTube game's live streams](https://okdata.online/apis/youtube/games/lives/list/): $0.06 per call · about 50 results per page
 - [YouTube Music charts](https://okdata.online/apis/youtube/music/charts/list/): $0.06 per call · about 20 results per page
 - [YouTube Music new releases](https://okdata.online/apis/youtube/music/releases/list/): $0.06 per call · about 50 results per page
+- [YouTube hashtag videos](https://okdata.online/apis/youtube/hashtags/videos/list/): $0.0025 per call · about 36 videos per page
+- [Search inside a YouTube channel](https://okdata.online/apis/youtube/channels/videos/search/): $0.0025 per call · about 30 videos per page
+- [YouTube trending Shorts](https://okdata.online/apis/youtube/shorts/trending/): $0.005 per call · about 35 posts per page

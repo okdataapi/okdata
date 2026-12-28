@@ -28,7 +28,7 @@
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/) (`wechat_mp.search.accounts`): $0.064/条 · 每次最多 $0.64
 - [微博账号信息](https://okdata.online/zh/apis/weibo/users/get/) (`weibo.get.user`): $0.0025/次
 - [TikTok 账号信息](https://okdata.online/zh/apis/tiktok/users/get/) (`tiktok.get.user`): $0.0025/次
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) (`x.get.user`): $0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) (`x.get.user`): $0.0035/条 · 每次最多 $0.35
 - [Instagram 账号信息](https://okdata.online/zh/apis/instagram/users/get/) (`instagram.get.user`): $0.005/次
 - [Instagram 账号搜索](https://okdata.online/zh/apis/instagram/users/search/) (`instagram.search.users`): $0.0025/次 · 每页约 20 个账号
 - [Reddit 社区资料](https://okdata.online/zh/apis/reddit/subreddits/get/) (`reddit.get.subreddit`): $0.0025/次
@@ -107,3 +107,5 @@
 - [Eventbrite 主办方主页](https://okdata.online/zh/apis/eventbrite/organizers/get/) (`eventbrite.get.organizer`): $0.005/次
 - [网易云音乐热门歌手](https://okdata.online/zh/apis/netease_music/artists/trending/) (`netease_music.trending.artists`): $0.06/次 · 每页约 20 个账号
 - [网易云音乐歌手榜](https://okdata.online/zh/apis/netease_music/artists/chart/list/) (`netease_music.list.artist_chart`): $0.06/次 · 每页约 100 个账号
+- [皮皮虾用户资料](https://okdata.online/zh/apis/pipixia/users/get/) (`pipixia.get.user`): $0.0025/次
+- [Lemon8 账号信息](https://okdata.online/zh/apis/lemon8/users/get/) (`lemon8.get.user`): $0.0025/次

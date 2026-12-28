@@ -4,7 +4,7 @@
 
 > 不扫码、不用微信 Cookie，导出公众号全部历史文章的标题、链接和全文。用到的三个接口、费用和代码。
 
-**简短回答：**先用 okdata 的公众号搜索拿到原始 ID（gh_…），已经知道微信号的话可以跳过这一步。再用历史文章接口翻页，每次 10 篇（每次 $0.022），最后逐篇取全文（每篇 $0.022）。全程不扫码、不用 Cookie。500 篇文章的号全文导出共 $12.74，只要标题和链接则是 $1.74。
+**简短回答：**先用 okdata 的公众号搜索拿到原始 ID（gh_…），已经知道微信号的话可以跳过这一步。再用历史文章接口翻页，每次 10 篇（每次 $0.028），最后逐篇取全文（每篇 $0.022）。全程不扫码、不用 Cookie。500 篇文章的号全文导出共 $13.04，只要标题和链接则是 $2.04。
 
 常见的公众号导出办法都要有人用微信扫码登录，登录态一过期就失效。用 okdata 只需要一个 API key：不用微信号，不用 Cookie，不用扫码。
 
@@ -18,13 +18,13 @@
 
 | 公众号规模 | 调用次数 | 费用 |
 |---|---|---|
-| 500 篇，只要标题和链接 | 1 + 50 | $1.74 |
-| 500 篇，含全文 | 1 + 50 + 500 | $12.74 |
-| 只要最新 20 篇全文 | 1 + 2 + 20 | $1.124 |
+| 500 篇，只要标题和链接 | 1 + 50 | $2.04 |
+| 500 篇，含全文 | 1 + 50 + 500 | $13.04 |
+| 只要最新 20 篇全文 | 1 + 2 + 20 | $1.136 |
 
 已删除文章返回的 `not_found` 也照常计费；参数错误这类还没请求平台就被拦下的调用不扣费。
 
-阅读和点赞要逐篇另查：[公众号文章互动数据](/zh/apis/wechat_mp/articles/metrics/)传文章链接，返回阅读、点赞、在看、分享、收藏和评论数，每篇 $0.035。500 篇全查要再加 $17.50。只想知道哪些文章表现好的话，只查头条（`view=full` 时 `ext.position` 为 1），或者只查最近 50 篇（$1.75），一般就够了。
+阅读和点赞要逐篇另查：[公众号文章互动数据](/zh/apis/wechat_mp/articles/metrics/)传文章链接，返回阅读、点赞、在看、分享、收藏和评论数，每篇 $0.045。500 篇全查要再加 $22.50。只想知道哪些文章表现好的话，只查头条（`view=full` 时 `ext.position` 为 1），或者只查最近 50 篇（$2.25），一般就够了。
 
 ## 代码
 
@@ -66,9 +66,9 @@ with open("articles.jsonl", "w", encoding="utf-8") as out:
 ## 用到的接口
 
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`：$0.064/条 · 每次最多 $0.64
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`：$0.022/次
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.035/次
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.045/次
 
 ## 更多微信公众号内容
 
@@ -80,12 +80,12 @@ with open("articles.jsonl", "w", encoding="utf-8") as out:
 - [有没有能让 AI 读公众号文章的 MCP？](https://okdata.online/zh/answers/wechat-official-account-mcp-server/)
 - [公众号文章的阅读数和点赞数，有接口能拿吗？](https://okdata.online/zh/answers/wechat-article-read-count-api/)
 - [微信公众号接口每天能调多少次？能用接口读别的公众号文章吗？](https://okdata.online/zh/answers/wechat-mp-api-limits/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 - [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [公众号文章和阅读数接口有哪些？官方接口、第三方 API、开源工具、数据平台 4 类方案怎么选（2026）](https://okdata.online/zh/compare/wechat-article-data-apis/)
 - [获取微信公众号数据的几种办法：官方接口、RSS 桥接和数据接口](https://okdata.online/zh/compare/wechat-official-account-data-apis/)
-- [账号作品列表接口](https://okdata.online/zh/roles/accounts-posts-list/)
 
 ## 资料来源
 

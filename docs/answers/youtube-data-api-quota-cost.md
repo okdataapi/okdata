@@ -42,7 +42,7 @@ okdata has no daily quota. Each call is priced instead and returns one page:
 | 120 keyword searches in a day, one page each | 100 calls, then wait for midnight PT | $0.60 with [video search](/apis/youtube/videos/search/) |
 | 1,000 comments on one video | About 10 units, no charge | $0.125 (50 pages of [video comments](/apis/youtube/videos/comments/list/)) |
 | One page of uploads from 50 channels | 50 units, no charge | $0.125 with [channel videos](/apis/youtube/channels/videos/list/), 30 videos a page |
-| Details of 500 known videos | 10 units, no charge | $1.25 with [video details](/apis/youtube/videos/get/) |
+| Details of 500 known videos | 10 units, no charge | $2.50 with [video details](/apis/youtube/videos/get/) |
 
 Read fairly, the official API is the cheaper choice for comments and stats on videos you already know. okdata earns its price on search past 100 calls a day, on projects that cannot wait for a quota audit, and when the same script also reads X, TikTok and Reddit with one key.
 
@@ -67,7 +67,7 @@ You get one page of 20 videos with titles, links, channels and view counts, plus
 - [YouTube video search](https://okdata.online/apis/youtube/videos/search/) `youtube.videos.search`: $0.005 per call · about 20 videos per page
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [YouTube channel videos](https://okdata.online/apis/youtube/channels/videos/list/) `youtube.channels.videos.list`: $0.0025 per call · about 30 videos per page
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 
 ## More about YouTube
 
@@ -84,6 +84,7 @@ You get one page of 20 videos with titles, links, channels and view counts, plus
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

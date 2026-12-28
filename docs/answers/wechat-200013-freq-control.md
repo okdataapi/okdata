@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/wechat-200013-freq-control/
 
 > Error 200013 (freq control) means WeChat throttled the backend account your scraper logs in with. What causes it and how to fetch Official Account articles without it.
 
-**Short answer: **200013 is WeChat throttling the Official Account backend login your tool uses, so slowing down or rotating accounts only delays it. Fetching through an API key keeps your own account out of the picture: okdata's Official Account article history costs $0.022 per page of 10, and backfilling 40 accounts of 300 articles each takes 1,200 calls, $26.40.
+**Short answer: **200013 is WeChat throttling the Official Account backend login your tool uses, so slowing down or rotating accounts only delays it. Fetching through an API key keeps your own account out of the picture: okdata's Official Account article history costs $0.028 per page of 10, and backfilling 40 accounts of 300 articles each takes 1,200 calls, $33.60.
 
 You start a backfill of 40 Official Accounts, it runs fine for twenty minutes, and then every request answers `ret=200013, freq control`. From then on nothing works until the next day. The fix that lasts is to stop sending those requests from your own WeChat account. Through [Official Account article history](/apis/wechat_mp/accounts/articles/list/) you page through each account's articles with an API key; there is no backend login on your side for WeChat to throttle.
 
@@ -50,9 +50,9 @@ def history(gh):
 
 | Job | Calls | Cost |
 |---|---|---|
-| 1 account, 300 articles, list only | 30 | $0.66 |
-| 40 accounts, 300 articles each, list only | 1,200 | $26.40 |
-| Same, plus full text of 2,000 of them | 1,200 + 2,000 | $70.40 |
+| 1 account, 300 articles, list only | 30 | $0.84 |
+| 40 accounts, 300 articles each, list only | 1,200 | $33.60 |
+| Same, plus full text of 2,000 of them | 1,200 + 2,000 | $77.60 |
 
 Busy and timeout answers that reached the platform are charged like any call, and each retry in the loop above is a new call, so leave room in the budget for them. Full text comes from [article detail](/apis/wechat_mp/articles/get/).
 
@@ -60,7 +60,7 @@ Busy and timeout answers that reached the platform are charged like any call, an
 
 - Your key has its own rate limit. Going over it returns `rate_limited` with a wait time; the `X-RateLimit-Remaining` header tells you how close you are. The [error reference](/docs/errors/) lists every code.
 - If the platform is busy you get `busy`; retry shortly. It is charged once if the call reached the source.
-- Only public articles. Reads and likes are usually not included in the article list; [article stats](/apis/wechat_mp/articles/metrics/) returns them one article at a time, $0.035 each.
+- Only public articles. Reads and likes are usually not included in the article list; [article stats](/apis/wechat_mp/articles/metrics/) returns them one article at a time, $0.045 each.
 
 ## If you'd rather keep scraping yourself
 
@@ -68,9 +68,9 @@ Space requests several seconds apart, keep each backend account's daily volume m
 
 ## Endpoints used
 
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
 
 ## More about WeChat Official Accounts
 
@@ -82,12 +82,12 @@ Space requests several seconds apart, keep each backend account's daily volume m
 - [How many fewer reads do the second and later articles in a WeChat push get?](https://okdata.online/answers/wechat-headline-vs-secondary-article-reads/)
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

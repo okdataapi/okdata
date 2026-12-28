@@ -42,7 +42,7 @@ okdata 没有每日配额，按调用计费，每次调用返回一页：
 | 一天 120 次关键词搜索，每次一页 | 100 次后要等到太平洋时间零点 | $0.60，用 [YouTube 视频搜索](/zh/apis/youtube/videos/search/) |
 | 一条视频的 1000 条评论 | 约 10 个单位，不收钱 | $0.125（[视频评论](/zh/apis/youtube/videos/comments/list/)翻 50 页） |
 | 50 个频道各取一页最新上传 | 50 个单位，不收钱 | $0.125，用[频道视频列表](/zh/apis/youtube/channels/videos/list/)，每页 30 条 |
-| 500 条已知视频的详情 | 10 个单位，不收钱 | $1.25，用[视频详情](/zh/apis/youtube/videos/get/) |
+| 500 条已知视频的详情 | 10 个单位，不收钱 | $2.50，用[视频详情](/zh/apis/youtube/videos/get/) |
 
 实话说：评论和已知视频的数据，官方 API 更省钱。okdata 值得花钱的地方是每天超过 100 次的搜索、等不了配额审核的项目，以及同一套脚本还要顺带查抖音、小红书、TikTok 时只用一把 key。
 
@@ -67,7 +67,7 @@ curl -G "https://api.okdata.online/v1/youtube/search/videos" \
 - [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/) `youtube.videos.search`：$0.005/次 · 每页约 20 条视频
 - [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/) `youtube.channels.videos.list`：$0.0025/次 · 每页约 30 条视频
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 
 ## 更多YouTube内容
 
@@ -84,6 +84,7 @@ curl -G "https://api.okdata.online/v1/youtube/search/videos" \
 - [评论接口](https://okdata.online/zh/roles/posts-comments-list/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

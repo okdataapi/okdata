@@ -43,7 +43,7 @@ print(f"{items} 篇笔记，花费 {spent} USD；为空的字段：{sorted(nulls
 
 ## 拿同一张清单，老实说说 okdata
 
-- **覆盖：** 135 个平台 1248 个接口，包括[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)、[TikTok 视频评论](/zh/apis/tiktok/videos/comments/list/)、[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)（每页 $0.022）。
+- **覆盖：** 143 个平台 1395 个接口，包括[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)、[TikTok 视频评论](/zh/apis/tiktok/videos/comments/list/)、[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)（每页 $0.028）。
 - **计费：** 按次付费，最低 $0.00033；请求到了平台的调用，为空或出错也照常计费，参数错误这类被拦下的不扣费；24 小时内幂等重放；余额不过期。
 - **状态：** 所有接口目前标注为 beta，还没有书面的 SLA。
 - **数据：** 只有公开数据；为空的字段列在 `meta.unavailable`；读取时间在 `meta.fetched_at`。
@@ -54,7 +54,7 @@ print(f"{items} 篇笔记，花费 {spent} USD；为空的字段：{sorted(nulls
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
 - [TikTok 视频评论](https://okdata.online/zh/apis/tiktok/videos/comments/list/) `tiktok.videos.comments.list`：$0.0025/次 · 每页约 50 条评论
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 
 ## 更多小红书内容
 
@@ -71,7 +71,7 @@ print(f"{items} 篇笔记，花费 {spent} USD；为空的字段：{sorted(nulls
 - [人在海外，怎么挑一个拿小红书、抖音、微信数据的 API？](https://okdata.online/zh/answers/choose-chinese-social-media-data-api/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
 - [数据接口有按次、按条、按积分、按流量计费的，怎么放在一起比价？](https://okdata.online/zh/answers/compare-data-api-pricing-units/)
-- [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 
 ## 资料来源
 

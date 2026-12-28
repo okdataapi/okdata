@@ -1,7 +1,7 @@
 {
   "name": "@okdata/sdk",
-  "version": "0.1.5",
-  "description": "TypeScript SDK for okdata, the social data API and MCP server for AI agents: TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call. One typed method per endpoint, safe retries, paging with a spend limit. No runtime dependencies.",
+  "version": "0.1.6",
+  "description": "TypeScript SDK for okdata, the social data API and MCP server for AI agents: TikTok, YouTube, Instagram, X, Reddit, RedNote (Xiaohongshu), Douyin, WeChat and more, paid per call. One typed method per endpoint, safe retries, paging with a spend limit. No runtime dependencies. 中文：okdata 社媒数据 API 的 TypeScript SDK，按次付费读取抖音、小红书、公众号、视频号、B 站、微博、快手、淘宝、1688 等平台的公开数据。",
   "type": "module",
   "exports": {
     ".": {

@@ -200,3 +200,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [iQiyi video search](https://okdata.online/apis/iqiyi/videos/search/): $0.0035 per call · about 20 videos per page
 - [iQIYI International title search](https://okdata.online/apis/iqiyi/titles/search/): $0.0035 per call · about 10 results per page
 - [iQIYI video details](https://okdata.online/apis/iqiyi/videos/get/): $0.0035 per call
+- [iQIYI trending searches](https://okdata.online/apis/iqiyi/trends/list/): $0.007 per call · about 20 board entries per page
+- [iQIYI search suggestions](https://okdata.online/apis/iqiyi/keywords/related/): $0.007 per call · about 20 results per page
+- [iQIYI catalog by category](https://okdata.online/apis/iqiyi/titles/list/): $0.095 per call · about 48 results per page
+- [iQIYI episodes of a show](https://okdata.online/apis/iqiyi/titles/episodes/list/): $0.0035 per call · about 50 posts per page

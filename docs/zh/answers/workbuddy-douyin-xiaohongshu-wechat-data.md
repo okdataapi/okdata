@@ -4,7 +4,7 @@
 
 > WorkBuddy 的内置连接器里没有抖音、小红书和公众号。把 okdata 写进 mcp.json，它就能读竞品的视频、笔记、评论和公众号文章，再用定时任务每周出一份竞品周报。
 
-**简短回答：**WorkBuddy 官方文档列出的内置连接器里没有抖音、小红书和公众号，要靠 MCP 接进来。把 okdata 的 MCP 服务写进 ~/.workbuddy/mcp.json，它就能按账号列出抖音作品（每页 $0.0025）、小红书笔记（每页 $0.035）和公众号历史文章（每页 $0.022），再接着读评论和文章全文。盯 3 个竞品、三个平台的一次周扫描共 27 次调用，$0.5955。
+**简短回答：**WorkBuddy 官方文档列出的内置连接器里没有抖音、小红书和公众号，要靠 MCP 接进来。把 okdata 的 MCP 服务写进 ~/.workbuddy/mcp.json，它就能按账号列出抖音作品（每页 $0.0025）、小红书笔记（每页 $0.035）和公众号历史文章（每页 $0.028），再接着读评论和文章全文。盯 3 个竞品、三个平台的一次周扫描共 27 次调用，$0.7035。
 
 周报已经交给 WorkBuddy 写了，竞品那一节还得自己去刷：三家竞品这周在抖音、小红书发了什么，评论区在说什么，公众号推了哪几篇。WorkBuddy 是腾讯出的 AI 工作台，接外部数据靠连接器和 MCP。它的连接器文档列出的内置连接器是 QQ 邮箱、腾讯文档、腾讯乐享、腾讯会议、TAPD、腾讯网盘这些，没有抖音、小红书，也没有公众号。所以要做的就一件事：给它加一个能取这三个平台数据的 MCP 服务。
 
@@ -54,11 +54,11 @@ WorkBuddy 的 MCP 文档只演示了本地服务。远程写法它是支持的�
 | 抖音：3 个账号各取最新一页作品 | 3 | $0.0075 |
 | 抖音：每家点赞最高的 2 条视频，各读一页评论 | 6 | $0.015 |
 | 小红书：3 个账号各取最新一页笔记 | 3 | $0.105 |
-| 小红书：每家点赞最高的 2 篇笔记，各读一页评论 | 6 | $0.27 |
-| 公众号：3 个号各取最新一页文章 | 3 | $0.066 |
+| 小红书：每家点赞最高的 2 篇笔记，各读一页评论 | 6 | $0.36 |
+| 公众号：3 个号各取最新一页文章 | 3 | $0.084 |
 | 公众号：每家最新 2 篇读全文 | 6 | $0.132 |
-| 每周合计 | 27 | $0.5955 |
-| 一个月按 4 周 | 108 | $2.382 |
+| 每周合计 | 27 | $0.7035 |
+| 一个月按 4 周 | 108 | $2.814 |
 
 钱主要花在小红书和公众号上，抖音那 9 次调用加起来才 $0.0225。想多看评论，先在抖音上加页数最划算。
 
@@ -110,7 +110,8 @@ spent = Decimal("0")
 
 def get(path, **params):
     global spent
-    body = requests.get(API + path, headers=H, params=params, timeout=60).json()
+    # 公众号实时查找最慢，最长要等 190 秒
+    body = requests.get(API + path, headers=H, params=params, timeout=190).json()
     if body["code"] != "ok":
         raise RuntimeError(f"{path}: {body['code']} {body['message']}")
     spent += Decimal(body["meta"]["billing"]["amount"])
@@ -139,8 +140,8 @@ WorkBuddy 能装浏览器类技能，官方文档介绍的 Agent Browser 可以�
 - [抖音账号作品列表](https://okdata.online/zh/apis/douyin/users/videos/list/) `douyin.users.videos.list`：$0.0025/次 · 每页约 20 条视频
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/) `xiaohongshu.users.notes.list`：$0.035/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`：$0.022/次
 - [微信公众号实时查找](https://okdata.online/zh/apis/wechat/accounts/search/) `wechat.accounts.search`：$0.022/次 · 每页约 12 个账号
 
@@ -158,8 +159,8 @@ WorkBuddy 能装浏览器类技能，官方文档介绍的 Agent Browser 可以�
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
 - [每天盯 50 个竞品账号的更新，要花多少钱？](https://okdata.online/zh/answers/competitor-accounts-tracking-cost/)
 - [把一个博主的全部历史作品拉下来要多少钱？](https://okdata.online/zh/answers/creator-post-history-backfill-cost/)
-- [扣子（Coze）或 Dify 工作流里，怎么不用 Cookie 拿到抖音、小红书数据？](https://okdata.online/zh/answers/coze-dify-douyin-xiaohongshu-data/)
-- [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 
 ## 资料来源
 

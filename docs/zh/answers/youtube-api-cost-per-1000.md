@@ -18,7 +18,7 @@
 
 okdata 的每 1000 条按整次调用向上取整：频道视频每页 30 条，1000 条要 34 次。官方一列来自谷歌的 [Quota Calculator](https://developers.google.com/youtube/data/determine_quota_cost) 和 [commentThreads.list 文档](https://developers.google.com/youtube/data/reference/rest/v3/commentThreads/list)，2026 年 12 月 18 日读取。谷歌不卖额外配额，所以超过每日上限以后不是“更贵”，而是当天用不了，要等第二天，或者去走配额审核。
 
-已经知道视频 ID、只要播放量点赞这些数据的话，官方 `videos.list` 更划算：一次最多 50 个 ID，只扣 1 个单位。okdata 的[视频详情](/zh/apis/youtube/videos/get/)每次 $0.0025，1000 条视频是 $2.50。
+已经知道视频 ID、只要播放量点赞这些数据的话，官方 `videos.list` 更划算：一次最多 50 个 ID，只扣 1 个单位。okdata 的[视频详情](/zh/apis/youtube/videos/get/)每次 $0.005，1000 条视频是 $5.00。
 
 ## 其他几类服务怎么计费
 
@@ -62,7 +62,7 @@ curl -G "https://api.okdata.online/v1/youtube/list/video_comments" \
 - [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/) `youtube.videos.search`：$0.005/次 · 每页约 20 条视频
 - [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/) `youtube.channels.videos.list`：$0.0025/次 · 每页约 30 条视频
 - [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 
 ## 更多YouTube内容
 
@@ -79,6 +79,7 @@ curl -G "https://api.okdata.online/v1/youtube/list/video_comments" \
 - [评论接口](https://okdata.online/zh/roles/posts-comments-list/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

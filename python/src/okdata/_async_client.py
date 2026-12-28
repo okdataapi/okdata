@@ -13,7 +13,7 @@ from ._generated._async import AsyncEndpoints
 from ._paging import AsyncItemPager, AsyncPager, _Budget
 from ._request import warn_if_max_price
 from ._result import to_result
-from ._transport import Send, send_async
+from ._transport import DEFAULT_TIMEOUT, Send, send_async
 from ._types import Price, Result, View
 
 
@@ -47,7 +47,7 @@ class AsyncOkData(AsyncEndpoints):
         api_key: Optional[str] = None,
         *,
         base_url: Optional[str] = None,
-        timeout: float = 65.0,
+        timeout: float = DEFAULT_TIMEOUT,
         max_retries: int = 2,
         retry_base_delay: float = 0.5,
         max_retry_delay: float = 20.0,
@@ -84,7 +84,7 @@ class AsyncOkData(AsyncEndpoints):
             await self._http.aclose()
 
     async def _call(self, endpoint_id: str, params: Mapping[str, Any], *, idempotency_key: Optional[str] = None, timeout: Optional[float] = None) -> Result:
-        req = call_request(endpoint_id, params, idempotency_key, timeout)
+        req = call_request(endpoint_id, params, idempotency_key, timeout, self._cfg.timeout)
         return to_result(await send_async(self._cfg, self._http, self._sleep, req), req.idempotency_key)
 
     async def call(self, endpoint_id: str, params: Optional[Mapping[str, Any]] = None, *, idempotency_key: Optional[str] = None,

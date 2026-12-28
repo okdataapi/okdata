@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/xiaohongshu-note-search-api-price/
 
 > What Xiaohongshu (RedNote) notes and comments cost through an API: per call, per 1,000 and for 10,000, with real page sizes and what Xiaohongshu's own open platform does not offer.
 
-**Short answer: **On okdata, Xiaohongshu note search is $0.045 a call for a page of up to 20 notes, so 1,000 notes cost from $2.25 at full pages; in our run on 18 December 2026 the first two pages held 9 and 19 notes, about $3.21 per 1,000. Comments are $0.045 a page of about 10, $4.50 per 1,000, and Xiaohongshu's own open platform offers no notes or comments API to outside developers. The price is the same for every sort order.
+**Short answer: **On okdata, Xiaohongshu note search is $0.045 a call for a page of up to 20 notes, so 1,000 notes cost from $2.25 at full pages; in our run on 18 December 2026 the first two pages held 9 and 19 notes, about $3.21 per 1,000. Comments are $0.06 a page of about 10, $6.00 per 1,000, and Xiaohongshu's own open platform offers no notes or comments API to outside developers. The price is the same for every sort order.
 
 [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) costs $0.045 per call. A call is one page of results, up to 20 notes, each with title, text, images, likes, saves, comment count and the author. Overseas teams usually meet it as RedNote; the data is the same.
 
@@ -13,7 +13,7 @@ Canonical page: https://okdata.online/answers/xiaohongshu-note-search-api-price/
 | Job | Xiaohongshu's own API | okdata per call | Items per call (our run, 18 Dec 2026) | okdata per 1,000 |
 |---|---|---|---|---|
 | Notes from a keyword search | None: the open platform serves shops and their software vendors (orders, products, logistics) | $0.045 | 9, then 19 ("防晒霜 推荐") | about $3.21; $2.25 at full pages |
-| Comments on one note | None for outside developers | $0.045 | 10 (a note with 83 comments) | $4.50 |
+| Comments on one note | None for outside developers | $0.06 | 10 (a note with 83 comments) | $6.00 |
 | One creator's notes | None | $0.035 | not run | $1.75 at full pages |
 
 Search pages can come back short: our first page held 9 notes and the second 19, so a budget built on full pages of 20 is the floor, not the estimate. For 10,000 notes, plan on 500 to 1,100 calls, $22.50 to $49.50. Comments are the expensive part of Xiaohongshu work: 1,000 comments cost as much as 2,000 notes at full pages. What the official platform does offer, and who may join it, is on the [open platform page](/answers/xiaohongshu-open-platform-api/); the short answer for notes is on [whether Xiaohongshu has an official API](/answers/xiaohongshu-official-api/).
@@ -39,7 +39,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 
 ## The rest of the Xiaohongshu set
 
-Full note text and every image: [note detail](/apis/xiaohongshu/notes/get/), $0.045 per note. Comments: [note comments](/apis/xiaohongshu/notes/comments/list/), $0.045 per page of about 10. Creator profiles and trending searches are on the [Xiaohongshu API page](/apis/xiaohongshu/). A new key comes with $0.20 of trial credit, enough for a few search pages.
+Full note text and every image: [note detail](/apis/xiaohongshu/notes/get/), $0.045 per note. Comments: [note comments](/apis/xiaohongshu/notes/comments/list/), $0.06 per page of about 10. Creator profiles and trending searches are on the [Xiaohongshu API page](/apis/xiaohongshu/). A new key comes with $0.20 of trial credit, enough for a few search pages.
 
 ## Spending less
 
@@ -50,7 +50,7 @@ Full note text and every image: [note detail](/apis/xiaohongshu/notes/get/), $0.
 ## Endpoints used
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`: $0.045 per call
 - [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) `xiaohongshu.users.notes.list`: $0.035 per call · about 20 notes per page
 
@@ -61,15 +61,15 @@ Full note text and every image: [note detail](/apis/xiaohongshu/notes/get/), $0.
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
 - [What does the Xiaohongshu (RedNote) Open Platform API offer, who can apply, and what does it cost?](https://okdata.online/answers/xiaohongshu-open-platform-api/)
 - [Is there a Xiaohongshu MCP server that doesn't need a QR code login?](https://okdata.online/answers/xiaohongshu-mcp-qr-login-expires/)
-- [On Xiaohongshu (RedNote), are saves or likes the better sign that people want to buy?](https://okdata.online/answers/xiaohongshu-saves-vs-likes-purchase-intent/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

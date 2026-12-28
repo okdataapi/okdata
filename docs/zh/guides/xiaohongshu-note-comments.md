@@ -4,7 +4,7 @@
 
 > 按关键词搜小红书笔记，留下讨论最多的几篇，再把它们的评论一页页拉进一张 CSV：用到的两个接口、关键参数、Python 代码和花费。
 
-两个接口：先用小红书笔记搜索，再对留下的每篇笔记调小红书笔记评论。下面的示例一共 7 次调用，花费 $0.315；请求到了平台的调用，返回为空、查不到或出错也照常计费。
+两个接口：先用小红书笔记搜索，再对留下的每篇笔记调小红书笔记评论。下面的示例一共 7 次调用，花费 $0.405；请求到了平台的调用，返回为空、查不到或出错也照常计费。
 
 更新于 2026-11-12
 
@@ -35,7 +35,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 
 ### 第二步：一页页读评论
 
-把笔记 `id` 传给[小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)。一次调用返回约 10 条一级评论，每次 $0.045。每条有 `text`、`author`（昵称和 ID）、`likes`、`replies`（下面有几条回复）、`published_at` 和 `ip_location`。这些都是一级评论，所以 `parent_id` 为 null。要下一页，就把 `page.next_cursor` 原样作为 `cursor` 传回去；`page.has_more` 为 `false` 时说明到底了。
+把笔记 `id` 传给[小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)。一次调用返回约 10 条一级评论，每次 $0.06。每条有 `text`、`author`（昵称和 ID）、`likes`、`replies`（下面有几条回复）、`published_at` 和 `ip_location`。这些都是一级评论，所以 `parent_id` 为 null。要下一页，就把 `page.next_cursor` 原样作为 `cursor` 传回去；`page.has_more` 为 `false` 时说明到底了。
 
 ```bash
 curl -G "https://api.okdata.online/v1/xiaohongshu/list/note_comments" \
@@ -86,7 +86,7 @@ with open("xhs_comments.csv", "w", newline="", encoding="utf-8-sig") as f:
             cursor = body["page"]["next_cursor"]
 ```
 
-想覆盖更多笔记、读得更深，就调大 `NOTES` 和 `MAX_PAGES`。10 篇笔记各读 5 页是 50 次评论调用，在搜索之外再花 $2.25。按每 1000 条评论算，大约 $4.50。
+想覆盖更多笔记、读得更深，就调大 `NOTES` 和 `MAX_PAGES`。10 篇笔记各读 5 页是 50 次评论调用，在搜索之外再花 $3.00。按每 1000 条评论算，大约 $6.00。
 
 ## 注意事项
 
@@ -106,8 +106,8 @@ with open("xhs_comments.csv", "w", newline="", encoding="utf-8-sig") as f:
 | 接口 | 调用次数 | 单价 | 小计 |
 |---|---|---|---|
 | [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) | 1 | $0.045 | $0.045 |
-| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) | 6 | $0.045 | $0.27 |
-| 合计 | 7 |  | $0.315 |
+| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) | 6 | $0.06 | $0.36 |
+| 合计 | 7 |  | $0.405 |
 
 按本页生成时的价格计算。请求到了平台的调用，返回为空或出错也照常计费。
 
@@ -132,7 +132,7 @@ MCP：`https://api.okdata.online/mcp`
 ## 本指南用到的接口
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.search.notes`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.06/次 · 每页约 10 条评论
 
 ## 更多小红书内容
 
@@ -140,13 +140,13 @@ MCP：`https://api.okdata.online/mcp`
 - [小红书 API Python 教程：笔记、博主和评论（2026）](https://okdata.online/zh/guides/xiaohongshu-api-python/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
 - [小红书笔记搜索 API 多少钱？笔记和评论每 1,000 条怎么算](https://okdata.online/zh/answers/xiaohongshu-note-search-api-price/)
 - [小红书有没有官方 API 可以搜笔记、读评论？](https://okdata.online/zh/answers/xiaohongshu-official-api/)
-- [小红书开放平台有哪些接口？谁能申请？保证金和限流是多少？](https://okdata.online/zh/answers/xiaohongshu-open-platform-api/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
-- [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)

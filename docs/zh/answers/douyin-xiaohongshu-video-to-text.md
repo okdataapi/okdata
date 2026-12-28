@@ -52,7 +52,7 @@ import os, requests
 API, H = "https://api.okdata.online", {"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"}
 
 def call(path, **params):
-    return requests.get(API + path, headers=H, params=params, timeout=180).json()
+    return requests.get(API + path, headers=H, params=params, timeout=330).json()
 
 found = call("/v1/douyin/search/videos", query="羽绒服怎么选")
 for v in found["data"]["items"][:5]:
@@ -67,7 +67,7 @@ for v in found["data"]["items"][:5]:
 
 小红书把路径换成 `/v1/xiaohongshu/get/video_transcript`，ID 用视频笔记的 ID（先用[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)找到）。
 
-转写一条要等十几到几十秒，`timeout` 要放宽；视频多的话开几个线程并发。
+转写一条一般要等十几到几十秒，慢的时候接近 5 分钟，`timeout` 设 330 秒，别比这个短；视频多的话开几个线程并发。
 
 ## 交给 AI
 
@@ -111,13 +111,13 @@ for v in found["data"]["items"][:5]:
 - [小红书 API Python 教程：笔记、博主和评论（2026）](https://okdata.online/zh/guides/xiaohongshu-api-python/)
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 - [view=compact 和 fields= 是做什么的，会影响价格吗？](https://okdata.online/zh/answers/api-view-fields-params/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
 - [通过 API 拿 1000 条 X、TikTok、微博或小红书的帖子要多少钱？](https://okdata.online/zh/answers/social-media-posts-cost-per-1000/)
-- [能不能给 ChatGPT 接上抖音、小红书的数据？](https://okdata.online/zh/answers/chatgpt-douyin-xiaohongshu-data/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 
 ## 资料来源
 

@@ -6,14 +6,14 @@
 
 - **接口**：`GET /v1/douyin/live/streamers/metrics`
 - **ID**：`douyin.live.streamers.metrics`
-- **价格**：$0.045/次
+- **价格**：$0.06/次
 - **返回**：一个 LiveStreamer 对象（`data.item`）
 - **状态**：预览
 - **适合**：找博主
 
 ## 价格
 
-每次调用 $0.045，返回一个结果。查 1,000 次共 $45.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一个结果。查 1,000 次共 $60.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -176,9 +176,9 @@ console.log('cost: $' + body.meta.billing.amount);
     "capability": "douyin.live.streamers.metrics",
     "result_status": "complete",
     "billing": {
-      "amount": "0.045",
+      "amount": "0.06",
       "currency": "USD",
-      "balance_after": "9.955"
+      "balance_after": "9.94"
     },
     "unavailable": {},
     "cached": false,
@@ -190,13 +190,13 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 错误
 
-所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费；这个接口的 not_found 至少收 $0.045。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
+所有错误同一种结构：code、request_id、message 和 message_zh（每个 code 一句固定的话）、charged、retry、retry_after_seconds、param 和 docs_url，具体问题写在 problems 里。请求到了平台的调用出错（查不到、平台失败或超时）时，按这个接口的价格计一次费，charged 为 true，并给出 amount；参数错误这类还没请求到平台的错误不扣费；这个接口的 not_found 至少收 $0.06。只有 settlement_unknown 的扣费结果要查询后才知道。完整列表：https://okdata.online/zh/docs/errors/
 
 ## 常见问题
 
 ### 抖音主播直播数据接口多少钱？
 
-每次调用 $0.045，返回一个结果。查 1,000 次共 $45.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.06，返回一个结果。查 1,000 次共 $60.00。请求到了平台的查询，查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 需要抖音账号、Cookie 或扫码登录吗？
 
@@ -241,7 +241,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音星图达人资料](https://okdata.online/zh/apis/douyin/xingtu/creators/get/)：$0.005/次
 - [抖音星图达人粉丝画像](https://okdata.online/zh/apis/douyin/xingtu/creators/audience/get/)：$0.005/次
 - [抖音星图达人传播数据](https://okdata.online/zh/apis/douyin/xingtu/creators/metrics/)：$0.005/次
-- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/)：$0.005/次 · 每页约 20 条视频
+- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/)：$0.009/次 · 每页约 20 条视频
 - [抖音星图达人内容热词](https://okdata.online/zh/apis/douyin/xingtu/creators/keywords/get/)：$0.0025/次
 - [抖音星图达人星图指数](https://okdata.online/zh/apis/douyin/xingtu/creators/scores/get/)：$0.009/次
 - [抖音星图达人内容分布](https://okdata.online/zh/apis/douyin/xingtu/creators/content_mix/get/)：$0.005/次
@@ -257,6 +257,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get/)：$0.005/次
 - [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending/)：$0.007/次 · 每页约 100 条结果
 - [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search/)：$0.045/次 · 每页约 10 条帖子
+- [抖音直播搜索](https://okdata.online/zh/apis/douyin/live/rooms/search/)：$0.075/次 · 每页约 10 条结果
 - [抖音视频转文字](https://okdata.online/zh/apis/douyin/videos/transcript/get/)：$0.06/次
 - [抖音图文作品图片取文字](https://okdata.online/zh/apis/douyin/notes/text/get/)：$0.009/次
 - [抖音视频画面文字](https://okdata.online/zh/apis/douyin/videos/screen_text/get/)：$0.016/次

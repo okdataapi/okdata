@@ -4,7 +4,7 @@
 
 > 千问 App 的官方介绍里没有接自己数据源的入口。千问办公桌面端能加自定义 MCP 连接器：把 okdata 接上一次，之后用大白话就能让它读抖音、小红书的内容和评论、公众号文章。步骤和一周花费。
 
-**简短回答：**要走千问办公（QwenWork）桌面端。在「扩展 → 连接器 → + 添加」里把 okdata 加成一个自定义 MCP 服务，只填一次地址和 key，以后直接说「看看竞品这周在抖音发了什么、评论区在吐槽什么」，它就自己去取数据。千问 App 的官方介绍里没有添加 MCP 或自定义连接器的说明，也没写能读抖音、小红书链接。okdata 按次付费、没有月费：抖音账号作品每页 $0.0025，小红书笔记搜索每页 $0.045，公众号历史文章每页 $0.022。盯 3 家竞品、三个平台的一次周扫描共 30 次调用，约 $0.5745。
+**简短回答：**要走千问办公（QwenWork）桌面端。在「扩展 → 连接器 → + 添加」里把 okdata 加成一个自定义 MCP 服务，只填一次地址和 key，以后直接说「看看竞品这周在抖音发了什么、评论区在吐槽什么」，它就自己去取数据。千问 App 的官方介绍里没有添加 MCP 或自定义连接器的说明，也没写能读抖音、小红书链接。okdata 按次付费、没有月费：抖音账号作品每页 $0.0025，小红书笔记搜索每页 $0.045，公众号历史文章每页 $0.028。盯 3 家竞品、三个平台的一次周扫描共 30 次调用，约 $0.6825。
 
 一个做国产猫粮的运营，写文案、改周报都在千问里。周一要交竞品周报：三家竞品这周在抖音发了什么，小红书上的用户怎么评价它们，公众号推了哪几篇。她想直接问千问。能不能问出来，要看千问拿不拿得到这三个平台的数据，而「千问」现在其实是好几个产品。
 
@@ -33,9 +33,9 @@
 |---|---|---|
 | 「这条抖音 https://v.douyin.com/… 评论区在说什么」 | [抖音视频详情](/zh/apis/douyin/videos/get/)（直接传分享链接），再翻[视频评论](/zh/apis/douyin/videos/comments/list/) | 详情每次 $0.0025，评论每页 $0.0025，约 20 条 |
 | 「抖音上最近都在怎么拍冻干猫粮」 | [抖音视频搜索](/zh/apis/douyin/videos/search/)，按最新排 | 每页 $0.022，约 7 条 |
-| 「这篇小红书 https://www.xiaohongshu.com/… 讲了啥，评论怎么说」 | [小红书笔记详情](/zh/apis/xiaohongshu/notes/get/)，再读[笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | 详情每次 $0.045，评论每页 $0.045，约 10 条 |
+| 「这篇小红书 https://www.xiaohongshu.com/… 讲了啥，评论怎么说」 | [小红书笔记详情](/zh/apis/xiaohongshu/notes/get/)，再读[笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | 详情每次 $0.045，评论每页 $0.06，约 10 条 |
 | 「小红书上这周大家怎么聊 XX 猫粮」 | [小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)，按最新排 | 每页 $0.045 |
-| 「XX 公众号最近发了什么，最新那篇讲了啥」 | [公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)，不用扫码登录，再取[文章全文](/zh/apis/wechat_mp/articles/get/) | 列表每页 $0.022，全文每篇 $0.022 |
+| 「XX 公众号最近发了什么，最新那篇讲了啥」 | [公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)，不用扫码登录，再取[文章全文](/zh/apis/wechat_mp/articles/get/) | 列表每页 $0.028，全文每篇 $0.022 |
 
 okdata 交给千问办公的工具里，`find`、`describe` 用来找接口、看参数和价格，`call` 才真正取数。每个接口单独标价，按次付费，没有月费。
 
@@ -48,11 +48,11 @@ okdata 交给千问办公的工具里，`find`、`describe` 用来找接口、�
 | 抖音：3 个竞品号各取最新一页[作品](/zh/apis/douyin/users/videos/list/)，每页约 20 条 | 3 | $0.0075 |
 | 抖音：每家点赞最高的 2 条视频，各读 2 页评论 | 12 | $0.03 |
 | 小红书：按 3 个品牌名各搜一页最新笔记 | 3 | $0.135 |
-| 小红书：每家点赞最高的 2 篇笔记，各读 1 页评论 | 6 | $0.27 |
-| 公众号：3 个号各取最新一页文章，每页约 10 篇 | 3 | $0.066 |
+| 小红书：每家点赞最高的 2 篇笔记，各读 1 页评论 | 6 | $0.36 |
+| 公众号：3 个号各取最新一页文章，每页约 10 篇 | 3 | $0.084 |
 | 公众号：每家最新 1 篇读全文 | 3 | $0.066 |
-| 每周合计 | 30 | $0.5745 |
-| 一个月按 4 周 | 120 | $2.298 |
+| 每周合计 | 30 | $0.6825 |
+| 一个月按 4 周 | 120 | $2.73 |
 
 按现在的标价，抖音那 15 次调用加起来才 $0.0375。想多看评论，先加抖音的页数最划算。这张表只算 okdata 的数据费，千问办公跑任务扣的是它自己的积分，两边分开算。
 
@@ -154,8 +154,8 @@ print(len(lines), "行，已存 竞品周报素材.txt")
 - [抖音账号作品列表](https://okdata.online/zh/apis/douyin/users/videos/list/) `douyin.users.videos.list`：$0.0025/次 · 每页约 20 条视频
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`：$0.022/次
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [抖音视频详情](https://okdata.online/zh/apis/douyin/videos/get/) `douyin.videos.get`：$0.0025/次

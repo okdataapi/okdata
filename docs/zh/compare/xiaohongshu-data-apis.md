@@ -4,7 +4,7 @@
 
 > 小红书笔记、评论、博主数据 API 怎么选：小红书开放平台和聚光、蒲公英，第三方数据服务，开源爬虫和 MCP，会员制数据平台，4 类方案的数据范围、计费、登录要求和风险对比。
 
-要读别人的小红书笔记、评论和博主数据，可以用 okdata：笔记搜索每页约 20 篇 $0.045，评论每页约 10 条 $0.045，不需要小红书账号；请求到了平台的调用，返回为空、查不到或出错也照常计费。官方渠道读不到这些：小红书开放平台只做电商，聚光和蒲公英的 API 只给广告主看自己的投放和合作笔记。其余选择是第三方数据服务、要登录账号的开源爬虫和 MCP，以及按月买会员的数据平台；官方部分核对于 2026-11-12。
+要读别人的小红书笔记、评论和博主数据，可以用 okdata：笔记搜索每页约 20 篇 $0.045，评论每页约 10 条 $0.06，不需要小红书账号；请求到了平台的调用，返回为空、查不到或出错也照常计费。官方渠道读不到这些：小红书开放平台只做电商，聚光和蒲公英的 API 只给广告主看自己的投放和合作笔记。其余选择是第三方数据服务、要登录账号的开源爬虫和 MCP，以及按月买会员的数据平台；官方部分核对于 2026-11-12。
 
 更新于 2026-11-12 · 其他方案核对于 2026-11-12
 
@@ -16,7 +16,7 @@ okdata 是按次计费的数据 API，一个 key 就能用，不需要小红书�
 
 - [笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/)：按关键词搜公开笔记，每页约 20 篇，$0.045。
 - [笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/)：全文、全部图片和点赞、收藏、评论数，每次 $0.045；视频笔记用[视频笔记详情](https://okdata.online/zh/apis/xiaohongshu/videos/get/)拿视频地址和字幕，每次 $0.06。
-- [笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)：一级评论和回复，带 IP 属地，每页约 10 条 $0.045，1,000 条约 $4.50。
+- [笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)：一级评论和回复，带 IP 属地，每页约 10 条 $0.06，1,000 条约 $6.00。
 - [博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/)每次 $0.022，[博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/)每页 $0.035。
 - 另有账号搜索、热点话题、蒲公英达人资料和报价、商城商品和评价等接口，价格写在各自页面上。
 
@@ -30,7 +30,7 @@ okdata 是按次计费的数据 API，一个 key 就能用，不需要小红书�
 |---|---|---|---|---|---|
 | 小红书开放平台（官方） | 店铺的商品、订单、售后、库存、物流、财务；没有笔记搜索和评论接口 | 文档未写接口费用 | 企业资质，店铺授权；个人和个体店铺不行 | 合规；只管电商经营 | 小红书商家和电商服务商 |
 | 聚光、蒲公英开放 API（官方） | 广告主自己的投放报表；广告素材笔记的评论（白名单）；蒲公英合作笔记的投后数据，只有评论数没有评论内容 | 未公开 | 要聚光推广资质；蒲公英应用要近 1 年累计消耗 500 万 | 只能看自己投的、合作过的笔记 | 品牌方和代理商看投放效果 |
-| okdata | 笔记搜索和详情、视频地址和字幕、评论和回复（带 IP 属地）、博主信息和笔记列表、账号搜索、热点话题、蒲公英达人资料和报价、商城商品和评价 | 搜索每页 $0.045，评论每页 $0.045；送 $0.20 | 一个 key，不需要小红书账号 | 只读；请求到了平台的空结果和出错也计费；浏览量拿不到 | 在代码或 AI Agent 里读公开数据 |
+| okdata | 笔记搜索和详情、视频地址和字幕、评论和回复（带 IP 属地）、博主信息和笔记列表、账号搜索、热点话题、蒲公英达人资料和报价、商城商品和评价 | 搜索每页 $0.045，评论每页 $0.06；送 $0.20 | 一个 key，不需要小红书账号 | 只读；请求到了平台的空结果和出错也计费；浏览量拿不到 | 在代码或 AI Agent 里读公开数据 |
 | 其他第三方数据服务 | 笔记搜索、详情、评论、博主信息，常常还覆盖别的平台 | 按次或按页；有的公开价格，有的注册后才能看 | 服务商的 key | 失败、空结果、笔记不存在时扣不扣费，各家规则不同 | 要接进代码、量大的开发者 |
 | 通用采集工具（无代码爬虫平台） | 搜索、笔记详情、评论，导出 JSON、CSV | 按结果条数或运行量计费 | 有的不用登录，有的要 Cookie | 爬虫多由第三方开发者维护，页面一改可能失效 | 偶尔导一批数据、不想写代码 |
 | 开源爬虫 | 关键词搜索、笔记、二级评论、博主主页 | 免费，自己出机器和代理 | 扫码、手机验证码或 Cookie 登录 | 有的许可证只允许学习研究、禁止商用；登录和签名失效要自己修 | 学习、研究、小规模一次性任务 |
@@ -103,7 +103,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 
 ### 小红书评论接口一般多少钱？
 
-在 okdata，评论每页约 10 条 $0.045，1,000 条约 $4.50，请求到了平台的空结果和出错也照常计费。别的第三方数据服务按次、按页或按条计费，有的价格要注册后才能看；比价时把空结果和不存在的笔记怎么计费一起算进去。
+在 okdata，评论每页约 10 条 $0.06，1,000 条约 $6.00，请求到了平台的空结果和出错也照常计费。别的第三方数据服务按次、按页或按条计费，有的价格要注册后才能看；比价时把空结果和不存在的笔记怎么计费一起算进去。
 
 ### 不登录小红书能拿到笔记和评论吗？
 
@@ -121,7 +121,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.search.notes`：$0.045/次 · 每页约 20 篇笔记
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) `xiaohongshu.get.note`：$0.045/次
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.06/次 · 每页约 10 条评论
 - [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/) `xiaohongshu.get.user`：$0.022/次
 - [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/) `xiaohongshu.list.user_notes`：$0.035/次 · 每页约 20 篇笔记
 - [小红书视频笔记详情（视频地址）](https://okdata.online/zh/apis/xiaohongshu/videos/get/) `xiaohongshu.get.video`：$0.06/次
@@ -133,15 +133,15 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
 - [小红书笔记搜索 API 多少钱？笔记和评论每 1,000 条怎么算](https://okdata.online/zh/answers/xiaohongshu-note-search-api-price/)
 - [有没有不用扫码登录的小红书 MCP？](https://okdata.online/zh/answers/xiaohongshu-mcp-qr-login-expires/)
+- [小红书用户 ID 和小红书号有什么区别，接口要哪个？](https://okdata.online/zh/answers/xiaohongshu-user-id-vs-red-id/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
-- [小红书有没有官方 API 可以搜笔记、读评论？](https://okdata.online/zh/answers/xiaohongshu-official-api/)
-- [小红书开放平台有哪些接口？谁能申请？保证金和限流是多少？](https://okdata.online/zh/answers/xiaohongshu-open-platform-api/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
-- [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 
 ## 资料来源
 
@@ -156,6 +156,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 
 ## 其他对比
 
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/x-twitter-data-apis/)

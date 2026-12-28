@@ -27,8 +27,8 @@
 | 抖音搜索 2 页 | 2 | $0.044 |
 | 小红书搜索 2 页 | 2 | $0.09 |
 | 抖音评论，5 条视频各 2 页 | 10 | $0.025 |
-| 小红书评论，5 篇笔记各 2 页 | 10 | $0.45 |
-| 合计 | 24 | $0.609 |
+| 小红书评论，5 篇笔记各 2 页 | 10 | $0.60 |
+| 合计 | 24 | $0.759 |
 
 ## 怎么接
 
@@ -70,7 +70,7 @@ print(top["title"], len(comments), "条评论")
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [B站视频评论](https://okdata.online/zh/apis/bilibili/videos/comments/list/) `bilibili.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [微博搜索](https://okdata.online/zh/apis/weibo/posts/search/) `weibo.posts.search`：$0.0025/次 · 每页约 10 条帖子
 

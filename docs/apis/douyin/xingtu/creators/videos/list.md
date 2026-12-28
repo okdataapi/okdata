@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/douyin/xingtu/creators/videos/list/
 
 - **Endpoint**: `GET /v1/douyin/list/xingtu_creator_videos`
 - **ID**: `douyin.list.xingtu_creator_videos`
-- **Price**: $0.005 per call · about 20 videos per page
+- **Price**: $0.009 per call · about 20 videos per page
 - **Returns**: a page of about 20 videos (`data.items`, XingtuCreatorPost objects)
 - **Status**: preview
 - **Good for**: Creator discovery, Content research
 
 ## Price
 
-One call costs $0.005 and returns one page of about 20 videos. Collecting 1,000 videos takes about 50 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.009 and returns one page of about 20 videos. Collecting 1,000 videos takes about 50 calls, $0.45 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -144,9 +144,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "douyin.list.xingtu_creator_videos",
     "result_status": "complete",
     "billing": {
-      "amount": "0.005",
+      "amount": "0.009",
       "currency": "USD",
-      "balance_after": "9.995"
+      "balance_after": "9.991"
     },
     "unavailable": {},
     "cached": false,
@@ -164,11 +164,11 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the Douyin Xingtu creator videos API cost?
 
-One call costs $0.005 and returns one page of about 20 videos. Collecting 1,000 videos takes about 50 calls, $0.25 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
+One call costs $0.009 and returns one page of about 20 videos. Collecting 1,000 videos takes about 50 calls, $0.45 in total. Each page is a separate call. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before reaching the platform are free.
 
 ### How do I get the next page?
 
-Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.005.
+Pass page.next_cursor from the response back as the cursor parameter. When page.has_more is false there is nothing left. Every page is its own call at $0.009.
 
 ### Do I need a Douyin account, cookies or a QR login?
 
@@ -227,8 +227,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin live room](https://okdata.online/apis/douyin/live/rooms/get/): $0.0025 per call
 - [Douyin account live status](https://okdata.online/apis/douyin/live/users/get/): $0.005 per call
 - [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/): $0.007 per call · about 100 results per page
-- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/): $0.045 per call
+- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/): $0.06 per call
 - [Douyin image post search](https://okdata.online/apis/douyin/image_posts/search/): $0.045 per call · about 10 posts per page
+- [Douyin live search](https://okdata.online/apis/douyin/live/rooms/search/): $0.075 per call · about 10 results per page
 - [Douyin video transcript](https://okdata.online/apis/douyin/videos/transcript/get/): $0.06 per call
 - [Douyin image post text](https://okdata.online/apis/douyin/notes/text/get/): $0.009 per call
 - [Douyin video on-screen text](https://okdata.online/apis/douyin/videos/screen_text/get/): $0.016 per call

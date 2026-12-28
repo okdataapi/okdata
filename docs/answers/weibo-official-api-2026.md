@@ -67,6 +67,7 @@ Then look up any author by the numeric `author.id` with account profile. Ten pag
 - [How do I get a Weibo user's follower count and profile from their UID?](https://okdata.online/answers/weibo-user-profile-by-uid/)
 - [How do I get IP location (IP属地) data from Weibo posts and Bilibili comments?](https://okdata.online/answers/weibo-bilibili-ip-location-data/)
 - [How do I collect Weibo posts on a topic for public-opinion analysis?](https://okdata.online/answers/weibo-public-opinion-dataset/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Weibo hot search: today’s list](https://okdata.online/tools/hot-search/weibo/)

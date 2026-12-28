@@ -55,6 +55,7 @@
 - [TikTok 账号开播状态](https://okdata.online/zh/apis/tiktok/live/users/get/) (`tiktok.live.users.get`): $0.0025/次
 - [Twitch 主播开播状态](https://okdata.online/zh/apis/twitch/live/users/get/) (`twitch.live.users.get`): $0.005/次
 - [视频号直播间详情](https://okdata.online/zh/apis/wechat_channels/live/rooms/get/) (`wechat_channels.live.rooms.get`): $0.022/次
+- [抖音直播搜索](https://okdata.online/zh/apis/douyin/live/rooms/search/) (`douyin.live.rooms.search`): $0.075/次 · 每页约 10 条结果
 - [拼多多直播间榜](https://okdata.online/zh/apis/pinduoduo/live/rooms/list/) (`pinduoduo.list.live_rooms`): $0.06/次 · 每页约 16 条结果
 - [TikTok 分类推荐直播间](https://okdata.online/zh/apis/tiktok/live/rooms/recommended/) (`tiktok.list.recommended_lives`): $0.0025/次 · 每页约 12 条结果
 - [Twitch 分类下的直播](https://okdata.online/zh/apis/twitch/categories/streams/list/) (`twitch.list.category_streams`): $0.0035/次 · 每页约 10 条结果
@@ -65,3 +66,6 @@
 - [YouTube 游戏正在直播](https://okdata.online/zh/apis/youtube/games/lives/list/) (`youtube.list.game_lives`): $0.06/次 · 每页约 50 条结果
 - [斗鱼分区直播间](https://okdata.online/zh/apis/douyu/categories/rooms/list/) (`douyu.list.category_rooms`): $0.19/次 · 每页约 100 条结果
 - [斗鱼直播间](https://okdata.online/zh/apis/douyu/live/rooms/get/) (`douyu.get.live_room`): $0.0025/次
+- [B站正在直播的直播间](https://okdata.online/zh/apis/bilibili/live/rooms/list/) (`bilibili.list.live_rooms`): $0.028/次 · 每页约 30 条结果
+- [微博正在直播的直播间](https://okdata.online/zh/apis/weibo/live/rooms/list/) (`weibo.list.live_rooms`): $0.06/次 · 每页约 50 条结果
+- [微博直播间](https://okdata.online/zh/apis/weibo/live/rooms/get/) (`weibo.get.live_room`): $0.035/次

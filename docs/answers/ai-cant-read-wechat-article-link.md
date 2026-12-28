@@ -55,7 +55,7 @@ A deleted article in the list returns `not_found` and is still charged as one ca
 
 - The body comes back as plain text. Images, charts and image captions are not included; if a post is mostly infographics, the text will be thin.
 - Articles removed by the author or by WeChat return `not_found`. Do not retry those.
-- Article detail returns the text, not the numbers: reads and likes are null there and the response says why. [Article stats](/apis/wechat_mp/articles/metrics/) takes the same link and returns reads, likes, 在看, shares, saves and comments for $0.035.
+- Article detail returns the text, not the numbers: reads and likes are null there and the response says why. [Article stats](/apis/wechat_mp/articles/metrics/) takes the same link and returns reads, likes, 在看, shares, saves and comments for $0.045.
 - For an account's whole back catalogue rather than single links, list it first with [Official Account article history](/apis/wechat_mp/accounts/articles/list/).
 - Only public articles. The text belongs to its author: summarise and cite, do not republish.
 
@@ -66,7 +66,7 @@ For a single article, copying the text into the chat is free and works every tim
 ## Endpoints used
 
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
 
 ## More about WeChat Official Accounts
 
@@ -78,12 +78,12 @@ For a single article, copying the text into the chat is free and works every tim
 - [How many fewer reads do the second and later articles in a WeChat push get?](https://okdata.online/answers/wechat-headline-vs-secondary-article-reads/)
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Post detail API](https://okdata.online/roles/posts-get/)
 
 ## Sources
 

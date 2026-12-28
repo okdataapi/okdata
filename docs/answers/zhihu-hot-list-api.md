@@ -48,6 +48,7 @@ A cron job calling once an hour and writing each board with a timestamp gives yo
 - [Zhihu API](https://okdata.online/apis/zhihu/)
 - [How do I export the answers to a Zhihu question, and can I get all of them?](https://okdata.online/answers/zhihu-question-answers-export/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Zhihu hot list: today’s list](https://okdata.online/tools/hot-search/zhihu/)
 

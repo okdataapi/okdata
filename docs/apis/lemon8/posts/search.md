@@ -206,3 +206,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Lemon8 post comments](https://okdata.online/apis/lemon8/posts/comments/list/): $0.005 per call · about 20 comments per page
 - [Lemon8 hot searches](https://okdata.online/apis/lemon8/trends/list/): $0.0025 per call · about 10 board entries per page
 - [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/): $0.0025 per call
+- [Lemon8 account](https://okdata.online/apis/lemon8/users/get/): $0.0025 per call

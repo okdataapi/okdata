@@ -203,3 +203,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Google Play 图书详情](https://okdata.online/zh/apis/google_play/books/get/)：$0.007/次
 - [Google Play 图书分类](https://okdata.online/zh/apis/google_play/books/categories/list/)：$0.007/次 · 每页约 70 条结果
 - [Google Play 分类图书](https://okdata.online/zh/apis/google_play/categories/books/list/)：$0.007/次 · 每页约 100 个商品
+- [Google Play 搜索联想词](https://okdata.online/zh/apis/google_play/suggestions/list/)：$0.016/次 · 每页约 5 条榜单

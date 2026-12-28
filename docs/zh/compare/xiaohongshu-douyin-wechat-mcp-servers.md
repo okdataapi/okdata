@@ -15,11 +15,11 @@ Claude、Cursor、豆包工作、WorkBuddy 自己都打不开小红书笔记、�
 okdata 是托管数据 MCP，地址 `https://api.okdata.online/mcp`，请求头里放 key 就能连，不需要小红书、抖音或微信账号。它有六个工具：
 
 - `find` 和 `describe`：按需求找接口、看参数和价格，免费，不需要 key。Agent 可以先查清楚再决定调不调。
-- `call`：调用接口，按接口价格收费，$0.00033 起。比如[小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/)每页 $0.045，[小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)每页 $0.045，[抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/)每页 $0.022，[抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/)每页 $0.0025，[公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)每页 $0.022，[公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)每篇 $0.022。
+- `call`：调用接口，按接口价格收费，$0.00033 起。比如[小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/)每页 $0.045，[小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)每页 $0.06，[抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/)每页 $0.022，[抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/)每页 $0.0025，[公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)每页 $0.028，[公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/)每篇 $0.022。
 - `collect_items`：替你连续翻一个列表接口，最多 1000 条，每页按接口价格收费，结果给 CSV 和 JSON lines 下载链接。
 - `read_more` 读被截断的长结果，`account` 查余额，都免费。
 
-一共 135 个平台、1248 个接口，含抖音、小红书、公众号和视频号。请求到了平台的调用，返回为空、查不到或出错也照常计费；参数错误这类还没请求平台就被拦下的不扣费。注册送 $0.20，最低充 15 美元，可刷卡、支付宝、微信支付。
+一共 143 个平台、1395 个接口，含抖音、小红书、公众号和视频号。请求到了平台的调用，返回为空、查不到或出错也照常计费；参数错误这类还没请求平台就被拦下的不扣费。注册送 $0.20，最低充 15 美元，可刷卡、支付宝、微信支付。
 
 ## 先看对比表
 
@@ -27,7 +27,7 @@ okdata 是托管数据 MCP，地址 `https://api.okdata.online/mcp`，请求头�
 
 | 方案 | 能读什么 | 怎么收费 | 登录 / Cookie | 风险和维护 | 适合谁 |
 |---|---|---|---|---|---|
-| okdata（托管数据 MCP） | 135 个平台、1248 个接口，含抖音、小红书、公众号和视频号 | 按次，`find`、`describe` 免费，`call` $0.00033 起；送 $0.20 | 不需要平台账号，一个 key | 只读，不能发帖评论；请求到了平台的空结果和出错也计费 | 要在 Agent 里读三个平台公开数据、不想管登录的人 |
+| okdata（托管数据 MCP） | 143 个平台、1395 个接口，含抖音、小红书、公众号和视频号 | 按次，`find`、`describe` 免费，`call` $0.00033 起；送 $0.20 | 不需要平台账号，一个 key | 只读，不能发帖评论；请求到了平台的空结果和出错也计费 | 要在 Agent 里读三个平台公开数据、不想管登录的人 |
 | 其他托管数据 MCP | 多个平台的公开数据，覆盖和工具数各家不同 | 按次；有的公开价格，有的登录后才能看 | 服务商的 key 或 OAuth | 失败、空结果扣不扣费各家规则不同 | 要多平台、按次付费的人 |
 | 开源 MCP：小红书方向（自部署） | 搜索、笔记详情、评论、博主主页、首页推荐；有的还能发笔记、评论、点赞、收藏 | 免费，自己出机器 | 扫码登录自己的小红书账号；有的要求同一账号不能同时在别的网页端登录 | 后果算在登录的账号上 | 想让 Agent 替自己运营小红书账号的人 |
 | 开源 MCP：抖音方向（自部署） | 按链接或账号读作品、作者、评论和回复，无水印下载，转文字；有的只做链接解析和文案提取 | 免费，自己出机器；转文字有时要付费的语音识别服务 | 有的用无头浏览器生成访客身份，不用 Cookie；访客拿不到抖音搜索结果和话题作品 | 要自己跑 Docker；导入登录 Cookie 能看更多，但不排除封号；有的项目已归档 | 能自己部署、主要按链接读抖音的人 |
@@ -131,10 +131,10 @@ claude mcp add --transport http --scope user okdata https://api.okdata.online/mc
 ## 提到的接口
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.search.notes`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.06/次 · 每页约 10 条评论
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.search.videos`：$0.022/次 · 每页约 7 条视频
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.list.video_comments`：$0.0025/次 · 每页约 20 条评论
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.get.article`：$0.022/次
 
 ## 更多小红书内容
@@ -168,6 +168,7 @@ claude mcp add --transport http --scope user okdata https://api.okdata.online/mc
 
 ## 其他对比
 
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [TikTok 数据接口怎么选：官方 Research API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/tiktok-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [X（推特）数据接口怎么选：官方按量付费 API、自己爬、第三方按次付费接口（2026）](https://okdata.online/zh/compare/x-twitter-data-apis/)

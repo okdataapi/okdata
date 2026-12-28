@@ -4,6 +4,7 @@
 
 The ways to get social media data side by side: official platform APIs, scraping it yourself and pay-per-call data APIs. Each file is a copy of a page under https://okdata.online/compare/, which is updated first. [中文](../zh/compare/README.md)
 
+- [Chinese social media data APIs: how to choose the best one (2026)](chinese-social-media-data-apis.md): Douyin, Xiaohongshu, WeChat, Weibo, Bilibili, Kuaishou, Zhihu: five checks before you pick a Chinese social media data API, and one keyword searched on nine platforms.
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](tiktok-data-apis.md): Ways to get public TikTok data in 2026: TikTok's Research, Display and Commercial Content APIs, scraping and pay-per-call APIs, compared on who may use them, freshness, cost and terms.
 - [Official platform APIs vs third-party data APIs (2026)](official-apis-vs-data-apis.md): X, YouTube, TikTok, Douyin and WeChat each have an official API. What each one gives you, who can get access, its limits and price, and when a third-party data API fits better.
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](x-twitter-data-apis.md): Ways to get public X (Twitter) data in 2026: X's own pay-per-use API, scraping and third-party pay-per-call APIs, compared on cost per 1,000 posts, search depth, terms and upkeep.

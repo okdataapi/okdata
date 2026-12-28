@@ -58,7 +58,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [DeepSeek answer](https://okdata.online/apis/ai_search/deepseek/answers/get/) (`ai_search.deepseek.answers.get`): $0.035 per call
 - [Kimi answer](https://okdata.online/apis/ai_search/kimi/answers/get/) (`ai_search.kimi.answers.get`): $0.028 per call
 - [Yuanbao answer](https://okdata.online/apis/ai_search/yuanbao/answers/get/) (`ai_search.yuanbao.answers.get`): $0.028 per call
-- [Qwen answer](https://okdata.online/apis/ai_search/qwen/answers/get/) (`ai_search.qwen.answers.get`): $0.028 per call
 - [Baidu AI answer](https://okdata.online/apis/ai_search/baidu/answers/get/) (`ai_search.baidu.answers.get`): $0.028 per call
 - [Google web search](https://okdata.online/apis/google/search/) (`google.search`): $0.012 per call
 - [Google Videos search](https://okdata.online/apis/google/videos/search/) (`google.videos.search`): $0.012 per call
@@ -75,3 +74,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Google AI Overview for a search](https://okdata.online/apis/ai_search/google_ai_overview/answers/get/) (`ai_search.get.google_ai_overview`): $0.0025 per call
 - [Bing web search](https://okdata.online/apis/bing/search/) (`bing.search.results`): $0.0025 per call
 - [DuckDuckGo web search](https://okdata.online/apis/duckduckgo/search/) (`duckduckgo.search.results`): $0.0025 per call
+- [Facebook Answers page](https://okdata.online/apis/facebook/answers/get/) (`facebook.get.answer`): $0.005 per call

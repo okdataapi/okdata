@@ -205,3 +205,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [红果社区帖子评论](https://okdata.online/zh/apis/hongguo/community/posts/comments/list/)：$0.035/次 · 每页约 10 条评论
 - [红果短剧评论回复](https://okdata.online/zh/apis/hongguo/comments/replies/list/)：$0.016/次 · 每页约 20 条评论
 - [红果短剧演员作品](https://okdata.online/zh/apis/hongguo/performers/series/list/)：$0.016/次 · 每页约 70 条结果
+- [红果短剧榜单](https://okdata.online/zh/apis/hongguo/series/trending/)：$0.016/次 · 每页约 20 条结果
+- [红果短剧详情](https://okdata.online/zh/apis/hongguo/series/get/)：$0.0035/次
+- [红果短剧搜索联想词](https://okdata.online/zh/apis/hongguo/keywords/related/)：$0.0035/次 · 每页约 10 条结果

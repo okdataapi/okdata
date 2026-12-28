@@ -72,6 +72,7 @@
 - [海外品牌怎么查自己的商品在淘宝、1688、抖音电商和闲鱼上卖多少钱？](https://okdata.online/zh/answers/brand-price-check-china-marketplaces/)
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
 - [商品搜索接口](https://okdata.online/zh/roles/products-search/)
+- [闲鱼热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/xianyu/)
 
 ## 资料来源
 

@@ -1,6 +1,6 @@
 # 豆包回答 API
 
-> 豆包对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答一般要 1 到 3 分钟，最长约 5 分钟。
+> 豆包对一个问题的回答，每次现问、开着联网搜索：完整回答在 ai_overview（Markdown），回答引用的网页在 organic（标题、链接、摘要，有的还带来源和日期），还有它建议的追问（related_questions）和它实际搜的词（related_searches）。用来看 AI 回答里有没有、怎么提到一个品牌或产品（GEO）。一次回答一般要 1 到 3 分钟，最长约 5 分钟。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不重新提问。
 
 网页版：https://okdata.online/zh/apis/ai_search/doubao/answers/get/
 
@@ -62,7 +62,7 @@ resp = requests.get(
     "https://api.okdata.online/v1/ai_search/doubao/answers/get",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "露营装备推荐"},
-    timeout=60,
+    timeout=330,
 )
 body = resp.json()
 if body["code"] != "ok":
@@ -200,7 +200,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [DeepSeek 回答](https://okdata.online/zh/apis/ai_search/deepseek/answers/get/)：$0.035/次
 - [Kimi 回答](https://okdata.online/zh/apis/ai_search/kimi/answers/get/)：$0.028/次
 - [元宝回答](https://okdata.online/zh/apis/ai_search/yuanbao/answers/get/)：$0.028/次
-- [千问回答](https://okdata.online/zh/apis/ai_search/qwen/answers/get/)：$0.028/次
 - [千问推荐商品](https://okdata.online/zh/apis/ai_search/qwen/products/list/)：$0.06/次
 - [豆包推荐商品](https://okdata.online/zh/apis/ai_search/doubao/products/list/)：$0.06/次
 - [百度 AI 回答](https://okdata.online/zh/apis/ai_search/baidu/answers/get/)：$0.028/次

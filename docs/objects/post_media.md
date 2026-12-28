@@ -42,3 +42,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [RedNote image note files](https://okdata.online/apis/xiaohongshu/notes/media/get/) (`xiaohongshu.get.note_media`): $0.06 per call
 - [RedNote video note files](https://okdata.online/apis/xiaohongshu/videos/media/get/) (`xiaohongshu.get.video_media`): $0.06 per call
 - [WeChat Channels video file](https://okdata.online/apis/wechat_channels/videos/media/get/) (`wechat_channels.get.video_media`): $0.022 per call
+- [Xigua Video files](https://okdata.online/apis/xigua/videos/media/get/) (`xigua.get.video_media`): $0.0025 per call

@@ -71,7 +71,7 @@ A handle or channel ID that does not exist comes back from the profile endpoint 
 ## Limits
 
 - Subscriber counts are rounded the way YouTube rounds them. A channel that hides its subscriber count has no public number, so check `followers` for null before you compare channels.
-- Publish times in the video list are approximate, because YouTube shows them as "3 weeks ago". For an exact date and the like count of one video, use [YouTube video detail](/apis/youtube/videos/get/) at $0.0025.
+- Publish times in the video list are approximate, because YouTube shows them as "3 weeks ago". For an exact date and the like count of one video, use [YouTube video detail](/apis/youtube/videos/get/) at $0.005.
 - The video list has one order, newest first. There is no most-viewed sort.
 - There is no history. Keep a dated row per month, as the script does, to chart growth.
 
@@ -97,6 +97,7 @@ With a Google Cloud project, `channels.list` with `part=statistics` returns `sub
 - [Is the YouTube Data API free, and how much quota does each call cost?](https://okdata.online/answers/youtube-data-api-quota-cost/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

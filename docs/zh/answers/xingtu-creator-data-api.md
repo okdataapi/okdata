@@ -96,7 +96,7 @@ print({g["name"]: round(g["share"], 3) for g in fans["gender"]})
 - [抖音星图达人粉丝画像](https://okdata.online/zh/apis/douyin/xingtu/creators/audience/get/) `douyin.xingtu.creators.audience.get`：$0.005/次
 - [抖音星图达人传播数据](https://okdata.online/zh/apis/douyin/xingtu/creators/metrics/) `douyin.xingtu.creators.metrics`：$0.005/次
 - [抖音星图达人星图指数](https://okdata.online/zh/apis/douyin/xingtu/creators/scores/get/) `douyin.xingtu.creators.scores.get`：$0.009/次
-- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/) `douyin.xingtu.creators.videos.list`：$0.005/次 · 每页约 20 条视频
+- [抖音星图达人作品表现](https://okdata.online/zh/apis/douyin/xingtu/creators/videos/list/) `douyin.xingtu.creators.videos.list`：$0.009/次 · 每页约 20 条视频
 
 ## 更多抖音内容
 
@@ -109,11 +109,11 @@ print({g["name"]: round(g["share"], 3) for g in fans["gender"]})
 - [抖音、小红书达人报价多少钱？11 个品类的星图、蒲公英刊例价（2026 年 11 月）](https://okdata.online/zh/answers/douyin-xiaohongshu-influencer-rates-2026/)
 - [抖音星图还是小红书蒲公英：我需要哪边的达人数据？](https://okdata.online/zh/answers/xingtu-vs-pgy-creator-data/)
 - [怎么按粉丝区间和报价筛选抖音、小红书达人？](https://okdata.online/zh/answers/creator-shortlist-followers-price/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
-- [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## 资料来源
 

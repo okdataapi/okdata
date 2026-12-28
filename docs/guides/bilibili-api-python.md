@@ -192,13 +192,13 @@ MCP: `https://api.okdata.online/mcp`
 - [How do I find Bilibili creators (UP主) in a niche for sponsorships?](https://okdata.online/answers/bilibili-find-up-creators-for-sponsorship/)
 - [What is a Bilibili mid (UID), and where do I get it?](https://okdata.online/answers/bilibili-mid-uid/)
 - [Is there an English API for Chinese social media data (Douyin, Weibo, Bilibili)?](https://okdata.online/answers/chinese-social-media-api-english/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Comment replies API](https://okdata.online/roles/comments-replies-list/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
-- [Trending posts API](https://okdata.online/roles/posts-trending/)
 
 ## Sources
 

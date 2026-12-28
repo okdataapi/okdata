@@ -35,15 +35,15 @@ export type DouyinListVideoCommentsParams = CommonParams & {
 
 /** Parameters of Douyin account profile (`douyin.get.user`). */
 export type DouyinGetUserParams = CommonParams & ExactlyOne<{
-  /** The account ID (sec_uid / user id as the platform uses it). Example: `MS4wLjABAAAA...`. */
+  /** The account ID (sec_uid / user id as the platform uses it). Example: `MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4`. */
   id: string;
-  /** A share link or page URL; the ID is read from it. Example: `https://www.douyin.com/user/MS4wLjABAAAA...`. */
+  /** A share link or page URL; the ID is read from it. Example: `https://www.douyin.com/user/MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4`. */
   url: string;
 }>;
 
 /** Parameters of Douyin account videos (`douyin.list.user_videos`). */
 export type DouyinListUserVideosParams = CommonParams & {
-  /** The account ID (sec_uid / user id as the platform uses it). Example: `MS4wLjABAAAA...`. */
+  /** The account ID (sec_uid / user id as the platform uses it). Example: `MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4`. */
   id: string;
   /** Result order: latest is newest first; most_liked is the most liked first. Default `latest`. */
   sort?: 'latest' | 'most_liked';
@@ -4323,12 +4323,10 @@ export type WeiboAiAnswersGetParams = CommonParams & {
 export type ShopeeProductsSearchParams = CommonParams & {
   /** Keywords, as a person would type them into the platform search box. Example: `phone case`. */
   query: string;
-  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br, mx, co or cl. Prices come in that market's currency. Default `id`. */
-  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx' | 'co' | 'cl';
+  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn or br. Prices come in that market's currency. Default `id`. */
+  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br';
   /** Relevance (the default), best selling, newest, or price low to high or high to low. Default `relevance`. */
   sort?: 'relevance' | 'popular' | 'newest' | 'price_asc' | 'price_desc';
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
 };
 
 /** Parameters of Shopee product details (`shopee.products.get`). */
@@ -4349,18 +4347,18 @@ export type ShopeeProductsReviewsListParams = CommonParams & {
 
 /** Parameters of Shopee shop profile (`shopee.shops.get`). */
 export type ShopeeShopsGetParams = CommonParams & {
-  /** The shop: its username (with or without @), its numeric shop ID, or its link. Example: `xiaomi.official.id`. */
+  /** The shop: its username (with or without @), its numeric shop ID, its link (shopee.<domain>/<username> or shopee.<domain>/shop/<id>), or the link of one of its products. Example: `xiaomi.official.id`. */
   shop: string;
-  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br, mx, co or cl. Prices come in that market's currency. Default `id`. */
-  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx' | 'co' | 'cl';
+  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br or mx. A shop link is read on its own market instead. Default `id`. */
+  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx';
 };
 
 /** Parameters of Shopee shop products (`shopee.shops.products.list`). */
 export type ShopeeShopsProductsListParams = CommonParams & {
-  /** The shop: its username (with or without @), its numeric shop ID, or its link. Example: `xiaomi.official.id`. */
+  /** The shop: its username (with or without @), its numeric shop ID, its link (shopee.<domain>/<username> or shopee.<domain>/shop/<id>), or the link of one of its products. Example: `xiaomi.official.id`. */
   shop: string;
-  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br, mx, co or cl. Prices come in that market's currency. Default `id`. */
-  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx' | 'co' | 'cl';
+  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br or mx. A shop link is read on its own market instead. Default `id`. */
+  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx';
   /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
   cursor?: string;
 };
@@ -6835,6 +6833,14 @@ export type DianpingGetShopParams = CommonParams & ExactlyOne<{
   url: string;
 }>;
 
+/** Parameters of Dianping shop search by name (`dianping.search.shops`). */
+export type DianpingSearchShopsParams = CommonParams & {
+  /** The shop's name in Chinese as Dianping writes it, 2 to 80 characters. For a chain, add the branch in brackets, such as 海底捞火锅(吴中路店); the brand alone lists up to 5 of its shops in the city. Example: `海底捞火锅(吴中路店)`. */
+  query: string;
+  /** The city the shop is in, by its Chinese name, such as 上海 or 西安. Example: `上海`. */
+  city: string;
+};
+
 /** Parameters of Dianping review note (`dianping.get.note`). */
 export type DianpingGetNoteParams = CommonParams & ExactlyOne<{
   /** The Dianping note ID. Give id or url. Example: `2414585861`. */
@@ -7035,8 +7041,6 @@ export type PinduoduoGetShopParams = CommonParams & {
 export type PinduoduoListShopProductsParams = CommonParams & {
   /** The shop ID (mall_id, digits: host.id in pinduoduo.list.live_rooms) or a shop link with mall_id in it. Example: `815566846`. */
   id: string;
-  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
-  cursor?: string;
 };
 
 /** Parameters of TikTok video stats by day (`tiktok.metrics.video`). */
@@ -7590,6 +7594,12 @@ export type SnapchatGetUserParams = CommonParams & {
 
 /** Parameters of Snapchat public stories (`snapchat.list.user_stories`). */
 export type SnapchatListUserStoriesParams = CommonParams & {
+  /** The Snapchat handle (the part after snapchat.com/add/ or snapchat.com/@), with or without @, or the profile link. Example: `nba`. */
+  username: string;
+};
+
+/** Parameters of Snapchat story highlights (`snapchat.list.user_highlights`). */
+export type SnapchatListUserHighlightsParams = CommonParams & {
   /** The Snapchat handle (the part after snapchat.com/add/ or snapchat.com/@), with or without @, or the profile link. Example: `mrbeast`. */
   username: string;
 };
@@ -10334,6 +10344,371 @@ export type WebGetPageHtmlParams = CommonParams & {
   url: string;
 };
 
+/** Parameters of Taobao trending searches (`taobao.list.trends`). */
+export type TaobaoListTrendsParams = CommonParams;
+
+/** Parameters of Taobao category products (`taobao.list.category_products`). */
+export type TaobaoListCategoryProductsParams = CommonParams & {
+  /** The category: the number in a Taobao category page link, www.taobao.com/list/category/<number>.htm (50005050 is Bluetooth earphones), or that link; an answer's parent categories work too. Most numbers in a product's own category IDs have no category page and give an empty list. Example: `50005050`. */
+  category_id: string;
+};
+
+/** Parameters of 1688 trending searches (`alibaba_1688.list.trends`). */
+export type Alibaba1688ListTrendsParams = CommonParams;
+
+/** Parameters of 1688 search suggestions (`alibaba_1688.list.search_suggestions`). */
+export type Alibaba1688ListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, in Chinese, up to 60 characters, without & = < > " or \. Example: `手机壳`. */
+  query: string;
+};
+
+/** Parameters of JD.com search suggestions (`jd.list.search_suggestions`). */
+export type JdListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, 1 to 80 characters. Example: `牙膏`. */
+  query: string;
+};
+
+/** Parameters of JD.com product reviews (`jd.list.product_reviews`). */
+export type JdListProductReviewsParams = CommonParams & {
+  /** The product ID, the number in item.jd.com/<ID>.html. Example: `100012043978`. */
+  id: string;
+  /** Which reviews: all (the default), positive, neutral, negative, with_photos, with_videos or with_followup. Default `all`. */
+  filter?: 'all' | 'positive' | 'neutral' | 'negative' | 'with_photos' | 'with_videos' | 'with_followup';
+  /** JD's own order (the default) or newest first. Default `default`. */
+  sort?: 'default' | 'newest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Xianyu trending searches (`xianyu.list.trends`). */
+export type XianyuListTrendsParams = CommonParams;
+
+/** Parameters of Xianyu search suggestions (`xianyu.list.search_suggestions`). */
+export type XianyuListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, up to 50 characters. Example: `iphone`. */
+  query: string;
+};
+
+/** Parameters of Zhuanzhuan best-selling models (`zhuanzhuan.list.bestsellers`). */
+export type ZhuanzhuanListBestsellersParams = CommonParams & {
+  /** Which category: phones (the default), tablets, computers, cameras, digital, appliances, styluses, computer_accessories, computer_parts, gaming, office or chargers. Default `phones`. */
+  category?: 'phones' | 'tablets' | 'computers' | 'cameras' | 'digital' | 'appliances' | 'styluses' | 'computer_accessories' | 'computer_parts' | 'gaming' | 'office' | 'chargers';
+  /** One narrower list, such as 440 (Apple phones): a rank_id from the first row's ext.sub_ranks, with the same category. The overall list when left out. Example: `440`. */
+  list?: string;
+};
+
+/** Parameters of Zhuanzhuan new arrivals (`zhuanzhuan.list.new_products`). */
+export type ZhuanzhuanListNewProductsParams = CommonParams & {
+  /** A category ID such as 101 (phones), from zhuanzhuan.list.categories; every category when left out. Example: `101`. */
+  category_id?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Zhuanzhuan same model on sale (`zhuanzhuan.list.product_offers`). */
+export type ZhuanzhuanListProductOffersParams = CommonParams & {
+  /** The listing ID (infoId, digits) or the listing link. Example: `2135567616778997761`. */
+  id: string;
+};
+
+/** Parameters of Zhuanzhuan categories, brands and models (`zhuanzhuan.list.categories`). */
+export type ZhuanzhuanListCategoriesParams = CommonParams & {
+  /** Which level: categories (the default), the brands in one category, or the models in one category; the last two need category_id. Default `categories`. */
+  type?: 'categories' | 'brands' | 'models';
+  /** A category ID such as 101 (phones), for brands and models. Example: `101`. */
+  category_id?: string;
+  /** Only this brand's models, by its ID, such as 10530 (Apple): an ID from type brands. Example: `10530`. */
+  brand?: string;
+};
+
+/** Parameters of Weidian product (`weidian.get.product`). */
+export type WeidianGetProductParams = CommonParams & {
+  /** The product ID or its weidian.com link. Example: `2586205997`. */
+  id: string;
+};
+
+/** Parameters of Weidian product reviews (`weidian.list.product_reviews`). */
+export type WeidianListProductReviewsParams = CommonParams & {
+  /** The product ID or its weidian.com link. Example: `2586205997`. */
+  id: string;
+  /** Which reviews: all (the default), positive, neutral, negative, with_photos or with_followup (added later by the buyer). Default `all`. */
+  filter?: 'all' | 'positive' | 'neutral' | 'negative' | 'with_photos' | 'with_followup';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Weidian shop (`weidian.get.shop`). */
+export type WeidianGetShopParams = CommonParams & {
+  /** The shop ID or its weidian.com link. Example: `1291401858`. */
+  id: string;
+};
+
+/** Parameters of Weidian shop products (`weidian.list.shop_products`). */
+export type WeidianListShopProductsParams = CommonParams & {
+  /** The shop ID or its weidian.com link. Example: `1291401858`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Amazon search suggestions (`amazon.list.search_suggestions`). */
+export type AmazonListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, 1 to 120 characters. Example: `yoga m`. */
+  query: string;
+};
+
+/** Parameters of Amazon Best Sellers categories (`amazon.list.bestseller_categories`). */
+export type AmazonListBestsellerCategoriesParams = CommonParams & {
+  /** A category ID from this list, to get the level below it. Leave out for the top level. Example: `electronics`. */
+  id?: string;
+};
+
+/** Parameters of Amazon product review summary (`amazon.get.product_review_summary`). */
+export type AmazonGetProductReviewSummaryParams = CommonParams & {
+  /** The product ASIN (10 letters and digits) or its link on any Amazon store. Example: `B0CGCMS31N`. */
+  id: string;
+};
+
+/** Parameters of Amazon seller profile (`amazon.get.seller`). */
+export type AmazonGetSellerParams = CommonParams & {
+  /** The seller ID (starts with A), or its seller page link. Example: `A22FR1QUP6EAFM`. */
+  id: string;
+};
+
+/** Parameters of AliExpress product review summary (`aliexpress.get.product_review_summary`). */
+export type AliexpressGetProductReviewSummaryParams = CommonParams & {
+  /** The AliExpress item ID: the number in /item/<id>.html. Example: `3256805498946261`. */
+  id: string;
+};
+
+/** Parameters of AliExpress store ratings (`aliexpress.get.shop`). */
+export type AliexpressGetShopParams = CommonParams & {
+  /** The store ID: the number in an aliexpress.com/store/<id> link, or that link. Example: `1102790104`. */
+  id: string;
+};
+
+/** Parameters of Walmart search suggestions (`walmart.list.search_suggestions`). */
+export type WalmartListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, 1 to 120 characters. Example: `air fr`. */
+  query: string;
+};
+
+/** Parameters of Walmart product review summary (`walmart.get.product_review_summary`). */
+export type WalmartGetProductReviewSummaryParams = CommonParams & {
+  /** The product's Walmart.com link (…/ip/<id>), or its numeric item ID. Example: `https://www.walmart.com/ip/20291306172`. */
+  url: string;
+};
+
+/** Parameters of Walmart seller profile (`walmart.get.seller`). */
+export type WalmartGetSellerParams = CommonParams & {
+  /** The seller ID: the number in a walmart.com/seller/<id> link (shop.id of a Walmart product), or that link. Example: `103206265`. */
+  id: string;
+};
+
+/** Parameters of Walmart seller products (`walmart.list.seller_products`). */
+export type WalmartListSellerProductsParams = CommonParams & {
+  /** The seller ID: the number in a walmart.com/seller/<id> link (shop.id of a Walmart product), or that link. Example: `103206265`. */
+  id: string;
+  /** Order: relevance (the default), popular, top_rated, price_asc, price_desc or newest. Default `relevance`. */
+  sort?: 'relevance' | 'popular' | 'top_rated' | 'price_asc' | 'price_desc' | 'newest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Shopee search suggestions (`shopee.list.search_suggestions`). */
+export type ShopeeListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, 1 to 120 characters. Example: `phone case`. */
+  query: string;
+  /** The Shopee market: id (Indonesia, the default), tw, th, my, sg, ph, vn, br or mx. Default `id`. */
+  country?: 'id' | 'tw' | 'th' | 'my' | 'sg' | 'ph' | 'vn' | 'br' | 'mx';
+};
+
+/** Parameters of Coupang Korea category products (`coupang.list.category_products`). */
+export type CoupangListCategoryProductsParams = CommonParams & {
+  /** Which top category: food (the default), appliances (home appliances and digital), beauty, household, pets or kitchen. Default `food`. */
+  category?: 'food' | 'appliances' | 'beauty' | 'household' | 'pets' | 'kitchen';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Coupang Korea popular and price-drop products (`coupang.list.popular_products`). */
+export type CoupangListPopularProductsParams = CommonParams & {
+  /** Which list: popular (the default, one page), price_drops (the price just fell) or below_usual (below its usual price). Default `popular`. */
+  list?: 'popular' | 'price_drops' | 'below_usual';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Coupang Korea product and price history (`coupang.get.product`). */
+export type CoupangGetProductParams = CommonParams & {
+  /** The product's coupang.com link with itemId in it, as the links in coupang.list.category_products and coupang.list.popular_products. Example: `https://www.coupang.com/vp/products/6715674951?itemId=29192683551`. */
+  url: string;
+};
+
+/** Parameters of Coupang Taiwan product search (`coupang.search.products`). */
+export type CoupangSearchProductsParams = CommonParams & {
+  /** Search words, 1 to 100 characters; Chinese words and brand names work best. Example: `咖啡`. */
+  query: string;
+  /** Order: relevance (the default), price_asc or price_desc. Default `relevance`. */
+  sort?: 'relevance' | 'price_asc' | 'price_desc';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Coupang Korea product search (`coupang.search.korea_products`). */
+export type CoupangSearchKoreaProductsParams = CommonParams & {
+  /** Search words in Korean or English, 1 to 100 characters. Example: `텀블러`. */
+  query: string;
+  /** Order: relevance (the default, Coupang's own ranking), price_asc, price_desc, best_seller or newest. Default `relevance`. */
+  sort?: 'relevance' | 'price_asc' | 'price_desc' | 'best_seller' | 'newest';
+  /** Lowest price in won, a whole number. Coupang applies it itself, so a product on sale can show a price a little under it. Example: `10000`. */
+  price_min?: string;
+  /** Highest price in won, a whole number, not below price_min. Example: `30000`. */
+  price_max?: string;
+  /** all (the default), or rocket: only products with Rocket delivery. Default `all`. */
+  filter?: 'all' | 'rocket';
+};
+
+/** Parameters of Tokopedia category products (`tokopedia.list.category_products`). */
+export type TokopediaListCategoryProductsParams = CommonParams & {
+  /** A category ID from tokopedia.list.categories, first or second level. Example: `565`. */
+  category_id: string;
+  /** Lowest price in rupiah. Example: `20000`. */
+  price_min?: string;
+  /** Highest price in rupiah. Example: `100000`. */
+  price_max?: string;
+  /** Order: Tokopedia's own (the default), best_seller, most_reviewed, price_asc, price_desc or newest. Default `default`. */
+  sort?: 'default' | 'best_seller' | 'most_reviewed' | 'price_asc' | 'price_desc' | 'newest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Tokopedia related products (`tokopedia.related.products`). */
+export type TokopediaRelatedProductsParams = CommonParams & {
+  /** The product's number: the id on tokopedia.search.products, tokopedia.list.shop_products and tokopedia.get.product answers. Example: `100520424370`. */
+  id: string;
+  /** same_shop: more from the same store (the default); similar: the same kind of product, mostly from other stores. Default `same_shop`. */
+  type?: 'same_shop' | 'similar';
+};
+
+/** Parameters of Tokopedia product variants (`tokopedia.list.product_skus`). */
+export type TokopediaListProductSkusParams = CommonParams & {
+  /** The product's number: the id on tokopedia.search.products, tokopedia.list.shop_products and tokopedia.get.product answers. Example: `100520424370`. */
+  id: string;
+};
+
+/** Parameters of Reviews of a Tokopedia store's products (`tokopedia.list.shop_reviews`). */
+export type TokopediaListShopReviewsParams = CommonParams & {
+  /** The store: its name as in its link (tokopedia.com/<name>), the link itself, or the store's number. Example: `xiaomi`. */
+  shop: string;
+  /** Only reviews with this many stars, 1 to 5. Example: `1`. */
+  rating?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Tokopedia store search (`tokopedia.search.shops`). */
+export type TokopediaSearchShopsParams = CommonParams & {
+  /** Words in the store name, up to 100 characters. Example: `kopi bubuk`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of eBay search suggestions (`ebay.list.search_suggestions`). */
+export type EbayListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, 1 to 100 characters. Example: `iphone`. */
+  query: string;
+  /** Which eBay site: ebay.com (the default), ebay.co.uk, ebay.de, ebay.fr, ebay.it, ebay.es, ebay.com.au or ebay.ca. Default `ebay.com`. */
+  domain?: 'ebay.com' | 'ebay.co.uk' | 'ebay.de' | 'ebay.fr' | 'ebay.it' | 'ebay.es' | 'ebay.com.au' | 'ebay.ca';
+};
+
+/** Parameters of eBay seller feedback (`ebay.list.seller_reviews`). */
+export type EbayListSellerReviewsParams = CommonParams & {
+  /** The seller's eBay user name (not the store's display name). Example: `musicmagpie`. */
+  seller: string;
+  /** Which eBay site: ebay.com (the default), ebay.co.uk, ebay.de, ebay.fr, ebay.it, ebay.es, ebay.com.au or ebay.ca. Default `ebay.com`. */
+  domain?: 'ebay.com' | 'ebay.co.uk' | 'ebay.de' | 'ebay.fr' | 'ebay.it' | 'ebay.es' | 'ebay.com.au' | 'ebay.ca';
+  /** Which feedback: all (the default), positive, neutral or negative. Default `all`. */
+  filter?: 'all' | 'positive' | 'neutral' | 'negative';
+  /** All feedback (the default), or the last 1, 6 or 12 months. Default `all`. */
+  period?: 'all' | '1m' | '6m' | '12m';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Trendyol categories (`trendyol.list.categories`). */
+export type TrendyolListCategoriesParams = CommonParams & {
+  /** A category's ID, for what is directly under it. Example: `82`. */
+  parent_id?: string;
+  /** Words in the category name, in Turkish or English. Example: `kahve makinesi`. */
+  query?: string;
+};
+
+/** Parameters of Trendyol daily price history (`trendyol.history.product_prices`). */
+export type TrendyolHistoryProductPricesParams = CommonParams & ExactlyOne<{
+  /** The product's number, the id on Trendyol product rows. Give id or url. Example: `33126417`. */
+  id: string;
+  /** The product's Trendyol link (…-p-<number>). Example: `https://www.trendyol.com/kiwi/kmx-3608-el-mikseri-p-33126417`. */
+  url: string;
+}>;
+
+/** Parameters of Trendyol product questions (`trendyol.list.product_questions`). */
+export type TrendyolListProductQuestionsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The product's number, the id on Trendyol product rows. Give id or url. Example: `33126417`. */
+  id: string;
+  /** The product's Trendyol link (…-p-<number>). Example: `https://www.trendyol.com/kiwi/kmx-3608-el-mikseri-p-33126417`. */
+  url: string;
+}>;
+
+/** Parameters of Trendyol similar products (`trendyol.related.products`). */
+export type TrendyolRelatedProductsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The product's number, the id on Trendyol product rows. Give id or url. Example: `33126417`. */
+  id: string;
+  /** The product's Trendyol link (…-p-<number>). Example: `https://www.trendyol.com/kiwi/kmx-3608-el-mikseri-p-33126417`. */
+  url: string;
+}>;
+
+/** Parameters of Trendyol store service ratings (`trendyol.list.shop_reviews`). */
+export type TrendyolListShopReviewsParams = CommonParams & {
+  /** The store's number (shop.id on Trendyol product rows), or a store link with -m-<number> or mid=<number> in it. Example: `968`. */
+  shop: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Wildberries product details (`wildberries.get.product`). */
+export type WildberriesGetProductParams = CommonParams & {
+  /** The product's number (the digits in wildberries.ru/catalog/<number>/detail.aspx), or its wildberries.ru link. Example: `146972802`. */
+  id: string;
+};
+
+/** Parameters of Wildberries product reviews (`wildberries.list.product_reviews`). */
+export type WildberriesListProductReviewsParams = CommonParams & {
+  /** The product's number (the digits in wildberries.ru/catalog/<number>/detail.aspx), or its wildberries.ru link. Example: `146972802`. */
+  id: string;
+  /** Order: newest (the default), oldest, rating_desc, rating_asc or helpful. Default `newest`. */
+  sort?: 'newest' | 'oldest' | 'rating_desc' | 'rating_asc' | 'helpful';
+  /** Only reviews with this many stars, 1 to 5. Example: `1`. */
+  rating?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Wildberries product questions (`wildberries.list.product_questions`). */
+export type WildberriesListProductQuestionsParams = CommonParams & {
+  /** The product's number (the digits in wildberries.ru/catalog/<number>/detail.aspx), or its wildberries.ru link. Example: `146972802`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
 /** Parameters of Baidu Tieba forum threads (`tieba.list.forum_posts`). */
 export type TiebaListForumPostsParams = CommonParams & {
   /** The forum's name in Chinese without the final 吧, such as 考研. Example: `考研`. */
@@ -10513,6 +10888,640 @@ export type NeteaseMusicTrendingArtistsParams = CommonParams & {
 export type NeteaseMusicListArtistChartParams = CommonParams & {
   /** Which chart: chinese (the default), western, korean or japanese. Default `chinese`. */
   region?: 'chinese' | 'western' | 'korean' | 'japanese';
+};
+
+/** Parameters of WeChat Channels account owner (`wechat_channels.get.account_owner`). */
+export type WechatChannelsGetAccountOwnerParams = CommonParams & {
+  /** The account ID: starts with v2_ and ends with @finder. Find it with wechat_channels.search.users, or read a video's author.id. Example: `v2_060000231003b20faec8c6e4811dc1d4c602ee30b0771bbcf220c67926bb76ab7702ac335a53@finder`. */
+  id: string;
+};
+
+/** Parameters of Weibo video search (`weibo.search.videos`). */
+export type WeiboSearchVideosParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `小米汽车`. */
+  query: string;
+  /** hot: the popular videos (the default); all: every matching video. Default `hot`. */
+  scope?: 'hot' | 'all';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Kuaishou picture post search (`kuaishou.search.images`). */
+export type KuaishouSearchImagesParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `壁纸`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili rankings (`bilibili.list.video_ranking`). */
+export type BilibiliListVideoRankingParams = CommonParams & {
+  /** The section: all (the whole site, the default), animation, music, games, entertainment, knowledge, kichiku, dance, fashion, life, film_tv, tech, food, animals, cars or sports. Default `all`. */
+  category?: 'all' | 'animation' | 'music' | 'games' | 'entertainment' | 'knowledge' | 'kichiku' | 'dance' | 'fashion' | 'life' | 'film_tv' | 'tech' | 'food' | 'animals' | 'cars' | 'sports';
+  /** all: every video (the default); original: original works only; rookie: new uploaders. Default `all`. */
+  board?: 'all' | 'original' | 'rookie';
+};
+
+/** Parameters of Bilibili videos in a sub-section (`bilibili.list.category_videos`). */
+export type BilibiliListCategoryVideosParams = CommonParams & {
+  /** The sub-section number, such as 17 single-player games, 172 mobile games, 21 daily life, 138 comedy, 201 science, 207 finance and business, 95 digital gadgets, 231 computing, 27 animation, 31 song covers, 193 music videos, 76 cooking, 157 beauty, 158 outfits, 164 fitness, 249 soccer, 235 basketball, 176 cars, 218 cats, 182 film talk or 254 parenting. Top-level sections are not accepted. Example: `17`. */
+  category: string;
+  /** most_viewed (the default), newest, most_favorited, most_danmaku or most_commented. Default `most_viewed`. */
+  sort?: 'most_viewed' | 'newest' | 'most_favorited' | 'most_danmaku' | 'most_commented';
+  /** First publish date, YYYY-MM-DD (Beijing time), inclusive; with since alone the range runs to today. since and until may be at most 90 days apart. Example: `2026-12-18`. */
+  since?: string;
+  /** Last publish date, YYYY-MM-DD (Beijing time), inclusive; with until alone the range starts 6 days earlier. Example: `2026-12-24`. */
+  until?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili live rooms now (`bilibili.list.live_rooms`). */
+export type BilibiliListLiveRoomsParams = CommonParams & {
+  /** Only one area, by name: entertainment, online_games, mobile_games, radio, single_player_games, virtual_streamers, lifestyle, knowledge, esports, chat; or only one sub-category, by its number (a room's ext.category_id, such as 86 League of Legends or 35 Honor of Kings). The whole site when left out. Example: `86`. */
+  category?: string;
+  /** hot: the most popular first (the default); latest: the most recently started first. Default `hot`. */
+  sort?: 'hot' | 'latest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili topic search (`bilibili.search.topics`). */
+export type BilibiliSearchTopicsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `原神`. */
+  query: string;
+};
+
+/** Parameters of Bilibili topic (`bilibili.get.topic`). */
+export type BilibiliGetTopicParams = CommonParams & {
+  /** The topic ID (the id of a bilibili.search.topics row), or a topic link such as https://www.bilibili.com/v/topic/detail/?topic_id=61457. Example: `61457`. */
+  id: string;
+};
+
+/** Parameters of Bilibili search suggestions (`bilibili.related.keywords`). */
+export type BilibiliRelatedKeywordsParams = CommonParams & {
+  /** What has been typed: a word or its first characters. Example: `原神`. */
+  keyword: string;
+};
+
+/** Parameters of Bilibili's ticketed events (`bilibili.list.events`). */
+export type BilibiliListEventsParams = CommonParams & {
+  /** Six-digit code of a city or province, such as 310000 Shanghai, 110000 Beijing, 440100 Guangzhou, 440300 Shenzhen, 330100 Hangzhou, 510100 Chengdu or 500000 Chongqing; the whole country when left out. Example: `310000`. */
+  city?: string;
+  /** all (the default), performance (shows), exhibition (exhibitions and conventions) or local_life (themed venues and other local activities). Default `all`. */
+  type?: 'all' | 'performance' | 'exhibition' | 'local_life';
+};
+
+/** Parameters of Bilibili event and its tickets (`bilibili.get.event`). */
+export type BilibiliGetEventParams = CommonParams & {
+  /** The event ID (the id of a bilibili.list.events row), or a link such as https://show.bilibili.com/platform/detail.html?id=1009222. Example: `1009222`. */
+  id: string;
+};
+
+/** Parameters of Douban title search (`douban.search.titles`). */
+export type DoubanSearchTitlesParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `流浪地球`. */
+  query: string;
+  /** all (the default), movie (films and series), book or music. Default `all`. */
+  type?: 'all' | 'movie' | 'book' | 'music';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Hongguo short-drama charts (`hongguo.trending.series`). */
+export type HongguoTrendingSeriesParams = CommonParams & {
+  /** hot: now showing, by heat (the default); prestige: by rating; subscribe: not yet released, by reservations; new: new releases; hot_search: most searched; must_watch: must-watch picks; followed: most bookmarked. Default `hot`. */
+  board?: 'hot' | 'prestige' | 'subscribe' | 'new' | 'hot_search' | 'must_watch' | 'followed';
+  /** Only live-action (real), animated (comic) or AI-made (ai) dramas; all when left out. hot, hot_search and new take all three, must_watch and followed take real and ai, prestige and subscribe none. */
+  type?: 'real' | 'comic' | 'ai';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Hongguo series details (`hongguo.get.series`). */
+export type HongguoGetSeriesParams = CommonParams & {
+  /** The series ID: id in the Hongguo series lists, or the number in hongguoduanju.com/detail?series_id=<id>. Example: `7714345386122431512`. */
+  id: string;
+};
+
+/** Parameters of Hongguo search suggestions (`hongguo.related.keywords`). */
+export type HongguoRelatedKeywordsParams = CommonParams & {
+  /** What someone has typed into the search box: a word, or just its first characters. Example: `总裁`. */
+  keyword: string;
+};
+
+/** Parameters of iQIYI trending searches (`iqiyi.list.trends`). */
+export type IqiyiListTrendsParams = CommonParams;
+
+/** Parameters of iQIYI search suggestions (`iqiyi.related.keywords`). */
+export type IqiyiRelatedKeywordsParams = CommonParams & {
+  /** What someone has typed into the search box: a word, or just its first characters. Example: `狂飙`. */
+  keyword: string;
+};
+
+/** Parameters of iQIYI catalog by category (`iqiyi.list.titles`). */
+export type IqiyiListTitlesParams = CommonParams & {
+  /** tv_series (the default), movie, documentary, animation, variety_shows or kids. Default `tv_series`. */
+  category?: 'tv_series' | 'movie' | 'documentary' | 'animation' | 'variety_shows' | 'kids';
+  /** Only titles released in this year, four digits. Example: `2026`. */
+  year?: string;
+  /** Who can watch: all (the default), free, paid or vip. Default `all`. */
+  filter?: 'all' | 'free' | 'paid' | 'vip';
+  /** popular (the default), newest or rating. Default `popular`. */
+  sort?: 'popular' | 'newest' | 'rating';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of iQIYI episodes of a show (`iqiyi.list.title_episodes`). */
+export type IqiyiListTitleEpisodesParams = CommonParams & {
+  /** The show's album ID: album_id on iqiyi.list.titles or iqiyi.related.keywords. Example: `2832146796149801`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Youku search suggestions (`youku.related.keywords`). */
+export type YoukuRelatedKeywordsParams = CommonParams & {
+  /** What someone has typed into the search box: a word, or just its first characters. Example: `庆余年`. */
+  keyword: string;
+};
+
+/** Parameters of Baidu Tieba post search (`tieba.search.posts`). */
+export type TiebaSearchPostsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `考研英语`. */
+  query: string;
+  /** Only posts in this forum, by its name without the final 吧. Example: `考研`. */
+  forum?: string;
+  /** relevance (the default), newest, replies (most replies), latest_reply or hot. Default `relevance`. */
+  sort?: 'relevance' | 'newest' | 'replies' | 'latest_reply' | 'hot';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Baidu Tieba post floors (`tieba.list.post_comments`). */
+export type TiebaListPostCommentsParams = CommonParams & {
+  /** The post number, or its tieba.baidu.com/p/<number> link: post id on tieba.search.posts or tieba.list.forum_posts. Example: `11331636026`. */
+  id: string;
+  /** all: every floor (the default); poster: only the original poster's floors. Default `all`. */
+  filter?: 'all' | 'poster';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Fanqie Novel charts (`fanqie.trending.books`). */
+export type FanqieTrendingBooksParams = CommonParams & {
+  /** The category number from fanqie.list.categories, such as 1141 (西方奇幻); it must be one of the chosen audience's. Left out: 1141 for male readers, 1139 (古风世情) for female. Example: `1141`. */
+  category?: string;
+  /** male (the default) or female readers' charts. Default `male`. */
+  audience?: 'male' | 'female';
+  /** reading: most read (the default); new: new books. Default `reading`. */
+  board?: 'reading' | 'new';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Fanqie Novel chart categories (`fanqie.list.categories`). */
+export type FanqieListCategoriesParams = CommonParams;
+
+/** Parameters of Fanqie novel details (`fanqie.get.book`). */
+export type FanqieGetBookParams = CommonParams & {
+  /** The novel number, or its fanqienovel.com/page/<number> link. Example: `7654593151348247614`. */
+  id: string;
+};
+
+/** Parameters of Pipixia creator profile (`pipixia.get.user`). */
+export type PipixiaGetUserParams = CommonParams & {
+  /** The user ID (digits): a post's author.id. Example: `1310254082831248`. */
+  id: string;
+};
+
+/** Parameters of A Pipixia creator's posts (`pipixia.list.user_posts`). */
+export type PipixiaListUserPostsParams = CommonParams & {
+  /** The user ID (digits): a post's author.id. Example: `1310254082831248`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Xigua Video files (`xigua.get.video_media`). */
+export type XiguaGetVideoMediaParams = CommonParams & ExactlyOne<{
+  /** The video ID: the digits in its ixigua.com link (the same ID as on Toutiao). Give id or url. Example: `7709330516603961894`. */
+  id: string;
+  /** Its ixigua.com link (or the same video's toutiao.com/video/ link); the ID is read from it. Short v.ixigua.com share links are not read. Example: `https://www.ixigua.com/7709330516603961894`. */
+  url: string;
+}>;
+
+/** Parameters of Search posts across Chinese platforms (`all.search.posts`). */
+export type AllSearchPostsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `瑞幸 && 新品`. */
+  query: string;
+  /** all (the default), or one of news, weibo, wechat_mp, zhihu, douyin, xiaohongshu, bilibili, kuaishou. Default `all`. */
+  source?: 'all' | 'news' | 'weibo' | 'wechat_mp' | 'zhihu' | 'douyin' | 'xiaohongshu' | 'bilibili' | 'kuaishou';
+  /** Start of the span, YYYY-MM-DD or YYYY-MM-DD HH:MM, Beijing time; 24 hours before until when left out. since and until may be at most 31 days apart. Example: `2026-12-24 08:00`. */
+  since?: string;
+  /** End of the span, same format; now when left out. A bare date runs to its end. Example: `2026-12-25 08:00`. */
+  until?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of YouTube hashtag videos (`youtube.list.hashtag_videos`). */
+export type YoutubeListHashtagVideosParams = CommonParams & {
+  /** The hashtag, with or without #, or its youtube.com/hashtag/<tag> link. Example: `cooking`. */
+  id: string;
+  /** Which country's YouTube, as a two-letter code (US, JP, GB…); US when left out. It changes which videos come back. Example: `US`. */
+  country?: string;
+  /** The interface language, such as en, ja or zh-CN; en when left out. It changes how published times are written, not the videos. Example: `en`. */
+  language?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Search inside a YouTube channel (`youtube.search.channel_videos`). */
+export type YoutubeSearchChannelVideosParams = CommonParams & {
+  /** The words to look for, up to 200 characters. Example: `moon`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The channel ID, starting with UC. Give id or username. Example: `UCLA_DiR1FfKNvjuUpBHmylQ`. */
+  id: string;
+  /** The channel's handle, with or without @. Give id or username. Example: `NASA`. */
+  username: string;
+}>;
+
+/** Parameters of Threads account media posts (`threads.list.user_media`). */
+export type ThreadsListUserMediaParams = CommonParams & {
+  /** The handle, with or without @. Example: `zuck`. */
+  username: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Threads thread (`threads.list.thread_posts`). */
+export type ThreadsListThreadPostsParams = CommonParams & ExactlyOne<{
+  /** The post's short code, from its link (threads.com/@<user>/post/<code>). Give id or url. Example: `DeZtp-TkQHh`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.threads.com/@zuck/post/DeZtp-TkQHh`. */
+  url: string;
+}>;
+
+/** Parameters of Threads search suggestions (`threads.list.search_suggestions`). */
+export type ThreadsListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, up to 50 characters. Example: `coffee`. */
+  query: string;
+};
+
+/** Parameters of Google Play search suggestions (`google_play.list.search_suggestions`). */
+export type GooglePlayListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, an app name or what it is for. Example: `note taking`. */
+  query: string;
+  /** The Google Play store, by country: us (the default), gb, de, jp and others. Prices and ratings follow it. Default `us`. */
+  country?: 'us' | 'gb' | 'de' | 'fr' | 'jp' | 'kr' | 'in' | 'br' | 'id' | 'mx' | 'ca' | 'au';
+  /** The language of the store text: en (the default), zh, ja and others. Default `en`. */
+  language?: 'en' | 'zh' | 'ja' | 'ko' | 'de' | 'fr' | 'es' | 'pt' | 'id' | 'ru' | 'ar';
+  /** Suggestions for apps and games (the default) or for books. Default `apps`. */
+  type?: 'apps' | 'books';
+};
+
+/** Parameters of App Store top charts (`app_store.list.chart_apps`). */
+export type AppStoreListChartAppsParams = CommonParams & {
+  /** Top free (the default), top paid or top grossing. Default `top_free`. */
+  chart?: 'top_free' | 'top_paid' | 'top_grossing';
+  /** An App Store category number, such as 6014 for games, 6005 for social networking or 6015 for finance; all apps when left out. Example: `6014`. */
+  category?: string;
+  /** Which country's store, as a two-letter code (US, GB, JP, CN…); US when left out. Example: `US`. */
+  country?: string;
+  /** iPhone apps (the default), iPad apps or Mac apps. Default `iphone`. */
+  device?: 'iphone' | 'ipad' | 'mac';
+};
+
+/** Parameters of App Store similar apps (`app_store.related.apps`). */
+export type AppStoreRelatedAppsParams = CommonParams & {
+  /** The store, by two-letter country code (US, GB, JP, CN…): price, ratings and reviews are that store's. Default: the country in url, else US. Example: `US`. */
+  country?: string;
+} & ExactlyOne<{
+  /** The app's App Store ID: the digits after id in its apps.apple.com link. Give id or url. Example: `6448311069`. */
+  id: string;
+  /** The app's apps.apple.com link; the ID is read from it, and so is the store's country unless country is given. Example: `https://apps.apple.com/us/app/chatgpt/id6448311069`. */
+  url: string;
+}>;
+
+/** Parameters of An App Store developer's apps (`app_store.list.developer_apps`). */
+export type AppStoreListDeveloperAppsParams = CommonParams & {
+  /** Which country's store, as a two-letter code (US, GB, JP, CN…); US when left out. Example: `US`. */
+  country?: string;
+} & ExactlyOne<{
+  /** The developer's App Store ID (digits). Give id or url. Example: `284882218`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://apps.apple.com/us/developer/meta-platforms-inc/id284882218`. */
+  url: string;
+}>;
+
+/** Parameters of Facebook Page reviews (`facebook.list.page_reviews`). */
+export type FacebookListPageReviewsParams = CommonParams & {
+  /** The Page's path (the part after facebook.com/) or its link. Example: `copperkettleyqr`. */
+  username: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Naver search suggestions (`naver.list.search_suggestions`). */
+export type NaverListSearchSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, up to 100 characters. Example: `캠핑`. */
+  query: string;
+};
+
+/** Parameters of Naver place reviews (`naver.list.place_reviews`). */
+export type NaverListPlaceReviewsParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+} & ExactlyOne<{
+  /** The place ID: the number in its map.naver.com/p/entry/place/<id> link. Give id or url. Example: `2048090882`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://map.naver.com/p/entry/place/2048090882`. */
+  url: string;
+}>;
+
+/** Parameters of Google News editions (`google.list.news_editions`). */
+export type GoogleListNewsEditionsParams = CommonParams;
+
+/** Parameters of Google Maps search suggestions (`google.list.maps_suggestions`). */
+export type GoogleListMapsSuggestionsParams = CommonParams & {
+  /** What someone has typed so far, even half a word, up to 200 characters. Example: `coffee`. */
+  query: string;
+  /** The language of the suggestions, such as en or ja; en when left out. Example: `en`. */
+  language?: string;
+  /** A point as latitude,longitude, for the suggestions near it. Example: `40.7580,-73.9855`. */
+  coordinates?: string;
+};
+
+/** Parameters of YouTube trending Shorts (`youtube.trending.shorts`). */
+export type YoutubeTrendingShortsParams = CommonParams;
+
+/** Parameters of Facebook Answers page (`facebook.get.answer`). */
+export type FacebookGetAnswerParams = CommonParams & {
+  /** The Facebook Answers page link (facebook.com/fb-answers/<topic>/). Example: `https://www.facebook.com/fb-answers/peugeot-u1108-error-code/`. */
+  url: string;
+};
+
+/** Parameters of Facebook page videos (`facebook.list.page_videos`). */
+export type FacebookListPageVideosParams = CommonParams & {
+  /** The page path: the part after facebook.com/ (no scheme or host). Example: `NASA`. */
+  username: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of TikTok account followers by country (`tiktok.get.user_audience`). */
+export type TiktokGetUserAudienceParams = CommonParams & {
+  /** The handle, with or without @. Example: `shakira`. */
+  username: string;
+};
+
+/** Parameters of Lemon8 account (`lemon8.get.user`). */
+export type Lemon8GetUserParams = CommonParams & {
+  /** The user ID (digits), as a post's author.id gives it. Example: `6770807176895366150`. */
+  id: string;
+};
+
+/** Parameters of Weibo's video channels (`weibo.list.video_channels`). */
+export type WeiboListVideoChannelsParams = CommonParams;
+
+/** Parameters of Videos in a Weibo video channel (`weibo.list.channel_videos`). */
+export type WeiboListChannelVideosParams = CommonParams & {
+  /** The channel's or sub-channel's ID from weibo.list.video_channels, such as 4379553934581913 (美食, food). Example: `4379553934581913`. */
+  id: string;
+  /** popular or newest. Left out, each gets its own: popular on a channel, newest on a sub-channel, which has no popular list (popular there comes back empty). Start again from the first page after changing it. */
+  sort?: 'popular' | 'newest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of A Weibo account's audio posts (`weibo.list.user_audios`). */
+export type WeiboListUserAudiosParams = CommonParams & {
+  /** The account's UID (digits): the number after weibo.com/u/ in its profile link; the link works too. Example: `5630451622`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of The super topic about a Weibo account (`weibo.get.user_super_topic`). */
+export type WeiboGetUserSuperTopicParams = CommonParams & {
+  /** The account's UID (digits): the number after weibo.com/u/ in its profile link; the link works too. Example: `1195054531`. */
+  id: string;
+};
+
+/** Parameters of Weibo live rooms now (`weibo.list.live_rooms`). */
+export type WeiboListLiveRoomsParams = CommonParams;
+
+/** Parameters of Weibo live room (`weibo.get.live_room`). */
+export type WeiboGetLiveRoomParams = CommonParams & {
+  /** The room ID, such as 1022:2321325379672191402030 (from weibo.list.live_rooms), or the room link (weibo.com/l/wblive/p/show/1022:…). Example: `1022:2321325379672191402030`. */
+  id: string;
+};
+
+/** Parameters of Weibo article (`weibo.get.article`). */
+export type WeiboGetArticleParams = CommonParams & {
+  /** The article ID (22 digits, starting with 2309) or its link (weibo.com/ttarticle/p/show?id=…). Example: `2309404786134948643314`. */
+  id: string;
+};
+
+/** Parameters of Weibo hot searches of today (`weibo.list.today_trends`). */
+export type WeiboListTodayTrendsParams = CommonParams;
+
+/** Parameters of Weibo hot search record (`weibo.get.trend`). */
+export type WeiboGetTrendParams = CommonParams & {
+  /** The trending search exactly as it reads on the list, with or without the # signs: the name of a weibo.list.trends or weibo.list.today_trends row. Example: `金晨王楚然团队疑似在朋友圈互撕`. */
+  keyword: string;
+};
+
+/** Parameters of Weibo's daily brief of hot searches (`weibo.list.trend_briefs`). */
+export type WeiboListTrendBriefsParams = CommonParams;
+
+/** Parameters of Weibo topic numbers (`weibo.get.topic`). */
+export type WeiboGetTopicParams = CommonParams & {
+  /** The topic: its name as Weibo writes it, with or without the # signs (the id of a weibo.search.topics row works as it is), or its search link on s.weibo.com (https://s.weibo.com/weibo?q=%23圣诞节%23). Example: `圣诞节`. */
+  id: string;
+};
+
+/** Parameters of Weibo topic over time (`weibo.history.topic`). */
+export type WeiboHistoryTopicParams = CommonParams & {
+  /** The topic: its name as Weibo writes it, with or without the # signs (the id of a weibo.search.topics row works as it is), or its search link on s.weibo.com (https://s.weibo.com/weibo?q=%23圣诞节%23). Example: `圣诞节`. */
+  id: string;
+  /** 24h: the last 24 hours, one slot an hour (the default); 1h: the last hour, one slot every 10 minutes; 7d or 30d: one slot a day. Default `24h`. */
+  period?: '24h' | '1h' | '7d' | '30d';
+};
+
+/** Parameters of Weibo keyword volume (`weibo.metrics.keyword`). */
+export type WeiboMetricsKeywordParams = CommonParams & {
+  /** One word: a brand, product, person or industry term. Not a #topic#: for a topic use weibo.get.topic or weibo.history.topic. Example: `瑞幸咖啡`. */
+  keyword: string;
+};
+
+/** Parameters of Weibo keyword over time (`weibo.history.keyword`). */
+export type WeiboHistoryKeywordParams = CommonParams & {
+  /** One word: a brand, product, person or industry term. Not a #topic#: for a topic use weibo.get.topic or weibo.history.topic. Example: `瑞幸咖啡`. */
+  keyword: string;
+  /** 24h: the last 24 hours, one slot an hour (the default); 1h: the last hour, one slot every 10 minutes; 7d or 30d: one slot a day. Default `24h`. */
+  period?: '24h' | '1h' | '7d' | '30d';
+};
+
+/** Parameters of A public figure's Weibo AI search index (`weibo.history.ai_search_index`). */
+export type WeiboHistoryAiSearchIndexParams = CommonParams & {
+  /** The person's full name in Chinese. Example: `肖战`. */
+  keyword: string;
+};
+
+/** Parameters of Weibo AI search related questions (`weibo.related.questions`). */
+export type WeiboRelatedQuestionsParams = CommonParams & {
+  /** A word or a sentence, 1 to 100 characters, such as a question about a product. Example: `手冲咖啡和美式咖啡有什么区别`. */
+  keyword: string;
+};
+
+/** Parameters of Kuaishou shop product (`kuaishou.get.product`). */
+export type KuaishouGetProductParams = CommonParams & {
+  /** The product ID (digits: the id of a kuaishou.live.products.trending row), or its app.kwaixiaodian.com link. Example: `3853620558032`. */
+  id: string;
+};
+
+/** Parameters of Kuaishou product photo reviews (`kuaishou.list.product_reviews`). */
+export type KuaishouListProductReviewsParams = CommonParams & {
+  /** The product ID (digits) or its app.kwaixiaodian.com link, as kuaishou.get.product takes it. Example: `3853620558032`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Kuaishou shop profile (`kuaishou.get.shop`). */
+export type KuaishouGetShopParams = CommonParams & {
+  /** The seller's user ID (digits: a product's shop.id), or the shop's app.kwaixiaodian.com link. Example: `1724232032`. */
+  id: string;
+};
+
+/** Parameters of Bilibili season episodes (`bilibili.list.bangumi_episodes`). */
+export type BilibiliListBangumiEpisodesParams = CommonParams & {
+  /** The season ID (ss33802 or 33802), as bilibili.get.bangumi, bilibili.list.bangumi_library and bilibili.list.bangumi_ranking give it, or its link (https://www.bilibili.com/bangumi/play/ss33802). An episode (ep…) is not one. Example: `ss33802`. */
+  id: string;
+  /** episodes: the episodes only (the default); all: also the trailers and clips (PV, the creditless opening and ending…), each with its section in ext.section. Default `episodes`. */
+  scope?: 'episodes' | 'all';
+};
+
+/** Parameters of Bilibili anime and film library (`bilibili.list.bangumi_library`). */
+export type BilibiliListBangumiLibraryParams = CommonParams & {
+  /** anime (the default), chinese_anime (国创), movie, documentary, tv_series or variety_show. Default `anime`. */
+  type?: 'anime' | 'chinese_anime' | 'movie' | 'documentary' | 'tv_series' | 'variety_show';
+  /** most_followed (the default), most_viewed, top_rated, newest (by release date) or recently_updated; or the other way round: least_followed, least_viewed, oldest or least_recently_updated (top_rated has no reverse). Default `most_followed`. */
+  sort?: 'most_followed' | 'most_viewed' | 'top_rated' | 'newest' | 'recently_updated' | 'least_followed' | 'least_viewed' | 'oldest' | 'least_recently_updated';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Bilibili anime and film charts (`bilibili.list.bangumi_ranking`). */
+export type BilibiliListBangumiRankingParams = CommonParams & {
+  /** anime (the default), chinese_anime (国创), movie, documentary or tv_series. Default `anime`. */
+  type?: 'anime' | 'chinese_anime' | 'movie' | 'documentary' | 'tv_series';
+  /** Popularity over the last 3 days (the default) or 7. Default `3`. */
+  days?: '3' | '7';
+};
+
+/** Parameters of Bilibili anime reviews, all of them (`bilibili.list.all_bangumi_reviews`). */
+export type BilibiliListAllBangumiReviewsParams = CommonParams & {
+  /** The media ID (md28229233 or 28229233) that bilibili.get.bangumi gives in ext.media_id, or a link to the media page (bilibili.com/bangumi/media/md…). A season (ss…) or episode (ep…) ID is not one. Example: `md28229233`. */
+  id: string;
+  /** Short reviews (the default) or long ones. Default `short`. */
+  type?: 'short' | 'long';
+  /** Hottest first (the default) or newest first. Default `hot`. */
+  sort?: 'hot' | 'latest';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Shopee flash sale (`shopee.list.flash_sales`). */
+export type ShopeeListFlashSalesParams = CommonParams & {
+  /** The Shopee store: sg (Singapore, the default), id, tw, th, my, ph, vn, br or mx. Default `sg`. */
+  country?: 'sg' | 'id' | 'tw' | 'th' | 'my' | 'ph' | 'vn' | 'br' | 'mx';
+  /** Which session: the id of one of ext.sessions. Left out: the one on now. Session IDs differ from store to store. Example: `536502069244118`. */
+  id?: string;
+};
+
+/** Parameters of Shopee official shops (Shopee Mall) (`shopee.list.official_shops`). */
+export type ShopeeListOfficialShopsParams = CommonParams & {
+  /** The Shopee store: sg (Singapore, the default), id, tw, th, my, ph, vn, br or mx. Default `sg`. */
+  country?: 'sg' | 'id' | 'tw' | 'th' | 'my' | 'ph' | 'vn' | 'br' | 'mx';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Product Hunt leaderboard (week, month, year) (`producthunt.list.leaderboard`). */
+export type ProducthuntListLeaderboardParams = CommonParams & {
+  /** Which leaderboard: weekly, monthly or yearly. Left out: the kind of period date names (2026-11 a month, 2026 a year), else weekly. */
+  period?: 'weekly' | 'monthly' | 'yearly';
+  /** A day in the period you want (YYYY-MM-DD), or the period itself: 2026-W51 for a week, 2026-11 for a month, 2026 for a year. From 2026 on; left out: the current period. Example: `2026-12-21`. */
+  date?: string;
+};
+
+/** Parameters of Agoda city search (`agoda.search.cities`). */
+export type AgodaSearchCitiesParams = CommonParams & {
+  /** A city, area, airport or station name, in English or Chinese, up to 100 characters. Example: `Osaka`. */
+  query: string;
+};
+
+/** Parameters of Agoda hotel search (`agoda.search.hotels`). */
+export type AgodaSearchHotelsParams = CommonParams & {
+  /** The city: its name (Osaka), or better its Agoda city ID (the id of agoda.search.cities rows, such as 9590), which never mixes up two places of one name. Example: `9590`. */
+  city: string;
+  /** Check-in date, YYYY-MM-DD, today or later; 14 days from today when left out. Example: `2027-01-08`. */
+  start_date?: string;
+  /** Check-out date, YYYY-MM-DD, only with start_date, 1 to 30 nights after it; the day after start_date when left out. Example: `2027-01-09`. */
+  end_date?: string;
+  /** Lowest price a room a night, in US dollars, whole numbers. Example: `50`. */
+  price_min?: string;
+  /** Highest price a room a night, in US dollars, whole numbers, not below price_min. Example: `150`. */
+  price_max?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Agoda hotel reviews (`agoda.list.hotel_reviews`). */
+export type AgodaListHotelReviewsParams = CommonParams & {
+  /** The hotel's Agoda ID, as in the id of agoda.search.hotels rows, or an agoda.com link with hid=<ID> in it. Example: `926801`. */
+  id: string;
+  /** Order: newest (the default), highest or lowest score first, or most helpful. Default `newest`. */
+  sort?: 'newest' | 'highest' | 'lowest' | 'helpful';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Polymarket series (`polymarket.list.series`). */
+export type PolymarketListSeriesParams = CommonParams & {
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Behance project search (`behance.search.projects`). */
+export type BehanceSearchProjectsParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `branding`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Behance project details (`behance.get.project`). */
+export type BehanceGetProjectParams = CommonParams & ExactlyOne<{
+  /** The project's ID, the number after /gallery/ in its link. Give id or url. Example: `257301831`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.behance.net/gallery/257301831/Mosbys-Files`. */
+  url: string;
+}>;
+
+/** Parameters of A designer's Behance projects (`behance.list.user_projects`). */
+export type BehanceListUserProjectsParams = CommonParams & {
+  /** The username in behance.net/<username>, or the profile link; a studio's page works too. Example: `tubik`. */
+  username: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
 };
 
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
@@ -11982,6 +12991,9 @@ export type MaoyanBoxOfficeMoviesHistoryParams = MaoyanHistoryMovieBoxOfficePara
 /** @deprecated The previous name of DianpingGetShopParams (`dianping.shops.get` is now `dianping.get.shop`). */
 export type DianpingShopsGetParams = DianpingGetShopParams;
 
+/** @deprecated The previous name of DianpingSearchShopsParams (`dianping.shops.search` is now `dianping.search.shops`). */
+export type DianpingShopsSearchParams = DianpingSearchShopsParams;
+
 /** @deprecated The previous name of DianpingGetNoteParams (`dianping.notes.get` is now `dianping.get.note`). */
 export type DianpingNotesGetParams = DianpingGetNoteParams;
 
@@ -12293,6 +13305,9 @@ export type SnapchatUsersGetParams = SnapchatGetUserParams;
 
 /** @deprecated The previous name of SnapchatListUserStoriesParams (`snapchat.users.stories.list` is now `snapchat.list.user_stories`). */
 export type SnapchatUsersStoriesListParams = SnapchatListUserStoriesParams;
+
+/** @deprecated The previous name of SnapchatListUserHighlightsParams (`snapchat.users.highlights.list` is now `snapchat.list.user_highlights`). */
+export type SnapchatUsersHighlightsListParams = SnapchatListUserHighlightsParams;
 
 /** @deprecated The previous name of SnapchatListUserVideosParams (`snapchat.users.videos.list` is now `snapchat.list.user_videos`). */
 export type SnapchatUsersVideosListParams = SnapchatListUserVideosParams;
@@ -13341,6 +14356,147 @@ export type WebPagesMarkdownGetParams = WebGetPageMarkdownParams;
 /** @deprecated The previous name of WebGetPageHtmlParams (`web.pages.html.get` is now `web.get.page_html`). */
 export type WebPagesHtmlGetParams = WebGetPageHtmlParams;
 
+/** @deprecated The previous name of TaobaoListTrendsParams (`taobao.trends.list` is now `taobao.list.trends`). */
+export type TaobaoTrendsListParams = TaobaoListTrendsParams;
+
+/** @deprecated The previous name of TaobaoListCategoryProductsParams (`taobao.categories.products.list` is now `taobao.list.category_products`). */
+export type TaobaoCategoriesProductsListParams = TaobaoListCategoryProductsParams;
+
+/** @deprecated The previous name of Alibaba1688ListTrendsParams (`alibaba_1688.trends.list` is now `alibaba_1688.list.trends`). */
+export type Alibaba1688TrendsListParams = Alibaba1688ListTrendsParams;
+
+/** @deprecated The previous name of Alibaba1688ListSearchSuggestionsParams (`alibaba_1688.suggestions.list` is now `alibaba_1688.list.search_suggestions`). */
+export type Alibaba1688SuggestionsListParams = Alibaba1688ListSearchSuggestionsParams;
+
+/** @deprecated The previous name of JdListSearchSuggestionsParams (`jd.suggestions.list` is now `jd.list.search_suggestions`). */
+export type JdSuggestionsListParams = JdListSearchSuggestionsParams;
+
+/** @deprecated The previous name of JdListProductReviewsParams (`jd.products.reviews.list` is now `jd.list.product_reviews`). */
+export type JdProductsReviewsListParams = JdListProductReviewsParams;
+
+/** @deprecated The previous name of XianyuListTrendsParams (`xianyu.trends.list` is now `xianyu.list.trends`). */
+export type XianyuTrendsListParams = XianyuListTrendsParams;
+
+/** @deprecated The previous name of XianyuListSearchSuggestionsParams (`xianyu.suggestions.list` is now `xianyu.list.search_suggestions`). */
+export type XianyuSuggestionsListParams = XianyuListSearchSuggestionsParams;
+
+/** @deprecated The previous name of ZhuanzhuanListBestsellersParams (`zhuanzhuan.bestsellers.list` is now `zhuanzhuan.list.bestsellers`). */
+export type ZhuanzhuanBestsellersListParams = ZhuanzhuanListBestsellersParams;
+
+/** @deprecated The previous name of ZhuanzhuanListNewProductsParams (`zhuanzhuan.products.new.list` is now `zhuanzhuan.list.new_products`). */
+export type ZhuanzhuanProductsNewListParams = ZhuanzhuanListNewProductsParams;
+
+/** @deprecated The previous name of ZhuanzhuanListProductOffersParams (`zhuanzhuan.products.offers.list` is now `zhuanzhuan.list.product_offers`). */
+export type ZhuanzhuanProductsOffersListParams = ZhuanzhuanListProductOffersParams;
+
+/** @deprecated The previous name of ZhuanzhuanListCategoriesParams (`zhuanzhuan.categories.list` is now `zhuanzhuan.list.categories`). */
+export type ZhuanzhuanCategoriesListParams = ZhuanzhuanListCategoriesParams;
+
+/** @deprecated The previous name of WeidianGetProductParams (`weidian.products.get` is now `weidian.get.product`). */
+export type WeidianProductsGetParams = WeidianGetProductParams;
+
+/** @deprecated The previous name of WeidianListProductReviewsParams (`weidian.products.reviews.list` is now `weidian.list.product_reviews`). */
+export type WeidianProductsReviewsListParams = WeidianListProductReviewsParams;
+
+/** @deprecated The previous name of WeidianGetShopParams (`weidian.shops.get` is now `weidian.get.shop`). */
+export type WeidianShopsGetParams = WeidianGetShopParams;
+
+/** @deprecated The previous name of WeidianListShopProductsParams (`weidian.shops.products.list` is now `weidian.list.shop_products`). */
+export type WeidianShopsProductsListParams = WeidianListShopProductsParams;
+
+/** @deprecated The previous name of AmazonListSearchSuggestionsParams (`amazon.suggestions.list` is now `amazon.list.search_suggestions`). */
+export type AmazonSuggestionsListParams = AmazonListSearchSuggestionsParams;
+
+/** @deprecated The previous name of AmazonListBestsellerCategoriesParams (`amazon.bestsellers.categories.list` is now `amazon.list.bestseller_categories`). */
+export type AmazonBestsellersCategoriesListParams = AmazonListBestsellerCategoriesParams;
+
+/** @deprecated The previous name of AmazonGetProductReviewSummaryParams (`amazon.products.review_summary.get` is now `amazon.get.product_review_summary`). */
+export type AmazonProductsReviewSummaryGetParams = AmazonGetProductReviewSummaryParams;
+
+/** @deprecated The previous name of AmazonGetSellerParams (`amazon.sellers.get` is now `amazon.get.seller`). */
+export type AmazonSellersGetParams = AmazonGetSellerParams;
+
+/** @deprecated The previous name of AliexpressGetProductReviewSummaryParams (`aliexpress.products.review_summary.get` is now `aliexpress.get.product_review_summary`). */
+export type AliexpressProductsReviewSummaryGetParams = AliexpressGetProductReviewSummaryParams;
+
+/** @deprecated The previous name of AliexpressGetShopParams (`aliexpress.shops.get` is now `aliexpress.get.shop`). */
+export type AliexpressShopsGetParams = AliexpressGetShopParams;
+
+/** @deprecated The previous name of WalmartListSearchSuggestionsParams (`walmart.suggestions.list` is now `walmart.list.search_suggestions`). */
+export type WalmartSuggestionsListParams = WalmartListSearchSuggestionsParams;
+
+/** @deprecated The previous name of WalmartGetProductReviewSummaryParams (`walmart.products.review_summary.get` is now `walmart.get.product_review_summary`). */
+export type WalmartProductsReviewSummaryGetParams = WalmartGetProductReviewSummaryParams;
+
+/** @deprecated The previous name of WalmartGetSellerParams (`walmart.sellers.get` is now `walmart.get.seller`). */
+export type WalmartSellersGetParams = WalmartGetSellerParams;
+
+/** @deprecated The previous name of WalmartListSellerProductsParams (`walmart.sellers.products.list` is now `walmart.list.seller_products`). */
+export type WalmartSellersProductsListParams = WalmartListSellerProductsParams;
+
+/** @deprecated The previous name of ShopeeListSearchSuggestionsParams (`shopee.suggestions.list` is now `shopee.list.search_suggestions`). */
+export type ShopeeSuggestionsListParams = ShopeeListSearchSuggestionsParams;
+
+/** @deprecated The previous name of CoupangListCategoryProductsParams (`coupang.categories.products.list` is now `coupang.list.category_products`). */
+export type CoupangCategoriesProductsListParams = CoupangListCategoryProductsParams;
+
+/** @deprecated The previous name of CoupangListPopularProductsParams (`coupang.products.popular.list` is now `coupang.list.popular_products`). */
+export type CoupangProductsPopularListParams = CoupangListPopularProductsParams;
+
+/** @deprecated The previous name of CoupangGetProductParams (`coupang.products.get` is now `coupang.get.product`). */
+export type CoupangProductsGetParams = CoupangGetProductParams;
+
+/** @deprecated The previous name of CoupangSearchProductsParams (`coupang.products.search` is now `coupang.search.products`). */
+export type CoupangProductsSearchParams = CoupangSearchProductsParams;
+
+/** @deprecated The previous name of CoupangSearchKoreaProductsParams (`coupang.products.search_korea` is now `coupang.search.korea_products`). */
+export type CoupangProductsSearchKoreaParams = CoupangSearchKoreaProductsParams;
+
+/** @deprecated The previous name of TokopediaListCategoryProductsParams (`tokopedia.categories.products.list` is now `tokopedia.list.category_products`). */
+export type TokopediaCategoriesProductsListParams = TokopediaListCategoryProductsParams;
+
+/** @deprecated The previous name of TokopediaRelatedProductsParams (`tokopedia.products.related` is now `tokopedia.related.products`). */
+export type TokopediaProductsRelatedParams = TokopediaRelatedProductsParams;
+
+/** @deprecated The previous name of TokopediaListProductSkusParams (`tokopedia.products.skus.list` is now `tokopedia.list.product_skus`). */
+export type TokopediaProductsSkusListParams = TokopediaListProductSkusParams;
+
+/** @deprecated The previous name of TokopediaListShopReviewsParams (`tokopedia.shops.reviews.list` is now `tokopedia.list.shop_reviews`). */
+export type TokopediaShopsReviewsListParams = TokopediaListShopReviewsParams;
+
+/** @deprecated The previous name of TokopediaSearchShopsParams (`tokopedia.shops.search` is now `tokopedia.search.shops`). */
+export type TokopediaShopsSearchParams = TokopediaSearchShopsParams;
+
+/** @deprecated The previous name of EbayListSearchSuggestionsParams (`ebay.suggestions.list` is now `ebay.list.search_suggestions`). */
+export type EbaySuggestionsListParams = EbayListSearchSuggestionsParams;
+
+/** @deprecated The previous name of EbayListSellerReviewsParams (`ebay.sellers.reviews.list` is now `ebay.list.seller_reviews`). */
+export type EbaySellersReviewsListParams = EbayListSellerReviewsParams;
+
+/** @deprecated The previous name of TrendyolListCategoriesParams (`trendyol.categories.list` is now `trendyol.list.categories`). */
+export type TrendyolCategoriesListParams = TrendyolListCategoriesParams;
+
+/** @deprecated The previous name of TrendyolHistoryProductPricesParams (`trendyol.products.prices.history` is now `trendyol.history.product_prices`). */
+export type TrendyolProductsPricesHistoryParams = TrendyolHistoryProductPricesParams;
+
+/** @deprecated The previous name of TrendyolListProductQuestionsParams (`trendyol.products.questions.list` is now `trendyol.list.product_questions`). */
+export type TrendyolProductsQuestionsListParams = TrendyolListProductQuestionsParams;
+
+/** @deprecated The previous name of TrendyolRelatedProductsParams (`trendyol.products.related` is now `trendyol.related.products`). */
+export type TrendyolProductsRelatedParams = TrendyolRelatedProductsParams;
+
+/** @deprecated The previous name of TrendyolListShopReviewsParams (`trendyol.shops.reviews.list` is now `trendyol.list.shop_reviews`). */
+export type TrendyolShopsReviewsListParams = TrendyolListShopReviewsParams;
+
+/** @deprecated The previous name of WildberriesGetProductParams (`wildberries.products.get` is now `wildberries.get.product`). */
+export type WildberriesProductsGetParams = WildberriesGetProductParams;
+
+/** @deprecated The previous name of WildberriesListProductReviewsParams (`wildberries.products.reviews.list` is now `wildberries.list.product_reviews`). */
+export type WildberriesProductsReviewsListParams = WildberriesListProductReviewsParams;
+
+/** @deprecated The previous name of WildberriesListProductQuestionsParams (`wildberries.products.questions.list` is now `wildberries.list.product_questions`). */
+export type WildberriesProductsQuestionsListParams = WildberriesListProductQuestionsParams;
+
 /** @deprecated The previous name of TiebaListForumPostsParams (`tieba.forums.posts.list` is now `tieba.list.forum_posts`). */
 export type TiebaForumsPostsListParams = TiebaListForumPostsParams;
 
@@ -13406,3 +14562,246 @@ export type NeteaseMusicArtistsTrendingParams = NeteaseMusicTrendingArtistsParam
 
 /** @deprecated The previous name of NeteaseMusicListArtistChartParams (`netease_music.artists.chart.list` is now `netease_music.list.artist_chart`). */
 export type NeteaseMusicArtistsChartListParams = NeteaseMusicListArtistChartParams;
+
+/** @deprecated The previous name of WechatChannelsGetAccountOwnerParams (`wechat_channels.users.owner.get` is now `wechat_channels.get.account_owner`). */
+export type WechatChannelsUsersOwnerGetParams = WechatChannelsGetAccountOwnerParams;
+
+/** @deprecated The previous name of WeiboSearchVideosParams (`weibo.videos.search` is now `weibo.search.videos`). */
+export type WeiboVideosSearchParams = WeiboSearchVideosParams;
+
+/** @deprecated The previous name of KuaishouSearchImagesParams (`kuaishou.images.search` is now `kuaishou.search.images`). */
+export type KuaishouImagesSearchParams = KuaishouSearchImagesParams;
+
+/** @deprecated The previous name of BilibiliListVideoRankingParams (`bilibili.videos.ranking.list` is now `bilibili.list.video_ranking`). */
+export type BilibiliVideosRankingListParams = BilibiliListVideoRankingParams;
+
+/** @deprecated The previous name of BilibiliListCategoryVideosParams (`bilibili.categories.videos.list` is now `bilibili.list.category_videos`). */
+export type BilibiliCategoriesVideosListParams = BilibiliListCategoryVideosParams;
+
+/** @deprecated The previous name of BilibiliListLiveRoomsParams (`bilibili.live.rooms.list` is now `bilibili.list.live_rooms`). */
+export type BilibiliLiveRoomsListParams = BilibiliListLiveRoomsParams;
+
+/** @deprecated The previous name of BilibiliSearchTopicsParams (`bilibili.topics.search` is now `bilibili.search.topics`). */
+export type BilibiliTopicsSearchParams = BilibiliSearchTopicsParams;
+
+/** @deprecated The previous name of BilibiliGetTopicParams (`bilibili.topics.get` is now `bilibili.get.topic`). */
+export type BilibiliTopicsGetParams = BilibiliGetTopicParams;
+
+/** @deprecated The previous name of BilibiliRelatedKeywordsParams (`bilibili.keywords.related` is now `bilibili.related.keywords`). */
+export type BilibiliKeywordsRelatedParams = BilibiliRelatedKeywordsParams;
+
+/** @deprecated The previous name of BilibiliListEventsParams (`bilibili.events.list` is now `bilibili.list.events`). */
+export type BilibiliEventsListParams = BilibiliListEventsParams;
+
+/** @deprecated The previous name of BilibiliGetEventParams (`bilibili.events.get` is now `bilibili.get.event`). */
+export type BilibiliEventsGetParams = BilibiliGetEventParams;
+
+/** @deprecated The previous name of DoubanSearchTitlesParams (`douban.titles.search` is now `douban.search.titles`). */
+export type DoubanTitlesSearchParams = DoubanSearchTitlesParams;
+
+/** @deprecated The previous name of HongguoTrendingSeriesParams (`hongguo.series.trending` is now `hongguo.trending.series`). */
+export type HongguoSeriesTrendingParams = HongguoTrendingSeriesParams;
+
+/** @deprecated The previous name of HongguoGetSeriesParams (`hongguo.series.get` is now `hongguo.get.series`). */
+export type HongguoSeriesGetParams = HongguoGetSeriesParams;
+
+/** @deprecated The previous name of HongguoRelatedKeywordsParams (`hongguo.keywords.related` is now `hongguo.related.keywords`). */
+export type HongguoKeywordsRelatedParams = HongguoRelatedKeywordsParams;
+
+/** @deprecated The previous name of IqiyiListTrendsParams (`iqiyi.trends.list` is now `iqiyi.list.trends`). */
+export type IqiyiTrendsListParams = IqiyiListTrendsParams;
+
+/** @deprecated The previous name of IqiyiRelatedKeywordsParams (`iqiyi.keywords.related` is now `iqiyi.related.keywords`). */
+export type IqiyiKeywordsRelatedParams = IqiyiRelatedKeywordsParams;
+
+/** @deprecated The previous name of IqiyiListTitlesParams (`iqiyi.titles.list` is now `iqiyi.list.titles`). */
+export type IqiyiTitlesListParams = IqiyiListTitlesParams;
+
+/** @deprecated The previous name of IqiyiListTitleEpisodesParams (`iqiyi.titles.episodes.list` is now `iqiyi.list.title_episodes`). */
+export type IqiyiTitlesEpisodesListParams = IqiyiListTitleEpisodesParams;
+
+/** @deprecated The previous name of YoukuRelatedKeywordsParams (`youku.keywords.related` is now `youku.related.keywords`). */
+export type YoukuKeywordsRelatedParams = YoukuRelatedKeywordsParams;
+
+/** @deprecated The previous name of TiebaSearchPostsParams (`tieba.posts.search` is now `tieba.search.posts`). */
+export type TiebaPostsSearchParams = TiebaSearchPostsParams;
+
+/** @deprecated The previous name of TiebaListPostCommentsParams (`tieba.posts.comments.list` is now `tieba.list.post_comments`). */
+export type TiebaPostsCommentsListParams = TiebaListPostCommentsParams;
+
+/** @deprecated The previous name of FanqieTrendingBooksParams (`fanqie.books.trending` is now `fanqie.trending.books`). */
+export type FanqieBooksTrendingParams = FanqieTrendingBooksParams;
+
+/** @deprecated The previous name of FanqieListCategoriesParams (`fanqie.categories.list` is now `fanqie.list.categories`). */
+export type FanqieCategoriesListParams = FanqieListCategoriesParams;
+
+/** @deprecated The previous name of FanqieGetBookParams (`fanqie.books.get` is now `fanqie.get.book`). */
+export type FanqieBooksGetParams = FanqieGetBookParams;
+
+/** @deprecated The previous name of PipixiaGetUserParams (`pipixia.users.get` is now `pipixia.get.user`). */
+export type PipixiaUsersGetParams = PipixiaGetUserParams;
+
+/** @deprecated The previous name of PipixiaListUserPostsParams (`pipixia.users.posts.list` is now `pipixia.list.user_posts`). */
+export type PipixiaUsersPostsListParams = PipixiaListUserPostsParams;
+
+/** @deprecated The previous name of XiguaGetVideoMediaParams (`xigua.videos.media.get` is now `xigua.get.video_media`). */
+export type XiguaVideosMediaGetParams = XiguaGetVideoMediaParams;
+
+/** @deprecated The previous name of AllSearchPostsParams (`all.posts.search` is now `all.search.posts`). */
+export type AllPostsSearchParams = AllSearchPostsParams;
+
+/** @deprecated The previous name of YoutubeListHashtagVideosParams (`youtube.hashtags.videos.list` is now `youtube.list.hashtag_videos`). */
+export type YoutubeHashtagsVideosListParams = YoutubeListHashtagVideosParams;
+
+/** @deprecated The previous name of YoutubeSearchChannelVideosParams (`youtube.channels.videos.search` is now `youtube.search.channel_videos`). */
+export type YoutubeChannelsVideosSearchParams = YoutubeSearchChannelVideosParams;
+
+/** @deprecated The previous name of ThreadsListUserMediaParams (`threads.users.media.list` is now `threads.list.user_media`). */
+export type ThreadsUsersMediaListParams = ThreadsListUserMediaParams;
+
+/** @deprecated The previous name of ThreadsListThreadPostsParams (`threads.threads.posts.list` is now `threads.list.thread_posts`). */
+export type ThreadsThreadsPostsListParams = ThreadsListThreadPostsParams;
+
+/** @deprecated The previous name of ThreadsListSearchSuggestionsParams (`threads.suggestions.list` is now `threads.list.search_suggestions`). */
+export type ThreadsSuggestionsListParams = ThreadsListSearchSuggestionsParams;
+
+/** @deprecated The previous name of GooglePlayListSearchSuggestionsParams (`google_play.suggestions.list` is now `google_play.list.search_suggestions`). */
+export type GooglePlaySuggestionsListParams = GooglePlayListSearchSuggestionsParams;
+
+/** @deprecated The previous name of AppStoreListChartAppsParams (`app_store.charts.apps.list` is now `app_store.list.chart_apps`). */
+export type AppStoreChartsAppsListParams = AppStoreListChartAppsParams;
+
+/** @deprecated The previous name of AppStoreRelatedAppsParams (`app_store.apps.related` is now `app_store.related.apps`). */
+export type AppStoreAppsRelatedParams = AppStoreRelatedAppsParams;
+
+/** @deprecated The previous name of AppStoreListDeveloperAppsParams (`app_store.developers.apps.list` is now `app_store.list.developer_apps`). */
+export type AppStoreDevelopersAppsListParams = AppStoreListDeveloperAppsParams;
+
+/** @deprecated The previous name of FacebookListPageReviewsParams (`facebook.pages.reviews.list` is now `facebook.list.page_reviews`). */
+export type FacebookPagesReviewsListParams = FacebookListPageReviewsParams;
+
+/** @deprecated The previous name of NaverListSearchSuggestionsParams (`naver.suggestions.list` is now `naver.list.search_suggestions`). */
+export type NaverSuggestionsListParams = NaverListSearchSuggestionsParams;
+
+/** @deprecated The previous name of NaverListPlaceReviewsParams (`naver.places.reviews.list` is now `naver.list.place_reviews`). */
+export type NaverPlacesReviewsListParams = NaverListPlaceReviewsParams;
+
+/** @deprecated The previous name of GoogleListNewsEditionsParams (`google.news.editions.list` is now `google.list.news_editions`). */
+export type GoogleNewsEditionsListParams = GoogleListNewsEditionsParams;
+
+/** @deprecated The previous name of GoogleListMapsSuggestionsParams (`google.maps.suggestions.list` is now `google.list.maps_suggestions`). */
+export type GoogleMapsSuggestionsListParams = GoogleListMapsSuggestionsParams;
+
+/** @deprecated The previous name of YoutubeTrendingShortsParams (`youtube.shorts.trending` is now `youtube.trending.shorts`). */
+export type YoutubeShortsTrendingParams = YoutubeTrendingShortsParams;
+
+/** @deprecated The previous name of FacebookGetAnswerParams (`facebook.answers.get` is now `facebook.get.answer`). */
+export type FacebookAnswersGetParams = FacebookGetAnswerParams;
+
+/** @deprecated The previous name of FacebookListPageVideosParams (`facebook.pages.videos.list` is now `facebook.list.page_videos`). */
+export type FacebookPagesVideosListParams = FacebookListPageVideosParams;
+
+/** @deprecated The previous name of TiktokGetUserAudienceParams (`tiktok.users.audience.get` is now `tiktok.get.user_audience`). */
+export type TiktokUsersAudienceGetParams = TiktokGetUserAudienceParams;
+
+/** @deprecated The previous name of Lemon8GetUserParams (`lemon8.users.get` is now `lemon8.get.user`). */
+export type Lemon8UsersGetParams = Lemon8GetUserParams;
+
+/** @deprecated The previous name of WeiboListVideoChannelsParams (`weibo.videos.channels.list` is now `weibo.list.video_channels`). */
+export type WeiboVideosChannelsListParams = WeiboListVideoChannelsParams;
+
+/** @deprecated The previous name of WeiboListChannelVideosParams (`weibo.channels.videos.list` is now `weibo.list.channel_videos`). */
+export type WeiboChannelsVideosListParams = WeiboListChannelVideosParams;
+
+/** @deprecated The previous name of WeiboListUserAudiosParams (`weibo.users.audios.list` is now `weibo.list.user_audios`). */
+export type WeiboUsersAudiosListParams = WeiboListUserAudiosParams;
+
+/** @deprecated The previous name of WeiboGetUserSuperTopicParams (`weibo.users.super_topic.get` is now `weibo.get.user_super_topic`). */
+export type WeiboUsersSuperTopicGetParams = WeiboGetUserSuperTopicParams;
+
+/** @deprecated The previous name of WeiboListLiveRoomsParams (`weibo.live.rooms.list` is now `weibo.list.live_rooms`). */
+export type WeiboLiveRoomsListParams = WeiboListLiveRoomsParams;
+
+/** @deprecated The previous name of WeiboGetLiveRoomParams (`weibo.live.rooms.get` is now `weibo.get.live_room`). */
+export type WeiboLiveRoomsGetParams = WeiboGetLiveRoomParams;
+
+/** @deprecated The previous name of WeiboGetArticleParams (`weibo.articles.get` is now `weibo.get.article`). */
+export type WeiboArticlesGetParams = WeiboGetArticleParams;
+
+/** @deprecated The previous name of WeiboListTodayTrendsParams (`weibo.trends.today.list` is now `weibo.list.today_trends`). */
+export type WeiboTrendsTodayListParams = WeiboListTodayTrendsParams;
+
+/** @deprecated The previous name of WeiboGetTrendParams (`weibo.trends.get` is now `weibo.get.trend`). */
+export type WeiboTrendsGetParams = WeiboGetTrendParams;
+
+/** @deprecated The previous name of WeiboListTrendBriefsParams (`weibo.trends.briefs.list` is now `weibo.list.trend_briefs`). */
+export type WeiboTrendsBriefsListParams = WeiboListTrendBriefsParams;
+
+/** @deprecated The previous name of WeiboGetTopicParams (`weibo.topics.get` is now `weibo.get.topic`). */
+export type WeiboTopicsGetParams = WeiboGetTopicParams;
+
+/** @deprecated The previous name of WeiboHistoryTopicParams (`weibo.topics.history` is now `weibo.history.topic`). */
+export type WeiboTopicsHistoryParams = WeiboHistoryTopicParams;
+
+/** @deprecated The previous name of WeiboMetricsKeywordParams (`weibo.keywords.metrics` is now `weibo.metrics.keyword`). */
+export type WeiboKeywordsMetricsParams = WeiboMetricsKeywordParams;
+
+/** @deprecated The previous name of WeiboHistoryKeywordParams (`weibo.keywords.history` is now `weibo.history.keyword`). */
+export type WeiboKeywordsHistoryParams = WeiboHistoryKeywordParams;
+
+/** @deprecated The previous name of WeiboHistoryAiSearchIndexParams (`weibo.ai_search.index.history` is now `weibo.history.ai_search_index`). */
+export type WeiboAiSearchIndexHistoryParams = WeiboHistoryAiSearchIndexParams;
+
+/** @deprecated The previous name of WeiboRelatedQuestionsParams (`weibo.questions.related` is now `weibo.related.questions`). */
+export type WeiboQuestionsRelatedParams = WeiboRelatedQuestionsParams;
+
+/** @deprecated The previous name of KuaishouGetProductParams (`kuaishou.products.get` is now `kuaishou.get.product`). */
+export type KuaishouProductsGetParams = KuaishouGetProductParams;
+
+/** @deprecated The previous name of KuaishouListProductReviewsParams (`kuaishou.products.reviews.list` is now `kuaishou.list.product_reviews`). */
+export type KuaishouProductsReviewsListParams = KuaishouListProductReviewsParams;
+
+/** @deprecated The previous name of KuaishouGetShopParams (`kuaishou.shops.get` is now `kuaishou.get.shop`). */
+export type KuaishouShopsGetParams = KuaishouGetShopParams;
+
+/** @deprecated The previous name of BilibiliListBangumiEpisodesParams (`bilibili.bangumi.episodes.list` is now `bilibili.list.bangumi_episodes`). */
+export type BilibiliBangumiEpisodesListParams = BilibiliListBangumiEpisodesParams;
+
+/** @deprecated The previous name of BilibiliListBangumiLibraryParams (`bilibili.bangumi.library.list` is now `bilibili.list.bangumi_library`). */
+export type BilibiliBangumiLibraryListParams = BilibiliListBangumiLibraryParams;
+
+/** @deprecated The previous name of BilibiliListBangumiRankingParams (`bilibili.bangumi.ranking.list` is now `bilibili.list.bangumi_ranking`). */
+export type BilibiliBangumiRankingListParams = BilibiliListBangumiRankingParams;
+
+/** @deprecated The previous name of BilibiliListAllBangumiReviewsParams (`bilibili.bangumi.reviews.all.list` is now `bilibili.list.all_bangumi_reviews`). */
+export type BilibiliBangumiReviewsAllListParams = BilibiliListAllBangumiReviewsParams;
+
+/** @deprecated The previous name of ShopeeListFlashSalesParams (`shopee.flash_sales.list` is now `shopee.list.flash_sales`). */
+export type ShopeeFlashSalesListParams = ShopeeListFlashSalesParams;
+
+/** @deprecated The previous name of ShopeeListOfficialShopsParams (`shopee.shops.official.list` is now `shopee.list.official_shops`). */
+export type ShopeeShopsOfficialListParams = ShopeeListOfficialShopsParams;
+
+/** @deprecated The previous name of ProducthuntListLeaderboardParams (`producthunt.leaderboard.list` is now `producthunt.list.leaderboard`). */
+export type ProducthuntLeaderboardListParams = ProducthuntListLeaderboardParams;
+
+/** @deprecated The previous name of AgodaSearchCitiesParams (`agoda.cities.search` is now `agoda.search.cities`). */
+export type AgodaCitiesSearchParams = AgodaSearchCitiesParams;
+
+/** @deprecated The previous name of AgodaSearchHotelsParams (`agoda.hotels.search` is now `agoda.search.hotels`). */
+export type AgodaHotelsSearchParams = AgodaSearchHotelsParams;
+
+/** @deprecated The previous name of AgodaListHotelReviewsParams (`agoda.hotels.reviews.list` is now `agoda.list.hotel_reviews`). */
+export type AgodaHotelsReviewsListParams = AgodaListHotelReviewsParams;
+
+/** @deprecated The previous name of PolymarketListSeriesParams (`polymarket.series.list` is now `polymarket.list.series`). */
+export type PolymarketSeriesListParams = PolymarketListSeriesParams;
+
+/** @deprecated The previous name of BehanceSearchProjectsParams (`behance.projects.search` is now `behance.search.projects`). */
+export type BehanceProjectsSearchParams = BehanceSearchProjectsParams;
+
+/** @deprecated The previous name of BehanceGetProjectParams (`behance.projects.get` is now `behance.get.project`). */
+export type BehanceProjectsGetParams = BehanceGetProjectParams;
+
+/** @deprecated The previous name of BehanceListUserProjectsParams (`behance.users.projects.list` is now `behance.list.user_projects`). */
+export type BehanceUsersProjectsListParams = BehanceListUserProjectsParams;

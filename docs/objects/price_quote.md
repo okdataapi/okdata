@@ -38,3 +38,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Zhuanzhuan trade-in price table](https://okdata.online/apis/zhuanzhuan/trade_in/prices/list/) (`zhuanzhuan.list.trade_in_prices`): $0.06 per call · about 4000 results per page
 - [Zhuanzhuan model trade-in quote](https://okdata.online/apis/zhuanzhuan/trade_in/quote/get/) (`zhuanzhuan.get.trade_in_quote`): $0.035 per call
 - [Zhuanzhuan hot trade-in models](https://okdata.online/apis/zhuanzhuan/trade_in/models/trending/) (`zhuanzhuan.trending.trade_in_models`): $0.06 per call · about 10 results per page
+- [Zhuanzhuan best-selling models](https://okdata.online/apis/zhuanzhuan/bestsellers/list/) (`zhuanzhuan.list.bestsellers`): $0.06 per call · about 20 results per page
+- [Trendyol daily price history](https://okdata.online/apis/trendyol/products/prices/history/) (`trendyol.history.product_prices`): $0.035 per call

@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/guides/xiaohongshu-api-python/
 
 > A Python client for public Xiaohongshu (RedNote) data: note search, note detail, creator profile, a creator's notes and comments, with paging, retries and the cost of a run.
 
-Xiaohongshu's official open platform is built for shops, not for reading public notes, so this guide calls five okdata endpoints from plain requests: note search, note detail, account profile, account notes and note comments. The worked example is 5 calls and costs $0.192; a call that reaches the platform is charged even when it comes back empty, not found or failed.
+Xiaohongshu's official open platform is built for shops, not for reading public notes, so this guide calls five okdata endpoints from plain requests: note search, note detail, account profile, account notes and note comments. The worked example is 5 calls and costs $0.207; a call that reaches the platform is charged even when it comes back empty, not found or failed.
 
 Updated 2026-11-12
 
@@ -58,7 +58,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/get/note" \
 
 ### Step 6: comments under a note
 
-[Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) needs the note `id` and returns about 10 top-level comments per call for $0.045, each with `text`, `author`, `likes`, `replies`, `published_at` and `ip_location`.
+[Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) needs the note `id` and returns about 10 top-level comments per call for $0.06, each with `text`, `author`, `likes`, `replies`, `published_at` and `ip_location`.
 
 ```bash
 curl -G "https://api.okdata.online/v1/xiaohongshu/list/note_comments" \
@@ -138,7 +138,7 @@ with open("xhs_report.json", "w", encoding="utf-8") as f:
     json.dump(report, f, ensure_ascii=False, indent=2)
 ```
 
-Scale it by raising the caps and looping over more notes. Twenty notes in full with three comment pages each is $3.60.
+Scale it by raising the caps and looping over more notes. Twenty notes in full with three comment pages each is $4.50.
 
 ## Good to know
 
@@ -161,8 +161,8 @@ One search for 防晒霜 (sunscreen), the most-liked note in full, its author's 
 | [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) | 1 | $0.045 | $0.045 |
 | [Xiaohongshu account profile](https://okdata.online/apis/xiaohongshu/users/get/) | 1 | $0.022 | $0.022 |
 | [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) | 1 | $0.035 | $0.035 |
-| [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) | 1 | $0.045 | $0.045 |
-| Total | 5 |  | $0.192 |
+| [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) | 1 | $0.06 | $0.06 |
+| Total | 5 |  | $0.207 |
 
 Prices in force when this page was built. A call that reached the platform is charged even when it comes back empty or fails.
 
@@ -190,7 +190,7 @@ MCP: `https://api.okdata.online/mcp`
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) `xiaohongshu.get.note`: $0.045 per call
 - [Xiaohongshu account profile](https://okdata.online/apis/xiaohongshu/users/get/) `xiaohongshu.get.user`: $0.022 per call
 - [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) `xiaohongshu.list.user_notes`: $0.035 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`: $0.06 per call · about 10 comments per page
 
 ## More about Xiaohongshu (RedNote)
 
@@ -198,16 +198,16 @@ MCP: `https://api.okdata.online/mcp`
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
 - [How much does a Xiaohongshu (RedNote) note search API cost, per 1,000 notes and comments?](https://okdata.online/answers/xiaohongshu-note-search-api-price/)
 - [Is there a Xiaohongshu MCP server that doesn't need a QR code login?](https://okdata.online/answers/xiaohongshu-mcp-qr-login-expires/)
+- [Xiaohongshu user ID vs 小红书号: which one does an API need?](https://okdata.online/answers/xiaohongshu-user-id-vs-red-id/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
-- [Does Xiaohongshu have an official API for searching notes and reading comments?](https://okdata.online/answers/xiaohongshu-official-api/)
-- [What does the Xiaohongshu (RedNote) Open Platform API offer, who can apply, and what does it cost?](https://okdata.online/answers/xiaohongshu-open-platform-api/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

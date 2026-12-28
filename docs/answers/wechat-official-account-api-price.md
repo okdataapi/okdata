@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/wechat-official-account-api-price/
 
 > What WeChat Official Account articles cost through an API, per call and per 1,000 (lists, read counts, full text), next to what WeChat's own free API allows, with worked examples.
 
-**Short answer: **Four prices on okdata: account search is $0.064 per account returned (at most $0.64 a call), an article-history page of 10 is $0.022, one article's reads, likes and other counts are $0.035, and one article's full text is $0.022. Listing 1,000 articles costs $2.20; the list usually has no reads or likes, so their numbers add $35.00 and their full text $22.00. WeChat's own API is free but returns only your own account's articles, up to 20 per call.
+**Short answer: **Four prices on okdata: account search is $0.064 per account returned (at most $0.64 a call), an article-history page of 10 is $0.028, one article's reads, likes and other counts are $0.045, and one article's full text is $0.022. Listing 1,000 articles costs $2.80; the list usually has no reads or likes, so their numbers add $45.00 and their full text $22.00. WeChat's own API is free but returns only your own account's articles, up to 20 per call.
 
 You pay per call, and most WeChat jobs use four calls. Finding an account, listing its articles, getting an article's reads and likes, and reading its full text each have one price, and the bill for any job is those four multiplied out. There is no monthly plan.
 
@@ -13,8 +13,8 @@ You pay per call, and most WeChat jobs use four calls. Finding an account, listi
 | What | Endpoint | Price | Per 1,000 |
 |---|---|---|---|
 | Find accounts by name or keyword | [Official Account search](/apis/wechat_mp/accounts/search/) | $0.064 per account returned, at most $0.64 a call | $64.00 per 1,000 accounts |
-| List an account's articles, 10 a page | [Article history](/apis/wechat_mp/accounts/articles/list/) | $0.022 per page | $2.20 per 1,000 articles listed |
-| Reads, likes, 在看, shares, saves and comments of one article | [Article stats](/apis/wechat_mp/articles/metrics/) | $0.035 per article | $35.00 per 1,000 articles |
+| List an account's articles, 10 a page | [Article history](/apis/wechat_mp/accounts/articles/list/) | $0.028 per page | $2.80 per 1,000 articles listed |
+| Reads, likes, 在看, shares, saves and comments of one article | [Article stats](/apis/wechat_mp/articles/metrics/) | $0.045 per article | $45.00 per 1,000 articles |
 | Full text of one article | [Article detail](/apis/wechat_mp/articles/get/) | $0.022 per article | $22.00 per 1,000 articles |
 
 The list carries title, link, summary and publish time, but reads and likes are usually not included in it; those take one stats call per article. Many jobs need neither the numbers nor the full text.
@@ -23,11 +23,11 @@ The list carries title, link, summary and publish time, but reads and likes are 
 
 | Job | WeChat's own API | okdata per call | Items per call (our run, 18 Dec 2026) | okdata per 1,000 |
 |---|---|---|---|---|
-| List published articles | Free, but only your own account's: 1 to 20 per call, 100 calls a day on a new account; a subscription account must be verified | $0.022 | 10 (titles, links, times) | $2.20 |
+| List published articles | Free, but only your own account's: 1 to 20 per call, 100 calls a day on a new account; a subscription account must be verified | $0.028 | 10 (titles, links, times) | $2.80 |
 | Full text | Your own articles only | $0.022 | 1 | $22.00 |
-| Reads and likes | Your own articles, verified accounts only, one day per query, data from 1 November 2025 | $0.035 | 1 | $35.00 |
+| Reads and likes | Your own articles, verified accounts only, one day per query, data from 1 November 2025 | $0.045 | 1 | $45.00 |
 
-WeChat's figures come from its developer docs, read on 18 December 2026: the published-list call (`freepublish_batchget`) returns only the calling account's own articles, and since July 2025 personal and unverified accounts have lost access to it. The [limits page](/answers/wechat-mp-api-limits/) lists every daily quota. Our run listed one large news account and got a full page of 10. A list plus full text for 1,000 articles comes to $24.20.
+WeChat's figures come from its developer docs, read on 18 December 2026: the published-list call (`freepublish_batchget`) returns only the calling account's own articles, and since July 2025 personal and unverified accounts have lost access to it. The [limits page](/answers/wechat-mp-api-limits/) lists every daily quota. Our run listed one large news account and got a full page of 10. A list plus full text for 1,000 articles comes to $24.80.
 
 Other kinds of service bill differently:
 
@@ -41,11 +41,11 @@ Other kinds of service bill differently:
 
 | Job | Calls | Cost |
 |---|---|---|
-| One account's newest 20 articles with full text | 1 search + 2 lists + 20 details | $1.124 |
-| 10 competitors checked daily for 30 days, list only | 300 lists | $6.60 |
-| Knowledge base of 1,000 articles | 100 lists + 1,000 details | $24.20 |
-| Reads of the last 50 articles on 20 accounts | 100 lists + 1,000 stats | $37.20 |
-| Same, headlines only (say 15 per account) | 100 lists + 300 stats | $12.70 |
+| One account's newest 20 articles with full text | 1 search + 2 lists + 20 details | $1.136 |
+| 10 competitors checked daily for 30 days, list only | 300 lists | $8.40 |
+| Knowledge base of 1,000 articles | 100 lists + 1,000 details | $24.80 |
+| Reads of the last 50 articles on 20 accounts | 100 lists + 1,000 stats | $47.80 |
+| Same, headlines only (say 15 per account) | 100 lists + 300 stats | $16.30 |
 
 Search costs in the first row assume a full page of results; searching an exact name usually returns fewer accounts and costs less. Reads are the expensive part of any comparison: the numbers of 1,000 articles take 1,000 calls, against 100 to list them. Checking only the headline of each push (`ext.position` 1 with `view=full`), or only the last 10 articles per account, usually tells you as much.
 
@@ -72,8 +72,8 @@ If the account is yours, WeChat's official API is free and gives you more, inclu
 ## Endpoints used
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`: $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
 
 ## More about WeChat Official Accounts
@@ -86,12 +86,12 @@ If the account is yours, WeChat's official API is free and gives you more, inclu
 - [Is there an MCP server for WeChat Official Account articles?](https://okdata.online/answers/wechat-official-account-mcp-server/)
 - [Is there an API for WeChat article read counts and likes?](https://okdata.online/answers/wechat-article-read-count-api/)
 - [What are the WeChat Official Account API call limits, and can it read other accounts' articles?](https://okdata.online/answers/wechat-mp-api-limits/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

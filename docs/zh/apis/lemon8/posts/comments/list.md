@@ -194,3 +194,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Lemon8 帖子详情](https://okdata.online/zh/apis/lemon8/posts/get/)：$0.0025/次
 - [Lemon8 热搜](https://okdata.online/zh/apis/lemon8/trends/list/)：$0.0025/次 · 每页约 10 条榜单
 - [Lemon8 话题](https://okdata.online/zh/apis/lemon8/topics/get/)：$0.0025/次
+- [Lemon8 账号信息](https://okdata.online/zh/apis/lemon8/users/get/)：$0.0025/次

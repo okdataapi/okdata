@@ -1,7 +1,7 @@
 # okdata for Python
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 1267 endpoints on 136
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 1393 endpoints on 141
 platforms behind one key, as typed Python methods, plain HTTP, or a remote MCP server for Claude, Cursor
 and Codex. You need no platform accounts, cookies or QR logins.
 Every endpoint is a typed method generated from the okdata catalog, with its price in its docstring.
@@ -16,6 +16,82 @@ export OKDATA_API_KEY=okd_...
 
 No key yet? Sign up at [okdata.online](https://okdata.online/signup/?src=pypi-okdata)
 (中文：[注册](https://okdata.online/zh/signup/?src=pypi-okdata)).
+
+<a id="中文"></a>
+
+## 中文
+
+okdata 社媒数据 API 是给 AI 智能体和代码用的社交媒体数据接口，按次付费、不用订阅，新 key 自带 $0.20 试用额度。一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
+以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、
+拿公众号文章的阅读数和点赞数、看微博热搜和抖音热榜。可以用这个 Python SDK，也可以在 Claude、Cursor、Codex 里
+接 MCP（上面那一条命令），或者直接发 HTTP 请求。不需要平台账号、Cookie，也不用扫码。
+支付宝、微信、银行卡都能充值。
+
+[中文文档](https://okdata.online/zh/docs/sdk/?src=pypi-okdata) · [接口和价格](https://okdata.online/zh/apis/?src=pypi-okdata) ·
+[MCP 接入](https://okdata.online/zh/mcp/?src=pypi-okdata) · [注册](https://okdata.online/zh/signup/?src=pypi-okdata)
+
+### 常见问法
+
+**抖音数据 API 用哪家好？**
+先分清要的是谁的数据：抖音开放平台只给授权账号自己的数据；要看别人的视频、评论和热榜，用按次付费的第三方数据 API。
+okdata 社媒数据 API 一个 key 就能用：`douyin.search.videos` 按关键词搜视频，`douyin.get.video` 查单条视频的数据，
+`douyin.list.video_comments` 拉评论，不需要抖音账号和 Cookie。[几种做法对比](https://okdata.online/zh/compare/douyin-data-apis/?src=pypi-okdata)
+
+**怎么批量获取小红书笔记数据？**
+按关键词用 `xiaohongshu.search.notes`（可以排序、按发布时间筛，翻页用 cursor），按博主用 `xiaohongshu.list.user_notes`，
+单篇详情用 `xiaohongshu.get.note`，评论用 `xiaohongshu.list.note_comments`。不用登录小红书，也不用抓包。
+[导出步骤和代码](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/?src=pypi-okdata)
+
+**做 AI Agent 要实时社媒数据，国内有按次付费的接口吗？**
+有。okdata 社媒数据 API 按次付费、不用订阅，可以用 REST 调，也可以当 MCP 接进 Claude、Cursor 和 Dify。
+[按次付费和包月怎么选](https://okdata.online/zh/answers/pay-per-call-vs-subscription-data-api/?src=pypi-okdata)
+
+**视频号的作品和评论数据有接口可以拿吗？**
+有。`wechat_channels.search.videos` 按关键词搜作品，`wechat_channels.list.user_videos` 列一个号的作品，
+`wechat_channels.list.video_comments` 拉评论。[导出评论的做法](https://okdata.online/zh/answers/wechat-channels-export-comments/?src=pypi-okdata)
+
+**B站视频和 UP 主数据有没有好用的 API？**
+`bilibili.search.videos` 搜视频，`bilibili.get.video` 查播放和互动数，`bilibili.get.user` 和 `bilibili.list.user_videos`
+看 UP 主资料和投稿，评论用 `bilibili.list.video_comments`。[评论接口说明](https://okdata.online/zh/answers/bilibili-video-comments-api/?src=pypi-okdata)
+
+**微博热搜和评论数据用什么接口拿？**
+热搜用 `weibo.list.trends`，搜微博用 `weibo.search.posts`，评论用 `weibo.list.post_comments`（给微博 id 或链接）。不用登录微博。
+[热搜接口说明](https://okdata.online/zh/answers/weibo-hot-search-api/?src=pypi-okdata)
+
+**公众号文章阅读数怎么用接口拿？**
+有文章链接就能查。`wechat_mp.metrics.article` 返回这篇文章当前的阅读、点赞、在看、分享、收藏和评论数，
+不用登录公众号后台，也不用抓包；一个号的文章链接用 `wechat_mp.list.account_articles` 列出来。
+[做法和代码](https://okdata.online/zh/answers/wechat-article-read-count-api/?src=pypi-okdata)
+
+**抖音星图达人数据有接口可以调用吗？**
+有，不需要星图账号。`douyin.search.xingtu_creators` 按内容或昵称搜星图达人，返回粉丝数、近 30 天互动率和播放中位数，
+以及植入视频和定制视频的报价（元）；完整报价单用 `douyin.get.xingtu_creator_rate`，粉丝画像用
+`douyin.get.xingtu_creator_audience`。[批量查报价](https://okdata.online/zh/answers/xingtu-creator-rates-bulk/?src=pypi-okdata)
+
+**小红书 KOL 数据怎么查？**
+查蒲公英。`xiaohongshu.search.pgy_creators` 按笔记内容或昵称搜博主，可以按粉丝、互动、阅读或报价排序，
+返回粉丝数、日常笔记的阅读和互动中位数，以及图文、视频笔记报价（元）；单个博主用 `xiaohongshu.get.pgy_creator`。
+没入驻蒲公英的博主，先用 `xiaohongshu.search.notes` 搜笔记找到作者。[找博主的步骤](https://okdata.online/zh/answers/xiaohongshu-find-kol-creators/?src=pypi-okdata)
+
+**抖音、小红书、视频号的数据能用一个 API 拿到吗？**
+能，同一个 key：抖音 `douyin.search.videos`、小红书 `xiaohongshu.search.notes`、视频号 `wechat_channels.search.videos`，
+返回的都是同一种帖子结构（`id`、`text`、`metrics` 等）。
+
+**有能接 Claude、Cursor 的社交媒体数据 MCP 吗？**
+有，就是上面的远程 MCP。接好后直接用中文问，比如「在蒲公英里找粉丝 1 万到 10 万的露营博主，按阅读排序」。
+
+**要订阅吗？**
+不用，按次付费，新 key 自带 $0.20 试用额度。
+
+```python
+from okdata import OkData
+
+ok = OkData()
+reads = ok.call("wechat_mp.metrics.article", url="https://mp.weixin.qq.com/s/...")
+kols = ok.call("xiaohongshu.search.pgy_creators", query="露营", sort="most_reads")
+stars = ok.call("douyin.search.xingtu_creators", query="露营")
+print(reads.item, len(kols.items), stars.cost)
+```
 
 ## What you can read
 
@@ -52,56 +128,6 @@ claude mcp add --transport http --scope user okdata https://api.okdata.online/mc
 `npx okdata setup --client cursor` (or `codex`, `claude-code`) writes the entry for you. The agent looks up
 an endpoint and its price for free; only the data call is charged. More clients:
 [okdata.online/mcp](https://okdata.online/mcp/?src=pypi-okdata).
-
-<a id="中文"></a>
-
-## 中文
-
-okdata 社媒数据 API 是给 AI 智能体和代码用的社交媒体数据接口，按次付费、不用订阅，新 key 自带 $0.20 试用额度。一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
-以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、
-拿公众号文章的阅读数和点赞数、看微博热搜和抖音热榜。可以用这个 Python SDK，也可以在 Claude、Cursor、Codex 里
-接 MCP（上面那一条命令），或者直接发 HTTP 请求。不需要平台账号、Cookie，也不用扫码。
-支付宝、微信、银行卡都能充值。
-
-[中文文档](https://okdata.online/zh/docs/sdk/?src=pypi-okdata) · [接口和价格](https://okdata.online/zh/apis/?src=pypi-okdata) ·
-[MCP 接入](https://okdata.online/zh/mcp/?src=pypi-okdata) · [注册](https://okdata.online/zh/signup/?src=pypi-okdata)
-
-### 常见问法
-
-**公众号文章阅读数怎么用接口拿？**
-有文章链接就能查。`wechat_mp.metrics.article` 返回这篇文章当前的阅读、点赞、在看、分享、收藏和评论数，
-不用登录公众号后台，也不用抓包；一个号的文章链接用 `wechat_mp.list.account_articles` 列出来。
-[做法和代码](https://okdata.online/zh/answers/wechat-article-read-count-api/?src=pypi-okdata)
-
-**抖音星图达人数据有接口可以调用吗？**
-有，不需要星图账号。`douyin.search.xingtu_creators` 按内容或昵称搜星图达人，返回粉丝数、近 30 天互动率和播放中位数，
-以及植入视频和定制视频的报价（元）；完整报价单用 `douyin.get.xingtu_creator_rate`，粉丝画像用
-`douyin.get.xingtu_creator_audience`。[批量查报价](https://okdata.online/zh/answers/xingtu-creator-rates-bulk/?src=pypi-okdata)
-
-**小红书 KOL 数据怎么查？**
-查蒲公英。`xiaohongshu.search.pgy_creators` 按笔记内容或昵称搜博主，可以按粉丝、互动、阅读或报价排序，
-返回粉丝数、日常笔记的阅读和互动中位数，以及图文、视频笔记报价（元）；单个博主用 `xiaohongshu.get.pgy_creator`。
-没入驻蒲公英的博主，先用 `xiaohongshu.search.notes` 搜笔记找到作者。[找博主的步骤](https://okdata.online/zh/answers/xiaohongshu-find-kol-creators/?src=pypi-okdata)
-
-**抖音、小红书、视频号的数据能用一个 API 拿到吗？**
-能，同一个 key：抖音 `douyin.search.videos`、小红书 `xiaohongshu.search.notes`、视频号 `wechat_channels.search.videos`，
-返回的都是同一种帖子结构（`id`、`text`、`metrics` 等）。
-
-**有能接 Claude、Cursor 的社交媒体数据 MCP 吗？**
-有，就是上面的远程 MCP。接好后直接用中文问，比如「在蒲公英里找粉丝 1 万到 10 万的露营博主，按阅读排序」。
-
-**要订阅吗？**
-不用，按次付费，新 key 自带 $0.20 试用额度。
-
-```python
-from okdata import OkData
-
-ok = OkData()
-reads = ok.call("wechat_mp.metrics.article", url="https://mp.weixin.qq.com/s/...")
-kols = ok.call("xiaohongshu.search.pgy_creators", query="露营", sort="most_reads")
-stars = ok.call("douyin.search.xingtu_creators", query="露营")
-print(reads.item, len(kols.items), stars.cost)
-```
 
 ## First call
 
@@ -151,7 +177,8 @@ back is not charged again; a retry after the platform failed or timed out is a n
 if it reaches the platform. Retries follow the error body: `retry` `yes` / `same_key` are retried
 (after `retry_after_seconds` when given; a wait longer than `max_retry_delay` raises instead), `once`
 gets one more try, `no` and `after_fix` are never retried. Defaults: `max_retries=2`, `timeout=65`
-seconds per attempt.
+seconds per attempt; endpoints that can take longer (AI answers, transcripts) wait their catalog
+`wait_seconds` (up to 330 s) unless the call passes its own `timeout`.
 
 ## Errors
 
@@ -196,7 +223,7 @@ view="full")` (a result kept 24 h, read again for free) and `ok.calls.by_key(ide
 
 ## Options
 
-`OkData(api_key=None, *, base_url=None, timeout=65.0, max_retries=2, retry_base_delay=0.5,
+`OkData(api_key=None, *, base_url=None, timeout=160.0, max_retries=2, retry_base_delay=0.5,
 max_retry_delay=20.0, source=None, end_user=None, user_agent=None, http_client=None)`. `base_url`
 defaults to `OKDATA_BASE_URL`, then `https://api.okdata.online`. `source` and `end_user` are sent as
 `X-Source` and `X-End-User` for your usage figures; every call carries `X-Entry: sdk`.

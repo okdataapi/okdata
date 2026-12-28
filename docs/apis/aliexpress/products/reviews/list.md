@@ -189,4 +189,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 ## More AliExpress endpoints
 
-- [AliExpress product search](https://okdata.online/apis/aliexpress/products/search/): $0.0025 per call · about 20 products per page
+- [AliExpress product search](https://okdata.online/apis/aliexpress/products/search/): $0.022 per call · about 20 products per page
+- [AliExpress product details](https://okdata.online/apis/aliexpress/products/get/): $0.0035 per call
+- [AliExpress product review summary](https://okdata.online/apis/aliexpress/products/review_summary/get/): $0.0035 per call
+- [AliExpress store ratings](https://okdata.online/apis/aliexpress/shops/get/): $0.0035 per call

@@ -4,9 +4,9 @@ Canonical page: https://okdata.online/answers/x-api-pricing-2026/
 
 > What the X (Twitter) API costs in 2026 under pay-per-use, what 10,000 post reads or 500 profiles come to, and a per-page route for reading public X data.
 
-**Short answer: **Since February 2026 X sells its API pay-per-use, with no subscription: X's pricing page lists $0.005 per post read, $0.010 per user read and $0.010 per trends request. For reading public data, okdata returns a page of about 20 posts for $0.006, so 1,000 posts cost $0.30, and a profile costs $0.0025.
+**Short answer: **Since February 2026 X sells its API pay-per-use, with no subscription: X's pricing page lists $0.005 per post read, $0.010 per user read and $0.010 per trends request. For reading public data, okdata returns a page of about 20 posts for $0.006, so 1,000 posts cost $0.30, and a profile costs $0.0035.
 
-Say you are budgeting a small tool that reads 10,000 posts a month about your market and checks 500 creator profiles. On X's own API that is $50 for the posts and $5 for the profiles. Reading the same public data through okdata costs $3.00 for the posts (500 search pages) and $1.25 for the profiles. Which one you should pay for depends on whether you only read public data or also need to post, message and work with your own account.
+Say you are budgeting a small tool that reads 10,000 posts a month about your market and checks 500 creator profiles. On X's own API that is $50 for the posts and $5 for the profiles. Reading the same public data through okdata costs $3.00 for the posts (500 search pages) and $1.75 for the profiles. Which one you should pay for depends on whether you only read public data or also need to post, message and work with your own account.
 
 ## What X charges now
 
@@ -26,7 +26,7 @@ Reads are capped at 3 million posts per monthly billing cycle; above that X poin
 | Job | X API | okdata |
 |---|---|---|
 | 1,000 posts from a search | $5.00 | $0.30 |
-| 500 profiles | $5.00 | $1.25 |
+| 500 profiles | $5.00 | $1.75 |
 | One country's trends, daily for 30 days | $0.30 | $0.36 |
 | One post by link | $0.005 | $0.0025 |
 
@@ -52,7 +52,7 @@ What 1,000 posts, replies or profiles cost by job, next to the other kinds of se
 ## Endpoints used
 
 - [X post search](https://okdata.online/apis/x/posts/search/) `x.posts.search`: $0.006 per call · about 20 posts per page
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 - [X trending topics](https://okdata.online/apis/x/trends/list/) `x.trends.list`: $0.012 per call · about 30 board entries per page
 - [X post detail](https://okdata.online/apis/x/posts/get/) `x.posts.get`: $0.0025 per call
 

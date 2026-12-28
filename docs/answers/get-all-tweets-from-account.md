@@ -10,7 +10,7 @@ Say you want everything a competitor posted on X this year, to see what they ann
 
 ## Plan the run
 
-Check the profile first with [X account profile](/apis/x/users/get/) ($0.0025). Its `posts` field is X's own total for the account. That total includes replies and reposts, so your collected count will rarely match it exactly, but it tells you whether you are dealing with 400 posts or 40,000.
+Check the profile first with [X account profile](/apis/x/users/get/) ($0.0035). Its `posts` field is X's own total for the account. That total includes replies and reposts, so your collected count will rarely match it exactly, but it tells you whether you are dealing with 400 posts or 40,000.
 
 | Account | Posts | Pages | Cost |
 |---|---|---|---|
@@ -61,7 +61,7 @@ X's API returns at most the 3,200 most recent posts from a user's timeline. Its 
 
 - [X account posts](https://okdata.online/apis/x/users/posts/list/) `x.users.posts.list`: $0.0025 per call · about 20 posts per page
 - [X post search](https://okdata.online/apis/x/posts/search/) `x.posts.search`: $0.006 per call · about 20 posts per page
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 
 ## More about X (Twitter)
 

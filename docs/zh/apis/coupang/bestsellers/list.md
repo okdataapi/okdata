@@ -185,3 +185,11 @@ console.log('cost: $' + body.meta.billing.amount);
 ### Coupang 酷澎不展示某个字段怎么办？
 
 这个字段会是 null，meta.unavailable 里会列出它和原因：platform（平台本来就不展示）或 capability（我们暂时取不到）。
+
+## Coupang 酷澎的其他接口
+
+- [Coupang 酷澎韩国类目商品](https://okdata.online/zh/apis/coupang/categories/products/list/)：$0.06/次 · 每页约 32 个商品
+- [Coupang 酷澎韩国热销和降价商品](https://okdata.online/zh/apis/coupang/products/popular/list/)：$0.06/次 · 每页约 32 个商品
+- [Coupang 酷澎韩国商品和价格走势](https://okdata.online/zh/apis/coupang/products/get/)：$0.005/次
+- [Coupang 酷澎台湾商品搜索](https://okdata.online/zh/apis/coupang/products/search/)：$0.06/次 · 每页约 25 个商品
+- [Coupang 酷澎韩国商品搜索](https://okdata.online/zh/apis/coupang/products/search_korea/)：$0.0035/次 · 每页约 60 个商品

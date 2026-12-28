@@ -211,7 +211,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin Xingtu creator profile](https://okdata.online/apis/douyin/xingtu/creators/get/): $0.005 per call
 - [Douyin Xingtu creator audience](https://okdata.online/apis/douyin/xingtu/creators/audience/get/): $0.005 per call
 - [Douyin Xingtu creator reach](https://okdata.online/apis/douyin/xingtu/creators/metrics/): $0.005 per call
-- [Douyin Xingtu creator videos](https://okdata.online/apis/douyin/xingtu/creators/videos/list/): $0.005 per call · about 20 videos per page
+- [Douyin Xingtu creator videos](https://okdata.online/apis/douyin/xingtu/creators/videos/list/): $0.009 per call · about 20 videos per page
 - [Douyin Xingtu creator keywords](https://okdata.online/apis/douyin/xingtu/creators/keywords/get/): $0.0025 per call
 - [Douyin Xingtu creator scores](https://okdata.online/apis/douyin/xingtu/creators/scores/get/): $0.009 per call
 - [Douyin Xingtu creator content mix](https://okdata.online/apis/douyin/xingtu/creators/content_mix/get/): $0.005 per call
@@ -226,8 +226,9 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Douyin live room](https://okdata.online/apis/douyin/live/rooms/get/): $0.0025 per call
 - [Douyin account live status](https://okdata.online/apis/douyin/live/users/get/): $0.005 per call
 - [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/): $0.007 per call · about 100 results per page
-- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/): $0.045 per call
+- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/): $0.06 per call
 - [Douyin image post search](https://okdata.online/apis/douyin/image_posts/search/): $0.045 per call · about 10 posts per page
+- [Douyin live search](https://okdata.online/apis/douyin/live/rooms/search/): $0.075 per call · about 10 results per page
 - [Douyin video transcript](https://okdata.online/apis/douyin/videos/transcript/get/): $0.06 per call
 - [Douyin image post text](https://okdata.online/apis/douyin/notes/text/get/): $0.009 per call
 - [Douyin video on-screen text](https://okdata.online/apis/douyin/videos/screen_text/get/): $0.016 per call

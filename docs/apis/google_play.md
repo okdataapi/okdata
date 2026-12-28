@@ -1,10 +1,10 @@
 # Google Play API
 
-> Android apps in any country's store: search, app details with installs and star breakdown, and users' reviews.
+> Android apps in any country's store: search and the searches it suggests, app details with installs and star breakdown, and users' reviews.
 
 Canonical page: https://okdata.online/apis/google_play/
 
-12 endpoints, $0.0035 to $0.035 per call. Region: Global. No Google Play login or cookies needed.
+13 endpoints, $0.0035 to $0.035 per call. Region: Global. No Google Play login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -20,10 +20,11 @@ Canonical page: https://okdata.online/apis/google_play/
 | [Google Play book reviews](https://okdata.online/apis/google_play/books/reviews/list/) | `google_play.list.book_reviews` | Review[] | $0.035 per call · about 1000 reviews per page |
 | [Google Play book categories](https://okdata.online/apis/google_play/books/categories/list/) | `google_play.list.book_categories` | ProductCategory[] | $0.007 per call · about 70 results per page |
 | [Google Play books in a category](https://okdata.online/apis/google_play/categories/books/list/) | `google_play.list.category_books` | Product[] | $0.007 per call · about 100 products per page |
+| [Google Play search suggestions](https://okdata.online/apis/google_play/suggestions/list/) | `google_play.list.search_suggestions` | Trend[] | $0.016 per call · about 5 board entries per page |
 
 ## Good for
 
-- Product research: `google_play.apps.search`, `google_play.apps.get`, `google_play.apps.reviews.list`, `google_play.list.chart_apps`, `google_play.related.apps`, `google_play.list.developer_apps`, `google_play.get.app_data_safety`, `google_play.get.app_permissions`, `google_play.get.book`, `google_play.list.book_reviews`, `google_play.list.book_categories`, `google_play.list.category_books`
+- Product research: `google_play.apps.search`, `google_play.apps.get`, `google_play.apps.reviews.list`, `google_play.list.chart_apps`, `google_play.related.apps`, `google_play.list.developer_apps`, `google_play.get.app_data_safety`, `google_play.get.app_permissions`, `google_play.get.book`, `google_play.list.book_reviews`, `google_play.list.book_categories`, `google_play.list.category_books`, `google_play.list.search_suggestions`
 - Competitor monitoring: `google_play.apps.search`, `google_play.apps.get`, `google_play.list.chart_apps`, `google_play.related.apps`, `google_play.list.developer_apps`, `google_play.get.app_data_safety`, `google_play.get.app_permissions`, `google_play.get.book`
 - Word of mouth: `google_play.apps.reviews.list`, `google_play.list.book_reviews`
-- Trend research: `google_play.list.chart_apps`, `google_play.list.category_books`
+- Trend research: `google_play.list.chart_apps`, `google_play.list.category_books`, `google_play.list.search_suggestions`

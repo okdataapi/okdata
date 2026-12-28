@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/compare/wechat-article-data-apis/
 
 > WeChat Official Account article history, text, read counts and comments: the official API, third-party data APIs, open-source RSS tools and subscription dashboards compared, with okdata prices.
 
-On okdata, one key reads any public Official Account with no WeChat login: account search returns the `gh_` original ID for $0.064 per account, an account's latest 10 articles cost $0.022, and one article's reads, likes, Wows and other counts $0.035; a call that reaches the platform is charged even when it comes back empty, not found or failed. Overall there are four kinds of source: WeChat's own API reads only your own account (the published-articles list returns 1 to 20 articles a call, and reading and sharing statistics are open only to verified company accounts); third-party data APIs charge per call and read other accounts; open-source RSS tools are free but need a QR login and upkeep; subscription dashboards sell rankings and reports. The official facts were checked on 2026-11-12.
+On okdata, one key reads any public Official Account with no WeChat login: account search returns the `gh_` original ID for $0.064 per account, an account's latest 10 articles cost $0.028, and one article's reads, likes, Wows and other counts $0.045; a call that reaches the platform is charged even when it comes back empty, not found or failed. Overall there are four kinds of source: WeChat's own API reads only your own account (the published-articles list returns 1 to 20 articles a call, and reading and sharing statistics are open only to verified company accounts); third-party data APIs charge per call and read other accounts; open-source RSS tools are free but need a QR login and upkeep; subscription dashboards sell rankings and reports. The official facts were checked on 2026-11-12.
 
 Updated 2026-11-12 · Other options checked on 2026-11-12
 
@@ -15,14 +15,14 @@ People want four things from WeChat Official Account articles: what an account h
 One API key, no WeChat or WeChat Reading account, and any public Official Account:
 
 - [Account search](https://okdata.online/apis/wechat_mp/accounts/search/) finds accounts by name or keyword and returns the `gh_` original ID, charged per account returned at $0.064, at most $0.64 a call, and as one account when nothing is found. You search once per account.
-- [Article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) returns about 10 articles a page for $0.022: title, link, summary, publish time and headline slot. Reads and likes are usually not included in the list. Page back for older articles.
+- [Article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) returns about 10 articles a page for $0.028: title, link, summary, publish time and headline slot. Reads and likes are usually not included in the list. Page back for older articles.
 - [Article detail](https://okdata.online/apis/wechat_mp/articles/get/) returns the body as plain text with the account and publish time, $0.022 an article, ready for a summariser or a search index.
-- [Article counts](https://okdata.online/apis/wechat_mp/articles/metrics/) returns reads, likes, Wows, shares, saves and comments by link, $0.035 a call. This is where the numbers come from, one article at a time.
+- [Article counts](https://okdata.online/apis/wechat_mp/articles/metrics/) returns reads, likes, Wows, shares, saves and comments by link, $0.045 a call. This is where the numbers come from, one article at a time.
 - [Article comments](https://okdata.online/apis/wechat_mp/articles/comments/list/) returns the featured public comments, $0.035 a call.
 
-A call that reaches the platform is charged even when it comes back empty, not found or failed; calls stopped before that, such as bad parameters, are free. The same key reads Douyin, Xiaohongshu, Weibo and the rest of okdata's 135 platforms, and the [MCP server](https://okdata.online/mcp/) gives it to an AI agent.
+A call that reaches the platform is charged even when it comes back empty, not found or failed; calls stopped before that, such as bad parameters, are free. The same key reads Douyin, Xiaohongshu, Weibo and the rest of okdata's 143 platforms, and the [MCP server](https://okdata.online/mcp/) gives it to an AI agent.
 
-A worked bill: checking 30 accounts once a day is 900 history calls a month, $19.80. Pull text and counts only for the articles you want to look at closely.
+A worked bill: checking 30 accounts once a day is 900 history calls a month, $25.20. Pull text and counts only for the articles you want to look at closely.
 
 ## The four kinds of source compared
 
@@ -32,7 +32,7 @@ The official facts come from WeChat's developer docs and platform agreement, rea
 |---|---|---|---|---|---|
 | WeChat's own API (Official Account developer API) | Your account's published articles with text (1 to 20 a call), daily read and share statistics, comments | Not stated | AppID and AppSecret for an access token; most endpoints need a verified account, statistics a verified company account | Authoritative; cannot read other accounts; individual and unverified accounts lost access from July 2025 | Running your own account |
 | Third-party data APIs | Usually any public account's history, text, reads/likes/Wows and comments; account lookup differs | Per call, in yuan or dollars; some publish prices, some show them only after sign-up | A key, not your WeChat | Whether missing, deleted or empty results are charged differs; some set a minimum top-up | Reading other accounts from code |
-| okdata | Account search (returns the `gh_` ID), history, plain text, one article's reads, likes and other counts, featured comments and replies | History $0.022 a page, text $0.022, counts $0.035, search $0.064 per account; $0.20 trial | A key, no WeChat login | Read-only; empty and failed answers from the platform are charged | WeChat next to other platforms, or in an AI agent |
+| okdata | Account search (returns the `gh_` ID), history, plain text, one article's reads, likes and other counts, featured comments and replies | History $0.028 a page, text $0.022, counts $0.045, search $0.064 per account; $0.20 trial | A key, no WeChat login | Read-only; empty and failed answers from the platform are charged | WeChat next to other platforms, or in an AI agent |
 | Open-source tools (RSS feeds, article export) | Articles from accounts you follow, as RSS or exported files | Free; you run the server | Most need a QR authorisation of an Official Account back office, or a WeChat Reading login | Logins expire and need new QR scans; when the interfaces they rely on change you wait for a fix, and several once-popular projects have stopped | Following a few dozen accounts yourself |
 | Subscription dashboards | Account rankings, account and article data, web reports and exports | Monthly or yearly membership, prices mostly on request; APIs usually custom | A dashboard account | The platform decides coverage and refresh; no code needed | Choosing accounts for placements, industry rankings |
 
@@ -81,7 +81,7 @@ These platforms sell monthly or yearly memberships: account rankings, account an
 
 - It cannot publish, reply to comments or manage an account.
 - It has no back-office data: followers, follower changes, read sources, audience. Only the owner sees those, in the back office or WeChat's API.
-- The history list usually carries no counts: reads and likes come back null along with Wows, shares and comments. Use article counts, one call per article; for an account's last 50 articles that is 5 list calls and 50 count calls, $1.86, so many teams check only the headlines.
+- The history list usually carries no counts: reads and likes come back null along with Wows, shares and comments. Use article counts, one call per article; for an account's last 50 articles that is 5 list calls and 50 count calls, $2.39, so many teams check only the headlines.
 - Comments are the featured public ones, and replies return the first batch only.
 - The [account owner](https://okdata.online/apis/wechat_mp/accounts/owner/get/) endpoint is paused.
 
@@ -111,11 +111,11 @@ No. Every server-side endpoint uses your own account's access token and returns 
 
 ### What does a read-count API cost?
 
-okdata's [article counts](https://okdata.online/apis/wechat_mp/articles/metrics/) returns reads, likes, Wows, shares, saves and comments by link for $0.035 a call, charged even when the article is gone or the answer is empty once the call reached the platform. Third-party data APIs usually charge per call, with prices and currencies that differ and some shown only after login; compare them together with whether deleted articles and empty results are charged. WeChat's statistics endpoints state no price, but they are open only to verified company accounts and read only your own account.
+okdata's [article counts](https://okdata.online/apis/wechat_mp/articles/metrics/) returns reads, likes, Wows, shares, saves and comments by link for $0.045 a call, charged even when the article is gone or the answer is empty once the call reached the platform. Third-party data APIs usually charge per call, with prices and currencies that differ and some shown only after login; compare them together with whether deleted articles and empty results are charged. WeChat's statistics endpoints state no price, but they are open only to verified company accounts and read only your own account.
 
 ### How do I get an account's whole history?
 
-Page back through the history endpoint, about 10 articles a page. On okdata, an account's latest 100 articles are 10 calls, $0.22, for titles, links and dates; their reads and likes add 100 count calls, $3.50. See the [pagination docs](https://okdata.online/docs/pagination/).
+Page back through the history endpoint, about 10 articles a page. On okdata, an account's latest 100 articles are 10 calls, $0.28, for titles, links and dates; their reads and likes add 100 count calls, $4.50. See the [pagination docs](https://okdata.online/docs/pagination/).
 
 ### Are read counts live?
 
@@ -131,9 +131,9 @@ Public articles are still covered by the platform's terms and China's Personal I
 
 ## Endpoints mentioned
 
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.get.article`: $0.022 per call
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.metrics.article`: $0.035 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.metrics.article`: $0.045 per call
 - [Official Account article comments](https://okdata.online/apis/wechat_mp/articles/comments/list/) `wechat_mp.list.article_comments`: $0.035 per call · about 20 comments per page
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.search.accounts`: $0.064 per account · at most $0.64 per call
 
@@ -148,11 +148,11 @@ Public articles are still covered by the platform's terms and China's Personal I
 - [Is there an MCP server for WeChat Official Account articles?](https://okdata.online/answers/wechat-official-account-mcp-server/)
 - [Is there an API for WeChat article read counts and likes?](https://okdata.online/answers/wechat-article-read-count-api/)
 - [What are the WeChat Official Account API call limits, and can it read other accounts' articles?](https://okdata.online/answers/wechat-mp-api-limits/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Comments API](https://okdata.online/roles/posts-comments-list/)
 
 ## Sources
 
@@ -167,6 +167,7 @@ Public articles are still covered by the platform's terms and China's Personal I
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)

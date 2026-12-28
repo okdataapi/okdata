@@ -204,3 +204,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Google Play book reviews](https://okdata.online/apis/google_play/books/reviews/list/): $0.035 per call · about 1000 reviews per page
 - [Google Play book categories](https://okdata.online/apis/google_play/books/categories/list/): $0.007 per call · about 70 results per page
 - [Google Play books in a category](https://okdata.online/apis/google_play/categories/books/list/): $0.007 per call · about 100 products per page
+- [Google Play search suggestions](https://okdata.online/apis/google_play/suggestions/list/): $0.016 per call · about 5 board entries per page

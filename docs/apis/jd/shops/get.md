@@ -180,3 +180,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [JD.com product questions](https://okdata.online/apis/jd/products/questions/list/): $0.005 per call · about 10 comments per page
 - [JD.com answers to a question](https://okdata.online/apis/jd/questions/answers/list/): $0.005 per call · about 10 comments per page
 - [JD.com product review summary](https://okdata.online/apis/jd/products/review_summary/get/): $0.035 per call
+- [JD.com search suggestions](https://okdata.online/apis/jd/suggestions/list/): $0.007 per call · about 13 board entries per page
+- [JD.com product reviews](https://okdata.online/apis/jd/products/reviews/list/): $0.035 per call · about 10 reviews per page

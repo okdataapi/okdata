@@ -85,6 +85,7 @@ For profile numbers from a uid, see [getting a Weibo user's followers from their
 - [How do I get IP location (IP属地) data from Weibo posts and Bilibili comments?](https://okdata.online/answers/weibo-bilibili-ip-location-data/)
 - [Does Weibo still have an open API for reading posts in 2026?](https://okdata.online/answers/weibo-official-api-2026/)
 - [How do I collect Weibo posts on a topic for public-opinion analysis?](https://okdata.online/answers/weibo-public-opinion-dataset/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Weibo hot search: today’s list](https://okdata.online/tools/hot-search/weibo/)

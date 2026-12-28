@@ -163,3 +163,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Taobao shop profile](https://okdata.online/apis/taobao/shops/get/): $0.095 per call
 - [Taobao product Q&A](https://okdata.online/apis/taobao/products/questions/list/): $0.06 per call · about 10 results per page
 - [Taobao product sales](https://okdata.online/apis/taobao/products/sales/get/): $0.06 per call
+- [Taobao trending searches](https://okdata.online/apis/taobao/trends/list/): $0.007 per call · about 10 board entries per page
+- [Taobao category products](https://okdata.online/apis/taobao/categories/products/list/): $0.045 per call · about 20 products per page

@@ -124,6 +124,7 @@ The same calls work from Claude, Cursor or any MCP client through the [okdata MC
 - [What is a Bilibili mid (UID), and where do I get it?](https://okdata.online/answers/bilibili-mid-uid/)
 - [Is there an API for Bilibili's popular (热门) board?](https://okdata.online/answers/bilibili-popular-board-api/)
 - [Is there an English API for Chinese social media data (Douyin, Weibo, Bilibili)?](https://okdata.online/answers/chinese-social-media-api-english/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Post detail API](https://okdata.online/roles/posts-get/)

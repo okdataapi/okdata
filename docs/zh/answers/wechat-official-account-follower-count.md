@@ -33,12 +33,12 @@ curl -G "https://api.okdata.online/v1/wechat_mp/search/accounts" \
 
 ## 费用
 
-搜索按返回的账号数计费：每个 $0.064，单次最多 $0.64。用完整名称搜，通常只返回一两个号。想用真实文章核对平均值，先调一次[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)列出最近 10 篇，$0.022。列表里一般不带阅读数，要看的文章再逐篇调[公众号文章互动数据](/zh/apis/wechat_mp/articles/metrics/)，每篇 $0.035；拿来和 `ext.avg_top_read` 对比的，应该是其中的头条。
+搜索按返回的账号数计费：每个 $0.064，单次最多 $0.64。用完整名称搜，通常只返回一两个号。想用真实文章核对平均值，先调一次[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)列出最近 10 篇，$0.028。列表里一般不带阅读数，要看的文章再逐篇调[公众号文章互动数据](/zh/apis/wechat_mp/articles/metrics/)，每篇 $0.045；拿来和 `ext.avg_top_read` 对比的，应该是其中的头条。
 
 | 核查内容 | 调用 | 最多花费 |
 |---|---|---|
 | 1 个号，估算值和平均数据 | 搜索 1 次 | $0.64 |
-| 再加最近 30 篇的阅读 | 搜索 1 次 + 历史文章 3 次 + 互动数据 30 次 | $1.756 |
+| 再加最近 30 篇的阅读 | 搜索 1 次 + 历史文章 3 次 + 互动数据 30 次 | $2.074 |
 
 ## 要注意
 
@@ -53,8 +53,8 @@ curl -G "https://api.okdata.online/v1/wechat_mp/search/accounts" \
 ## 用到的接口
 
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`：$0.064/条 · 每次最多 $0.64
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.035/次
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.045/次
 
 ## 更多微信公众号内容
 
@@ -67,11 +67,11 @@ curl -G "https://api.okdata.online/v1/wechat_mp/search/accounts" \
 - [想在公众号投放广告，怎么找到某个领域的号？](https://okdata.online/zh/answers/find-wechat-official-accounts-by-topic/)
 - [怎么监控竞品公众号每天发了什么？](https://okdata.online/zh/answers/monitor-competitor-wechat-official-accounts/)
 - [we-mp-rss 授权老过期要重新扫码，怎么让公众号订阅一直跑下去？](https://okdata.online/zh/answers/wechat-mp-login-expired-keep-feed-running/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 - [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [公众号文章和阅读数接口有哪些？官方接口、第三方 API、开源工具、数据平台 4 类方案怎么选（2026）](https://okdata.online/zh/compare/wechat-article-data-apis/)
-- [获取微信公众号数据的几种办法：官方接口、RSS 桥接和数据接口](https://okdata.online/zh/compare/wechat-official-account-data-apis/)
 
 ## 资料来源
 

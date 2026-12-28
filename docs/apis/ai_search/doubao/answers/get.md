@@ -1,6 +1,6 @@
 # Doubao answer API
 
-> What Doubao answers to a question, asked fresh with web search on: the full answer in ai_overview (Markdown), the web pages it cites (organic: title, url, snippet and, where given, source and date), the follow-up questions it suggests (related_questions) and the searches it ran (related_searches). For checking whether and how AI answers mention a brand or product (GEO). An answer usually takes 1 to 3 minutes, at most about 5.
+> What Doubao answers to a question, asked fresh with web search on: the full answer in ai_overview (Markdown), the web pages it cites (organic: title, url, snippet and, where given, source and date), the follow-up questions it suggests (related_questions) and the searches it ran (related_searches). For checking whether and how AI answers mention a brand or product (GEO). An answer usually takes 1 to 3 minutes, at most about 5. If the answer is not ready in time, the same call made again within 15 minutes picks it up instead of asking anew.
 
 Canonical page: https://okdata.online/apis/ai_search/doubao/answers/get/
 
@@ -62,7 +62,7 @@ resp = requests.get(
     "https://api.okdata.online/v1/ai_search/doubao/answers/get",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "露营装备推荐"},
-    timeout=60,
+    timeout=330,
 )
 body = resp.json()
 if body["code"] != "ok":
@@ -200,7 +200,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [DeepSeek answer](https://okdata.online/apis/ai_search/deepseek/answers/get/): $0.035 per call
 - [Kimi answer](https://okdata.online/apis/ai_search/kimi/answers/get/): $0.028 per call
 - [Yuanbao answer](https://okdata.online/apis/ai_search/yuanbao/answers/get/): $0.028 per call
-- [Qwen answer](https://okdata.online/apis/ai_search/qwen/answers/get/): $0.028 per call
 - [Qwen product recommendations](https://okdata.online/apis/ai_search/qwen/products/list/): $0.06 per call
 - [Doubao product recommendations](https://okdata.online/apis/ai_search/doubao/products/list/): $0.06 per call
 - [Baidu AI answer](https://okdata.online/apis/ai_search/baidu/answers/get/): $0.028 per call

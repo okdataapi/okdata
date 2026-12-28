@@ -10,7 +10,7 @@
 |---|---|---|---|
 | [X 帖子详情](https://okdata.online/zh/apis/x/posts/get/) | `x.get.post` | Post | $0.0025/次 |
 | [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/) | `x.search.posts` | Post[] | $0.006/次 · 每页约 20 条帖子 |
-| [X 账号信息](https://okdata.online/zh/apis/x/users/get/) | `x.get.user` | Account | $0.0025/条 · 每次最多 $0.25 |
+| [X 账号信息](https://okdata.online/zh/apis/x/users/get/) | `x.get.user` | Account | $0.0035/条 · 每次最多 $0.35 |
 | [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/) | `x.list.user_posts` | Post[] | $0.0025/次 · 每页约 20 条帖子 |
 | [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list/) | `x.list.post_replies` | Post[] | $0.0035/次 · 每页约 35 条帖子 |
 | [X 帖子引用](https://okdata.online/zh/apis/x/posts/quotes/list/) | `x.list.post_quotes` | Post[] | $0.00033/条 · 每次最多 $0.0066 |

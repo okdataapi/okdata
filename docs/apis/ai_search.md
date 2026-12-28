@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/ai_search/
 
-14 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No AI search login or cookies needed.
+13 endpoints, $0.0025 to $0.06 per call. Region: Mainland China. No AI search login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -12,7 +12,6 @@ Canonical page: https://okdata.online/apis/ai_search/
 | [DeepSeek answer](https://okdata.online/apis/ai_search/deepseek/answers/get/) | `ai_search.deepseek.answers.get` | Serp | $0.035 per call |
 | [Kimi answer](https://okdata.online/apis/ai_search/kimi/answers/get/) | `ai_search.kimi.answers.get` | Serp | $0.028 per call |
 | [Yuanbao answer](https://okdata.online/apis/ai_search/yuanbao/answers/get/) | `ai_search.yuanbao.answers.get` | Serp | $0.028 per call |
-| [Qwen answer](https://okdata.online/apis/ai_search/qwen/answers/get/) | `ai_search.qwen.answers.get` | Serp | $0.028 per call |
 | [Qwen product recommendations](https://okdata.online/apis/ai_search/qwen/products/list/) | `ai_search.qwen.products.list` | Product[] | $0.06 per call |
 | [Doubao product recommendations](https://okdata.online/apis/ai_search/doubao/products/list/) | `ai_search.doubao.products.list` | Product[] | $0.06 per call |
 | [Baidu AI answer](https://okdata.online/apis/ai_search/baidu/answers/get/) | `ai_search.baidu.answers.get` | Serp | $0.028 per call |
@@ -25,6 +24,6 @@ Canonical page: https://okdata.online/apis/ai_search/
 
 ## Good for
 
-- AI search visibility: `ai_search.doubao.answers.get`, `ai_search.deepseek.answers.get`, `ai_search.kimi.answers.get`, `ai_search.yuanbao.answers.get`, `ai_search.qwen.answers.get`, `ai_search.qwen.products.list`, `ai_search.doubao.products.list`, `ai_search.baidu.answers.get`, `ai_search.get.chatgpt_answer`, `ai_search.get.gemini_answer`, `ai_search.get.perplexity_answer`, `ai_search.get.copilot_answer`, `ai_search.get.google_ai_mode_answer`, `ai_search.get.google_ai_overview`
+- AI search visibility: `ai_search.doubao.answers.get`, `ai_search.deepseek.answers.get`, `ai_search.kimi.answers.get`, `ai_search.yuanbao.answers.get`, `ai_search.qwen.products.list`, `ai_search.doubao.products.list`, `ai_search.baidu.answers.get`, `ai_search.get.chatgpt_answer`, `ai_search.get.gemini_answer`, `ai_search.get.perplexity_answer`, `ai_search.get.copilot_answer`, `ai_search.get.google_ai_mode_answer`, `ai_search.get.google_ai_overview`
 - Product research: `ai_search.qwen.products.list`, `ai_search.doubao.products.list`
 - Competitor monitoring: `ai_search.qwen.products.list`, `ai_search.doubao.products.list`

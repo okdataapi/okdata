@@ -10,7 +10,7 @@
 
 ## 先估个量
 
-先用 [X 账号信息](/zh/apis/x/users/get/)（$0.0025）看一眼。返回的 `posts` 字段是 X 自己统计的发帖总数，里面包含回复和转发，所以你最后采到的条数一般对不上，但能看出要处理的是 400 条还是 4 万条。
+先用 [X 账号信息](/zh/apis/x/users/get/)（$0.0035）看一眼。返回的 `posts` 字段是 X 自己统计的发帖总数，里面包含回复和转发，所以你最后采到的条数一般对不上，但能看出要处理的是 400 条还是 4 万条。
 
 | 账号情况 | 帖子数 | 页数 | 费用 |
 |---|---|---|---|
@@ -61,7 +61,7 @@ X 官方 API 的用户时间线最多只返回最近 3,200 条。官方全量历
 
 - [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/) `x.users.posts.list`：$0.0025/次 · 每页约 20 条帖子
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/) `x.posts.search`：$0.006/次 · 每页约 20 条帖子
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0035/条 · 每次最多 $0.35
 
 ## 更多X（推特）内容
 

@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/xiaohongshu-open-platform-api/
 
 > RedNote's open platform is a commerce API for orders, products and logistics, open to mainland-China companies and enterprise shops, with 10,000 to 20,000 yuan deposits. No note search.
 
-**Short answer: **Xiaohongshu's (RedNote's) Open Platform is an e-commerce platform for shop orders, after-sales, products, inventory, logistics and finance, open only to companies registered in mainland China and to enterprise shops, and its API list has no endpoint for searching notes or reading comments; for public notes and comments, okdata charges $0.045 per search page and $0.045 per page of comments. Software vendors who list apps in its service market also pay a deposit per category, from 10,000 yuan for an order-printing tool to 20,000 yuan for an enterprise ERP, added up per app, and a newly connected vendor's default limit is 100 requests a second per app.
+**Short answer: **Xiaohongshu's (RedNote's) Open Platform is an e-commerce platform for shop orders, after-sales, products, inventory, logistics and finance, open only to companies registered in mainland China and to enterprise shops, and its API list has no endpoint for searching notes or reading comments; for public notes and comments, okdata charges $0.045 per search page and $0.06 per page of comments. Software vendors who list apps in its service market also pay a deposit per category, from 10,000 yuan for an order-printing tool to 20,000 yuan for an enterprise ERP, added up per app, and a newly connected vendor's default limit is 100 requests a second per app.
 
 Overseas brands and agencies looking for RedNote data often find open.xiaohongshu.com and assume it is the official route to notes, comments and creators. The page is titled 电商开放平台, the e-commerce open platform. It exists so that shops and the software vendors who serve them can connect orders, products and logistics to their own systems. Here is what Xiaohongshu's own documentation says about scope, eligibility, rate limits and deposits, read on 18 December 2026.
 
@@ -38,7 +38,7 @@ okdata charges per call, with no qualification review and no deposit. A new key 
 |---|---|---|
 | One page of note search | [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) | $0.045, up to 20 notes |
 | One page each for 10 keywords | note search ×10 | $0.45 |
-| 100 comments on one note | [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/) ×10 | $0.45 |
+| 100 comments on one note | [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/) ×10 | $0.60 |
 | A creator's latest 100 notes | [Xiaohongshu creator notes](/apis/xiaohongshu/users/notes/list/) ×5 | $0.175 |
 
 On 18 December 2026 a search for 防晒霜 推荐 ("sunscreen recommendations") returned 9 notes on the first page and 19 on the second, each page at $0.045. The cost of 1,000 notes and comments is worked out on [How much does a Xiaohongshu (RedNote) note search API cost?](/answers/xiaohongshu-note-search-api-price/).
@@ -64,7 +64,7 @@ You get one page of notes with title, a snippet of the text, author, publish tim
 ## Endpoints used
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) `xiaohongshu.users.notes.list`: $0.035 per call · about 20 notes per page
 
 ## More about Xiaohongshu (RedNote)
@@ -74,15 +74,15 @@ You get one page of notes with title, a snippet of the text, author, publish tim
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
 - [How much does a Xiaohongshu (RedNote) note search API cost, per 1,000 notes and comments?](https://okdata.online/answers/xiaohongshu-note-search-api-price/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
 - [Does Xiaohongshu have an official API for searching notes and reading comments?](https://okdata.online/answers/xiaohongshu-official-api/)
-- [How do I find Xiaohongshu KOLs in a niche and get their follower counts?](https://okdata.online/answers/xiaohongshu-find-kol-creators/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

@@ -16,6 +16,8 @@ okdata works that way. Each platform has its own search, and the answers share o
 - **Weibo.** The free endpoints return only posts by users who authorized your app. Keyword search is part of a paid commercial data API for approved companies. See [Weibo's official API in 2026](/answers/weibo-official-api-2026/).
 - **Bilibili.** The web API that scripts use answers servers with risk-control errors (-412) and signed parameters, and its best-known community documentation was archived in January 2026. See [why Bilibili search returns -412](/answers/bilibili-search-api-412-error/).
 
+For Xiaohongshu and WeChat's official routes, and one keyword searched on nine platforms side by side, see [Chinese social media data APIs: how to choose](/compare/chinese-social-media-data-apis/).
+
 ## What each platform gives you
 
 | Platform | Each item | Endpoint | Price |
@@ -78,13 +80,13 @@ For one platform in depth, see [Douyin data in English](/answers/douyin-data-out
 - [How to export Douyin video comments in bulk](https://okdata.online/guides/douyin-video-comments/)
 - [How to find Douyin Xingtu creators and get their rate cards](https://okdata.online/guides/douyin-xingtu-creator-rates/)
 - [Is there an MCP or API version of MediaCrawler for AI agents?](https://okdata.online/answers/mediacrawler-mcp-for-ai-agents/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 - [What does it cost to pull 1,000 posts from X, TikTok, Weibo or Xiaohongshu through an API?](https://okdata.online/answers/social-media-posts-cost-per-1000/)
 - [What rate limits does a social data API have, and how should I handle 429 errors?](https://okdata.online/answers/social-data-api-rate-limits-429/)
 - [How much budget does a student need for social media data for a thesis?](https://okdata.online/answers/social-media-data-budget-for-thesis/)
-- [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
-- [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 
 ## Sources
 

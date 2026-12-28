@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/creator-profile-lookup-cost/
 
 > The price of checking followers, likes and bio for 1,000 creator profiles on TikTok, X, Douyin, Weibo and Xiaohongshu, and how to avoid paying twice for one profile.
 
-**Short answer: **One profile is one call on okdata, so 1,000 creators cost $2.50 on X, $2.50 on TikTok, $2.50 on Douyin, $2.50 on Weibo and $22.00 on Xiaohongshu. Each call returns followers, total likes, post count, bio and verification where the platform shows them, and a profile that no longer exists comes back as not_found, charged like any lookup.
+**Short answer: **One profile is one call on okdata, so 1,000 creators cost $3.50 on X, $2.50 on TikTok, $2.50 on Douyin, $2.50 on Weibo and $22.00 on Xiaohongshu. Each call returns followers, total likes, post count, bio and verification where the platform shows them, and a profile that no longer exists comes back as not_found, charged like any lookup.
 
 The usual case: a campaign brief arrives with a spreadsheet of 1,000 creator handles, collected months ago, and you need today's follower counts to sort them into tiers before outreach. Profile lookups are single-object calls, one creator per call, so the math is simple.
 
@@ -12,7 +12,7 @@ The usual case: a campaign brief arrives with a spreadsheet of 1,000 creator han
 
 | Platform | Endpoint | Per profile | 1,000 profiles | Identify the creator by |
 |---|---|---|---|---|
-| X | [X account profile](/apis/x/users/get/) | $0.0025 | $2.50 | handle |
+| X | [X account profile](/apis/x/users/get/) | $0.0035 | $3.50 | handle |
 | TikTok | [TikTok account profile](/apis/tiktok/users/get/) | $0.0025 | $2.50 | handle |
 | Douyin | [Douyin account profile](/apis/douyin/users/get/) | $0.0025 | $2.50 | sec_uid or profile link |
 | Weibo | [Weibo account profile](/apis/weibo/users/get/) | $0.0025 | $2.50 | user id |
@@ -54,7 +54,7 @@ Creator marketplaces such as Douyin Xingtu or Xiaohongshu Pugongying show audien
 ## Endpoints used
 
 - [TikTok account profile](https://okdata.online/apis/tiktok/users/get/) `tiktok.users.get`: $0.0025 per call
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 - [Douyin account profile](https://okdata.online/apis/douyin/users/get/) `douyin.users.get`: $0.0025 per call
 - [Weibo account profile](https://okdata.online/apis/weibo/users/get/) `weibo.users.get`: $0.0025 per call
 - [Xiaohongshu account profile](https://okdata.online/apis/xiaohongshu/users/get/) `xiaohongshu.users.get`: $0.022 per call
@@ -70,9 +70,9 @@ Creator marketplaces such as Douyin Xingtu or Xiaohongshu Pugongying show audien
 - [Xiaohongshu API in Python: notes, profiles and comments (2026)](https://okdata.online/guides/xiaohongshu-api-python/)
 - [Which pay-per-call APIs give public TikTok and X (Twitter) data?](https://okdata.online/answers/tiktok-x-pay-per-call-api/)
 - [How do I get an AI daily report of what competitors posted on Xiaohongshu and Douyin?](https://okdata.online/answers/ai-competitor-daily-report/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
+- [Xiaohongshu user ID vs 小红书号: which one does an API need?](https://okdata.online/answers/xiaohongshu-user-id-vs-red-id/)
 - [How do I get Douyin and Xiaohongshu data into a Coze or Dify workflow without cookies?](https://okdata.online/answers/coze-dify-douyin-xiaohongshu-data/)
-- [Can Douyin's official open platform API get other people's videos and comments?](https://okdata.online/answers/douyin-open-platform-api/)
-- [How do you get Douyin Open Platform API access, what are the quotas, and is it free?](https://okdata.online/answers/douyin-open-platform-api-access/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 

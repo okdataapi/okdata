@@ -4,7 +4,7 @@
 
 > 用 Python 写一个小客户端：按名称找到公众号，列出最近的文章，每篇存成带 front matter 的 Markdown 文件，直接拿去切块和向量化。
 
-微信官方接口只服务你自己管理的公众号，所以对任意公开账号，这篇教程用 Python 调 okdata 的三个接口：公众号搜索、公众号历史文章和公众号文章详情。示例一共 14 次调用，搜索按满页计，花费 $0.926；请求到了平台的调用，返回为空、查不到或出错也照常计费。
+微信官方接口只服务你自己管理的公众号，所以对任意公开账号，这篇教程用 Python 调 okdata 的三个接口：公众号搜索、公众号历史文章和公众号文章详情。示例一共 14 次调用，搜索按满页计，花费 $0.944；请求到了平台的调用，返回为空、查不到或出错也照常计费。
 
 更新于 2026-11-12
 
@@ -39,7 +39,7 @@ curl -G "https://api.okdata.online/v1/wechat_mp/search/accounts" \
 
 ### 第三步：列出最近的文章
 
-[公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)的 `id` 传 gh_ ID 或微信号，每次返回 10 篇，从新到旧，每次 $0.022。每篇有 `id`、`title`、`url`、`published_at` 和摘要 `text`。用 `cursor` 翻页，直到 `page.has_more` 为 false 或者到了你设的页数上限。
+[公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/)的 `id` 传 gh_ ID 或微信号，每次返回 10 篇，从新到旧，每次 $0.028。每篇有 `id`、`title`、`url`、`published_at` 和摘要 `text`。用 `cursor` 翻页，直到 `page.has_more` 为 false 或者到了你设的页数上限。
 
 ### 第四步：把每篇文章拉成文本
 
@@ -151,7 +151,7 @@ if __name__ == "__main__":
     main("少数派")
 ```
 
-第一次运行就是示例里的 14 次调用：1 次搜索、3 页历史文章、10 篇全文。如果要把这个号最近 300 篇都补齐，还要再花 $7.26。
+第一次运行就是示例里的 14 次调用：1 次搜索、3 页历史文章、10 篇全文。如果要把这个号最近 300 篇都补齐，还要再花 $7.44。
 
 ### 第六步：切块和入库
 
@@ -175,9 +175,9 @@ if __name__ == "__main__":
 | 接口 | 调用次数 | 单价 | 小计 |
 |---|---|---|---|
 | [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/) | 1 | $0.064 | $0.64 |
-| [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) | 3 | $0.022 | $0.066 |
+| [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) | 3 | $0.028 | $0.084 |
 | [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) | 10 | $0.022 | $0.22 |
-| 合计 | 14 |  | $0.926 |
+| 合计 | 14 |  | $0.944 |
 
 按本页生成时的价格计算。请求到了平台的调用，返回为空或出错也照常计费。
 
@@ -202,7 +202,7 @@ MCP：`https://api.okdata.online/mcp`
 ## 本指南用到的接口
 
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/) `wechat_mp.search.accounts`：$0.064/条 · 每次最多 $0.64
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.get.article`：$0.022/次
 
 ## 更多微信公众号内容
@@ -215,12 +215,12 @@ MCP：`https://api.okdata.online/mcp`
 - [怎么监控竞品公众号每天发了什么？](https://okdata.online/zh/answers/monitor-competitor-wechat-official-accounts/)
 - [公众号文章链接里的 __biz 是什么？](https://okdata.online/zh/answers/wechat-biz-parameter/)
 - [公众号的原始 ID（gh_ 开头）是什么？](https://okdata.online/zh/answers/wechat-gh-original-id/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 - [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [公众号文章和阅读数接口有哪些？官方接口、第三方 API、开源工具、数据平台 4 类方案怎么选（2026）](https://okdata.online/zh/compare/wechat-article-data-apis/)
 - [获取微信公众号数据的几种办法：官方接口、RSS 桥接和数据接口](https://okdata.online/zh/compare/wechat-official-account-data-apis/)
-- [账号作品列表接口](https://okdata.online/zh/roles/accounts-posts-list/)
 
 ## 资料来源
 

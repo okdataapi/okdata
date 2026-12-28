@@ -57,3 +57,11 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [A Pipixia hashtag](https://okdata.online/apis/pipixia/hashtags/get/) (`pipixia.get.hashtag`): $0.0025 per call
 - [Polymarket sports and leagues](https://okdata.online/apis/polymarket/sports/list/) (`polymarket.list.sports`): $0.007 per call · about 500 results per page
 - [Google News topic sections](https://okdata.online/apis/google/news/topic_sections/list/) (`google.list.topic_sections`): $0.007 per call · about 10 results per page
+- [Bilibili topic search](https://okdata.online/apis/bilibili/topics/search/) (`bilibili.search.topics`): $0.06 per call · about 20 results per page
+- [Bilibili topic](https://okdata.online/apis/bilibili/topics/get/) (`bilibili.get.topic`): $0.0025 per call
+- [Google News editions](https://okdata.online/apis/google/news/editions/list/) (`google.list.news_editions`): $0.007 per call · about 50 results per page
+- [Weibo hot search record](https://okdata.online/apis/weibo/trends/get/) (`weibo.get.trend`): $0.035 per call
+- [Weibo's daily brief of hot searches](https://okdata.online/apis/weibo/trends/briefs/list/) (`weibo.list.trend_briefs`): $0.0025 per call · about 20 results per page
+- [Weibo topic numbers](https://okdata.online/apis/weibo/topics/get/) (`weibo.get.topic`): $0.035 per call
+- [Weibo keyword volume](https://okdata.online/apis/weibo/keywords/metrics/) (`weibo.metrics.keyword`): $0.035 per call
+- [Polymarket series](https://okdata.online/apis/polymarket/series/list/) (`polymarket.list.series`): $0.016 per call · about 20 results per page

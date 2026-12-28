@@ -211,3 +211,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Threads communities](https://okdata.online/apis/threads/communities/list/): $0.0025 per call · about 20 accounts per page
 - [Threads account reposts](https://okdata.online/apis/threads/users/reposts/list/): $0.0025 per call · about 10 posts per page
 - [Threads account replies](https://okdata.online/apis/threads/users/replies/list/): $0.0025 per call · about 10 posts per page
+- [Threads account media posts](https://okdata.online/apis/threads/users/media/list/): $0.0025 per call · about 10 posts per page
+- [Threads thread](https://okdata.online/apis/threads/threads/posts/list/): $0.0025 per call · about 20 posts per page
+- [Threads search suggestions](https://okdata.online/apis/threads/suggestions/list/): $0.0025 per call · about 10 board entries per page

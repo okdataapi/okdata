@@ -18,7 +18,7 @@
 - **微博、B 站、快手、知乎**：新闻和舆论、长视频、下沉市场、问答。
 - **电商**：淘宝天猫、1688、闲鱼、抖音电商的商品和评价。
 
-先把你的任务拆成五六个具体调用（比如「按关键词搜小红书笔记，再读前 20 篇的评论」），逐个核对有没有，别只看首页上的平台图标。okdata 上对应的是 [小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)、[抖音视频搜索](/zh/apis/douyin/videos/search/)、[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)、[星图达人搜索](/zh/apis/douyin/xingtu/creators/search/) 等，135 个平台共 1248 个接口。
+先把你的任务拆成五六个具体调用（比如「按关键词搜小红书笔记，再读前 20 篇的评论」），逐个核对有没有，别只看首页上的平台图标。okdata 上对应的是 [小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)、[抖音视频搜索](/zh/apis/douyin/videos/search/)、[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)、[星图达人搜索](/zh/apis/douyin/xingtu/creators/search/) 等，143 个平台共 1395 个接口。
 
 ## 2. 人在海外、没有国内账号，能不能用？
 
@@ -65,7 +65,7 @@
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [抖音星图达人搜索](https://okdata.online/zh/apis/douyin/xingtu/creators/search/) `douyin.xingtu.creators.search`：$0.005/次 · 每页约 20 位达人
 
 ## 更多小红书内容
@@ -83,7 +83,7 @@
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
 - [通过 API 拿 1000 条 X、TikTok、微博或小红书的帖子要多少钱？](https://okdata.online/zh/answers/social-media-posts-cost-per-1000/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
-- [view=compact 和 fields= 是做什么的，会影响价格吗？](https://okdata.online/zh/answers/api-view-fields-params/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 
 ## 资料来源
 

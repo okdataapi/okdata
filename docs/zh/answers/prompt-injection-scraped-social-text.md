@@ -49,7 +49,7 @@ def check(labels):  # 模型的回复先过这一关，再交给后面的步骤
 | 平台 | 每 1,000 条评论 | 需要调用次数 |
 |---|---|---|
 | [抖音视频评论](/zh/apis/douyin/videos/comments/list/) | $0.125 | 50 |
-| [小红书笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | $4.50 | 100 |
+| [小红书笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | $6.00 | 100 |
 | [YouTube 视频评论](/zh/apis/youtube/videos/comments/list/) | $0.125 | 50 |
 
 ## 这些做法的边界
@@ -59,7 +59,7 @@ def check(labels):  # 模型的回复先过这一关，再交给后面的步骤
 ## 用到的接口
 
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 
 ## 更多抖音内容
@@ -76,8 +76,8 @@ def check(labels):  # 模型的回复先过这一关，再交给后面的步骤
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
 - [WorkBuddy 里怎么接抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/workbuddy-douyin-xiaohongshu-wechat-data/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 
 ## 资料来源
 

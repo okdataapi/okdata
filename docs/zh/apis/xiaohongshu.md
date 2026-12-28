@@ -10,14 +10,14 @@
 |---|---|---|---|
 | [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) | `xiaohongshu.search.notes` | Post[] | $0.045/次 · 每页约 20 篇笔记 |
 | [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) | `xiaohongshu.get.note` | Post | $0.045/次 |
-| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) | `xiaohongshu.list.note_comments` | Comment[] | $0.045/次 · 每页约 10 条评论 |
+| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) | `xiaohongshu.list.note_comments` | Comment[] | $0.06/次 · 每页约 10 条评论 |
 | [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/) | `xiaohongshu.get.user` | Account | $0.022/次 |
 | [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/) | `xiaohongshu.list.user_notes` | Post[] | $0.035/次 · 每页约 20 篇笔记 |
 | [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list/) | `xiaohongshu.list.trends` | Trend[] | $0.035/次 · 每页约 20 条榜单 |
 | [小红书蒲公英达人搜索](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/search/) | `xiaohongshu.search.pgy_creators` | Creator[] | $0.045/次 · 每页约 20 位达人 |
 | [小红书蒲公英达人详情](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/get/) | `xiaohongshu.get.pgy_creator` | Creator | $0.045/次 |
 | [小红书商城商品搜索](https://okdata.online/zh/apis/xiaohongshu/shop/products/search/) | `xiaohongshu.search.shop_products` | Product[] | $0.022/次 · 每页约 20 个商品 |
-| [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) | `xiaohongshu.list.shop_product_reviews` | Review[] | $0.022/次 · 每页约 12 条评价 |
+| [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) | `xiaohongshu.list.shop_product_reviews` | Review[] | $0.022/次 · 每页约 20 条评价 |
 | [小红书图片搜索](https://okdata.online/zh/apis/xiaohongshu/images/search/) | `xiaohongshu.search.images` | Post[] | $0.022/次 · 每页约 20 条帖子 |
 | [小红书评论回复](https://okdata.online/zh/apis/xiaohongshu/comments/replies/list/) | `xiaohongshu.list.comment_replies` | Comment[] | $0.035/次 · 每页约 5 条评论 |
 | [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list/) | `xiaohongshu.list.topic_notes` | Post[] | $0.035/次 · 每页约 10 篇笔记 |

@@ -48,7 +48,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/get/video_transcript" \
 
 - **刚发布的视频**：隔一天再查，自动字幕经常晚一点才出来。
 - **演讲、播客类**：对你有权下载的音频跑 Whisper 之类的语音识别，这是没有字幕轨时唯一能拿到文字的办法。
-- **教程类**：先看简介。很多作者会把讲稿或章节贴在那里，[YouTube 视频详情](/zh/apis/youtube/videos/get/)会把简介放在 `text` 里返回，每次 $0.0025。
+- **教程类**：先看简介。很多作者会把讲稿或章节贴在那里，[YouTube 视频详情](/zh/apis/youtube/videos/get/)会把简介放在 `text` 里返回，每次 $0.005。
 - **自己频道的视频**：在 YouTube Studio 里上传字幕，再重新获取。
 
 ## 让批处理的账算得清楚
@@ -75,6 +75,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/get/video_transcript" \
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [字幕接口](https://okdata.online/zh/roles/transcripts-get/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

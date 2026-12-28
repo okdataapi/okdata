@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/aliexpress-vs-1688-price-gap/
 
 > Search AliExpress in US dollars and 1688's cross-border catalog in English with one keyword, then compare unit prices, minimum orders and units sold side by side.
 
-**Short answer: **Search the same English keyword on AliExpress and on 1688's cross-border catalog through okdata: AliExpress returns US-dollar prices for $0.0025 a call, and 1688 returns yuan prices with minimum order and English titles for $0.035. Comparing 20 products on both costs $0.75.
+**Short answer: **Search the same English keyword on AliExpress and on 1688's cross-border catalog through okdata: AliExpress returns US-dollar prices for $0.022 a call, and 1688 returns yuan prices with minimum order and English titles for $0.035. Comparing 20 products on both costs $1.14.
 
 Dropshippers and small importers usually start on AliExpress: English, dollars, ships abroad, one piece at a time. Sooner or later someone tells them the same product is far cheaper on 1688, China's domestic wholesale site. Sometimes it is. But 1688 sells in yuan, in bulk, inside China, and the gap that matters is the one left after minimum orders, domestic freight and an agent. You can measure it product by product instead of trusting a rule of thumb.
 
@@ -29,14 +29,14 @@ For Chinese retail and resale prices too, see [comparing 1688, Taobao and Xianyu
 
 | Job | Calls | Cost |
 |---|---|---|
-| One product on both sites | 2 | $0.0375 |
-| 20 products on both, plus details on the best 1688 offer each | 60 | $1.45 |
+| One product on both sites | 2 | $0.057 |
+| 20 products on both, plus details on the best 1688 offer each | 60 | $1.84 |
 
 Pay per call; a new key comes with $0.20 of trial credit.
 
 ## Endpoints used
 
-- [AliExpress product search](https://okdata.online/apis/aliexpress/products/search/) `aliexpress.products.search`: $0.0025 per call · about 20 products per page
+- [AliExpress product search](https://okdata.online/apis/aliexpress/products/search/) `aliexpress.products.search`: $0.022 per call · about 20 products per page
 - [1688 cross-border product search](https://okdata.online/apis/alibaba_1688/cross_border/products/search/) `alibaba_1688.cross_border.products.search`: $0.035 per call · about 20 products per page
 - [1688 product details](https://okdata.online/apis/alibaba_1688/products/get/) `alibaba_1688.products.get`: $0.035 per call
 

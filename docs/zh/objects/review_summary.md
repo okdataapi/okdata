@@ -31,3 +31,6 @@
 - [1688 商品评价概览](https://okdata.online/zh/apis/alibaba_1688/products/review_summary/get/) (`alibaba_1688.get.product_review_summary`): $0.0035/次
 - [京东商品评价概览](https://okdata.online/zh/apis/jd/products/review_summary/get/) (`jd.get.product_review_summary`): $0.035/次
 - [小红书商城商品评价概览](https://okdata.online/zh/apis/xiaohongshu/shop/products/review_summary/get/) (`xiaohongshu.get.shop_product_review_summary`): $0.022/次
+- [亚马逊商品评价概览](https://okdata.online/zh/apis/amazon/products/review_summary/get/) (`amazon.get.product_review_summary`): $0.035/次
+- [速卖通商品评价概览](https://okdata.online/zh/apis/aliexpress/products/review_summary/get/) (`aliexpress.get.product_review_summary`): $0.0035/次
+- [Walmart 商品评价概览](https://okdata.online/zh/apis/walmart/products/review_summary/get/) (`walmart.get.product_review_summary`): $0.0035/次

@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/clipper-payout-view-tracking/
 
 > Read the public view count of every clip on TikTok, YouTube Shorts, Instagram Reels and X from its link, a few times a week, and work out pay per 1,000 views. Cost and code.
 
-**Short answer: **Read each clip's public view count from its link with one key. okdata has a detail endpoint per platform that takes the link and returns views: $0.0025 for a TikTok, $0.0025 for a YouTube Short, $0.005 for an Instagram Reel and $0.0025 for an X post. Snapshot every clip on a schedule and pay on the views added since the last payout. 200 clips read twice a week for four weeks, plus a twice-weekly look at 40 clipper accounts for new posts, costs $5.80.
+**Short answer: **Read each clip's public view count from its link with one key. okdata has a detail endpoint per platform that takes the link and returns views: $0.0025 for a TikTok, $0.005 for a YouTube Short, $0.005 for an Instagram Reel and $0.0025 for an X post. Snapshot every clip on a schedule and pay on the views added since the last payout. 200 clips read twice a week for four weeks, plus a twice-weekly look at 40 clipper accounts for new posts, costs $6.80.
 
 An agency runs a clipping campaign for a podcast. Forty clippers cut short clips and post them on TikTok, YouTube Shorts, Instagram Reels and X, and the agency pays a fixed rate per 1,000 views. By the end of week one there are 200 links in a spreadsheet, and someone has to open each one every few days, copy the number under it and work out who is owed what. The clippers will not hand over their logins, and each platform's analytics belong to the account owner. What everyone can see is the public count under each post, and that is the number you can read with an API.
 
@@ -24,7 +24,7 @@ Every detail endpoint takes the link as `url`, so you can paste links as clipper
 | Clip | Endpoint | What `metrics.views` holds | Price |
 |---|---|---|---|
 | TikTok video, full or short link | [TikTok video detail](/apis/tiktok/videos/get/) | plays | $0.0025 |
-| YouTube Short (`/shorts/` link) | [YouTube video detail](/apis/youtube/videos/get/) | views | $0.0025 |
+| YouTube Short (`/shorts/` link) | [YouTube video detail](/apis/youtube/videos/get/) | views | $0.005 |
 | Instagram Reel (`/reel/` or `/p/` link) | [Instagram post detail](/apis/instagram/posts/get/) | plays | $0.005 |
 | X post | [X post detail](/apis/x/posts/get/) | views | $0.0025 |
 
@@ -37,11 +37,11 @@ The campaign: 200 clips (80 TikTok, 50 YouTube Shorts, 40 Instagram Reels, 30 X 
 | Job | Calls | Cost |
 |---|---|---|
 | 80 TikTok clips, 8 reads each | 640 | $1.60 |
-| 50 YouTube Shorts, 8 reads each | 400 | $1.00 |
+| 50 YouTube Shorts, 8 reads each | 400 | $2.00 |
 | 40 Instagram Reels, 8 reads each | 320 | $1.60 |
 | 30 X posts, 8 reads each | 240 | $0.60 |
 | 40 clipper accounts, newest page, 8 times | 320 | $1.00 |
-| The month | 1,920 | $5.80 |
+| The month | 1,920 | $6.80 |
 
 You pay per call, with no subscription, and every endpoint has its own price. Top-ups start at $15 and the credit does not expire; a new key comes with $0.20 of trial credit.
 
@@ -114,7 +114,7 @@ After you pay, copy `views_now` into `paid_views` and keep the old `payouts.csv`
 ## Endpoints used
 
 - [TikTok video detail](https://okdata.online/apis/tiktok/videos/get/) `tiktok.videos.get`: $0.0025 per call
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 - [Instagram post detail](https://okdata.online/apis/instagram/posts/get/) `instagram.posts.get`: $0.005 per call
 - [X post detail](https://okdata.online/apis/x/posts/get/) `x.posts.get`: $0.0025 per call
 - [TikTok account videos](https://okdata.online/apis/tiktok/users/videos/list/) `tiktok.users.videos.list`: $0.0025 per call · about 10 videos per page

@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/tiktok/shop/products/get/
 
 - **Endpoint**: `GET /v1/tiktok/get/shop_product`
 - **ID**: `tiktok.get.shop_product`
-- **Price**: $0.0035 per call
+- **Price**: $0.005 per call
 - **Returns**: one Product object (`data.item`)
 - **Status**: preview
 - **Good for**: Product research, Competitor monitoring
 
 ## Price
 
-One call costs $0.0035 and returns one product. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one product. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -145,9 +145,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "tiktok.get.shop_product",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0035",
+      "amount": "0.005",
       "currency": "USD",
-      "balance_after": "9.9965"
+      "balance_after": "9.995"
     },
     "unavailable": {},
     "cached": false,
@@ -165,7 +165,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the TikTok Shop product detail API cost?
 
-One call costs $0.0035 and returns one product. 1,000 lookups cost $3.50. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
+One call costs $0.005 and returns one product. 1,000 lookups cost $5.00. A lookup that reached the platform is charged even when it is not found or the platform fails; calls stopped before reaching the platform are free.
 
 ### Can I pass a share link instead of an ID?
 
@@ -239,3 +239,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [TikTok Shop search suggestions](https://okdata.online/apis/tiktok/shop/suggestions/list/): $0.0025 per call · about 20 board entries per page
 - [TikTok top ad second by second](https://okdata.online/apis/tiktok/creative_center/ads/metrics/): $0.0025 per call
 - [TikTok video comment keywords](https://okdata.online/apis/tiktok/videos/comment_keywords/list/): $0.0025 per call · about 20 board entries per page
+- [TikTok account followers by country](https://okdata.online/apis/tiktok/users/audience/get/): $0.12 per call

@@ -4,7 +4,7 @@
 
 > 订阅数是频道攒了很多年的数字。用最近 12 条视频的播放中位数除以订阅数，才能看出现在有多少人在看。附 6 个大型科技频道的实跑数字、日期陷阱和花费。
 
-**简短回答：**取频道订阅数和最近 12 条视频，算播放中位数，再除以订阅数。我们 2026 年 12 月实跑 6 个大型科技频道，每百订阅对应的新视频播放从 4.7 到 50.1 不等：2570 万订阅的频道，新视频播放中位数和 368 万订阅的频道差不多。用 okdata 查一个频道是 $0.0375，不用开 Google Cloud 项目，也没有配额限制。
+**简短回答：**取频道订阅数和最近 12 条视频，算播放中位数，再除以订阅数。我们 2026 年 12 月实跑 6 个大型科技频道，每百订阅对应的新视频播放从 4.7 到 50.1 不等：2570 万订阅的频道，新视频播放中位数和 368 万订阅的频道差不多。用 okdata 查一个频道是 $0.0675，不用开 Google Cloud 项目，也没有配额限制。
 
 做出海品牌找 YouTube 博主，报价单一般先看订阅数。可订阅数是频道这些年累计的关注（扣掉注销和垃圾账号），对外显示的还是缩写后的数字，它说明不了现在还有多少人在看。最直接的办法，是拿最近视频的实际播放去对照这个数字。
 
@@ -37,8 +37,8 @@
 
 | 查什么 | 调用次数 | 费用 |
 |---|---|---|
-| 1 个频道、最近 12 条 | 14 | $0.0375 |
-| 20 个候选频道 | 280 | $0.75 |
+| 1 个频道、最近 12 条 | 14 | $0.0675 |
+| 20 个候选频道 | 280 | $1.35 |
 
 ## 示例
 
@@ -52,7 +52,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/list/channel_videos" \
 
 - [YouTube 频道资料](https://okdata.online/zh/apis/youtube/channels/get/) `youtube.channels.get`：$0.005/次
 - [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/) `youtube.channels.videos.list`：$0.0025/次 · 每页约 30 条视频
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 
 ## 更多YouTube内容
 
@@ -67,6 +67,7 @@ curl -s -G "https://api.okdata.online/v1/youtube/list/channel_videos" \
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

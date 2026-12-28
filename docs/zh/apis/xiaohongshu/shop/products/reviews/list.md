@@ -1,19 +1,19 @@
 # 小红书商城商品评价 API
 
-> 小红书商城商品买家评价的第一页：星级、内容、购买的款式、晒图和点赞数。App 不提供后续页。
+> 小红书商城商品的买家评价，每页最多 20 条：星级、内容、购买的款式、晒图、点赞数和发布日期；ext 里有买家给服务和物流的评分以及评价标签（有则给出）。部分情况只有第一页。
 
 网页版：https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/
 
 - **接口**：`GET /v1/xiaohongshu/list/shop_product_reviews`
 - **ID**：`xiaohongshu.list.shop_product_reviews`
-- **价格**：$0.022/次 · 每页约 12 条评价
-- **返回**：一页约 12 条评价（`data.items`，Review 对象）
+- **价格**：$0.022/次 · 每页约 20 条评价
+- **返回**：一页约 20 条评价（`data.items`，Review 对象）
 - **状态**：预览
 - **适合**：选品定价、口碑分析
 
 ## 价格
 
-每次调用 $0.022，返回一页，约 12 条评价。抓 1,000 条评价大约要 84 次调用，合计 $1.848。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $1.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ## 参数
 
@@ -169,7 +169,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ### 小红书商城商品评价接口多少钱？
 
-每次调用 $0.022，返回一页，约 12 条评价。抓 1,000 条评价大约要 84 次调用，合计 $1.848。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
+每次调用 $0.022，返回一页，约 20 条评价。抓 1,000 条评价大约要 50 次调用，合计 $1.10。每翻一页是一次单独的调用。请求到了平台的调用，返回为空、查不到或出错也照常计费；还没请求到平台就被拦下的不扣费。
 
 ### 怎么翻页？
 
@@ -191,7 +191,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/)：$0.045/次 · 每页约 20 篇笔记
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/)：$0.045/次
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)：$0.06/次 · 每页约 10 条评论
 - [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/)：$0.022/次
 - [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/)：$0.035/次 · 每页约 20 篇笔记
 - [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list/)：$0.035/次 · 每页约 20 条榜单

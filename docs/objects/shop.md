@@ -31,6 +31,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [1688 recommended factories](https://okdata.online/apis/alibaba_1688/factories/recommended/list/) (`alibaba_1688.list.recommended_factories`): $0.06 per call · about 20 results per page
 - [1688 similar factories](https://okdata.online/apis/alibaba_1688/factories/similar/list/) (`alibaba_1688.related.factories`): $0.06 per call · about 15 results per page
 - [1688 must-buy shops](https://okdata.online/apis/alibaba_1688/shops/picks/list/) (`alibaba_1688.list.must_buy_shops`): $0.06 per call · about 12 results per page
+- [Shopee shop profile](https://okdata.online/apis/shopee/shops/get/) (`shopee.shops.get`): $0.0025 per call
 - [Trustpilot company profile](https://okdata.online/apis/trustpilot/companies/get/) (`trustpilot.companies.get`): $0.0035 per call
 - [Etsy shop profile](https://okdata.online/apis/etsy/shops/get/) (`etsy.shops.get`): $0.0035 per call
 - [Glassdoor company search](https://okdata.online/apis/glassdoor/companies/search/) (`glassdoor.companies.search`): $0.0035 per call · about 10 results per page
@@ -46,3 +47,10 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Tokopedia store ratings](https://okdata.online/apis/tokopedia/shops/ratings/get/) (`tokopedia.get.shop_ratings`): $0.0035 per call
 - [Trendyol store profile](https://okdata.online/apis/trendyol/shops/get/) (`trendyol.get.shop`): $0.009 per call
 - [JD.com shop](https://okdata.online/apis/jd/shops/get/) (`jd.get.shop`): $0.005 per call
+- [Weidian shop](https://okdata.online/apis/weidian/shops/get/) (`weidian.get.shop`): $0.012 per call
+- [Amazon seller profile](https://okdata.online/apis/amazon/sellers/get/) (`amazon.get.seller`): $0.0025 per call
+- [AliExpress store ratings](https://okdata.online/apis/aliexpress/shops/get/) (`aliexpress.get.shop`): $0.0035 per call
+- [Walmart seller profile](https://okdata.online/apis/walmart/sellers/get/) (`walmart.get.seller`): $0.005 per call
+- [Tokopedia store search](https://okdata.online/apis/tokopedia/shops/search/) (`tokopedia.search.shops`): $0.005 per call · about 10 results per page
+- [Kuaishou shop profile](https://okdata.online/apis/kuaishou/shops/get/) (`kuaishou.get.shop`): $0.012 per call
+- [Shopee official shops (Shopee Mall)](https://okdata.online/apis/shopee/shops/official/list/) (`shopee.list.official_shops`): $0.06 per call · about 100 results per page

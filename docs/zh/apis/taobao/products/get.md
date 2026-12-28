@@ -185,3 +185,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [淘宝商品问大家](https://okdata.online/zh/apis/taobao/products/questions/list/)：$0.06/次 · 每页约 10 条结果
 - [淘宝商品详情图](https://okdata.online/zh/apis/taobao/products/detail_images/get/)：$0.035/次
 - [淘宝商品销量](https://okdata.online/zh/apis/taobao/products/sales/get/)：$0.06/次
+- [淘宝热搜词](https://okdata.online/zh/apis/taobao/trends/list/)：$0.007/次 · 每页约 10 条榜单
+- [淘宝类目商品](https://okdata.online/zh/apis/taobao/categories/products/list/)：$0.045/次 · 每页约 20 个商品

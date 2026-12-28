@@ -94,6 +94,7 @@ For the stats behind a BV id, see [getting views, coins and danmaku for a BV id]
 - [How do I scrape the comments on a Bilibili video?](https://okdata.online/answers/bilibili-video-comments-api/)
 - [What is a Bilibili mid (UID), and where do I get it?](https://okdata.online/answers/bilibili-mid-uid/)
 - [Bilibili's search API keeps returning -412. Is there a simpler way to search videos?](https://okdata.online/answers/bilibili-search-api-412-error/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Bilibili hot searches: today’s list](https://okdata.online/tools/hot-search/bilibili/)

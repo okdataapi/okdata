@@ -204,3 +204,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Product Hunt top launches](https://okdata.online/apis/producthunt/products/trending/): $0.0035 per call · about 20 products per page
 - [Product Hunt product details](https://okdata.online/apis/producthunt/products/get/): $0.007 per call
 - [Product Hunt product reviews](https://okdata.online/apis/producthunt/products/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Product Hunt leaderboard (week, month, year)](https://okdata.online/apis/producthunt/leaderboard/list/): $0.06 per call · about 50 posts per page

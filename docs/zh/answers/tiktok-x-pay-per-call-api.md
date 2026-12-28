@@ -16,7 +16,7 @@
 | 按关键词搜 X 帖子（支持搜索语法），每页约 20 条 | [X 帖子搜索](/zh/apis/x/posts/search/) | $0.006 |
 | 按链接读一条 TikTok 视频：播放、点赞、评论、分享 | [TikTok 视频详情](/zh/apis/tiktok/videos/get/) | $0.0025 |
 | 按链接读一条 X 帖子：浏览、点赞、回复、转发 | [X 帖子详情](/zh/apis/x/posts/get/) | $0.0025 |
-| 账号资料和粉丝数 | [TikTok 用户](/zh/apis/tiktok/users/get/)、[X 用户](/zh/apis/x/users/get/) | $0.0025、$0.0025 |
+| 账号资料和粉丝数 | [TikTok 用户](/zh/apis/tiktok/users/get/)、[X 用户](/zh/apis/x/users/get/) | $0.0025、$0.0035 |
 
 两边返回的字段是同一套：`text`、`published_at`、`author`，以及 `metrics.views`、`likes`、`comments`，一份解析代码就够了。
 
@@ -47,7 +47,7 @@
 - [TikTok 视频详情](https://okdata.online/zh/apis/tiktok/videos/get/) `tiktok.videos.get`：$0.0025/次
 - [X 帖子详情](https://okdata.online/zh/apis/x/posts/get/) `x.posts.get`：$0.0025/次
 - [TikTok 账号信息](https://okdata.online/zh/apis/tiktok/users/get/) `tiktok.users.get`：$0.0025/次
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0035/条 · 每次最多 $0.35
 
 ## 更多TikTok内容
 

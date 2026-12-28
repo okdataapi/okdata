@@ -62,6 +62,7 @@ New accounts get $0.20 of free credit to try it.
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product reviews API](https://okdata.online/roles/products-reviews-list/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [Taobao trending searches: today’s list](https://okdata.online/tools/hot-search/taobao/)
 
 ## Sources
 

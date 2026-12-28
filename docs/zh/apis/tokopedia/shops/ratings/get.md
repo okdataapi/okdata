@@ -175,4 +175,9 @@ console.log('cost: $' + body.meta.billing.amount);
 - [Tokopedia 店铺货架](https://okdata.online/zh/apis/tokopedia/shops/showcases/list/)：$0.007/次 · 每页约 40 条结果
 - [Tokopedia 类目](https://okdata.online/zh/apis/tokopedia/categories/list/)：$0.007/次 · 每页约 30 条结果
 - [Tokopedia 今日促销](https://okdata.online/zh/apis/tokopedia/deals/list/)：$0.012/次 · 每页约 20 个商品
+- [Tokopedia 类目商品](https://okdata.online/zh/apis/tokopedia/categories/products/list/)：$0.012/次 · 每页约 20 个商品
+- [Tokopedia 相关商品](https://okdata.online/zh/apis/tokopedia/products/related/)：$0.007/次 · 每页约 12 个商品
+- [Tokopedia 商品规格](https://okdata.online/zh/apis/tokopedia/products/skus/list/)：$0.0025/次 · 每页约 10 条结果
+- [Tokopedia 店铺商品评价](https://okdata.online/zh/apis/tokopedia/shops/reviews/list/)：$0.009/次 · 每页约 20 条评价
+- [Tokopedia 店铺搜索](https://okdata.online/zh/apis/tokopedia/shops/search/)：$0.005/次 · 每页约 10 条结果
 - [Tokopedia 搜索联想词](https://okdata.online/zh/apis/tokopedia/suggestions/list/)：$0.007/次 · 每页约 10 条榜单

@@ -38,3 +38,5 @@
 - [转转回收价目表](https://okdata.online/zh/apis/zhuanzhuan/trade_in/prices/list/) (`zhuanzhuan.list.trade_in_prices`): $0.06/次 · 每页约 4000 条结果
 - [转转机型回收参考价](https://okdata.online/zh/apis/zhuanzhuan/trade_in/quote/get/) (`zhuanzhuan.get.trade_in_quote`): $0.035/次
 - [转转回收热门机型榜](https://okdata.online/zh/apis/zhuanzhuan/trade_in/models/trending/) (`zhuanzhuan.trending.trade_in_models`): $0.06/次 · 每页约 10 条结果
+- [转转热销机型榜](https://okdata.online/zh/apis/zhuanzhuan/bestsellers/list/) (`zhuanzhuan.list.bestsellers`): $0.06/次 · 每页约 20 条结果
+- [Trendyol 每日价格走势](https://okdata.online/zh/apis/trendyol/products/prices/history/) (`trendyol.history.product_prices`): $0.035/次

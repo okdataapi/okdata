@@ -4,7 +4,7 @@
 
 > 不扫码、不维护 Cookie，让 Claude、Cursor 等 MCP 智能体读取小红书笔记、评论和博主信息。配置方法、费用和限制。
 
-**简短回答：**有。okdata 的 MCP 服务用 API key 读取小红书公开数据，不需要小红书账号，所以没有二维码要扫，也不会半夜掉登录。搜一次笔记 $0.045，约 20 篇；读一篇完整笔记 $0.045；一页评论 $0.045。
+**简短回答：**有。okdata 的 MCP 服务用 API key 读取小红书公开数据，不需要小红书账号，所以没有二维码要扫，也不会半夜掉登录。搜一次笔记 $0.045，约 20 篇；读一篇完整笔记 $0.045；一页评论 $0.06。
 
 只读数据的话，有。开源的小红书 MCP 一般是驱动一个登录了你自己账号的浏览器，登录态一失效，智能体就停了：服务重启要重新扫，碰上设备验证要重新扫，放几天不管也要重新扫。凌晨三点跑的调研任务，没人在电脑前扫码。okdata 的 MCP 服务换了个思路：智能体带着 API key 来要数据，公开页面由我们这边读取，整个过程和你的小红书账号没有关系。
 
@@ -25,8 +25,8 @@
 |---|---|---|
 | 一个关键词翻 3 页（约 60 篇） | 3 | $0.135 |
 | 精读其中 10 篇 | 10 | $0.45 |
-| 5 篇笔记各读两页评论 | 10 | $0.45 |
-| 以上合计 | 23 | $1.035 |
+| 5 篇笔记各读两页评论 | 10 | $0.60 |
+| 以上合计 | 23 | $1.185 |
 
 ## 怎么接
 
@@ -66,7 +66,7 @@ xiaohongshu-mcp 免费，还能以你的身份发笔记、回评论。如果智�
 
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`：$0.045/次
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/) `xiaohongshu.users.get`：$0.022/次
 
 ## 更多小红书内容
@@ -76,15 +76,15 @@ xiaohongshu-mcp 免费，还能以你的身份发笔记、回评论。如果智�
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [小红书笔记搜索 API 多少钱？笔记和评论每 1,000 条怎么算](https://okdata.online/zh/answers/xiaohongshu-note-search-api-price/)
 - [小红书有没有官方 API 可以搜笔记、读评论？](https://okdata.online/zh/answers/xiaohongshu-official-api/)
-- [小红书返回 300011 账号异常，怎么继续采集笔记？](https://okdata.online/zh/answers/xiaohongshu-300011-account-abnormal/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
-- [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## 资料来源
 

@@ -4,7 +4,7 @@
 
 > 不用 1688 账号，海外的脚本或 AI 智能体也能按关键词搜 1688 货源，拿到人民币批发价、起批量和供应商信息，再和速卖通的美元价格放在一起比。
 
-**简短回答：**别让智能体去开 1688 网页，改成调接口：okdata 在任何国家都能返回 1688 公开商品，不需要 1688 账号。按关键词搜一次 $0.035，返回 20 个商品，带人民币批发价、起批量和供应商；同样的词在速卖通搜一次 $0.0025，价格是美元。在 1688 搜 3 个词、打开 20 个商品、读其中 5 个的评价，合计 $1.155。
+**简短回答：**别让智能体去开 1688 网页，改成调接口：okdata 在任何国家都能返回 1688 公开商品，不需要 1688 账号。按关键词搜一次 $0.035，返回 20 个商品，带人民币批发价、起批量和供应商；同样的词在速卖通搜一次 $0.022，价格是美元。在 1688 搜 3 个词、打开 20 个商品、读其中 5 个的评价，合计 $1.155。
 
 一位在美国做 Shopify 的卖家想上一款手摇磨豆机。下样品单之前，她要先弄清三件事：国内供应商的批发价多少，哪些是工厂、哪些是贸易商，同款在速卖通卖多少钱。最省事的想法是让 AI 智能体自己去逛 1688，可这条路常常在门口就断了：至少有一款常用编程智能体的浏览器工具，按网站安全策略拒绝打开 1688.com 和 aliexpress.com，只读调研也不放行。2026 年 6 月有用户在 GitHub 上报过，10 月又有人报了 1688 的同样问题。改成调接口，就用不着浏览器了：脚本或智能体发请求，okdata 去读 1688 和速卖通的公开页面，返回 JSON，程序跑在哪个国家都一样。
 
@@ -31,10 +31,10 @@
 | 打开最有希望的 20 个商品看详情 | 20 | $0.70 |
 | 其中 5 个读评价，各翻 2 页 | 10 | $0.35 |
 | 1688 部分小计 | 33 | $1.155 |
-| 同样 3 个词用英文在速卖通搜 | 3 | $0.0075 |
+| 同样 3 个词用英文在速卖通搜 | 3 | $0.066 |
 | 速卖通 5 个竞品读评价 | 5 | $0.0125 |
 | 看中的 2 家供应商，各看店铺商品第一页 | 2 | $0.07 |
-| 整套下来 | 43 | $1.245 |
+| 整套下来 | 43 | $1.3035 |
 
 价格以美元计。余额预充值，海外卖家用银行卡就行，支付宝、微信支付也可以；新 key 自带 $0.20 试用额度。
 
@@ -96,7 +96,7 @@ for r in retail[:5]:
 - [1688 商品详情](https://okdata.online/zh/apis/alibaba_1688/products/get/) `alibaba_1688.products.get`：$0.035/次
 - [1688 商品评价](https://okdata.online/zh/apis/alibaba_1688/products/reviews/list/) `alibaba_1688.products.reviews.list`：$0.035/次 · 每页约 10 条评价
 - [1688 店铺商品](https://okdata.online/zh/apis/alibaba_1688/shops/products/list/) `alibaba_1688.shops.products.list`：$0.035/次 · 每页约 20 个商品
-- [速卖通商品搜索](https://okdata.online/zh/apis/aliexpress/products/search/) `aliexpress.products.search`：$0.0025/次 · 每页约 20 个商品
+- [速卖通商品搜索](https://okdata.online/zh/apis/aliexpress/products/search/) `aliexpress.products.search`：$0.022/次 · 每页约 20 个商品
 - [速卖通商品评价](https://okdata.online/zh/apis/aliexpress/products/reviews/list/) `aliexpress.products.reviews.list`：$0.0025/次 · 每页约 20 条评价
 
 ## 更多1688内容
@@ -110,6 +110,7 @@ for r in retail[:5]:
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
 - [商品评价接口](https://okdata.online/zh/roles/products-reviews-list/)
 - [商品搜索接口](https://okdata.online/zh/roles/products-search/)
+- [1688 热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/1688/)
 
 ## 资料来源
 

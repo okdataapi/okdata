@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/compare/social-media-data-mcp-servers/
 
 > Self-hosted MCP servers that log in with your own account, browser-automation MCPs and hosted data MCPs compared: logins, write actions, platforms, where they run and who pays for failures.
 
-okdata's hosted MCP server at https://api.okdata.online/mcp needs only an API key and reads public data on 135 platforms: find and describe are free, and call is charged at the endpoint's price from $0.00033 whenever it reaches the platform, empty and failed answers included. A self-hosted open-source MCP server that logs in with your own account can also post and comment, but you keep a login alive on one machine. Checked on 2026-11-12.
+okdata's hosted MCP server at https://api.okdata.online/mcp needs only an API key and reads public data on 143 platforms: find and describe are free, and call is charged at the endpoint's price from $0.00033 whenever it reaches the platform, empty and failed answers included. A self-hosted open-source MCP server that logs in with your own account can also post and comment, but you keep a login alive on one machine. Checked on 2026-11-12.
 
 Updated 2026-12-11 · Other options checked on 2026-11-12
 
@@ -32,7 +32,7 @@ Each row is a kind of server, not a product; check the one you pick against its 
 | Browser-automation MCP (open source) | Whatever you log in to in its browser: a persistent profile keeps logins, or it connects to tabs you already have open | Anything you could do in that browser | Your machine, usually started from Node.js | Any website | Free; page snapshots such as accessibility trees take up a lot of the model's context |
 | Your own crawler wrapped as an MCP server | Usually your platform accounts, as the crawler needs | Depends on what you build | Wherever you host it | Whatever the crawler covers | Your server, proxies and upkeep |
 | Other hosted social data MCP servers | Usually an API key | Check the provider's tool list | The provider's URL | Check the provider's endpoint list | Check the provider's pricing and billing terms |
-| okdata | None: one API key in the `Authorization` header | No; read-only, public data | Hosted, Streamable HTTP at `https://api.okdata.online/mcp` | 135 platforms, 1248 endpoints, including Douyin, Xiaohongshu and WeChat | `find` and `describe` are free; `call` is charged at the endpoint's price, empty and failed answers from the platform included |
+| okdata | None: one API key in the `Authorization` header | No; read-only, public data | Hosted, Streamable HTTP at `https://api.okdata.online/mcp` | 143 platforms, 1395 endpoints, including Douyin, Xiaohongshu and WeChat | `find` and `describe` are free; `call` is charged at the endpoint's price, empty and failed answers from the platform included |
 
 ## Where okdata differs
 
@@ -103,9 +103,9 @@ Only the `call` steps are charged, at the price `describe` shows. Ten calls of D
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
 - [How do I install Xiaohongshu, Douyin and WeChat data skills in OpenClaw?](https://okdata.online/answers/openclaw-xiaohongshu-douyin-skill/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 - [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
-- [What does it cost to pull 1,000 posts from X, TikTok, Weibo or Xiaohongshu through an API?](https://okdata.online/answers/social-media-posts-cost-per-1000/)
 
 ## Sources
 
@@ -116,6 +116,7 @@ Only the `call` steps are charged, at the price `describe` shows. Ten calls of D
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)

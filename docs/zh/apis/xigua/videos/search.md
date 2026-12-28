@@ -211,3 +211,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [西瓜视频创作者资料](https://okdata.online/zh/apis/xigua/users/get/)：$0.0025/次
 - [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list/)：$0.0025/次 · 每页约 30 条视频
 - [西瓜视频转文字](https://okdata.online/zh/apis/xigua/videos/transcript/get/)：$0.06/次
+- [西瓜视频文件地址](https://okdata.online/zh/apis/xigua/videos/media/get/)：$0.0025/次

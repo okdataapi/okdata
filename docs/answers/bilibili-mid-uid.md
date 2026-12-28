@@ -76,6 +76,7 @@ For finding sponsorship candidates from search results, see [finding Bilibili cr
 - [Is there an English API for Chinese social media data (Douyin, Weibo, Bilibili)?](https://okdata.online/answers/chinese-social-media-api-english/)
 - [How do I find Bilibili creators (UP主) in a niche for sponsorships?](https://okdata.online/answers/bilibili-find-up-creators-for-sponsorship/)
 - [Can ChatGPT or Claude summarize a Bilibili video? (2026)](https://okdata.online/answers/can-ai-summarize-bilibili-video/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)

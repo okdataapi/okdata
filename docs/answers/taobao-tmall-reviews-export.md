@@ -76,6 +76,7 @@ That is a 72-bag pack from Luckin Coffee's Tmall store at 259 yuan. Its first pa
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product reviews API](https://okdata.online/roles/products-reviews-list/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [Taobao trending searches: today’s list](https://okdata.online/tools/hot-search/taobao/)
 
 ## Sources
 

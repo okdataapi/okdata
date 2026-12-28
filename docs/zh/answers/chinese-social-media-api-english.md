@@ -16,6 +16,8 @@
 - **微博**：免费接口只返回授权用户自己的微博，关键词搜索在付费的商业数据 API 里，要企业申请。详见[2026 年微博还有能读微博内容的开放 API 吗](/zh/answers/weibo-official-api-2026/)。
 - **B 站**：脚本常用的网页接口，对服务器会报风控错误（-412）、要签名参数，最有名的社区接口文档 2026 年 1 月已经归档。详见[B 站搜索接口老是返回 -412 怎么办](/zh/answers/bilibili-search-api-412-error/)。
 
+小红书和微信官方接口的情况，以及同一个关键词在九个平台的对比，见[国内社交媒体数据 API 怎么选](/zh/compare/chinese-social-media-data-apis/)。
+
 ## 三家各拿什么
 
 | 平台 | 每条返回 | 接口 | 价格 |
@@ -78,13 +80,13 @@
 - [怎么批量导出抖音视频评论](https://okdata.online/zh/guides/douyin-video-comments/)
 - [怎么在抖音星图按条件找达人并拿到报价单](https://okdata.online/zh/guides/douyin-xingtu-creator-rates/)
 - [MediaCrawler 有 MCP 或 API 版吗？想直接给 AI 智能体用](https://okdata.online/zh/answers/mediacrawler-mcp-for-ai-agents/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 - [通过 API 拿 1000 条 X、TikTok、微博或小红书的帖子要多少钱？](https://okdata.online/zh/answers/social-media-posts-cost-per-1000/)
 - [社媒数据接口有什么频率限制？遇到 429 怎么处理？](https://okdata.online/zh/answers/social-data-api-rate-limits-429/)
 - [写论文需要社媒数据，学生大概要准备多少预算？](https://okdata.online/zh/answers/social-media-data-budget-for-thesis/)
-- [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
-- [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 
 ## 资料来源
 

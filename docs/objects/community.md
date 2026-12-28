@@ -38,3 +38,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [PTT board directory](https://okdata.online/apis/ptt/boards/list/) (`ptt.list.boards`): $0.007 per call · about 40 results per page
 - [Nextdoor neighborhoods in a city](https://okdata.online/apis/nextdoor/neighborhoods/list/) (`nextdoor.list.neighborhoods`): $0.0035 per call · about 25 results per page
 - [Nextdoor city profile](https://okdata.online/apis/nextdoor/cities/get/) (`nextdoor.get.city`): $0.0035 per call
+- [The super topic about a Weibo account](https://okdata.online/apis/weibo/users/super_topic/get/) (`weibo.get.user_super_topic`): $0.0025 per call

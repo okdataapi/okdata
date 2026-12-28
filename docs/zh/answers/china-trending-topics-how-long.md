@@ -65,6 +65,7 @@
 - [热搜榜上的热度值，是搜索次数吗？](https://okdata.online/zh/answers/hot-search-heat-value-meaning/)
 - [一个话题能在微博热搜停留多久？与小红书、抖音相比如何？](https://okdata.online/zh/answers/weibo-hot-search-one-day-topics/)
 - [怎么让 DeepSeek 读到今天的微博热搜和抖音热搜？](https://okdata.online/zh/answers/deepseek-weibo-douyin-hot-search/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [热榜接口](https://okdata.online/zh/roles/trends-list/)
 - [微博热搜：今日榜单](https://okdata.online/zh/tools/hot-search/weibo/)
 

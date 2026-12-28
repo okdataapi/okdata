@@ -73,6 +73,7 @@ Page on: each call returns the next 20 and a new `page.next_cursor`, until `page
 - [Zhihu API](https://okdata.online/apis/zhihu/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [Is there a Zhihu hot list API I can poll on a schedule?](https://okdata.online/answers/zhihu-hot-list-api/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Zhihu hot list: today’s list](https://okdata.online/tools/hot-search/zhihu/)
 

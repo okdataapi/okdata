@@ -63,7 +63,7 @@ resp = requests.get(
     "https://api.okdata.online/v1/ai_search/get/gemini_answer",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"query": "best running shoes for beginners"},
-    timeout=60,
+    timeout=330,
 )
 body = resp.json()
 if body["code"] != "ok":
@@ -202,7 +202,6 @@ console.log('cost: $' + body.meta.billing.amount);
 - [DeepSeek 回答](https://okdata.online/zh/apis/ai_search/deepseek/answers/get/)：$0.035/次
 - [Kimi 回答](https://okdata.online/zh/apis/ai_search/kimi/answers/get/)：$0.028/次
 - [元宝回答](https://okdata.online/zh/apis/ai_search/yuanbao/answers/get/)：$0.028/次
-- [千问回答](https://okdata.online/zh/apis/ai_search/qwen/answers/get/)：$0.028/次
 - [千问推荐商品](https://okdata.online/zh/apis/ai_search/qwen/products/list/)：$0.06/次
 - [豆包推荐商品](https://okdata.online/zh/apis/ai_search/doubao/products/list/)：$0.06/次
 - [百度 AI 回答](https://okdata.online/zh/apis/ai_search/baidu/answers/get/)：$0.028/次

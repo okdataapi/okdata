@@ -115,6 +115,7 @@ with open("cooking_channels.csv", "w", newline="", encoding="utf-8") as f:
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

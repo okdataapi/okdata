@@ -85,7 +85,7 @@ for _ in range(min(args.pages, MAX_PAGES)):
 
 ## 用 Skill 还是用 MCP？
 
-固定流程、经常重复的活儿适合写成 Skill：一个平台、固定的输出格式、每次同样的上限。如果希望 Claude 自己在全部 1248 个接口里挑，就接 [MCP 服务](/zh/mcp/)，两者可以放在同一个项目里共存。靠浏览器的 Skill 也不是没用：偶尔自己用一用，不花钱，能看到自己账号能看到的内容，前提是登录失效时你人在电脑前，能重新扫码。
+固定流程、经常重复的活儿适合写成 Skill：一个平台、固定的输出格式、每次同样的上限。如果希望 Claude 自己在全部 1395 个接口里挑，就接 [MCP 服务](/zh/mcp/)，两者可以放在同一个项目里共存。靠浏览器的 Skill 也不是没用：偶尔自己用一用，不花钱，能看到自己账号能看到的内容，前提是登录失效时你人在电脑前，能重新扫码。
 
 ## 用到的接口
 
@@ -107,8 +107,8 @@ for _ in range(min(args.pages, MAX_PAGES)):
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
 - [OpenClaw（龙虾）里怎么装小红书、抖音、公众号的数据 Skill？](https://okdata.online/zh/answers/openclaw-xiaohongshu-douyin-skill/)
 - [ChatGPT 或 Claude 能看抖音视频吗？（2026）](https://okdata.online/zh/answers/can-ai-watch-douyin-video/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 
 ## 资料来源
 

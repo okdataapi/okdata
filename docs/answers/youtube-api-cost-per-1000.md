@@ -18,7 +18,7 @@ Say you need 1,000 review videos about standing desks and 1,000 comments from th
 
 okdata's per-1,000 figures round up to whole calls: 1,000 channel uploads at 30 a page take 34 calls. The official column is from Google's [Quota Calculator](https://developers.google.com/youtube/data/determine_quota_cost) and the [commentThreads.list reference](https://developers.google.com/youtube/data/reference/rest/v3/commentThreads/list), read on 18 December 2026. Google sells no extra quota, so past the daily limits the official price is not higher, it is simply unavailable until the next day or a quota audit.
 
-For stats on videos you already know, Google's `videos.list` is the better deal: up to 50 IDs per call for 1 unit. On okdata each [video detail](/apis/youtube/videos/get/) call is $0.0025, so 1,000 videos come to $2.50.
+For stats on videos you already know, Google's `videos.list` is the better deal: up to 50 IDs per call for 1 unit. On okdata each [video detail](/apis/youtube/videos/get/) call is $0.005, so 1,000 videos come to $5.00.
 
 ## How other kinds of service bill
 
@@ -62,7 +62,7 @@ A new key comes with $0.20 of trial credit. To go past one page, pass the cursor
 - [YouTube video search](https://okdata.online/apis/youtube/videos/search/) `youtube.videos.search`: $0.005 per call · about 20 videos per page
 - [YouTube channel videos](https://okdata.online/apis/youtube/channels/videos/list/) `youtube.channels.videos.list`: $0.0025 per call · about 30 videos per page
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`: $0.0025 per call · about 20 comments per page
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 
 ## More about YouTube
 
@@ -79,6 +79,7 @@ A new key comes with $0.20 of trial credit. To go past one page, pass the cursor
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

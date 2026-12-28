@@ -32,7 +32,7 @@ export interface CallOptions {
   /** Reuse it to resend the same call safely; one is made per call when left out. */
   idempotencyKey?: string;
   signal?: AbortSignal;
-  /** Per attempt; overrides the client's timeoutMs. */
+  /** Per attempt; overrides the client's timeoutMs and the endpoint's waitSeconds. */
   timeoutMs?: number;
 }
 
@@ -55,6 +55,8 @@ export interface EndpointInfo {
   object: string;
   title: string;
   paused: boolean;
+  /** Seconds to wait for one call where it can take longer than a minute (AI answers, transcripts); calls wait at least this long unless given their own timeoutMs. */
+  waitSeconds: number | null;
 }
 
 export interface Billing {

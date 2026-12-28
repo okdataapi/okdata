@@ -51,7 +51,7 @@ Each engine has its own endpoint: [ChatGPT answer](/apis/ai_search/chatgpt/answe
 - `organic`: the pages the answer cites or links, in its order, with `title`, `url` and `source`;
 - `ext`: when it answered, the country it was asked from, whether ChatGPT searched the web for this answer (`web_search_triggered`) and which Gemini model answered (`model`).
 
-In this test Perplexity answered in under a minute, the AI Overview in one to two minutes, Copilot, Gemini and AI Mode in about two to three, and ChatGPT in about five. Set your client timeout to 300 seconds. If an answer is not ready in time, the same call made again within 15 minutes picks it up instead of asking anew. Google shows an AI Overview on some searches only; when there is none for yours, the call returns `not_found`.
+In this test Perplexity answered in under a minute, the AI Overview in one to two minutes, Copilot, Gemini and AI Mode in about two to three, and ChatGPT in about five. Set your client timeout to 360 seconds. If an answer is not ready in time, the same call made again within 15 minutes picks it up instead of asking anew. Google shows an AI Overview on some searches only; when there is none for yours, the call returns `not_found`.
 
 ## Counting a mention properly
 
@@ -86,7 +86,7 @@ def answer(engine, question):
         params["country"] = COUNTRY
     for _ in range(3):
         try:
-            r = requests.get("https://api.okdata.online" + ENGINES[engine], params=params, timeout=300,
+            r = requests.get("https://api.okdata.online" + ENGINES[engine], params=params, timeout=360,
                              headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"})
         except requests.Timeout:
             continue                          # the same call made again picks up a late answer

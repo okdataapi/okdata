@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/youtube-shorts-view-count/
 
 > Read views, likes and comments of any public YouTube Short straight from its /shorts/ link, track a creator campaign daily, and pull its comments. Price and code.
 
-**Short answer: **Pass the /shorts/ link to okdata's YouTube video detail; it returns the Short's views, likes and comment count like any other video, for $0.0025 per check. A 25-Short campaign checked daily for a week is $0.4375, and the comments under a Short come from YouTube video comments at $0.0025 a page.
+**Short answer: **Pass the /shorts/ link to okdata's YouTube video detail; it returns the Short's views, likes and comment count like any other video, for $0.005 per check. A 25-Short campaign checked daily for a week is $0.875, and the comments under a Short come from YouTube video comments at $0.0025 a page.
 
 A skincare brand paid eight creators for 25 Shorts and wants a daily table of views until the campaign ends. The links all look like `youtube.com/shorts/abc123XYZ00`. The reporting APIs only cover channels you own, and the creators will not share their logins. What you can read is the public count, the same number anyone sees under the Short.
 
@@ -29,8 +29,8 @@ The same 11-character ID goes into [YouTube video comments](/apis/youtube/videos
 
 | Job | Calls | Cost |
 |---|---|---|
-| One Short, one check | 1 | $0.0025 |
-| 25 Shorts, daily for 7 days | 175 | $0.4375 |
+| One Short, one check | 1 | $0.005 |
+| 25 Shorts, daily for 7 days | 175 | $0.875 |
 | First 2 comment pages on each of the 25 | 50 | $0.125 |
 
 ## Reading the numbers fairly
@@ -50,7 +50,7 @@ To track the same campaign on TikTok and X too, see the [competitor monitoring s
 
 ## Endpoints used
 
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`: $0.0025 per call · about 20 comments per page
 
 ## More about YouTube
@@ -67,6 +67,7 @@ To track the same campaign on TikTok and X too, see the [competitor monitoring s
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

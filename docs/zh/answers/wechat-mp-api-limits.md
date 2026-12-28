@@ -4,7 +4,7 @@
 
 > 新注册公众号每天能调多少次接口（access_token 2000 次、获取发布列表 100 次、每次 20 条），哪些账号能调，为什么官方接口读不到别的公众号文章。按官方文档整理。
 
-**简短回答：**公众号接口按账号每天限额，新注册账号获取 access_token 每天 2000 次、“获取成功发布列表”每天 100 次（每次最多 20 条），而这个列表只返回调用方自己账号（或授权给你第三方平台的账号）已发布的内容，没有读取别的公众号文章的官方接口；要读别人的公众号，okdata 按次收费，文章列表每页 $0.022（10 篇），单篇正文 $0.022。超限会返回 45009，认证账号每月可清零 10 次；2025 年 7 月起，个人主体和未认证的账号被回收了发布列表接口的调用权限。
+**简短回答：**公众号接口按账号每天限额，新注册账号获取 access_token 每天 2000 次、“获取成功发布列表”每天 100 次（每次最多 20 条），而这个列表只返回调用方自己账号（或授权给你第三方平台的账号）已发布的内容，没有读取别的公众号文章的官方接口；要读别人的公众号，okdata 按次收费，文章列表每页 $0.028（10 篇），单篇正文 $0.022。超限会返回 45009，认证账号每月可清零 10 次；2025 年 7 月起，个人主体和未认证的账号被回收了发布列表接口的调用权限。
 
 做公众号矩阵或行业内容分析的团队，常会先想到官方接口：自己的号用接口拉发布记录、看阅读数据，竞品号是不是也能这样拉？答案分两半。自己的号可以，但有每日额度，而且从 2025 年 7 月起个人主体和未认证账号调不了发布列表；别人的号，官方没有接口。下面是官方文档里的具体数字，读取日期 2026-12-18。
 
@@ -52,11 +52,11 @@ okdata 读的是任意公众号的公开文章，按次收费，不需要认证�
 
 | 要做的事 | 接口 | 花费 |
 |---|---|---|
-| 一个公众号最近一页文章（标题、链接、发布时间） | [公众号文章列表](/zh/apis/wechat_mp/accounts/articles/list/) | $0.022，每页 10 篇 |
+| 一个公众号最近一页文章（标题、链接、发布时间） | [公众号文章列表](/zh/apis/wechat_mp/accounts/articles/list/) | $0.028，每页 10 篇 |
 | 一篇文章的正文 | [文章正文](/zh/apis/wechat_mp/articles/get/) | $0.022 |
-| 一篇文章的阅读、点赞等数据 | [文章数据](/zh/apis/wechat_mp/articles/metrics/) | $0.035 |
-| 盯 20 个公众号，每天各取一页列表，30 天 | 文章列表 ×600 | $13.20 |
-| 1,000 篇文章的列表加正文 | 列表 ×100 + 正文 ×1,000 | $24.20 |
+| 一篇文章的阅读、点赞等数据 | [文章数据](/zh/apis/wechat_mp/articles/metrics/) | $0.045 |
+| 盯 20 个公众号，每天各取一页列表，30 天 | 文章列表 ×600 | $16.80 |
+| 1,000 篇文章的列表加正文 | 列表 ×100 + 正文 ×1,000 | $24.80 |
 
 2026-12-18 实测：一个公众号的文章列表第一页返回 10 篇，有标题、链接和发布时间，正文要另调文章正文接口。按 1,000 篇算的完整价格见[公众号文章数据 API 多少钱？](/zh/answers/wechat-official-account-api-price/)。
 
@@ -80,9 +80,9 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 
 ## 用到的接口
 
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`：$0.022/次
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.035/次
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.045/次
 
 ## 更多微信公众号内容
 
@@ -94,12 +94,12 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 - [怎么不登录导出一个公众号的全部历史文章？](https://okdata.online/zh/answers/export-wechat-official-account-articles/)
 - [怎么监控竞品公众号每天发了什么？](https://okdata.online/zh/answers/monitor-competitor-wechat-official-accounts/)
 - [抓公众号文章一直报 200013 freq control，怎么解决？](https://okdata.online/zh/answers/wechat-200013-freq-control/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 - [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [公众号文章和阅读数接口有哪些？官方接口、第三方 API、开源工具、数据平台 4 类方案怎么选（2026）](https://okdata.online/zh/compare/wechat-article-data-apis/)
 - [获取微信公众号数据的几种办法：官方接口、RSS 桥接和数据接口](https://okdata.online/zh/compare/wechat-official-account-data-apis/)
-- [账号作品列表接口](https://okdata.online/zh/roles/accounts-posts-list/)
 
 ## 资料来源
 

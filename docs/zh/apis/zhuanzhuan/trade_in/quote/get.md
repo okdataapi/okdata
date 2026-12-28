@@ -195,3 +195,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [转转回收价目表](https://okdata.online/zh/apis/zhuanzhuan/trade_in/prices/list/)：$0.06/次 · 每页约 4000 条结果
 - [转转回收热门机型榜](https://okdata.online/zh/apis/zhuanzhuan/trade_in/models/trending/)：$0.06/次 · 每页约 10 条结果
 - [转转回收瑕疵影响榜](https://okdata.online/zh/apis/zhuanzhuan/trade_in/defects/list/)：$0.06/次 · 每页约 8 条结果
+- [转转热销机型榜](https://okdata.online/zh/apis/zhuanzhuan/bestsellers/list/)：$0.06/次 · 每页约 20 条结果
+- [转转新上架商品](https://okdata.online/zh/apis/zhuanzhuan/products/new/list/)：$0.06/次 · 每页约 10 个商品
+- [转转同款在售](https://okdata.online/zh/apis/zhuanzhuan/products/offers/list/)：$0.06/次 · 每页约 10 个商品
+- [转转品类、品牌和机型](https://okdata.online/zh/apis/zhuanzhuan/categories/list/)：$0.007/次 · 每页约 100 条结果

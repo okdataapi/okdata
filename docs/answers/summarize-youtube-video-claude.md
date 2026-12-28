@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/summarize-youtube-video-claude/
 
 > Give Claude a YouTube link and get a summary with timestamps: connect an MCP server for transcripts, video details and comments. Setup, cost per video and limits.
 
-**Short answer: **Connect the okdata MCP server to Claude; it can then fetch a video's transcript ($0.005), its details ($0.0025) and comment pages ($0.0025 each) by itself. A summary that also reads two pages of comments costs $0.0125.
+**Short answer: **Connect the okdata MCP server to Claude; it can then fetch a video's transcript ($0.005), its details ($0.005) and comment pages ($0.0025 each) by itself. A summary that also reads two pages of comments costs $0.015.
 
 You paste a 90-minute conference talk into Claude and ask what it says about pricing. Claude cannot open YouTube on its own, so it either refuses or guesses from the title. Give it a tool that returns the transcript and it can quote the talk, with the second each point was made. Transcript MCP servers that scrape YouTube from your own machine often stop with 429 errors after a few videos; a hosted server keeps that problem away from you.
 
@@ -39,7 +39,7 @@ Claude looks up the tools with `find` and `describe`, which are free, then calls
 | Task | Calls | Cost |
 |---|---|---|
 | Transcript only | 1 | $0.005 |
-| Transcript, details, two comment pages | 4 | $0.0125 |
+| Transcript, details, two comment pages | 4 | $0.015 |
 | A week of 10 talks, transcripts only | 10 | $0.05 |
 
 The same call from a script, if you want it outside Claude:
@@ -64,7 +64,7 @@ For your own videos, YouTube Studio already has the captions. For a one-off, You
 ## Endpoints used
 
 - [YouTube video transcript](https://okdata.online/apis/youtube/videos/transcript/get/) `youtube.videos.transcript.get`: $0.005 per call
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 - [YouTube video comments](https://okdata.online/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`: $0.0025 per call · about 20 comments per page
 
 ## More about YouTube
@@ -82,6 +82,7 @@ For your own videos, YouTube Studio already has the captions. For a one-off, You
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Transcript API](https://okdata.online/roles/transcripts-get/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

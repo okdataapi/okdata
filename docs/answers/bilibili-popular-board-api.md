@@ -85,6 +85,7 @@ Open-source projects such as DailyHotApi and RSSHub include a Bilibili popular r
 - [How do I build a bot that posts an AI summary of China's hot search lists every morning?](https://okdata.online/answers/ai-hot-search-digest-bot/)
 - [Is there one API for Chinese hot lists: Weibo, Bilibili, Douyin and Xiaohongshu?](https://okdata.online/answers/china-hot-lists-one-api/)
 - [How do I let DeepSeek read today's Weibo and Douyin hot search?](https://okdata.online/answers/deepseek-weibo-douyin-hot-search/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Trending posts API](https://okdata.online/roles/posts-trending/)

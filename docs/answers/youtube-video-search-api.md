@@ -69,7 +69,7 @@ Filtering titles locally also means you can match several words, use a regex, or
 
 - Keyword search, 5 pages (about 100 videos): $0.025
 - One channel's last 300 uploads (10 pages): $0.025
-- Exact stats for 50 of them: $0.125
+- Exact stats for 50 of them: $0.25
 
 For finding channels rather than videos, see [the YouTube channel search API](/answers/youtube-channel-search-api/). New accounts get free credit to try it.
 
@@ -77,7 +77,7 @@ For finding channels rather than videos, see [the YouTube channel search API](/a
 
 - [YouTube video search](https://okdata.online/apis/youtube/videos/search/) `youtube.videos.search`: $0.005 per call · about 20 videos per page
 - [YouTube channel videos](https://okdata.online/apis/youtube/channels/videos/list/) `youtube.channels.videos.list`: $0.0025 per call · about 30 videos per page
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 - [YouTube channel search](https://okdata.online/apis/youtube/channels/search/) `youtube.channels.search`: $0.005 per call · about 20 accounts per page
 
 ## More about YouTube
@@ -94,6 +94,7 @@ For finding channels rather than videos, see [the YouTube channel search API](/a
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

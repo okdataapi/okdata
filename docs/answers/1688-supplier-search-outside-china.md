@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/1688-supplier-search-outside-china
 
 > Search 1688 offers, wholesale prices in yuan, minimum orders and suppliers from a script or AI agent abroad with no 1688 login, then compare with AliExpress in US dollars.
 
-**Short answer: **Call 1688 through an API instead of the website: okdata returns public 1688 offers to callers in any country, with no 1688 account. A keyword search costs $0.035 for 20 offers with wholesale price in yuan, minimum order and supplier; the same search on AliExpress costs $0.0025, priced in US dollars. Searching 3 keywords on 1688, opening 20 offers and reading reviews for 5 of them comes to $1.155.
+**Short answer: **Call 1688 through an API instead of the website: okdata returns public 1688 offers to callers in any country, with no 1688 account. A keyword search costs $0.035 for 20 offers with wholesale price in yuan, minimum order and supplier; the same search on AliExpress costs $0.022, priced in US dollars. Searching 3 keywords on 1688, opening 20 offers and reading reviews for 5 of them comes to $1.155.
 
 A Shopify seller in Texas wants to add a hand-crank coffee grinder. Before she orders samples she wants three answers: what Chinese suppliers charge wholesale, which of them are factories rather than traders, and what the same grinder sells for on AliExpress. The obvious shortcut is to tell an AI agent to browse 1688, and it often stops at the door: the browser tool in at least one widely used coding agent has refused 1688.com and aliexpress.com under a site-safety policy, read-only research included. Users reported it in June 2026, and again for 1688 in October. An API call skips the browser. The script or agent asks for the data, okdata reads the public 1688 and AliExpress pages, and the same JSON comes back wherever it runs.
 
@@ -31,10 +31,10 @@ A Shopify seller in Texas wants to add a hand-crank coffee grinder. Before she o
 | Details of the 20 most promising offers | 20 | $0.70 |
 | Reviews for 5 of them, 2 pages each | 10 | $0.35 |
 | 1688 subtotal | 33 | $1.155 |
-| The same 3 keywords in English on AliExpress | 3 | $0.0075 |
+| The same 3 keywords in English on AliExpress | 3 | $0.066 |
 | AliExpress reviews for 5 competing listings | 5 | $0.0125 |
 | First catalog page of the 2 suppliers you shortlist | 2 | $0.07 |
-| Whole job | 43 | $1.245 |
+| Whole job | 43 | $1.3035 |
 
 Prices are in US dollars. The balance is prepaid by card, Alipay or WeChat Pay, and a new key comes with $0.20 to try it.
 
@@ -96,7 +96,7 @@ Add the okdata MCP server (https://api.okdata.online/mcp) with your key; setup f
 - [1688 product details](https://okdata.online/apis/alibaba_1688/products/get/) `alibaba_1688.products.get`: $0.035 per call
 - [1688 product reviews](https://okdata.online/apis/alibaba_1688/products/reviews/list/) `alibaba_1688.products.reviews.list`: $0.035 per call · about 10 reviews per page
 - [1688 supplier products](https://okdata.online/apis/alibaba_1688/shops/products/list/) `alibaba_1688.shops.products.list`: $0.035 per call · about 20 products per page
-- [AliExpress product search](https://okdata.online/apis/aliexpress/products/search/) `aliexpress.products.search`: $0.0025 per call · about 20 products per page
+- [AliExpress product search](https://okdata.online/apis/aliexpress/products/search/) `aliexpress.products.search`: $0.022 per call · about 20 products per page
 - [AliExpress product reviews](https://okdata.online/apis/aliexpress/products/reviews/list/) `aliexpress.products.reviews.list`: $0.0025 per call · about 20 reviews per page
 
 ## More about 1688
@@ -110,6 +110,7 @@ Add the okdata MCP server (https://api.okdata.online/mcp) with your key; setup f
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product reviews API](https://okdata.online/roles/products-reviews-list/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [1688 trending searches: today’s list](https://okdata.online/tools/hot-search/1688/)
 
 ## Sources
 

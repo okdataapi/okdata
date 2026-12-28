@@ -4,13 +4,13 @@
 
 > 付费前怎么测社媒数据接口：新 key 的试用额度够在 TikTok、抖音、X、微博上测什么，不要 key 就能免费用的部分，以及其他家的免费额度。
 
-**简短回答：**有。每个新的 okdata key 自带 $0.20 真实余额，测试调用返回的都是平台上的真实数据。第一轮测试：抖音、微博热搜各一次，TikTok 搜 10 页，查 20 个 X 账号，共 $0.08。浏览接口目录、价格和字段不需要 key，也不花钱；参数错误这类还没请求平台就被拦下的调用，不占用试用额度。
+**简短回答：**有。每个新的 okdata key 自带 $0.20 真实余额，测试调用返回的都是平台上的真实数据。第一轮测试：抖音、微博热搜各一次，TikTok 搜 10 页，查 20 个 X 账号，共 $0.10。浏览接口目录、价格和字段不需要 key，也不花钱；参数错误这类还没请求平台就被拦下的调用，不占用试用额度。
 
 试用的意义，是在花钱之前回答一个问题：这些数据到底对我的事有没有用？这就需要真实的返回、真实的平台、你自己的关键词；塞满样例数据的沙盒回答不了它。
 
 ## 不要 key 就能免费用的
 
-- 全部 1248 个接口的目录，含参数、字段和价格：`https://api.okdata.online/v1/catalog`。
+- 全部 1395 个接口的目录，含参数、字段和价格：`https://api.okdata.online/v1/catalog`。
 - 服务状态：`https://api.okdata.online/v1/catalog/status`。
 - https://api.okdata.online/mcp 上的 MCP 工具 `find` 和 `describe`，智能体可以先查接口和价格，再决定花不花钱。见 [MCP 接入](/zh/mcp/)。
 
@@ -23,8 +23,8 @@
 | 今天的抖音热搜 | [抖音热搜榜](/zh/apis/douyin/trends/list/) | 1 | $0.0025 |
 | 今天的微博热搜 | [微博热搜](/zh/apis/weibo/trends/list/) | 1 | $0.0025 |
 | 你的关键词在 TikTok 上搜 10 页 | [TikTok 视频搜索](/zh/apis/tiktok/videos/search/) | 10 | $0.025 |
-| 你关注的 20 个 X 账号 | [X 账号信息](/zh/apis/x/users/get/) | 20 | $0.05 |
-| 合计 | | 32 | $0.08 |
+| 你关注的 20 个 X 账号 | [X 账号信息](/zh/apis/x/users/get/) | 20 | $0.07 |
+| 合计 | | 32 | $0.10 |
 
 参数写错一个字母，调用会在请求平台之前被拦下，不会吃掉额度。请求到了平台的调用，返回为空或出错也照常计费。
 
@@ -49,7 +49,7 @@ curl -s "https://api.okdata.online/v1/douyin/list/trends" \
 
 - [TikTok 视频搜索](https://okdata.online/zh/apis/tiktok/videos/search/) `tiktok.videos.search`：$0.0025/次 · 每页约 30 条视频
 - [抖音热搜榜](https://okdata.online/zh/apis/douyin/trends/list/) `douyin.trends.list`：$0.0025/次 · 每页约 50 条榜单
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/) `x.users.get`：$0.0035/条 · 每次最多 $0.35
 - [微博热搜](https://okdata.online/zh/apis/weibo/trends/list/) `weibo.trends.list`：$0.0025/次 · 每页约 50 条榜单
 
 ## 更多TikTok内容

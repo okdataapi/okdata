@@ -51,7 +51,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) (`xiaohongshu.search.notes`): $0.045 per call · about 20 notes per page
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) (`xiaohongshu.get.note`): $0.045 per call
 - [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) (`xiaohongshu.list.user_notes`): $0.035 per call · about 20 notes per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) (`wechat_mp.list.account_articles`): $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) (`wechat_mp.list.account_articles`): $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) (`wechat_mp.get.article`): $0.022 per call
 - [Bilibili video search](https://okdata.online/apis/bilibili/videos/search/) (`bilibili.search.videos`): $0.0025 per call · about 20 videos per page
 - [Bilibili video detail](https://okdata.online/apis/bilibili/videos/get/) (`bilibili.get.video`): $0.0025 per call
@@ -63,7 +63,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [X post search](https://okdata.online/apis/x/posts/search/) (`x.search.posts`): $0.006 per call · about 20 posts per page
 - [X account posts](https://okdata.online/apis/x/users/posts/list/) (`x.list.user_posts`): $0.0025 per call · about 20 posts per page
 - [YouTube video search](https://okdata.online/apis/youtube/videos/search/) (`youtube.search.videos`): $0.005 per call · about 20 videos per page
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) (`youtube.get.video`): $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) (`youtube.get.video`): $0.005 per call
 - [Instagram account posts](https://okdata.online/apis/instagram/users/posts/list/) (`instagram.list.user_posts`): $0.005 per call · about 12 posts per page
 - [Instagram post detail](https://okdata.online/apis/instagram/posts/get/) (`instagram.get.post`): $0.005 per call
 - [Instagram hashtag posts](https://okdata.online/apis/instagram/hashtags/posts/list/) (`instagram.list.hashtag_posts`): $0.005 per call · about 10 posts per page
@@ -107,7 +107,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Bilibili popular videos](https://okdata.online/apis/bilibili/videos/trending/) (`bilibili.trending.videos`): $0.0025 per call · about 20 videos per page
 - [WeChat Channels collection videos](https://okdata.online/apis/wechat_channels/collections/videos/list/) (`wechat_channels.list.collection_videos`): $0.022 per call · about 20 videos per page
 - [WeChat Search articles and videos](https://okdata.online/apis/wechat/posts/search/) (`wechat.search.posts`): $0.095 per call · about 20 posts per page
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) (`wechat_mp.metrics.article`): $0.035 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) (`wechat_mp.metrics.article`): $0.045 per call
 - [WeChat Channels video stats](https://okdata.online/apis/wechat_channels/videos/metrics/) (`wechat_channels.metrics.video`): $0.022 per call
 - [Telegram channel messages](https://okdata.online/apis/telegram/channels/messages/list/) (`telegram.list.channel_messages`): $0.0025 per call · about 20 posts per page
 - [Telegram message detail](https://okdata.online/apis/telegram/messages/get/) (`telegram.get.message`): $0.0025 per call
@@ -137,11 +137,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [IMDb news](https://okdata.online/apis/imdb/news/list/) (`imdb.news.list`): $0.022 per call · about 20 posts per page
 - [Youku video search](https://okdata.online/apis/youku/videos/search/) (`youku.videos.search`): $0.035 per call · about 30 videos per page
 - [Youku video details](https://okdata.online/apis/youku/videos/get/) (`youku.videos.get`): $0.035 per call
-- [Huxuan Channels creator videos](https://okdata.online/apis/wechat_channels/huxuan/creators/videos/list/) (`wechat_channels.huxuan.creators.videos.list`): $0.19 per call · about 20 videos per page
-- [Huxuan Channels video metrics](https://okdata.online/apis/wechat_channels/huxuan/videos/get/) (`wechat_channels.huxuan.videos.get`): $0.095 per call
-- [Huxuan hot Channels videos](https://okdata.online/apis/wechat_channels/huxuan/videos/trending/) (`wechat_channels.huxuan.videos.trending`): $0.095 per call · about 48 videos per page
-- [Huxuan Official Account articles](https://okdata.online/apis/wechat_mp/huxuan/creators/articles/list/) (`wechat_mp.huxuan.creators.articles.list`): $0.19 per call · about 20 articles per page
-- [Huxuan Official Account article](https://okdata.online/apis/wechat_mp/huxuan/articles/get/) (`wechat_mp.huxuan.articles.get`): $0.095 per call
 - [Pipixia post search](https://okdata.online/apis/pipixia/posts/search/) (`pipixia.posts.search`): $0.0025 per call · about 18 posts per page
 - [Pipixia post details](https://okdata.online/apis/pipixia/posts/get/) (`pipixia.posts.get`): $0.0025 per call
 - [Pipixia hot boards](https://okdata.online/apis/pipixia/posts/trending/) (`pipixia.posts.trending`): $0.0025 per call · about 20 posts per page
@@ -309,6 +304,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Truth Social account replies](https://okdata.online/apis/truthsocial/users/replies/list/) (`truthsocial.list.user_replies`): $0.0035 per call · about 20 posts per page
 - [Truth Social trending posts](https://okdata.online/apis/truthsocial/posts/trending/) (`truthsocial.trending.posts`): $0.0035 per call · about 20 posts per page
 - [Snapchat public stories](https://okdata.online/apis/snapchat/users/stories/list/) (`snapchat.list.user_stories`): $0.0035 per call · about 50 posts per page
+- [Snapchat story highlights](https://okdata.online/apis/snapchat/users/highlights/list/) (`snapchat.list.user_highlights`): $0.0035 per call · about 32 posts per page
 - [Snapchat creator Spotlight videos](https://okdata.online/apis/snapchat/users/videos/list/) (`snapchat.list.user_videos`): $0.005 per call · about 20 videos per page
 - [Snapchat Spotlight video](https://okdata.online/apis/snapchat/videos/get/) (`snapchat.get.video`): $0.0035 per call
 - [Kick replay (VOD)](https://okdata.online/apis/kick/videos/get/) (`kick.get.video`): $0.005 per call
@@ -408,3 +404,25 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Web page HTML](https://okdata.online/apis/web/pages/html/get/) (`web.get.page_html`): $0.005 per call
 - [Baidu Tieba forum threads](https://okdata.online/apis/tieba/forums/posts/list/) (`tieba.list.forum_posts`): $0.095 per call · about 30 posts per page
 - [App Store version history](https://okdata.online/apis/app_store/apps/versions/list/) (`app_store.list.app_versions`): $0.06 per call · about 25 posts per page
+- [Weibo video search](https://okdata.online/apis/weibo/videos/search/) (`weibo.search.videos`): $0.0025 per call · about 10 videos per page
+- [Kuaishou picture post search](https://okdata.online/apis/kuaishou/images/search/) (`kuaishou.search.images`): $0.022 per call · about 20 posts per page
+- [Bilibili rankings](https://okdata.online/apis/bilibili/videos/ranking/list/) (`bilibili.list.video_ranking`): $0.016 per call · about 100 posts per page
+- [Bilibili videos in a sub-section](https://okdata.online/apis/bilibili/categories/videos/list/) (`bilibili.list.category_videos`): $0.028 per call · about 50 videos per page
+- [iQIYI episodes of a show](https://okdata.online/apis/iqiyi/titles/episodes/list/) (`iqiyi.list.title_episodes`): $0.0035 per call · about 50 posts per page
+- [Baidu Tieba post search](https://okdata.online/apis/tieba/posts/search/) (`tieba.search.posts`): $0.06 per call · about 20 posts per page
+- [A Pipixia creator's posts](https://okdata.online/apis/pipixia/users/posts/list/) (`pipixia.list.user_posts`): $0.0025 per call · about 20 posts per page
+- [Search posts across Chinese platforms](https://okdata.online/apis/all/posts/search/) (`all.search.posts`): $0.06 per call · about 10 posts per page
+- [YouTube hashtag videos](https://okdata.online/apis/youtube/hashtags/videos/list/) (`youtube.list.hashtag_videos`): $0.0025 per call · about 36 videos per page
+- [Search inside a YouTube channel](https://okdata.online/apis/youtube/channels/videos/search/) (`youtube.search.channel_videos`): $0.0025 per call · about 30 videos per page
+- [Threads account media posts](https://okdata.online/apis/threads/users/media/list/) (`threads.list.user_media`): $0.0025 per call · about 10 posts per page
+- [Threads thread](https://okdata.online/apis/threads/threads/posts/list/) (`threads.list.thread_posts`): $0.0025 per call · about 20 posts per page
+- [YouTube trending Shorts](https://okdata.online/apis/youtube/shorts/trending/) (`youtube.trending.shorts`): $0.005 per call · about 35 posts per page
+- [Facebook page videos](https://okdata.online/apis/facebook/pages/videos/list/) (`facebook.list.page_videos`): $0.005 per call · about 10 videos per page
+- [Videos in a Weibo video channel](https://okdata.online/apis/weibo/channels/videos/list/) (`weibo.list.channel_videos`): $0.0025 per call · about 20 videos per page
+- [A Weibo account's audio posts](https://okdata.online/apis/weibo/users/audios/list/) (`weibo.list.user_audios`): $0.0025 per call · about 20 posts per page
+- [Weibo article](https://okdata.online/apis/weibo/articles/get/) (`weibo.get.article`): $0.035 per call
+- [Bilibili season episodes](https://okdata.online/apis/bilibili/bangumi/episodes/list/) (`bilibili.list.bangumi_episodes`): $0.028 per call · about 20 posts per page
+- [Product Hunt leaderboard (week, month, year)](https://okdata.online/apis/producthunt/leaderboard/list/) (`producthunt.list.leaderboard`): $0.06 per call · about 50 posts per page
+- [Behance project search](https://okdata.online/apis/behance/projects/search/) (`behance.search.projects`): $0.022 per call · about 24 posts per page
+- [Behance project details](https://okdata.online/apis/behance/projects/get/) (`behance.get.project`): $0.0025 per call
+- [A designer's Behance projects](https://okdata.online/apis/behance/users/projects/list/) (`behance.list.user_projects`): $0.012 per call · about 12 posts per page

@@ -64,6 +64,7 @@ AI 会自己调三个搜索接口，把表做出来。
 - [如何通过接口获取 1688 商品的阶梯批发价、起批量和运费？](https://okdata.online/zh/answers/1688-tiered-price-moq-shipping-fee/)
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
 - [商品搜索接口](https://okdata.online/zh/roles/products-search/)
+- [1688 热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/1688/)
 
 ## 资料来源
 

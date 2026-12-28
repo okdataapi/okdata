@@ -178,7 +178,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/): $0.005 per call · about 12 ads per page
 - [TikTok Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/): $0.0025 per call · about 20 ads per page
 - [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/): $0.005 per call · about 30 products per page
-- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/): $0.0035 per call
+- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/): $0.005 per call
 - [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/): $0.005 per call · about 20 reviews per page
 - [TikTok video transcript](https://okdata.online/apis/tiktok/videos/transcript/get/): $0.0025 per call
 - [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/): $0.0025 per call · about 20 comments per page
@@ -225,3 +225,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [TikTok Shop search suggestions](https://okdata.online/apis/tiktok/shop/suggestions/list/): $0.0025 per call · about 20 board entries per page
 - [TikTok top ad second by second](https://okdata.online/apis/tiktok/creative_center/ads/metrics/): $0.0025 per call
 - [TikTok video comment keywords](https://okdata.online/apis/tiktok/videos/comment_keywords/list/): $0.0025 per call · about 20 board entries per page
+- [TikTok account followers by country](https://okdata.online/apis/tiktok/users/audience/get/): $0.12 per call

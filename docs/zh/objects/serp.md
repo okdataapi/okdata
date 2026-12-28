@@ -58,7 +58,6 @@
 - [DeepSeek 回答](https://okdata.online/zh/apis/ai_search/deepseek/answers/get/) (`ai_search.deepseek.answers.get`): $0.035/次
 - [Kimi 回答](https://okdata.online/zh/apis/ai_search/kimi/answers/get/) (`ai_search.kimi.answers.get`): $0.028/次
 - [元宝回答](https://okdata.online/zh/apis/ai_search/yuanbao/answers/get/) (`ai_search.yuanbao.answers.get`): $0.028/次
-- [千问回答](https://okdata.online/zh/apis/ai_search/qwen/answers/get/) (`ai_search.qwen.answers.get`): $0.028/次
 - [百度 AI 回答](https://okdata.online/zh/apis/ai_search/baidu/answers/get/) (`ai_search.baidu.answers.get`): $0.028/次
 - [Google 网页搜索](https://okdata.online/zh/apis/google/search/) (`google.search`): $0.012/次
 - [Google 视频搜索](https://okdata.online/zh/apis/google/videos/search/) (`google.videos.search`): $0.012/次
@@ -75,3 +74,4 @@
 - [Google AI 概览](https://okdata.online/zh/apis/ai_search/google_ai_overview/answers/get/) (`ai_search.get.google_ai_overview`): $0.0025/次
 - [Bing 网页搜索](https://okdata.online/zh/apis/bing/search/) (`bing.search.results`): $0.0025/次
 - [DuckDuckGo 网页搜索](https://okdata.online/zh/apis/duckduckgo/search/) (`duckduckgo.search.results`): $0.0025/次
+- [Facebook Answers 问答页](https://okdata.online/zh/apis/facebook/answers/get/) (`facebook.get.answer`): $0.005/次

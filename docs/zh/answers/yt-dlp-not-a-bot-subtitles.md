@@ -4,7 +4,7 @@
 
 > yt-dlp 在 VPS 上被人机验证拦住时，改用接口获取 YouTube 字幕和视频信息，不用 Cookie，也不拿账号冒险。费用、代码和限制。
 
-**简短回答：**只要文字和数据的话，干脆别下载：okdata 的 YouTube 视频字幕接口返回带时间戳的字幕，$0.005；YouTube 视频详情返回标题、简介、标签、播放和点赞，$0.0025。不用 Cookie，不用登录账号，请求也不从你服务器的 IP 发出。
+**简短回答：**只要文字和数据的话，干脆别下载：okdata 的 YouTube 视频字幕接口返回带时间戳的字幕，$0.005；YouTube 视频详情返回标题、简介、标签、播放和点赞，$0.005。不用 Cookie，不用登录账号，请求也不从你服务器的 IP 发出。
 
 一个每晚跑的任务，在 VPS 上执行 `yt-dlp --write-auto-subs --skip-download`，给研究语料收字幕。某天早上，所有视频都报 *Sign in to confirm you're not a bot*。常见的解法是加 `--cookies-from-browser`，可 yt-dlp 的维护者自己都讨论过，要提醒用户这些 Cookie 对应的账号可能被封。为了拿字幕把一个真实的 Google 账号押上去，不划算。
 
@@ -15,8 +15,8 @@
 | yt-dlp 给的 | 换成 | 价格 |
 |---|---|---|
 | `.vtt` / `.srt` 字幕 | [YouTube 视频字幕](/zh/apis/youtube/videos/transcript/get/) | $0.005 |
-| `title`、`description`、`tags`、`view_count`、`like_count`、`duration` | [YouTube 视频详情](/zh/apis/youtube/videos/get/) | $0.0025 |
-| 两样都要，100 个视频 | 200 次调用 | $0.75 |
+| `title`、`description`、`tags`、`view_count`、`like_count`、`duration` | [YouTube 视频详情](/zh/apis/youtube/videos/get/) | $0.005 |
+| 两样都要，100 个视频 | 200 次调用 | $1.00 |
 
 视频详情里，标签放在 `hashtags` 字段。加 `view=full` 能拿到 `ext.duration_ms` 时长。
 
@@ -67,7 +67,7 @@ save_vtt("dQw4w9WgXcQ")
 ## 用到的接口
 
 - [YouTube 视频字幕](https://okdata.online/zh/apis/youtube/videos/transcript/get/) `youtube.videos.transcript.get`：$0.005/次
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 
 ## 更多YouTube内容
 
@@ -83,6 +83,7 @@ save_vtt("dQw4w9WgXcQ")
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [字幕接口](https://okdata.online/zh/roles/transcripts-get/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

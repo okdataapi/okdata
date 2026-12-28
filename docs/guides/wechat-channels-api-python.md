@@ -205,11 +205,11 @@ MCP: `https://api.okdata.online/mcp`
 - [How do I export every video from a WeChat Channels account?](https://okdata.online/answers/wechat-channels-export-account-videos/)
 - [How do I export comments from WeChat Channels videos?](https://okdata.online/answers/wechat-channels-export-comments/)
 - [How do I search WeChat Channels videos by keyword and get their views, likes and comment counts?](https://okdata.online/answers/wechat-channels-video-search-likes-comments/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
-- [Account search API](https://okdata.online/roles/accounts-search/)
 
 ## Sources
 

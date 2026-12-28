@@ -175,3 +175,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [eBay listing details](https://okdata.online/apis/ebay/products/get/): $0.0025 per call
 - [eBay sold listings](https://okdata.online/apis/ebay/products/sold/list/): $0.0035 per call · about 20 products per page
 - [An eBay seller's sold items](https://okdata.online/apis/ebay/sellers/sold/list/): $0.005 per call · about 100 products per page
+- [eBay search suggestions](https://okdata.online/apis/ebay/suggestions/list/): $0.007 per call · about 10 board entries per page
+- [eBay seller feedback](https://okdata.online/apis/ebay/sellers/reviews/list/): $0.0025 per call · about 25 reviews per page

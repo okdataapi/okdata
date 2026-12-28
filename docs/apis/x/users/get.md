@@ -6,14 +6,14 @@ Canonical page: https://okdata.online/apis/x/users/get/
 
 - **Endpoint**: `GET /v1/x/get/user`
 - **ID**: `x.get.user`
-- **Price**: $0.0025 per account · at most $0.25 per call
+- **Price**: $0.0035 per account · at most $0.35 per call
 - **Returns**: one Account object (`data.item`)
 - **Status**: preview
 - **Good for**: Creator discovery, Competitor monitoring
 
 ## Price
 
-You pay $0.0025 for each of the accounts a call returns, at least one and at most $0.25 per call (100 accounts). 1,000 accounts cost $2.50. When the platform answers with nothing, says not found or fails, the call is billed as one item; calls stopped before reaching the platform are free.
+You pay $0.0035 for each of the accounts a call returns, at least one and at most $0.35 per call (100 accounts). 1,000 accounts cost $3.50. When the platform answers with nothing, says not found or fails, the call is billed as one item; calls stopped before reaching the platform are free.
 
 ## Parameters
 
@@ -138,9 +138,9 @@ Or ask an agent that has the MCP server connected:
     "capability": "x.get.user",
     "result_status": "complete",
     "billing": {
-      "amount": "0.0025",
+      "amount": "0.0035",
       "currency": "USD",
-      "balance_after": "9.9975"
+      "balance_after": "9.9965"
     },
     "unavailable": {},
     "cached": false,
@@ -158,7 +158,7 @@ Errors share one shape: code, request_id, message and message_zh (a fixed senten
 
 ### How much does the X account profile API cost?
 
-You pay $0.0025 for each of the accounts a call returns, at least one and at most $0.25 per call (100 accounts). 1,000 accounts cost $2.50. When the platform answers with nothing, says not found or fails, the call is billed as one item; calls stopped before reaching the platform are free.
+You pay $0.0035 for each of the accounts a call returns, at least one and at most $0.35 per call (100 accounts). 1,000 accounts cost $3.50. When the platform answers with nothing, says not found or fails, the call is billed as one item; calls stopped before reaching the platform are free.
 
 ### Do I need a X (Twitter) account, cookies or a QR login?
 

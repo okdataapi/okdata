@@ -43,6 +43,7 @@
 - [猫眼城市影院列表](https://okdata.online/zh/apis/maoyan/cinemas/list/) (`maoyan.list.cinemas`): $0.06/次 · 每页约 100 条结果
 - [猫眼影院场次和票价](https://okdata.online/zh/apis/maoyan/cinemas/get/) (`maoyan.get.cinema`): $0.035/次
 - [大众点评店铺详情](https://okdata.online/zh/apis/dianping/shops/get/) (`dianping.get.shop`): $0.007/次
+- [大众点评按店名找店铺](https://okdata.online/zh/apis/dianping/shops/search/) (`dianping.search.shops`): $0.06/次 · 每页约 5 条结果
 - [大众点评必吃榜](https://okdata.online/zh/apis/dianping/must_eat/shops/list/) (`dianping.list.must_eat_shops`): $0.06/次 · 每页约 157 条结果
 - [大众点评必玩榜](https://okdata.online/zh/apis/dianping/must_play/places/list/) (`dianping.list.must_play_places`): $0.06/次 · 每页约 101 条结果
 - [大众点评必住榜](https://okdata.online/zh/apis/dianping/must_stay/hotels/list/) (`dianping.list.must_stay_hotels`): $0.06/次 · 每页约 47 条结果
@@ -59,3 +60,4 @@
 - [Expedia 酒店详情](https://okdata.online/zh/apis/expedia/hotels/get/) (`expedia.get.hotel`): $0.0035/次
 - [百度地图地点搜索](https://okdata.online/zh/apis/baidu/maps/places/search/) (`baidu.search.map_places`): $0.012/次 · 每页约 10 条结果
 - [百度地图地点详情](https://okdata.online/zh/apis/baidu/maps/places/get/) (`baidu.get.map_place`): $0.022/次
+- [Agoda 酒店搜索](https://okdata.online/zh/apis/agoda/hotels/search/) (`agoda.search.hotels`): $0.0025/次 · 每页约 20 条结果

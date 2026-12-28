@@ -173,5 +173,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Snapchat endpoints
 
 - [Snapchat public stories](https://okdata.online/apis/snapchat/users/stories/list/): $0.0035 per call · about 50 posts per page
+- [Snapchat story highlights](https://okdata.online/apis/snapchat/users/highlights/list/): $0.0035 per call · about 32 posts per page
 - [Snapchat creator Spotlight videos](https://okdata.online/apis/snapchat/users/videos/list/): $0.005 per call · about 20 videos per page
 - [Snapchat Spotlight video](https://okdata.online/apis/snapchat/videos/get/): $0.0035 per call

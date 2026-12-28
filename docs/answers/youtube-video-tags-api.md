@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/youtube-video-tags-api/
 
 > Read the hidden tags and full description of any public YouTube video, then compare the tags top videos in your niche use. Price per video and a Python example.
 
-**Short answer: **okdata's YouTube video detail returns the uploader's tags in the hashtags field and the full description in text, for $0.0025 per video. To study a niche, search first: one search page plus details for its top 20 videos costs $0.055.
+**Short answer: **okdata's YouTube video detail returns the uploader's tags in the hashtags field and the full description in text, for $0.005 per video. To study a niche, search first: one search page plus details for its top 20 videos costs $0.105.
 
 YouTube hides a video's tags from viewers, which is why browser extensions that reveal them are so popular. If you are planning videos about home espresso and want to see which tags and description patterns the 20 most-viewed videos use, an extension means 20 clicks and a lot of copying. Two calls in a loop do it in seconds.
 
@@ -46,9 +46,9 @@ for tag, n in tags.most_common(25):
 
 | Job | Calls | Cost |
 |---|---|---|
-| Tags of one video | 1 | $0.0025 |
-| Top 20 videos for one topic | 1 search + 20 | $0.055 |
-| Five topics, 20 videos each | 5 + 100 | $0.275 |
+| Tags of one video | 1 | $0.005 |
+| Top 20 videos for one topic | 1 search + 20 | $0.105 |
+| Five topics, 20 videos each | 5 + 100 | $0.525 |
 
 Search results do not carry tags, so the detail call is the one that matters.
 
@@ -69,7 +69,7 @@ For broader topic research across YouTube and other platforms, see the [content 
 
 ## Endpoints used
 
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 - [YouTube video search](https://okdata.online/apis/youtube/videos/search/) `youtube.videos.search`: $0.005 per call · about 20 videos per page
 
 ## More about YouTube
@@ -86,6 +86,7 @@ For broader topic research across YouTube and other platforms, see the [content 
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

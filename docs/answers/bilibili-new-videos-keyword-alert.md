@@ -81,6 +81,7 @@ For a single keyword, saving a Bilibili search sorted by newest and checking it 
 - [How do I scrape the comments on a Bilibili video?](https://okdata.online/answers/bilibili-video-comments-api/)
 - [What is a Bilibili mid (UID), and where do I get it?](https://okdata.online/answers/bilibili-mid-uid/)
 - [What rate limits does a social data API have, and how should I handle 429 errors?](https://okdata.online/answers/social-data-api-rate-limits-429/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Post search API](https://okdata.online/roles/posts-search/)
 - [Bilibili hot searches: today’s list](https://okdata.online/tools/hot-search/bilibili/)

@@ -203,3 +203,7 @@ console.log('cost: $' + body.meta.billing.amount);
 - [亚马逊卖家反馈](https://okdata.online/zh/apis/amazon/sellers/reviews/list/)：$0.0035/次 · 每页约 5 条评价
 - [亚马逊达人店铺](https://okdata.online/zh/apis/amazon/creators/storefront/get/)：$0.005/次
 - [亚马逊今日特价](https://okdata.online/zh/apis/amazon/deals/list/)：$0.0025/次 · 每页约 30 个商品
+- [亚马逊搜索联想词](https://okdata.online/zh/apis/amazon/suggestions/list/)：$0.0025/次 · 每页约 10 条榜单
+- [亚马逊畅销榜类目](https://okdata.online/zh/apis/amazon/bestsellers/categories/list/)：$0.0025/次 · 每页约 40 条结果
+- [亚马逊商品评价概览](https://okdata.online/zh/apis/amazon/products/review_summary/get/)：$0.035/次
+- [亚马逊卖家资料](https://okdata.online/zh/apis/amazon/sellers/get/)：$0.0025/次

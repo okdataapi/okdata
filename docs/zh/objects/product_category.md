@@ -42,3 +42,6 @@
 - [Tokopedia 店铺货架](https://okdata.online/zh/apis/tokopedia/shops/showcases/list/) (`tokopedia.list.shop_showcases`): $0.007/次 · 每页约 40 条结果
 - [Tokopedia 类目](https://okdata.online/zh/apis/tokopedia/categories/list/) (`tokopedia.list.categories`): $0.007/次 · 每页约 30 条结果
 - [1688 定制货盘类目](https://okdata.online/zh/apis/alibaba_1688/custom/categories/list/) (`alibaba_1688.list.custom_made_categories`): $0.007/次 · 每页约 48 条结果
+- [转转品类、品牌和机型](https://okdata.online/zh/apis/zhuanzhuan/categories/list/) (`zhuanzhuan.list.categories`): $0.007/次 · 每页约 100 条结果
+- [亚马逊畅销榜类目](https://okdata.online/zh/apis/amazon/bestsellers/categories/list/) (`amazon.list.bestseller_categories`): $0.0025/次 · 每页约 40 条结果
+- [Trendyol 类目](https://okdata.online/zh/apis/trendyol/categories/list/) (`trendyol.list.categories`): $0.007/次 · 每页约 19 条结果

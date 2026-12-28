@@ -175,3 +175,5 @@ console.log('cost: $' + body.meta.billing.amount);
 - [皮皮虾首页推荐](https://okdata.online/zh/apis/pipixia/home/posts/list/)：$0.0025/次 · 每页约 12 条帖子
 - [皮皮虾话题详情](https://okdata.online/zh/apis/pipixia/hashtags/get/)：$0.0025/次
 - [皮皮虾话题下的作品](https://okdata.online/zh/apis/pipixia/hashtags/posts/list/)：$0.0025/次 · 每页约 12 条帖子
+- [皮皮虾用户资料](https://okdata.online/zh/apis/pipixia/users/get/)：$0.0025/次
+- [皮皮虾用户作品](https://okdata.online/zh/apis/pipixia/users/posts/list/)：$0.0025/次 · 每页约 20 条帖子

@@ -4,7 +4,7 @@
 
 > 一般信息，不构成法律意见：《个人信息保护法》怎么看待小红书、抖音上的公开评论，关于个人自行公开信息的规定，以及怎样少采一点。
 
-**简短回答：**《个人信息保护法》允许处理个人自行公开的信息，但要在合理范围内，个人明确拒绝的除外，对个人权益有重大影响的还要取得同意。以下只是一般信息，具体项目请找律师确认。做汇总研究，风险较低的做法是只留评论内容、不留身份：okdata 的小红书评论每页 $0.045，用 fields 参数就可以不要作者字段。
+**简短回答：**《个人信息保护法》允许处理个人自行公开的信息，但要在合理范围内，个人明确拒绝的除外，对个人权益有重大影响的还要取得同意。以下只是一般信息，具体项目请找律师确认。做汇总研究，风险较低的做法是只留评论内容、不留身份：okdata 的小红书评论每页 $0.06，用 fields 参数就可以不要作者字段。
 
 只要有人打算研究小红书用户怎么评价某个产品、某座城市或某项政策，这个问题就会冒出来。V2EX 上就有人原话问过：[爬取小红书评论是否合法](https://www.v2ex.com/t/1138599)。下面是关于法律条文的一般信息，不是法律意见。
 
@@ -39,7 +39,7 @@ body = requests.get(URL, headers=H, timeout=60, params={
 comments = body["data"]["items"]
 ```
 
-同样的过滤也适用于[抖音视频评论](/zh/apis/douyin/videos/comments/list/)，每页 $0.0025。[小红书笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) 1000 条是 $4.50。
+同样的过滤也适用于[抖音视频评论](/zh/apis/douyin/videos/comments/list/)，每页 $0.0025。[小红书笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) 1000 条是 $6.00。
 
 ## okdata 的位置
 
@@ -47,7 +47,7 @@ comments = body["data"]["items"]
 
 ## 用到的接口
 
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 
 ## 更多小红书内容
@@ -65,7 +65,7 @@ comments = body["data"]["items"]
 - [WorkBuddy 里怎么接抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/workbuddy-douyin-xiaohongshu-wechat-data/)
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
 - [怎么让豆包读到抖音、小红书的数据？](https://okdata.online/zh/answers/doubao-douyin-xiaohongshu-data/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 
 ## 资料来源
 

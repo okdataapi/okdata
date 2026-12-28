@@ -45,6 +45,7 @@ The answer is JSON: one POST from Python, saved to CSV daily, gives a price and 
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product reviews API](https://okdata.online/roles/products-reviews-list/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [Taobao trending searches: today’s list](https://okdata.online/tools/hot-search/taobao/)
 
 ## Sources
 

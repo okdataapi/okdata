@@ -53,6 +53,7 @@ Pay per call with no subscription; a new key comes with $0.20 of trial credit.
 - [How do I find the same product on 1688 from a photo, from outside China?](https://okdata.online/answers/1688-search-by-image-same-product/)
 - [How do I export every product from a 1688 supplier's shop, sorted by sales?](https://okdata.online/answers/1688-shop-all-products-export/)
 - [How do I get a 1688 offer's tiered wholesale prices, minimum order and shipping fee through an API?](https://okdata.online/answers/1688-tiered-price-moq-shipping-fee/)
+- [1688 trending searches: today’s list](https://okdata.online/tools/hot-search/1688/)
 
 ## Sources
 

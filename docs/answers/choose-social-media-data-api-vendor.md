@@ -42,7 +42,7 @@ print(f"{items} notes for {spent} USD; null fields: {sorted(nulls)}")
 
 ## okdata against the same list, honestly
 
-- **Coverage:** 1248 endpoints on 135 platforms, including [Xiaohongshu note search](/apis/xiaohongshu/notes/search/), [TikTok video comments](/apis/tiktok/videos/comments/list/) and [Official Account article history](/apis/wechat_mp/accounts/articles/list/) ($0.022 a page).
+- **Coverage:** 1395 endpoints on 143 platforms, including [Xiaohongshu note search](/apis/xiaohongshu/notes/search/), [TikTok video comments](/apis/tiktok/videos/comments/list/) and [Official Account article history](/apis/wechat_mp/accounts/articles/list/) ($0.028 a page).
 - **Billing:** per call from $0.00033, empty or failed answers that reached the platform billed like any call, bad-parameter refusals free, 24-hour idempotent replays, balance that does not expire.
 - **Status:** every endpoint is marked beta, and there is no written SLA yet.
 - **Data:** public only; null fields listed in `meta.unavailable`; read time in `meta.fetched_at`.
@@ -53,7 +53,7 @@ If a vendor wins on a platform you depend on most, use it there; nothing stops y
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
 - [TikTok video comments](https://okdata.online/apis/tiktok/videos/comments/list/) `tiktok.videos.comments.list`: $0.0025 per call · about 50 comments per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 
 ## More about Xiaohongshu (RedNote)
 
@@ -70,7 +70,7 @@ If a vendor wins on a platform you depend on most, use it there; nothing stops y
 - [How do I install Xiaohongshu, Douyin and WeChat data skills in OpenClaw?](https://okdata.online/answers/openclaw-xiaohongshu-douyin-skill/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
 - [How do I compare data API prices quoted per call, per result, per credit or per GB?](https://okdata.online/answers/compare-data-api-pricing-units/)
-- [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 
 ## Sources
 

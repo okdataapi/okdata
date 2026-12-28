@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/hongguo/
 
-15 个接口，每次 $0.0035 到 $0.06。地区：中国大陆。不需要红果短剧账号或 Cookie。
+18 个接口，每次 $0.0035 到 $0.06。地区：中国大陆。不需要红果短剧账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -23,10 +23,13 @@
 | [红果社区评论回复](https://okdata.online/zh/apis/hongguo/community/comments/replies/list/) | `hongguo.list.community_comment_replies` | Comment[] | $0.035/次 · 每页约 10 条评论 |
 | [红果短剧评论回复](https://okdata.online/zh/apis/hongguo/comments/replies/list/) | `hongguo.list.comment_replies` | Comment[] | $0.016/次 · 每页约 20 条评论 |
 | [红果短剧演员作品](https://okdata.online/zh/apis/hongguo/performers/series/list/) | `hongguo.list.performer_series` | MediaTitle[] | $0.016/次 · 每页约 70 条结果 |
+| [红果短剧榜单](https://okdata.online/zh/apis/hongguo/series/trending/) | `hongguo.trending.series` | MediaTitle[] | $0.016/次 · 每页约 20 条结果 |
+| [红果短剧详情](https://okdata.online/zh/apis/hongguo/series/get/) | `hongguo.get.series` | MediaTitle | $0.0035/次 |
+| [红果短剧搜索联想词](https://okdata.online/zh/apis/hongguo/keywords/related/) | `hongguo.related.keywords` | KeywordRelated[] | $0.0035/次 · 每页约 10 条结果 |
 
 ## 适合做什么
 
-- 内容调研: `hongguo.list.series`, `hongguo.list.category_series`, `hongguo.metrics.episode`, `hongguo.list.episode_comments`, `hongguo.list.related_series`, `hongguo.list.series_seasons`, `hongguo.search.series`, `hongguo.list.community_posts`, `hongguo.get.community_post`, `hongguo.list.performer_series`
-- 热点研究: `hongguo.list.category_series`, `hongguo.list.releases`, `hongguo.list.community_posts`
+- 内容调研: `hongguo.list.series`, `hongguo.list.category_series`, `hongguo.metrics.episode`, `hongguo.list.episode_comments`, `hongguo.list.related_series`, `hongguo.list.series_seasons`, `hongguo.search.series`, `hongguo.list.community_posts`, `hongguo.get.community_post`, `hongguo.list.performer_series`, `hongguo.get.series`, `hongguo.related.keywords`
+- 热点研究: `hongguo.list.category_series`, `hongguo.list.releases`, `hongguo.list.community_posts`, `hongguo.trending.series`, `hongguo.related.keywords`
 - 口碑分析: `hongguo.list.series_reviews`, `hongguo.list.episode_comments`, `hongguo.list.community_post_comments`, `hongguo.list.community_comment_replies`, `hongguo.list.comment_replies`
-- 竞品监控: `hongguo.metrics.episode`, `hongguo.list.related_series`, `hongguo.list.series_seasons`, `hongguo.search.series`
+- 竞品监控: `hongguo.metrics.episode`, `hongguo.list.related_series`, `hongguo.list.series_seasons`, `hongguo.search.series`, `hongguo.trending.series`, `hongguo.get.series`

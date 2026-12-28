@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/compare/xiaohongshu-data-apis/
 
 > Choosing a source of Xiaohongshu notes, comments and creator data: the official open platforms, third-party data services, open-source crawlers and MCPs, and subscription dashboards compared.
 
-To read other people's Xiaohongshu notes, comments and creator data, okdata charges $0.045 for a search page of about 20 notes and $0.045 for a page of about 10 comments, needs no Xiaohongshu account, and charges a call that reached the platform even when it comes back empty, not found or failed. The official routes do not cover this: Xiaohongshu's open platform is for e-commerce, and the Juguang and Pugongying APIs show advertisers only their own campaigns and sponsored notes. The other choices are third-party data services, open-source crawlers and MCP servers that log in with your account, and subscription dashboards; the official facts were checked on 2026-11-12.
+To read other people's Xiaohongshu notes, comments and creator data, okdata charges $0.045 for a search page of about 20 notes and $0.06 for a page of about 10 comments, needs no Xiaohongshu account, and charges a call that reached the platform even when it comes back empty, not found or failed. The official routes do not cover this: Xiaohongshu's open platform is for e-commerce, and the Juguang and Pugongying APIs show advertisers only their own campaigns and sponsored notes. The other choices are third-party data services, open-source crawlers and MCP servers that log in with your account, and subscription dashboards; the official facts were checked on 2026-11-12.
 
 Updated 2026-11-12 · Other options checked on 2026-11-12
 
@@ -16,7 +16,7 @@ okdata is a per-call data API. You need one key and no Xiaohongshu account:
 
 - [Note search](https://okdata.online/apis/xiaohongshu/notes/search/): public notes by keyword, about 20 a page, $0.045 a page.
 - [Note detail](https://okdata.online/apis/xiaohongshu/notes/get/): full text, all images and like, save and comment counts, $0.045 a call; for video notes, [video note detail](https://okdata.online/apis/xiaohongshu/videos/get/) adds the video URL and subtitles for $0.06.
-- [Note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/): top-level comments and replies with IP location, $0.045 for a page of about 10, about $4.50 per 1,000.
+- [Note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/): top-level comments and replies with IP location, $0.06 for a page of about 10, about $6.00 per 1,000.
 - [Creator profiles](https://okdata.online/apis/xiaohongshu/users/get/) at $0.022 and [creator notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) at $0.035 a page.
 - Account search, trending topics, Pugongying creator profiles and rates, and shop products and reviews have their own endpoints, each priced on its page.
 
@@ -30,7 +30,7 @@ The official platforms are described from Xiaohongshu's own docs, read on 2026-1
 |---|---|---|---|---|---|
 | Xiaohongshu open platform (official) | A shop's products, orders, after-sales, inventory, logistics and finance; no note search or comments | Not stated | Company credentials and shop authorisation; not for individual shops | Compliant; e-commerce only | Merchants and e-commerce vendors |
 | Juguang and Pugongying APIs (official) | An advertiser's own ad reports; comments on its own ad creatives (allow-list); post-campaign data for its sponsored notes, with comment counts but not comment text | Not public | Juguang advertising credentials; Pugongying apps need CNY 5 million spend in the past year | Only your own ads and sponsored notes | Brands and agencies measuring campaigns |
-| okdata | Note search and detail, video URL and subtitles, comments and replies with IP location, creator profiles and notes, account search, trending topics, Pugongying creator profiles and rates, shop products and reviews | Search $0.045 a page, comments $0.045 a page; $0.20 trial | A key, no Xiaohongshu account | Read-only; empty and failed answers from the platform are charged; no view counts | Public data in code or an AI agent |
+| okdata | Note search and detail, video URL and subtitles, comments and replies with IP location, creator profiles and notes, account search, trending topics, Pugongying creator profiles and rates, shop products and reviews | Search $0.045 a page, comments $0.06 a page; $0.20 trial | A key, no Xiaohongshu account | Read-only; empty and failed answers from the platform are charged; no view counts | Public data in code or an AI agent |
 | Other third-party data services | Note search, detail, comments, creator info, often with other platforms | Per call or per page; some publish prices, some show them after sign-up | The service's key | Rules differ on charging failed calls, empty results and missing notes | Developers wiring data into code at volume |
 | No-code scraping tools | Search, note detail, comments, exported as JSON or CSV | Per result or per run | Some need no login, some need a cookie | Scrapers are often maintained by third-party developers and can break when the site changes | Occasional exports without code |
 | Open-source crawlers | Keyword search, notes, second-level comments, creator pages | Free; your machine and proxies | QR, SMS code or cookie login | Some licences allow learning and research only, no commercial use; you fix breakages | Learning, research, small one-off jobs |
@@ -101,7 +101,7 @@ It has two open platforms and neither reads public notes. One is for e-commerce;
 
 ### What does a Xiaohongshu comment API cost?
 
-On okdata, $0.045 for a page of about 10 comments, about $4.50 per 1,000, and empty or failed answers that reached the platform are charged like any page. Other third-party services charge per call, per page or per item, and some show prices only after sign-up; when you compare, count what empty results and missing notes cost.
+On okdata, $0.06 for a page of about 10 comments, about $6.00 per 1,000, and empty or failed answers that reached the platform are charged like any page. Other third-party services charge per call, per page or per item, and some show prices only after sign-up; when you compare, count what empty results and missing notes cost.
 
 ### Can I get notes and comments without logging in?
 
@@ -119,7 +119,7 @@ China's Personal Information Protection Law allows handling information people m
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.search.notes`: $0.045 per call · about 20 notes per page
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) `xiaohongshu.get.note`: $0.045 per call
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`: $0.06 per call · about 10 comments per page
 - [Xiaohongshu account profile](https://okdata.online/apis/xiaohongshu/users/get/) `xiaohongshu.get.user`: $0.022 per call
 - [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) `xiaohongshu.list.user_notes`: $0.035 per call · about 20 notes per page
 - [Xiaohongshu video note with its video](https://okdata.online/apis/xiaohongshu/videos/get/) `xiaohongshu.get.video`: $0.06 per call
@@ -131,15 +131,15 @@ China's Personal Information Protection Law allows handling information people m
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
 - [How much does a Xiaohongshu (RedNote) note search API cost, per 1,000 notes and comments?](https://okdata.online/answers/xiaohongshu-note-search-api-price/)
 - [Is there a Xiaohongshu MCP server that doesn't need a QR code login?](https://okdata.online/answers/xiaohongshu-mcp-qr-login-expires/)
+- [Xiaohongshu user ID vs 小红书号: which one does an API need?](https://okdata.online/answers/xiaohongshu-user-id-vs-red-id/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
-- [Does Xiaohongshu have an official API for searching notes and reading comments?](https://okdata.online/answers/xiaohongshu-official-api/)
-- [What does the Xiaohongshu (RedNote) Open Platform API offer, who can apply, and what does it cost?](https://okdata.online/answers/xiaohongshu-open-platform-api/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
-- [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 
 ## Sources
 
@@ -154,6 +154,7 @@ China's Personal Information Protection Law allows handling information people m
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)

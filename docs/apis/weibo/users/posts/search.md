@@ -237,3 +237,20 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Weibo searches related to a keyword](https://okdata.online/apis/weibo/keywords/related/): $0.0025 per call · about 50 results per page
 - [Weibo picture search](https://okdata.online/apis/weibo/images/search/): $0.0025 per call · about 20 results per page
 - [A Weibo account's photos](https://okdata.online/apis/weibo/users/photos/list/): $0.0025 per call · about 20 results per page
+- [Weibo video search](https://okdata.online/apis/weibo/videos/search/): $0.0025 per call · about 10 videos per page
+- [Weibo's video channels](https://okdata.online/apis/weibo/videos/channels/list/): $0.007 per call · about 95 results per page
+- [Videos in a Weibo video channel](https://okdata.online/apis/weibo/channels/videos/list/): $0.0025 per call · about 20 videos per page
+- [A Weibo account's audio posts](https://okdata.online/apis/weibo/users/audios/list/): $0.0025 per call · about 20 posts per page
+- [The super topic about a Weibo account](https://okdata.online/apis/weibo/users/super_topic/get/): $0.0025 per call
+- [Weibo live rooms now](https://okdata.online/apis/weibo/live/rooms/list/): $0.06 per call · about 50 results per page
+- [Weibo live room](https://okdata.online/apis/weibo/live/rooms/get/): $0.035 per call
+- [Weibo article](https://okdata.online/apis/weibo/articles/get/): $0.035 per call
+- [Weibo hot searches of today](https://okdata.online/apis/weibo/trends/today/list/): $0.0025 per call · about 50 board entries per page
+- [Weibo hot search record](https://okdata.online/apis/weibo/trends/get/): $0.035 per call
+- [Weibo's daily brief of hot searches](https://okdata.online/apis/weibo/trends/briefs/list/): $0.0025 per call · about 20 results per page
+- [Weibo topic numbers](https://okdata.online/apis/weibo/topics/get/): $0.035 per call
+- [Weibo topic over time](https://okdata.online/apis/weibo/topics/history/): $0.06 per call
+- [Weibo keyword volume](https://okdata.online/apis/weibo/keywords/metrics/): $0.035 per call
+- [Weibo keyword over time](https://okdata.online/apis/weibo/keywords/history/): $0.06 per call
+- [A public figure's Weibo AI search index](https://okdata.online/apis/weibo/ai_search/index/history/): $0.012 per call
+- [Weibo AI search related questions](https://okdata.online/apis/weibo/questions/related/): $0.0025 per call · about 3 results per page

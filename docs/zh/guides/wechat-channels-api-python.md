@@ -205,11 +205,11 @@ MCP：`https://api.okdata.online/mcp`
 - [怎么导出一个视频号博主的全部作品？](https://okdata.online/zh/answers/wechat-channels-export-account-videos/)
 - [视频号视频的评论怎么批量导出？](https://okdata.online/zh/answers/wechat-channels-export-comments/)
 - [视频号视频怎么按关键词搜索，拿到播放、点赞和评论数？](https://okdata.online/zh/answers/wechat-channels-video-search-likes-comments/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [评论接口](https://okdata.online/zh/roles/posts-comments-list/)
 - [账号作品列表接口](https://okdata.online/zh/roles/accounts-posts-list/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
-- [账号搜索接口](https://okdata.online/zh/roles/accounts-search/)
 
 ## 资料来源
 

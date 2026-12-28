@@ -203,3 +203,8 @@ Yes, once, when the call reached the platform: an empty answer, a not_found, a f
 ### What if Baidu Tieba does not show a field?
 
 The field is null, and meta.unavailable names it with the reason: platform (the platform never shows it) or capability (we cannot fetch it yet).
+
+## More Baidu Tieba endpoints
+
+- [Baidu Tieba post search](https://okdata.online/apis/tieba/posts/search/): $0.06 per call · about 20 posts per page
+- [Baidu Tieba post floors](https://okdata.online/apis/tieba/posts/comments/list/): $0.035 per call · about 20 comments per page

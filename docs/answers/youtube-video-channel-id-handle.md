@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/youtube-video-channel-id-handle/
 
 > The three YouTube identifiers: the 11-character video ID, the 24-character channel ID starting with UC, and the changeable @handle. Shapes, URLs, which to store, and how to map them.
 
-**Short answer: **The video ID is the 11-character code after watch?v= or youtu.be/; the channel ID is the permanent 24-character ID starting with UC; the @handle is the channel's changeable public name. okdata YouTube video detail takes a video ID or any video link and returns the channel ID as author.id and the handle as author.username, for $0.0025.
+**Short answer: **The video ID is the 11-character code after watch?v= or youtu.be/; the channel ID is the permanent 24-character ID starting with UC; the @handle is the channel's changeable public name. okdata YouTube video detail takes a video ID or any video link and returns the channel ID as author.id and the handle as author.username, for $0.005.
 
 YouTube links mix three kinds of identifier, and tools ask for different ones. A video ID names one video. A channel ID names a channel for good. A handle is the channel's @name, chosen by the owner and open to change. Knowing which is which saves you from storing the one that breaks.
 
@@ -33,9 +33,9 @@ Key videos on the video ID and channels on the channel ID. Store the handle and 
 
 | Job | Calls | Cost |
 |---|---|---|
-| Video link to video ID, channel ID and handle | 1 | $0.0025 |
+| Video link to video ID, channel ID and handle | 1 | $0.005 |
 | Handle to channel ID via a search page | 1 | $0.005 |
-| 200 video links from a sheet | 200 | $0.50 |
+| 200 video links from a sheet | 200 | $1.00 |
 
 ## Example
 
@@ -63,7 +63,7 @@ For counts once you have the ID, see [getting a YouTube video's views and likes]
 
 ## Endpoints used
 
-- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.0025 per call
+- [YouTube video detail](https://okdata.online/apis/youtube/videos/get/) `youtube.videos.get`: $0.005 per call
 - [YouTube video search](https://okdata.online/apis/youtube/videos/search/) `youtube.videos.search`: $0.005 per call · about 20 videos per page
 
 ## More about YouTube
@@ -80,6 +80,7 @@ For counts once you have the ID, see [getting a YouTube video's views and likes]
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
+- [YouTube top games: today’s list](https://okdata.online/tools/hot-search/youtube/games/)
 
 ## Sources
 

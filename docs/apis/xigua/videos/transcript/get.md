@@ -58,7 +58,7 @@ resp = requests.get(
     "https://api.okdata.online/v1/xigua/videos/transcript/get",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "7709296912726114854"},
-    timeout=60,
+    timeout=330,
 )
 body = resp.json()
 if body["code"] != "ok":
@@ -174,3 +174,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xigua Video comments](https://okdata.online/apis/xigua/videos/comments/list/): $0.0025 per call · about 20 comments per page
 - [Xigua Video creator profile](https://okdata.online/apis/xigua/users/get/): $0.0025 per call
 - [Xigua Video creator videos](https://okdata.online/apis/xigua/users/videos/list/): $0.0025 per call · about 30 videos per page
+- [Xigua Video files](https://okdata.online/apis/xigua/videos/media/get/): $0.0025 per call

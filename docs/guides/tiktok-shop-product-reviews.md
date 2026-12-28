@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/guides/tiktok-shop-product-reviews/
 
 > Search TikTok Shop for a product type, read each listing's price, units sold and rating, then page through buyer reviews into a table: the country parameter, Python and cost.
 
-Three endpoints, in this order: TikTok Shop product search, product detail, then product reviews page by page. The worked example below is 10 calls and costs $0.0455; a call that reaches the platform is charged even when it comes back empty, not found or failed.
+Three endpoints, in this order: TikTok Shop product search, product detail, then product reviews page by page. The worked example below is 10 calls and costs $0.05; a call that reaches the platform is charged even when it comes back empty, not found or failed.
 
 Updated 2026-11-12
 
@@ -29,7 +29,7 @@ curl -G "https://api.okdata.online/v1/tiktok/search/shop_products" \
 
 ### Step 2: read each listing
 
-[TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) takes the product `id`, or the product page link as `url` (for example `https://www.tiktok.com/shop/pdp/1731859027465331722`), plus `country`. For $0.0035 it returns the current price and discount, units sold, rating, review count and every image. With `view=full`, `ext` adds `shop_rating`, `shop_followers` and the listing's `specifications`, where details such as material and size are listed.
+[TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) takes the product `id`, or the product page link as `url` (for example `https://www.tiktok.com/shop/pdp/1731859027465331722`), plus `country`. For $0.005 it returns the current price and discount, units sold, rating, review count and every image. With `view=full`, `ext` adds `shop_rating`, `shop_followers` and the listing's `specifications`, where details such as material and size are listed.
 
 ```bash
 curl -G "https://api.okdata.online/v1/tiktok/get/shop_product" \
@@ -109,7 +109,7 @@ with open("shop_reviews.csv", "w", newline="", encoding="utf-8-sig") as f:
                       len(r["images"] or []), r["verified_purchase"], r["published_at"]])
 ```
 
-With the defaults that is the worked example: 10 calls and about 120 reviews. Ten listings at 5 review pages each would be $0.29 in total.
+With the defaults that is the worked example: 10 calls and about 120 reviews. Ten listings at 5 review pages each would be $0.305 in total.
 
 ## Good to know
 
@@ -130,9 +130,9 @@ One search for posture corrector in the US shop, the detail of the 3 listings wi
 | Endpoint | Calls | Price | Subtotal |
 |---|---|---|---|
 | [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/) | 1 | $0.005 | $0.005 |
-| [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) | 3 | $0.0035 | $0.0105 |
+| [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) | 3 | $0.005 | $0.015 |
 | [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/) | 6 | $0.005 | $0.03 |
-| Total | 10 |  | $0.0455 |
+| Total | 10 |  | $0.05 |
 
 Prices in force when this page was built. A call that reached the platform is charged even when it comes back empty or fails.
 
@@ -157,7 +157,7 @@ MCP: `https://api.okdata.online/mcp`
 ## Endpoints in this guide
 
 - [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/) `tiktok.search.shop_products`: $0.005 per call · about 30 products per page
-- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) `tiktok.get.shop_product`: $0.0035 per call
+- [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) `tiktok.get.shop_product`: $0.005 per call
 - [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/) `tiktok.list.shop_product_reviews`: $0.005 per call · about 20 reviews per page
 
 ## More about TikTok

@@ -217,3 +217,6 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Facebook event](https://okdata.online/apis/facebook/events/get/): $0.0025 per call
 - [Facebook event search](https://okdata.online/apis/facebook/events/search/): $0.0025 per call · about 10 results per page
 - [Facebook Page events](https://okdata.online/apis/facebook/pages/events/list/): $0.0025 per call · about 8 results per page
+- [Facebook Page reviews](https://okdata.online/apis/facebook/pages/reviews/list/): $0.0035 per call · about 20 reviews per page
+- [Facebook Answers page](https://okdata.online/apis/facebook/answers/get/): $0.005 per call
+- [Facebook page videos](https://okdata.online/apis/facebook/pages/videos/list/): $0.005 per call · about 10 videos per page

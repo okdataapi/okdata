@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/ai-cant-open-xiaohongshu-link/
 
 > Xiaohongshu puts login walls and bot checks in front of its pages, so AI browsing sees nothing. Hand the assistant a note's text, images and comments by link.
 
-**Short answer: **Xiaohongshu puts login prompts and bot checks in front of its web pages and draws notes with JavaScript, so AI browsing usually gets a login wall or an empty page. Give the assistant a tool that takes the link instead: okdata's Xiaohongshu note detail returns the full text, image links, likes, saves and comment count for $0.045, and comments cost $0.045 per page.
+**Short answer: **Xiaohongshu puts login prompts and bot checks in front of its web pages and draws notes with JavaScript, so AI browsing usually gets a login wall or an empty page. Give the assistant a tool that takes the link instead: okdata's Xiaohongshu note detail returns the full text, image links, likes, saves and comment count for $0.045, and comments cost $0.06 per page.
 
 An agency sends you 15 Xiaohongshu links from a rival's campaign. You paste them into ChatGPT or Claude and ask which ones got the most saves and why. The answer is an apology, or a confident summary of a login page. Nothing is wrong with the assistant: its browser arrives without a Xiaohongshu session, gets a login prompt or a bot check, and the note itself is built by scripts it never runs. The way around it is to hand the assistant a tool that fetches the note by link and returns data instead of a web page.
 
@@ -45,9 +45,9 @@ for _ in range(2):
 | Task | Calls | Cost |
 |---|---|---|
 | One note | 1 | $0.045 |
-| One note plus 2 pages of comments | 3 | $0.135 |
+| One note plus 2 pages of comments | 3 | $0.165 |
 | The 15 campaign notes, text only | 15 | $0.675 |
-| 15 notes plus 2 comment pages each | 45 | $2.025 |
+| 15 notes plus 2 comment pages each | 45 | $2.475 |
 
 Notes that were deleted or made private return `not_found`, which is still charged as one call.
 
@@ -65,7 +65,7 @@ For one to three notes, screenshots pasted into ChatGPT or Claude work well, and
 ## Endpoints used
 
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`: $0.045 per call
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 
 ## More about Xiaohongshu (RedNote)
 
@@ -74,15 +74,15 @@ For one to three notes, screenshots pasted into ChatGPT or Claude work well, and
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
 - [How much does a Xiaohongshu (RedNote) note search API cost, per 1,000 notes and comments?](https://okdata.online/answers/xiaohongshu-note-search-api-price/)
 - [Is there a Xiaohongshu MCP server that doesn't need a QR code login?](https://okdata.online/answers/xiaohongshu-mcp-qr-login-expires/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
-- [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
-- [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 
 ## Sources
 

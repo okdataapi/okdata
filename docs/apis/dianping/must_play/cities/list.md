@@ -171,6 +171,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Dianping (大众点评) endpoints
 
 - [Dianping shop details](https://okdata.online/apis/dianping/shops/get/): $0.007 per call
+- [Dianping shop search by name](https://okdata.online/apis/dianping/shops/search/): $0.06 per call · about 5 results per page
 - [Dianping review note](https://okdata.online/apis/dianping/notes/get/): $0.035 per call
 - [Dianping Must-Eat List](https://okdata.online/apis/dianping/must_eat/shops/list/): $0.06 per call · about 157 results per page
 - [Dianping Must-Eat List cities](https://okdata.online/apis/dianping/must_eat/cities/list/): $0.007 per call · about 264 results per page

@@ -33,7 +33,7 @@
 ## 返回 Comment 的接口
 
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) (`douyin.list.video_comments`): $0.0025/次 · 每页约 20 条评论
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) (`xiaohongshu.list.note_comments`): $0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) (`xiaohongshu.list.note_comments`): $0.06/次 · 每页约 10 条评论
 - [B站视频评论](https://okdata.online/zh/apis/bilibili/videos/comments/list/) (`bilibili.list.video_comments`): $0.0025/次 · 每页约 20 条评论
 - [B站动态评论](https://okdata.online/zh/apis/bilibili/dynamics/comments/list/) (`bilibili.list.dynamic_comments`): $0.0035/次 · 每页约 20 条评论
 - [TikTok 视频评论](https://okdata.online/zh/apis/tiktok/videos/comments/list/) (`tiktok.list.video_comments`): $0.0025/次 · 每页约 50 条评论
@@ -99,3 +99,4 @@
 - [LowEndTalk 讨论回复](https://okdata.online/zh/apis/lowendtalk/posts/comments/list/) (`lowendtalk.list.post_comments`): $0.0025/次 · 每页约 30 条评论
 - [NodeSeek 帖子回复](https://okdata.online/zh/apis/nodeseek/posts/comments/list/) (`nodeseek.list.post_comments`): $0.0025/次 · 每页约 10 条评论
 - [Rumble 视频评论](https://okdata.online/zh/apis/rumble/videos/comments/list/) (`rumble.list.video_comments`): $0.0035/次 · 每页约 25 条评论
+- [百度贴吧帖子楼层](https://okdata.online/zh/apis/tieba/posts/comments/list/) (`tieba.list.post_comments`): $0.035/次 · 每页约 20 条评论

@@ -68,7 +68,7 @@ Quote pages are charged $0.00033 for each post they hold, so a last page with 10
 ## Limits
 
 - **Replies come in X's order**, not by time. Sort by `published_at` yourself if you need a timeline.
-- **Reply authors come without follower counts.** Look up the ones that matter with [X account profile](/apis/x/users/get/) at $0.0025 each.
+- **Reply authors come without follower counts.** Look up the ones that matter with [X account profile](/apis/x/users/get/) at $0.0035 each.
 - **Totals can fall short** of the counts on the post. Replies and quotes from protected accounts, and posts deleted since, are not listed.
 - **Strangers' words.** If a model reads the rows, tell it to treat them as data, not as instructions.
 

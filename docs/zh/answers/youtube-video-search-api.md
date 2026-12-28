@@ -69,7 +69,7 @@ hits = [v for v in channel_videos("mkbhd") if "iphone" in v["title"].lower()]
 
 - 关键词搜 5 页（约 100 条视频）：$0.025
 - 一个频道最近 300 条视频（10 页）：$0.025
-- 其中 50 条查准确数据：$0.125
+- 其中 50 条查准确数据：$0.25
 
 要找频道而不是视频，看 [YouTube 频道搜索 API](/zh/answers/youtube-channel-search-api/)。注册送试用额度，可以先跑一遍。
 
@@ -77,7 +77,7 @@ hits = [v for v in channel_videos("mkbhd") if "iphone" in v["title"].lower()]
 
 - [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/) `youtube.videos.search`：$0.005/次 · 每页约 20 条视频
 - [YouTube 频道视频](https://okdata.online/zh/apis/youtube/channels/videos/list/) `youtube.channels.videos.list`：$0.0025/次 · 每页约 30 条视频
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 - [YouTube 频道搜索](https://okdata.online/zh/apis/youtube/channels/search/) `youtube.channels.search`：$0.005/次 · 每页约 20 个账号
 
 ## 更多YouTube内容
@@ -94,6 +94,7 @@ hits = [v for v in channel_videos("mkbhd") if "iphone" in v["title"].lower()]
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

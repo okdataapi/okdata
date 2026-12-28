@@ -54,7 +54,7 @@ print(context)   # paste into any model, or send it with your own API call
 
 ## When you need the spoken words
 
-Call the [Douyin transcript endpoint](/apis/douyin/videos/transcript/get/) with the video ID: $0.06 a video, up to 30 minutes long. A video transcribed once is kept, so asking again is faster and billed the same. On 27 November 2026 we transcribed four popular Douyin videos on choosing a down jacket (34 seconds to 2 minutes); each took 9 to 39 seconds, and a fifth returned no result this time and was not charged. Speech recognition swaps sound-alike characters, so tell the model the text is a machine transcript. The full walkthrough is in [turning Douyin and RedNote videos into text](/answers/douyin-xiaohongshu-video-to-text/).
+Call the [Douyin transcript endpoint](/apis/douyin/videos/transcript/get/) with the video ID: $0.06 a video, up to 30 minutes long. A video transcribed once is kept, so asking again is faster and billed the same. On 27 November 2026 we transcribed four popular Douyin videos on choosing a down jacket (34 seconds to 2 minutes); each took 9 to 39 seconds, and a fifth returned no result this time and was not charged. A slow one can take close to five minutes, so give the request a 330-second timeout. Speech recognition swaps sound-alike characters, so tell the model the text is a machine transcript. The full walkthrough is in [turning Douyin and RedNote videos into text](/answers/douyin-xiaohongshu-video-to-text/).
 
 - Creators and agencies usually have the script too, and it is exact.
 - On YouTube the transcript is available directly; see [summarising a YouTube video with Claude](/answers/summarize-youtube-video-claude/).
@@ -78,11 +78,11 @@ For wiring Douyin data into either assistant, see [Claude and Douyin data throug
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
 - [How can a company outside China get Douyin data in English?](https://okdata.online/answers/douyin-data-outside-china-english/)
 - [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

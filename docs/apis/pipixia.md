@@ -4,7 +4,7 @@
 
 Canonical page: https://okdata.online/apis/pipixia/
 
-8 endpoints, $0.0025 per call. Region: Mainland China. No Pipixia (皮皮虾) login or cookies needed.
+10 endpoints, $0.0025 per call. Region: Mainland China. No Pipixia (皮皮虾) login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -16,9 +16,12 @@ Canonical page: https://okdata.online/apis/pipixia/
 | [Pipixia hot searches](https://okdata.online/apis/pipixia/trends/list/) | `pipixia.list.trends` | Trend[] | $0.0025 per call · about 10 board entries per page |
 | [A Pipixia hashtag](https://okdata.online/apis/pipixia/hashtags/get/) | `pipixia.get.hashtag` | Topic | $0.0025 per call |
 | [Posts under a Pipixia hashtag](https://okdata.online/apis/pipixia/hashtags/posts/list/) | `pipixia.list.hashtag_posts` | Post[] | $0.0025 per call · about 12 posts per page |
+| [Pipixia creator profile](https://okdata.online/apis/pipixia/users/get/) | `pipixia.get.user` | Account | $0.0025 per call |
+| [A Pipixia creator's posts](https://okdata.online/apis/pipixia/users/posts/list/) | `pipixia.list.user_posts` | Post[] | $0.0025 per call · about 20 posts per page |
 
 ## Good for
 
-- Content research: `pipixia.posts.search`, `pipixia.posts.get`, `pipixia.posts.comments.list`, `pipixia.posts.trending`, `pipixia.list.home_posts`, `pipixia.list.hashtag_posts`
+- Content research: `pipixia.posts.search`, `pipixia.posts.get`, `pipixia.posts.comments.list`, `pipixia.posts.trending`, `pipixia.list.home_posts`, `pipixia.list.hashtag_posts`, `pipixia.list.user_posts`
 - Word of mouth: `pipixia.posts.comments.list`
 - Trend research: `pipixia.posts.trending`, `pipixia.list.home_posts`, `pipixia.list.trends`, `pipixia.get.hashtag`, `pipixia.list.hashtag_posts`
+- Creator discovery: `pipixia.get.user`, `pipixia.list.user_posts`

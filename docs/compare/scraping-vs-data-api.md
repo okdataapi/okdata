@@ -41,9 +41,9 @@ Take a typical monitoring job: 3,000 Xiaohongshu searches, 2,000 pages of Xiaoho
 | Job per month | Calls | okdata |
 |---|---|---|
 | [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/), about 20 notes a page | 3,000 | $135.00 |
-| [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/), about 10 a page | 2,000 | $90.00 |
+| [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/), about 10 a page | 2,000 | $120.00 |
 | [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/), about 20 a page | 10,000 | $25.00 |
-| Total | 15,000 | $250.00 |
+| Total | 15,000 | $280.00 |
 
 The self-hosted column has no single number, because it is made of your own costs: a server, residential or mobile proxies billed by traffic, several platform accounts with phone numbers, and the engineer time each time a login, a signature or a page layout breaks. Put your own figures next to the total above. If fixing the crawler takes one engineer-day a month, compare that day with the bill. [Self-hosted scraper vs API cost](https://okdata.online/answers/self-hosted-scraper-vs-api-cost/) goes through the arithmetic in more detail.
 
@@ -98,7 +98,7 @@ Yes, and many teams do: a crawler for the one platform or field the catalog does
 ## Endpoints mentioned
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.search.notes`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`: $0.06 per call · about 10 comments per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.list.video_comments`: $0.0025 per call · about 20 comments per page
 
 ## More about Xiaohongshu (RedNote)
@@ -116,7 +116,7 @@ Yes, and many teams do: a crawler for the one platform or field the catalog does
 - [How can Doubao read Douyin and Xiaohongshu data?](https://okdata.online/answers/doubao-douyin-xiaohongshu-data/)
 - [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
 - [How do I use an LLM to find customer pain points in Douyin and Xiaohongshu comments?](https://okdata.online/answers/llm-comment-pain-points-douyin-xiaohongshu/)
-- [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 
 ## Sources
 
@@ -126,6 +126,7 @@ Yes, and many teams do: a crawler for the one platform or field the catalog does
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)

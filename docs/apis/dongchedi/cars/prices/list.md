@@ -1,6 +1,6 @@
 # Dongchedi car prices by city API
 
-> Every version of one car model (series) that Dongchedi lists, with its prices in one city (Beijing by default), in one answer: the version's ID and name (such as 2027款 300TSI 尊享版), the guide price (original_price, once announced) and the local dealer price (price) in yuan; ext has how far the dealer price is below the guide price (price_cut), the model year, brand and series, the city and province and, where owners there have reported them, the average they paid for the car (owner_paid_price) and all in with tax and insurance (owner_total_price), with the number of reports.
+> Every version of one car model (series) that Dongchedi lists, with its prices in one city (Beijing by default), in one answer: the version's ID and name (such as 2027款 300TSI 尊享版), the guide price (original_price, once announced) and the local dealer price (price) in yuan; ext has how far the dealer price is below the guide price (price_cut), the model year, brand and series, the city and province and, where owners have reported them, the average they paid for the car (owner_paid_price) and all in with tax and insurance (owner_total_price), with the number of reports. The owner figures come from reports across China, not from that city alone: the number of reports is the same in every city and the averages differ only a little, so compare cities by the dealer price.
 
 Canonical page: https://okdata.online/apis/dongchedi/cars/prices/list/
 

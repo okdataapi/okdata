@@ -98,6 +98,7 @@ Tracking three keywords every week, ten offers each, comes to $4.62 a month. A n
 - [How can I compare 1688 wholesale, Taobao retail and Xianyu resale prices for one product from outside China?](https://okdata.online/answers/china-price-levels-1688-taobao-xianyu/)
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [1688 trending searches: today’s list](https://okdata.online/tools/hot-search/1688/)
 
 ## Sources
 

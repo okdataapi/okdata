@@ -94,6 +94,7 @@ A new key comes with $0.20 of trial credit to try it.
 - [How do I compare second-hand prices on Xianyu with new prices on Taobao?](https://okdata.online/answers/xianyu-used-vs-taobao-new-price/)
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [Taobao trending searches: today’s list](https://okdata.online/tools/hot-search/taobao/)
 
 ## Sources
 

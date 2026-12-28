@@ -58,7 +58,7 @@ resp = requests.get(
     "https://api.okdata.online/v1/x/get/post_transcript",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
     params={"id": "2120202353907486826"},
-    timeout=60,
+    timeout=330,
 )
 body = resp.json()
 if body["code"] != "ok":
@@ -171,7 +171,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 - [X 帖子详情](https://okdata.online/zh/apis/x/posts/get/)：$0.0025/次
 - [X 帖子搜索](https://okdata.online/zh/apis/x/posts/search/)：$0.006/次 · 每页约 20 条帖子
-- [X 账号信息](https://okdata.online/zh/apis/x/users/get/)：$0.0025/条 · 每次最多 $0.25
+- [X 账号信息](https://okdata.online/zh/apis/x/users/get/)：$0.0035/条 · 每次最多 $0.35
 - [X 账号帖子列表](https://okdata.online/zh/apis/x/users/posts/list/)：$0.0025/次 · 每页约 20 条帖子
 - [X 帖子回复](https://okdata.online/zh/apis/x/posts/replies/list/)：$0.0035/次 · 每页约 35 条帖子
 - [X 帖子引用](https://okdata.online/zh/apis/x/posts/quotes/list/)：$0.00033/条 · 每次最多 $0.0066

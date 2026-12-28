@@ -38,6 +38,7 @@
 ## 更多今日头条内容
 
 - [今日头条 API](https://okdata.online/zh/apis/toutiao/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [热榜接口](https://okdata.online/zh/roles/trends-list/)
 - [账号信息接口](https://okdata.online/zh/roles/accounts-get/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)

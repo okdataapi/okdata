@@ -45,11 +45,12 @@
 
 - [快手 API](https://okdata.online/zh/apis/kuaishou/)
 - [快手 API Python 教程：搜索、作品数据、账号作品和评论（2026）](https://okdata.online/zh/guides/kuaishou-api-python/)
+- [做 AI Agent 需要实时的社交媒体数据，国内有哪些按次付费的数据接口？](https://okdata.online/zh/answers/china-pay-per-call-social-data-ai-agents/)
 - [热搜能挂多久？微博、抖音、小红书热点的寿命对比](https://okdata.online/zh/answers/china-trending-topics-how-long/)
 - [人在海外，怎么拿快手达人和视频的数据？](https://okdata.online/zh/answers/kuaishou-data-outside-china-english/)
 - [快手视频怎么按关键词搜索，再把评论导出来？](https://okdata.online/zh/answers/kuaishou-search-export-comments/)
 - [快手作品 ID 是什么，v.kuaishou.com 短链怎么用？](https://okdata.online/zh/answers/kuaishou-video-id-short-link/)
-- [快手博主的作品数据怎么批量导出？播放、点赞能一起拿吗？](https://okdata.online/zh/answers/kuaishou-creator-videos-export/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [热榜接口](https://okdata.online/zh/roles/trends-list/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
 - [快手热榜：今日榜单](https://okdata.online/zh/tools/hot-search/kuaishou/)

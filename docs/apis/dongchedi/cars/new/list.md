@@ -1,6 +1,6 @@
 # Dongchedi new car launches API
 
-> The cars launched in China in one month (this month by default, from 2026-07), or those about to launch, from Dongchedi's new-car calendar, up to 20 a page: each car model (series) with its ID, name, link, picture and guide price in yuan (price is the lowest, ext.price_max the highest, ext.price_text as the page writes it, such as 7.19-8.29万); ext has the launch day and what is new (tags such as 新增车型, 小改款 or 全新车系). The ID goes to dongchedi.list.car_prices.
+> The cars launched in China in one month (this month by default, from 2026-07), or those about to launch, from Dongchedi's new-car calendar, up to 20 a page (a page can hold as few as 10): each car model (series) with its ID, name, link, picture and guide price in yuan (price is the lowest, ext.price_max the highest, ext.price_text as the page writes it, such as 7.19-8.29万); ext has the launch day and what is new (tags such as 新增车型, 小改款 or 全新车系). The ID goes to dongchedi.list.car_prices.
 
 Canonical page: https://okdata.online/apis/dongchedi/cars/new/list/
 

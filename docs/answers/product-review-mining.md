@@ -12,7 +12,7 @@ A founder is designing a better pet water fountain. The bestsellers average well
 
 1. **Pick the products.** [TikTok Shop product search](/apis/tiktok/shop/products/search/) returns 30 products per call with their review counts. Keep the 15 with the most reviews.
 2. **Pull reviews.** [TikTok Shop product reviews](/apis/tiktok/shop/products/reviews/list/) gives 20 reviews a page: stars, text, the variant bought, photos and whether the purchase is verified. Eight pages give about 160 per product.
-3. **Add China if it matters.** [Xiaohongshu shop product reviews](/apis/xiaohongshu/shop/products/reviews/list/) serves only the first page, about 12 reviews. Ask once by relevance and once by latest, and cover more products instead of going deeper.
+3. **Add China if it matters.** [Xiaohongshu shop product reviews](/apis/xiaohongshu/shop/products/reviews/list/) serves only the first page, about 20 reviews. Ask once by relevance and once by latest, and cover more products instead of going deeper.
 
 | Job | Calls | Cost |
 |---|---|---|
@@ -78,7 +78,7 @@ Our open-source [review-pain-points](https://github.com/okdataapi/review-pain-po
 
 - [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/) `tiktok.shop.products.search`: $0.005 per call · about 30 products per page
 - [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/) `tiktok.shop.products.reviews.list`: $0.005 per call · about 20 reviews per page
-- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/) `xiaohongshu.shop.products.reviews.list`: $0.022 per call · about 12 reviews per page
+- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/) `xiaohongshu.shop.products.reviews.list`: $0.022 per call · about 20 reviews per page
 
 ## More about TikTok
 

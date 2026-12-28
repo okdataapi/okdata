@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/openclaw-xiaohongshu-douyin-skill/
 
 > Install okdata's Xiaohongshu, Douyin and WeChat Official Account skills from ClawHub, put the key in ~/.openclaw/.env, then ask OpenClaw for notes, comments and hot searches in one sentence.
 
-**Short answer: **Run `openclaw skills install @conn-ho/okdata-xiaohongshu` (and okdata-douyin, okdata-wechat-mp), put your okdata key in ~/.openclaw/.env as OKDATA_API_KEY, restart the Gateway, then ask in plain words. One page of Xiaohongshu note search is $0.045 for about 20 notes, the Douyin hot search board is $0.0025, and a realistic first week of 46 calls comes to $1.238.
+**Short answer: **Run `openclaw skills install @conn-ho/okdata-xiaohongshu` (and okdata-douyin, okdata-wechat-mp), put your okdata key in ~/.openclaw/.env as OKDATA_API_KEY, restart the Gateway, then ask in plain words. One page of Xiaohongshu note search is $0.045 for about 20 notes, the Douyin hot search board is $0.0025, and a realistic first week of 46 calls comes to $1.406.
 
 An OpenClaw user filed a request on GitHub: when the agent gets a Douyin or Xiaohongshu link, it opens a browser by default, and he has to add "use the skill" every time. That only helps if a dependable data skill is installed. okdata publishes one each for Xiaohongshu, Douyin and WeChat Official Accounts on ClawHub. They call an API for public data, so no platform account, cookie or QR login is involved.
 
@@ -19,7 +19,7 @@ openclaw skills install @conn-ho/okdata-wechat-mp
 openclaw skills install @conn-ho/okdata
 ```
 
-The last one is the general skill: it lets the agent pick from all 1248 endpoints on 135 platforms, TikTok, YouTube, Instagram, X, Reddit and Amazon among them. Skills go into the workspace `skills/` folder; `--global` puts them in `~/.openclaw/skills` for every local agent. If your version rejects the `@conn-ho/` prefix, drop it. We checked every skill named here with `clawhub inspect` on November 18; ClawHub's scan verdict was clean for all of them.
+The last one is the general skill: it lets the agent pick from all 1395 endpoints on 143 platforms, TikTok, YouTube, Instagram, X, Reddit and Amazon among them. Skills go into the workspace `skills/` folder; `--global` puts them in `~/.openclaw/skills` for every local agent. If your version rejects the `@conn-ho/` prefix, drop it. We checked every skill named here with `clawhub inspect` on November 18; ClawHub's scan verdict was clean for all of them.
 
 Then get a key in the [console](/console/) (a new key comes with $0.20 of credit), add `OKDATA_API_KEY=okd_...` to `~/.openclaw/.env`, and run `openclaw gateway restart`. OpenClaw reads that file at startup without overriding variables already set. If the agent runs in a sandbox, make sure the variable reaches it.
 
@@ -32,9 +32,9 @@ Name the skill or say "use okdata", so the agent does not reach for the browser 
 | You say | Endpoint | Cost |
 |---|---|---|
 | "Use okdata-xiaohongshu to search 露营 装备, most popular, one page; list the 5 most-liked notes" | [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) | $0.045 |
-| "What are people saying under this note? Read two pages of comments" | [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/), about 10 a page | $0.09 |
+| "What are people saying under this note? Read two pages of comments" | [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/), about 10 a page | $0.12 |
 | "Show today's top 20 on Douyin hot search" | [Douyin hot search board](/apis/douyin/trends/list/), about 50 entries | $0.0025 |
-| "List the newest page of articles from Official Account gh_xxxx and read two in full" | [Official Account article history](/apis/wechat_mp/accounts/articles/list/) plus 2 × [article detail](/apis/wechat_mp/articles/get/) | $0.066 |
+| "List the newest page of articles from Official Account gh_xxxx and read two in full" | [Official Account article history](/apis/wechat_mp/accounts/articles/list/) plus 2 × [article detail](/apis/wechat_mp/articles/get/) | $0.072 |
 
 Search Chinese platforms in Chinese; the notes and videos are written in it.
 
@@ -45,10 +45,10 @@ A small outdoor-gear team checks Douyin hot search every morning, searches a few
 | Job | Calls | Cost |
 |---|---|---|
 | Douyin hot search, daily | 7 | $0.0175 |
-| Xiaohongshu: 5 keywords × 2 pages, then comments on 10 notes | 20 | $0.90 |
+| Xiaohongshu: 5 keywords × 2 pages, then comments on 10 notes | 20 | $1.05 |
 | Douyin: 3 keyword searches, then comments on 5 videos | 8 | $0.0785 |
-| WeChat: find 3 accounts by name ([live search](/apis/wechat/accounts/search/)), newest page each, read 5 articles | 11 | $0.242 |
-| The week | 46 | $1.238 |
+| WeChat: find 3 accounts by name ([live search](/apis/wechat/accounts/search/)), newest page each, read 5 articles | 11 | $0.26 |
+| The week | 46 | $1.406 |
 
 Pay per call, no subscription; every endpoint has its own price on the [pricing page](/pricing/). Your model's own tokens are separate.
 
@@ -61,7 +61,8 @@ API = "https://api.okdata.online"
 H = {"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"}
 
 def get(path, **params):
-    body = requests.get(API + path, headers=H, params=params, timeout=60).json()
+    # WeChat account search is the slowest call here: allow up to 190 seconds
+    body = requests.get(API + path, headers=H, params=params, timeout=190).json()
     if body["code"] != "ok":
         raise RuntimeError(f"{path}: {body['code']} {body['message']}")
     return body["data"]["items"]
@@ -84,12 +85,12 @@ Not on OpenClaw? `npx skills add okdataapi/skills` installs the set into Claude 
 ## Endpoints used
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Douyin hot search board](https://okdata.online/apis/douyin/trends/list/) `douyin.trends.list`: $0.0025 per call · about 50 board entries per page
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [WeChat Official Account live search](https://okdata.online/apis/wechat/accounts/search/) `wechat.accounts.search`: $0.022 per call · about 12 accounts per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
 
 ## More about Xiaohongshu (RedNote)

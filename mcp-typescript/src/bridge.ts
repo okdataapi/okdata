@@ -18,10 +18,24 @@ import {
 } from '@modelcontextprotocol/sdk/types.js';
 import { KEYS_URL, remoteHeaders, type BridgeConfig } from './config.js';
 import { VERSION } from './version.js';
+import { WAIT_SECONDS } from './waits.js';
 
 /** How long a tool call may take: the remote may retry automatically on its side before it answers. */
 export const CALL_TIMEOUT_MS = 180_000;
+/** The longest any call is waited for: the slowest endpoints' waitSeconds. */
+export const MAX_CALL_TIMEOUT_MS = 330_000;
 const CONNECT_TIMEOUT_MS = 30_000;
+
+/**
+ * How long this tool call is waited for: a `call` to a slow endpoint (AI answers, transcripts) as long as the
+ * catalog says it can take (waitSeconds, at most MAX_CALL_TIMEOUT_MS), anything else CALL_TIMEOUT_MS. Giving up
+ * sooner leaves a call that still runs on the API and is charged.
+ */
+export function callTimeoutMs(tool: string, args: Readonly<Record<string, unknown>> | undefined): number {
+  const capability = tool === 'call' && typeof args?.capability === 'string' ? args.capability.trim() : '';
+  const waitMs = (WAIT_SECONDS.get(capability) ?? 0) * 1000;
+  return Math.min(Math.max(CALL_TIMEOUT_MS, waitMs), MAX_CALL_TIMEOUT_MS);
+}
 
 /** Connects to the remote server (initialize); throws when it cannot be reached. */
 export async function connectRemote(config: BridgeConfig): Promise<Client> {
@@ -77,7 +91,7 @@ export function withIdempotencyKey(tool: string, args: Readonly<Record<string, u
 async function forwardCall(remote: Client, config: BridgeConfig, params: CallToolRequest['params'], signal: AbortSignal): Promise<CallToolResult> {
   const args = withIdempotencyKey(params.name, params.arguments);
   try {
-    return await remote.request({ method: 'tools/call', params: { ...params, arguments: args } }, CallToolResultSchema, { timeout: CALL_TIMEOUT_MS, signal });
+    return await remote.request({ method: 'tools/call', params: { ...params, arguments: args } }, CallToolResultSchema, { timeout: callTimeoutMs(params.name, args), signal });
   } catch (err) {
     if (err instanceof StreamableHTTPError && err.code === 401 && !config.apiKey) return toolError(keyNeeded(params.name));
     // A JSON-RPC error the remote answered (an unknown tool, bad arguments): its own words.

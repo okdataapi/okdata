@@ -55,6 +55,7 @@ Prices are per call with no subscription, and a new key comes with $0.20 of tria
 - [How do I find the same product on 1688 from a photo, from outside China?](https://okdata.online/answers/1688-search-by-image-same-product/)
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [1688 trending searches: today’s list](https://okdata.online/tools/hot-search/1688/)
 
 ## Sources
 

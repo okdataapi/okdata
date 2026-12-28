@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/compare/social-media-data-apis/
 
 > Five things to check before you pick a source of social media data: failed-call charges, logins, Chinese platforms, AI and MCP access, and how you pay. Approaches compared, sources dated.
 
-Check five things before you commit: who pays when a call fails, whether you need a platform login or cookie, how far the Chinese platforms go, whether an AI agent can use it over MCP, and how you can pay. okdata has 1248 endpoints on 135 platforms from $0.00033 a call and needs no platform account; a call that reaches the platform is charged even when it comes back empty or failed, while calls stopped before that are free. The other options were checked on 2026-11-12.
+Check five things before you commit: who pays when a call fails, whether you need a platform login or cookie, how far the Chinese platforms go, whether an AI agent can use it over MCP, and how you can pay. okdata has 1395 endpoints on 143 platforms from $0.00033 a call and needs no platform account; a call that reaches the platform is charged even when it comes back empty or failed, while calls stopped before that are free. The other options were checked on 2026-11-12.
 
 Updated 2026-12-12 · Other options checked on 2026-11-12
 
@@ -121,6 +121,7 @@ Yes. Top-ups start at $15 and can be paid by card, Alipay or WeChat Pay. Top-ups
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)

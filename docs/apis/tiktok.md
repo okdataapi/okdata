@@ -1,10 +1,10 @@
 # TikTok API
 
-> Videos, accounts, comments and LIVE worldwide.
+> Videos, accounts, comments and LIVE worldwide, and where an account's followers are by country.
 
 Canonical page: https://okdata.online/apis/tiktok/
 
-55 endpoints, $0.0025 to $0.06 per call. Region: Global. No TikTok login or cookies needed.
+56 endpoints, $0.0025 to $0.12 per call. Region: Global. No TikTok login or cookies needed.
 
 | Endpoint | ID | Returns | Price |
 |---|---|---|---|
@@ -15,7 +15,7 @@ Canonical page: https://okdata.online/apis/tiktok/
 | [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/) | `tiktok.search.ads` | Ad[] | $0.005 per call · about 12 ads per page |
 | [TikTok Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/) | `tiktok.search.creative_center_ads` | Ad[] | $0.0025 per call · about 20 ads per page |
 | [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/) | `tiktok.search.shop_products` | Product[] | $0.005 per call · about 30 products per page |
-| [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) | `tiktok.get.shop_product` | Product | $0.0035 per call |
+| [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/) | `tiktok.get.shop_product` | Product | $0.005 per call |
 | [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/) | `tiktok.list.shop_product_reviews` | Review[] | $0.005 per call · about 20 reviews per page |
 | [TikTok video transcript](https://okdata.online/apis/tiktok/videos/transcript/get/) | `tiktok.get.video_transcript` | Transcript | $0.0025 per call |
 | [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/) | `tiktok.list.comment_replies` | Comment[] | $0.0025 per call · about 20 comments per page |
@@ -63,6 +63,7 @@ Canonical page: https://okdata.online/apis/tiktok/
 | [TikTok Shop search suggestions](https://okdata.online/apis/tiktok/shop/suggestions/list/) | `tiktok.list.shop_search_suggestions` | Trend[] | $0.0025 per call · about 20 board entries per page |
 | [TikTok top ad second by second](https://okdata.online/apis/tiktok/creative_center/ads/metrics/) | `tiktok.metrics.creative_center_ad` | Ad | $0.0025 per call |
 | [TikTok video comment keywords](https://okdata.online/apis/tiktok/videos/comment_keywords/list/) | `tiktok.list.video_comment_keywords` | Trend[] | $0.0025 per call · about 20 board entries per page |
+| [TikTok account followers by country](https://okdata.online/apis/tiktok/users/audience/get/) | `tiktok.get.user_audience` | Audience | $0.12 per call |
 
 ## Good for
 
@@ -70,7 +71,7 @@ Canonical page: https://okdata.online/apis/tiktok/
 - Trend research: `tiktok.search.videos`, `tiktok.list.hashtag_videos`, `tiktok.get.hashtag`, `tiktok.search.image_posts`, `tiktok.list.search_suggestions`, `tiktok.list.explore_videos`, `tiktok.live.streamers.trending`, `tiktok.shop.products.trending`, `tiktok.trends.hashtags.list`, `tiktok.trends.hashtags.history`, `tiktok.trends.music.list`, `tiktok.hashtags.search`, `tiktok.music.search`, `tiktok.list.music_videos`, `tiktok.trends.keywords.list`, `tiktok.trending.videos`, `tiktok.search.places`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.trending_hashtag`, `tiktok.list.recommended_lives`, `tiktok.list.shop_search_suggestions`
 - Competitor monitoring: `tiktok.get.video`, `tiktok.get.user`, `tiktok.search.ads`, `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.search.users`, `tiktok.list.user_videos`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.list.user_reposts`, `tiktok.list.user_playlists`, `tiktok.list.playlist_videos`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.live.users.get`, `tiktok.live.rooms.products.list`, `tiktok.get.ad`, `tiktok.metrics.video`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`
 - Word of mouth: `tiktok.list.video_comments`, `tiktok.list.shop_product_reviews`, `tiktok.list.comment_replies`, `tiktok.list.video_comment_keywords`
-- Creator discovery: `tiktok.get.user`, `tiktok.search.users`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.get.shop_creator`, `tiktok.live.streamers.trending`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`, `tiktok.list.recommended_lives`
+- Creator discovery: `tiktok.get.user`, `tiktok.search.users`, `tiktok.search.live_rooms`, `tiktok.related.users`, `tiktok.get.shop_creator`, `tiktok.live.streamers.trending`, `tiktok.get.video_fake_views`, `tiktok.history.user_milestones`, `tiktok.list.recommended_lives`, `tiktok.get.user_audience`
 - Ad intelligence: `tiktok.search.ads`, `tiktok.search.creative_center_ads`, `tiktok.get.creative_center_ad`, `tiktok.get.ad`, `tiktok.trending.creative_center_videos`, `tiktok.metrics.creative_center_ad`
 - Product research: `tiktok.search.shop_products`, `tiktok.get.shop_product`, `tiktok.list.shop_product_reviews`, `tiktok.list.shop_seller_products`, `tiktok.resolve.shop_seller`, `tiktok.get.shop_creator`, `tiktok.live.rooms.products.list`, `tiktok.shop.products.trending`, `tiktok.shop.categories.list`, `tiktok.shop.categories.products.list`, `tiktok.list.shop_search_suggestions`
 - Transcripts: `tiktok.get.video_transcript`, `tiktok.videos.asr.get`

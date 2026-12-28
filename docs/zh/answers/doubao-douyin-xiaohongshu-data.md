@@ -4,7 +4,7 @@
 
 > 豆包能展示抖音搜索结果、能总结你正打开的网页，但官方说明里没有成批读评论和小红书笔记的功能。在豆包工作里加一个自定义连接器，它就能自己搜视频、读评论、看热榜。步骤和费用。
 
-**简短回答：**豆包自己能展示抖音搜索结果、总结你正在看的那一页，但官方说明里没有成批读取评论或小红书笔记的功能。在豆包工作里新建一个自定义连接器，填上 okdata 的 https://api.okdata.online/mcp 和你的 key，它就能自己搜抖音视频（每页 $0.022）、读抖音评论（每页 $0.0025）、搜小红书笔记（每页 $0.045）。把一个产品本周十条热门抖音视频的评论读一遍，再加五篇小红书笔记的评论，合计约 $0.956。
+**简短回答：**豆包自己能展示抖音搜索结果、总结你正在看的那一页，但官方说明里没有成批读取评论或小红书笔记的功能。在豆包工作里新建一个自定义连接器，填上 okdata 的 https://api.okdata.online/mcp 和你的 key，它就能自己搜抖音视频（每页 $0.022）、读抖音评论（每页 $0.0025）、搜小红书笔记（每页 $0.045）。把一个产品本周十条热门抖音视频的评论读一遍，再加五篇小红书笔记的评论，合计约 $1.181。
 
 做电商运营的人，豆包基本一直开着。周一例会前想知道自家空气炸锅这周在抖音上被骂什么，直接问豆包，它会给一段挺像样的总结。可你不知道它看了哪几条视频、哪几百条评论，数也对不上。想让它照着真实评论说话，就得把评论交到它手上。
 
@@ -49,8 +49,8 @@
 | [抖音搜索](/zh/apis/douyin/videos/search/)产品名，按最新排序翻 3 页，每页约 7 条 | 3 | $0.066 |
 | 10 条视频各读 5 页[抖音评论](/zh/apis/douyin/videos/comments/list/)，每页约 20 条 | 50 | $0.125 |
 | [小红书搜](/zh/apis/xiaohongshu/notes/search/)同一产品，按最热翻 2 页 | 2 | $0.09 |
-| 点赞最高的 5 篇笔记各读 3 页[笔记评论](/zh/apis/xiaohongshu/notes/comments/list/)，每页约 10 条 | 15 | $0.675 |
-| 合计 | 70 | $0.956 |
+| 点赞最高的 5 篇笔记各读 3 页[笔记评论](/zh/apis/xiaohongshu/notes/comments/list/)，每页约 10 条 | 15 | $0.90 |
+| 合计 | 70 | $1.181 |
 
 想顺便看热榜：[抖音热搜](/zh/apis/douyin/trends/list/)每次 $0.0025，[小红书热点话题](/zh/apis/xiaohongshu/trends/list/)每次 $0.035。
 
@@ -114,7 +114,7 @@ print(len(top), "条视频，", len(lines), "条本周评论，已存 comments.t
 - [抖音视频搜索](https://okdata.online/zh/apis/douyin/videos/search/) `douyin.videos.search`：$0.022/次 · 每页约 7 条视频
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`：$0.045/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [抖音热搜榜](https://okdata.online/zh/apis/douyin/trends/list/) `douyin.trends.list`：$0.0025/次 · 每页约 50 条榜单
 
 ## 更多抖音内容
@@ -131,8 +131,8 @@ print(len(top), "条视频，", len(lines), "条本周评论，已存 comments.t
 - [千问里怎么拿到抖音、小红书、公众号的数据？](https://okdata.online/zh/answers/qwen-douyin-xiaohongshu-data/)
 - [腾讯元宝能读抖音、小红书的数据吗？](https://okdata.online/zh/answers/yuanbao-douyin-xiaohongshu-data/)
 - [怎么用大模型从抖音、小红书评论里提炼用户痛点？](https://okdata.online/zh/answers/llm-comment-pain-points-douyin-xiaohongshu/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
-- [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 
 ## 资料来源
 

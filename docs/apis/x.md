@@ -10,7 +10,7 @@ Canonical page: https://okdata.online/apis/x/
 |---|---|---|---|
 | [X post detail](https://okdata.online/apis/x/posts/get/) | `x.get.post` | Post | $0.0025 per call |
 | [X post search](https://okdata.online/apis/x/posts/search/) | `x.search.posts` | Post[] | $0.006 per call · about 20 posts per page |
-| [X account profile](https://okdata.online/apis/x/users/get/) | `x.get.user` | Account | $0.0025 per account · at most $0.25 per call |
+| [X account profile](https://okdata.online/apis/x/users/get/) | `x.get.user` | Account | $0.0035 per account · at most $0.35 per call |
 | [X account posts](https://okdata.online/apis/x/users/posts/list/) | `x.list.user_posts` | Post[] | $0.0025 per call · about 20 posts per page |
 | [X post replies](https://okdata.online/apis/x/posts/replies/list/) | `x.list.post_replies` | Post[] | $0.0035 per call · about 35 posts per page |
 | [X post quotes](https://okdata.online/apis/x/posts/quotes/list/) | `x.list.post_quotes` | Post[] | $0.00033 per post · at most $0.0066 per call |

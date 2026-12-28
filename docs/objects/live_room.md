@@ -55,6 +55,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [TikTok account LIVE status](https://okdata.online/apis/tiktok/live/users/get/) (`tiktok.live.users.get`): $0.0025 per call
 - [Twitch streamer live status](https://okdata.online/apis/twitch/live/users/get/) (`twitch.live.users.get`): $0.005 per call
 - [WeChat Channels live room](https://okdata.online/apis/wechat_channels/live/rooms/get/) (`wechat_channels.live.rooms.get`): $0.022 per call
+- [Douyin live search](https://okdata.online/apis/douyin/live/rooms/search/) (`douyin.live.rooms.search`): $0.075 per call · about 10 results per page
 - [Pinduoduo live rooms](https://okdata.online/apis/pinduoduo/live/rooms/list/) (`pinduoduo.list.live_rooms`): $0.06 per call · about 16 results per page
 - [TikTok LIVE rooms by category](https://okdata.online/apis/tiktok/live/rooms/recommended/) (`tiktok.list.recommended_lives`): $0.0025 per call · about 12 results per page
 - [Twitch live streams in a category](https://okdata.online/apis/twitch/categories/streams/list/) (`twitch.list.category_streams`): $0.0035 per call · about 10 results per page
@@ -65,3 +66,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [A YouTube game's live streams](https://okdata.online/apis/youtube/games/lives/list/) (`youtube.list.game_lives`): $0.06 per call · about 50 results per page
 - [Douyu live rooms in a category](https://okdata.online/apis/douyu/categories/rooms/list/) (`douyu.list.category_rooms`): $0.19 per call · about 100 results per page
 - [Douyu live room](https://okdata.online/apis/douyu/live/rooms/get/) (`douyu.get.live_room`): $0.0025 per call
+- [Bilibili live rooms now](https://okdata.online/apis/bilibili/live/rooms/list/) (`bilibili.list.live_rooms`): $0.028 per call · about 30 results per page
+- [Weibo live rooms now](https://okdata.online/apis/weibo/live/rooms/list/) (`weibo.list.live_rooms`): $0.06 per call · about 50 results per page
+- [Weibo live room](https://okdata.online/apis/weibo/live/rooms/get/) (`weibo.get.live_room`): $0.035 per call

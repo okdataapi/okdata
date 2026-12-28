@@ -56,7 +56,7 @@ Search Console 从 2026 年 8 月 31 日起给所有网站开放了「生成式 
 - `organic`：回答引用或链接的网页，按回答里的顺序，有 `title`、`url` 和 `source`；
 - `ext`：回答时间、提问的国家，ChatGPT 这次有没有联网搜索（`web_search_triggered`），Gemini 用的是哪个模型（`model`）。
 
-这次实测，Perplexity 不到 1 分钟就回答了，AI 概览 1 到 2 分钟，Copilot、Gemini 和 AI 模式两三分钟，ChatGPT 约 5 分钟，客户端超时建议设成 300 秒。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不会重新提问。Google 只在部分搜索上展示 AI 概览，这次搜索没有概览时返回 `not_found`。
+这次实测，Perplexity 不到 1 分钟就回答了，AI 概览 1 到 2 分钟，Copilot、Gemini 和 AI 模式两三分钟，ChatGPT 约 5 分钟，客户端超时建议设成 360 秒。没等到回答时，15 分钟内用同样的参数再调一次，会接着取这个回答，不会重新提问。Google 只在部分搜索上展示 AI 概览，这次搜索没有概览时返回 `not_found`。
 
 ## 怎么判断「被提到」
 
@@ -91,7 +91,7 @@ def answer(engine, question):
         params["country"] = COUNTRY
     for _ in range(3):
         try:
-            r = requests.get("https://api.okdata.online" + ENGINES[engine], params=params, timeout=300,
+            r = requests.get("https://api.okdata.online" + ENGINES[engine], params=params, timeout=360,
                              headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"})
         except requests.Timeout:
             continue                          # 同样的参数再调一次，会接着取没等到的回答

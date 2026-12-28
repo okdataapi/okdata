@@ -15,7 +15,7 @@ Reading both through one API gets around that. Search a name, get every result b
 | Step | Endpoint | Price |
 |---|---|---|
 | Newest or most popular RedNote notes for a name, 20 a page | [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) | $0.045 |
-| What students ask under one note | [note comments](/apis/xiaohongshu/notes/comments/list/) | $0.045 |
+| What students ask under one note | [note comments](/apis/xiaohongshu/notes/comments/list/) | $0.06 |
 | One note in full, with its images | [note details](/apis/xiaohongshu/notes/get/) | $0.045 |
 | Zhihu answers and articles, by relevance, newest or most upvoted | [Zhihu search](/apis/zhihu/posts/search/) | $0.0025 |
 | Every answer to one Zhihu question | [question answers](/apis/zhihu/questions/answers/list/) | $0.0025 |
@@ -61,7 +61,7 @@ A new key comes with $0.20 of trial credit to try it.
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
 - [Zhihu search](https://okdata.online/apis/zhihu/posts/search/) `zhihu.posts.search`: $0.0025 per call · about 20 posts per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`: $0.045 per call
 - [Zhihu question answers](https://okdata.online/apis/zhihu/questions/answers/list/) `zhihu.questions.answers.list`: $0.0025 per call · about 20 posts per page
 
@@ -72,15 +72,15 @@ A new key comes with $0.20 of trial credit to try it.
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
 - [How much does a Xiaohongshu (RedNote) note search API cost, per 1,000 notes and comments?](https://okdata.online/answers/xiaohongshu-note-search-api-price/)
 - [Is there a Xiaohongshu MCP server that doesn't need a QR code login?](https://okdata.online/answers/xiaohongshu-mcp-qr-login-expires/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
-- [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

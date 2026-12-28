@@ -172,3 +172,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Lemon8 post detail](https://okdata.online/apis/lemon8/posts/get/): $0.0025 per call
 - [Lemon8 post comments](https://okdata.online/apis/lemon8/posts/comments/list/): $0.005 per call · about 20 comments per page
 - [Lemon8 topic](https://okdata.online/apis/lemon8/topics/get/): $0.0025 per call
+- [Lemon8 account](https://okdata.online/apis/lemon8/users/get/): $0.0025 per call

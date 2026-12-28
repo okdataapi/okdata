@@ -48,6 +48,7 @@
 - [如何通过接口获取 1688 商品的阶梯批发价、起批量和运费？](https://okdata.online/zh/answers/1688-tiered-price-moq-shipping-fee/)
 - [同一商品，1688 比速卖通便宜多少？如何用接口核实？](https://okdata.online/zh/answers/aliexpress-vs-1688-price-gap/)
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
+- [1688 热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/1688/)
 
 ## 资料来源
 

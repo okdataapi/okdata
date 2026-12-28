@@ -43,6 +43,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Maoyan cinemas in a city](https://okdata.online/apis/maoyan/cinemas/list/) (`maoyan.list.cinemas`): $0.06 per call · about 100 results per page
 - [Maoyan cinema showtimes and prices](https://okdata.online/apis/maoyan/cinemas/get/) (`maoyan.get.cinema`): $0.035 per call
 - [Dianping shop details](https://okdata.online/apis/dianping/shops/get/) (`dianping.get.shop`): $0.007 per call
+- [Dianping shop search by name](https://okdata.online/apis/dianping/shops/search/) (`dianping.search.shops`): $0.06 per call · about 5 results per page
 - [Dianping Must-Eat List](https://okdata.online/apis/dianping/must_eat/shops/list/) (`dianping.list.must_eat_shops`): $0.06 per call · about 157 results per page
 - [Dianping Must-Play List](https://okdata.online/apis/dianping/must_play/places/list/) (`dianping.list.must_play_places`): $0.06 per call · about 101 results per page
 - [Dianping Must-Stay List](https://okdata.online/apis/dianping/must_stay/hotels/list/) (`dianping.list.must_stay_hotels`): $0.06 per call · about 47 results per page
@@ -59,3 +60,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Expedia hotel details](https://okdata.online/apis/expedia/hotels/get/) (`expedia.get.hotel`): $0.0035 per call
 - [Baidu Maps place search](https://okdata.online/apis/baidu/maps/places/search/) (`baidu.search.map_places`): $0.012 per call · about 10 results per page
 - [Baidu Maps place details](https://okdata.online/apis/baidu/maps/places/get/) (`baidu.get.map_place`): $0.022 per call
+- [Agoda hotel search](https://okdata.online/apis/agoda/hotels/search/) (`agoda.search.hotels`): $0.0025 per call · about 20 results per page

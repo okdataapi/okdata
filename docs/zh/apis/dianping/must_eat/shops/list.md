@@ -205,6 +205,7 @@ console.log('cost: $' + body.meta.billing.amount);
 ## 大众点评的其他接口
 
 - [大众点评店铺详情](https://okdata.online/zh/apis/dianping/shops/get/)：$0.007/次
+- [大众点评按店名找店铺](https://okdata.online/zh/apis/dianping/shops/search/)：$0.06/次 · 每页约 5 条结果
 - [大众点评探店笔记](https://okdata.online/zh/apis/dianping/notes/get/)：$0.035/次
 - [大众点评必吃榜城市](https://okdata.online/zh/apis/dianping/must_eat/cities/list/)：$0.007/次 · 每页约 264 条结果
 - [大众点评必玩榜](https://okdata.online/zh/apis/dianping/must_play/places/list/)：$0.06/次 · 每页约 101 条结果

@@ -56,6 +56,7 @@ python3 monitor.py --keyword "拍立得 mini12" --keyword "Labubu" --platforms t
 - [淘宝天猫的商品近 30 天到底卖了多少件，怎么查？](https://okdata.online/zh/answers/taobao-product-sales-last-30-days/)
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
 - [商品搜索接口](https://okdata.online/zh/roles/products-search/)
+- [闲鱼热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/xianyu/)
 
 ## 资料来源
 

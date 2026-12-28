@@ -13,7 +13,7 @@ Live selling is a large share of e-commerce in China, and much of it happens on 
 1. **A room.** [Douyin live room](/apis/douyin/live/rooms/get/) takes the room number or a `live.douyin.com/…` link; the number is the digits in that link and stays the same from one stream to the next. It returns `status` (`live` or `offline`), title, host, start time, and under `metrics`: `viewers` (watching now), `total_viewers` (since the stream started), `likes` and `products` (items in the shopping bag).
 2. **By account.** With only the streamer's profile link or sec_uid (the account ID starting `MS4wLjAB`), use [Douyin account live status](/apis/douyin/live/users/get/). When live it returns the room number, title, start time and the two viewer counts; for likes and products, look the room number up with the room call.
 3. **Boards.** [Douyin live streamer boards](/apis/douyin/live/streamers/trending/) are the boards Xingtu (巨量星图, Douyin's creator marketplace) publishes. `board` defaults to `sales` (live selling); `category` picks one of 10 product categories such as apparel, beauty or snacks; `period` is `day`, `week` or `month`. Each answer holds 100 streamers with rank, name, followers, category, a sales band in `gmv`, the number of products sold and the Xingtu creator ID.
-4. **A streamer's recent record, if needed.** [Douyin streamer live figures](/apis/douyin/live/streamers/metrics/) takes the Xingtu creator ID from a board and returns the last 30 or 90 days: the number of sessions and, per session on average, views, people who watched, people watching at once (average and peak), seconds a viewer stayed and engagement; for live sellers also bands for sales, GPM and average price, and the number of products. $0.045 a call.
+4. **A streamer's recent record, if needed.** [Douyin streamer live figures](/apis/douyin/live/streamers/metrics/) takes the Xingtu creator ID from a board and returns the last 30 or 90 days: the number of sessions and, per session on average, views, people who watched, people watching at once (average and peak), seconds a viewer stayed and engagement; for live sellers also bands for sales, GPM and average price, and the number of products. $0.06 a call.
 
 ## A real run
 
@@ -49,7 +49,7 @@ On December 22, 2026 we passed the Xingtu ID of that day's number one on the def
 | One room, once | 1 | $0.0025 |
 | 20 rooms every 10 minutes through a 4-hour stream | 480 | $1.20 |
 | Daily boards for 10 categories | 10 | $0.07 |
-| One board, then 30-day figures for the top 10 | 11 | $0.457 |
+| One board, then 30-day figures for the top 10 | 11 | $0.607 |
 
 The room call already tells you whether a stream is on. Check every half hour and only poll often once the room is live; that costs far less than polling all day.
 
@@ -74,7 +74,7 @@ The room call already tells you whether a stream is on. Check every half hour an
 - [Douyin live room](https://okdata.online/apis/douyin/live/rooms/get/) `douyin.live.rooms.get`: $0.0025 per call
 - [Douyin account live status](https://okdata.online/apis/douyin/live/users/get/) `douyin.live.users.get`: $0.005 per call
 - [Douyin live streamer boards](https://okdata.online/apis/douyin/live/streamers/trending/) `douyin.live.streamers.trending`: $0.007 per call · about 100 results per page
-- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/) `douyin.live.streamers.metrics`: $0.045 per call
+- [Douyin streamer live figures](https://okdata.online/apis/douyin/live/streamers/metrics/) `douyin.live.streamers.metrics`: $0.06 per call
 
 ## More about Douyin
 
@@ -82,16 +82,16 @@ The room call already tells you whether a stream is on. Check every half hour an
 - [Douyin API in Python: videos, profiles and comments (2026)](https://okdata.online/guides/douyin-api-python/)
 - [How to export Douyin video comments in bulk](https://okdata.online/guides/douyin-video-comments/)
 - [How to find Douyin Xingtu creators and get their rate cards](https://okdata.online/guides/douyin-xingtu-creator-rates/)
+- [Is there one API to monitor competitors on Douyin, RedNote and Bilibili?](https://okdata.online/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 - [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
 - [How do I get Douyin and Xiaohongshu data into a Coze or Dify workflow without cookies?](https://okdata.online/answers/coze-dify-douyin-xiaohongshu-data/)
 - [How do I build a bot that posts an AI summary of China's hot search lists every morning?](https://okdata.online/answers/ai-hot-search-digest-bot/)
-- [Is there one API for Chinese hot lists: Weibo, Bilibili, Douyin and Xiaohongshu?](https://okdata.online/answers/china-hot-lists-one-api/)
-- [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/x-user-id-vs-handle/
 
 > An X user ID never changes; a handle can. Why to key accounts on the numeric ID, keep the handle as a label, and how to detect and repair a renamed account.
 
-**Short answer: **Store the numeric user ID as the key and the @handle as a label. Handles are unique but can change; the ID does not. okdata X account profile looks accounts up by handle and returns the ID, for $0.0025, so keep both and check that the ID still matches on every refresh.
+**Short answer: **Store the numeric user ID as the key and the @handle as a label. Handles are unique but can change; the ID does not. okdata X account profile looks accounts up by handle and returns the ID, for $0.0035, so keep both and check that the ID still matches on every refresh.
 
 Every X account has two identifiers. The user ID is a number such as `2244994945` that X assigns once and never changes. The handle, the @name in the profile URL, is what people type and share, and the owner can change it whenever they like. X's own data dictionary describes usernames as "unique but subject to change". A tracker keyed on handles breaks quietly the day a brand rebrands.
 
@@ -31,8 +31,8 @@ When a handle goes stale, two things can happen. The lookup returns `not_found`,
 
 | Job | Calls | Cost |
 |---|---|---|
-| Resolve one handle to its ID | 1 | $0.0025 |
-| Refresh 300 tracked accounts | 300 | $0.75 |
+| Resolve one handle to its ID | 1 | $0.0035 |
+| Refresh 300 tracked accounts | 300 | $1.05 |
 | Repair a renamed account via a known post | 1 | $0.0025 |
 
 ## Example
@@ -67,7 +67,7 @@ For follower counts across a list of accounts, see [getting a Twitter account's 
 
 ## Endpoints used
 
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 - [X account posts](https://okdata.online/apis/x/users/posts/list/) `x.users.posts.list`: $0.0025 per call · about 20 posts per page
 - [X post detail](https://okdata.online/apis/x/posts/get/) `x.posts.get`: $0.0025 per call
 

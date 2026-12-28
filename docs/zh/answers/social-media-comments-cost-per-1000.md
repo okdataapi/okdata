@@ -4,9 +4,9 @@
 
 > 采集抖音、小红书、B站和 TikTok、YouTube、Instagram、X、Reddit 各 1,000 条评论要多少钱：官方接口的价格或限制，按次单价和实测每页条数，附一段刚好停在 1,000 条的脚本。
 
-**简短回答：**在 okdata 上，1000 条 TikTok 评论 $0.05，抖音 $0.125，B站 $0.125，YouTube $0.125，小红书 $4.50。计费按页走，不按条，所以每页条数和单价一样重要：TikTok 一页约 50 条、$0.0025，小红书一页约 10 条、$0.045。
+**简短回答：**在 okdata 上，1000 条 TikTok 评论 $0.05，抖音 $0.125，B站 $0.125，YouTube $0.125，小红书 $6.00。计费按页走，不按条，所以每页条数和单价一样重要：TikTok 一页约 50 条、$0.0025，小红书一页约 10 条、$0.06。
 
-想看清用户怎么评价一款新品，1000 条评论差不多是个起步量：反复出现的槽点、没人回答的问题、买家自己的说法，到这个量级基本都能看出来。用 okdata 采这 1000 条，TikTok 是 $0.05，小红书是 $4.50，其他平台各有不同。
+想看清用户怎么评价一款新品，1000 条评论差不多是个起步量：反复出现的槽点、没人回答的问题、买家自己的说法，到这个量级基本都能看出来。用 okdata 采这 1000 条，TikTok 是 $0.05，小红书是 $6.00，其他平台各有不同。
 
 ## 每 1000 条评论的价格
 
@@ -15,7 +15,7 @@
 | 平台和接口 | 官方接口 | okdata 每次调用 | 每次返回条数（实测） | okdata 每 1,000 条 |
 |---|---|---|---|---|
 | 抖音：[视频评论](/zh/apis/douyin/videos/comments/list/) | 只能拿授权给你的账号的数据，且不允许做数据服务 | $0.0025 | 20 | $0.125 |
-| 小红书：[笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | 没有对外的评论接口 | $0.045 | 10 | $4.50 |
+| 小红书：[笔记评论](/zh/apis/xiaohongshu/notes/comments/list/) | 没有对外的评论接口 | $0.06 | 10 | $6.00 |
 | B站：[视频评论](/zh/apis/bilibili/videos/comments/list/) | 本页未核对 | $0.0025 | 20 | $0.125 |
 | TikTok：[视频评论](/zh/apis/tiktok/videos/comments/list/) | 只有 Research API，仅限获批的非营利研究者（每次最多 100 条，每天 1,000 次），不对商业用途开放 | $0.0025 | 50 | $0.05 |
 | YouTube：[视频评论](/zh/apis/youtube/videos/comments/list/) | 配额内免费：每次调用扣 1 个单位，最多 100 条评论串，每天 10,000 单位 | $0.0025 | 20 | $0.125 |
@@ -72,7 +72,7 @@ def collect(video_id, target=1000):
 ## 用到的接口
 
 - [抖音视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`：$0.06/次 · 每页约 10 条评论
 - [B站视频评论](https://okdata.online/zh/apis/bilibili/videos/comments/list/) `bilibili.videos.comments.list`：$0.0025/次 · 每页约 20 条评论
 - [TikTok 视频评论](https://okdata.online/zh/apis/tiktok/videos/comments/list/) `tiktok.videos.comments.list`：$0.0025/次 · 每页约 50 条评论
 - [YouTube 视频评论](https://okdata.online/zh/apis/youtube/videos/comments/list/) `youtube.videos.comments.list`：$0.0025/次 · 每页约 20 条评论

@@ -206,3 +206,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 
 - [Youku video details](https://okdata.online/apis/youku/videos/get/): $0.035 per call
 - [Youku creator account](https://okdata.online/apis/youku/users/get/): $0.035 per call
+- [Youku search suggestions](https://okdata.online/apis/youku/keywords/related/): $0.007 per call · about 20 results per page

@@ -28,7 +28,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) (`wechat_mp.search.accounts`): $0.064 per account · at most $0.64 per call
 - [Weibo account profile](https://okdata.online/apis/weibo/users/get/) (`weibo.get.user`): $0.0025 per call
 - [TikTok account profile](https://okdata.online/apis/tiktok/users/get/) (`tiktok.get.user`): $0.0025 per call
-- [X account profile](https://okdata.online/apis/x/users/get/) (`x.get.user`): $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) (`x.get.user`): $0.0035 per account · at most $0.35 per call
 - [Instagram account profile](https://okdata.online/apis/instagram/users/get/) (`instagram.get.user`): $0.005 per call
 - [Instagram account search](https://okdata.online/apis/instagram/users/search/) (`instagram.search.users`): $0.0025 per call · about 20 accounts per page
 - [Reddit community profile](https://okdata.online/apis/reddit/subreddits/get/) (`reddit.get.subreddit`): $0.0025 per call
@@ -107,3 +107,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Eventbrite organizer profile](https://okdata.online/apis/eventbrite/organizers/get/) (`eventbrite.get.organizer`): $0.005 per call
 - [NetEase Cloud Music popular artists](https://okdata.online/apis/netease_music/artists/trending/) (`netease_music.trending.artists`): $0.06 per call · about 20 accounts per page
 - [NetEase Cloud Music artist chart](https://okdata.online/apis/netease_music/artists/chart/list/) (`netease_music.list.artist_chart`): $0.06 per call · about 100 accounts per page
+- [Pipixia creator profile](https://okdata.online/apis/pipixia/users/get/) (`pipixia.get.user`): $0.0025 per call
+- [Lemon8 account](https://okdata.online/apis/lemon8/users/get/) (`lemon8.get.user`): $0.0025 per call

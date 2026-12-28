@@ -32,7 +32,7 @@ Facts come from each platform's own pages, read on 2026-11-12. The TikTok page d
 | YouTube | YouTube Data API v3 | A Google Cloud project; some methods need OAuth | Search and video details yes; caption download only for videos you have permission to edit | By default 100 search.list calls a day, 100 uploads and 10,000 units for all other methods; a caption download costs 200 units | [YouTube video search](https://okdata.online/apis/youtube/videos/search/): $0.005 a page, billed per call rather than from a daily quota; transcripts of public videos with captions |
 | TikTok | Research API | Approved researchers: academic institutions in the U.S., EEA, UK, Canada or Switzerland, not-for-profit research bodies in the EU, and Brazilian groups studying youth safety; independent of commercial interests | Public accounts and content, under the research terms | An application with a research proposal, ethics review and funding disclosure; an answer typically within 4 weeks; price not stated on the page | [TikTok video search](https://okdata.online/apis/tiktok/videos/search/): $0.0025 a page of about 30 |
 | Douyin | Douyin Open Platform | Apps that apply for each capability; user data needs that user's authorisation | Fan lists and fan data of users who authorised your app (fan list up to 5,000); a video search API (scope `aweme.dy.video_search`) for apps granted that capability | Per-capability approval; the search doc lists errors for an app without the capability and for used-up quota | [Douyin video search](https://okdata.online/apis/douyin/videos/search/): $0.022 a page of about 7 |
-| WeChat Official Accounts | Official Account API | The account itself (access token from its AppID and AppSecret, called from a whitelisted server IP) or a third-party platform it authorised | Only the calling account's own published articles, 1 to 20 a call | Token valid for 7,200 seconds; price not stated on the pages read | [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/): any public account by its `gh_` ID, $0.022 for the 10 newest |
+| WeChat Official Accounts | Official Account API | The account itself (access token from its AppID and AppSecret, called from a whitelisted server IP) or a third-party platform it authorised | Only the calling account's own published articles, 1 to 20 a call | Token valid for 7,200 seconds; price not stated on the pages read | [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/): any public account by its `gh_` ID, $0.028 for the 10 newest |
 
 ## Where okdata differs
 
@@ -96,7 +96,7 @@ Quotas, prices and access rules from each platform's own docs, read on 18 Decemb
 - [YouTube video search](https://okdata.online/apis/youtube/videos/search/) `youtube.search.videos`: $0.005 per call · about 20 videos per page
 - [TikTok video search](https://okdata.online/apis/tiktok/videos/search/) `tiktok.search.videos`: $0.0025 per call · about 30 videos per page
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.search.videos`: $0.022 per call · about 7 videos per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.028 per call · about 10 articles per page
 
 ## More about X (Twitter)
 
@@ -128,6 +128,7 @@ Quotas, prices and access rules from each platform's own docs, read on 18 Decemb
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)

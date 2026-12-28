@@ -1,10 +1,10 @@
 # 1688 API
 
-> 批发货源：商品、阶梯价、供应商和采购商评价。
+> 批发货源：商品、阶梯价、供应商、采购商评价、热搜词和搜索联想词。
 
 网页版：https://okdata.online/zh/apis/alibaba_1688/
 
-44 个接口，每次 $0.0035 到 $0.06。地区：中国大陆。不需要1688账号或 Cookie。
+46 个接口，每次 $0.0035 到 $0.06。地区：中国大陆。不需要1688账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -52,9 +52,12 @@
 | [1688 商品评价概览](https://okdata.online/zh/apis/alibaba_1688/products/review_summary/get/) | `alibaba_1688.get.product_review_summary` | ReviewSummary | $0.0035/次 |
 | [1688 定制货盘类目](https://okdata.online/zh/apis/alibaba_1688/custom/categories/list/) | `alibaba_1688.list.custom_made_categories` | ProductCategory[] | $0.007/次 · 每页约 48 条结果 |
 | [1688 定制货盘](https://okdata.online/zh/apis/alibaba_1688/custom/products/list/) | `alibaba_1688.list.custom_made_products` | Product[] | $0.009/次 · 每页约 20 个商品 |
+| [1688 热搜词](https://okdata.online/zh/apis/alibaba_1688/trends/list/) | `alibaba_1688.list.trends` | Trend[] | $0.007/次 · 每页约 10 条榜单 |
+| [1688 搜索联想词](https://okdata.online/zh/apis/alibaba_1688/suggestions/list/) | `alibaba_1688.list.search_suggestions` | Trend[] | $0.012/次 · 每页约 14 条榜单 |
 
 ## 适合做什么
 
-- 选品定价: `alibaba_1688.products.search`, `alibaba_1688.products.get`, `alibaba_1688.products.reviews.list`, `alibaba_1688.shops.products.list`, `alibaba_1688.products.search_by_image`, `alibaba_1688.cross_border.products.search`, `alibaba_1688.cross_border.products.search_by_image`, `alibaba_1688.factories.search`, `alibaba_1688.categories.list`, `alibaba_1688.categories.products.list`, `alibaba_1688.shops.get`, `alibaba_1688.products.shipping.get`, `alibaba_1688.images.upload`, `alibaba_1688.products.detail_images.get`, `alibaba_1688.list.shop_rankings`, `alibaba_1688.list.shop_ranking_categories`, `alibaba_1688.search.dropship_products`, `alibaba_1688.list.cross_border_products`, `alibaba_1688.list.cross_border_recommendations`, `alibaba_1688.list.dropship_filters`, `alibaba_1688.list.dropship_categories`, `alibaba_1688.search.wholesale_products`, `alibaba_1688.list.mall_categories`, `alibaba_1688.list.mall_products`, `alibaba_1688.list.expert_choice_categories`, `alibaba_1688.list.expert_choice_products`, `alibaba_1688.list.strict_selection_categories`, `alibaba_1688.list.strict_selection_products`, `alibaba_1688.list.sample_offers`, `alibaba_1688.get.factory`, `alibaba_1688.list.factory_reviews`, `alibaba_1688.list.gold_factories`, `alibaba_1688.list.gold_factory_categories`, `alibaba_1688.list.factory_rankings`, `alibaba_1688.list.factory_ranking_categories`, `alibaba_1688.list.recommended_factories`, `alibaba_1688.list.factory_filters`, `alibaba_1688.related.factories`, `alibaba_1688.list.must_buy_shops`, `alibaba_1688.list.must_buy_shop_categories`, `alibaba_1688.get.product_review_summary`, `alibaba_1688.list.custom_made_categories`, `alibaba_1688.list.custom_made_products`
+- 选品定价: `alibaba_1688.products.search`, `alibaba_1688.products.get`, `alibaba_1688.products.reviews.list`, `alibaba_1688.shops.products.list`, `alibaba_1688.products.search_by_image`, `alibaba_1688.cross_border.products.search`, `alibaba_1688.cross_border.products.search_by_image`, `alibaba_1688.factories.search`, `alibaba_1688.categories.list`, `alibaba_1688.categories.products.list`, `alibaba_1688.shops.get`, `alibaba_1688.products.shipping.get`, `alibaba_1688.images.upload`, `alibaba_1688.products.detail_images.get`, `alibaba_1688.list.shop_rankings`, `alibaba_1688.list.shop_ranking_categories`, `alibaba_1688.search.dropship_products`, `alibaba_1688.list.cross_border_products`, `alibaba_1688.list.cross_border_recommendations`, `alibaba_1688.list.dropship_filters`, `alibaba_1688.list.dropship_categories`, `alibaba_1688.search.wholesale_products`, `alibaba_1688.list.mall_categories`, `alibaba_1688.list.mall_products`, `alibaba_1688.list.expert_choice_categories`, `alibaba_1688.list.expert_choice_products`, `alibaba_1688.list.strict_selection_categories`, `alibaba_1688.list.strict_selection_products`, `alibaba_1688.list.sample_offers`, `alibaba_1688.get.factory`, `alibaba_1688.list.factory_reviews`, `alibaba_1688.list.gold_factories`, `alibaba_1688.list.gold_factory_categories`, `alibaba_1688.list.factory_rankings`, `alibaba_1688.list.factory_ranking_categories`, `alibaba_1688.list.recommended_factories`, `alibaba_1688.list.factory_filters`, `alibaba_1688.related.factories`, `alibaba_1688.list.must_buy_shops`, `alibaba_1688.list.must_buy_shop_categories`, `alibaba_1688.get.product_review_summary`, `alibaba_1688.list.custom_made_categories`, `alibaba_1688.list.custom_made_products`, `alibaba_1688.list.trends`, `alibaba_1688.list.search_suggestions`
 - 竞品监控: `alibaba_1688.products.search`, `alibaba_1688.shops.products.list`, `alibaba_1688.shops.get`, `alibaba_1688.shops.categories.list`, `alibaba_1688.list.shop_rankings`, `alibaba_1688.get.factory`, `alibaba_1688.list.gold_factories`, `alibaba_1688.list.factory_rankings`, `alibaba_1688.list.recommended_factories`, `alibaba_1688.related.factories`, `alibaba_1688.list.must_buy_shops`
 - 口碑分析: `alibaba_1688.products.reviews.list`, `alibaba_1688.list.factory_reviews`, `alibaba_1688.get.product_review_summary`
+- 热点研究: `alibaba_1688.list.trends`, `alibaba_1688.list.search_suggestions`

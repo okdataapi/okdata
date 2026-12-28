@@ -87,6 +87,7 @@ Weibo's own advertising platform shows audience demographics for bloggers who ta
 - [How do I export Weibo search results to Excel?](https://okdata.online/answers/weibo-search-export-excel/)
 - [How can I search Weibo posts by keyword without a login cookie?](https://okdata.online/answers/weibo-search-without-cookie/)
 - [How do I get IP location (IP属地) data from Weibo posts and Bilibili comments?](https://okdata.online/answers/weibo-bilibili-ip-location-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 - [Post search API](https://okdata.online/roles/posts-search/)

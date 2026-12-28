@@ -24,18 +24,17 @@ The same shape on every platform. A field a platform does not have is null, and 
 ## Endpoints that return a Review
 
 - [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/) (`tiktok.list.shop_product_reviews`): $0.005 per call · about 20 reviews per page
-- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/) (`xiaohongshu.list.shop_product_reviews`): $0.022 per call · about 12 reviews per page
+- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/) (`xiaohongshu.list.shop_product_reviews`): $0.022 per call · about 20 reviews per page
 - [Amazon product reviews](https://okdata.online/apis/amazon/products/reviews/list/) (`amazon.products.reviews.list`): $0.022 per call · about 10 reviews per page
 - [AliExpress product reviews](https://okdata.online/apis/aliexpress/products/reviews/list/) (`aliexpress.products.reviews.list`): $0.0025 per call · about 20 reviews per page
 - [Taobao product reviews](https://okdata.online/apis/taobao/products/reviews/list/) (`taobao.products.reviews.list`): $0.075 per call · about 20 reviews per page
 - [1688 product reviews](https://okdata.online/apis/alibaba_1688/products/reviews/list/) (`alibaba_1688.products.reviews.list`): $0.035 per call · about 10 reviews per page
 - [Douyin Shop product reviews](https://okdata.online/apis/douyin_shop/products/reviews/list/) (`douyin_shop.products.reviews.list`): $0.06 per call · about 20 reviews per page
 - [1688 factory reviews](https://okdata.online/apis/alibaba_1688/factories/reviews/list/) (`alibaba_1688.list.factory_reviews`): $0.035 per call · about 10 reviews per page
-- [Douban long reviews](https://okdata.online/apis/douban/titles/reviews/list/) (`douban.titles.reviews.list`): $0.035 per call · about 20 reviews per page
 - [Douban review full text](https://okdata.online/apis/douban/reviews/get/) (`douban.reviews.get`): $0.035 per call
-- [Douban short comments](https://okdata.online/apis/douban/titles/comments/list/) (`douban.titles.comments.list`): $0.035 per call · about 20 reviews per page
 - [Hongguo series reviews](https://okdata.online/apis/hongguo/series/reviews/list/) (`hongguo.list.series_reviews`): $0.016 per call · about 20 reviews per page
 - [App Store reviews](https://okdata.online/apis/app_store/apps/reviews/list/) (`app_store.apps.reviews.list`): $0.0025 per call · about 50 reviews per page
+- [Shopee product reviews](https://okdata.online/apis/shopee/products/reviews/list/) (`shopee.products.reviews.list`): $0.035 per call · about 20 reviews per page
 - [Trustpilot reviews](https://okdata.online/apis/trustpilot/companies/reviews/list/) (`trustpilot.companies.reviews.list`): $0.0035 per call · about 20 reviews per page
 - [G2 software reviews](https://okdata.online/apis/g2/products/reviews/list/) (`g2.products.reviews.list`): $0.0035 per call · about 20 reviews per page
 - [Yelp reviews](https://okdata.online/apis/yelp/places/reviews/list/) (`yelp.places.reviews.list`): $0.0035 per call · about 10 reviews per page
@@ -61,3 +60,14 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Expedia hotel reviews](https://okdata.online/apis/expedia/hotels/reviews/list/) (`expedia.list.hotel_reviews`): $0.0035 per call · about 20 reviews per page
 - [Reviews of a Trendyol store's products](https://okdata.online/apis/trendyol/shops/product_reviews/list/) (`trendyol.list.shop_product_reviews`): $0.007 per call · about 20 reviews per page
 - [Bilibili anime reviews](https://okdata.online/apis/bilibili/bangumi/reviews/list/) (`bilibili.list.bangumi_reviews`): $0.005 per call · about 6 reviews per page
+- [JD.com product reviews](https://okdata.online/apis/jd/products/reviews/list/) (`jd.list.product_reviews`): $0.035 per call · about 10 reviews per page
+- [Weidian product reviews](https://okdata.online/apis/weidian/products/reviews/list/) (`weidian.list.product_reviews`): $0.045 per call · about 20 reviews per page
+- [Reviews of a Tokopedia store's products](https://okdata.online/apis/tokopedia/shops/reviews/list/) (`tokopedia.list.shop_reviews`): $0.009 per call · about 20 reviews per page
+- [eBay seller feedback](https://okdata.online/apis/ebay/sellers/reviews/list/) (`ebay.list.seller_reviews`): $0.0025 per call · about 25 reviews per page
+- [Trendyol store service ratings](https://okdata.online/apis/trendyol/shops/reviews/list/) (`trendyol.list.shop_reviews`): $0.007 per call · about 20 reviews per page
+- [Wildberries product reviews](https://okdata.online/apis/wildberries/products/reviews/list/) (`wildberries.list.product_reviews`): $0.012 per call · about 20 reviews per page
+- [Facebook Page reviews](https://okdata.online/apis/facebook/pages/reviews/list/) (`facebook.list.page_reviews`): $0.0035 per call · about 20 reviews per page
+- [Naver place reviews](https://okdata.online/apis/naver/places/reviews/list/) (`naver.list.place_reviews`): $0.0035 per call · about 50 reviews per page
+- [Kuaishou product photo reviews](https://okdata.online/apis/kuaishou/products/reviews/list/) (`kuaishou.list.product_reviews`): $0.035 per call · about 10 reviews per page
+- [Bilibili anime reviews, all of them](https://okdata.online/apis/bilibili/bangumi/reviews/all/list/) (`bilibili.list.all_bangumi_reviews`): $0.022 per call · about 20 reviews per page
+- [Agoda hotel reviews](https://okdata.online/apis/agoda/hotels/reviews/list/) (`agoda.list.hotel_reviews`): $0.0025 per call · about 20 reviews per page

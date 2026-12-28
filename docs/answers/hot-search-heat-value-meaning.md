@@ -83,6 +83,7 @@ To keep a history of any board, see [building a Douyin hot search history](/answ
 - [How long do trending topics stay on China's hot search lists?](https://okdata.online/answers/china-trending-topics-how-long/)
 - [How long do topics stay on Weibo's hot search compared with Xiaohongshu and Douyin?](https://okdata.online/answers/weibo-hot-search-one-day-topics/)
 - [How do I let DeepSeek read today's Weibo and Douyin hot search?](https://okdata.online/answers/deepseek-weibo-douyin-hot-search/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Weibo hot search: today’s list](https://okdata.online/tools/hot-search/weibo/)
 

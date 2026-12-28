@@ -13,7 +13,7 @@ A beauty brand's marketing team lives in ChatGPT. Twice a day someone asks which
 GPT actions call outside APIs described by an OpenAPI schema. okdata publishes one at `https://okdata.online/openapi.json`.
 
 1. In the GPT editor, add an action and import the schema from that URL.
-2. Delete the operations you do not need. Three to five, say [Weibo hot search](/apis/weibo/trends/list/), [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) and [Douyin video search](/apis/douyin/videos/search/), keep the GPT from guessing among 1248.
+2. Delete the operations you do not need. Three to five, say [Weibo hot search](/apis/weibo/trends/list/), [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) and [Douyin video search](/apis/douyin/videos/search/), keep the GPT from guessing among 1395.
 3. Set authentication to API key, type Bearer, and paste your key.
 4. In the instructions, ask for `fields` on every call and a cost estimate before more than five calls.
 
@@ -85,11 +85,11 @@ Some people run an open-source Xiaohongshu MCP server on their own PC and tunnel
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
 - [What should a social media monitoring job cost per month?](https://okdata.online/answers/social-listening-monthly-budget/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
 - [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
 - [What does it cost to pull 1,000 posts from X, TikTok, Weibo or Xiaohongshu through an API?](https://okdata.online/answers/social-media-posts-cost-per-1000/)
-- [How do I get transcripts of Douyin and RedNote videos? (2026)](https://okdata.online/answers/douyin-xiaohongshu-video-to-text/)
-- [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 
 ## Sources
 

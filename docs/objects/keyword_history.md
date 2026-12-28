@@ -33,3 +33,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Pinterest product category trend](https://okdata.online/apis/pinterest/product_categories/history/) (`pinterest.history.product_category`): $0.007 per call
 - [Pinterest related searches' trend](https://okdata.online/apis/pinterest/keywords/related/history/) (`pinterest.history.related_keywords`): $0.0025 per call · about 5 results per page
 - [Google Trends interest over time](https://okdata.online/apis/google/trends/interest/history/) (`google.history.search_interest`): $0.022 per call · about 5 results per page
+- [Weibo topic over time](https://okdata.online/apis/weibo/topics/history/) (`weibo.history.topic`): $0.06 per call
+- [Weibo keyword over time](https://okdata.online/apis/weibo/keywords/history/) (`weibo.history.keyword`): $0.06 per call
+- [A public figure's Weibo AI search index](https://okdata.online/apis/weibo/ai_search/index/history/) (`weibo.history.ai_search_index`): $0.012 per call

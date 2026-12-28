@@ -4,7 +4,7 @@
 
 > YouTube 的三种标识：11 位视频 ID、以 UC 开头的 24 位频道 ID，以及可以修改的 @handle。各自的格式、对应的网址、该存哪个，以及怎么互相换算。
 
-**简短回答：**视频 ID 是 watch?v= 或 youtu.be/ 后面那 11 位码；频道 ID 是以 UC 开头、永不变化的 24 位 ID；@handle 是频道对外的名字，可以改。okdata 的 YouTube 视频详情接口传视频 ID 或任意视频链接，返回的 author.id 是频道 ID，author.username 是 handle，每次 $0.0025。
+**简短回答：**视频 ID 是 watch?v= 或 youtu.be/ 后面那 11 位码；频道 ID 是以 UC 开头、永不变化的 24 位 ID；@handle 是频道对外的名字，可以改。okdata 的 YouTube 视频详情接口传视频 ID 或任意视频链接，返回的 author.id 是频道 ID，author.username 是 handle，每次 $0.005。
 
 YouTube 的链接里混着三种标识，不同工具要的还不一样。视频 ID 指一个视频；频道 ID 永久指向一个频道；handle 是频道的 @名字，由频道主自己起，也可以改。分清楚它们，就不会把会失效的那个存成主键。
 
@@ -33,9 +33,9 @@ YouTube 的链接里混着三种标识，不同工具要的还不一样。视频
 
 | 要做的事 | 调用次数 | 费用 |
 |---|---|---|
-| 视频链接换成视频 ID、频道 ID 和 handle | 1 | $0.0025 |
+| 视频链接换成视频 ID、频道 ID 和 handle | 1 | $0.005 |
 | 通过一页搜索把 handle 换成频道 ID | 1 | $0.005 |
-| 表格里的 200 个视频链接 | 200 | $0.50 |
+| 表格里的 200 个视频链接 | 200 | $1.00 |
 
 ## 示例
 
@@ -63,7 +63,7 @@ curl -G "https://api.okdata.online/v1/youtube/get/video" \
 
 ## 用到的接口
 
-- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.0025/次
+- [YouTube 视频详情](https://okdata.online/zh/apis/youtube/videos/get/) `youtube.videos.get`：$0.005/次
 - [YouTube 视频搜索](https://okdata.online/zh/apis/youtube/videos/search/) `youtube.videos.search`：$0.005/次 · 每页约 20 条视频
 
 ## 更多YouTube内容
@@ -80,6 +80,7 @@ curl -G "https://api.okdata.online/v1/youtube/get/video" \
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)
 - [内容搜索接口](https://okdata.online/zh/roles/posts-search/)
+- [YouTube 热门游戏：今日榜单](https://okdata.online/zh/tools/hot-search/youtube/games/)
 
 ## 资料来源
 

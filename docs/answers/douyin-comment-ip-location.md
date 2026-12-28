@@ -24,7 +24,7 @@ A regional food brand wants to know where the people commenting on its Douyin vi
 |---|---|---|
 | 1,000 comments | 50 | $0.125 |
 | 20 videos × 5 pages | 100 | $0.25 |
-| Same study on 20 Xiaohongshu notes × 5 pages | 100 | $4.50 |
+| Same study on 20 Xiaohongshu notes × 5 pages | 100 | $6.00 |
 
 ## Script
 
@@ -61,7 +61,7 @@ For your own account, Douyin's creator center shows audience region for viewers,
 
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 
 ## More about Douyin
 
@@ -76,9 +76,9 @@ For your own account, Douyin's creator center shows audience region for viewers,
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
 - [How can Doubao read Douyin and Xiaohongshu data?](https://okdata.online/answers/doubao-douyin-xiaohongshu-data/)
 - [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
-- [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 
 ## Sources
 

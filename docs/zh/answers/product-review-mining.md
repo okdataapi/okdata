@@ -12,7 +12,7 @@
 
 1. **挑商品。** [TikTok Shop 商品搜索](/zh/apis/tiktok/shop/products/search/)每次返回 30 个商品，带评价数。留下评价最多的 15 个。
 2. **拉评价。** [TikTok Shop 商品评价](/zh/apis/tiktok/shop/products/reviews/list/)每页 20 条，带星级、内容、购买的款式、晒图，以及是否为已验证购买。每个商品翻 8 页，大约 160 条。
-3. **要看国内就加上小红书。** [小红书商城商品评价](/zh/apis/xiaohongshu/shop/products/reviews/list/)只给第一页，约 12 条。按相关度和按最新各取一次，靠多覆盖几个商品来弥补深度。
+3. **要看国内就加上小红书。** [小红书商城商品评价](/zh/apis/xiaohongshu/shop/products/reviews/list/)只给第一页，约 20 条。按相关度和按最新各取一次，靠多覆盖几个商品来弥补深度。
 
 | 任务 | 调用次数 | 费用 |
 |---|---|---|
@@ -78,7 +78,7 @@ for p in top:
 
 - [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search/) `tiktok.shop.products.search`：$0.005/次 · 每页约 30 个商品
 - [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/) `tiktok.shop.products.reviews.list`：$0.005/次 · 每页约 20 条评价
-- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) `xiaohongshu.shop.products.reviews.list`：$0.022/次 · 每页约 12 条评价
+- [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/) `xiaohongshu.shop.products.reviews.list`：$0.022/次 · 每页约 20 条评价
 
 ## 更多TikTok内容
 

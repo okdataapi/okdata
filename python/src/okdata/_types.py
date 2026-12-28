@@ -73,6 +73,8 @@ class EndpointInfo:
     object: str
     title: str
     paused: bool
+    wait_seconds: Optional[int] = None
+    """Seconds to wait for one call where it can take longer than a minute (AI answers, transcripts); calls wait at least this long unless given their own timeout."""
 
 
 @dataclass(frozen=True)

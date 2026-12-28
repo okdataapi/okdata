@@ -1,6 +1,6 @@
 # 拼多多店铺商品 API
 
-> 某家店铺的热销和在售商品，每页 20 个：标题、链接、拼单价（元）、划线价和商品图；ext 里有单买价、活动价（有的话）、几人成团和原样的销量标签（多半是全店的销量，所以不当作这个商品的销量）。没有公开商品列表的店铺返回空列表。
+> 某家店铺的热销和在售商品，每家店最多 20 个，不能翻页：标题、链接、拼单价（元）、划线价和商品图；ext 里有单买价、活动价（有的话）、几人成团和原样的销量标签（多半是全店的销量，所以不当作这个商品的销量）。没有公开商品列表的店铺返回空列表。
 
 网页版：https://okdata.online/zh/apis/pinduoduo/shops/products/list/
 
@@ -20,7 +20,6 @@
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
 | `id` | string | 是 |  | 店铺 ID（mall_id，一串数字：pinduoduo.list.live_rooms 里的 host.id），或带 mall_id 的店铺链接。（例：`815566846`） |
-| `cursor` | string | 否 |  | 上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。 |
 | `view` | string: brief / compact / standard / full | 否 | `full` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -142,9 +141,9 @@ console.log('cost: $' + body.meta.billing.amount);
     ]
   },
   "page": {
-    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
-    "cursor_expires_at": "2026-11-12T08:00:00Z",
-    "has_more": true,
+    "next_cursor": null,
+    "cursor_expires_at": null,
+    "has_more": false,
     "returned": 1
   },
   "warnings": [],

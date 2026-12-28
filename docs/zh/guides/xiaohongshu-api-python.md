@@ -4,7 +4,7 @@
 
 > 用 Python 读小红书公开数据：笔记搜索、笔记详情、博主信息、博主笔记列表和评论，附带翻页、重试和跑一遍的花费。
 
-小红书官方开放平台是给店铺用的，不能读公开笔记，所以这篇教程用 requests 直接调 okdata 的五个接口：小红书笔记搜索、笔记详情、博主信息、博主笔记列表和笔记评论。示例一共 5 次调用，花费 $0.192；请求到了平台的调用，返回为空、查不到或出错也照常计费。
+小红书官方开放平台是给店铺用的，不能读公开笔记，所以这篇教程用 requests 直接调 okdata 的五个接口：小红书笔记搜索、笔记详情、博主信息、博主笔记列表和笔记评论。示例一共 5 次调用，花费 $0.207；请求到了平台的调用，返回为空、查不到或出错也照常计费。
 
 更新于 2026-11-12
 
@@ -58,7 +58,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/get/note" \
 
 ### 第六步：笔记下的评论
 
-[小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)必须传笔记 `id`，一次返回约 10 条一级评论，每次 $0.045，每条有 `text`、`author`、`likes`、`replies`、`published_at` 和 `ip_location`。
+[小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/)必须传笔记 `id`，一次返回约 10 条一级评论，每次 $0.06，每条有 `text`、`author`、`likes`、`replies`、`published_at` 和 `ip_location`。
 
 ```bash
 curl -G "https://api.okdata.online/v1/xiaohongshu/list/note_comments" \
@@ -138,7 +138,7 @@ with open("xhs_report.json", "w", encoding="utf-8") as f:
     json.dump(report, f, ensure_ascii=False, indent=2)
 ```
 
-要扩大规模，就调高上限、多循环几篇笔记。20 篇笔记拉全文、每篇读 3 页评论，是 $3.60。
+要扩大规模，就调高上限、多循环几篇笔记。20 篇笔记拉全文、每篇读 3 页评论，是 $4.50。
 
 ## 注意事项
 
@@ -161,8 +161,8 @@ with open("xhs_report.json", "w", encoding="utf-8") as f:
 | [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) | 1 | $0.045 | $0.045 |
 | [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/) | 1 | $0.022 | $0.022 |
 | [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/) | 1 | $0.035 | $0.035 |
-| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) | 1 | $0.045 | $0.045 |
-| 合计 | 5 |  | $0.192 |
+| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) | 1 | $0.06 | $0.06 |
+| 合计 | 5 |  | $0.207 |
 
 按本页生成时的价格计算。请求到了平台的调用，返回为空或出错也照常计费。
 
@@ -190,7 +190,7 @@ MCP：`https://api.okdata.online/mcp`
 - [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/) `xiaohongshu.get.note`：$0.045/次
 - [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/) `xiaohongshu.get.user`：$0.022/次
 - [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/) `xiaohongshu.list.user_notes`：$0.035/次 · 每页约 20 篇笔记
-- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.045/次 · 每页约 10 条评论
+- [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`：$0.06/次 · 每页约 10 条评论
 
 ## 更多小红书内容
 
@@ -198,16 +198,16 @@ MCP：`https://api.okdata.online/mcp`
 - [怎么按关键词批量导出小红书评论](https://okdata.online/zh/guides/xiaohongshu-note-comments/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
 - [怎么搜索小红书笔记并导出成 CSV 表格](https://okdata.online/zh/guides/xiaohongshu-search-export-notes/)
+- [怎么批量获取小红书笔记数据？](https://okdata.online/zh/answers/xiaohongshu-batch-notes-data/)
 - [小红书笔记搜索 API 多少钱？笔记和评论每 1,000 条怎么算](https://okdata.online/zh/answers/xiaohongshu-note-search-api-price/)
 - [有没有不用扫码登录的小红书 MCP？](https://okdata.online/zh/answers/xiaohongshu-mcp-qr-login-expires/)
+- [小红书用户 ID 和小红书号有什么区别，接口要哪个？](https://okdata.online/zh/answers/xiaohongshu-user-id-vs-red-id/)
 - [留学选校：怎么批量看小红书和知乎上学生怎么聊一所海外大学？](https://okdata.online/zh/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [海外景区和酒店怎么看中国游客在小红书上发了什么？](https://okdata.online/zh/answers/chinese-travelers-xiaohongshu-posts/)
-- [小红书有没有官方 API 可以搜笔记、读评论？](https://okdata.online/zh/answers/xiaohongshu-official-api/)
-- [小红书开放平台有哪些接口？谁能申请？保证金和限流是多少？](https://okdata.online/zh/answers/xiaohongshu-open-platform-api/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
-- [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## 资料来源
 

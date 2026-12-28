@@ -182,3 +182,7 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Walmart category products](https://okdata.online/apis/walmart/categories/products/list/): $0.0035 per call · about 40 products per page
 - [Walmart best sellers](https://okdata.online/apis/walmart/products/bestsellers/list/): $0.0035 per call · about 40 products per page
 - [Walmart product offers](https://okdata.online/apis/walmart/products/offers/list/): $0.12 per call · about 10 results per page
+- [Walmart search suggestions](https://okdata.online/apis/walmart/suggestions/list/): $0.0025 per call · about 10 board entries per page
+- [Walmart product review summary](https://okdata.online/apis/walmart/products/review_summary/get/): $0.0035 per call
+- [Walmart seller profile](https://okdata.online/apis/walmart/sellers/get/): $0.005 per call
+- [Walmart seller products](https://okdata.online/apis/walmart/sellers/products/list/): $0.0035 per call · about 40 products per page

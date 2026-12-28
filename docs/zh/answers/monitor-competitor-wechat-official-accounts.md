@@ -4,7 +4,7 @@
 
 > 每天一份竞品公众号简报：谁发了新文章、头条放了什么，头条再查阅读、点赞和全文。用到的公众号接口、费用和代码。
 
-**简短回答：**每个竞品公众号每天用 okdata 的历史文章接口查一次（每次 $0.022，返回最新 10 篇的标题、链接和头条位置，列表里一般不带阅读和点赞）。头条的阅读和点赞用文章互动数据接口查（每篇 $0.035），全文用文章详情接口取（每篇 $0.022）。盯 8 个竞品，三样加起来一个月 $18.96。
+**简短回答：**每个竞品公众号每天用 okdata 的历史文章接口查一次（每次 $0.028，返回最新 10 篇的标题、链接和头条位置，列表里一般不带阅读和点赞）。头条的阅读和点赞用文章互动数据接口查（每篇 $0.045），全文用文章详情接口取（每篇 $0.022）。盯 8 个竞品，三样加起来一个月 $22.80。
 
 一个护肤品牌盯着 8 个竞品的公众号，团队每天早上只想看一条消息：昨天谁发了文，头条推的是什么，头条到现在有多少阅读。这份简报每个竞品调一次[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)，要看数字的头条调一次[公众号文章互动数据](/zh/apis/wechat_mp/articles/metrics/)，想细读的头条再调一次[公众号文章详情](/zh/apis/wechat_mp/articles/get/)。
 
@@ -20,12 +20,12 @@
 
 | 用法 | 每月调用 | 每月费用 |
 |---|---|---|
-| 8 个竞品，每天查一次列表 | 240 | $5.28 |
-| 再加每天头条的阅读和点赞 | +240 | $13.68 |
-| 再加每天头条的全文 | +240 | $18.96 |
-| 25 个竞品，只查列表 | 750 | $16.50 |
+| 8 个竞品，每天查一次列表 | 240 | $6.72 |
+| 再加每天头条的阅读和点赞 | +240 | $17.52 |
+| 再加每天头条的全文 | +240 | $22.80 |
+| 25 个竞品，只查列表 | 750 | $21.00 |
 
-互动数据是一篇一次，花费跟着竞品的发文量走，跟盯几个号关系不大。一个号每天推 4 篇、每篇都要数字的话，光这一个号每月就是 120 次互动数据调用，$4.20。只看头条，每天就是一次。
+互动数据是一篇一次，花费跟着竞品的发文量走，跟盯几个号关系不大。一个号每天推 4 篇、每篇都要数字的话，光这一个号每月就是 120 次互动数据调用，$5.40。只看头条，每天就是一次。
 
 每个竞品的原始 ID（gh_ 开头）只需要查一次，用[公众号搜索](/zh/apis/wechat_mp/accounts/search/)按名称找，每返回一个号 $0.064。
 
@@ -73,8 +73,8 @@ print("\n".join(lines) or "昨天没有新文章。")
 
 ## 用到的接口
 
-- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.022/次 · 每页约 10 篇文章
-- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.035/次
+- [公众号历史文章](https://okdata.online/zh/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`：$0.028/次 · 每页约 10 篇文章
+- [公众号文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`：$0.045/次
 - [公众号文章详情](https://okdata.online/zh/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`：$0.022/次
 - [公众号搜索](https://okdata.online/zh/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`：$0.064/条 · 每次最多 $0.64
 
@@ -88,12 +88,12 @@ print("\n".join(lines) or "昨天没有新文章。")
 - [有没有能让 AI 读公众号文章的 MCP？](https://okdata.online/zh/answers/wechat-official-account-mcp-server/)
 - [公众号文章的阅读数和点赞数，有接口能拿吗？](https://okdata.online/zh/answers/wechat-article-read-count-api/)
 - [微信公众号接口每天能调多少次？能用接口读别的公众号文章吗？](https://okdata.online/zh/answers/wechat-mp-api-limits/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
 - [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [公众号文章和阅读数接口有哪些？官方接口、第三方 API、开源工具、数据平台 4 类方案怎么选（2026）](https://okdata.online/zh/compare/wechat-article-data-apis/)
 - [获取微信公众号数据的几种办法：官方接口、RSS 桥接和数据接口](https://okdata.online/zh/compare/wechat-official-account-data-apis/)
-- [账号作品列表接口](https://okdata.online/zh/roles/accounts-posts-list/)
 
 ## 资料来源
 

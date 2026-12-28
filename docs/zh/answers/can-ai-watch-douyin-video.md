@@ -55,7 +55,7 @@ print(context)   # 贴给任意模型，或者放进你自己的 API 请求里
 
 ## 需要口播内容时
 
-调[抖音视频转文字](/zh/apis/douyin/videos/transcript/get/)，传视频 ID，每条 $0.06，视频最长 30 分钟。同一条视频转过一次会存下来，再查返回更快，照常按次计费。2026 年 11 月 27 日我们转了 4 条“羽绒服怎么选”的热门视频（34 秒到 2 分钟），每条等了 9 到 39 秒；另有 1 条这次没取到结果，没有扣费。转出来的文字有同音错字，比如把“绒子含量”写成“溶子含量”，交给模型时说明一句是语音识别稿就行。做法和实测见[抖音、小红书视频怎么转文字](/zh/answers/douyin-xiaohongshu-video-to-text/)。
+调[抖音视频转文字](/zh/apis/douyin/videos/transcript/get/)，传视频 ID，每条 $0.06，视频最长 30 分钟。同一条视频转过一次会存下来，再查返回更快，照常按次计费。2026 年 11 月 27 日我们转了 4 条“羽绒服怎么选”的热门视频（34 秒到 2 分钟），每条等了 9 到 39 秒；另有 1 条这次没取到结果，没有扣费。慢的时候一条会接近 5 分钟，自己调的话请求的 `timeout` 设 330 秒。转出来的文字有同音错字，比如把“绒子含量”写成“溶子含量”，交给模型时说明一句是语音识别稿就行。做法和实测见[抖音、小红书视频怎么转文字](/zh/answers/douyin-xiaohongshu-video-to-text/)。
 
 - 达人和代理公司手里通常也有脚本，直接问更准。
 - YouTube 可以直接拿字幕，见[让 Claude 总结 YouTube 视频](/zh/answers/summarize-youtube-video-claude/)。
@@ -79,11 +79,11 @@ print(context)   # 贴给任意模型，或者放进你自己的 API 请求里
 - [海外公司怎么拿到抖音数据，还要英文的？](https://okdata.online/zh/answers/douyin-data-outside-china-english/)
 - [腾讯元宝能读抖音、小红书的数据吗？](https://okdata.online/zh/answers/yuanbao-douyin-xiaohongshu-data/)
 - [怎么写一个能抓抖音评论、小红书笔记的 Claude Code Skill？](https://okdata.online/zh/answers/agent-skill-social-media-data/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
 - [怎么选社交媒体数据 API（2026）](https://okdata.online/zh/compare/social-media-data-apis/)
 - [社媒数据 MCP 服务器：自己部署还是用托管的](https://okdata.online/zh/compare/social-media-data-mcp-servers/)
-- [让 AI 读小红书、抖音、公众号的 MCP 有哪些？开源自部署、浏览器自动化、托管 3 类怎么选（Claude、Cursor、豆包）](https://okdata.online/zh/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## 资料来源
 

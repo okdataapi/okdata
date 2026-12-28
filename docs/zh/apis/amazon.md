@@ -1,10 +1,10 @@
 # 亚马逊 API
 
-> 22 个国家站点的商品搜索、详情、评论和畅销榜，以及 18 个站点的今日特价。
+> 22 个国家站点的商品搜索、详情、评论和畅销榜，评分汇总，18 个站点的今日特价，以及 amazon.com 的卖家资料和搜索联想词。
 
 网页版：https://okdata.online/zh/apis/amazon/
 
-14 个接口，每次 $0.0025 到 $0.60。地区：海外。不需要亚马逊账号或 Cookie。
+18 个接口，每次 $0.0025 到 $0.60。地区：海外。不需要亚马逊账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -22,11 +22,15 @@
 | [亚马逊卖家反馈](https://okdata.online/zh/apis/amazon/sellers/reviews/list/) | `amazon.list.seller_reviews` | Review[] | $0.0035/次 · 每页约 5 条评价 |
 | [亚马逊达人店铺](https://okdata.online/zh/apis/amazon/creators/storefront/get/) | `amazon.get.creator_storefront` | Shop | $0.005/次 |
 | [亚马逊今日特价](https://okdata.online/zh/apis/amazon/deals/list/) | `amazon.list.deals` | Product[] | $0.0025/次 · 每页约 30 个商品 |
+| [亚马逊搜索联想词](https://okdata.online/zh/apis/amazon/suggestions/list/) | `amazon.list.search_suggestions` | Trend[] | $0.0025/次 · 每页约 10 条榜单 |
+| [亚马逊畅销榜类目](https://okdata.online/zh/apis/amazon/bestsellers/categories/list/) | `amazon.list.bestseller_categories` | ProductCategory[] | $0.0025/次 · 每页约 40 条结果 |
+| [亚马逊商品评价概览](https://okdata.online/zh/apis/amazon/products/review_summary/get/) | `amazon.get.product_review_summary` | ReviewSummary | $0.035/次 |
+| [亚马逊卖家资料](https://okdata.online/zh/apis/amazon/sellers/get/) | `amazon.get.seller` | Shop | $0.0025/次 |
 
 ## 适合做什么
 
-- 选品定价: `amazon.products.search`, `amazon.products.get`, `amazon.products.reviews.list`, `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.keywords.volume.list`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.get.creator_storefront`, `amazon.list.deals`
-- 竞品监控: `amazon.products.search`, `amazon.products.get`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.list.seller_reviews`, `amazon.list.deals`
-- 口碑分析: `amazon.products.reviews.list`, `amazon.list.seller_reviews`
-- 热点研究: `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.keywords.volume.list`
+- 选品定价: `amazon.products.search`, `amazon.products.get`, `amazon.products.reviews.list`, `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.keywords.volume.list`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.get.creator_storefront`, `amazon.list.deals`, `amazon.list.search_suggestions`, `amazon.list.bestseller_categories`, `amazon.get.product_review_summary`
+- 竞品监控: `amazon.products.search`, `amazon.products.get`, `amazon.products.offers.list`, `amazon.sellers.products.list`, `amazon.products.stock.get`, `amazon.list.ranked_keywords`, `amazon.list.keyword_intersections`, `amazon.list.seller_reviews`, `amazon.list.deals`, `amazon.get.seller`
+- 口碑分析: `amazon.products.reviews.list`, `amazon.list.seller_reviews`, `amazon.get.product_review_summary`
+- 热点研究: `amazon.bestsellers.list`, `amazon.categories.products.list`, `amazon.keywords.volume.list`, `amazon.list.search_suggestions`
 - 找博主: `amazon.get.creator_storefront`

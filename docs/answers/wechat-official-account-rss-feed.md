@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/wechat-official-account-rss-feed/
 
 > WeChat has no RSS. Generate a real RSS feed for any WeChat Official Account from its article list, host it anywhere, read it in any reader. Cost and code.
 
-**Short answer: **WeChat doesn't offer RSS, so you build the feed: call okdata's Official Account article history for the account ($0.022 per call, 10 newest articles) and write the items into an RSS file your reader polls. One account refreshed twice a day costs $1.32 a month; twenty accounts cost $26.40.
+**Short answer: **WeChat doesn't offer RSS, so you build the feed: call okdata's Official Account article history for the account ($0.028 per call, 10 newest articles) and write the items into an RSS file your reader polls. One account refreshed twice a day costs $1.68 a month; twenty accounts cost $33.60.
 
 You read everything else in Reeder, Inoreader or Folo, and the Official Accounts you care about are the one thing stuck inside the WeChat app. WeChat has never offered RSS, so the feed has to be generated. The part that needs data is small: [Official Account article history](/apis/wechat_mp/accounts/articles/list/) returns an account's 10 newest articles with title, link, summary and publish time, which maps one to one onto RSS items. A script writes that into `feed.xml`, and your reader polls the file like any other feed.
 
@@ -49,9 +49,9 @@ Each refresh is one call per account, whether or not anything new was published.
 
 | Feeds | Refreshes a day | Calls a month | Cost a month |
 |---|---|---|---|
-| 1 | 2 | 60 | $1.32 |
-| 20 | 2 | 1,200 | $26.40 |
-| 20 | 6 | 3,600 | $79.20 |
+| 1 | 2 | 60 | $1.68 |
+| 20 | 2 | 1,200 | $33.60 |
+| 20 | 6 | 3,600 | $100.80 |
 
 Search with `view=full` tells you `ext.articles_per_week` for each account. An account that posts twice a week doesn't need six refreshes a day; once is plenty.
 
@@ -71,7 +71,7 @@ Fork our open-source [wechat-rss](https://github.com/okdataapi/wechat-rss), list
 
 ## Endpoints used
 
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`: $0.064 per account · at most $0.64 per call
 
 ## More about WeChat Official Accounts
@@ -84,12 +84,12 @@ Fork our open-source [wechat-rss](https://github.com/okdataapi/wechat-rss), list
 - [Why can't ChatGPT or Claude read a WeChat article link, and how do I fix it?](https://okdata.online/answers/ai-read-wechat-article-link/)
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I find a WeChat Official Account's biz or original ID (gh_)?](https://okdata.online/answers/find-wechat-official-account-id/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

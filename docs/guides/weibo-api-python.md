@@ -178,13 +178,13 @@ MCP: `https://api.okdata.online/mcp`
 - [How do I get alerted when my brand or a keyword hits Weibo hot search?](https://okdata.online/answers/weibo-hot-search-brand-alert/)
 - [How do I export Weibo search results to Excel?](https://okdata.online/answers/weibo-search-export-excel/)
 - [How do I get a Weibo user's follower count and profile from their UID?](https://okdata.online/answers/weibo-user-profile-by-uid/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)
-- [Weibo hot search: today’s list](https://okdata.online/tools/hot-search/weibo/)
 
 ## Sources
 

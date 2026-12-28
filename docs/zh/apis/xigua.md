@@ -4,7 +4,7 @@
 
 网页版：https://okdata.online/zh/apis/xigua/
 
-6 个接口，每次 $0.0025 到 $0.06。地区：中国大陆。不需要西瓜视频账号或 Cookie。
+7 个接口，每次 $0.0025 到 $0.06。地区：中国大陆。不需要西瓜视频账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -14,10 +14,11 @@
 | [西瓜视频创作者资料](https://okdata.online/zh/apis/xigua/users/get/) | `xigua.users.get` | Account | $0.0025/次 |
 | [西瓜视频创作者作品](https://okdata.online/zh/apis/xigua/users/videos/list/) | `xigua.users.videos.list` | Post[] | $0.0025/次 · 每页约 30 条视频 |
 | [西瓜视频转文字](https://okdata.online/zh/apis/xigua/videos/transcript/get/) | `xigua.videos.transcript.get` | Transcript | $0.06/次 |
+| [西瓜视频文件地址](https://okdata.online/zh/apis/xigua/videos/media/get/) | `xigua.get.video_media` | PostMedia | $0.0025/次 |
 
 ## 适合做什么
 
-- 内容调研: `xigua.videos.search`, `xigua.videos.get`, `xigua.users.videos.list`, `xigua.videos.transcript.get`
+- 内容调研: `xigua.videos.search`, `xigua.videos.get`, `xigua.users.videos.list`, `xigua.videos.transcript.get`, `xigua.get.video_media`
 - 竞品监控: `xigua.videos.search`, `xigua.videos.get`, `xigua.users.get`, `xigua.users.videos.list`
 - 口碑分析: `xigua.videos.comments.list`
 - 找博主: `xigua.users.get`

@@ -11,7 +11,7 @@ A brand selling a portable coffee maker in China is deciding whether to list it 
 ## Two endpoints
 
 - [Xiaohongshu shop product search](/apis/xiaohongshu/shop/products/search/) takes a keyword, as a buyer would type it, and returns 20 products a page: title, current and original price in yuan, image and shop. The shop does not show units sold as a number, so `sold` is null.
-- [Xiaohongshu shop product reviews](/apis/xiaohongshu/shop/products/reviews/list/) takes the 24-character product ID from the search and returns buyers' stars, text, the variant they bought, their photos and likes. The app only serves the first page, about 12 reviews, so there is no cursor to follow.
+- [Xiaohongshu shop product reviews](/apis/xiaohongshu/shop/products/reviews/list/) takes the 24-character product ID from the search and returns buyers' stars, text, the variant they bought, their photos and likes. The app only serves the first page, about 20 reviews, so there is no cursor to follow.
 
 One trick doubles what you get: ask once with `sort=relevance` and once with `sort=latest`. The two first pages overlap only partly, and the latest reviews show whether a recent batch went wrong.
 
@@ -62,7 +62,7 @@ For your own store, the merchant backend (千帆) has far more: orders, traffic 
 ## Endpoints used
 
 - [Xiaohongshu shop product search](https://okdata.online/apis/xiaohongshu/shop/products/search/) `xiaohongshu.shop.products.search`: $0.022 per call · about 20 products per page
-- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/) `xiaohongshu.shop.products.reviews.list`: $0.022 per call · about 12 reviews per page
+- [Xiaohongshu shop product reviews](https://okdata.online/apis/xiaohongshu/shop/products/reviews/list/) `xiaohongshu.shop.products.reviews.list`: $0.022 per call · about 20 reviews per page
 
 ## More about Xiaohongshu (RedNote)
 
@@ -72,14 +72,14 @@ For your own store, the merchant backend (千帆) has far more: orders, traffic 
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
 - [How do I mine competitors' product reviews to find what buyers complain about?](https://okdata.online/answers/product-review-mining/)
-- [What do view=compact and fields= do, and do they change the price?](https://okdata.online/answers/api-view-fields-params/)
-- [How do I get Douyin and Xiaohongshu data into a Coze or Dify workflow without cookies?](https://okdata.online/answers/coze-dify-douyin-xiaohongshu-data/)
-- [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
-- [How do I build a bot that posts an AI summary of China's hot search lists every morning?](https://okdata.online/answers/ai-hot-search-digest-bot/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
+- [Is there one API to monitor competitors on Douyin, RedNote and Bilibili?](https://okdata.online/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
+- [Xiaohongshu user ID vs 小红书号: which one does an API need?](https://okdata.online/answers/xiaohongshu-user-id-vs-red-id/)
+- [Which pay-per-call APIs give an AI agent live data from Chinese social media?](https://okdata.online/answers/china-pay-per-call-social-data-ai-agents/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
-- [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 
 ## Sources
 

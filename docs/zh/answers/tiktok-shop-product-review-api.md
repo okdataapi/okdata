@@ -4,7 +4,7 @@
 
 > TikTok Shop 官方接口只能读自己的店铺。怎么用接口拿竞品在 TikTok Shop 上的价格、销量、评分和买家评价，费用和代码。
 
-**简短回答：**走 TikTok 官方不行：TikTok Shop Partner API 只服务卖家和卖家授权的应用，读的是自己店铺。okdata 读的是公开商品页：搜索一次返回 30 个商品，$0.005；单个商品详情 $0.0035；评价每页 20 条，$0.005。
+**简短回答：**走 TikTok 官方不行：TikTok Shop Partner API 只服务卖家和卖家授权的应用，读的是自己店铺。okdata 读的是公开商品页：搜索一次返回 30 个商品，$0.005；单个商品详情 $0.005；评价每页 20 条，$0.005。
 
 一个小品牌准备在 TikTok Shop 美国站上一款便携榨汁杯。定价之前，它想弄清 30 个竞品链接的三件事：卖多少钱，卖得多快，买家在抱怨什么。每天早上在 App 里一个个点开看，坚持不了几天；每天自动存一份快照到表格里，才是能持续的做法。
 
@@ -23,9 +23,9 @@ TikTok Shop Partner API 是给卖家，以及卖家授权的第三方应用用�
 | 任务 | 调用次数 | 费用 |
 |---|---|---|
 | 摸清市场：3 个关键词各搜一次 | 3 | $0.015 |
-| 30 个商品每天查一次详情，30 天 | 900 | $3.15 |
+| 30 个商品每天查一次详情，30 天 | 900 | $4.50 |
 | 30 个商品各取 100 条评价 | 150 | $0.75 |
-| 合计 | 1053 | $3.915 |
+| 合计 | 1053 | $5.265 |
 
 ## 每日快照的代码
 
@@ -69,7 +69,7 @@ with open("tiktok_shop_daily.csv", "a", newline="", encoding="utf-8") as f:
 ## 用到的接口
 
 - [TikTok Shop 商品搜索](https://okdata.online/zh/apis/tiktok/shop/products/search/) `tiktok.shop.products.search`：$0.005/次 · 每页约 30 个商品
-- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) `tiktok.shop.products.get`：$0.0035/次
+- [TikTok Shop 商品详情](https://okdata.online/zh/apis/tiktok/shop/products/get/) `tiktok.shop.products.get`：$0.005/次
 - [TikTok Shop 商品评价](https://okdata.online/zh/apis/tiktok/shop/products/reviews/list/) `tiktok.shop.products.reviews.list`：$0.005/次 · 每页约 20 条评价
 
 ## 更多TikTok内容

@@ -196,3 +196,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xigua Video creator profile](https://okdata.online/apis/xigua/users/get/): $0.0025 per call
 - [Xigua Video creator videos](https://okdata.online/apis/xigua/users/videos/list/): $0.0025 per call · about 30 videos per page
 - [Xigua video transcript](https://okdata.online/apis/xigua/videos/transcript/get/): $0.06 per call
+- [Xigua Video files](https://okdata.online/apis/xigua/videos/media/get/): $0.0025 per call

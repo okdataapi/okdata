@@ -32,3 +32,8 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Alibaba.com search suggestions](https://okdata.online/apis/alibaba_intl/keywords/related/) (`alibaba_intl.related.keywords`): $0.007 per call · about 10 results per page
 - [Pinduoduo search suggestions](https://okdata.online/apis/pinduoduo/keywords/related/) (`pinduoduo.related.keywords`): $0.007 per call · about 20 results per page
 - [Weibo searches related to a keyword](https://okdata.online/apis/weibo/keywords/related/) (`weibo.related.keywords`): $0.0025 per call · about 50 results per page
+- [Bilibili search suggestions](https://okdata.online/apis/bilibili/keywords/related/) (`bilibili.related.keywords`): $0.0025 per call · about 10 results per page
+- [Hongguo search suggestions](https://okdata.online/apis/hongguo/keywords/related/) (`hongguo.related.keywords`): $0.0035 per call · about 10 results per page
+- [iQIYI search suggestions](https://okdata.online/apis/iqiyi/keywords/related/) (`iqiyi.related.keywords`): $0.007 per call · about 20 results per page
+- [Youku search suggestions](https://okdata.online/apis/youku/keywords/related/) (`youku.related.keywords`): $0.007 per call · about 20 results per page
+- [Weibo AI search related questions](https://okdata.online/apis/weibo/questions/related/) (`weibo.related.questions`): $0.0025 per call · about 3 results per page

@@ -79,6 +79,7 @@ Social listening platforms offer the same alerting with sentiment charts and a s
 - [How do I monitor Weibo for new posts mentioning my brand?](https://okdata.online/answers/weibo-keyword-monitoring/)
 - [How can I search Weibo posts by keyword without a login cookie?](https://okdata.online/answers/weibo-search-without-cookie/)
 - [What should a social media monitoring job cost per month?](https://okdata.online/answers/social-listening-monthly-budget/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Trending topics API](https://okdata.online/roles/trends-list/)
 - [Post search API](https://okdata.online/roles/posts-search/)

@@ -4,9 +4,9 @@ Canonical page: https://okdata.online/answers/social-media-comments-cost-per-100
 
 > What 1,000 comments cost on TikTok, YouTube, Instagram, X, Reddit, Douyin and Xiaohongshu: the official API's price or limit, per-call prices, real page sizes and a script that stops at 1,000.
 
-**Short answer: **On okdata, 1,000 TikTok comments cost $0.05, Douyin $0.125, Bilibili $0.125, YouTube $0.125 and Xiaohongshu $4.50. You pay per page of comments, not per comment, so the page size matters as much as the price: a TikTok page holds about 50 comments for $0.0025, a Xiaohongshu page about 10 for $0.045.
+**Short answer: **On okdata, 1,000 TikTok comments cost $0.05, Douyin $0.125, Bilibili $0.125, YouTube $0.125 and Xiaohongshu $6.00. You pay per page of comments, not per comment, so the page size matters as much as the price: a TikTok page holds about 50 comments for $0.0025, a Xiaohongshu page about 10 for $0.06.
 
-A thousand comments is roughly what it takes to see patterns in how people talk about a product: the complaints that repeat, the questions nobody answers, the words buyers use. Collecting them costs $0.05 on TikTok and $4.50 on Xiaohongshu, with the other platforms in between or close to it.
+A thousand comments is roughly what it takes to see patterns in how people talk about a product: the complaints that repeat, the questions nobody answers, the words buyers use. Collecting them costs $0.05 on TikTok and $6.00 on Xiaohongshu, with the other platforms in between or close to it.
 
 ## Price per 1,000 comments
 
@@ -21,7 +21,7 @@ Each comment endpoint charges per call, and one call returns one page. Platforms
 | Reddit: [post comments](/apis/reddit/posts/comments/list/) | No public price; commercial use needs a separate agreement with Reddit | $0.0025 | 8, replies included | about $0.31 |
 | Douyin: [video comments](/apis/douyin/videos/comments/list/) | Only for accounts that authorize your app; data-service apps are not allowed | $0.0025 | 20 | $0.125 |
 | Bilibili: [video comments](/apis/bilibili/videos/comments/list/) | Not checked for this page | $0.0025 | 20 | $0.125 |
-| Xiaohongshu: [note comments](/apis/xiaohongshu/notes/comments/list/) | No comments API for outside developers | $0.045 | 10 | $4.50 |
+| Xiaohongshu: [note comments](/apis/xiaohongshu/notes/comments/list/) | No comments API for outside developers | $0.06 | 10 | $6.00 |
 
 Instagram and Reddit pages came back below their full size (15 and 10), so their per-1,000 figures use what we actually got. Each platform's page goes further, with the official limits in detail: [TikTok](/answers/tiktok-api-cost-per-1000/), [YouTube](/answers/youtube-api-cost-per-1000/), [Instagram](/answers/instagram-api-cost-per-1000/), [X](/compare/x-twitter-data-apis/), [Reddit](/answers/reddit-api-pricing-2026/), [Douyin](/answers/douyin-api-cost-per-1000/) and [Xiaohongshu](/answers/xiaohongshu-note-search-api-price/).
 
@@ -78,7 +78,7 @@ For YouTube alone, the [official YouTube Data API](https://developers.google.com
 - [Reddit post comments](https://okdata.online/apis/reddit/posts/comments/list/) `reddit.posts.comments.list`: $0.0025 per call · about 10 comments per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [Bilibili video comments](https://okdata.online/apis/bilibili/videos/comments/list/) `bilibili.videos.comments.list`: $0.0025 per call · about 20 comments per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 
 ## More about TikTok
 

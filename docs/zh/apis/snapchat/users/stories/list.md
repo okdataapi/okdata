@@ -1,6 +1,6 @@
 # Snapchat 公开快拍 API
 
-> 公开创作者此刻在 Snapchat 上展示的快拍，来自公开快拍和精选快拍：每条快拍的图片或视频链接、缩略图，以及所属快拍或精选的标题（ext.story_title）。Snapchat 不给这些快拍的时间。
+> 公开创作者此刻在 Snapchat 上的快拍（快拍发出后保留 24 小时）：每条快拍的图片或视频链接、有提供时的缩略图、发布时间，以及有标题时所属快拍的标题（ext.story_title）。此刻没有快拍时返回空列表；主页上保存的精选快拍用 snapchat.list.user_highlights 查。
 
 网页版：https://okdata.online/zh/apis/snapchat/users/stories/list/
 
@@ -19,7 +19,7 @@
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
-| `username` | string | 是 |  | Snapchat 用户名（snapchat.com/add/ 或 snapchat.com/@ 后面那段），带不带 @ 都行，也可以传主页链接。（例：`mrbeast`） |
+| `username` | string | 是 |  | Snapchat 用户名（snapchat.com/add/ 或 snapchat.com/@ 后面那段），带不带 @ 都行，也可以传主页链接。（例：`nba`） |
 | `view` | string: brief / compact / standard / full | 否 | `standard` | 返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。 |
 | `fields` | string[] | 否 |  | 只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。 |
 
@@ -51,7 +51,7 @@ cursor、view、fields 的用法见 [请求说明](https://okdata.online/zh/docs
 ```bash
 curl -G "https://api.okdata.online/v1/snapchat/list/user_stories" \
   -H "Authorization: Bearer $OKDATA_API_KEY" \
-  --data-urlencode 'username=mrbeast'
+  --data-urlencode 'username=nba'
 ```
 
 ### Python
@@ -63,7 +63,7 @@ import requests
 resp = requests.get(
     "https://api.okdata.online/v1/snapchat/list/user_stories",
     headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
-    params={"username": "mrbeast"},
+    params={"username": "nba"},
     timeout=60,
 )
 body = resp.json()
@@ -79,7 +79,7 @@ print("cost: $" + body["meta"]["billing"]["amount"])
 
 ```ts
 const url = new URL('https://api.okdata.online/v1/snapchat/list/user_stories');
-url.searchParams.set('username', "mrbeast");
+url.searchParams.set('username', "nba");
 
 const res = await fetch(url, {
   headers: {
@@ -102,7 +102,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "name": "call",
   "arguments": {
     "capability": "snapchat.list.user_stories",
-    "username": "mrbeast"
+    "username": "nba"
   }
 }
 ```
@@ -208,5 +208,6 @@ console.log('cost: $' + body.meta.billing.amount);
 ## Snapchat的其他接口
 
 - [Snapchat 创作者资料](https://okdata.online/zh/apis/snapchat/users/get/)：$0.0035/次
+- [Snapchat 精选快拍](https://okdata.online/zh/apis/snapchat/users/highlights/list/)：$0.0035/次 · 每页约 32 条帖子
 - [Snapchat 创作者 Spotlight 视频](https://okdata.online/zh/apis/snapchat/users/videos/list/)：$0.005/次 · 每页约 20 条视频
 - [Snapchat Spotlight 视频详情](https://okdata.online/zh/apis/snapchat/videos/get/)：$0.0035/次

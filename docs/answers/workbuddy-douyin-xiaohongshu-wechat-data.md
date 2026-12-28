@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/workbuddy-douyin-xiaohongshu-wecha
 
 > WorkBuddy's built-in connectors don't cover Douyin, Xiaohongshu or WeChat Official Accounts. Add okdata to mcp.json and run a weekly competitor scan across all three.
 
-**Short answer: **WorkBuddy's docs list no built-in connector for Douyin, Xiaohongshu or WeChat Official Accounts, so add one through MCP: put the okdata server in ~/.workbuddy/mcp.json and WorkBuddy can list an account's Douyin videos ($0.0025 a page), Xiaohongshu notes ($0.035 a page) and Official Account articles ($0.022 a page), then read comments and full text. A weekly scan of 3 competitors on all three platforms is 27 calls, $0.5955.
+**Short answer: **WorkBuddy's docs list no built-in connector for Douyin, Xiaohongshu or WeChat Official Accounts, so add one through MCP: put the okdata server in ~/.workbuddy/mcp.json and WorkBuddy can list an account's Douyin videos ($0.0025 a page), Xiaohongshu notes ($0.035 a page) and Official Account articles ($0.028 a page), then read comments and full text. A weekly scan of 3 competitors on all three platforms is 27 calls, $0.7035.
 
 WorkBuddy is Tencent's desktop AI workbench. It reaches outside data through connectors and MCP servers, and the built-in connectors its docs list are Tencent's own office tools (QQ Mail, Tencent Docs, Tencent Meeting and the like), with nothing for Douyin, Xiaohongshu or WeChat Official Accounts. Adding one MCP server fills the gap.
 
@@ -21,12 +21,12 @@ Three rivals, each with a Douyin account, a Xiaohongshu account and an Official 
 | [Douyin account videos](/apis/douyin/users/videos/list/), newest page per account | 3 | $0.0075 |
 | [Douyin comments](/apis/douyin/videos/comments/list/) on the 2 most-liked videos each | 6 | $0.015 |
 | [Xiaohongshu account notes](/apis/xiaohongshu/users/notes/list/), newest page per account | 3 | $0.105 |
-| [Xiaohongshu comments](/apis/xiaohongshu/notes/comments/list/) on the 2 most-liked notes each | 6 | $0.27 |
-| [Official Account articles](/apis/wechat_mp/accounts/articles/list/), newest page per account | 3 | $0.066 |
+| [Xiaohongshu comments](/apis/xiaohongshu/notes/comments/list/) on the 2 most-liked notes each | 6 | $0.36 |
+| [Official Account articles](/apis/wechat_mp/accounts/articles/list/), newest page per account | 3 | $0.084 |
 | [Full text](/apis/wechat_mp/articles/get/) of the 2 newest articles each | 6 | $0.132 |
-| The week | 27 | $0.5955 |
+| The week | 27 | $0.7035 |
 
-Looking up the three Official Accounts' original IDs once with [WeChat account search](/apis/wechat/accounts/search/) adds $0.066. A call that reaches the platform is charged even when it comes back empty or fails; calls stopped before that (bad parameters, low balance) are free. WorkBuddy's own credits for reading and summarizing are separate.
+Looking up the three Official Accounts' original IDs once with [WeChat account search](/apis/wechat/accounts/search/) adds $0.066; it is the slowest call here, so give it a 190-second timeout. A call that reaches the platform is charged even when it comes back empty or fails; calls stopped before that (bad parameters, low balance) are free. WorkBuddy's own credits for reading and summarizing are separate.
 
 ## Running it every week
 
@@ -53,8 +53,8 @@ For a daily version see the [competitor daily report](/answers/ai-competitor-dai
 - [Douyin account videos](https://okdata.online/apis/douyin/users/videos/list/) `douyin.users.videos.list`: $0.0025 per call · about 20 videos per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [Xiaohongshu account notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) `xiaohongshu.users.notes.list`: $0.035 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
 - [WeChat Official Account live search](https://okdata.online/apis/wechat/accounts/search/) `wechat.accounts.search`: $0.022 per call · about 12 accounts per page
 
@@ -72,8 +72,8 @@ For a daily version see the [competitor daily report](/answers/ai-competitor-dai
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
 - [How much does it cost to track 50 competitor accounts every day?](https://okdata.online/answers/competitor-accounts-tracking-cost/)
 - [How much does it cost to download a creator's full post history?](https://okdata.online/answers/creator-post-history-backfill-cost/)
-- [How do I get Douyin and Xiaohongshu data into a Coze or Dify workflow without cookies?](https://okdata.online/answers/coze-dify-douyin-xiaohongshu-data/)
-- [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 
 ## Sources
 

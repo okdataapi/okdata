@@ -189,4 +189,7 @@ console.log('cost: $' + body.meta.billing.amount);
 
 ## 速卖通的其他接口
 
-- [速卖通商品搜索](https://okdata.online/zh/apis/aliexpress/products/search/)：$0.0025/次 · 每页约 20 个商品
+- [速卖通商品搜索](https://okdata.online/zh/apis/aliexpress/products/search/)：$0.022/次 · 每页约 20 个商品
+- [速卖通商品详情](https://okdata.online/zh/apis/aliexpress/products/get/)：$0.0035/次
+- [速卖通商品评价概览](https://okdata.online/zh/apis/aliexpress/products/review_summary/get/)：$0.0035/次
+- [速卖通店铺评分](https://okdata.online/zh/apis/aliexpress/shops/get/)：$0.0035/次

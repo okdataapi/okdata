@@ -15,11 +15,11 @@ Claude, Cursor, Doubao Work and WorkBuddy cannot open a Xiaohongshu note, a Douy
 okdata is a hosted data MCP at `https://api.okdata.online/mcp`. You connect with a key in a header and need no Xiaohongshu, Douyin or WeChat account. It has six tools:
 
 - `find` and `describe` look up endpoints, parameters and prices. They are free and need no key, so the agent can check before it spends.
-- `call` runs an endpoint at its price, from $0.00033: [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) $0.045 a page, [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) $0.045 a page, [Douyin video search](https://okdata.online/apis/douyin/videos/search/) $0.022 a page, [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) $0.0025 a page, [WeChat article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) $0.022 a page and [WeChat article detail](https://okdata.online/apis/wechat_mp/articles/get/) $0.022 an article.
+- `call` runs an endpoint at its price, from $0.00033: [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) $0.045 a page, [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) $0.06 a page, [Douyin video search](https://okdata.online/apis/douyin/videos/search/) $0.022 a page, [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) $0.0025 a page, [WeChat article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) $0.028 a page and [WeChat article detail](https://okdata.online/apis/wechat_mp/articles/get/) $0.022 an article.
 - `collect_items` pages through one list endpoint for you, up to 1,000 items, each page at the endpoint's price, and hands back CSV and JSON lines download links.
 - `read_more` reads the rest of a truncated result and `account` shows your balance; both are free.
 
-It covers 135 platforms and 1248 endpoints, including Douyin, Xiaohongshu, WeChat Official Accounts and WeChat Channels. A call that reaches the platform is charged even when it comes back empty, not found or failed; calls stopped before that, such as bad parameters, are free. Sign-up includes $0.20 of trial credit; top-ups start at USD 15 by card, Alipay or WeChat Pay.
+It covers 143 platforms and 1395 endpoints, including Douyin, Xiaohongshu, WeChat Official Accounts and WeChat Channels. A call that reaches the platform is charged even when it comes back empty, not found or failed; calls stopped before that, such as bad parameters, are free. Sign-up includes $0.20 of trial credit; top-ups start at USD 15 by card, Alipay or WeChat Pay.
 
 ## The comparison
 
@@ -27,7 +27,7 @@ Open-source projects and hosted services differ from one to the next, so the row
 
 | Option | What it reads | Cost | Login or cookie | Risk and upkeep | Suits |
 |---|---|---|---|---|---|
-| okdata (hosted data MCP) | 135 platforms, 1248 endpoints, including Douyin, Xiaohongshu, WeChat Official Accounts and Channels | Per call: `find` and `describe` free, `call` from $0.00033; $0.20 trial | No platform account, one key | Read-only; empty and failed answers from the platform are charged | Agents that read public data on all three without managing logins |
+| okdata (hosted data MCP) | 143 platforms, 1395 endpoints, including Douyin, Xiaohongshu, WeChat Official Accounts and Channels | Per call: `find` and `describe` free, `call` from $0.00033; $0.20 trial | No platform account, one key | Read-only; empty and failed answers from the platform are charged | Agents that read public data on all three without managing logins |
 | Other hosted data MCPs | Public data on several platforms; coverage and tool counts vary | Per call; some publish prices, some show them after login | The service's key or OAuth | Rules differ on charging failed calls and empty results | Per-call access to many platforms |
 | Open-source MCP for Xiaohongshu (self-hosted) | Search, note detail, comments, profiles, home feed; some can also post, comment, like and save | Free; your machine | QR login with your own account; some require that the account is not logged in on another web client | Whatever the agent does is done by your account | Running your own Xiaohongshu account through an agent |
 | Open-source MCP for Douyin (self-hosted) | Posts, authors, comments and replies by link or account, watermark-free downloads, transcription; some only parse links and extract transcripts | Free; your machine; transcription may use a paid speech service | Some mint guest identities with a headless browser, no cookie; guests get no Douyin search results or hashtag posts | You run Docker; importing a logged-in cookie shows more but a ban cannot be ruled out; some projects are archived | Reading Douyin by link or account, if you can self-host |
@@ -117,10 +117,10 @@ Yes. A client can connect to several MCP servers at once; a common setup is a se
 ## Endpoints mentioned
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.search.notes`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.list.note_comments`: $0.06 per call · about 10 comments per page
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.search.videos`: $0.022 per call · about 7 videos per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.list.video_comments`: $0.0025 per call · about 20 comments per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.list.account_articles`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.get.article`: $0.022 per call
 
 ## More about Xiaohongshu (RedNote)
@@ -154,6 +154,7 @@ Yes. A client can connect to several MCP servers at once; a common setup is a se
 
 ## Other comparisons
 
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [TikTok data APIs: the Research API, scraping or a pay-per-call API (2026)](https://okdata.online/compare/tiktok-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [X (Twitter) data APIs: official pay-per-use, scraping or a third-party API (2026)](https://okdata.online/compare/x-twitter-data-apis/)

@@ -36,3 +36,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Douyin Xingtu creator audience](https://okdata.online/apis/douyin/xingtu/creators/audience/get/) (`douyin.get.xingtu_creator_audience`): $0.005 per call
 - [Xiaohongshu PGY creator audience](https://okdata.online/apis/xiaohongshu/pgy/creators/audience/get/) (`xiaohongshu.get.pgy_creator_audience`): $0.045 per call
 - [Douyin Xingtu creator live audience](https://okdata.online/apis/douyin/xingtu/creators/live_audience/get/) (`douyin.get.xingtu_creator_live_audience`): $0.045 per call
+- [TikTok account followers by country](https://okdata.online/apis/tiktok/users/audience/get/) (`tiktok.get.user_audience`): $0.12 per call

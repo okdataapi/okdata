@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/self-hosted-scraper-vs-api-cost/
 
 > The full cost of a self-hosted Douyin or Xiaohongshu scraper (engineer time, accounts, proxies, servers) against a pay-per-call API bill, with a break-even.
 
-**Short answer: **At the thousands to tens of thousands of calls a month most teams need, paying per call is usually cheaper once engineer time is counted. A month of 3,000 Xiaohongshu searches and 2,000 comment pages costs $225.00 on okdata; a self-hosted crawler for the same job needs logged-in accounts, proxies, a server and someone to fix it each time the platform changes. Self-hosting wins at very large volume or when you need data an API does not return.
+**Short answer: **At the thousands to tens of thousands of calls a month most teams need, paying per call is usually cheaper once engineer time is counted. A month of 3,000 Xiaohongshu searches and 2,000 comment pages costs $255.00 on okdata; a self-hosted crawler for the same job needs logged-in accounts, proxies, a server and someone to fix it each time the platform changes. Self-hosting wins at very large volume or when you need data an API does not return.
 
 The scraper itself is free. Open-source projects for Douyin and Xiaohongshu are a `git clone` away, which is why the question keeps coming up on V2EX, from [people asking how to collect Xiaohongshu and Douyin content](https://www.v2ex.com/t/1048151) to [teams stuck on the data step of an agent project](https://www.v2ex.com/t/1243007). What costs money is everything around it.
 
@@ -25,7 +25,7 @@ The first line is the one people underestimate. Platforms change request signatu
 | Monthly job | Endpoint | Calls | Cost |
 |---|---|---|---|
 | 3,000 searches | [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) | 3,000 | $135.00 |
-| 2,000 comment pages | [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/) | 2,000 | $90.00 |
+| 2,000 comment pages | [Xiaohongshu note comments](/apis/xiaohongshu/notes/comments/list/) | 2,000 | $120.00 |
 | 3,000 Douyin searches | [Douyin video search](/apis/douyin/videos/search/) | 3,000 | $66.00 |
 
 No account, cookie or proxy on your side, and each call is charged once however many times we retry it behind the scenes:
@@ -53,7 +53,7 @@ If you go the API route, the [content research guide](/solutions/content-researc
 
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 
 ## More about Douyin
 
@@ -70,7 +70,7 @@ If you go the API route, the [content research guide](/solutions/content-researc
 - [How can Doubao read Douyin and Xiaohongshu data?](https://okdata.online/answers/doubao-douyin-xiaohongshu-data/)
 - [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
 - [How do I use an LLM to find customer pain points in Douyin and Xiaohongshu comments?](https://okdata.online/answers/llm-comment-pain-points-douyin-xiaohongshu/)
-- [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 
 ## Sources
 

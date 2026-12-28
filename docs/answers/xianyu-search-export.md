@@ -72,6 +72,7 @@ For a price distribution alone, skip the details; the asking prices in search ar
 - [How can a brand outside China see what its products sell for on Taobao, 1688, Douyin Shop and Xianyu?](https://okdata.online/answers/brand-price-check-china-marketplaces/)
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [Xianyu trending searches: today’s list](https://okdata.online/tools/hot-search/xianyu/)
 
 ## Sources
 

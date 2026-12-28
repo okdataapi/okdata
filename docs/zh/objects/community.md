@@ -38,3 +38,4 @@
 - [PTT 看板目录](https://okdata.online/zh/apis/ptt/boards/list/) (`ptt.list.boards`): $0.007/次 · 每页约 40 条结果
 - [Nextdoor 城市社区列表](https://okdata.online/zh/apis/nextdoor/neighborhoods/list/) (`nextdoor.list.neighborhoods`): $0.0035/次 · 每页约 25 条结果
 - [Nextdoor 城市概况](https://okdata.online/zh/apis/nextdoor/cities/get/) (`nextdoor.get.city`): $0.0035/次
+- [微博账号的超话](https://okdata.online/zh/apis/weibo/users/super_topic/get/) (`weibo.get.user_super_topic`): $0.0025/次

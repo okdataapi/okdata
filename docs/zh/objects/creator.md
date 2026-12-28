@@ -46,9 +46,6 @@
 - [星图头条创作者搜索](https://okdata.online/zh/apis/toutiao/xingtu/creators/search/) (`toutiao.search.xingtu_creators`): $0.0035/次 · 每页约 20 位达人
 - [小红书蒲公英相似达人](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/related/) (`xiaohongshu.related.pgy_creators`): $0.045/次 · 每页约 4 位达人
 - [TikTok Shop 带货达人](https://okdata.online/zh/apis/tiktok/shop/creators/get/) (`tiktok.get.shop_creator`): $0.0025/次
-- [互选视频号达人详情](https://okdata.online/zh/apis/wechat_channels/huxuan/creators/get/) (`wechat_channels.huxuan.creators.get`): $0.095/次
-- [互选公众号达人搜索](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/search/) (`wechat_mp.huxuan.creators.search`): $0.19/次 · 每页约 30 位达人
-- [互选公众号达人详情](https://okdata.online/zh/apis/wechat_mp/huxuan/creators/get/) (`wechat_mp.huxuan.creators.get`): $0.095/次
 - [B 站花火 UP 主搜索](https://okdata.online/zh/apis/bilibili/huahuo/creators/search/) (`bilibili.huahuo.creators.search`): $0.028/次 · 每页约 20 位达人
 - [B 站花火 UP 主商业资料](https://okdata.online/zh/apis/bilibili/huahuo/creators/get/) (`bilibili.huahuo.creators.get`): $0.016/次
 - [B 站花火相似 UP 主](https://okdata.online/zh/apis/bilibili/huahuo/creators/similar/) (`bilibili.huahuo.creators.similar`): $0.016/次 · 每页约 20 位达人

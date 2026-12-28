@@ -4,13 +4,13 @@ Canonical page: https://okdata.online/answers/social-media-data-api-free-trial/
 
 > Testing a social data API before paying: what the trial credit on a new key covers for TikTok, Douyin, X and Weibo, what is free with no key at all, and other free tiers.
 
-**Short answer: **Yes. Every new okdata key starts with $0.20 of real balance, so test calls return real data from the platforms. A first test of one Douyin and one Weibo hot list, ten TikTok searches and twenty X profiles costs $0.08. Browsing the catalog, prices and fields costs nothing and needs no key, and calls refused for bad parameters never use the credit.
+**Short answer: **Yes. Every new okdata key starts with $0.20 of real balance, so test calls return real data from the platforms. A first test of one Douyin and one Weibo hot list, ten TikTok searches and twenty X profiles costs $0.10. Browsing the catalog, prices and fields costs nothing and needs no key, and calls refused for bad parameters never use the credit.
 
 The point of a trial is to answer one question before spending money: does the data actually help with my job? That means real responses, from real platforms, for your own keywords, not a sandbox with sample data.
 
 ## Free with no key at all
 
-- The catalog of all 1248 endpoints with parameters, fields and prices: `https://api.okdata.online/v1/catalog`.
+- The catalog of all 1395 endpoints with parameters, fields and prices: `https://api.okdata.online/v1/catalog`.
 - The service status: `https://api.okdata.online/v1/catalog/status`.
 - The MCP tools `find` and `describe` at https://api.okdata.online/mcp, which let an agent look up endpoints and prices before spending anything. See the [MCP guide](/mcp/).
 
@@ -23,8 +23,8 @@ A new key comes with $0.20. A sensible first test across four platforms:
 | Today's Douyin hot list | [Douyin hot search board](/apis/douyin/trends/list/) | 1 | $0.0025 |
 | Today's Weibo hot list | [Weibo hot search](/apis/weibo/trends/list/) | 1 | $0.0025 |
 | Your keyword on TikTok, ten pages | [TikTok video search](/apis/tiktok/videos/search/) | 10 | $0.025 |
-| Twenty X accounts you follow | [X account profile](/apis/x/users/get/) | 20 | $0.05 |
-| Total | | 32 | $0.08 |
+| Twenty X accounts you follow | [X account profile](/apis/x/users/get/) | 20 | $0.07 |
+| Total | | 32 | $0.10 |
 
 A typo in a parameter is refused before the call reaches the platform, so it does not eat the credit. An empty or failed answer that did reach one is charged like any call.
 
@@ -49,7 +49,7 @@ When the test answers your question, the [pricing page](/pricing/) has the cost 
 
 - [TikTok video search](https://okdata.online/apis/tiktok/videos/search/) `tiktok.videos.search`: $0.0025 per call · about 30 videos per page
 - [Douyin hot search board](https://okdata.online/apis/douyin/trends/list/) `douyin.trends.list`: $0.0025 per call · about 50 board entries per page
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 - [Weibo hot search](https://okdata.online/apis/weibo/trends/list/) `weibo.trends.list`: $0.0025 per call · about 50 board entries per page
 
 ## More about TikTok

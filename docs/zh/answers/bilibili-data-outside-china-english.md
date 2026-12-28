@@ -137,6 +137,7 @@ for c in creators:
 - [B 站的 mid（UID）是什么，从哪里拿到？](https://okdata.online/zh/answers/bilibili-mid-uid/)
 - [B站热门榜有接口吗？](https://okdata.online/zh/answers/bilibili-popular-board-api/)
 - [海外团队要抖音、微博、B 站三家的数据，有英文接口吗？](https://okdata.online/zh/answers/chinese-social-media-api-english/)
+- [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [评论接口](https://okdata.online/zh/roles/posts-comments-list/)
 - [账号信息接口](https://okdata.online/zh/roles/accounts-get/)
 - [内容详情接口](https://okdata.online/zh/roles/posts-get/)

@@ -33,3 +33,6 @@
 - [Pinterest 商品类目趋势](https://okdata.online/zh/apis/pinterest/product_categories/history/) (`pinterest.history.product_category`): $0.007/次
 - [Pinterest 相关搜索的走势](https://okdata.online/zh/apis/pinterest/keywords/related/history/) (`pinterest.history.related_keywords`): $0.0025/次 · 每页约 5 条结果
 - [Google Trends 搜索热度走势](https://okdata.online/zh/apis/google/trends/interest/history/) (`google.history.search_interest`): $0.022/次 · 每页约 5 条结果
+- [微博话题走势](https://okdata.online/zh/apis/weibo/topics/history/) (`weibo.history.topic`): $0.06/次
+- [微博关键词走势](https://okdata.online/zh/apis/weibo/keywords/history/) (`weibo.history.keyword`): $0.06/次
+- [微博智搜指数](https://okdata.online/zh/apis/weibo/ai_search/index/history/) (`weibo.history.ai_search_index`): $0.012/次

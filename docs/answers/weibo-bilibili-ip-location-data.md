@@ -82,6 +82,7 @@ For your own videos, Bilibili's creator centre shows audience regions, and Weibo
 - [How do I export Weibo search results to Excel?](https://okdata.online/answers/weibo-search-export-excel/)
 - [How do I get a Weibo user's follower count and profile from their UID?](https://okdata.online/answers/weibo-user-profile-by-uid/)
 - [Is there an MCP or API version of MediaCrawler for AI agents?](https://okdata.online/answers/mediacrawler-mcp-for-ai-agents/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Profile API](https://okdata.online/roles/accounts-get/)
 - [Post search API](https://okdata.online/roles/posts-search/)

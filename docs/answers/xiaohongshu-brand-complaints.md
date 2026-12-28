@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/xiaohongshu-brand-complaints/
 
 > Find negative Xiaohongshu (RedNote) notes and comments about a brand or product: the search words users actually write, a comment pull, and a cost per report.
 
-**Short answer: **Search the brand together with the words Xiaohongshu users use for bad experiences (避雷, 踩雷, 翻车, 拔草) sorted by latest, then pull the comments on the notes that drew the most discussion and filter them. With okdata a weekly report of 10 search pages and 30 comment pages costs $1.80.
+**Short answer: **Search the brand together with the words Xiaohongshu users use for bad experiences (避雷, 踩雷, 翻车, 拔草) sorted by latest, then pull the comments on the notes that drew the most discussion and filter them. With okdata a weekly report of 10 search pages and 30 comment pages costs $2.25.
 
 Complaints on Xiaohongshu rarely say "complaint". They look like a note titled "避雷！这款面霜千万别买" with 300 comments agreeing, or a calm review where the real problem sits in the replies. A brand team that only searches its brand name sees mostly ads and fan posts. The trick is to search the way unhappy users write.
 
@@ -25,8 +25,8 @@ A keyword filter (refund, fake, broke, rash, customer service) catches most of i
 | Step | Calls | Cost |
 |---|---|---|
 | 5 complaint phrasings × 2 pages | 10 | $0.45 |
-| Top 10 notes × 3 comment pages | 30 | $1.35 |
-| Per week | 40 | $1.80 |
+| Top 10 notes × 3 comment pages | 30 | $1.80 |
+| Per week | 40 | $2.25 |
 
 ## Example
 
@@ -53,7 +53,7 @@ Social listening suites do this with dashboards and alerting and suit teams that
 ## Endpoints used
 
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
 - [Xiaohongshu note detail](https://okdata.online/apis/xiaohongshu/notes/get/) `xiaohongshu.notes.get`: $0.045 per call
 
 ## More about Xiaohongshu (RedNote)
@@ -63,15 +63,15 @@ Social listening suites do this with dashboards and alerting and suit teams that
 - [How to export Xiaohongshu comments for a keyword](https://okdata.online/guides/xiaohongshu-note-comments/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
 - [How to search Xiaohongshu notes and export them to CSV](https://okdata.online/guides/xiaohongshu-search-export-notes/)
+- [How do I get Xiaohongshu (RedNote) note data in bulk?](https://okdata.online/answers/xiaohongshu-batch-notes-data/)
 - [How can a university outside China see what Chinese students say about it on Xiaohongshu (RedNote) and Zhihu?](https://okdata.online/answers/chinese-students-university-xiaohongshu-zhihu/)
 - [How can a tourism board or hotel outside China see what Chinese travelers post on Xiaohongshu (RedNote)?](https://okdata.online/answers/chinese-travelers-xiaohongshu-posts/)
 - [How much does a Xiaohongshu (RedNote) note search API cost, per 1,000 notes and comments?](https://okdata.online/answers/xiaohongshu-note-search-api-price/)
 - [Is there a Xiaohongshu MCP server that doesn't need a QR code login?](https://okdata.online/answers/xiaohongshu-mcp-qr-login-expires/)
 - [How do I get Douyin, Xiaohongshu and WeChat data into Qwen?](https://okdata.online/answers/qwen-douyin-xiaohongshu-data/)
-- [Can Tencent Yuanbao read Douyin and Xiaohongshu data?](https://okdata.online/answers/yuanbao-douyin-xiaohongshu-data/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Scraping it yourself vs a per-call data API: cost, upkeep and risk](https://okdata.online/compare/scraping-vs-data-api/)
 - [How to choose a social media data API (2026)](https://okdata.online/compare/social-media-data-apis/)
-- [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 
 ## Sources
 

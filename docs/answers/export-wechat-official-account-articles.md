@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/export-wechat-official-account-art
 
 > Export an Official Account's whole article history, with titles, links and full text, with no QR login or WeChat cookies. Three endpoints, the cost, and code.
 
-**Short answer: **Find the account's original ID (gh_…) with okdata's Official Account search, or skip that step if you know its WeChat ID. Page through its history 10 articles per call ($0.022 each), then fetch each article's full text for $0.022. No QR login or cookie is involved. A 500-article account costs $12.74 in full, or $1.74 for titles and links only.
+**Short answer: **Find the account's original ID (gh_…) with okdata's Official Account search, or skip that step if you know its WeChat ID. Page through its history 10 articles per call ($0.028 each), then fetch each article's full text for $0.022. No QR login or cookie is involved. A 500-article account costs $13.04 in full, or $2.04 for titles and links only.
 
 The usual ways to export an Official Account's history need someone to scan a QR code with a WeChat account, and they break when that session expires. With okdata you send an API key and nothing else: no WeChat account, no cookie, no scan.
 
@@ -18,13 +18,13 @@ The usual ways to export an Official Account's history need someone to scan a QR
 
 | Account size | Calls | Cost |
 |---|---|---|
-| 500 articles, titles and links | 1 + 50 | $1.74 |
-| 500 articles, full text | 1 + 50 + 500 | $12.74 |
-| Only the 20 newest, full text | 1 + 2 + 20 | $1.124 |
+| 500 articles, titles and links | 1 + 50 | $2.04 |
+| 500 articles, full text | 1 + 50 + 500 | $13.04 |
+| Only the 20 newest, full text | 1 + 2 + 20 | $1.136 |
 
 Deleted articles return `not_found` and are charged like any call, as is a call that fails at the platform, so budget for the full count.
 
-Reads and likes are a separate call per article: [Official Account article stats](/apis/wechat_mp/articles/metrics/) takes the link and returns reads, likes, 在看, shares, saves and comments for $0.035. For all 500 articles that adds $17.50. If you only want a sense of what did well, the headlines (`ext.position` 1 with `view=full`) or the last 50 articles, $1.75, are usually enough.
+Reads and likes are a separate call per article: [Official Account article stats](/apis/wechat_mp/articles/metrics/) takes the link and returns reads, likes, 在看, shares, saves and comments for $0.045. For all 500 articles that adds $22.50. If you only want a sense of what did well, the headlines (`ext.position` 1 with `view=full`) or the last 50 articles, $2.25, are usually enough.
 
 ## Code
 
@@ -66,9 +66,9 @@ with open("articles.jsonl", "w", encoding="utf-8") as out:
 ## Endpoints used
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`: $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
 
 ## More about WeChat Official Accounts
 
@@ -80,12 +80,12 @@ with open("articles.jsonl", "w", encoding="utf-8") as out:
 - [Is there an MCP server for WeChat Official Account articles?](https://okdata.online/answers/wechat-official-account-mcp-server/)
 - [Is there an API for WeChat article read counts and likes?](https://okdata.online/answers/wechat-article-read-count-api/)
 - [What are the WeChat Official Account API call limits, and can it read other accounts' articles?](https://okdata.online/answers/wechat-mp-api-limits/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

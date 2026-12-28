@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/wechat-gh-original-id/
 
 > The original ID (原始ID) is gh_ plus a short hex string, fixed when the account is created. How it differs from the WeChat ID, AppID and __biz, and how APIs take and return it.
 
-**Short answer: **It is the account's permanent internal name: gh_ followed by a hexadecimal string, usually 12 characters, such as gh_7a41c09e2b5d, set at registration and never changed. Unlike the WeChat ID it cannot be edited, and unlike the AppID it is not a developer credential. okdata's Official Account search returns it as id ($0.064 per account found) and article history takes it to list articles for $0.022 a page.
+**Short answer: **It is the account's permanent internal name: gh_ followed by a hexadecimal string, usually 12 characters, such as gh_7a41c09e2b5d, set at registration and never changed. Unlike the WeChat ID it cannot be edited, and unlike the AppID it is not a developer credential. okdata's Official Account search returns it as id ($0.064 per account found) and article history takes it to list articles for $0.028 a page.
 
 Every WeChat Official Account gets an original ID (原始ID) when it is registered: the letters `gh_` followed by a hexadecimal string, usually 12 characters, for example `gh_7a41c09e2b5d`. The owner sees it in the account's settings on mp.weixin.qq.com, listed as 原始ID among the registration details. Readers almost never see it, which is why a list of account names from a media plan cannot be fed straight into monitoring tools: those tools key on the gh_ ID because it is the one identifier that never changes. Names can be edited, WeChat IDs can be set or changed, but the original ID stays with the account for life.
 
@@ -29,7 +29,7 @@ Two cautions. A gh_ ID is not proof of an Official Account: mini programs have o
 |---|---|---|
 | A name to its gh_ ID | 1 | $0.064 per account returned, at most $0.64 |
 | One article link to its account's gh_ ID | 1 | $0.022 |
-| The latest 10 articles of a gh_ ID | 1 | $0.022 |
+| The latest 10 articles of a gh_ ID | 1 | $0.028 |
 
 ## Example
 
@@ -49,7 +49,7 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 ## Endpoints used
 
 - [Official Account search](https://okdata.online/apis/wechat_mp/accounts/search/) `wechat_mp.accounts.search`: $0.064 per account · at most $0.64 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
 
 ## More about WeChat Official Accounts
@@ -62,12 +62,12 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
 - [What is __biz in a WeChat article link?](https://okdata.online/answers/wechat-biz-parameter/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

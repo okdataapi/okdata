@@ -1,5 +1,5 @@
 // @okdata/sdk: one typed method per okdata endpoint, safe retries, paging with a spend limit.
-export { OkData, DEFAULT_BASE_URL, ENV_API_KEY, ENV_BASE_URL, endpoint, type OkDataOptions } from './client.js';
+export { OkData, DEFAULT_BASE_URL, DEFAULT_TIMEOUT_MS, ENV_API_KEY, ENV_BASE_URL, endpoint, type OkDataOptions } from './client.js';
 export { OkDataError, OkDataConnectionError, isOkDataError, type ClientErrorCode, type OkDataErrorInit } from './errors.js';
 export { Pager, ItemPager, type PageOptions, type StopReason } from './paging.js';
 export { fromMicros, toMicros } from './money.js';

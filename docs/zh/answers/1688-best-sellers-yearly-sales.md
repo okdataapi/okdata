@@ -96,6 +96,7 @@ for sold, price, title, shop, url in sorted(rows, reverse=True):
 - [人在海外，怎么把同一个商品在 1688、淘宝、闲鱼上的价格放在一起比？](https://okdata.online/zh/answers/china-price-levels-1688-taobao-xianyu/)
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
 - [商品搜索接口](https://okdata.online/zh/roles/products-search/)
+- [1688 热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/1688/)
 
 ## 资料来源
 

@@ -68,3 +68,11 @@
 - [B 站番剧更新时间表](https://okdata.online/zh/apis/bilibili/bangumi/schedule/list/) (`bilibili.list.bangumi_schedule`): $0.095/次 · 每页约 50 条结果
 - [B 站漫画榜](https://okdata.online/zh/apis/bilibili/manga/trending/) (`bilibili.trending.manga`): $0.095/次 · 每页约 50 条结果
 - [爱奇艺分类热榜](https://okdata.online/zh/apis/iqiyi/titles/trending/) (`iqiyi.trending.titles`): $0.045/次 · 每页约 20 条结果
+- [豆瓣条目搜索](https://okdata.online/zh/apis/douban/titles/search/) (`douban.search.titles`): $0.0035/次 · 每页约 20 条结果
+- [红果短剧榜单](https://okdata.online/zh/apis/hongguo/series/trending/) (`hongguo.trending.series`): $0.016/次 · 每页约 20 条结果
+- [红果短剧详情](https://okdata.online/zh/apis/hongguo/series/get/) (`hongguo.get.series`): $0.0035/次
+- [爱奇艺片库筛选](https://okdata.online/zh/apis/iqiyi/titles/list/) (`iqiyi.list.titles`): $0.095/次 · 每页约 48 条结果
+- [番茄小说榜单](https://okdata.online/zh/apis/fanqie/books/trending/) (`fanqie.trending.books`): $0.06/次 · 每页约 20 条结果
+- [番茄小说详情](https://okdata.online/zh/apis/fanqie/books/get/) (`fanqie.get.book`): $0.035/次
+- [B 站番剧影视片库](https://okdata.online/zh/apis/bilibili/bangumi/library/list/) (`bilibili.list.bangumi_library`): $0.045/次 · 每页约 20 条结果
+- [B 站番剧影视热门榜](https://okdata.online/zh/apis/bilibili/bangumi/ranking/list/) (`bilibili.list.bangumi_ranking`): $0.095/次 · 每页约 100 条结果

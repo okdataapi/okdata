@@ -20,3 +20,5 @@
 ## 返回 Question 的接口
 
 - [淘宝商品问大家](https://okdata.online/zh/apis/taobao/products/questions/list/) (`taobao.products.questions.list`): $0.06/次 · 每页约 10 条结果
+- [Trendyol 商品问答](https://okdata.online/zh/apis/trendyol/products/questions/list/) (`trendyol.list.product_questions`): $0.012/次 · 每页约 20 条结果
+- [Wildberries 商品问答](https://okdata.online/zh/apis/wildberries/products/questions/list/) (`wildberries.list.product_questions`): $0.012/次 · 每页约 20 条结果

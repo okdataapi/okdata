@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/wechat-headline-vs-secondary-artic
 
 > Real read counts for every slot of three pushes from one large WeChat Official Account: where the drop happens, why it matters for ad buys and benchmarks, and how to measure any account by API.
 
-**Short answer: **A lot, and most of it after slot 2. In three pushes from 36Kr on 27 November 2026, every headline had 94,000 to 100,000+ reads, slot 2 had 26,000 to 67,000, and slot 4 had 1,400 to 3,300, roughly 30 to 67 times fewer than the headline. To measure any account, list its articles with [okdata's Official Account article history](/apis/wechat_mp/accounts/articles/list/) and fetch each article's reads with [article stats](/apis/wechat_mp/articles/metrics/): one push of five articles costs $0.197.
+**Short answer: **A lot, and most of it after slot 2. In three pushes from 36Kr on 27 November 2026, every headline had 94,000 to 100,000+ reads, slot 2 had 26,000 to 67,000, and slot 4 had 1,400 to 3,300, roughly 30 to 67 times fewer than the headline. To measure any account, list its articles with [okdata's Official Account article history](/apis/wechat_mp/accounts/articles/list/) and fetch each article's reads with [article stats](/apis/wechat_mp/articles/metrics/): one push of five articles costs $0.253.
 
 A WeChat Official Account sends its articles in pushes: one headline with a large cover, then up to seven secondary articles below it in the same message. If you buy sponsored content in China, or benchmark a competitor's account from abroad, the slot matters more than almost anything else: a quote for "an article on account X" means very different reach depending on where it sits.
 
@@ -57,12 +57,12 @@ From Claude, Cursor or any MCP client connected to the [okdata MCP server](/mcp/
 
 ## What it costs
 
-One push of five articles: $0.197. Ten recent pushes of one account, about 40 articles: $1.444. A new key comes with $0.20 of trial credit, enough to measure a push or two.
+One push of five articles: $0.253. Ten recent pushes of one account, about 40 articles: $1.856. A new key comes with $0.20 of trial credit, enough to measure a push or two.
 
 ## Endpoints used
 
-- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.035 per call
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Official Account article stats](https://okdata.online/apis/wechat_mp/articles/metrics/) `wechat_mp.articles.metrics`: $0.045 per call
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
 
 ## More about WeChat Official Accounts
@@ -75,12 +75,12 @@ One push of five articles: $0.197. Ten recent pushes of one account, about 40 ar
 - [How do I export all articles of a WeChat Official Account without logging in?](https://okdata.online/answers/export-wechat-official-account-articles/)
 - [How do I monitor competitors' WeChat Official Accounts for new articles?](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/)
 - [How do I get past WeChat's 200013 freq control error when fetching Official Account articles?](https://okdata.online/answers/wechat-200013-freq-control/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Official platform APIs vs third-party data APIs (2026)](https://okdata.online/compare/official-apis-vs-data-apis/)
 - [MCP servers for social media data: self-hosted vs hosted](https://okdata.online/compare/social-media-data-mcp-servers/)
 - [Xiaohongshu, Douyin and WeChat MCP servers: self-hosted vs hosted](https://okdata.online/compare/xiaohongshu-douyin-wechat-mcp-servers/)
 - [WeChat article APIs: official vs third-party vs open-source (2026)](https://okdata.online/compare/wechat-article-data-apis/)
 - [Ways to get WeChat Official Account data: the official API, RSS bridges and data APIs](https://okdata.online/compare/wechat-official-account-data-apis/)
-- [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 
 ## Sources
 

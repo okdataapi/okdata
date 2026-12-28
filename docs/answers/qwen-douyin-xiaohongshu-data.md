@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/qwen-douyin-xiaohongshu-data/
 
 > The Qwen app documents no way to add your own data source. QwenWork's desktop app takes a custom MCP connector: add okdata once, then ask in plain words for Douyin, Xiaohongshu and WeChat data.
 
-**Short answer: **Use the QwenWork desktop app. Under Extensions → Connectors → + Add, add okdata as a custom MCP server once, with its URL and your key; after that you ask in plain words, such as "what did our rivals post on Douyin this week and what are the comments saying", and it fetches the data. Alibaba's description of the Qwen app mentions no MCP or custom connectors and says nothing about reading Douyin or Xiaohongshu links. okdata is pay per call with no monthly fee: a page of a Douyin account's videos is $0.0025, a page of Xiaohongshu search $0.045, a page of an Official Account's articles $0.022. A weekly scan of three rivals across the three platforms is 30 calls, about $0.5745.
+**Short answer: **Use the QwenWork desktop app. Under Extensions → Connectors → + Add, add okdata as a custom MCP server once, with its URL and your key; after that you ask in plain words, such as "what did our rivals post on Douyin this week and what are the comments saying", and it fetches the data. Alibaba's description of the Qwen app mentions no MCP or custom connectors and says nothing about reading Douyin or Xiaohongshu links. okdata is pay per call with no monthly fee: a page of a Douyin account's videos is $0.0025, a page of Xiaohongshu search $0.045, a page of an Official Account's articles $0.028. A weekly scan of three rivals across the three platforms is 30 calls, about $0.6825.
 
 "Qwen" is several products now, and only one of them can take your own data source.
 
@@ -30,10 +30,10 @@ From then on, just ask. A Douyin share link goes to [Douyin video details](/apis
 | Douyin: newest page of each rival's [videos](/apis/douyin/users/videos/list/) | 3 | $0.0075 |
 | Douyin: top 2 videos each, 2 comment pages | 12 | $0.03 |
 | Xiaohongshu: search each brand name, newest first, 1 page | 3 | $0.135 |
-| Xiaohongshu: top 2 notes each, 1 [comment](/apis/xiaohongshu/notes/comments/list/) page | 6 | $0.27 |
-| Official Accounts: newest page of articles | 3 | $0.066 |
+| Xiaohongshu: top 2 notes each, 1 [comment](/apis/xiaohongshu/notes/comments/list/) page | 6 | $0.36 |
+| Official Accounts: newest page of articles | 3 | $0.084 |
 | Official Accounts: full text of the newest article | 3 | $0.066 |
-| Weekly total | 30 | $0.5745 |
+| Weekly total | 30 | $0.6825 |
 
 QwenWork's own points are a separate bill. QwenWork also has a built-in browser connector that drives your logged-in Chrome; it is fine for a link or two, but Alibaba notes it is slower than chat, takes over the tab, and leaves captchas and QR logins to you.
 
@@ -67,8 +67,8 @@ Upload `notes.txt` to the Qwen app (its listing says it takes ten files at once)
 - [Douyin account videos](https://okdata.online/apis/douyin/users/videos/list/) `douyin.users.videos.list`: $0.0025 per call · about 20 videos per page
 - [Douyin video comments](https://okdata.online/apis/douyin/videos/comments/list/) `douyin.videos.comments.list`: $0.0025 per call · about 20 comments per page
 - [Xiaohongshu note search](https://okdata.online/apis/xiaohongshu/notes/search/) `xiaohongshu.notes.search`: $0.045 per call · about 20 notes per page
-- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.045 per call · about 10 comments per page
-- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.022 per call · about 10 articles per page
+- [Xiaohongshu note comments](https://okdata.online/apis/xiaohongshu/notes/comments/list/) `xiaohongshu.notes.comments.list`: $0.06 per call · about 10 comments per page
+- [Official Account article history](https://okdata.online/apis/wechat_mp/accounts/articles/list/) `wechat_mp.accounts.articles.list`: $0.028 per call · about 10 articles per page
 - [Official Account article detail](https://okdata.online/apis/wechat_mp/articles/get/) `wechat_mp.articles.get`: $0.022 per call
 - [Douyin video search](https://okdata.online/apis/douyin/videos/search/) `douyin.videos.search`: $0.022 per call · about 7 videos per page
 - [Douyin video detail](https://okdata.online/apis/douyin/videos/get/) `douyin.videos.get`: $0.0025 per call

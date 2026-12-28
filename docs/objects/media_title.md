@@ -68,3 +68,11 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Bilibili anime schedule](https://okdata.online/apis/bilibili/bangumi/schedule/list/) (`bilibili.list.bangumi_schedule`): $0.095 per call · about 50 results per page
 - [Bilibili Manga charts](https://okdata.online/apis/bilibili/manga/trending/) (`bilibili.trending.manga`): $0.095 per call · about 50 results per page
 - [iQIYI hot lists](https://okdata.online/apis/iqiyi/titles/trending/) (`iqiyi.trending.titles`): $0.045 per call · about 20 results per page
+- [Douban title search](https://okdata.online/apis/douban/titles/search/) (`douban.search.titles`): $0.0035 per call · about 20 results per page
+- [Hongguo short-drama charts](https://okdata.online/apis/hongguo/series/trending/) (`hongguo.trending.series`): $0.016 per call · about 20 results per page
+- [Hongguo series details](https://okdata.online/apis/hongguo/series/get/) (`hongguo.get.series`): $0.0035 per call
+- [iQIYI catalog by category](https://okdata.online/apis/iqiyi/titles/list/) (`iqiyi.list.titles`): $0.095 per call · about 48 results per page
+- [Fanqie Novel charts](https://okdata.online/apis/fanqie/books/trending/) (`fanqie.trending.books`): $0.06 per call · about 20 results per page
+- [Fanqie novel details](https://okdata.online/apis/fanqie/books/get/) (`fanqie.get.book`): $0.035 per call
+- [Bilibili anime and film library](https://okdata.online/apis/bilibili/bangumi/library/list/) (`bilibili.list.bangumi_library`): $0.045 per call · about 20 results per page
+- [Bilibili anime and film charts](https://okdata.online/apis/bilibili/bangumi/ranking/list/) (`bilibili.list.bangumi_ranking`): $0.095 per call · about 100 results per page

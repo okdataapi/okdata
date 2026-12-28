@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "online.okdata/mcp",
   "title": "okdata",
-  "description": "Social data from 130+ platforms: RedNote, Douyin, WeChat, TikTok, X. 1,200+ endpoints, pay per call.",
-  "version": "1.1.2",
+  "description": "Social data from 130+ platforms: RedNote, Douyin, WeChat, TikTok, X. 1,300+ endpoints, pay per call.",
+  "version": "1.1.3",
   "websiteUrl": "https://okdata.online/mcp/",
   "repository": {
     "url": "https://github.com/okdataapi/okdata",
@@ -23,7 +23,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@okdata/mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },

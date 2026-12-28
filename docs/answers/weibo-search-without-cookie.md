@@ -76,6 +76,7 @@ To run the same search from Claude or another agent, connect the [MCP server](/m
 - [How do I find Weibo bloggers (KOLs) in a niche?](https://okdata.online/answers/weibo-find-kols-in-niche/)
 - [How do I get alerted when my brand or a keyword hits Weibo hot search?](https://okdata.online/answers/weibo-hot-search-brand-alert/)
 - [How do I export Weibo search results to Excel?](https://okdata.online/answers/weibo-search-export-excel/)
+- [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Account posts API](https://okdata.online/roles/accounts-posts-list/)
 - [Post detail API](https://okdata.online/roles/posts-get/)

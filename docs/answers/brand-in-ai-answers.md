@@ -60,7 +60,7 @@ for q in QUESTIONS:
             f"https://api.okdata.online/v1/ai_search/{a}/answers/get",
             headers={"Authorization": f"Bearer {os.environ['OKDATA_API_KEY']}"},
             params={"query": q},
-            timeout=180,
+            timeout=330,
         )
         item = r.json()["data"]["item"]
         text = item.get("ai_overview") or ""
@@ -116,4 +116,4 @@ Where people asked this (read 2026-12-11):
 
 - https://developer.aliyun.com/article/1740674
 
-Updated 2026-12-20
+Updated 2026-12-26

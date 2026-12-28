@@ -50,6 +50,7 @@
 - [人在海外，如何在 1688 找到真正的源头工厂，而非贸易商？](https://okdata.online/zh/answers/1688-find-factory-api/)
 - [商品详情接口](https://okdata.online/zh/roles/products-get/)
 - [商品搜索接口](https://okdata.online/zh/roles/products-search/)
+- [1688 热搜词：今日榜单](https://okdata.online/zh/tools/hot-search/1688/)
 
 ## 资料来源
 

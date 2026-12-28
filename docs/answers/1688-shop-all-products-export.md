@@ -47,6 +47,7 @@ Loop over the cursor and write title, price, units sold and link to a CSV; an LL
 - [How can I find real factories on 1688, not traders, from outside China?](https://okdata.online/answers/1688-find-factory-api/)
 - [Product detail API](https://okdata.online/roles/products-get/)
 - [Product search API](https://okdata.online/roles/products-search/)
+- [1688 trending searches: today’s list](https://okdata.online/tools/hot-search/1688/)
 
 ## Sources
 

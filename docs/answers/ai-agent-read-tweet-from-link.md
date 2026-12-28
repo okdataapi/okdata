@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/ai-agent-read-tweet-from-link/
 
 > X blocks most bots, so Claude's web fetch fails on x.com links. Give the agent a tool that fetches an X post's text, media and engagement by its link. Cost and code.
 
-**Short answer: **Give the agent a tool that fetches the post by its link instead of loading x.com: okdata's X post detail takes an x.com or twitter.com status link and returns the text, media, views, likes, reposts and reply count for $0.0025. The author's profile costs another $0.0025, and no X account or developer app is involved.
+**Short answer: **Give the agent a tool that fetches the post by its link instead of loading x.com: okdata's X post detail takes an x.com or twitter.com status link and returns the text, media, views, likes, reposts and reply count for $0.0025. The author's profile costs another $0.0035, and no X account or developer app is involved.
 
 You are in Claude Code, you paste three links from a launch thread and ask what people are saying and who these accounts are. The web fetch tool comes back with a login wall, a JavaScript shell or a refusal, because x.com shows almost nothing to visitors without a session. People work around it with shell scripts that route through third-party mirrors, and those break whenever the mirror does. A sturdier fix is a tool that takes the link and returns the post as data.
 
@@ -45,8 +45,8 @@ print(read_post("https://x.com/user/status/1850000000000000000"))
 | Task | Calls | Cost |
 |---|---|---|
 | One post | 1 | $0.0025 |
-| One post and its author | 2 | $0.005 |
-| 3 posts and 3 authors | 6 | $0.015 |
+| One post and its author | 2 | $0.006 |
+| 3 posts and 3 authors | 6 | $0.018 |
 | 1,000 links from a spreadsheet | 1,000 | $2.50 |
 
 ## Gotchas
@@ -64,7 +64,7 @@ The official X API is the right choice when you also need to post or reply, or w
 ## Endpoints used
 
 - [X post detail](https://okdata.online/apis/x/posts/get/) `x.posts.get`: $0.0025 per call
-- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0025 per account · at most $0.25 per call
+- [X account profile](https://okdata.online/apis/x/users/get/) `x.users.get`: $0.0035 per account · at most $0.35 per call
 
 ## More about X (Twitter)
 

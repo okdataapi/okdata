@@ -190,3 +190,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xianyu listing search](https://okdata.online/apis/xianyu/products/search/): $0.035 per call · about 10 products per page
 - [Xianyu listing details](https://okdata.online/apis/xianyu/products/get/): $0.035 per call
 - [Xianyu home channels](https://okdata.online/apis/xianyu/channels/products/list/): $0.06 per call · about 30 products per page
+- [Xianyu trending searches](https://okdata.online/apis/xianyu/trends/list/): $0.0025 per call · about 10 board entries per page
+- [Xianyu search suggestions](https://okdata.online/apis/xianyu/suggestions/list/): $0.007 per call · about 10 board entries per page

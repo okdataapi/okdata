@@ -201,3 +201,20 @@ console.log('cost: $' + body.meta.billing.amount);
 - [微博精选视频](https://okdata.online/zh/apis/weibo/videos/featured/list/)：$0.0025/次 · 每页约 10 条帖子
 - [微博相似搜索词](https://okdata.online/zh/apis/weibo/keywords/related/)：$0.0025/次 · 每页约 50 条结果
 - [微博用户相册](https://okdata.online/zh/apis/weibo/users/photos/list/)：$0.0025/次 · 每页约 20 条结果
+- [微博视频搜索](https://okdata.online/zh/apis/weibo/videos/search/)：$0.0025/次 · 每页约 10 条视频
+- [微博视频频道](https://okdata.online/zh/apis/weibo/videos/channels/list/)：$0.007/次 · 每页约 95 条结果
+- [微博视频频道的视频](https://okdata.online/zh/apis/weibo/channels/videos/list/)：$0.0025/次 · 每页约 20 条视频
+- [微博用户的音频](https://okdata.online/zh/apis/weibo/users/audios/list/)：$0.0025/次 · 每页约 20 条帖子
+- [微博账号的超话](https://okdata.online/zh/apis/weibo/users/super_topic/get/)：$0.0025/次
+- [微博正在直播的直播间](https://okdata.online/zh/apis/weibo/live/rooms/list/)：$0.06/次 · 每页约 50 条结果
+- [微博直播间](https://okdata.online/zh/apis/weibo/live/rooms/get/)：$0.035/次
+- [微博头条文章](https://okdata.online/zh/apis/weibo/articles/get/)：$0.035/次
+- [微博今日热搜](https://okdata.online/zh/apis/weibo/trends/today/list/)：$0.0025/次 · 每页约 50 条榜单
+- [微博单条热搜记录](https://okdata.online/zh/apis/weibo/trends/get/)：$0.035/次
+- [微博每日热搜简报](https://okdata.online/zh/apis/weibo/trends/briefs/list/)：$0.0025/次 · 每页约 20 条结果
+- [微博话题数据](https://okdata.online/zh/apis/weibo/topics/get/)：$0.035/次
+- [微博话题走势](https://okdata.online/zh/apis/weibo/topics/history/)：$0.06/次
+- [微博关键词声量](https://okdata.online/zh/apis/weibo/keywords/metrics/)：$0.035/次
+- [微博关键词走势](https://okdata.online/zh/apis/weibo/keywords/history/)：$0.06/次
+- [微博智搜指数](https://okdata.online/zh/apis/weibo/ai_search/index/history/)：$0.012/次
+- [微博智搜相关问题](https://okdata.online/zh/apis/weibo/questions/related/)：$0.0025/次 · 每页约 3 条结果

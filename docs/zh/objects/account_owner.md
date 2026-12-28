@@ -23,3 +23,4 @@
 ## 返回 AccountOwner 的接口
 
 - [公众号主体信息](https://okdata.online/zh/apis/wechat_mp/accounts/owner/get/) (`wechat_mp.get.account_owner`): $0.19/次
+- [视频号账号主体信息](https://okdata.online/zh/apis/wechat_channels/users/owner/get/) (`wechat_channels.get.account_owner`): $0.022/次

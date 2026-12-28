@@ -1,10 +1,10 @@
 # 快手 API
 
-> 视频、账号、评论、直播和热榜。
+> 视频、账号、评论、直播和热榜，以及小店商品、带图评价和店铺。
 
 网页版：https://okdata.online/zh/apis/kuaishou/
 
-20 个接口，每次 $0.0025 到 $0.06。地区：中国大陆。不需要快手账号或 Cookie。
+24 个接口，每次 $0.0025 到 $0.06。地区：中国大陆。不需要快手账号或 Cookie。
 
 | 接口 | ID | 返回 | 价格 |
 |---|---|---|---|
@@ -28,13 +28,17 @@
 | [快手热搜人物榜](https://okdata.online/zh/apis/kuaishou/users/trending/) | `kuaishou.trending.users` | Account[] | $0.0025/次 · 每页约 50 个账号 |
 | [快手精选推荐](https://okdata.online/zh/apis/kuaishou/home/videos/list/) | `kuaishou.list.home_videos` | Post[] | $0.0025/次 · 每页约 4 条视频 |
 | [快手音乐搜索](https://okdata.online/zh/apis/kuaishou/music/search/) | `kuaishou.search.music` | Music[] | $0.022/次 · 每页约 48 条结果 |
+| [快手图文作品搜索](https://okdata.online/zh/apis/kuaishou/images/search/) | `kuaishou.search.images` | Post[] | $0.022/次 · 每页约 20 条帖子 |
+| [快手小店商品详情](https://okdata.online/zh/apis/kuaishou/products/get/) | `kuaishou.get.product` | Product | $0.035/次 |
+| [快手小店商品带图评价](https://okdata.online/zh/apis/kuaishou/products/reviews/list/) | `kuaishou.list.product_reviews` | Review[] | $0.035/次 · 每页约 10 条评价 |
+| [快手小店店铺资料](https://okdata.online/zh/apis/kuaishou/shops/get/) | `kuaishou.get.shop` | Shop | $0.012/次 |
 
 ## 适合做什么
 
-- 内容调研: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.video_transcript`, `kuaishou.get.video_media`, `kuaishou.music.trending`, `kuaishou.list.home_videos`, `kuaishou.search.music`
-- 竞品监控: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.list.user_videos`, `kuaishou.live.users.get`, `kuaishou.brands.trending`, `kuaishou.search.live_rooms`
-- 口碑分析: `kuaishou.list.video_comments`, `kuaishou.list.comment_replies`
+- 内容调研: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.video_transcript`, `kuaishou.get.video_media`, `kuaishou.music.trending`, `kuaishou.list.home_videos`, `kuaishou.search.music`, `kuaishou.search.images`
+- 竞品监控: `kuaishou.search.videos`, `kuaishou.get.video`, `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.list.user_videos`, `kuaishou.live.users.get`, `kuaishou.brands.trending`, `kuaishou.search.live_rooms`, `kuaishou.get.product`, `kuaishou.get.shop`
+- 口碑分析: `kuaishou.list.video_comments`, `kuaishou.list.comment_replies`, `kuaishou.list.product_reviews`
 - 找博主: `kuaishou.get.user`, `kuaishou.search.users`, `kuaishou.live.rooms.trending`, `kuaishou.search.live_rooms`, `kuaishou.trending.users`
 - 热点研究: `kuaishou.list.trends`, `kuaishou.live.rooms.trending`, `kuaishou.live.products.trending`, `kuaishou.hotspots.list`, `kuaishou.brands.trending`, `kuaishou.music.trending`, `kuaishou.trending.users`, `kuaishou.list.home_videos`, `kuaishou.search.music`
-- 选品定价: `kuaishou.live.products.trending`
+- 选品定价: `kuaishou.live.products.trending`, `kuaishou.get.product`, `kuaishou.list.product_reviews`, `kuaishou.get.shop`
 - 视频转文字: `kuaishou.get.video_transcript`
