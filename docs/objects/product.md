@@ -175,3 +175,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [An App Store developer's apps](https://okdata.online/apis/app_store/developers/apps/list/) (`app_store.list.developer_apps`): $0.007 per call · about 50 products per page
 - [Kuaishou shop product](https://okdata.online/apis/kuaishou/products/get/) (`kuaishou.get.product`): $0.035 per call
 - [Shopee flash sale](https://okdata.online/apis/shopee/flash_sales/list/) (`shopee.list.flash_sales`): $0.035 per call · about 16 products per page
+- [Xianyu seller listings](https://okdata.online/apis/xianyu/sellers/products/list/) (`xianyu.list.seller_products`): $0.005 per call · about 10 products per page
+- [G2 software alternatives](https://okdata.online/apis/g2/products/alternatives/list/) (`g2.list.product_alternatives`): $0.0035 per call · about 10 products per page

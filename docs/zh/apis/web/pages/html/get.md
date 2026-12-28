@@ -198,3 +198,5 @@ console.log('cost: $' + body.meta.billing.amount);
 ## 网页的其他接口
 
 - [网页转 Markdown](https://okdata.online/zh/apis/web/pages/markdown/get/)：$0.005/次
+- [批量网页转 Markdown](https://okdata.online/zh/apis/web/pages/list/)：$0.005/次 · 每页约 20 条帖子
+- [整站网页转 Markdown](https://okdata.online/zh/apis/web/sites/pages/list/)：$0.005/次 · 每页约 10 条帖子

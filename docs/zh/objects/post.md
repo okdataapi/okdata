@@ -426,3 +426,5 @@
 - [Behance 作品搜索](https://okdata.online/zh/apis/behance/projects/search/) (`behance.search.projects`): $0.022/次 · 每页约 24 条帖子
 - [Behance 作品详情](https://okdata.online/zh/apis/behance/projects/get/) (`behance.get.project`): $0.0025/次
 - [Behance 设计师的作品](https://okdata.online/zh/apis/behance/users/projects/list/) (`behance.list.user_projects`): $0.012/次 · 每页约 12 条帖子
+- [批量网页转 Markdown](https://okdata.online/zh/apis/web/pages/list/) (`web.list.pages`): $0.005/次 · 每页约 20 条帖子
+- [整站网页转 Markdown](https://okdata.online/zh/apis/web/sites/pages/list/) (`web.list.site_pages`): $0.005/次 · 每页约 10 条帖子

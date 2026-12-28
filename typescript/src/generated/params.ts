@@ -11524,6 +11524,61 @@ export type BehanceListUserProjectsParams = CommonParams & {
   cursor?: string;
 };
 
+/** Parameters of Xianyu seller listings (`xianyu.list.seller_products`). */
+export type XianyuListSellerProductsParams = CommonParams & {
+  /** The seller's numeric ID, as xianyu.products.get gives it (shop.id), or the seller's page link (https://www.goofish.com/personal?userId=…). Example: `2223226660942`. */
+  id: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of G2 software alternatives (`g2.list.product_alternatives`). */
+export type G2ListProductAlternativesParams = CommonParams & {
+  /** The product's G2 link, https://www.g2.com/products/<slug>. Example: `https://www.g2.com/products/docusign`. */
+  url: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Google Lens search by image (`google.search.images_by_image`). */
+export type GoogleSearchImagesByImageParams = CommonParams & {
+  /** A direct link to the picture (http or https). A picture behind a login or hotlink protection cannot be read. Example: `https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/500px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg`. */
+  image_url: string;
+  /** Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out. Example: `us`. */
+  country?: string;
+  /** Interface language, as a two-letter code (en, fr, zh-cn…). Example: `en`. */
+  language?: string;
+};
+
+/** Parameters of Google Trends interest by region (`google.list.search_interest_regions`). */
+export type GoogleListSearchInterestRegionsParams = CommonParams & {
+  /** The period: the past 12 months (the default), 30 or 90 days, or 5 years. Default `12m`. */
+  window?: '12m' | '30d' | '90d' | '5y';
+  /** Which Google search: web (the default), news, youtube, images or shopping. News and shopping searches are far fewer than web searches and Google shows too few as 0, so these often read 0 for days or weeks in a row, most in day-by-day periods and for narrow keywords. Default `web`. */
+  type?: 'web' | 'news' | 'youtube' | 'images' | 'shopping';
+  /** The country whose regions to compare, as a two-letter code (US, GB, JP…); US when left out. Example: `GB`. */
+  country?: string;
+} & ExactlyOne<{
+  /** One to five keywords, each without a comma. Give keyword or keywords. Example: `coffee,tea`. */
+  keywords: readonly string[];
+  /** One keyword (no comma). Give keyword or keywords. Example: `coffee`. */
+  keyword: string;
+}>;
+
+/** Parameters of Several web pages as Markdown (`web.list.pages`). */
+export type WebListPagesParams = CommonParams & {
+  /** The pages' addresses, 1 to 20, http or https: a JSON list in a POST, or comma-separated in a GET for addresses without commas. An address given twice is read once. Example: `https://docs.python.org/3/library/asyncio.html,https://peps.python.org/pep-0008/`. */
+  ids: readonly string[];
+};
+
+/** Parameters of Website crawl as Markdown (`web.list.site_pages`). */
+export type WebListSitePagesParams = CommonParams & {
+  /** The page's address, http or https, as a browser would open it. Example: `https://docs.python.org/3/`. */
+  url: string;
+  /** Most pages to read, the start page included (1 to 25; 10 by default). Default `10`. Example: `10`. */
+  limit?: number;
+};
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -14805,3 +14860,21 @@ export type BehanceProjectsGetParams = BehanceGetProjectParams;
 
 /** @deprecated The previous name of BehanceListUserProjectsParams (`behance.users.projects.list` is now `behance.list.user_projects`). */
 export type BehanceUsersProjectsListParams = BehanceListUserProjectsParams;
+
+/** @deprecated The previous name of XianyuListSellerProductsParams (`xianyu.sellers.products.list` is now `xianyu.list.seller_products`). */
+export type XianyuSellersProductsListParams = XianyuListSellerProductsParams;
+
+/** @deprecated The previous name of G2ListProductAlternativesParams (`g2.products.alternatives.list` is now `g2.list.product_alternatives`). */
+export type G2ProductsAlternativesListParams = G2ListProductAlternativesParams;
+
+/** @deprecated The previous name of GoogleSearchImagesByImageParams (`google.images.search_by_image` is now `google.search.images_by_image`). */
+export type GoogleImagesSearchByImageParams = GoogleSearchImagesByImageParams;
+
+/** @deprecated The previous name of GoogleListSearchInterestRegionsParams (`google.trends.interest.regions.list` is now `google.list.search_interest_regions`). */
+export type GoogleTrendsInterestRegionsListParams = GoogleListSearchInterestRegionsParams;
+
+/** @deprecated The previous name of WebListPagesParams (`web.pages.list` is now `web.list.pages`). */
+export type WebPagesListParams = WebListPagesParams;
+
+/** @deprecated The previous name of WebListSitePagesParams (`web.sites.pages.list` is now `web.list.site_pages`). */
+export type WebSitesPagesListParams = WebListSitePagesParams;

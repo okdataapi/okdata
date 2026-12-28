@@ -2169,6 +2169,26 @@ export interface Rate {
   settlement: string | null;
 }
 
+export interface RegionInterest {
+  /** Google Trends' code for the region: ISO 3166-2, such as US-CA or JP-13. */
+  code: string | null;
+  /** The region's name, in English. */
+  name: string;
+  /** Its place in Google Trends' list, from 1. */
+  rank: number;
+  /** Each keyword's figure in the region, in the order asked. */
+  keywords: RegionKeyword[];
+  /** Platform-specific extras. Only returned with view=full. (view=full and up) */
+  ext?: Record<string, unknown>;
+}
+
+export interface RegionKeyword {
+  /** The keyword. */
+  keyword: string;
+  /** With one keyword: its interest in the region, 0 to 100, where 100 is the region with the most. With several: its share of the searches for all of them in the region, in percent. null where Google Trends has too little data. */
+  value: number | null;
+}
+
 export interface RetentionPoint {
   /** Where the stretch starts, in seconds from the start of the video. */
   second: number;

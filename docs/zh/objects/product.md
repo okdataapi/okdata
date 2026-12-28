@@ -175,3 +175,5 @@
 - [App Store 开发者的应用](https://okdata.online/zh/apis/app_store/developers/apps/list/) (`app_store.list.developer_apps`): $0.007/次 · 每页约 50 个商品
 - [快手小店商品详情](https://okdata.online/zh/apis/kuaishou/products/get/) (`kuaishou.get.product`): $0.035/次
 - [Shopee 限时抢购](https://okdata.online/zh/apis/shopee/flash_sales/list/) (`shopee.list.flash_sales`): $0.035/次 · 每页约 16 个商品
+- [闲鱼卖家在售商品](https://okdata.online/zh/apis/xianyu/sellers/products/list/) (`xianyu.list.seller_products`): $0.005/次 · 每页约 10 个商品
+- [G2 同类替代软件](https://okdata.online/zh/apis/g2/products/alternatives/list/) (`g2.list.product_alternatives`): $0.0035/次 · 每页约 10 个商品

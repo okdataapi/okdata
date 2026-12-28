@@ -22,3 +22,4 @@
 - [美团店铺相册](https://okdata.online/zh/apis/meituan/shops/photos/list/) (`meituan.list.shop_photos`): $0.035/次 · 每页约 72 条结果
 - [微博图片搜索](https://okdata.online/zh/apis/weibo/images/search/) (`weibo.search.images`): $0.0025/次 · 每页约 20 条结果
 - [微博用户相册](https://okdata.online/zh/apis/weibo/users/photos/list/) (`weibo.list.user_photos`): $0.0025/次 · 每页约 20 条结果
+- [Google Lens 以图搜图](https://okdata.online/zh/apis/google/images/search_by_image/) (`google.search.images_by_image`): $0.007/次 · 每页约 60 条结果

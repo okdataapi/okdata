@@ -5,8 +5,8 @@ from typing import Dict
 
 from .._types import EndpointInfo
 
-CATALOG_REVISION = "274b67da605447ac"
-PRICE_BOOK = "d634d425f018f9a5"
+CATALOG_REVISION = "9f64b35df37de218"
+PRICE_BOOK = "f3a1f6b8b8ac3dc2"
 
 # public id: (id, path, list, post, batch_max, unit, price, max_charge, page_size, params, object, title, paused, wait_seconds)
 ENDPOINTS: Dict[str, EndpointInfo] = {
@@ -1430,6 +1430,12 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "behance.search.projects": EndpointInfo("behance.search.projects", "/v1/behance/search/projects", True, False, None, "call", "0.022", "0.022", 24, {"query": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "Behance project search", False, None),
     "behance.get.project": EndpointInfo("behance.get.project", "/v1/behance/get/project", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "post", "Behance project details", False, None),
     "behance.list.user_projects": EndpointInfo("behance.list.user_projects", "/v1/behance/list/user_projects", True, False, None, "call", "0.012", "0.012", 12, {"username": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "post", "A designer's Behance projects", False, None),
+    "xianyu.list.seller_products": EndpointInfo("xianyu.list.seller_products", "/v1/xianyu/list/seller_products", True, False, None, "call", "0.005", "0.005", 10, {"id": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Xianyu seller listings", False, None),
+    "g2.list.product_alternatives": EndpointInfo("g2.list.product_alternatives", "/v1/g2/list/product_alternatives", True, False, None, "call", "0.0035", "0.0035", 10, {"url": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "G2 software alternatives", False, None),
+    "google.search.images_by_image": EndpointInfo("google.search.images_by_image", "/v1/google/search/images_by_image", True, False, None, "call", "0.007", "0.007", 60, {"image_url": "string", "country": "string", "language": "string", "view": "string", "fields": "string[]"}, "image_result", "Google Lens search by image", False, None),
+    "google.list.search_interest_regions": EndpointInfo("google.list.search_interest_regions", "/v1/google/list/search_interest_regions", True, True, None, "call", "0.007", "0.007", 50, {"keyword": "string", "keywords": "string[]", "window": "string", "type": "string", "country": "string", "view": "string", "fields": "string[]"}, "region_interest", "Google Trends interest by region", False, None),
+    "web.list.pages": EndpointInfo("web.list.pages", "/v1/web/list/pages", True, True, 20, "call", "0.005", "0.005", 20, {"ids": "string[]", "view": "string", "fields": "string[]"}, "post", "Several web pages as Markdown", False, None),
+    "web.list.site_pages": EndpointInfo("web.list.site_pages", "/v1/web/list/site_pages", True, False, None, "call", "0.005", "0.005", 10, {"url": "string", "limit": "integer", "view": "string", "fields": "string[]"}, "post", "Website crawl as Markdown", False, None),
 }
 
 # Ids endpoints had before their public ids, each with the public id it is now; they keep working.
@@ -2528,4 +2534,10 @@ ALIASES: Dict[str, str] = {
     "behance.projects.search": "behance.search.projects",
     "behance.projects.get": "behance.get.project",
     "behance.users.projects.list": "behance.list.user_projects",
+    "xianyu.sellers.products.list": "xianyu.list.seller_products",
+    "g2.products.alternatives.list": "g2.list.product_alternatives",
+    "google.images.search_by_image": "google.search.images_by_image",
+    "google.trends.interest.regions.list": "google.list.search_interest_regions",
+    "web.pages.list": "web.list.pages",
+    "web.sites.pages.list": "web.list.site_pages",
 }

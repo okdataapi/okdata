@@ -2175,6 +2175,26 @@ class Rate(TypedDict, total=False):
     """How it is settled, in the platform’s words."""
 
 
+class RegionInterest(TypedDict, total=False):
+    code: Optional[str]
+    """Google Trends' code for the region: ISO 3166-2, such as US-CA or JP-13."""
+    name: str
+    """The region's name, in English."""
+    rank: int
+    """Its place in Google Trends' list, from 1."""
+    keywords: List[RegionKeyword]
+    """Each keyword's figure in the region, in the order asked."""
+    ext: Dict[str, Any]
+    """Platform-specific extras. Only returned with view=full. (view=full and up)"""
+
+
+class RegionKeyword(TypedDict, total=False):
+    keyword: str
+    """The keyword."""
+    value: Optional[float]
+    """With one keyword: its interest in the region, 0 to 100, where 100 is the region with the most. With several: its share of the searches for all of them in the region, in percent. null where Google Trends has too little data."""
+
+
 class RetentionPoint(TypedDict, total=False):
     second: int
     """Where the stretch starts, in seconds from the start of the video."""

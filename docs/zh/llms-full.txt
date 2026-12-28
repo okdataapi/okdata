@@ -1,8 +1,8 @@
 # okdata：全部接口
 
-> 全部 1393 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 1399 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
-接口目录 274b67da605447ac，价目表 d634d425f018f9a5。 English: https://okdata.online/llms-full.txt
+接口目录 9f64b35df37de218，价目表 f3a1f6b8b8ac3dc2。 English: https://okdata.online/llms-full.txt
 
 ## 抖音
 
@@ -451,6 +451,8 @@
 - [Google 新闻分栏新闻](https://okdata.online/zh/apis/google/news/section/list.md) `GET /v1/google/list/section_news` $0.016/次 · 每页约 20 条结果。Google 新闻某个话题分栏里的新闻（如商业下的 Markets），按分栏的顺序，每页 20 条：标题、原文链接（ext.google_news_url 为 Google 新闻链接）、媒体、发布时间、配图，有署名时还有作者。分栏用 google.list.topic_sections 返回的链接指定。
 - [Google News 版本列表](https://okdata.online/zh/apis/google/news/editions/list.md) `GET /v1/google/list/news_editions` $0.007/次 · 每页约 50 条结果。Google News 的全部版本，约 50 个，一次返回：每个版本的国家名、ceid 代码（id，如 US:en）和链接，ext 里有 Google News 各接口所用的国家和语言（country 如 us，language 如 en），以及该版本的栏目（world、business、technology……）。
 - [Google 地图搜索联想词](https://okdata.online/zh/apis/google/maps/suggestions/list.md) `GET /v1/google/list/maps_suggestions` $0.0025/次 · 每页约 5 条榜单。在 Google 地图搜索框输入时它给出的联想，约 5 个，按它的顺序：搜索词和地点，每个带 Google 地图搜索链接。给出 coordinates 可看某个位置附近的联想。
+- [Google Lens 以图搜图](https://okdata.online/zh/apis/google/images/search_by_image.md) `GET /v1/google/search/images_by_image` $0.007/次 · 每页约 60 条结果。给一张图片的链接，用 Google Lens 找网上相同和相似的图片，一次最多 60 条，最像的在前：每条有标题、所在网站上的图片、Google 的缩略图、所在网页和网站。适合查图片出处、还有哪里在用这张图，或在别的店找同款。只有一页。
+- [Google Trends 分地区搜索热度](https://okdata.online/zh/apis/google/trends/interest/regions/list.md) `GET /v1/google/list/search_interest_regions` $0.007/次 · 每页约 50 条结果。在一个国家里，某个关键词（或最多 5 个对比）在哪些地区搜得最多，按州、省、都道府县等一级行政区，时间为过去 12 个月（默认）、30 天、90 天或 5 年：每个地区一行，按 Google Trends 的顺序，带每个关键词在这里的数值。查一个词时是 0 到 100 的指数，100 为热度最高的地区；查几个词时是每个词在该地区这几个词的搜索里所占的百分比。数据太少的地区不列出。默认网页搜索，也可选新闻、YouTube、图片或购物搜索。
 
 ## Instagram
 
@@ -817,6 +819,7 @@
 - [闲鱼首页频道](https://okdata.online/zh/apis/xianyu/channels/products/list.md) `GET /v1/xianyu/list/channel_products` $0.06/次 · 每页约 30 个商品。闲鱼首页某个频道的一页，约 30 个商品，按闲鱼给出的顺序：服饰、动漫潮玩、手机数码、卡券、捡漏。每个商品：ID、标题、价格（元）、图片、卖家（打码后的名字），ext 里有城市、想要数、标签、发货说明和频道名。每个频道只有一页。
 - [闲鱼热搜词](https://okdata.online/zh/apis/xianyu/trends/list.md) `GET /v1/xianyu/list/trends` $0.0025/次 · 每页约 10 条榜单。闲鱼搜索框里轮换推荐的搜索词，一般约 10 个，按闲鱼的顺序，每个带搜索链接。只有词和名次，没有搜索量。
 - [闲鱼搜索联想词](https://okdata.online/zh/apis/xianyu/suggestions/list.md) `GET /v1/xianyu/list/search_suggestions` $0.007/次 · 每页约 10 条榜单。在闲鱼搜索框输入一个词时它给出的联想，一般约 10 个，按闲鱼的顺序，每个带搜索链接；没有联想时返回空列表。只有词，没有搜索量。
+- [闲鱼卖家在售商品](https://okdata.online/zh/apis/xianyu/sellers/products/list.md) `GET /v1/xianyu/list/seller_products` $0.005/次 · 每页约 10 个商品。某个闲鱼卖家当前在售的商品，每页 10 条，最多 200 条，按卖家主页的顺序：标题、链接、标价、图片、想要人数（ext.want）、标签、类目 ID、是否包邮和发货方式，以及是否拍卖、是否带视频。已卖出和已下架的不在其中。商品的卖家 ID 可用 xianyu.products.get 取得（shop.id）。
 
 ## 京东
 
@@ -1255,6 +1258,7 @@
 - [G2 软件详情](https://okdata.online/zh/apis/g2/products/get.md) `GET /v1/g2/products/get` $0.0035/次。G2 上一个软件的详情：星级（及十分制评分）、厂商、价格方案、功能和图片。
 - [G2 软件评论](https://okdata.online/zh/apis/g2/products/reviews/list.md) `GET /v1/g2/products/reviews/list` $0.0035/次 · 每页约 20 条评价。G2 上用户对软件的评论：星级、标题、喜欢和不喜欢的地方，以及日期。不含评论者姓名和职位。
 - [G2 产品对比](https://okdata.online/zh/apis/g2/products/comparison/list.md) `GET /v1/g2/list/product_comparison` $0.0035/次 · 每页约 3 条结果。G2 上 2 到 3 个软件产品的并排对比，按传入顺序：每个产品的星级（满分 5）和评价数，以及 G2 在满足需求、易用性、上手、管理、支持质量、合作和产品方向上的评分（满分 10），每项带打分人数（ext.scores）。product_id 是 g2.products.get 返回的 G2 产品 ID。
+- [G2 同类替代软件](https://okdata.online/zh/apis/g2/products/alternatives/list.md) `GET /v1/g2/list/product_alternatives` $0.0035/次 · 每页约 10 个商品。G2 给某款软件列出的同类替代产品，每页 10 款，按 G2 的排序：每款的名称、G2 链接和代号（id）、厂商、星级（及 ext.rating_out_of_ten 十分制评分）、评价数、图标、G2 对它的介绍、名次（ext.rank），以及 G2 标出的起步价（ext.entry_level_price）。
 
 ## Yelp
 
@@ -1765,6 +1769,8 @@
 
 - [网页转 Markdown](https://okdata.online/zh/apis/web/pages/markdown/get.md) `GET /v1/web/get/page_markdown` $0.005/次。按链接读取任意公开网页，每次现读，转成 Markdown，可直接交给 AI 模型、检索索引或做摘要：正文在 text（保留标题层级、列表、表格和链接），第一个标题作为 title，还有网页地址。需要登录的页面读不到。
 - [网页 HTML 源码](https://okdata.online/zh/apis/web/pages/html/get.md) `GET /v1/web/get/page_html` $0.005/次。按链接读取任意公开网页，每次现读：网站返回的 HTML 在 text，网页的 <title> 作为 title，还有网页地址。适合自己解析页面；要直接可读的正文用 web.get.page_markdown。需要登录的页面读不到。
+- [批量网页转 Markdown](https://okdata.online/zh/apis/web/pages/list.md) `GET /v1/web/list/pages` $0.005/次 · 每页约 20 条帖子。一次现读最多 20 个公开网页，每页转成 Markdown：网址、标题、简介（ext.description）、正文，有跳转时还有最终网址（ext.final_url）。整个回答的正文最多 20 万字符：短页面尽量完整保留，长页面分摊剩下的（被截断时 ext.truncated 为 true）。读不到的网页（出错的页面或需要登录的页面）不列出，不影响其他网页。
+- [整站网页转 Markdown](https://okdata.online/zh/apis/web/sites/pages/list.md) `GET /v1/web/list/site_pages` $0.005/次 · 每页约 10 条帖子。从一个公开网站的某个页面出发，读这一页和它在同一网站上链接到的页面，最多深入两层：默认 10 页，一次最多 25 页，每页转成 Markdown，带网址、标题、简介（ext.description）、正文（每页最多 1 万字符，被截断时 ext.truncated 为 true）、从起始页点几次链接到达（ext.depth），有跳转时还有最终网址（ext.final_url）。适合一次读完一个网站的文档、博客或产品页，或看它有哪些页面。读不到的页面（出错、需要登录、网站 robots.txt 禁止抓取的）不列出，但计入页数上限。
 
 ## 番茄小说
 

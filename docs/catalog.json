@@ -1,8 +1,8 @@
 {
-  "revision": "274b67da605447ac",
-  "priceBook": "d634d425f018f9a5",
+  "revision": "9f64b35df37de218",
+  "priceBook": "f3a1f6b8b8ac3dc2",
   "prices": {
-    "version": "d634d425f018f9a5",
+    "version": "f3a1f6b8b8ac3dc2",
     "effectiveAt": null,
     "currency": "USD"
   },
@@ -158591,6 +158591,713 @@
         "behance.users.projects.list"
       ],
       "path": "/v1/behance/list/user_projects"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.005",
+      "minimum": null,
+      "chargeWhenEmpty": "0.005",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Xianyu seller listings",
+        "zh": "闲鱼卖家在售商品"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "xianyu seller items",
+          "goofish seller listings",
+          "xianyu shop listings"
+        ],
+        "zh": [
+          "闲鱼卖家商品",
+          "闲鱼卖家主页",
+          "闲鱼卖家在售"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "xianyu.list.seller_products",
+      "platform": "xianyu",
+      "object": "product",
+      "list": true,
+      "pageSize": 10,
+      "unit": "call",
+      "price": "0.005",
+      "title": {
+        "en": "Xianyu seller listings",
+        "zh": "闲鱼卖家在售商品"
+      },
+      "summary": {
+        "en": "What one Xianyu seller has for sale now, 10 a page and up to 200 in all, in the order of the seller's page: title, link, asking price, pictures, how many people want it (ext.want), tags, the category ID, whether shipping is free and how it ships, and whether it is an auction or has a video. Sold and delisted listings are not included. xianyu.products.get gives a listing's seller ID (shop.id).",
+        "zh": "某个闲鱼卖家当前在售的商品，每页 10 条，最多 200 条，按卖家主页的顺序：标题、链接、标价、图片、想要人数（ext.want）、标签、类目 ID、是否包邮和发货方式，以及是否拍卖、是否带视频。已卖出和已下架的不在其中。商品的卖家 ID 可用 xianyu.products.get 取得（shop.id）。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "example": "2223226660942",
+          "description": {
+            "en": "The seller's numeric ID, as xianyu.products.get gives it (shop.id), or the seller's page link (https://www.goofish.com/personal?userId=…).",
+            "zh": "卖家的数字 ID，即 xianyu.products.get 给的 shop.id，或卖家主页链接（https://www.goofish.com/personal?userId=…）。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "product-research"
+      ],
+      "previousIds": [
+        "xianyu.sellers.products.list"
+      ],
+      "path": "/v1/xianyu/list/seller_products"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0035",
+      "minimum": null,
+      "chargeWhenEmpty": "0.0035",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "G2 software alternatives",
+        "zh": "G2 同类替代软件"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "g2 alternatives api",
+          "software alternatives",
+          "saas competitors"
+        ],
+        "zh": [
+          "G2 替代品",
+          "同类软件",
+          "竞品软件"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "g2.list.product_alternatives",
+      "platform": "g2",
+      "object": "product",
+      "list": true,
+      "pageSize": 10,
+      "unit": "call",
+      "price": "0.0035",
+      "title": {
+        "en": "G2 software alternatives",
+        "zh": "G2 同类替代软件"
+      },
+      "summary": {
+        "en": "The alternatives G2 ranks for a software product, 10 a page in G2's order: each one's name, G2 link and slug (id), maker, star rating (and ext.rating_out_of_ten), number of reviews, logo, G2's description of it, its place (ext.rank) and the entry-level price where G2 shows one (ext.entry_level_price).",
+        "zh": "G2 给某款软件列出的同类替代产品，每页 10 款，按 G2 的排序：每款的名称、G2 链接和代号（id）、厂商、星级（及 ext.rating_out_of_ten 十分制评分）、评价数、图标、G2 对它的介绍、名次（ext.rank），以及 G2 标出的起步价（ext.entry_level_price）。"
+      },
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "example": "https://www.g2.com/products/docusign",
+          "description": {
+            "en": "The product's G2 link, https://www.g2.com/products/<slug>.",
+            "zh": "产品的 G2 链接：https://www.g2.com/products/<slug>。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "competitor-monitoring",
+        "product-research"
+      ],
+      "previousIds": [
+        "g2.products.alternatives.list"
+      ],
+      "path": "/v1/g2/list/product_alternatives"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.007",
+      "minimum": null,
+      "chargeWhenEmpty": "0.007",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Google Lens search by image",
+        "zh": "Google Lens 以图搜图"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "google lens api",
+          "reverse image search api",
+          "find similar images"
+        ],
+        "zh": [
+          "以图搜图",
+          "Google 识图",
+          "图片溯源",
+          "以图找同款"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "google.search.images_by_image",
+      "platform": "google",
+      "object": "image_result",
+      "list": true,
+      "pageSize": 60,
+      "unit": "call",
+      "price": "0.007",
+      "title": {
+        "en": "Google Lens search by image",
+        "zh": "Google Lens 以图搜图"
+      },
+      "summary": {
+        "en": "Give a picture's link and Google Lens finds the same and similar pictures on the web, up to 60 in one call, best match first: each with its title, the picture on the site that has it, Google's thumbnail, the page it is on and the site. For finding where a picture comes from, where else it is used, or the same product in other shops. One page.",
+        "zh": "给一张图片的链接，用 Google Lens 找网上相同和相似的图片，一次最多 60 条，最像的在前：每条有标题、所在网站上的图片、Google 的缩略图、所在网页和网站。适合查图片出处、还有哪里在用这张图，或在别的店找同款。只有一页。"
+      },
+      "params": [
+        {
+          "name": "image_url",
+          "type": "string",
+          "required": true,
+          "example": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/500px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg",
+          "description": {
+            "en": "A direct link to the picture (http or https). A picture behind a login or hotlink protection cannot be read.",
+            "zh": "图片直链（http 或 https）。需要登录或禁止外链的图片读不到。"
+          }
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "required": false,
+          "example": "us",
+          "description": {
+            "en": "Country to search from, as a two-letter code (us, gb, de, jp…); results are localised to it. Google's default when left out.",
+            "zh": "从哪个国家搜，两位国家代码（us、gb、de、jp……），结果按这个国家本地化；不填用 Google 默认。"
+          }
+        },
+        {
+          "name": "language",
+          "type": "string",
+          "required": false,
+          "example": "en",
+          "description": {
+            "en": "Interface language, as a two-letter code (en, fr, zh-cn…).",
+            "zh": "界面语言，两位语言代码（en、fr、zh-cn……）。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research",
+        "product-research"
+      ],
+      "previousIds": [
+        "google.images.search_by_image"
+      ],
+      "path": "/v1/google/search/images_by_image"
+    },
+    {
+      "method": "GET",
+      "post": true,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.007",
+      "minimum": null,
+      "chargeWhenEmpty": "0.007",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Google Trends interest by region",
+        "zh": "Google Trends 分地区搜索热度"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "google trends by region",
+          "search interest by state",
+          "interest by subregion"
+        ],
+        "zh": [
+          "谷歌趋势地区分布",
+          "搜索热度地域分布",
+          "各地区搜索热度"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [
+        [
+          "keywords",
+          "keyword"
+        ]
+      ],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "google.list.search_interest_regions",
+      "platform": "google",
+      "object": "region_interest",
+      "list": true,
+      "pageSize": 50,
+      "unit": "call",
+      "price": "0.007",
+      "title": {
+        "en": "Google Trends interest by region",
+        "zh": "Google Trends 分地区搜索热度"
+      },
+      "summary": {
+        "en": "Where in one country a keyword, or up to five compared, is searched most on Google, region by region (states, provinces, prefectures or the country's other first-level regions), over the past 12 months (the default), 30 or 90 days, or 5 years: one row per region in Google Trends' order, with each keyword's figure there. With one keyword the figure is a 0 to 100 index where 100 is the region with the most interest; with several it is each keyword's share of the searches for all of them in that region, in percent. Regions with too little data are left out. Web search by default, or news, YouTube, image or shopping searches.",
+        "zh": "在一个国家里，某个关键词（或最多 5 个对比）在哪些地区搜得最多，按州、省、都道府县等一级行政区，时间为过去 12 个月（默认）、30 天、90 天或 5 年：每个地区一行，按 Google Trends 的顺序，带每个关键词在这里的数值。查一个词时是 0 到 100 的指数，100 为热度最高的地区；查几个词时是每个词在该地区这几个词的搜索里所占的百分比。数据太少的地区不列出。默认网页搜索，也可选新闻、YouTube、图片或购物搜索。"
+      },
+      "params": [
+        {
+          "name": "keyword",
+          "type": "string",
+          "required": false,
+          "example": "coffee",
+          "description": {
+            "en": "One keyword (no comma). Give keyword or keywords.",
+            "zh": "一个关键词（不含逗号）。keyword 和 keywords 二选一。"
+          }
+        },
+        {
+          "name": "keywords",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "coffee",
+            "tea"
+          ],
+          "description": {
+            "en": "One to five keywords, each without a comma. Give keyword or keywords.",
+            "zh": "1 到 5 个关键词，每个不含逗号。keyword 和 keywords 二选一。"
+          }
+        },
+        {
+          "name": "window",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "12m",
+            "30d",
+            "90d",
+            "5y"
+          ],
+          "default": "12m",
+          "description": {
+            "en": "The period: the past 12 months (the default), 30 or 90 days, or 5 years.",
+            "zh": "时间范围：过去 12 个月（默认）、30 天、90 天或 5 年。"
+          }
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "web",
+            "news",
+            "youtube",
+            "images",
+            "shopping"
+          ],
+          "default": "web",
+          "description": {
+            "en": "Which Google search: web (the default), news, youtube, images or shopping. News and shopping searches are far fewer than web searches and Google shows too few as 0, so these often read 0 for days or weeks in a row, most in day-by-day periods and for narrow keywords.",
+            "zh": "哪种 Google 搜索：web（默认，网页）、news（新闻）、youtube、images（图片）或 shopping（购物）。news 和 shopping 的搜索量远少于网页搜索，量太少时 Google 记为 0，所以常连续多天或多周为 0，按天的时间段和小众关键词最明显。"
+          }
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "required": false,
+          "example": "GB",
+          "description": {
+            "en": "The country whose regions to compare, as a two-letter code (US, GB, JP…); US when left out.",
+            "zh": "比较哪个国家的各地区，两位国家代码（US、GB、JP……）；不填为美国。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research"
+      ],
+      "previousIds": [
+        "google.trends.interest.regions.list"
+      ],
+      "path": "/v1/google/list/search_interest_regions"
+    },
+    {
+      "method": "GET",
+      "post": true,
+      "batchMax": 20,
+      "status": "preview",
+      "maxCharge": "0.005",
+      "minimum": null,
+      "chargeWhenEmpty": "0.005",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Pages as Markdown",
+        "zh": "批量转 Markdown"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "batch url to markdown",
+          "read many web pages",
+          "bulk web page reader for llm"
+        ],
+        "zh": [
+          "批量读网页",
+          "一次读多个网页",
+          "批量网页转 Markdown"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "web.list.pages",
+      "platform": "web",
+      "object": "post",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.005",
+      "title": {
+        "en": "Several web pages as Markdown",
+        "zh": "批量网页转 Markdown"
+      },
+      "summary": {
+        "en": "Up to 20 public web pages read fresh in one call, each turned into Markdown: its address, title, description (ext.description), text and, after a redirect, the address it ended at (ext.final_url). The answer holds up to 200,000 characters of text in all: short pages are kept whole and long ones share the rest (ext.truncated when a page was cut). A page that cannot be read (an error page, or one behind a login) is left out, and the others are not affected.",
+        "zh": "一次现读最多 20 个公开网页，每页转成 Markdown：网址、标题、简介（ext.description）、正文，有跳转时还有最终网址（ext.final_url）。整个回答的正文最多 20 万字符：短页面尽量完整保留，长页面分摊剩下的（被截断时 ext.truncated 为 true）。读不到的网页（出错的页面或需要登录的页面）不列出，不影响其他网页。"
+      },
+      "params": [
+        {
+          "name": "ids",
+          "type": "string[]",
+          "required": true,
+          "example": [
+            "https://docs.python.org/3/library/asyncio.html",
+            "https://peps.python.org/pep-0008/"
+          ],
+          "description": {
+            "en": "The pages' addresses, 1 to 20, http or https: a JSON list in a POST, or comma-separated in a GET for addresses without commas. An address given twice is read once.",
+            "zh": "网页地址，1 到 20 个，http 或 https：POST 的 JSON 里给数组；GET 里用逗号分隔（地址本身不能含逗号）。重复的地址只读一次。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research"
+      ],
+      "previousIds": [
+        "web.pages.list"
+      ],
+      "path": "/v1/web/list/pages"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.005",
+      "minimum": null,
+      "chargeWhenEmpty": "0.005",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Site crawl",
+        "zh": "整站抓取"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "website crawler api",
+          "crawl a website to markdown",
+          "site crawl for llm",
+          "list the pages of a website"
+        ],
+        "zh": [
+          "整站抓取",
+          "网站爬取",
+          "整站转 Markdown",
+          "网站链接发现"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "web.list.site_pages",
+      "platform": "web",
+      "object": "post",
+      "list": true,
+      "pageSize": 10,
+      "unit": "call",
+      "price": "0.005",
+      "title": {
+        "en": "Website crawl as Markdown",
+        "zh": "整站网页转 Markdown"
+      },
+      "summary": {
+        "en": "Start from one page of a public website and read it and the pages it links to on the same site, up to two links deep: 10 pages by default and up to 25 in one call, each as Markdown with its address, title, description (ext.description), text (up to 10,000 characters a page; ext.truncated when cut), how many links from the start page it was found (ext.depth) and, after a redirect, the address it ended at (ext.final_url). For reading a site's docs, blog or product pages in one go, or seeing which pages it has. Pages that cannot be read (errors, pages behind a login, pages the site's robots.txt closes to crawlers) are left out but count toward the limit.",
+        "zh": "从一个公开网站的某个页面出发，读这一页和它在同一网站上链接到的页面，最多深入两层：默认 10 页，一次最多 25 页，每页转成 Markdown，带网址、标题、简介（ext.description）、正文（每页最多 1 万字符，被截断时 ext.truncated 为 true）、从起始页点几次链接到达（ext.depth），有跳转时还有最终网址（ext.final_url）。适合一次读完一个网站的文档、博客或产品页，或看它有哪些页面。读不到的页面（出错、需要登录、网站 robots.txt 禁止抓取的）不列出，但计入页数上限。"
+      },
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "example": "https://docs.python.org/3/",
+          "description": {
+            "en": "The page's address, http or https, as a browser would open it.",
+            "zh": "网页地址，http 或 https，和浏览器里打开的一样。"
+          }
+        },
+        {
+          "name": "limit",
+          "type": "integer",
+          "required": false,
+          "default": 10,
+          "example": 10,
+          "description": {
+            "en": "Most pages to read, the start page included (1 to 25; 10 by default).",
+            "zh": "最多读几页，含起始页（1 到 25，默认 10）。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "standard",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "content-research"
+      ],
+      "previousIds": [
+        "web.sites.pages.list"
+      ],
+      "path": "/v1/web/list/site_pages"
     }
   ]
 }

@@ -426,3 +426,5 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Behance project search](https://okdata.online/apis/behance/projects/search/) (`behance.search.projects`): $0.022 per call · about 24 posts per page
 - [Behance project details](https://okdata.online/apis/behance/projects/get/) (`behance.get.project`): $0.0025 per call
 - [A designer's Behance projects](https://okdata.online/apis/behance/users/projects/list/) (`behance.list.user_projects`): $0.012 per call · about 12 posts per page
+- [Several web pages as Markdown](https://okdata.online/apis/web/pages/list/) (`web.list.pages`): $0.005 per call · about 20 posts per page
+- [Website crawl as Markdown](https://okdata.online/apis/web/sites/pages/list/) (`web.list.site_pages`): $0.005 per call · about 10 posts per page

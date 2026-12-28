@@ -177,3 +177,4 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 - [Xianyu home feed](https://okdata.online/apis/xianyu/home/products/list/): $0.005 per call · about 20 products per page
 - [Xianyu home channels](https://okdata.online/apis/xianyu/channels/products/list/): $0.06 per call · about 30 products per page
 - [Xianyu trending searches](https://okdata.online/apis/xianyu/trends/list/): $0.0025 per call · about 10 board entries per page
+- [Xianyu seller listings](https://okdata.online/apis/xianyu/sellers/products/list/): $0.005 per call · about 10 products per page

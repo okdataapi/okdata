@@ -1,6 +1,6 @@
 # 在这个 agent 里接入 okdata
 
-> 你是一个 AI agent，有人想让你用上 okdata：141 个社媒和内容平台的公开数据，一把 Key 调 1393 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
+> 你是一个 AI agent，有人想让你用上 okdata：141 个社媒和内容平台的公开数据，一把 Key 调 1399 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
 
 ## 1. 保存 Key
 
@@ -94,4 +94,4 @@ bearer_token_env_var = "OKDATA_API_KEY"
 - 不需要 Key：[接口目录](https://api.okdata.online/v1/catalog)和[服务状态](https://api.okdata.online/v1/catalog/status)
 - [Agent Skills](https://okdata.online/.well-known/agent-skills/index.json)、[MCP 服务卡片](https://okdata.online/.well-known/mcp/server-card.json)、[API 目录](https://okdata.online/.well-known/api-catalog)、[AI 目录](https://okdata.online/.well-known/ai-catalog.json)
 
-根据接口目录 274b67da605447ac、价目表 d634d425f018f9a5 生成。
+根据接口目录 9f64b35df37de218、价目表 f3a1f6b8b8ac3dc2 生成。

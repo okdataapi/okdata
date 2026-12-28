@@ -192,3 +192,4 @@ console.log('cost: $' + body.meta.billing.amount);
 - [闲鱼首页频道](https://okdata.online/zh/apis/xianyu/channels/products/list/)：$0.06/次 · 每页约 30 个商品
 - [闲鱼热搜词](https://okdata.online/zh/apis/xianyu/trends/list/)：$0.0025/次 · 每页约 10 条榜单
 - [闲鱼搜索联想词](https://okdata.online/zh/apis/xianyu/suggestions/list/)：$0.007/次 · 每页约 10 条榜单
+- [闲鱼卖家在售商品](https://okdata.online/zh/apis/xianyu/sellers/products/list/)：$0.005/次 · 每页约 10 个商品

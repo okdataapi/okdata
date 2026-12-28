@@ -198,3 +198,5 @@ The field is null, and meta.unavailable names it with the reason: platform (the 
 ## More Web pages endpoints
 
 - [Web page HTML](https://okdata.online/apis/web/pages/html/get/): $0.005 per call
+- [Several web pages as Markdown](https://okdata.online/apis/web/pages/list/): $0.005 per call · about 20 posts per page
+- [Website crawl as Markdown](https://okdata.online/apis/web/sites/pages/list/): $0.005 per call · about 10 posts per page
