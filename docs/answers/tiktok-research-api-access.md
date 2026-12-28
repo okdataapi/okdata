@@ -46,7 +46,7 @@ The [Display API](https://developers.tiktok.com/doc/display-api-overview/) is op
 
 ## What the same jobs cost on okdata
 
-okdata needs no application, only an API key, and is billed per call. A new key comes with $0.20 of trial credit.
+okdata needs no application, only an API key, and is billed per call. New accounts usually get $0.20 of trial credit.
 
 | Job | Calls | Cost on okdata |
 |---|---|---|

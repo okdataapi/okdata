@@ -34,7 +34,7 @@ For wholesale prices as a third level, see [comparing 1688, Taobao and Xianyu pr
 | The same every week for a year | 2,600 | $143.00 |
 | Plus details on 5 Xianyu listings per product each week | 125 a week | $4.375 a week |
 
-Pay per call; a new key comes with $0.20 of trial credit.
+Pay per call; new accounts usually get $0.20 of trial credit.
 
 ## Endpoints used
 

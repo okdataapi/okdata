@@ -68,7 +68,7 @@ All nine answers had the same shape, a list of posts with `text`, `author`, `pub
 | Open-source crawlers you run | Whatever the project supports, until the platform changes | Usually your own account, by QR code or cookie | Depends on the project | Free code; you pay for servers, proxies and accounts |
 | General-purpose scraping marketplaces | Depends on each scraper | Check whether a scraper asks for your cookies | Check the provider's docs | Per result or per run; check the pricing page |
 | Other per-call Chinese data APIs | Compare the endpoint lists; depth varies most on WeChat and on creator data | Usually an API key | Check the provider's docs | Often a CNY balance; check the smallest top-up and the currency |
-| okdata | 1401 endpoints on 143 platforms, 49 of them Chinese: search, comments, profiles, a creator's posts, Xingtu and Pugongying creator listings | None: one API key | Hosted MCP server at `https://api.okdata.online/mcp`; `find` and `describe` are free | A US-dollar balance, $0.20 trial credit, top-ups from $15 by card, Alipay or WeChat Pay |
+| okdata | 1408 endpoints on 146 platforms, 49 of them Chinese: search, comments, profiles, a creator's posts, Xingtu and Pugongying creator listings | None: one API key | Hosted MCP server at `https://api.okdata.online/mcp`; `find` and `describe` are free | A US-dollar balance, $0.20 trial credit, top-ups from $15 by card, Alipay or WeChat Pay |
 
 ## Where okdata differs
 
@@ -90,7 +90,7 @@ For one platform at a time, see the comparisons for [Douyin](https://okdata.onli
 
 ## How to try it
 
-A new okdata key comes with $0.20 of trial credit, and the [quickstart](https://okdata.online/docs/quickstart/) walks through the first request. This is the loop from the run, with the paths the API uses:
+New okdata accounts usually get $0.20 of trial credit, and the [quickstart](https://okdata.online/docs/quickstart/) walks through the first request. This is the loop from the run, with the paths the API uses:
 
 ```python
 import os

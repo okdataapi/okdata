@@ -49,7 +49,7 @@ What stood out:
 - **Check your own lengths.** If your Douyin videos run past a minute, try a 15-second cut.
 - **Read it with the [small-account board](/answers/douyin-low-fan-viral-videos/).** That one shows how small accounts break out; this one shows what people watch to the end. Topics on both are the ones to copy.
 
-New accounts get $0.20 of free credit, enough to pull this board many times.
+New accounts usually get $0.20 of free credit, enough to pull this board many times.
 
 ## Endpoints used
 

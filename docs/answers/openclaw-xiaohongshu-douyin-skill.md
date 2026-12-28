@@ -19,9 +19,9 @@ openclaw skills install @conn-ho/okdata-wechat-mp
 openclaw skills install @conn-ho/okdata
 ```
 
-The last one is the general skill: it lets the agent pick from all 1401 endpoints on 143 platforms, TikTok, YouTube, Instagram, X, Reddit and Amazon among them. Skills go into the workspace `skills/` folder; `--global` puts them in `~/.openclaw/skills` for every local agent. If your version rejects the `@conn-ho/` prefix, drop it. We checked every skill named here with `clawhub inspect` on November 18; ClawHub's scan verdict was clean for all of them.
+The last one is the general skill: it lets the agent pick from all 1408 endpoints on 146 platforms, TikTok, YouTube, Instagram, X, Reddit and Amazon among them. Skills go into the workspace `skills/` folder; `--global` puts them in `~/.openclaw/skills` for every local agent. If your version rejects the `@conn-ho/` prefix, drop it. We checked every skill named here with `clawhub inspect` on November 18; ClawHub's scan verdict was clean for all of them.
 
-Then get a key in the [console](/console/) (a new key comes with $0.20 of credit), add `OKDATA_API_KEY=okd_...` to `~/.openclaw/.env`, and run `openclaw gateway restart`. OpenClaw reads that file at startup without overriding variables already set. If the agent runs in a sandbox, make sure the variable reaches it.
+Then get a key in the [console](/console/) (new accounts usually get $0.20 of credit), add `OKDATA_API_KEY=okd_...` to `~/.openclaw/.env`, and run `openclaw gateway restart`. OpenClaw reads that file at startup without overriding variables already set. If the agent runs in a sandbox, make sure the variable reaches it.
 
 Last, in a new session, ask: "Follow https://okdata.online/agents.md to check that okdata is connected; the key is in OKDATA_API_KEY. Make no paid call; tell me the balance." [agents.md](/agents.md) is a four-step checklist the agent works through.
 

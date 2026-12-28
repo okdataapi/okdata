@@ -44,7 +44,7 @@ The job: a snapshot of the hot topics every day, the hottest notes under 5 hasht
 | PGY trending notes for 3 words, 7-day window, weekly | 12 | $0.54 |
 | The month | 212 | $7.28 |
 
-You pay per call, with no subscription. Every endpoint has its own price, shown on its page, and a new key comes with $0.20 of credit.
+You pay per call, with no subscription. Every endpoint has its own price, shown on its page, and new accounts usually get $0.20 of credit.
 
 ## Code
 

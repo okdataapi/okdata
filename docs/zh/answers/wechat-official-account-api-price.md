@@ -63,7 +63,7 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 
 ## 免费的查询
 
-MCP 的 `find`、`describe` 工具和[价格表](/zh/pricing/)都不花钱，调用前可以先查好价格。新 key 自带 $0.20 试用额度；余额这么少的时候，搜号每页返回的账号会比满页少。充值支持支付宝、微信支付和银行卡。
+MCP 的 `find`、`describe` 工具和[价格表](/zh/pricing/)都不花钱，调用前可以先查好价格。新注册的账户一般自带 $0.20 试用额度；余额这么少的时候，搜号每页返回的账号会比满页少。充值支持支付宝、微信支付和银行卡。
 
 ## 和其他办法比
 

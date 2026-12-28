@@ -12,7 +12,7 @@ The first question about Douyin data is usually whether there is an official API
 
 ## What okdata returns and what it costs
 
-okdata is a per-call data API: 143 platforms and 1401 endpoints behind one key, with no Douyin account needed. For Douyin:
+okdata is a per-call data API: 146 platforms and 1408 endpoints behind one key, with no Douyin account needed. For Douyin:
 
 - [Video search](https://okdata.online/apis/douyin/videos/search/): public videos by keyword, $0.022 a page.
 - [Video comments](https://okdata.online/apis/douyin/videos/comments/list/): about 20 comments a page for $0.0025, each with likes, reply count, time and IP location; about $0.125 per 1,000.
@@ -20,7 +20,7 @@ okdata is a per-call data API: 143 platforms and 1401 endpoints behind one key, 
 - [User posts](https://okdata.online/apis/douyin/users/videos/list/) at $0.0025 a page and [profiles](https://okdata.online/apis/douyin/users/get/) at $0.0025 a call.
 - [Video detail](https://okdata.online/apis/douyin/videos/get/) at $0.0025 and [play counts](https://okdata.online/apis/douyin/videos/metrics/) at $0.0025 a call.
 
-There are also account search, hot search, hashtag videos, Ocean Engine index and Xingtu creator endpoints, each priced on its page. A call that reaches the platform takes its listed price, even when the answer is empty, not found or failed; calls stopped before that, such as bad parameters, cost nothing. Details are in [billing](https://okdata.online/docs/billing/). New accounts get $0.20 of trial credit, and top-ups start at USD 15 by card, Alipay or WeChat Pay. Every platform answers in the same shape, and the same key works for AI agents through the [MCP server](https://okdata.online/mcp/).
+There are also account search, hot search, hashtag videos, Ocean Engine index and Xingtu creator endpoints, each priced on its page. A call that reaches the platform takes its listed price, even when the answer is empty, not found or failed; calls stopped before that, such as bad parameters, cost nothing. Details are in [billing](https://okdata.online/docs/billing/). New accounts usually get $0.20 of trial credit, and top-ups start at USD 15 by card, Alipay or WeChat Pay. Every platform answers in the same shape, and the same key works for AI agents through the [MCP server](https://okdata.online/mcp/).
 
 ## The comparison
 

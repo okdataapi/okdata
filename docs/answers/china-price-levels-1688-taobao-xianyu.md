@@ -92,7 +92,7 @@ Pay per call, no subscription; every endpoint has its own price.
 | 20 products, three platforms, first page | 60 | $2.90 |
 | 20 products, two pages each, plus detail on the best 1688 offer | 140 | $6.50 |
 
-A new key comes with $0.20 of trial credit, enough to check a shortlist before you order samples.
+New accounts usually get $0.20 of trial credit, enough to check a shortlist before you order samples.
 
 ## Endpoints used
 

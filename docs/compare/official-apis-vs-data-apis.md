@@ -53,7 +53,7 @@ Facts come from each platform's own pages, read on 2026-11-12. The TikTok page d
 
 ## How to try it
 
-A new key comes with $0.20 of trial credit and needs no card; follow the [quickstart](https://okdata.online/docs/quickstart/). The same search on two platforms differs only in the path:
+New accounts usually get $0.20 of trial credit and needs no card; follow the [quickstart](https://okdata.online/docs/quickstart/). The same search on two platforms differs only in the path:
 
 ```bash
 curl -G "https://api.okdata.online/v1/x/search/posts" \

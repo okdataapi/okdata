@@ -43,7 +43,7 @@ export OKDATA_API_KEY=你的 key
 python3 video_to_text.py -f links.txt --format json -o out --dry-run
 ```
 
-`--dry-run` 先算钱，不调用。新 key 自带 $0.20 试用额度。
+`--dry-run` 先算钱，不调用。新注册的账户一般自带 $0.20 试用额度。
 
 ## 用到的接口
 

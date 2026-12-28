@@ -64,7 +64,7 @@ if body["code"] == "ok":
 - RedNote's list is a list of notes with no heat score, so you get rank and days on the list, not volume.
 - Main list only, no category lists.
 
-New keys come with $0.20 of free credit, enough for a daily snapshot for a long time. [Get a key in the console](/console/). For how long trends last on other Chinese platforms, see [how long Chinese trending topics last](/answers/china-trending-topics-how-long/).
+New accounts usually get $0.20 of free credit, enough for a daily snapshot for a long time. [Get a key in the console](/console/). For how long trends last on other Chinese platforms, see [how long Chinese trending topics last](/answers/china-trending-topics-how-long/).
 
 ## Endpoints used
 

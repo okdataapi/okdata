@@ -12,7 +12,7 @@ okdata 用一个 key 读 TikTok 公开的视频、评论、账号和话题，不
 
 ## okdata 能拿到什么，多少钱
 
-okdata 是按次计费的只读数据 API：143 个平台用同一个 key，不需要 TikTok 账号，也不用申请开发者应用。TikTok 这一块：
+okdata 是按次计费的只读数据 API：146 个平台用同一个 key，不需要 TikTok 账号，也不用申请开发者应用。TikTok 这一块：
 
 - [视频搜索](https://okdata.online/zh/apis/tiktok/videos/search/)：按关键词搜，可以按相关度、最新或最多点赞排，也能只看最近一天、一周、一个月、三个月或半年。每页约 30 条 $0.0025，折合每千条约 $0.085。
 - [视频评论](https://okdata.online/zh/apis/tiktok/videos/comments/list/)：任意公开视频的评论，带点赞数和回复数，每页约 50 条 $0.0025，折合每千条约 $0.05。
@@ -21,7 +21,7 @@ okdata 是按次计费的只读数据 API：143 个平台用同一个 key，不�
 - [单条视频](https://okdata.online/zh/apis/tiktok/videos/get/)按 ID 或链接取，每次 $0.0025；视频[字幕文本](https://okdata.online/zh/apis/tiktok/videos/transcript/get/)来自视频自带字幕，每次 $0.0025。
 - 广告：[TikTok 广告库](https://okdata.online/zh/apis/tiktok/ads/search/)（在欧洲投放过的广告）和按国家查的[创意中心热门广告](https://okdata.online/zh/apis/tiktok/creative_center/ads/search/)。
 
-新 key 自带 $0.20 试用额度，同一个 key 也能通过 [MCP](https://okdata.online/zh/mcp/) 接进 Claude、Cursor 这类 AI 工具。只想先看看的话，[TikTok 搜索工具](https://okdata.online/zh/tools/tiktok-search/)和 [TikTok 搜索趋势榜](https://okdata.online/zh/tools/hot-search/tiktok/searches/)免费，不用 key。
+新注册的账户一般自带 $0.20 试用额度，同一个 key 也能通过 [MCP](https://okdata.online/zh/mcp/) 接进 Claude、Cursor 这类 AI 工具。只想先看看的话，[TikTok 搜索工具](https://okdata.online/zh/tools/tiktok-search/)和 [TikTok 搜索趋势榜](https://okdata.online/zh/tools/hot-search/tiktok/searches/)免费，不用 key。
 
 ## 一次实测：12 月 24 日
 
@@ -51,7 +51,7 @@ okdata 是按次计费的只读数据 API：143 个平台用同一个 key，不�
 | 商业内容 API（官方） | 广告、广告主和定向信息，广告最后一次展示后保留一年；目前只有欧盟的广告 | 没写收费 | 提交申请，2 个工作日内答复 | 只有广告，没有普通视频 | 研究欧盟的广告投放 |
 | 自己爬 | 网页端看得到的内容 | 代码不花钱；账号、代理和人力自己出 | 不需要，或者要登录账号 | 违反 TikTok 条款；页面一改就失效，还会被限流、封禁 | 偶尔查一次、学习研究 |
 | 第三方按次付费接口 | 公开视频、搜索、评论、账号、话题；各家覆盖范围不同 | 按次、按页或按条计费；每页条数各家不同 | 一个 API key | 不用自己维护爬虫；取决于服务商和它的条款 | 品牌、代理商、卖家，以及要读别人账号数据的 AI 智能体 |
-| okdata | 带时间筛选的视频搜索、评论、账号资料、账号作品和话题视频、单条视频、字幕文本、广告库和创意中心广告 | 搜索每页 $0.0025（每千条视频约 $0.085），评论每千条约 $0.05，账号资料每个 $0.0025；新 key 送 $0.20 试用额度 | 一个 key；不用 TikTok 账号，也不用申请 | 只读；读不了私密账号和私信 | 在代码或 AI 智能体里用 TikTok 公开数据 |
+| okdata | 带时间筛选的视频搜索、评论、账号资料、账号作品和话题视频、单条视频、字幕文本、广告库和创意中心广告 | 搜索每页 $0.0025（每千条视频约 $0.085），评论每千条约 $0.05，账号资料每个 $0.0025；新注册的账户一般自带 $0.20 试用额度 | 一个 key；不用 TikTok 账号，也不用申请 | 只读；读不了私密账号和私信 | 在代码或 AI 智能体里用 TikTok 公开数据 |
 
 ## 每千条多少钱
 

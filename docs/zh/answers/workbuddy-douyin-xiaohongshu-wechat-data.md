@@ -12,7 +12,7 @@
 
 完整步骤和排查办法在 [WorkBuddy 接入页](/zh/integrations/workbuddy/)，这里只列要点。
 
-1. 在[控制台](/zh/console/)拿一个 API Key。新 key 自带 $0.20 试用额度。
+1. 在[控制台](/zh/console/)拿一个 API Key。新注册的账户一般自带 $0.20 试用额度。
 2. WorkBuddy 侧边栏点「插件」，右上角「MCP 服务器」，再点「配置 MCP」，会打开 `~/.workbuddy/mcp.json`。在 `mcpServers` 里加上这一段：
 
 ```json

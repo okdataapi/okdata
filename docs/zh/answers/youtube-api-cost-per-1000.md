@@ -48,7 +48,7 @@ curl -G "https://api.okdata.online/v1/youtube/list/video_comments" \
   -d id=wZi903mkis0
 ```
 
-新 key 自带 $0.20 试用额度。要翻页，把返回里的 cursor 传回去；整条视频的评论导成表格，见[导出 YouTube 评论到 CSV](/zh/answers/export-youtube-comments-csv/)里的脚本。
+新注册的账户一般自带 $0.20 试用额度。要翻页，把返回里的 cursor 传回去；整条视频的评论导成表格，见[导出 YouTube 评论到 CSV](/zh/answers/export-youtube-comments-csv/)里的脚本。
 
 ## 相关
 

@@ -28,7 +28,7 @@ Amazon shows visitors who are not signed in one fixed batch of reviews, the up t
 | The reviews of each | 5 | $0.11 |
 | The whole job | 11 | $0.242 |
 
-Prices are in US dollars, prepaid by card, Alipay or WeChat Pay, and a new key comes with $0.20 of credit. The model that reads the reviews is billed by your model provider. For more reviews, add more competing products, or run the job again in a few weeks when the product pages show newer reviews.
+Prices are in US dollars, prepaid by card, Alipay or WeChat Pay, and new accounts usually get $0.20 of credit. The model that reads the reviews is billed by your model provider. For more reviews, add more competing products, or run the job again in a few weeks when the product pages show newer reviews.
 
 ## Code
 

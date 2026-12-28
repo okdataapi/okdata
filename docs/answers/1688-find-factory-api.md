@@ -37,7 +37,7 @@ For pricing on the offers you pick, see [1688 tiered prices, MOQ and shipping](/
 | One factory search | 1 | $0.035 |
 | Search, then profile and first catalog page for 10 factories | 21 | $0.735 |
 
-Pay per call with no subscription; a new key comes with $0.20 of trial credit.
+Pay per call with no subscription; new accounts usually get $0.20 of trial credit.
 
 ## Endpoints used
 

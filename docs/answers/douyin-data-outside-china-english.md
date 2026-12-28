@@ -47,7 +47,7 @@ Search in Chinese as well. Douyin is written for Chinese users, so search 防晒
 | Follower profiles of 10 shortlisted creators | 10 | $0.05 |
 | The whole weekly scan | 78 | $0.5445 |
 
-Prices are in US dollars. The balance is prepaid by card, Alipay or WeChat Pay, and a new key comes with $0.20 to try it. A call that reaches Douyin is charged even when it comes back empty or fails; a call stopped before that, for bad parameters or an empty balance, is free.
+Prices are in US dollars. The balance is prepaid by card, Alipay or WeChat Pay, and new accounts usually get $0.20 to try it. A call that reaches Douyin is charged even when it comes back empty or fails; a call stopped before that, for bad parameters or an empty balance, is free.
 
 ## Code
 

@@ -37,7 +37,7 @@ To find candidate offers first, see [searching 1688 from outside China](/answers
 | One offer: ladder plus freight | 2 | $0.07 |
 | One search, then ladder and freight on 25 offers | 51 | $1.785 |
 
-Prices are per call with no subscription, and a new key comes with $0.20 of trial credit.
+Prices are per call with no subscription, and new accounts usually get $0.20 of trial credit.
 
 ## Endpoints used
 

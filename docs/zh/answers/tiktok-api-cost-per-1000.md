@@ -46,7 +46,7 @@ curl -G "https://api.okdata.online/v1/tiktok/list/video_comments" \
   --data-urlencode "id=7716662698146073886"
 ```
 
-返回里带着下一页的 cursor。新 key 自带 $0.20 试用额度，够你先用自己的关键词看看每页实际几条，再定预算。
+返回里带着下一页的 cursor。新注册的账户一般自带 $0.20 试用额度，够你先用自己的关键词看看每页实际几条，再定预算。
 
 ## 相关
 

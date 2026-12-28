@@ -38,7 +38,7 @@ okdata reads the public Ad Library, the same pages anyone can browse, and hands 
 | Live ads of 10 competitors, 2 pages each | 20 | $0.10 |
 | Check whether 50 saved ads still run | 50 | $0.25 |
 
-No developer app, no ID upload. New keys start with $0.20 of credit.
+No developer app, no ID upload. New accounts usually start with $0.20 of credit.
 
 ```bash
 curl -G "https://api.okdata.online/v1/meta/search/ads" \

@@ -65,7 +65,7 @@ Give the agent `budget.get` as its only way to fetch data. It can overshoot by o
 
 ## The hard stop you already have
 
-okdata is prepaid. When the balance reaches zero, calls fail with `insufficient_balance` and nothing is charged, so no loop can spend more than you topped up. Keep the balance near what a week of normal use needs, and check it any time with `GET /v1/account`. A new key starts with $0.20.
+okdata is prepaid. When the balance reaches zero, calls fail with `insufficient_balance` and nothing is charged, so no loop can spend more than you topped up. Keep the balance near what a week of normal use needs, and check it any time with `GET /v1/account`. A new account usually starts with $0.20.
 
 ## Other layers worth adding
 

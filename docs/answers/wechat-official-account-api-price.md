@@ -63,7 +63,7 @@ curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \
 
 ## Free lookups
 
-The MCP `find` and `describe` tools and the [price list](/pricing/) cost nothing, so you can check a price before any call. A new key comes with $0.20 of trial credit; on a balance that small, account search returns fewer accounts per page than a full one. Top-ups take Alipay, WeChat Pay or card.
+The MCP `find` and `describe` tools and the [price list](/pricing/) cost nothing, so you can check a price before any call. New accounts usually get $0.20 of trial credit; on a balance that small, account search returns fewer accounts per page than a full one. Top-ups take Alipay, WeChat Pay or card.
 
 ## How it compares
 

@@ -48,7 +48,7 @@ What it cannot do is the common research case: the article list, full text and r
 
 ## What the same jobs cost on okdata
 
-okdata reads public articles from any Official Account, per call, without a verified account. A new key comes with $0.20 of trial credit.
+okdata reads public articles from any Official Account, per call, without a verified account. New accounts usually get $0.20 of trial credit.
 
 | Job | Endpoint | Cost |
 |---|---|---|

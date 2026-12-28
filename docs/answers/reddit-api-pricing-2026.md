@@ -80,7 +80,7 @@ A comments page carries the first levels of replies in the same list, so a busy 
 | **The month** | **710** | **$2.375** |
 | Instead of top posts: every new post, 2 pages of `sort=latest` a day | 300 | $1.50 |
 
-Prices are in US dollars from a prepaid balance, paid by card, Alipay or WeChat Pay, and a new key comes with $0.20 of trial credit.
+Prices are in US dollars from a prepaid balance, paid by card, Alipay or WeChat Pay, and new accounts usually get $0.20 of trial credit.
 
 ## The daily job
 

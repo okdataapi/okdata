@@ -49,7 +49,7 @@ Hourly snapshots of both boards for a month come to $3.60. The same calls work f
 
 For Bilibili beyond the trending board (search, comments, creator profiles and rate cards), see [Bilibili data in English for teams outside China](/answers/bilibili-data-outside-china-english/).
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

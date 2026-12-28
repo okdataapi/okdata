@@ -12,7 +12,7 @@ Yes. Douyin does not show plays on other people's videos in its app or website, 
 
 - `metrics.views`: plays;
 - `metrics.likes` and `metrics.shares`;
-- `published_at`: read from the video ID, accurate to within a minute.
+- `published_at`: read from the video ID, accurate to within a minute. It is the upload time: a scheduled video goes public later, so to sort by publish time use `published_at` from the account's video list.
 
 Nothing else comes back: no title, author or cover. Pair it with [video detail](/apis/douyin/videos/get/) for those. The numbers are as of the call; to track growth, read the same video again later, each read charged as one. When Douyin gives no play count for a video, `metrics.views` is null and `meta.unavailable` says why, rather than a misleading 0.
 

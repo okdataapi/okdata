@@ -98,7 +98,7 @@ The agent looks up endpoints and prices with `find` and `describe`, which are fr
 | The whole job | 61 | $0.155 |
 | Deeper read: 10 comment pages per thread | 201 | $0.505 |
 
-Prices are in US dollars from a prepaid balance, and a new key comes with $0.20 to try it. Your model's tokens are billed by your model provider. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before that, for bad parameters or a low balance, are free.
+Prices are in US dollars from a prepaid balance, and new accounts usually get $0.20 to try it. Your model's tokens are billed by your model provider. A call that reached the platform is charged even when it comes back empty, not found or failed; calls stopped before that, for bad parameters or a low balance, are free.
 
 ## Where agents go wrong
 

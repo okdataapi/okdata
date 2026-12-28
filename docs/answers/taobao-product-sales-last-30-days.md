@@ -75,7 +75,7 @@ Twenty listings a week plus one search a week comes to $5.10 a month. The same p
 
 Add the okdata MCP server (https://api.okdata.online/mcp) with your key; setup for each client is on the [MCP page](/mcp/). Then ask: "Search Taobao for 保温杯 by sales, read the 30-day sales of the top five listings and rank them with shop and price."
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

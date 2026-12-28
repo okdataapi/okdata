@@ -1,7 +1,7 @@
 # okdata for TypeScript
 
 Social data for AI agents, paid per call: TikTok, YouTube, Instagram, X, Reddit, RedNote
-(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 1402 endpoints on 142
+(Xiaohongshu), Douyin, WeChat (Official Accounts and Channels), Bilibili, Weibo, Kuaishou and more. 1406 endpoints on 144
 platforms behind one key, as typed TypeScript methods, plain HTTP, or a remote MCP server for Claude, Cursor
 and Codex. You need no platform accounts, cookies or QR logins.
 Every endpoint is a typed method generated from the okdata catalog, with its price in its doc comment.
@@ -21,7 +21,7 @@ No key yet? Sign up at [okdata.online](https://okdata.online/signup/?src=npm-okd
 
 ## 中文
 
-okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 142 个平台、1402 个接口；新 key 自带 $0.20 试用额度。
+okdata 社媒数据 API 是按次付费、不用订阅的社交媒体数据 API 和 MCP 服务，覆盖抖音、小红书、视频号、公众号、B 站、微博、快手，共 144 个平台、1406 个接口；新 key 自带 $0.20 试用额度。
 
 一个 key 就能读抖音、小红书、公众号、视频号、B站、微博、快手，
 以及 TikTok、X、YouTube、Instagram、Reddit 的公开数据：搜视频和笔记、批量拉评论、查星图和蒲公英达人、

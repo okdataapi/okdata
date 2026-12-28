@@ -126,7 +126,7 @@ The 50 stats calls are $2.25 of the total. Without them you can still sort by da
 - **Follower counts are estimates.** `followers` in search comes from a third-party database, not from WeChat, and `ext.followers_note` says so.
 - **Deleted is still charged: skip it.** An article taken down after it was listed returns `not_found` and is charged like any call.
 - **Repeat a request without paying twice.** Send an `Idempotency-Key` header with each call. The same request with the same key within 24 hours returns the stored answer with `meta.replayed: true` and no new charge. A retry after the platform failed is a new call and is charged again.
-- **Trial credit.** A new key's $0.20 covers only part of a search page, so the first search may return fewer accounts than a full page. Start from a known WeChat ID, or top up first.
+- **Trial credit.** A new account's $0.20 trial covers only part of a search page, so the first search may return fewer accounts than a full page. Start from a known WeChat ID, or top up first.
 - **Rights.** The articles belong to their authors. Use them for research and monitoring, and keep the source link when you quote.
 
 To export a whole account rather than recent articles, see [how to export all articles of an Official Account](https://okdata.online/answers/export-wechat-official-account-articles/). For a running watch on several accounts, see [monitoring competitor Official Accounts](https://okdata.online/answers/monitor-competitor-wechat-official-accounts/).

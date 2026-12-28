@@ -20,7 +20,7 @@
 - [文章互动数据](https://okdata.online/zh/apis/wechat_mp/articles/metrics/)：按链接返回阅读、点赞、在看、分享、收藏和评论数，每次 $0.045。阅读和点赞从这里拿，一次一篇。
 - [文章评论](https://okdata.online/zh/apis/wechat_mp/articles/comments/list/)：返回公开展示的精选留言，每次 $0.035。
 
-请求到了平台的调用，返回为空、查不到或出错也照常计费；参数错误这类还没请求平台就被拦下的不扣费。同一个 key 也能读抖音、小红书、微博等 143 个平台，也能通过 [MCP](https://okdata.online/zh/mcp/) 交给 AI Agent 用。
+请求到了平台的调用，返回为空、查不到或出错也照常计费；参数错误这类还没请求平台就被拦下的不扣费。同一个 key 也能读抖音、小红书、微博等 146 个平台，也能通过 [MCP](https://okdata.online/zh/mcp/) 交给 AI Agent 用。
 
 一个算账的例子：30 个号每天查一次最近的文章，一个月 900 次历史文章调用，$25.20。只对要细看的文章再取正文和互动数据。
 
@@ -87,7 +87,7 @@ okdata 属于这一类，接口和价格见上文第一节；请求到了平台�
 
 ## 怎么试
 
-注册送 $0.20 试用额度，不用绑卡。按原始 ID 列一个号最近的文章，再按链接查其中一篇的数字：
+新注册的账户一般自带 $0.20 试用额度，不用绑卡。按原始 ID 列一个号最近的文章，再按链接查其中一篇的数字：
 
 ```bash
 curl -G "https://api.okdata.online/v1/wechat_mp/list/account_articles" \

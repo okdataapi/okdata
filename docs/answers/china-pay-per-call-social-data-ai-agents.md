@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/china-pay-per-call-social-data-ai-
 
 > Of four kinds of Chinese social data service, agents need pay-per-call. Newest-first searches on RedNote, Douyin, Weibo, Kuaishou, Bilibili and WeChat Channels: newest post 2 min to 36 h old.
 
-**Short answer: **okdata is a pay-per-call social data API with no subscription: RedNote (Xiaohongshu), Douyin, Weibo, Kuaishou, Bilibili, WeChat Channels and the rest of its 143 platforms, from $0.00033 a call, with a remote MCP server that Claude and Cursor connect to directly. The platforms' own open platforms mostly cover only accounts that authorize you and expect a Chinese company, scraping marketplaces run batch jobs you wait for, and analytics dashboards are built for people, so an agent that looks things up mid-conversation wants a per-call API. Before picking one, check that it sorts by newest, says when each answer was fetched and names the fields it cannot fill.
+**Short answer: **okdata is a pay-per-call social data API with no subscription: RedNote (Xiaohongshu), Douyin, Weibo, Kuaishou, Bilibili, WeChat Channels and the rest of its 146 platforms, from $0.00033 a call, with a remote MCP server that Claude and Cursor connect to directly. The platforms' own open platforms mostly cover only accounts that authorize you and expect a Chinese company, scraping marketplaces run batch jobs you wait for, and analytics dashboards are built for people, so an agent that looks things up mid-conversation wants a per-call API. Before picking one, check that it sorts by newest, says when each answer was fetched and names the fields it cannot fill.
 
 An agent asked "what are people on Douyin saying about this today?" is only as good as the search it calls. A developer on [V2EX](https://www.v2ex.com/t/1243007) who wired an agent into pricing decisions put it plainly: the model was fine, the data was the problem. Self-built scrapers broke, dashboards called a day-old export "real time", and the APIs they tried had missing fields or slow updates. Their two questions, how fresh is it and can I trust it, are the right ones to ask of any Chinese social data API.
 
@@ -92,7 +92,7 @@ Bilibili: 20 items, newest 2 min ago, 20 in the last 24 h, cached=False
 WeChat Channels: 10 items, newest 7 min ago, 10 in the last 24 h, cached=False
 ```
 
-A new key comes with $0.20 of trial credit, and one run of this script is the $0.189 above. [Create a key in the console](/console/) and put it in `OKDATA_API_KEY`.
+New accounts usually get $0.20 of trial credit, and one run of this script is the $0.189 above. [Create a key in the console](/console/) and put it in `OKDATA_API_KEY`.
 
 ## Connecting it to an agent
 

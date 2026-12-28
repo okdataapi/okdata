@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-1402 endpoints on 142 platforms take calls today, catalog revision 0f9b984063b32370, price book 44664bf152341a60. The 27 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+1406 endpoints on 144 platforms take calls today, catalog revision 5f58b948bbfd749f, price book 392698685d43a152. The 27 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -2120,6 +2120,20 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | [Roblox game search](apis/roblox/games/search.md) | `roblox.search.games` | $0.022 per call · about 20 products per page |
 | [Roblox game details](apis/roblox/games/get.md) | `roblox.get.game` | $0.0025 per call |
 | [Roblox avatar shop items](apis/roblox/avatar_items/list.md) | `roblox.list.avatar_items` | $0.016 per call · about 20 products per page |
+
+**Mercari**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Mercari US item search](apis/mercari/products/search.md) | `mercari.search.products` | $0.028 per call · about 20 products per page |
+| [Mercari US item details](apis/mercari/products/get.md) | `mercari.get.product` | $0.0025 per call |
+
+**Ozon**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Ozon product search](apis/ozon/products/search.md) | `ozon.search.products` | $0.035 per call · about 20 products per page |
+| [Ozon product details](apis/ozon/products/get.md) | `ozon.get.product` | $0.0035 per call |
 
 **All platforms**
 
@@ -4242,6 +4256,20 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | [Roblox 游戏搜索](zh/apis/roblox/games/search.md) | `roblox.search.games` | $0.022/次 · 每页约 20 个商品 |
 | [Roblox 游戏详情](zh/apis/roblox/games/get.md) | `roblox.get.game` | $0.0025/次 |
 | [Roblox 虚拟形象商店道具](zh/apis/roblox/avatar_items/list.md) | `roblox.list.avatar_items` | $0.016/次 · 每页约 20 个商品 |
+
+**Mercari 美国站**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [Mercari 美国站商品搜索](zh/apis/mercari/products/search.md) | `mercari.search.products` | $0.028/次 · 每页约 20 个商品 |
+| [Mercari 美国站商品详情](zh/apis/mercari/products/get.md) | `mercari.get.product` | $0.0025/次 |
+
+**Ozon**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [Ozon 商品搜索](zh/apis/ozon/products/search.md) | `ozon.search.products` | $0.035/次 · 每页约 20 个商品 |
+| [Ozon 商品详情](zh/apis/ozon/products/get.md) | `ozon.get.product` | $0.0035/次 |
 
 **全网**
 

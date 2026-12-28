@@ -78,7 +78,7 @@ The next page of any search is one more call with `cursor` set to the `page.next
 - Douyin plays, Xiaohongshu reads and Bilibili views are counted differently; compare creators within one platform first.
 - Only creators who joined a marketplace are listed there. The audience data is shares (gender, age, city), never a list of individual followers, and there are no contact details: bookings go through the marketplace.
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 
@@ -99,9 +99,9 @@ A new key comes with $0.20 of trial credit to try it.
 - [How to export Douyin video comments in bulk](https://okdata.online/guides/douyin-video-comments/)
 - [How to find Douyin Xingtu creators and get their rate cards](https://okdata.online/guides/douyin-xingtu-creator-rates/)
 - [How to shortlist Xiaohongshu PGY creators by rate and reads](https://okdata.online/guides/xiaohongshu-pgy-creator-rates/)
+- [How much do Bilibili creators charge? Huahuo rate cards in 7 categories (December 2026)](https://okdata.online/answers/bilibili-creator-rates-2026/)
 - [How do I find Xiaohongshu KOLs in a niche and get their follower counts?](https://okdata.online/answers/xiaohongshu-find-kol-creators/)
 - [Is there an API for Xiaohongshu PGY (Pugongying) creator data and rates?](https://okdata.online/answers/xiaohongshu-pgy-creator-data-api/)
-- [How much do Bilibili creators charge? Huahuo rate cards in 7 categories (December 2026)](https://okdata.online/answers/bilibili-creator-rates-2026/)
 - [How much do Douyin and Xiaohongshu influencers charge? List prices in 11 categories (November 2026)](https://okdata.online/answers/douyin-xiaohongshu-influencer-rates-2026/)
 - [Douyin Xingtu or Xiaohongshu PGY: which creator data do I need?](https://okdata.online/answers/xingtu-vs-pgy-creator-data/)
 - [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)

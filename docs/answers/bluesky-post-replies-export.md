@@ -44,7 +44,7 @@ The post itself was upbeat. The replies were not: the five most-liked replies (1
 - Follower counts of repliers are not included. IP location does not exist on Bluesky.
 - Only public posts can be read.
 
-Try it on a post you care about: [get a key in the console](/console/). New accounts get $0.20 of free credit, enough for many threads like the one above.
+Try it on a post you care about: [get a key in the console](/console/). New accounts usually get $0.20 of free credit, enough for many threads like the one above.
 
 ## Endpoints used
 

@@ -43,7 +43,7 @@ For a brand this is a useful split. Views and likes tell you what people watched
 
 Ten creators every week comes to $1.76 a month. The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can also ask: "Which of these Kuaishou cooking creators gained the most saves this week?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

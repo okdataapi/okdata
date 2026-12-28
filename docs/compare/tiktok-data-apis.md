@@ -12,7 +12,7 @@ TikTok has three official APIs that touch public data, and a brand, agency or se
 
 ## What okdata returns and what it costs
 
-okdata is a read-only data API billed per call: 143 platforms behind one key, with no TikTok account, developer app or application needed. For TikTok:
+okdata is a read-only data API billed per call: 146 platforms behind one key, with no TikTok account, developer app or application needed. For TikTok:
 
 - [Video search](https://okdata.online/apis/tiktok/videos/search/) by keyword, by relevance, latest or most liked, optionally limited to the last day, week, month, three months or half year. $0.0025 a page of about 30 videos, about $0.085 per 1,000.
 - [Comments](https://okdata.online/apis/tiktok/videos/comments/list/) on any public video, with likes and reply counts: $0.0025 a page of about 50, about $0.05 per 1,000.
@@ -21,7 +21,7 @@ okdata is a read-only data API billed per call: 143 platforms behind one key, wi
 - [One video](https://okdata.online/apis/tiktok/videos/get/) by ID or link, $0.0025, and its [transcript](https://okdata.online/apis/tiktok/videos/transcript/get/) from the video's captions, $0.0025.
 - Ads: [the Ads Library](https://okdata.online/apis/tiktok/ads/search/) of ads shown in Europe, and [Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/) by country.
 
-A new key comes with $0.20 of trial credit, and the same key works in Claude, Cursor and other agents through the [MCP server](https://okdata.online/mcp/). For a quick look without a key, the [TikTok search tool](https://okdata.online/tools/tiktok-search/) and the [TikTok search trends board](https://okdata.online/tools/hot-search/tiktok/searches/) are free.
+New accounts usually get $0.20 of trial credit, and the same key works in Claude, Cursor and other agents through the [MCP server](https://okdata.online/mcp/). For a quick look without a key, the [TikTok search tool](https://okdata.online/tools/tiktok-search/) and the [TikTok search trends board](https://okdata.online/tools/hot-search/tiktok/searches/) are free.
 
 ## One job, run on 24 December 2026
 

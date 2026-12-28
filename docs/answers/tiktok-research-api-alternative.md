@@ -17,7 +17,7 @@ A typical story: a consumer brand's insights team fills in TikTok's Research API
 | Comments on a video | [TikTok video comments](/apis/tiktok/videos/comments/list/) | $0.0025 per page of about 50 |
 | Followers, likes and video count of an account | [TikTok account profile](/apis/tiktok/users/get/) | $0.0025 |
 
-A monthly category scan of 20 keywords at 5 pages each, the comments on the 30 biggest videos (4 pages each) and 100 creator profiles comes to $0.80. Billing is per call; there is no plan or minimum, and a new key comes with $0.20 of trial credit.
+A monthly category scan of 20 keywords at 5 pages each, the comments on the 30 biggest videos (4 pages each) and 100 creator profiles comes to $0.80. Billing is per call; there is no plan or minimum, and new accounts usually get $0.20 of trial credit.
 
 ## A first run in Python
 

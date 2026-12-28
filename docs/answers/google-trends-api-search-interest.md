@@ -56,7 +56,7 @@ For what is trending on Google right now rather than interest over time, read [t
 
 The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can just ask: "Compare US Google searches for space heater, electric blanket and heated vest over the last 90 days." The four calls behind this page cost $0.094.
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

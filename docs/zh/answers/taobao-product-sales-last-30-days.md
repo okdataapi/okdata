@@ -73,7 +73,7 @@ for sold_30d, label, price, title, shop in sorted(rows, reverse=True):
 
 20 个商品每周查一次，再加每周搜一次，一个月 $5.10。1688 上也有同样的问题，列表销量到 10 万就封顶，做法见[1688 前排都是「10 万+」怎么分高低](/zh/answers/1688-best-sellers-yearly-sales/)；想知道买家为什么选它，可以[批量导出淘宝天猫评价](/zh/answers/taobao-tmall-reviews-export/)。
 
-这些调用在 Claude、Cursor 这类 MCP 客户端里也能直接用（[okdata MCP](/zh/mcp/)），问一句「淘宝上保温杯销量前五的商品，近 30 天各卖了多少件」就行。新 key 自带 $0.20 试用额度。
+这些调用在 Claude、Cursor 这类 MCP 客户端里也能直接用（[okdata MCP](/zh/mcp/)），问一句「淘宝上保温杯销量前五的商品，近 30 天各卖了多少件」就行。新注册的账户一般自带 $0.20 试用额度。
 
 ## 用到的接口
 

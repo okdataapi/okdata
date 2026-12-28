@@ -180,3 +180,7 @@
 - [Roblox 游戏搜索](https://okdata.online/zh/apis/roblox/games/search/) (`roblox.search.games`): $0.022/次 · 每页约 20 个商品
 - [Roblox 游戏详情](https://okdata.online/zh/apis/roblox/games/get/) (`roblox.get.game`): $0.0025/次
 - [Roblox 虚拟形象商店道具](https://okdata.online/zh/apis/roblox/avatar_items/list/) (`roblox.list.avatar_items`): $0.016/次 · 每页约 20 个商品
+- [Mercari 美国站商品搜索](https://okdata.online/zh/apis/mercari/products/search/) (`mercari.search.products`): $0.028/次 · 每页约 20 个商品
+- [Mercari 美国站商品详情](https://okdata.online/zh/apis/mercari/products/get/) (`mercari.get.product`): $0.0025/次
+- [Ozon 商品搜索](https://okdata.online/zh/apis/ozon/products/search/) (`ozon.search.products`): $0.035/次 · 每页约 20 个商品
+- [Ozon 商品详情](https://okdata.online/zh/apis/ozon/products/get/) (`ozon.get.product`): $0.0035/次

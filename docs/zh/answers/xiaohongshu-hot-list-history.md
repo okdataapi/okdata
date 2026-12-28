@@ -64,7 +64,7 @@ if body["code"] == "ok":
 - 小红书热榜给的是笔记，不带热度值，只能看排名和在榜天数。
 - 只有主榜，没有分类榜。
 
-新 key 自带 $0.20 试用额度，够每天存一份存很久。[在控制台拿一个 key](/zh/console/)。其他平台的热榜存了多久、留得多久，可以看[中国各平台热点能火多久](/zh/answers/china-trending-topics-how-long/)。
+新注册的账户一般自带 $0.20 试用额度，够每天存一份存很久。[在控制台拿一个 key](/zh/console/)。其他平台的热榜存了多久、留得多久，可以看[中国各平台热点能火多久](/zh/answers/china-trending-topics-how-long/)。
 
 ## 用到的接口
 

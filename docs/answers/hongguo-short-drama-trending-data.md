@@ -74,7 +74,7 @@ The live-action No. 1 had been out for about eleven days: the earliest comment o
 
 Four list pages, the calendar, five review pages and 25 episode reads a week come to $0.99 a month. For Douyin, RedNote, Weibo and Bilibili, see [whether there is an English API for Chinese social media data](/answers/chinese-social-media-api-english/). The calls also work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can ask: "Which new live-action dramas entered Hongguo's hot list this week, and what do the first reviews say?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

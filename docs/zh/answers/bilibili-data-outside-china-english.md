@@ -116,7 +116,7 @@ for c in creators:
 
 ## 其他路子
 
-一次性的问题，自己刷 B 站、截图、翻译就够了。真要下商单，还是走花火平台；接口的用处是在开口之前把名单和预算算清楚。抖音的同类做法见[海外公司怎么拿到抖音数据](/zh/answers/douyin-data-outside-china-english/)，按内容挑 UP 主的更多做法见[想找某个领域的 B 站 UP 主做推广，怎么筛](/zh/answers/bilibili-find-up-creators-for-sponsorship/)。新 key 自带 $0.20 试用额度，可以先跑一遍。
+一次性的问题，自己刷 B 站、截图、翻译就够了。真要下商单，还是走花火平台；接口的用处是在开口之前把名单和预算算清楚。抖音的同类做法见[海外公司怎么拿到抖音数据](/zh/answers/douyin-data-outside-china-english/)，按内容挑 UP 主的更多做法见[想找某个领域的 B 站 UP 主做推广，怎么筛](/zh/answers/bilibili-find-up-creators-for-sponsorship/)。新注册的账户一般自带 $0.20 试用额度，可以先跑一遍。
 
 ## 用到的接口
 
@@ -135,8 +135,8 @@ for c in creators:
 - [想找某个领域的 B 站 UP 主做推广，怎么筛？](https://okdata.online/zh/answers/bilibili-find-up-creators-for-sponsorship/)
 - [怎么抓取 B 站视频下面的评论？](https://okdata.online/zh/answers/bilibili-video-comments-api/)
 - [B 站的 mid（UID）是什么，从哪里拿到？](https://okdata.online/zh/answers/bilibili-mid-uid/)
+- [B 站 UP 主商单报价多少钱？花火 7 个分区的植入、定制刊例价（2026 年 12 月）](https://okdata.online/zh/answers/bilibili-creator-rates-2026/)
 - [B站热门榜有接口吗？](https://okdata.online/zh/answers/bilibili-popular-board-api/)
-- [海外团队要抖音、微博、B 站三家的数据，有英文接口吗？](https://okdata.online/zh/answers/chinese-social-media-api-english/)
 - [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [评论接口](https://okdata.online/zh/roles/posts-comments-list/)
 - [账号信息接口](https://okdata.online/zh/roles/accounts-get/)

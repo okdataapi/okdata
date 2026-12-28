@@ -55,7 +55,7 @@ Run it again after any crash; finished videos are skipped. The `Idempotency-Key`
 | 800 videos | $4.00 |
 | 1,000 videos | $5.00 |
 
-Budget for the whole list: a captionless video, or an error from the platform, is charged like a transcript. Only calls refused before they reach a source, such as bad parameters or rate limits, cost nothing. New keys start with $0.20 of trial credit, enough to test the script on a slice first.
+Budget for the whole list: a captionless video, or an error from the platform, is charged like a transcript. Only calls refused before they reach a source, such as bad parameters or rate limits, cost nothing. New accounts usually start with $0.20 of trial credit, enough to test the script on a slice first.
 
 ## Limits
 

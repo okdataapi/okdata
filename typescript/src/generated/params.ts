@@ -11607,6 +11607,46 @@ export type RobloxListAvatarItemsParams = CommonParams & {
   cursor?: string;
 };
 
+/** Parameters of Mercari US item search (`mercari.search.products`). */
+export type MercariSearchProductsParams = CommonParams & {
+  /** Search words, 1 to 120 characters; English finds the most. Example: `nintendo switch`. */
+  query: string;
+  /** Which items: all (the default), on_sale or sold. Default `all`. */
+  status?: 'all' | 'on_sale' | 'sold';
+  /** The order: relevance (the default), newest, price_asc (cheapest first) or price_desc (dearest first). Default `relevance`. */
+  sort?: 'relevance' | 'newest' | 'price_asc' | 'price_desc';
+  /** Lowest price in whole US dollars. Example: `50`. */
+  price_min?: string;
+  /** Highest price in whole US dollars, not below price_min. Example: `200`. */
+  price_max?: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Mercari US item details (`mercari.get.product`). */
+export type MercariGetProductParams = CommonParams & ExactlyOne<{
+  /** The item ID, which starts with m, as mercari.search.products gives it. Give id or url. Example: `m60251979894`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.mercari.com/us/item/m60251979894/`. */
+  url: string;
+}>;
+
+/** Parameters of Ozon product search (`ozon.search.products`). */
+export type OzonSearchProductsParams = CommonParams & {
+  /** Search words, 1 to 120 characters; Russian finds the most, English and brand names work too. Example: `кофемашина`. */
+  query: string;
+  /** The order: popular (the default, Ozon's own order), newest, price_asc (cheapest first), price_desc (dearest first) or rating (best rated first). Default `popular`. */
+  sort?: 'popular' | 'newest' | 'price_asc' | 'price_desc' | 'rating';
+};
+
+/** Parameters of Ozon product details (`ozon.get.product`). */
+export type OzonGetProductParams = CommonParams & ExactlyOne<{
+  /** The product ID (the number at the end of an ozon.ru/product/ link), as ozon.search.products gives it. Give id or url. Example: `1681720585`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.ozon.ru/product/1681720585/`. */
+  url: string;
+}>;
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -14915,3 +14955,15 @@ export type RobloxGamesGetParams = RobloxGetGameParams;
 
 /** @deprecated The previous name of RobloxListAvatarItemsParams (`roblox.avatar_items.list` is now `roblox.list.avatar_items`). */
 export type RobloxAvatarItemsListParams = RobloxListAvatarItemsParams;
+
+/** @deprecated The previous name of MercariSearchProductsParams (`mercari.products.search` is now `mercari.search.products`). */
+export type MercariProductsSearchParams = MercariSearchProductsParams;
+
+/** @deprecated The previous name of MercariGetProductParams (`mercari.products.get` is now `mercari.get.product`). */
+export type MercariProductsGetParams = MercariGetProductParams;
+
+/** @deprecated The previous name of OzonSearchProductsParams (`ozon.products.search` is now `ozon.search.products`). */
+export type OzonProductsSearchParams = OzonSearchProductsParams;
+
+/** @deprecated The previous name of OzonGetProductParams (`ozon.products.get` is now `ozon.get.product`). */
+export type OzonProductsGetParams = OzonGetProductParams;

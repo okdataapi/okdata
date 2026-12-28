@@ -57,7 +57,7 @@ From Claude, Cursor or any MCP client connected to the [okdata MCP server](/mcp/
 
 ## What it costs
 
-One push of five articles: $0.253. Ten recent pushes of one account, about 40 articles: $1.856. A new key comes with $0.20 of trial credit, enough to measure a push or two.
+One push of five articles: $0.253. Ten recent pushes of one account, about 40 articles: $1.856. New accounts usually get $0.20 of trial credit, enough to measure a push or two.
 
 ## Endpoints used
 

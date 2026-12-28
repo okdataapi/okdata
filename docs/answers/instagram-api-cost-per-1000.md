@@ -46,7 +46,7 @@ curl -G "https://api.okdata.online/v1/instagram/list/post_comments" \
   --data-urlencode "id=DgqSvVqn29N"
 ```
 
-A new key comes with $0.20 of trial credit, enough for a few dozen of these calls.
+New accounts usually get $0.20 of trial credit, enough for a few dozen of these calls.
 
 ## Related
 

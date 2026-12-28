@@ -78,7 +78,7 @@ with open("cooking_channels.csv", "w", newline="", encoding="utf-8") as f:
 | Optional: country, total views and join date for the 200 | 200 | $1.00 |
 | 1,000 channel search rows | 50 | $0.25 |
 
-If 800 rows leave fewer than 200 channels in the band, add phrases. It is pay per call with no subscription, each endpoint has its own price on the [pricing page](/pricing/), and a new key gets $0.20 of credit.
+If 800 rows leave fewer than 200 channels in the band, add phrases. It is pay per call with no subscription, each endpoint has its own price on the [pricing page](/pricing/), and new accounts usually get $0.20 of credit.
 
 ## Or ask an agent
 

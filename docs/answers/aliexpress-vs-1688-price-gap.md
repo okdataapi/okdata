@@ -32,7 +32,7 @@ For Chinese retail and resale prices too, see [comparing 1688, Taobao and Xianyu
 | One product on both sites | 2 | $0.057 |
 | 20 products on both, plus details on the best 1688 offer each | 60 | $1.84 |
 
-Pay per call; a new key comes with $0.20 of trial credit.
+Pay per call; new accounts usually get $0.20 of trial credit.
 
 ## Endpoints used
 

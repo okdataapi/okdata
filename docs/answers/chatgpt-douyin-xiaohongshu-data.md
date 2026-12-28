@@ -13,7 +13,7 @@ A beauty brand's marketing team lives in ChatGPT. Twice a day someone asks which
 GPT actions call outside APIs described by an OpenAPI schema. okdata publishes one at `https://okdata.online/openapi.json`.
 
 1. In the GPT editor, add an action and import the schema from that URL.
-2. Delete the operations you do not need. Three to five, say [Weibo hot search](/apis/weibo/trends/list/), [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) and [Douyin video search](/apis/douyin/videos/search/), keep the GPT from guessing among 1401.
+2. Delete the operations you do not need. Three to five, say [Weibo hot search](/apis/weibo/trends/list/), [Xiaohongshu note search](/apis/xiaohongshu/notes/search/) and [Douyin video search](/apis/douyin/videos/search/), keep the GPT from guessing among 1408.
 3. Set authentication to API key, type Bearer, and paste your key.
 4. In the instructions, ask for `fields` on every call and a cost estimate before more than five calls.
 

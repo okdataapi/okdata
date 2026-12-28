@@ -38,7 +38,7 @@ One year is one season, and a heavy cold snap can move a curve. Pull your own ke
 
 Twenty keywords a week, with their trends, related words and audience, comes to $0.128. The calls also work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can ask: "On Douyin, when did searches for down jackets peak this year?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

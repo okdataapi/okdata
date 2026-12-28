@@ -1,8 +1,8 @@
 {
-  "revision": "0f9b984063b32370",
-  "priceBook": "44664bf152341a60",
+  "revision": "5f58b948bbfd749f",
+  "priceBook": "392698685d43a152",
   "prices": {
-    "version": "44664bf152341a60",
+    "version": "392698685d43a152",
     "effectiveAt": null,
     "currency": "USD"
   },
@@ -1722,6 +1722,30 @@
       "summary": {
         "en": "The game platform where players make and play each other's games and dress their avatars: game search with players online and total visits, one game's favorites, votes, server size and description, and the avatar shop's items with their prices in Robux, resale prices and favorites.",
         "zh": "玩家自己做游戏、玩别人做的游戏的游戏平台：按关键词搜游戏（含此刻在线人数和总访问量），单个游戏的收藏、点赞点踩、单服人数和简介，以及虚拟形象商店的道具（Robux 价格、转售价和收藏数）。"
+      }
+    },
+    {
+      "id": "mercari",
+      "name": {
+        "en": "Mercari",
+        "zh": "Mercari 美国站"
+      },
+      "region": "global",
+      "summary": {
+        "en": "Mercari US (mercari.com), the US second-hand marketplace: item search with prices, condition and status, sold items at the prices their pages show, and one item's description, photos, shipping, likes and the seller's rating and sales.",
+        "zh": "Mercari 美国站（mercari.com），美国的二手交易平台：按关键词搜商品（价格、成色、在售或已售），查已售出商品页面上的价格，以及单件商品的描述、图片、运费、点赞数和卖家的评分与卖出件数。"
+      }
+    },
+    {
+      "id": "ozon",
+      "name": {
+        "en": "Ozon",
+        "zh": "Ozon"
+      },
+      "region": "global",
+      "summary": {
+        "en": "One of Russia's biggest online marketplaces (ozon.ru): product search with prices in rubles, discounts, ratings and how many are left, and one product's prices with and without the Ozon Card, stock, specifications, variants, description, photos and the seller's rating and orders.",
+        "zh": "俄罗斯最大的电商平台之一（ozon.ru）：按关键词搜商品（卢布价格、折扣、评分和剩余库存），以及单个商品的用卡价和不用卡价、是否有货、规格参数、可选款式、描述、图片，以及卖家的评分和订单数。"
       }
     },
     {
@@ -159680,6 +159704,511 @@
         "roblox.avatar_items.list"
       ],
       "path": "/v1/roblox/list/avatar_items"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.028",
+      "minimum": null,
+      "chargeWhenEmpty": "0.028",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Mercari US item search",
+        "zh": "Mercari 美国站商品搜索"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "mercari api",
+          "mercari search api",
+          "mercari sold listings",
+          "mercari us price data"
+        ],
+        "zh": [
+          "Mercari",
+          "煤炉",
+          "Mercari 搜索",
+          "Mercari 已售价格"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": 86400,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "mercari.search.products",
+      "platform": "mercari",
+      "object": "product",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.028",
+      "title": {
+        "en": "Mercari US item search",
+        "zh": "Mercari 美国站商品搜索"
+      },
+      "summary": {
+        "en": "Items on Mercari US (mercari.com), the US second-hand marketplace, by keyword, 20 a page: item ID (it starts with m), title, link, main photo, price in US dollars, the price before the seller cut it (original_price) and the seller's ID; ext has the status (on_sale; trading: bought, the sale not yet complete; or sold_out), the condition (New, Like new, Good, Fair or Poor), the brand where the seller gave one and when it was listed. status=sold lists items that sold, at the price their page shows; narrow by price in whole dollars and sort by relevance, newest or price. mercari.get.product takes the ID for the description, all photos, shipping, likes and the seller's rating and sales.",
+        "zh": "按关键词搜 Mercari 美国站（mercari.com，美国的二手交易平台）的商品，每页 20 件：商品 ID（以 m 开头）、标题、链接、主图、价格（美元）、卖家降价前的价格（original_price）和卖家 ID；ext 里有状态（on_sale 在售；trading 已被买下、交易未完成；sold_out 已售出）、成色（New、Like new、Good、Fair 或 Poor）、品牌（卖家填了才有）和上架时间。status=sold 列出已售出的商品及其页面上显示的价格；可按整美元的价格区间筛选，按相关度、最新或价格排序。把 ID 传给 mercari.get.product 可查描述、全部图片、运费、点赞数和卖家的评分与卖出件数。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "example": "nintendo switch",
+          "description": {
+            "en": "Search words, 1 to 120 characters; English finds the most.",
+            "zh": "搜索词，1 到 120 个字符，用英文结果最多。"
+          }
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "all",
+            "on_sale",
+            "sold"
+          ],
+          "default": "all",
+          "description": {
+            "en": "Which items: all (the default), on_sale or sold.",
+            "zh": "哪些商品：all 全部（默认）、on_sale 在售或 sold 已售出。"
+          }
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "relevance",
+            "newest",
+            "price_asc",
+            "price_desc"
+          ],
+          "default": "relevance",
+          "description": {
+            "en": "The order: relevance (the default), newest, price_asc (cheapest first) or price_desc (dearest first).",
+            "zh": "排序：relevance 相关度（默认）、newest 最新上架、price_asc 最便宜在前或 price_desc 最贵在前。"
+          }
+        },
+        {
+          "name": "price_min",
+          "type": "string",
+          "required": false,
+          "example": "50",
+          "description": {
+            "en": "Lowest price in whole US dollars.",
+            "zh": "最低价，整美元。"
+          }
+        },
+        {
+          "name": "price_max",
+          "type": "string",
+          "required": false,
+          "example": "200",
+          "description": {
+            "en": "Highest price in whole US dollars, not below price_min.",
+            "zh": "最高价，整美元，不低于 price_min。"
+          }
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": {
+            "en": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "zh": "上一次返回的 page.next_cursor，原样传回。每翻一页都是一次单独的调用。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "mercari.products.search"
+      ],
+      "path": "/v1/mercari/search/products"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0025",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Mercari US item details",
+        "zh": "Mercari 美国站商品详情"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "mercari item api",
+          "mercari listing details",
+          "mercari seller rating"
+        ],
+        "zh": [
+          "Mercari 商品详情",
+          "煤炉商品详情"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [
+        [
+          "id",
+          "url"
+        ]
+      ],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "mercari.get.product",
+      "platform": "mercari",
+      "object": "product",
+      "list": false,
+      "unit": "call",
+      "price": "0.0025",
+      "title": {
+        "en": "Mercari US item details",
+        "zh": "Mercari 美国站商品详情"
+      },
+      "summary": {
+        "en": "One Mercari US item by its ID or link: title, link, all photos, price in US dollars, the price before the seller cut it (original_price) and the seller's ID, name and profile link; ext has the status (on_sale, trading or sold_out), the condition, the brand, the description, who pays shipping (Buyer or Seller), the US state it ships from, likes, when it was listed and last updated, and the seller's star rating (out of 5), number of ratings, items sold and items for sale now.",
+        "zh": "按商品 ID 或链接取 Mercari 美国站的一件商品：标题、链接、全部图片、价格（美元）、卖家降价前的价格（original_price），以及卖家 ID、昵称和主页链接；ext 里有状态（on_sale 在售、trading 交易中或 sold_out 已售出）、成色、品牌、描述、运费由谁付（Buyer 买家或 Seller 卖家）、从美国哪个州发货、点赞数、上架和最近更新时间，以及卖家的星级评分（满分 5）、评价数、已卖出件数和在售件数。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": false,
+          "example": "m60251979894",
+          "description": {
+            "en": "The item ID, which starts with m, as mercari.search.products gives it. Give id or url.",
+            "zh": "商品 ID，以 m 开头，即 mercari.search.products 返回的 ID。id 和 url 二选一。"
+          }
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "required": false,
+          "example": "https://www.mercari.com/us/item/m60251979894/",
+          "description": {
+            "en": "A share link or page URL; the ID is read from it.",
+            "zh": "分享链接或网页地址，会从中解析出 ID。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research"
+      ],
+      "previousIds": [
+        "mercari.products.get"
+      ],
+      "path": "/v1/mercari/get/product"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.035",
+      "minimum": null,
+      "chargeWhenEmpty": "0.035",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Ozon product search",
+        "zh": "Ozon 商品搜索"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "ozon api",
+          "ozon product search api",
+          "ozon product data",
+          "ozon scraper",
+          "russia ecommerce api"
+        ],
+        "zh": [
+          "Ozon",
+          "Ozon 俄罗斯电商",
+          "Ozon 商品搜索",
+          "Ozon 选品",
+          "俄罗斯电商选品"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "ozon.search.products",
+      "platform": "ozon",
+      "object": "product",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.035",
+      "title": {
+        "en": "Ozon product search",
+        "zh": "Ozon 商品搜索"
+      },
+      "summary": {
+        "en": "Products on Ozon (ozon.ru), one of Russia's biggest online marketplaces, by keyword: the first 20 in Ozon's order or the one asked (newest, price or rating), with no further pages. Each has its product ID, title (in Russian, as Ozon shows it), link, photos, the price in rubles that Ozon shows first (the Ozon Card price where there is one), the crossed-out price before the discount (original_price), the rating out of 5 and the number of reviews (both shared by the product's variants, as on Ozon); ext has the discount in percent, how many are left where Ozon shows it (stock) and the labels on the product, such as Распродажа (sale). Russian words find the most; English and brand names work too. ozon.get.product takes the ID for the price without the card, stock, specifications, variants and the seller.",
+        "zh": "按关键词搜 Ozon（ozon.ru，俄罗斯最大的电商平台之一）的商品：按 Ozon 默认排序或指定排序（最新、价格或评分）返回前 20 件，没有后续页。每件有商品 ID、标题（Ozon 上的俄文原文）、链接、图片、Ozon 首先显示的卢布价格（有 Ozon 卡价时为用卡价）、打折前的划线价（original_price）、评分（满分 5）和评价数（与 Ozon 上一样，同一商品的各个款式共用）；ext 里有折扣百分比、剩余件数（Ozon 显示时才有，stock）和商品上的标签（如 Распродажа 促销）。用俄文搜结果最多，英文和品牌名也可以。把 ID 传给 ozon.get.product 可查不用卡的价格、是否有货、规格参数、可选款式和卖家。"
+      },
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "example": "кофемашина",
+          "description": {
+            "en": "Search words, 1 to 120 characters; Russian finds the most, English and brand names work too.",
+            "zh": "搜索词，1 到 120 个字符；用俄文结果最多，英文和品牌名也可以。"
+          }
+        },
+        {
+          "name": "sort",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "popular",
+            "newest",
+            "price_asc",
+            "price_desc",
+            "rating"
+          ],
+          "default": "popular",
+          "description": {
+            "en": "The order: popular (the default, Ozon's own order), newest, price_asc (cheapest first), price_desc (dearest first) or rating (best rated first).",
+            "zh": "排序：popular（默认，Ozon 自己的排序）、newest 最新上架、price_asc 最便宜在前、price_desc 最贵在前或 rating 评分最高在前。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "ozon.products.search"
+      ],
+      "path": "/v1/ozon/search/products"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.0035",
+      "minimum": null,
+      "chargeWhenEmpty": "0",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Ozon product details",
+        "zh": "Ozon 商品详情"
+      },
+      "group": null,
+      "aliases": {
+        "en": [
+          "ozon product api",
+          "ozon product details",
+          "ozon seller rating"
+        ],
+        "zh": [
+          "Ozon 商品详情",
+          "Ozon 商品数据",
+          "Ozon 卖家评分"
+        ]
+      },
+      "category": "commerce",
+      "role": null,
+      "oneOf": [
+        [
+          "id",
+          "url"
+        ]
+      ],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": null,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "ozon.get.product",
+      "platform": "ozon",
+      "object": "product",
+      "list": false,
+      "unit": "call",
+      "price": "0.0035",
+      "title": {
+        "en": "Ozon product details",
+        "zh": "Ozon 商品详情"
+      },
+      "summary": {
+        "en": "One Ozon product by its ID or link: title, link, all photos, the price in rubles that Ozon shows first (the Ozon Card price where there is one), the crossed-out price (original_price), the rating out of 5, the number of reviews (both shared by the product's variants), and the seller's ID, name and shop link; ext has the price without the card, the discount in percent, whether it is in stock, the number of buyer questions, the labels, brand, category and its path, the description and its titled sections, specifications, the variants on offer (colour, size, memory and so on, each with its product ID, price and stock), how buyers say the size fits (clothes and shoes), how many other sellers offer it and their lowest price, Ozon's estimate of the customs duty on an item sent from abroad, the seller's hashtags, the description's images, videos, and the seller's rating, number of orders and premium mark.",
+        "zh": "按商品 ID 或链接取 Ozon 上的一件商品：标题、链接、全部图片、Ozon 首先显示的卢布价格（有 Ozon 卡价时为用卡价）、划线价（original_price）、评分（满分 5）、评价数（两者由各个款式共用），以及卖家 ID、店名和店铺链接；ext 里有不用卡的价格、折扣百分比、是否有货、买家提问数、标签、品牌、类目及类目路径、商品描述和分标题的段落、规格参数、可选款式（颜色、尺码、内存等，每个选项带商品 ID、价格和是否有货）、买家对尺码是否合适的反馈（鞋服才有）、还有几家卖家在卖及其最低价、从国外发货时 Ozon 估算的关税、卖家写的话题标签、描述里的图片、视频，以及卖家的评分、订单数和是否为高级卖家。"
+      },
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": false,
+          "example": "1681720585",
+          "description": {
+            "en": "The product ID (the number at the end of an ozon.ru/product/ link), as ozon.search.products gives it. Give id or url.",
+            "zh": "商品 ID（ozon.ru/product/ 链接末尾的数字），即 ozon.search.products 返回的 ID。id 和 url 二选一。"
+          }
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "required": false,
+          "example": "https://www.ozon.ru/product/1681720585/",
+          "description": {
+            "en": "A share link or page URL; the ID is read from it.",
+            "zh": "分享链接或网页地址，会从中解析出 ID。"
+          }
+        },
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "product-research",
+        "competitor-monitoring"
+      ],
+      "previousIds": [
+        "ozon.products.get"
+      ],
+      "path": "/v1/ozon/get/product"
     }
   ]
 }

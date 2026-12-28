@@ -103,7 +103,7 @@ for c in creators:
 - Only public data comes back. Completion rate and traffic sources stay in the creator's own dashboard.
 - The numbers are a snapshot. Keep `meta.fetched_at` next to them in the report.
 
-The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can also ask in plain English: "Which Bilibili creators who cover the Switch 2 charge under 5,000 yuan for an integrated video?" For the same work on Douyin, see [Douyin data in English](/answers/douyin-data-outside-china-english/). A new key comes with $0.20 of trial credit to try it.
+The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can also ask in plain English: "Which Bilibili creators who cover the Switch 2 charge under 5,000 yuan for an integrated video?" For the same work on Douyin, see [Douyin data in English](/answers/douyin-data-outside-china-english/). New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 
@@ -122,8 +122,8 @@ The same calls work from Claude, Cursor or any MCP client through the [okdata MC
 - [How do I find Bilibili creators (UP主) in a niche for sponsorships?](https://okdata.online/answers/bilibili-find-up-creators-for-sponsorship/)
 - [How do I scrape the comments on a Bilibili video?](https://okdata.online/answers/bilibili-video-comments-api/)
 - [What is a Bilibili mid (UID), and where do I get it?](https://okdata.online/answers/bilibili-mid-uid/)
+- [How much do Bilibili creators charge? Huahuo rate cards in 7 categories (December 2026)](https://okdata.online/answers/bilibili-creator-rates-2026/)
 - [Is there an API for Bilibili's popular (热门) board?](https://okdata.online/answers/bilibili-popular-board-api/)
-- [Is there an English API for Chinese social media data (Douyin, Weibo, Bilibili)?](https://okdata.online/answers/chinese-social-media-api-english/)
 - [Chinese social media data APIs: how to choose the best one (2026)](https://okdata.online/compare/chinese-social-media-data-apis/)
 - [Comments API](https://okdata.online/roles/posts-comments-list/)
 - [Profile API](https://okdata.online/roles/accounts-get/)

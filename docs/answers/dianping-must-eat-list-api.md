@@ -62,7 +62,7 @@ What a restaurant or a tourism board would take from it:
 
 One city a year costs $0.074, and ten cities $0.614. For what Chinese travelers post about a place, see [how a tourism board or hotel outside China can see what Chinese travelers post on Xiaohongshu](/answers/chinese-travelers-xiaohongshu-posts/). The calls also work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can ask: "Which London restaurants are on Dianping's 2026 Must-Eat List, and what does it say about each?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

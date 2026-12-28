@@ -106,7 +106,7 @@ Latest sales, 512G 国行: 7 phones, median 5278 yuan
 Trade-in reference price: 3913 yuan (weekly average 4978 in the week of 2026-08-31, 3922 in the week of 2026-12-14)
 ```
 
-A new key comes with $0.20 of trial credit, enough to run this once. [Create a key in the console](/console/) and swap in the model you want. Or connect the [MCP server](/mcp/) and ask Claude or Cursor: "What have iPhone 15 Pros sold for on Zhuanzhuan lately, and what does trade-in pay?"
+New accounts usually get $0.20 of trial credit, enough to run this once. [Create a key in the console](/console/) and swap in the model you want. Or connect the [MCP server](/mcp/) and ask Claude or Cursor: "What have iPhone 15 Pros sold for on Zhuanzhuan lately, and what does trade-in pay?"
 
 ## FAQ
 

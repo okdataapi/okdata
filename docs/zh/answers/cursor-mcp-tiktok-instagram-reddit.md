@@ -31,7 +31,7 @@ export OKDATA_API_KEY="okd_..."
 }
 ```
 
-`${env:OKDATA_API_KEY}` 由 Cursor 在连接时替换，文件里不会出现 key。打开侧边栏的 **Customize**，看到 `okdata` 已开启、下面有六个工具，就算连上了。再问 Agent 一句"我的 okdata 余额还有多少？"，报出数字说明 key 生效，这一步不花钱。新 key 自带 $0.20 试用额度，之后预充值，支付宝、微信支付都能付。连不上的话，常见原因见 [Cursor 配置页](/zh/integrations/cursor/)。
+`${env:OKDATA_API_KEY}` 由 Cursor 在连接时替换，文件里不会出现 key。打开侧边栏的 **Customize**，看到 `okdata` 已开启、下面有六个工具，就算连上了。再问 Agent 一句"我的 okdata 余额还有多少？"，报出数字说明 key 生效，这一步不花钱。新注册的账户一般自带 $0.20 试用额度，之后预充值，支付宝、微信支付都能付。连不上的话，常见原因见 [Cursor 配置页](/zh/integrations/cursor/)。
 
 ## 六个工具，两个收费
 

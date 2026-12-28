@@ -45,7 +45,7 @@ curl -G "https://api.okdata.online/v1/x/search/posts" \
 - You read your own account's data: Owned Reads at $0.001 are hard to beat.
 - You need streams, webhooks, follower lists or a contract with X itself.
 
-okdata covers public reads only: [post search](/apis/x/posts/search/), [account posts](/apis/x/users/posts/list/), [profiles](/apis/x/users/get/), [single posts](/apis/x/posts/get/) and [trends](/apis/x/trends/list/). No X developer account is needed, and a new key comes with $0.20 of trial credit. Full prices are on the [pricing page](/pricing/).
+okdata covers public reads only: [post search](/apis/x/posts/search/), [account posts](/apis/x/users/posts/list/), [profiles](/apis/x/users/get/), [single posts](/apis/x/posts/get/) and [trends](/apis/x/trends/list/). No X developer account is needed, and new accounts usually get $0.20 of trial credit. Full prices are on the [pricing page](/pricing/).
 
 What 1,000 posts, replies or profiles cost by job, next to the other kinds of service, is on [the X data API comparison](/compare/x-twitter-data-apis/); the same per-1,000 view across platforms is on [the posts page](/answers/social-media-posts-cost-per-1000/).
 

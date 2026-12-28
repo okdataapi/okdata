@@ -51,7 +51,7 @@ What stood out:
 - **Shortlist creators.** A small creator with one breakout video is worth a look; check the rest of their videos with search to see if it repeats.
 - **Filter for your category.** The board isn't split by category, so filter by caption and hashtags, or use [video search](/apis/douyin/videos/search/) sorted by likes for your keyword.
 
-New accounts get $0.20 of free credit, enough to pull this board many times.
+New accounts usually get $0.20 of free credit, enough to pull this board many times.
 
 ## Endpoints used
 

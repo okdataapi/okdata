@@ -2,21 +2,21 @@
 
 # 社媒数据接口有免费试用吗？想先测一测再付钱
 
-> 付费前怎么测社媒数据接口：新 key 的试用额度够在 TikTok、抖音、X、微博上测什么，不要 key 就能免费用的部分，以及其他家的免费额度。
+> 付费前怎么测社媒数据接口：新账户的试用额度够在 TikTok、抖音、X、微博上测什么，不要 key 就能免费用的部分，以及其他家的免费额度。
 
-**简短回答：**有。每个新的 okdata key 自带 $0.20 真实余额，测试调用返回的都是平台上的真实数据。第一轮测试：抖音、微博热搜各一次，TikTok 搜 10 页，查 20 个 X 账号，共 $0.10。浏览接口目录、价格和字段不需要 key，也不花钱；参数错误这类还没请求平台就被拦下的调用，不占用试用额度。
+**简短回答：**有。新注册的 okdata 账户一般自带 $0.20 真实余额，测试调用返回的都是平台上的真实数据。第一轮测试：抖音、微博热搜各一次，TikTok 搜 10 页，查 20 个 X 账号，共 $0.10。浏览接口目录、价格和字段不需要 key，也不花钱；参数错误这类还没请求平台就被拦下的调用，不占用试用额度。
 
 试用的意义，是在花钱之前回答一个问题：这些数据到底对我的事有没有用？这就需要真实的返回、真实的平台、你自己的关键词；塞满样例数据的沙盒回答不了它。
 
 ## 不要 key 就能免费用的
 
-- 全部 1401 个接口的目录，含参数、字段和价格：`https://api.okdata.online/v1/catalog`。
+- 全部 1408 个接口的目录，含参数、字段和价格：`https://api.okdata.online/v1/catalog`。
 - 服务状态：`https://api.okdata.online/v1/catalog/status`。
 - https://api.okdata.online/mcp 上的 MCP 工具 `find` 和 `describe`，智能体可以先查接口和价格，再决定花不花钱。见 [MCP 接入](/zh/mcp/)。
 
 ## 试用额度能测什么
 
-新 key 自带 $0.20。一轮覆盖四个平台的入门测试：
+新注册的账户一般自带 $0.20 试用额度。一轮覆盖四个平台的入门测试：
 
 | 测试 | 接口 | 次数 | 费用 |
 |---|---|---|---|
@@ -34,7 +34,7 @@ curl -s "https://api.okdata.online/v1/douyin/list/trends" \
   | jq '{first: .data.items[0], cost: .meta.billing.amount, left: .meta.billing.balance_after}'
 ```
 
-试用 key 的频率限制可能比付费 key 低，`GET https://api.okdata.online/v1/account` 能看到你的具体值。额度用完后，调用返回 `insufficient_balance`，不扣费，用支付宝、微信支付或银行卡充值后即可继续。
+只有试用额度时，key 的频率限制可能比充值后低，`GET https://api.okdata.online/v1/account` 能看到你的具体值。额度用完后，调用返回 `insufficient_balance`，不扣费，用支付宝、微信支付或银行卡充值后即可继续。
 
 ## 其他值得知道的免费选项
 

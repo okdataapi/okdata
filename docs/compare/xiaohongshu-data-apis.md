@@ -20,7 +20,7 @@ okdata is a per-call data API. You need one key and no Xiaohongshu account:
 - [Creator profiles](https://okdata.online/apis/xiaohongshu/users/get/) at $0.022 and [creator notes](https://okdata.online/apis/xiaohongshu/users/notes/list/) at $0.035 a page.
 - Account search, trending topics, Pugongying creator profiles and rates, and shop products and reviews have their own endpoints, each priced on its page.
 
-A call that reaches the platform is charged even when it comes back empty or failed, and that includes a missing note on note detail; bad parameters are refused for free. Sign-up includes $0.20 of trial credit; top-ups start at USD 15 by card, Alipay or WeChat Pay. The same key works for AI agents through [MCP](https://okdata.online/mcp/).
+A call that reaches the platform is charged even when it comes back empty or failed, and that includes a missing note on note detail; bad parameters are refused for free. New accounts usually get $0.20 of trial credit; top-ups start at USD 15 by card, Alipay or WeChat Pay. The same key works for AI agents through [MCP](https://okdata.online/mcp/).
 
 ## The comparison
 
@@ -83,7 +83,7 @@ Dashboards focused on Xiaohongshu sell monthly or yearly memberships for browsin
 
 ## Try it
 
-Sign-up includes $0.20 of trial credit, no card needed:
+New accounts usually get $0.20 of trial credit, no card needed:
 
 ```bash
 curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \

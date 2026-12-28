@@ -50,7 +50,7 @@ curl "https://api.okdata.online/v1/douyin/videos/trending?board=high_follow&view
 - **对照自己的视频**：拿新增粉丝 ÷ 播放算涨粉率，和 1.35% 比一比；
 - **和其他榜一起看**：[低粉爆款](/zh/answers/douyin-low-fan-viral-videos/)看小号怎么爆，[高点赞率](/zh/answers/douyin-high-like-rate-videos/)看什么让人喜欢，涨粉榜看什么让人关注。
 
-新 key 自带 $0.20 试用额度，够把这个榜拉很多遍。
+新注册的账户一般自带 $0.20 试用额度，够把这个榜拉很多遍。
 
 ## 用到的接口
 

@@ -65,7 +65,7 @@ page = budget.get("/v1/xiaohongshu/search/notes", query="防晒霜", sort="lates
 
 ## 你已经有的最后一道闸
 
-okdata 是预付费的。余额归零后，调用会返回 `insufficient_balance`，不会扣费，所以再怎么循环也花不出你充进去的钱。余额保持在一周正常用量左右就好，随时可以用 `GET /v1/account` 查。新 key 自带 $0.20 试用额度。
+okdata 是预付费的。余额归零后，调用会返回 `insufficient_balance`，不会扣费，所以再怎么循环也花不出你充进去的钱。余额保持在一周正常用量左右就好，随时可以用 `GET /v1/account` 查。新注册的账户一般自带 $0.20 试用额度。
 
 ## 还可以再加几层
 

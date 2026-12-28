@@ -32,7 +32,7 @@ Results that look the same are not always the same product. Open the two or thre
 | One photo, first page | 1 | $0.035 |
 | 30 photos, then details on the best 3 of each | 120 | $4.20 |
 
-You pay per call, with no subscription. A new key comes with $0.20 of trial credit.
+You pay per call, with no subscription. New accounts usually get $0.20 of trial credit.
 
 ## Endpoints used
 

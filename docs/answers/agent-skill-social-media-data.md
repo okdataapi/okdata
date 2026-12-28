@@ -85,7 +85,7 @@ A Xiaohongshu skill works the same way: swap the paths for [Xiaohongshu note sea
 
 ## Skill or MCP server?
 
-A skill suits a fixed procedure you repeat: one platform, one shape of output, the same cap every time. If you want Claude to choose among all 1401 endpoints on its own, connect the [MCP server](/mcp/) instead; both can live in the same project. A browser-based skill still has a place for personal, occasional use: it costs nothing and sees what your own account sees, as long as you are around to log in again.
+A skill suits a fixed procedure you repeat: one platform, one shape of output, the same cap every time. If you want Claude to choose among all 1408 endpoints on its own, connect the [MCP server](/mcp/) instead; both can live in the same project. A browser-based skill still has a place for personal, occasional use: it costs nothing and sees what your own account sees, as long as you are around to log in again.
 
 ## Endpoints used
 

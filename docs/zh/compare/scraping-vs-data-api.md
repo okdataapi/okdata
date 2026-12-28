@@ -67,7 +67,7 @@
 
 ## 怎么试
 
-新账号送 $0.20 试用额度，不用绑卡。先跑一遍[快速开始](https://okdata.online/zh/docs/quickstart/)，再读一篇笔记下的评论：
+新账号一般送 $0.20 试用额度，不用绑卡。先跑一遍[快速开始](https://okdata.online/zh/docs/quickstart/)，再读一篇笔记下的评论：
 
 ```bash
 curl -G "https://api.okdata.online/v1/xiaohongshu/list/note_comments" \

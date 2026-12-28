@@ -32,7 +32,7 @@ If you want public notes, comment threads or creator profiles for market researc
 
 ## What the same jobs cost on okdata
 
-okdata charges per call, with no qualification review and no deposit. A new key comes with $0.20 of trial credit.
+okdata charges per call, with no qualification review and no deposit. New accounts usually get $0.20 of trial credit.
 
 | Job | Endpoint | Cost |
 |---|---|---|

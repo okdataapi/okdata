@@ -57,7 +57,7 @@ for p in posts[:5]:
 | Comments on 5 Xiaohongshu notes, 2 pages each | 10 | $0.60 |
 | Total | 24 | $0.759 |
 
-One share link costs $0.0025 on [Douyin video detail](/apis/douyin/videos/get/) or $0.045 on [Xiaohongshu note detail](/apis/xiaohongshu/notes/get/). A call that reached the platform is charged even if it comes back empty or fails; calls stopped earlier (bad parameters, low balance) are free, as are find, describe, read_more and account over MCP. New keys come with $0.20 of trial credit.
+One share link costs $0.0025 on [Douyin video detail](/apis/douyin/videos/get/) or $0.045 on [Xiaohongshu note detail](/apis/xiaohongshu/notes/get/). A call that reached the platform is charged even if it comes back empty or fails; calls stopped earlier (bad parameters, low balance) are free, as are find, describe, read_more and account over MCP. New accounts usually get $0.20 of trial credit.
 
 ## Endpoints used
 

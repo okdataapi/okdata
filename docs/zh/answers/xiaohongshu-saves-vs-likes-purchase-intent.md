@@ -32,7 +32,7 @@
 
 [关键词搜笔记](/zh/apis/xiaohongshu/notes/search/)返回的每篇笔记都带 `metrics.likes`、`metrics.favorites`（收藏）、`metrics.comments`、`metrics.shares`，一页约 20 篇 $0.045；像上面两个词各 2 页，是 $0.18。要跟踪某一篇的变化，用[笔记详情](/zh/apis/xiaohongshu/notes/get/)按 ID 读（$0.045）；要看一个达人的全部笔记，用[用户笔记列表](/zh/apis/xiaohongshu/users/notes/list/)。
 
-脚本每次运行都把数据追加进 CSV，每天跑一次就能看出哪些笔记的收藏还在涨。不用小红书账号和 Cookie，新 key 自带 $0.20 试用额度。
+脚本每次运行都把数据追加进 CSV，每天跑一次就能看出哪些笔记的收藏还在涨。不用小红书账号和 Cookie，新注册的账户一般自带 $0.20 试用额度。
 
 ## 用到的接口
 

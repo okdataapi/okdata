@@ -59,7 +59,7 @@
 
 三个词、三个平台、每周一次，一个月 $0.324；评论再加 $0.15。同样的调用也能在 Claude、Cursor 等 MCP 客户端里通过 [okdata MCP 服务](/zh/mcp/)直接问："这周抖音、微博、B 站上大家怎么说宜家？用英文回答。"
 
-单个平台的深入做法见[海外公司怎么拿到抖音数据](/zh/answers/douyin-data-outside-china-english/)和[海外团队怎么拿到 B 站数据](/zh/answers/bilibili-data-outside-china-english/)，每天盯住一个关键词的新微博见[怎么监控微博上提到我们品牌的新微博](/zh/answers/weibo-keyword-monitoring/)。新 key 自带 $0.20 试用额度，可以先跑一遍。
+单个平台的深入做法见[海外公司怎么拿到抖音数据](/zh/answers/douyin-data-outside-china-english/)和[海外团队怎么拿到 B 站数据](/zh/answers/bilibili-data-outside-china-english/)，每天盯住一个关键词的新微博见[怎么监控微博上提到我们品牌的新微博](/zh/answers/weibo-keyword-monitoring/)。新注册的账户一般自带 $0.20 试用额度，可以先跑一遍。
 
 ## 用到的接口
 

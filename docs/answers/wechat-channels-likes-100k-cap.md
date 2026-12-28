@@ -63,7 +63,7 @@ Then sort by `metrics.shares` and flag the rows where `metrics.likes` is 100,000
 | 5 keywords, top 10 each, weekly for 4 weeks | 220 | $6.30 |
 | 10 known videos, counts re-read daily for 30 days | 300 | $6.60 |
 
-A new key comes with $0.20 of trial credit.
+New accounts usually get $0.20 of trial credit.
 
 ## Endpoints used
 

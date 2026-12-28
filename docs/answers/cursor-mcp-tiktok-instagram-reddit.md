@@ -29,7 +29,7 @@ Then add the server to `~/.cursor/mcp.json`, which applies to every project:
 }
 ```
 
-Cursor fills in `${env:OKDATA_API_KEY}` when it connects, so the file never holds the key. Open **Customize** in the sidebar: `okdata` should be switched on with six tools. Ask the agent "What is my okdata balance?" to confirm the key arrived; that costs nothing. New keys come with $0.20 of credit. If the server shows an error, the [Cursor setup page](/integrations/cursor/) lists the usual causes.
+Cursor fills in `${env:OKDATA_API_KEY}` when it connects, so the file never holds the key. Open **Customize** in the sidebar: `okdata` should be switched on with six tools. Ask the agent "What is my okdata balance?" to confirm the key arrived; that costs nothing. New accounts usually get $0.20 of credit. If the server shows an error, the [Cursor setup page](/integrations/cursor/) lists the usual causes.
 
 ## The six tools, and the two that cost money
 

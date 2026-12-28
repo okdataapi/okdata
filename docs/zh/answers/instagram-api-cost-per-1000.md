@@ -46,7 +46,7 @@ curl -G "https://api.okdata.online/v1/instagram/list/post_comments" \
   --data-urlencode "id=DgqSvVqn29N"
 ```
 
-新 key 自带 $0.20 试用额度，够调几十次这样的接口。
+新注册的账户一般自带 $0.20 试用额度，够调几十次这样的接口。
 
 ## 相关
 

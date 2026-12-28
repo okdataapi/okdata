@@ -48,7 +48,7 @@ What stood out:
 
 Five countries once a day for a month comes to $0.375. The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/): "What are the top TikTok Shop sellers in Indonesia this week, under $3?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

@@ -45,7 +45,7 @@ curl -G "https://api.okdata.online/v1/x/search/posts" \
 - 主要读自己账号的数据。官方这一项每条 0.001 美元，很便宜。
 - 需要实时流、Webhook、粉丝列表，或者需要和 X 签合同。
 
-okdata 只覆盖公开数据的读取：[帖子搜索](/zh/apis/x/posts/search/)、[账号帖子列表](/zh/apis/x/users/posts/list/)、[账号信息](/zh/apis/x/users/get/)、[单条帖子](/zh/apis/x/posts/get/)和[趋势](/zh/apis/x/trends/list/)。不用申请 X 开发者账号，新 key 自带 $0.20 试用额度，支持支付宝、微信支付和银行卡充值。完整价格见[价格页](/zh/pricing/)。
+okdata 只覆盖公开数据的读取：[帖子搜索](/zh/apis/x/posts/search/)、[账号帖子列表](/zh/apis/x/users/posts/list/)、[账号信息](/zh/apis/x/users/get/)、[单条帖子](/zh/apis/x/posts/get/)和[趋势](/zh/apis/x/trends/list/)。不用申请 X 开发者账号，新注册的账户一般自带 $0.20 试用额度，支持支付宝、微信支付和银行卡充值。完整价格见[价格页](/zh/pricing/)。
 
 按任务拆开算的每 1,000 条帖子、回复、账号资料的价格，以及其他几类服务怎么计费，见 [X 数据接口对比](/zh/compare/x-twitter-data-apis/)；各平台同样口径的对比见[帖子这一页](/zh/answers/social-media-posts-cost-per-1000/)。
 

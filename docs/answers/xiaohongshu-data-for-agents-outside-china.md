@@ -25,7 +25,7 @@ Search in Chinese. Most notes are written in Chinese, so 防晒霜 finds far mor
 | Full text of the 30 most-liked notes | 30 | $1.35 |
 | The whole weekly scan | 57 | $2.495 |
 
-Prices are in US dollars. The balance is prepaid by card, Alipay or WeChat Pay, and a new key comes with $0.20 to try it.
+Prices are in US dollars. The balance is prepaid by card, Alipay or WeChat Pay, and new accounts usually get $0.20 to try it.
 
 ## Code
 

@@ -2,14 +2,14 @@
   "openapi": "3.1.0",
   "info": {
     "title": "okdata API",
-    "version": "0f9b984063b32370",
+    "version": "5f58b948bbfd749f",
     "x-price-book": {
-      "version": "44664bf152341a60",
+      "version": "392698685d43a152",
       "effective_at": null,
       "currency": "USD"
     },
-    "summary": "Public social data from 142 platforms, paid per call.",
-    "description": "1402 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, NodeSeek, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dewu (得物, POIZON), Zhuanzhuan (转转), Baidu Tieba, Douyu, Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, Truth Social, Snapchat, Kick, Yahoo Finance, Stock Analysis, Nasdaq, Company data, Realtor.com, Zillow, Crypto, Polymarket, Tokopedia, Trendyol, PTT, SEO data, Craigslist, Expedia, Nextdoor, XING, Lemmy, Mastodon, LowEndTalk, Odysee, Rumble, Tumblr, Dribbble, Gab, Kalshi, Eventbrite, Bing, DuckDuckGo, Web pages, Fanqie Novel (番茄小说), Weidian (微店), Coupang, Wildberries, Agoda, Behance, Roblox, All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book 44664bf152341a60.",
+    "summary": "Public social data from 144 platforms, paid per call.",
+    "description": "1406 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, NodeSeek, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dewu (得物, POIZON), Zhuanzhuan (转转), Baidu Tieba, Douyu, Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, Truth Social, Snapchat, Kick, Yahoo Finance, Stock Analysis, Nasdaq, Company data, Realtor.com, Zillow, Crypto, Polymarket, Tokopedia, Trendyol, PTT, SEO data, Craigslist, Expedia, Nextdoor, XING, Lemmy, Mastodon, LowEndTalk, Odysee, Rumble, Tumblr, Dribbble, Gab, Kalshi, Eventbrite, Bing, DuckDuckGo, Web pages, Fanqie Novel (番茄小说), Weidian (微店), Coupang, Wildberries, Agoda, Behance, Roblox, Mercari, Ozon, All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book 392698685d43a152.",
     "contact": {
       "name": "okdata",
       "url": "https://okdata.online"
@@ -593,6 +593,14 @@
     {
       "name": "roblox",
       "description": "Roblox. The game platform where players make and play each other's games and dress their avatars: game search with players online and total visits, one game's favorites, votes, server size and description, and the avatar shop's items with their prices in Robux, resale prices and favorites."
+    },
+    {
+      "name": "mercari",
+      "description": "Mercari. Mercari US (mercari.com), the US second-hand marketplace: item search with prices, condition and status, sold items at the prices their pages show, and one item's description, photos, shipping, likes and the seller's rating and sales."
+    },
+    {
+      "name": "ozon",
+      "description": "Ozon. One of Russia's biggest online marketplaces (ozon.ru): product search with prices in rubles, discounts, ratings and how many are left, and one product's prices with and without the Ozon Card, stock, specifications, variants, description, photos and the seller's rating and orders."
     },
     {
       "name": "all",
@@ -299697,6 +299705,914 @@
         "x-post": false,
         "x-batch-max": null,
         "x-cursor-ttl-seconds": 86400,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/mercari/search/products": {
+      "get": {
+        "operationId": "mercari_search_products",
+        "summary": "Mercari US item search",
+        "description": "Items on Mercari US (mercari.com), the US second-hand marketplace, by keyword, 20 a page: item ID (it starts with m), title, link, main photo, price in US dollars, the price before the seller cut it (original_price) and the seller's ID; ext has the status (on_sale; trading: bought, the sale not yet complete; or sold_out), the condition (New, Like new, Good, Fair or Poor), the brand where the seller gave one and when it was listed. status=sold lists items that sold, at the price their page shows; narrow by price in whole dollars and sort by relevance, newest or price. mercari.get.product takes the ID for the description, all photos, shipping, likes and the seller's rating and sales.\n\nPrice: $0.028 per call. 1,000 items take about 50 calls: $1.40. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "mercari"
+        ],
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "description": "Search words, 1 to 120 characters; English finds the most.",
+            "schema": {
+              "type": "string",
+              "description": "Search words, 1 to 120 characters; English finds the most.",
+              "examples": [
+                "nintendo switch"
+              ]
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "Which items: all (the default), on_sale or sold.",
+            "schema": {
+              "type": "string",
+              "description": "Which items: all (the default), on_sale or sold.",
+              "enum": [
+                "all",
+                "on_sale",
+                "sold"
+              ],
+              "default": "all"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "The order: relevance (the default), newest, price_asc (cheapest first) or price_desc (dearest first).",
+            "schema": {
+              "type": "string",
+              "description": "The order: relevance (the default), newest, price_asc (cheapest first) or price_desc (dearest first).",
+              "enum": [
+                "relevance",
+                "newest",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "relevance"
+            }
+          },
+          {
+            "name": "price_min",
+            "in": "query",
+            "required": false,
+            "description": "Lowest price in whole US dollars.",
+            "schema": {
+              "type": "string",
+              "description": "Lowest price in whole US dollars.",
+              "examples": [
+                "50"
+              ]
+            }
+          },
+          {
+            "name": "price_max",
+            "in": "query",
+            "required": false,
+            "description": "Highest price in whole US dollars, not below price_min.",
+            "schema": {
+              "type": "string",
+              "description": "Highest price in whole US dollars, not below price_min.",
+              "examples": [
+                "200"
+              ]
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "schema": {
+              "type": "string",
+              "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call."
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of product objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "id": "m97620374777",
+                        "url": "https://www.mercari.com/us/item/m97620374777/",
+                        "title": "Ring Fit Adventure for Nintendo Switch (Very Good) - Ring & Game NO Leg STRAP",
+                        "price": 28,
+                        "original_price": 34,
+                        "currency": "USD",
+                        "sold": null,
+                        "rating": null,
+                        "reviews": null,
+                        "images": [
+                          "https://u-mercari-images.mercdn.net/photos/m97620374777_1.jpg?1797864709"
+                        ],
+                        "shop": {
+                          "id": "205752488",
+                          "name": "JrM Distribution",
+                          "url": "https://www.mercari.com/u/205752488/"
+                        }
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+                    "cursor_expires_at": "2026-11-12T08:00:00Z",
+                    "has_more": true,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "mercari.search.products",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.028",
+                      "currency": "USD",
+                      "balance_after": "9.972"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/mercari/products/search/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.028",
+          "max_per_call": "0.028",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.028",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Mercari US item search",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "mercari api",
+            "mercari search api",
+            "mercari sold listings",
+            "mercari us price data"
+          ],
+          "zh": [
+            "Mercari",
+            "煤炉",
+            "Mercari 搜索",
+            "Mercari 已售价格"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": 86400,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/mercari/get/product": {
+      "get": {
+        "operationId": "mercari_get_product",
+        "summary": "Mercari US item details",
+        "description": "One Mercari US item by its ID or link: title, link, all photos, price in US dollars, the price before the seller cut it (original_price) and the seller's ID, name and profile link; ext has the status (on_sale, trading or sold_out), the condition, the brand, the description, who pays shipping (Buyer or Seller), the US state it ships from, likes, when it was listed and last updated, and the seller's star rating (out of 5), number of ratings, items sold and items for sale now. Give id or url.\n\nPrice: $0.0025 per call. 1,000 calls cost $2.50. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "mercari"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "The item ID, which starts with m, as mercari.search.products gives it. Give id or url.",
+            "schema": {
+              "type": "string",
+              "description": "The item ID, which starts with m, as mercari.search.products gives it. Give id or url.",
+              "examples": [
+                "m60251979894"
+              ]
+            }
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "A share link or page URL; the ID is read from it.",
+            "schema": {
+              "type": "string",
+              "description": "A share link or page URL; the ID is read from it.",
+              "examples": [
+                "https://www.mercari.com/us/item/m60251979894/"
+              ]
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One product object.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "item": {
+                      "id": "m97620374777",
+                      "url": "https://www.mercari.com/us/item/m97620374777/",
+                      "title": "Ring Fit Adventure for Nintendo Switch (Very Good) - Ring & Game NO Leg STRAP",
+                      "price": 28,
+                      "original_price": 34,
+                      "currency": "USD",
+                      "sold": null,
+                      "rating": null,
+                      "reviews": null,
+                      "images": [
+                        "https://u-mercari-images.mercdn.net/photos/m97620374777_1.jpg?1797864709"
+                      ],
+                      "shop": {
+                        "id": "205752488",
+                        "name": "JrM Distribution",
+                        "url": "https://www.mercari.com/u/205752488/"
+                      }
+                    }
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "mercari.get.product",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.0025",
+                      "currency": "USD",
+                      "balance_after": "9.9975"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/mercari/products/get/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.0025",
+          "max_per_call": "0.0025",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Mercari US item details",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "mercari item api",
+            "mercari listing details",
+            "mercari seller rating"
+          ],
+          "zh": [
+            "Mercari 商品详情",
+            "煤炉商品详情"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [
+          [
+            "id",
+            "url"
+          ]
+        ],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": null,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/ozon/search/products": {
+      "get": {
+        "operationId": "ozon_search_products",
+        "summary": "Ozon product search",
+        "description": "Products on Ozon (ozon.ru), one of Russia's biggest online marketplaces, by keyword: the first 20 in Ozon's order or the one asked (newest, price or rating), with no further pages. Each has its product ID, title (in Russian, as Ozon shows it), link, photos, the price in rubles that Ozon shows first (the Ozon Card price where there is one), the crossed-out price before the discount (original_price), the rating out of 5 and the number of reviews (both shared by the product's variants, as on Ozon); ext has the discount in percent, how many are left where Ozon shows it (stock) and the labels on the product, such as Распродажа (sale). Russian words find the most; English and brand names work too. ozon.get.product takes the ID for the price without the card, stock, specifications, variants and the seller.\n\nPrice: $0.035 per call. 1,000 items take about 50 calls: $1.75. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "ozon"
+        ],
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "description": "Search words, 1 to 120 characters; Russian finds the most, English and brand names work too.",
+            "schema": {
+              "type": "string",
+              "description": "Search words, 1 to 120 characters; Russian finds the most, English and brand names work too.",
+              "examples": [
+                "кофемашина"
+              ]
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "The order: popular (the default, Ozon's own order), newest, price_asc (cheapest first), price_desc (dearest first) or rating (best rated first).",
+            "schema": {
+              "type": "string",
+              "description": "The order: popular (the default, Ozon's own order), newest, price_asc (cheapest first), price_desc (dearest first) or rating (best rated first).",
+              "enum": [
+                "popular",
+                "newest",
+                "price_asc",
+                "price_desc",
+                "rating"
+              ],
+              "default": "popular"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of product objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "id": "1681720585",
+                        "url": "https://www.ozon.ru/product/apple-smartfon-iphone-15-sim-esim-novyy-global-6-128-gb-nano-sim-chernyy-1681720585/",
+                        "title": "Apple Смартфон iPhone 15 - SIM+eSIM - НОВЫЙ - Global 6/128 ГБ, Nano-SIM, черный",
+                        "price": 73972,
+                        "original_price": 125693,
+                        "currency": "RUB",
+                        "sold": null,
+                        "rating": 4.9,
+                        "reviews": 4002,
+                        "images": [
+                          "https://ir-20.ozone.ru/s3/multimedia-1-y/21063157738.jpg"
+                        ],
+                        "shop": {
+                          "id": "2090753",
+                          "name": "Дубайский Экспресс",
+                          "url": "https://www.ozon.ru/seller/dubaidutyfree/"
+                        }
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": null,
+                    "cursor_expires_at": null,
+                    "has_more": false,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "ozon.search.products",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.035",
+                      "currency": "USD",
+                      "balance_after": "9.965"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/ozon/products/search/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.035",
+          "max_per_call": "0.035",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.035",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Ozon product search",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "ozon api",
+            "ozon product search api",
+            "ozon product data",
+            "ozon scraper",
+            "russia ecommerce api"
+          ],
+          "zh": [
+            "Ozon",
+            "Ozon 俄罗斯电商",
+            "Ozon 商品搜索",
+            "Ozon 选品",
+            "俄罗斯电商选品"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": null,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/ozon/get/product": {
+      "get": {
+        "operationId": "ozon_get_product",
+        "summary": "Ozon product details",
+        "description": "One Ozon product by its ID or link: title, link, all photos, the price in rubles that Ozon shows first (the Ozon Card price where there is one), the crossed-out price (original_price), the rating out of 5, the number of reviews (both shared by the product's variants), and the seller's ID, name and shop link; ext has the price without the card, the discount in percent, whether it is in stock, the number of buyer questions, the labels, brand, category and its path, the description and its titled sections, specifications, the variants on offer (colour, size, memory and so on, each with its product ID, price and stock), how buyers say the size fits (clothes and shoes), how many other sellers offer it and their lowest price, Ozon's estimate of the customs duty on an item sent from abroad, the seller's hashtags, the description's images, videos, and the seller's rating, number of orders and premium mark. Give id or url.\n\nPrice: $0.0035 per call. 1,000 calls cost $3.50. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "ozon"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "The product ID (the number at the end of an ozon.ru/product/ link), as ozon.search.products gives it. Give id or url.",
+            "schema": {
+              "type": "string",
+              "description": "The product ID (the number at the end of an ozon.ru/product/ link), as ozon.search.products gives it. Give id or url.",
+              "examples": [
+                "1681720585"
+              ]
+            }
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "A share link or page URL; the ID is read from it.",
+            "schema": {
+              "type": "string",
+              "description": "A share link or page URL; the ID is read from it.",
+              "examples": [
+                "https://www.ozon.ru/product/1681720585/"
+              ]
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One product object.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "item": {
+                      "id": "1681720585",
+                      "url": "https://www.ozon.ru/product/apple-smartfon-iphone-15-sim-esim-novyy-global-6-128-gb-nano-sim-chernyy-1681720585/",
+                      "title": "Apple Смартфон iPhone 15 - SIM+eSIM - НОВЫЙ - Global 6/128 ГБ, Nano-SIM, черный",
+                      "price": 73972,
+                      "original_price": 125693,
+                      "currency": "RUB",
+                      "sold": null,
+                      "rating": 4.9,
+                      "reviews": 4002,
+                      "images": [
+                        "https://ir-20.ozone.ru/s3/multimedia-1-y/21063157738.jpg"
+                      ],
+                      "shop": {
+                        "id": "2090753",
+                        "name": "Дубайский Экспресс",
+                        "url": "https://www.ozon.ru/seller/dubaidutyfree/"
+                      }
+                    }
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "ozon.get.product",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.0035",
+                      "currency": "USD",
+                      "balance_after": "9.9965"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/ozon/products/get/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.0035",
+          "max_per_call": "0.0035",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Ozon product details",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "ozon product api",
+            "ozon product details",
+            "ozon seller rating"
+          ],
+          "zh": [
+            "Ozon 商品详情",
+            "Ozon 商品数据",
+            "Ozon 卖家评分"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [
+          [
+            "id",
+            "url"
+          ]
+        ],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": null,
         "x-snapshot-seconds": null
       }
     },

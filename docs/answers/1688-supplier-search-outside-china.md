@@ -36,7 +36,7 @@ A Shopify seller in Texas wants to add a hand-crank coffee grinder. Before she o
 | First catalog page of the 2 suppliers you shortlist | 2 | $0.07 |
 | Whole job | 43 | $1.3035 |
 
-Prices are in US dollars. The balance is prepaid by card, Alipay or WeChat Pay, and a new key comes with $0.20 to try it.
+Prices are in US dollars. The balance is prepaid by card, Alipay or WeChat Pay, and new accounts usually get $0.20 to try it.
 
 ## Code
 

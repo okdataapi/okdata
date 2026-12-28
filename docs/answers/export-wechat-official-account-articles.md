@@ -59,7 +59,7 @@ with open("articles.jsonl", "w", encoding="utf-8") as out:
 ## Good to know
 
 - The exported records have no reads or likes: `metrics.views` and `metrics.likes` are null on article detail and usually on the history list too, and `meta.unavailable` says so. Take them from article stats, and note the date you fetched them: reads keep growing for days.
-- A new key's $0.20 trial does not cover a search, which holds up to $0.64 before it runs. Start from a known WeChat ID, or top up first.
+- A new account's $0.20 trial does not cover a search, which holds up to $0.64 before it runs. Start from a known WeChat ID, or top up first.
 - Send an `Idempotency-Key` per article if you run this as a long job, so a retry never pays twice.
 - The articles belong to their authors. Export for research, monitoring or archiving your own account, and respect copyright when you republish.
 

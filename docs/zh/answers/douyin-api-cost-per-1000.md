@@ -48,7 +48,7 @@ curl -G "https://api.okdata.online/v1/douyin/list/video_comments" \
   -d id=7630380483565686066
 ```
 
-`id` 是视频的 aweme_id。下一页把响应里的 `next_cursor` 作为 `cursor` 传回去。接口说明见[视频评论](/zh/apis/douyin/videos/comments/list/)、[视频搜索](/zh/apis/douyin/videos/search/)和[账号作品列表](/zh/apis/douyin/users/videos/list/)。新 key 自带 $0.20 试用额度，够把上面三个接口各试几页。
+`id` 是视频的 aweme_id。下一页把响应里的 `next_cursor` 作为 `cursor` 传回去。接口说明见[视频评论](/zh/apis/douyin/videos/comments/list/)、[视频搜索](/zh/apis/douyin/videos/search/)和[账号作品列表](/zh/apis/douyin/users/videos/list/)。新注册的账户一般自带 $0.20 试用额度，够把上面三个接口各试几页。
 
 ## 相关
 

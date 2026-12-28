@@ -12,7 +12,7 @@
 
 - `metrics.views`：播放数；
 - `metrics.likes`、`metrics.shares`：点赞和分享；
-- `published_at`：由视频 ID 推算出的发布时间，误差在一分钟以内。
+- `published_at`：由视频 ID 推算出的时间，误差在一分钟以内。这是作品上传的时间：定时发布的作品，实际发布会更晚，要按发布时间排就用作品列表里的 `published_at`。
 
 它只返回这几个数字，不返回标题、作者、封面。需要这些信息就配合 [视频详情](/zh/apis/douyin/videos/get/) 一起用。数字是调用那一刻的值；要看播放量怎么涨，就定时多查几次，每次按一条计费。少数视频抖音不给播放数时，`metrics.views` 是 null，`meta.unavailable` 会写明原因，不会给一个误导人的 0。
 

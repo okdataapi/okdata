@@ -49,7 +49,7 @@
 
 B 站热门榜之外的搜索、评论、UP 主资料和报价，见[海外团队怎么拿到 B 站数据](/zh/answers/bilibili-data-outside-china-english/)。
 
-新 key 自带 $0.20 试用额度。
+新注册的账户一般自带 $0.20 试用额度。
 
 ## 用到的接口
 

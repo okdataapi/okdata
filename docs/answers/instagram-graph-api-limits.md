@@ -41,7 +41,7 @@ It stops being enough when you need comment text from accounts you don't manage,
 
 ## What the same jobs cost on okdata
 
-okdata reads public Instagram data with an API key, billed per call, with no Meta app or professional account on your side. A new key comes with $0.20 of trial credit.
+okdata reads public Instagram data with an API key, billed per call, with no Meta app or professional account on your side. New accounts usually get $0.20 of trial credit.
 
 | Job | Calls | Cost on okdata |
 |---|---|---|

@@ -151,7 +151,7 @@ The code takes the account whose name contains the brand and has the most follow
 
 With the IDs stored, one page per account per day for three brands on three platforms is $0.12, or $3.60 a month. Most of it is RedNote: a page of notes is $0.035, against $0.0025 for a Douyin page and $0.0025 for a Bilibili one. The first run, with the account searches, is $0.24.
 
-A new key comes with $0.20 of trial credit, enough to try two brands first, searches included: $0.16. [Create a key in the console](/console/), set it as `OKDATA_API_KEY`, and the code above runs as is.
+New accounts usually get $0.20 of trial credit, enough to try two brands first, searches included: $0.16. [Create a key in the console](/console/), set it as `OKDATA_API_KEY`, and the code above runs as is.
 
 ## FAQ
 

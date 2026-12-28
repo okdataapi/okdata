@@ -48,7 +48,7 @@ curl -G "https://api.okdata.online/v1/youtube/list/video_comments" \
   -d id=wZi903mkis0
 ```
 
-A new key comes with $0.20 of trial credit. To go past one page, pass the cursor from the answer; [Export YouTube comments to CSV](/answers/export-youtube-comments-csv/) has a script that pages through a whole video.
+New accounts usually get $0.20 of trial credit. To go past one page, pass the cursor from the answer; [Export YouTube comments to CSV](/answers/export-youtube-comments-csv/) has a script that pages through a whole video.
 
 ## Related
 

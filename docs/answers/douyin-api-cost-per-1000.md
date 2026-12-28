@@ -48,7 +48,7 @@ curl -G "https://api.okdata.online/v1/douyin/list/video_comments" \
   -d id=7630380483565686066
 ```
 
-`id` is the video's aweme_id. For the next page, send the response's `next_cursor` back as `cursor`. The endpoint pages are [Douyin video comments](/apis/douyin/videos/comments/list/), [Douyin video search](/apis/douyin/videos/search/) and [Douyin account videos](/apis/douyin/users/videos/list/). A new key comes with $0.20 of trial credit, enough to try a few pages of each.
+`id` is the video's aweme_id. For the next page, send the response's `next_cursor` back as `cursor`. The endpoint pages are [Douyin video comments](/apis/douyin/videos/comments/list/), [Douyin video search](/apis/douyin/videos/search/) and [Douyin account videos](/apis/douyin/users/videos/list/). New accounts usually get $0.20 of trial credit, enough to try a few pages of each.
 
 ## Related
 

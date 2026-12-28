@@ -180,3 +180,7 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Roblox game search](https://okdata.online/apis/roblox/games/search/) (`roblox.search.games`): $0.022 per call · about 20 products per page
 - [Roblox game details](https://okdata.online/apis/roblox/games/get/) (`roblox.get.game`): $0.0025 per call
 - [Roblox avatar shop items](https://okdata.online/apis/roblox/avatar_items/list/) (`roblox.list.avatar_items`): $0.016 per call · about 20 products per page
+- [Mercari US item search](https://okdata.online/apis/mercari/products/search/) (`mercari.search.products`): $0.028 per call · about 20 products per page
+- [Mercari US item details](https://okdata.online/apis/mercari/products/get/) (`mercari.get.product`): $0.0025 per call
+- [Ozon product search](https://okdata.online/apis/ozon/products/search/) (`ozon.search.products`): $0.035 per call · about 20 products per page
+- [Ozon product details](https://okdata.online/apis/ozon/products/get/) (`ozon.get.product`): $0.0035 per call

@@ -12,7 +12,7 @@ The worry is reasonable. Developers on V2EX have been caught out when [AI API cr
 
 - Your balance is in US dollars and stays until you spend it. There is no plan, no monthly fee and no reset.
 - Each call takes its price from the balance, including an empty or failed answer that reached the platform; calls refused before that take nothing.
-- A new key starts with $0.20 to try things.
+- A new account usually starts with $0.20 to try things.
 
 ## How long a small balance lasts
 

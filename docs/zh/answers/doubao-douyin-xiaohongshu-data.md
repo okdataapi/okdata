@@ -27,7 +27,7 @@
 3. 在自定义 Headers 里加一行：名称 `Authorization`，值 `Bearer okd_...`，后面接完整的 key。
 4. 保存，开一个新工作任务，输入 `/` 选中 okdata。
 
-先问一句「我的 okdata 余额还有多少」，能报出数字就是通了，这一步不收费。新 key 自带 $0.20 试用额度。逐步截图和报错处理见[豆包接入页](/zh/integrations/doubao/)。
+先问一句「我的 okdata 余额还有多少」，能报出数字就是通了，这一步不收费。新注册的账户一般自带 $0.20 试用额度。逐步截图和报错处理见[豆包接入页](/zh/integrations/doubao/)。
 
 普通豆包聊天（App、网页版）里我们没找到添加连接器的地方。开发者可以走火山方舟：Responses API 能挂远程 MCP，只支持 Streamable HTTP，测试期要带 `ark-beta-mcp: true` 请求头，示例也在[豆包接入页](/zh/integrations/doubao/)。
 

@@ -88,7 +88,7 @@ From Claude, Cursor or any MCP client connected to the [okdata MCP server](/mcp/
 
 One search and five Douyin transcripts: $0.322. Four keywords a week at five videos each comes to about $5.152 a month; the same volume on RedNote is about $8.32.
 
-A new key comes with $0.20 of trial credit, enough to transcribe a couple of videos and judge the quality.
+New accounts usually get $0.20 of trial credit, enough to transcribe a couple of videos and judge the quality.
 
 ## Use the open-source CLI
 

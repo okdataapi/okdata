@@ -79,7 +79,7 @@ for market, (path, post_type, size) in SEARCHES.items():
 - 抖音的播放、小红书的阅读、B 站的播放口径不同，先在同一个平台里比。
 - 只有入驻了商单平台的达人才搜得到。粉丝画像是比例（性别、年龄、城市），不是粉丝名单；也没有联系方式，下单走平台。
 
-新 key 自带 $0.20 试用额度。
+新注册的账户一般自带 $0.20 试用额度。
 
 ## 用到的接口
 
@@ -100,9 +100,9 @@ for market, (path, post_type, size) in SEARCHES.items():
 - [怎么批量导出抖音视频评论](https://okdata.online/zh/guides/douyin-video-comments/)
 - [怎么在抖音星图按条件找达人并拿到报价单](https://okdata.online/zh/guides/douyin-xingtu-creator-rates/)
 - [怎么在小红书蒲公英按报价和阅读量筛达人](https://okdata.online/zh/guides/xiaohongshu-pgy-creator-rates/)
+- [B 站 UP 主商单报价多少钱？花火 7 个分区的植入、定制刊例价（2026 年 12 月）](https://okdata.online/zh/answers/bilibili-creator-rates-2026/)
 - [怎么找某个领域的小红书博主，并拿到他们的粉丝数？](https://okdata.online/zh/answers/xiaohongshu-find-kol-creators/)
 - [小红书蒲公英的达人数据和报价有 API 吗？](https://okdata.online/zh/answers/xiaohongshu-pgy-creator-data-api/)
-- [B 站 UP 主商单报价多少钱？花火 7 个分区的植入、定制刊例价（2026 年 12 月）](https://okdata.online/zh/answers/bilibili-creator-rates-2026/)
 - [抖音、小红书达人报价多少钱？11 个品类的星图、蒲公英刊例价（2026 年 11 月）](https://okdata.online/zh/answers/douyin-xiaohongshu-influencer-rates-2026/)
 - [抖音星图还是小红书蒲公英：我需要哪边的达人数据？](https://okdata.online/zh/answers/xingtu-vs-pgy-creator-data/)
 - [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)

@@ -49,7 +49,7 @@ curl "https://api.okdata.online/v1/douyin/videos/trending?board=high_completion&
 - **对照自己的时长**：如果你的视频普遍 1 分钟以上，可以先剪一版 15 秒的试试；
 - **和低粉爆款榜一起看**：[低粉爆款](/zh/answers/douyin-low-fan-viral-videos/)看的是小号怎么爆，高完播看的是怎么让人看完，两边都上榜的选题最值得学。
 
-新 key 自带 $0.20 试用额度，够把这个榜拉很多遍。
+新注册的账户一般自带 $0.20 试用额度，够把这个榜拉很多遍。
 
 ## 用到的接口
 

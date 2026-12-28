@@ -52,7 +52,7 @@ curl -G "https://api.okdata.online/v1/telegram/list/channel_messages" \
   -d username=telegram
 ```
 
-新 key 自带 $0.20 试用额度。同一把 key 也能查抖音、小红书、公众号，海外这边还有 X、TikTok、Reddit，Telegram 只是你要看的渠道之一时，不用再多对接一家。
+新注册的账户一般自带 $0.20 试用额度。同一把 key 也能查抖音、小红书、公众号，海外这边还有 X、TikTok、Reddit，Telegram 只是你要看的渠道之一时，不用再多对接一家。
 
 ## 相关
 

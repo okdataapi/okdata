@@ -59,7 +59,7 @@ Search in Chinese. The run above used 宜家, not IKEA, so let your model list t
 
 Three keywords on three platforms once a week cost $0.324 a month. The comment pages add $0.15. The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can also ask: "What did Douyin, Weibo and Bilibili say about IKEA this week? Answer in English."
 
-For one platform in depth, see [Douyin data in English](/answers/douyin-data-outside-china-english/) and [Bilibili data in English](/answers/bilibili-data-outside-china-english/). To catch new posts on a keyword every day, see [Weibo keyword monitoring](/answers/weibo-keyword-monitoring/). A new key comes with $0.20 of trial credit to try it.
+For one platform in depth, see [Douyin data in English](/answers/douyin-data-outside-china-english/) and [Bilibili data in English](/answers/bilibili-data-outside-china-english/). To catch new posts on a keyword every day, see [Weibo keyword monitoring](/answers/weibo-keyword-monitoring/). New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

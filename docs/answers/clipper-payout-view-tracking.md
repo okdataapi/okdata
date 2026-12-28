@@ -43,7 +43,7 @@ The campaign: 200 clips (80 TikTok, 50 YouTube Shorts, 40 Instagram Reels, 30 X 
 | 40 clipper accounts, newest page, 8 times | 320 | $1.00 |
 | The month | 1,920 | $6.80 |
 
-You pay per call, with no subscription, and every endpoint has its own price. Top-ups start at $15 and the credit does not expire; a new key comes with $0.20 of trial credit.
+You pay per call, with no subscription, and every endpoint has its own price. Top-ups start at $15 and the credit does not expire; new accounts usually get $0.20 of trial credit.
 
 ## Code: a CSV of clip links in, payouts out
 

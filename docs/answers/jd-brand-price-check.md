@@ -58,7 +58,7 @@ An older set looks different. For 42115, a Lamborghini set from 2020, 16 of the 
 
 Ten model numbers, two pages each, once a week comes to $4.80 a month. For Taobao, 1688, Douyin Shop and Xianyu, the same approach is in [how a brand outside China checks its prices on Chinese marketplaces](/answers/brand-price-check-china-marketplaces/). The calls also work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can ask: "Who sells set 42224 on JD this week, and who is under 1,069 yuan?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

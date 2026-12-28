@@ -78,7 +78,7 @@ Accounts go by handle, with or without the @. Posts and reels go by the shortcod
 | Also: 3 hashtags, 5 pages each | 15 | $0.075 |
 | Also: the same review every week for a month | 260 | $1.30 |
 
-You pay per call, with no subscription. Each endpoint has its own price, all on the [pricing page](/pricing/), in US dollars. A new key comes with $0.20 of credit. Claude can read an endpoint's price before it calls it, so ask for an estimate before a long run.
+You pay per call, with no subscription. Each endpoint has its own price, all on the [pricing page](/pricing/), in US dollars. New accounts usually get $0.20 of credit. Claude can read an endpoint's price before it calls it, so ask for an estimate before a long run.
 
 ## The same job in Python
 

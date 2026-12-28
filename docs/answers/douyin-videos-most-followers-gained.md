@@ -50,7 +50,7 @@ The creator follower counts on the board may predate the surge; use `new_followe
 - **Benchmark your own videos**: new followers ÷ plays, against the 1.35% median.
 - **Read it with the other boards**: [small-account breakouts](/answers/douyin-low-fan-viral-videos/) show how small accounts take off, [like rate](/answers/douyin-high-like-rate-videos/) shows what people enjoy, and this board shows what makes them follow.
 
-New accounts get $0.20 of free credit, enough to pull this board many times.
+New accounts usually get $0.20 of free credit, enough to pull this board many times.
 
 ## Endpoints used
 

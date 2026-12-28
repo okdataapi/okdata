@@ -32,7 +32,7 @@ Comments tell a third story. A giveaway post recruiting free testers for a heate
 
 Every note in a [keyword search](/apis/xiaohongshu/notes/search/) comes back with `metrics.likes`, `metrics.favorites` (saves), `metrics.comments` and `metrics.shares`. One page of about 20 notes costs $0.045; two keywords at two pages each, as above, cost $0.18. To follow one note over time, read it by ID with [note detail](/apis/xiaohongshu/notes/get/) ($0.045); to compare a creator's own notes, list them with [user notes](/apis/xiaohongshu/users/notes/list/).
 
-The script appends every run to a CSV, so running it daily shows which notes keep gaining saves. No Xiaohongshu account or Chinese phone number is needed, and new accounts get $0.20 of free credit to try it.
+The script appends every run to a CSV, so running it daily shows which notes keep gaining saves. No Xiaohongshu account or Chinese phone number is needed, and new accounts usually get $0.20 of free credit to try it.
 
 ## Endpoints used
 

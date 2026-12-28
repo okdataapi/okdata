@@ -18,7 +18,7 @@ okdata 的抖音评论接口不用登录抖音账号：一级评论每页约 20 
 - [评论回复](https://okdata.online/zh/apis/douyin/comments/replies/list/)：按一级评论 ID 和视频 ID 取楼中楼回复，每页约 20 条 $0.0025。
 - [视频详情](https://okdata.online/zh/apis/douyin/videos/get/)：每次 $0.0025，可以先看评论数，估算要翻多少页。
 
-一次调用是一页、扣一次费，把 `page.next_cursor` 原样传回就是下一页，你没要的页不收费（见[翻页说明](https://okdata.online/zh/docs/pagination/)）。请求到了平台的调用，返回为空、查不到或出错也照常计费；参数错误这类还没请求平台就被拦下的不扣费（见[计费说明](https://okdata.online/zh/docs/billing/)）。用 `fields` 参数可以只留需要的字段，比如不要评论者信息。注册送 $0.20 试用额度，最低充 15 美元，刷卡、支付宝、微信支付都行；同一个 key 也能通过 [MCP](https://okdata.online/zh/mcp/) 给 AI Agent 用。
+一次调用是一页、扣一次费，把 `page.next_cursor` 原样传回就是下一页，你没要的页不收费（见[翻页说明](https://okdata.online/zh/docs/pagination/)）。请求到了平台的调用，返回为空、查不到或出错也照常计费；参数错误这类还没请求平台就被拦下的不扣费（见[计费说明](https://okdata.online/zh/docs/billing/)）。用 `fields` 参数可以只留需要的字段，比如不要评论者信息。新注册的账户一般自带 $0.20 试用额度，最低充 15 美元，刷卡、支付宝、微信支付都行；同一个 key 也能通过 [MCP](https://okdata.online/zh/mcp/) 给 AI Agent 用。
 
 ## 先比较这几点
 
@@ -99,7 +99,7 @@ okdata 在这几项上的答案写在上面第一节：按页计费（请求到�
 
 ## 怎么试
 
-注册送 $0.20 试用额度，不用绑卡：
+新注册的账户一般自带 $0.20 试用额度，不用绑卡：
 
 ```bash
 curl -G "https://api.okdata.online/v1/douyin/list/video_comments" \

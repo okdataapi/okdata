@@ -46,7 +46,7 @@ curl -G "https://api.okdata.online/v1/tiktok/list/video_comments" \
   --data-urlencode "id=7716662698146073886"
 ```
 
-Each response carries a cursor for the next page. A new key comes with $0.20 of trial credit, enough to check the page sizes on your own keywords before you budget.
+Each response carries a cursor for the next page. New accounts usually get $0.20 of trial credit, enough to check the page sizes on your own keywords before you budget.
 
 ## Related
 

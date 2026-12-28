@@ -54,7 +54,7 @@ curl -G "https://api.okdata.online/v1/youtube/search/videos" \
   --data-urlencode "query=standing desk review"
 ```
 
-返回一页 20 条视频，带标题、链接、频道和播放量，以及翻下一页用的 cursor。新 key 自带 $0.20 试用额度，各接口价格见[价格页](/zh/pricing/)。
+返回一页 20 条视频，带标题、链接、频道和播放量，以及翻下一页用的 cursor。新注册的账户一般自带 $0.20 试用额度，各接口价格见[价格页](/zh/pricing/)。
 
 ## 相关
 

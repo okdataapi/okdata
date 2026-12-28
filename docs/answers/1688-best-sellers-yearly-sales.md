@@ -79,7 +79,7 @@ Add the okdata MCP server (https://api.okdata.online/mcp) with your key; setup f
 
 - "Search 1688 for 手机支架 by sales, drop magnetic plates and suction pads, read each remaining offer's yearly sales and list the top five with supplier and price."
 
-Tracking three keywords every week, ten offers each, comes to $4.62 a month. A new key comes with $0.20 of trial credit to try it.
+Tracking three keywords every week, ten offers each, comes to $4.62 a month. New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

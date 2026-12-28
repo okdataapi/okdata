@@ -50,7 +50,7 @@
 
 ## 怎么试
 
-注册送 $0.20 试用额度，不用绑卡。先查一次账号，再读它的历史文章：
+新注册的账户一般自带 $0.20 试用额度，不用绑卡。先查一次账号，再读它的历史文章：
 
 ```bash
 curl -G "https://api.okdata.online/v1/wechat_mp/search/accounts" \

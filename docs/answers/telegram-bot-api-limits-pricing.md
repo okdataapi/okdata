@@ -52,7 +52,7 @@ curl -G "https://api.okdata.online/v1/telegram/list/channel_messages" \
   -d username=telegram
 ```
 
-A new key comes with $0.20 of trial credit, and the same key reads X, TikTok and Reddit when Telegram is one channel among several in your research.
+New accounts usually get $0.20 of trial credit, and the same key reads X, TikTok and Reddit when Telegram is one channel among several in your research.
 
 ## Related
 

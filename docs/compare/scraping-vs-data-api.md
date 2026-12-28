@@ -67,7 +67,7 @@ If you are weighing a particular open-source crawler, [paying per call instead o
 
 ## How to try it
 
-New accounts get $0.20 of credit with no card. Run the [quickstart](https://okdata.online/docs/quickstart/), then read the comments under a note:
+New accounts usually get $0.20 of credit with no card. Run the [quickstart](https://okdata.online/docs/quickstart/), then read the comments under a note:
 
 ```bash
 curl -G "https://api.okdata.online/v1/xiaohongshu/list/note_comments" \

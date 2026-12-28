@@ -39,7 +39,7 @@ curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \
 
 ## The rest of the Xiaohongshu set
 
-Full note text and every image: [note detail](/apis/xiaohongshu/notes/get/), $0.045 per note. Comments: [note comments](/apis/xiaohongshu/notes/comments/list/), $0.06 per page of about 10. Creator profiles and trending searches are on the [Xiaohongshu API page](/apis/xiaohongshu/). A new key comes with $0.20 of trial credit, enough for a few search pages.
+Full note text and every image: [note detail](/apis/xiaohongshu/notes/get/), $0.045 per note. Comments: [note comments](/apis/xiaohongshu/notes/comments/list/), $0.06 per page of about 10. Creator profiles and trending searches are on the [Xiaohongshu API page](/apis/xiaohongshu/). New accounts usually get $0.20 of trial credit, enough for a few search pages.
 
 ## Spending less
 

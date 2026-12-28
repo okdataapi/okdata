@@ -19,7 +19,7 @@ Checked against Alibaba's pages in November 2026 (Qwen app 7.6.7 on the App Stor
 
 ## Connect once in QwenWork
 
-Get a key in the [console](/console/); new accounts get $0.20 of trial credit. In QwenWork desktop open Extensions → Connectors → + Add → fill in by hand. Server type Streamable HTTP / SSE, name `okdata`, address `https://api.okdata.online/mcp`, and a header `Authorization: Bearer okd_…`. Turn it on under Installed → Custom and start a new task; Alibaba's FAQ says connector changes only apply in a new task. Ask for your okdata balance to confirm. Full steps are on the [QwenWork page](/integrations/qwenwork/).
+Get a key in the [console](/console/); new accounts usually get $0.20 of trial credit. In QwenWork desktop open Extensions → Connectors → + Add → fill in by hand. Server type Streamable HTTP / SSE, name `okdata`, address `https://api.okdata.online/mcp`, and a header `Authorization: Bearer okd_…`. Turn it on under Installed → Custom and start a new task; Alibaba's FAQ says connector changes only apply in a new task. Ask for your okdata balance to confirm. Full steps are on the [QwenWork page](/integrations/qwenwork/).
 
 From then on, just ask. A Douyin share link goes to [Douyin video details](/apis/douyin/videos/get/) ($0.0025) and then [comments](/apis/douyin/videos/comments/list/) ($0.0025 a page); a topic goes to [Douyin search](/apis/douyin/videos/search/) or [Xiaohongshu search](/apis/xiaohongshu/notes/search/); a Xiaohongshu link to [note details](/apis/xiaohongshu/notes/get/) ($0.045); an Official Account to its [article list](/apis/wechat_mp/accounts/articles/list/) and [full text](/apis/wechat_mp/articles/get/), with no QR login. Every endpoint has its own price; you pay per call.
 

@@ -38,7 +38,7 @@ python3 monitor.py --keyword "拍立得 mini12" --keyword "Labubu" --platforms t
 
 A keyword filter on the title is usually enough; for anything that's left, an AI model can sort listings into "the product", "an accessory" and "unrelated" from the title alone.
 
-New accounts get $0.20 of free credit, enough for this comparison several times.
+New accounts usually get $0.20 of free credit, enough for this comparison several times.
 
 ## Endpoints used
 

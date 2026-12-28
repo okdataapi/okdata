@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/compare/social-media-data-apis/
 
 > Five things to check before you pick a source of social media data: failed-call charges, logins, Chinese platforms, AI and MCP access, and how you pay. Approaches compared, sources dated.
 
-Check five things before you commit: who pays when a call fails, whether you need a platform login or cookie, how far the Chinese platforms go, whether an AI agent can use it over MCP, and how you can pay. okdata has 1401 endpoints on 143 platforms from $0.00033 a call and needs no platform account; a call that reaches the platform is charged even when it comes back empty or failed, while calls stopped before that are free. The other options were checked on 2026-11-12.
+Check five things before you commit: who pays when a call fails, whether you need a platform login or cookie, how far the Chinese platforms go, whether an AI agent can use it over MCP, and how you can pay. okdata has 1408 endpoints on 146 platforms from $0.00033 a call and needs no platform account; a call that reaches the platform is charged even when it comes back empty or failed, while calls stopped before that are free. The other options were checked on 2026-11-12.
 
 Updated 2026-12-12 · Other options checked on 2026-11-12
 

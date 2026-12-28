@@ -12,7 +12,7 @@ X now sells its own API per use, so the official route and the alternatives are 
 
 ## What okdata returns and what it costs
 
-okdata is a read-only data API billed per call: 143 platforms behind one key, with no X account or developer app needed. For X:
+okdata is a read-only data API billed per call: 146 platforms behind one key, with no X account or developer app needed. For X:
 
 - [Post search](https://okdata.online/apis/x/posts/search/): latest or top, and X's search operators work, such as quoted phrases, `lang:`, `since:` and `until:` ([which operators work](https://okdata.online/answers/x-search-operators-api/)). $0.006 a page of about 20 posts, about $0.30 per 1,000.
 - [Account posts](https://okdata.online/apis/x/users/posts/list/): an account's posts, newest first, $0.0025 a page.
@@ -21,7 +21,7 @@ okdata is a read-only data API billed per call: 143 platforms behind one key, wi
 - [Replies](https://okdata.online/apis/x/posts/replies/list/) at $0.0035 a page of about 35, and [quote posts](https://okdata.online/apis/x/posts/quotes/list/) at $0.00033 each.
 - [Trends](https://okdata.online/apis/x/trends/list/), worldwide or for one country, $0.012 a call. The [X trends board](https://okdata.online/tools/hot-search/x/) shows them for free, no key.
 
-A new key comes with $0.20 of trial credit, and the same key works in Claude, Cursor and other agents through the [MCP server](https://okdata.online/mcp/).
+New accounts usually get $0.20 of trial credit, and the same key works in Claude, Cursor and other agents through the [MCP server](https://okdata.online/mcp/).
 
 ## One job, priced both ways
 
@@ -47,7 +47,7 @@ The X API row comes from X's own pricing, search, rate-limit and policy pages, r
 | X API, pay-per-use (official) | Recent search (last 7 days) and full-archive search back to March 2006, users, trends, post counts, likes, lists and Spaces; posting, DMs and your own account's data | $5 per 1,000 posts read, $10 per 1,000 users, 1 cent per trends request, $1 per 1,000 for your own data; post reads capped at 3 million a month; up to $70 of one-time credit for new paying accounts | An X account, the developer console, an app, a card and prepaid credits | Sanctioned by X; what you pass on to others is limited to post and user IDs | Products that post or manage accounts, full-archive research, anything that must run on X's own terms |
 | Scraping X yourself | What a logged-in browser sees | Free in code; you supply accounts, proxies and time | Logged-in X accounts | Against X's terms, with liquidated damages above a million posts a day; accounts get locked and scrapers break when X changes | One-off checks and learning |
 | Third-party pay-per-call APIs | Public posts, search, profiles, replies, trends; coverage varies | Per post, per page or per call; page sizes and search depth differ | An API key; no X developer app | No scraper to maintain; depends on the service and its terms | Public X data in code or an AI agent |
-| okdata | Search with X operators (back to June 2025 in our run), account posts, profiles in batches of up to 100, posts with views, replies, quotes, trends by country | Search $0.006 a page (about $0.30 per 1,000 posts), profiles $0.0035 each, trends $0.012 a call; a new key comes with $0.20 of trial credit | A key; no X account | Read-only | Monitoring, research and AI agents that read public X data |
+| okdata | Search with X operators (back to June 2025 in our run), account posts, profiles in batches of up to 100, posts with views, replies, quotes, trends by country | Search $0.006 a page (about $0.30 per 1,000 posts), profiles $0.0035 each, trends $0.012 a call; new accounts usually get $0.20 of trial credit | A key; no X account | Read-only | Monitoring, research and AI agents that read public X data |
 
 ## Price per 1,000, by job
 

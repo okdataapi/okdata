@@ -2,21 +2,21 @@ Canonical page: https://okdata.online/answers/social-media-data-api-free-trial/
 
 # Is there a free trial for a social media data API so I can test before paying?
 
-> Testing a social data API before paying: what the trial credit on a new key covers for TikTok, Douyin, X and Weibo, what is free with no key at all, and other free tiers.
+> Testing a social data API before paying: what a new account's trial credit covers for TikTok, Douyin, X and Weibo, what is free with no key at all, and other free tiers.
 
-**Short answer: **Yes. Every new okdata key starts with $0.20 of real balance, so test calls return real data from the platforms. A first test of one Douyin and one Weibo hot list, ten TikTok searches and twenty X profiles costs $0.10. Browsing the catalog, prices and fields costs nothing and needs no key, and calls refused for bad parameters never use the credit.
+**Short answer: **Yes. New okdata accounts usually start with $0.20 of real balance, so test calls return real data from the platforms. A first test of one Douyin and one Weibo hot list, ten TikTok searches and twenty X profiles costs $0.10. Browsing the catalog, prices and fields costs nothing and needs no key, and calls refused for bad parameters never use the credit.
 
 The point of a trial is to answer one question before spending money: does the data actually help with my job? That means real responses, from real platforms, for your own keywords, not a sandbox with sample data.
 
 ## Free with no key at all
 
-- The catalog of all 1401 endpoints with parameters, fields and prices: `https://api.okdata.online/v1/catalog`.
+- The catalog of all 1408 endpoints with parameters, fields and prices: `https://api.okdata.online/v1/catalog`.
 - The service status: `https://api.okdata.online/v1/catalog/status`.
 - The MCP tools `find` and `describe` at https://api.okdata.online/mcp, which let an agent look up endpoints and prices before spending anything. See the [MCP guide](/mcp/).
 
 ## What the trial credit covers
 
-A new key comes with $0.20. A sensible first test across four platforms:
+New accounts usually get $0.20. A sensible first test across four platforms:
 
 | Test | Endpoint | Calls | Cost |
 |---|---|---|---|
@@ -34,7 +34,7 @@ curl -s "https://api.okdata.online/v1/douyin/list/trends" \
   | jq '{first: .data.items[0], cost: .meta.billing.amount, left: .meta.billing.balance_after}'
 ```
 
-A trial key may have a lower rate limit than a paid one; `GET https://api.okdata.online/v1/account` shows yours. When the credit runs out, calls return `insufficient_balance`, free, until you top up with Alipay, WeChat Pay or a card.
+While an account runs on trial credit, its key may have a lower rate limit than after a top-up; `GET https://api.okdata.online/v1/account` shows yours. When the credit runs out, calls return `insufficient_balance`, free, until you top up with Alipay, WeChat Pay or a card.
 
 ## Other free options worth knowing
 

@@ -17,7 +17,7 @@ Most theses that study public opinion online need a few thousand posts and somew
 | 10,000 Douyin comments | [Douyin video comments](/apis/douyin/videos/comments/list/) | 500 | $1.25 |
 | 10,000 TikTok comments for a cross-platform chapter | [TikTok video comments](/apis/tiktok/videos/comments/list/) | 200 | $0.50 |
 
-Plan the budget as pilot, full collection, then one re-collection in case a supervisor asks for another keyword or a later date range. Every new key comes with $0.20, enough for a small pilot on the cheaper endpoints to check that the data can answer your research question.
+Plan the budget as pilot, full collection, then one re-collection in case a supervisor asks for another keyword or a later date range. New accounts usually get $0.20, enough for a small pilot on the cheaper endpoints to check that the data can answer your research question.
 
 ## A collection script that documents itself
 

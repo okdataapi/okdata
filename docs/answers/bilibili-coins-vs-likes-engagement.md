@@ -44,7 +44,7 @@ Ten creators every week comes to $0.70 a month. The same calls work from Claude,
 
 Numbers are as of the moment of each read. Rates on a video posted yesterday are still moving, so compare videos of similar age.
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

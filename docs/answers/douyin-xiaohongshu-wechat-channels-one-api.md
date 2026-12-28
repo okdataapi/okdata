@@ -73,7 +73,7 @@ Search in Chinese: 冻干咖啡 finds far more than "freeze-dried coffee". Agent
 | First comment page of the top 10 posts on each platform | 30 | $0.845 |
 | The whole week | 80 | $2.905 |
 
-Prices are in US dollars, prepaid by card, Alipay or WeChat Pay, and a new key comes with $0.20 of free credit.
+Prices are in US dollars, prepaid by card, Alipay or WeChat Pay, and new accounts usually get $0.20 of free credit.
 
 ## Tracking accounts instead of keywords
 

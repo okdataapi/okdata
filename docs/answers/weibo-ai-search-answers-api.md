@@ -90,7 +90,7 @@ Run it over the day's hot search, or over a list of questions about your brand a
 
 Asking about 24 hot topics and reading 101 cited posts, as in the run above, costs $0.3125. Ten brand questions a day for 30 days come to $0.75. The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can also just ask: "What is Weibo's AI search saying about our brand this week, and how old are its sources?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

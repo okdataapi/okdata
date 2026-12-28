@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/pay-for-data-api-alipay-wechat-pay
 
 > Paying for Douyin and Xiaohongshu data without a foreign credit card: Alipay, WeChat Pay or card top-ups, prices in US dollars, what a balance buys, and the trial credit.
 
-**Short answer: **Yes. okdata uses a prepaid balance that you top up with Alipay, WeChat Pay or a bank card, so no foreign credit card is needed. Prices are in US dollars, from $0.00033 a call (about ¥0.0024); a Douyin search is $0.022 and a Xiaohongshu search $0.045. The balance does not expire, and a new key starts with $0.20 to test first.
+**Short answer: **Yes. okdata uses a prepaid balance that you top up with Alipay, WeChat Pay or a bank card, so no foreign credit card is needed. Prices are in US dollars, from $0.00033 a call (about ¥0.0024); a Douyin search is $0.022 and a Xiaohongshu search $0.045. The balance does not expire, and a new account usually starts with $0.20 to test first.
 
 For teams in China, the hardest step in using a foreign API is often the checkout. Developers on V2EX swap workarounds when they [cannot top up an AI API without a foreign card](https://www.v2ex.com/t/932306), and app users file requests to [support Alipay and WeChat Pay](https://github.com/CherryHQ/cherry-studio/issues/23660). A marketing team buying Douyin and Xiaohongshu data should not need a corporate Visa to start.
 
@@ -14,7 +14,7 @@ For teams in China, the hardest step in using a foreign API is often the checkou
 - **Three ways to pay.** Alipay, WeChat Pay or a bank card.
 - **US dollar prices.** Every price is in USD, with rough yuan figures on Chinese pages for orientation. The cheapest call is $0.00033, about ¥0.0024.
 - **No expiry, no subscription.** Unused balance stays on the account; top-ups start at $15.
-- **Trial.** Every new key comes with $0.20.
+- **Trial.** New accounts usually get $0.20.
 
 For an invoice, a company transfer or other paperwork your finance team needs, write to hello@okdata.online before topping up.
 

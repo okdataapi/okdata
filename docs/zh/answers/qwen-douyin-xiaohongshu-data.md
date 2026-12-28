@@ -23,7 +23,7 @@
 
 接入只做一次。完整截图和排查办法在[千问办公接入页](/zh/integrations/qwenwork/)，要点如下：
 
-1. 在[控制台](/zh/console/)拿一个 API Key，新用户有 $0.20 试用额度。
+1. 在[控制台](/zh/console/)拿一个 API Key，新用户一般有 $0.20 试用额度。
 2. 打开千问办公桌面端，左侧「扩展 → 连接器」，右上角「+ 添加」，选「手动填写配置」。服务器类型选 Streamable HTTP / SSE，服务器名称填 `okdata`，服务器地址填 `https://api.okdata.online/mcp`，再点「+ 添加 Header」，填 `Authorization: Bearer okd_…`（Bearer、空格、完整的 key）。也可以选「粘贴 JSON 配置」，接入页上有现成的 JSON。
 3. 在「已安装 → 自定义」里把它打开，然后新建一个对话任务。官方常见问题写得很清楚：开关连接器之后要新建任务才生效，别在原来的对话里追问。
 

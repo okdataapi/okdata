@@ -40,7 +40,7 @@ Some notes fit two rows. The most-liked had 13 likes; for a big brand, one page 
 | 3 names (English, Chinese, nickname), 2 pages each | 6 | $8.10 |
 | Big brand, 3 names every 4 hours, 2 pages | 36 | $48.60 |
 
-Each search page is $0.045. New accounts get $0.20 of free credit.
+Each search page is $0.045. New accounts usually get $0.20 of free credit.
 
 ## Script
 

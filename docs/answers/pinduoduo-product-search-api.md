@@ -59,7 +59,7 @@ That day, 耳机 (earphones) was the second trending search on Pinduoduo, after 
 
 One word, five pages and one check cost $0.072. To set Pinduoduo prices against wholesale and resale, see [how to compare 1688 wholesale, Taobao retail and Xianyu resale prices for one product](/answers/china-price-levels-1688-taobao-xianyu/). With the [okdata MCP server](/mcp/) connected, you can ask Claude, Cursor or any MCP client: "Which of the 20 best-selling Bluetooth earbuds on Pinduoduo are in the Ten Billion Subsidy, and what do they cost after coupons?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

@@ -20,7 +20,7 @@ okdata 是按次计费的数据 API，一个 key 就能用，不需要小红书�
 - [博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/)每次 $0.022，[博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/)每页 $0.035。
 - 另有账号搜索、热点话题、蒲公英达人资料和报价、商城商品和评价等接口，价格写在各自页面上。
 
-请求到了平台的调用，返回为空或出错也照常计费，笔记不存在时详情接口也一样；参数错误这类还没请求平台就被拦下的不扣费。注册送 $0.20 试用额度，最低充 15 美元，可刷卡、支付宝、微信支付。同一个 key 也能通过 [MCP](https://okdata.online/zh/mcp/) 给 AI Agent 用。
+请求到了平台的调用，返回为空或出错也照常计费，笔记不存在时详情接口也一样；参数错误这类还没请求平台就被拦下的不扣费。新注册的账户一般自带 $0.20 试用额度，最低充 15 美元，可刷卡、支付宝、微信支付。同一个 key 也能通过 [MCP](https://okdata.online/zh/mcp/) 给 AI Agent 用。
 
 ## 先看对比表
 
@@ -85,7 +85,7 @@ GitHub 上的小红书开源爬虫能做关键词搜索、读笔记和评论，�
 
 ## 怎么试
 
-注册送 $0.20 试用额度，不用绑卡：
+新注册的账户一般自带 $0.20 试用额度，不用绑卡：
 
 ```bash
 curl -G "https://api.okdata.online/v1/xiaohongshu/search/notes" \

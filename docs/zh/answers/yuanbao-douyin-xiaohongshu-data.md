@@ -105,7 +105,7 @@ print("\n".join(lines))
 
 搜索每页约 7 条；评论每页抖音约 20 条，小红书约 10 条。手里只有一条分享链接时，[抖音视频详情](/zh/apis/douyin/videos/get/)一次 $0.0025，[小红书笔记详情](/zh/apis/xiaohongshu/notes/get/)一次 $0.045，直接传链接就行。
 
-请求到了平台的调用，返回为空或出错也照常计费；参数错误、余额不足这类还没请求平台就被拦下的不扣费。MCP 里的 find、describe、read_more、account 不收费。新 key 自带 $0.20 试用额度。
+请求到了平台的调用，返回为空或出错也照常计费；参数错误、余额不足这类还没请求平台就被拦下的不扣费。MCP 里的 find、describe、read_more、account 不收费。新注册的账户一般自带 $0.20 试用额度。
 
 ## 容易卡住的地方
 

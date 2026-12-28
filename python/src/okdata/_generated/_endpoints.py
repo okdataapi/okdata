@@ -5,8 +5,8 @@ from typing import Dict
 
 from .._types import EndpointInfo
 
-CATALOG_REVISION = "0f9b984063b32370"
-PRICE_BOOK = "44664bf152341a60"
+CATALOG_REVISION = "5f58b948bbfd749f"
+PRICE_BOOK = "392698685d43a152"
 
 # public id: (id, path, list, post, batch_max, unit, price, max_charge, page_size, params, object, title, paused, wait_seconds)
 ENDPOINTS: Dict[str, EndpointInfo] = {
@@ -1439,6 +1439,10 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "roblox.search.games": EndpointInfo("roblox.search.games", "/v1/roblox/search/games", True, False, None, "call", "0.022", "0.022", 20, {"query": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Roblox game search", False, None),
     "roblox.get.game": EndpointInfo("roblox.get.game", "/v1/roblox/get/game", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "product", "Roblox game details", False, None),
     "roblox.list.avatar_items": EndpointInfo("roblox.list.avatar_items", "/v1/roblox/list/avatar_items", True, False, None, "call", "0.016", "0.016", 20, {"query": "string", "category": "string", "sort": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Roblox avatar shop items", False, None),
+    "mercari.search.products": EndpointInfo("mercari.search.products", "/v1/mercari/search/products", True, False, None, "call", "0.028", "0.028", 20, {"query": "string", "status": "string", "sort": "string", "price_min": "string", "price_max": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Mercari US item search", False, None),
+    "mercari.get.product": EndpointInfo("mercari.get.product", "/v1/mercari/get/product", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "product", "Mercari US item details", False, None),
+    "ozon.search.products": EndpointInfo("ozon.search.products", "/v1/ozon/search/products", True, False, None, "call", "0.035", "0.035", 20, {"query": "string", "sort": "string", "view": "string", "fields": "string[]"}, "product", "Ozon product search", False, None),
+    "ozon.get.product": EndpointInfo("ozon.get.product", "/v1/ozon/get/product", False, False, None, "call", "0.0035", "0.0035", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "product", "Ozon product details", False, None),
 }
 
 # Ids endpoints had before their public ids, each with the public id it is now; they keep working.
@@ -2546,4 +2550,8 @@ ALIASES: Dict[str, str] = {
     "roblox.games.search": "roblox.search.games",
     "roblox.games.get": "roblox.get.game",
     "roblox.avatar_items.list": "roblox.list.avatar_items",
+    "mercari.products.search": "mercari.search.products",
+    "mercari.products.get": "mercari.get.product",
+    "ozon.products.search": "ozon.search.products",
+    "ozon.products.get": "ozon.get.product",
 }

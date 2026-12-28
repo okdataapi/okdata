@@ -12,7 +12,7 @@ okdata 用一个 API key 读抖音公开数据，不需要抖音账号：视频�
 
 ## okdata 能拿到什么，多少钱
 
-okdata 是按次计费的数据 API：143 个平台、1401 个接口，用同一个 key 调用，不需要抖音账号。抖音这一块：
+okdata 是按次计费的数据 API：146 个平台、1408 个接口，用同一个 key 调用，不需要抖音账号。抖音这一块：
 
 - [视频搜索](https://okdata.online/zh/apis/douyin/videos/search/)：按关键词搜公开视频，每页 $0.022。
 - [视频评论](https://okdata.online/zh/apis/douyin/videos/comments/list/)：每页约 20 条，$0.0025，每条带点赞数、回复数、时间和 IP 属地；1,000 条约 $0.125。
@@ -20,7 +20,7 @@ okdata 是按次计费的数据 API：143 个平台、1401 个接口，用同一
 - [账号作品](https://okdata.online/zh/apis/douyin/users/videos/list/)每页 $0.0025，[账号信息](https://okdata.online/zh/apis/douyin/users/get/)每次 $0.0025。
 - [视频详情](https://okdata.online/zh/apis/douyin/videos/get/)每次 $0.0025，[播放量](https://okdata.online/zh/apis/douyin/videos/metrics/)每次 $0.0025。
 
-另有账号搜索、热搜、话题视频、巨量算数和星图达人数据，价格写在各自页面上。计费规则：请求到了平台的调用按标价扣，返回为空、查不到或出错也一样；参数错误这类还没请求平台就被拦下的不扣费，见[计费说明](https://okdata.online/zh/docs/billing/)。注册送 $0.20 试用额度，充值最低 15 美元，可以刷卡、支付宝或微信支付。各平台返回同一种结构，同一个 key 也能通过 [MCP](https://okdata.online/zh/mcp/) 给 AI Agent 用。
+另有账号搜索、热搜、话题视频、巨量算数和星图达人数据，价格写在各自页面上。计费规则：请求到了平台的调用按标价扣，返回为空、查不到或出错也一样；参数错误这类还没请求平台就被拦下的不扣费，见[计费说明](https://okdata.online/zh/docs/billing/)。新注册的账户一般自带 $0.20 试用额度，充值最低 15 美元，可以刷卡、支付宝或微信支付。各平台返回同一种结构，同一个 key 也能通过 [MCP](https://okdata.online/zh/mcp/) 给 AI Agent 用。
 
 ## 先看对比表
 
@@ -86,7 +86,7 @@ okdata 在这几项上的答案写在上面一节和[计费说明](https://okdat
 
 ## 怎么试
 
-注册送 $0.20 试用额度，不用绑卡。先搜视频，再取评论：
+新注册的账户一般自带 $0.20 试用额度，不用绑卡。先搜视频，再取评论：
 
 ```bash
 curl -G "https://api.okdata.online/v1/douyin/search/videos" \

@@ -35,7 +35,7 @@ Pick the assistant you already use and follow its setup page: [Claude](/integrat
 | Full text of the 50 most-liked notes | 50 | $2.25 |
 | One build | 71 | $3.109 |
 
-Pay per call, no subscription; a new key comes with $0.20 of trial credit.
+Pay per call, no subscription; new accounts usually get $0.20 of trial credit.
 
 ## Code
 

@@ -73,7 +73,7 @@ To check it, ask "What is my okdata balance?" A number in the answer means the c
 | Also: the 100 newest posts in one community | 5 | $0.033 |
 | Also: US trends once a day for a week | 7 | $0.084 |
 
-You pay per call, with no subscription. Each endpoint has its own price, all on the [pricing page](/pricing/), in US dollars. A new key comes with $0.20 of credit. Claude can read an endpoint's price before it calls it, so ask for an estimate before a long run.
+You pay per call, with no subscription. Each endpoint has its own price, all on the [pricing page](/pricing/), in US dollars. New accounts usually get $0.20 of credit. Claude can read an endpoint's price before it calls it, so ask for an estimate before a long run.
 
 ## The same job in Python
 

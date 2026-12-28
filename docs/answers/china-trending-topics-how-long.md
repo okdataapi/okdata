@@ -45,7 +45,7 @@ One caveat: each board is saved once a day (the day's last reading), so "still t
 
 Reading every board hourly for a day costs $1.08. If a daily snapshot is enough, the china-trends CSVs are free to download, and our [hot-search pages](/tools/hot-search/) show each board live.
 
-New accounts get $0.20 of free credit.
+New accounts usually get $0.20 of free credit.
 
 ## Endpoints used
 

@@ -43,7 +43,7 @@ export OKDATA_API_KEY=your_key
 python3 video_to_text.py -f links.txt --format json -o out --dry-run
 ```
 
-`--dry-run` prints the cost before anything runs. New accounts get $0.20 of free credit.
+`--dry-run` prints the cost before anything runs. New accounts usually get $0.20 of free credit.
 
 ## Endpoints used
 

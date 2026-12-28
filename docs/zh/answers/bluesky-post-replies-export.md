@@ -44,7 +44,7 @@ curl -G "https://api.okdata.online/v1/bluesky/posts/comments/list" \
 - 不含回复者的粉丝数。Bluesky 本身没有 IP 属地。
 - 只能读公开帖子。
 
-拿你关心的帖子试一下：[在控制台拿一个 key](/zh/console/)，新账号有 $0.20 试用额度，够拉很多个上面这样的讨论串。
+拿你关心的帖子试一下：[在控制台拿一个 key](/zh/console/)，新账号一般有 $0.20 试用额度，够拉很多个上面这样的讨论串。
 
 ## 用到的接口
 

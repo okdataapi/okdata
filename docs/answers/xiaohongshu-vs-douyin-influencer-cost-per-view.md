@@ -45,7 +45,7 @@ python3 kolfinder.py --query 护肤 --pages 2 --cny-per-usd 7.1
 
 It writes a CSV with each creator's followers, median views, cheapest rate and rate per 1,000 views (in US dollars too with `--cny-per-usd`), sorted cheapest first. Use `--followers 100k-1m` to compare like with like, and Chinese category words for the best matches.
 
-New accounts get $0.20 of free credit, which covers this search several times.
+New accounts usually get $0.20 of free credit, which covers this search several times.
 
 ## Endpoints used
 

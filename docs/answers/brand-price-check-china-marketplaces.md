@@ -49,7 +49,7 @@ Comparisons need care. A keyword such as "hand warmer" returns disposable patche
 
 Three keywords on four marketplaces once a week comes to $2.88 a month. The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can also just ask: "What does our 500 ml thermos sell for on Taobao and Douyin Shop this week?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

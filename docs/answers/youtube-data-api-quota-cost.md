@@ -54,7 +54,7 @@ curl -G "https://api.okdata.online/v1/youtube/search/videos" \
   --data-urlencode "query=standing desk review"
 ```
 
-You get one page of 20 videos with titles, links, channels and view counts, plus a cursor for the next page. A new key comes with $0.20 of trial credit, and every endpoint's price is on the [pricing page](/pricing/).
+You get one page of 20 videos with titles, links, channels and view counts, plus a cursor for the next page. New accounts usually get $0.20 of trial credit, and every endpoint's price is on the [pricing page](/pricing/).
 
 ## Related
 

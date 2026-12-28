@@ -34,7 +34,7 @@ For competitor research, social listening or data you deliver to clients, it is 
 
 ## What the same jobs cost on okdata
 
-okdata charges per call with an API key: no app, no ICP filing, no review. A new key comes with $0.20 of trial credit.
+okdata charges per call with an API key: no app, no ICP filing, no review. New accounts usually get $0.20 of trial credit.
 
 | Job | Endpoint | Cost |
 |---|---|---|

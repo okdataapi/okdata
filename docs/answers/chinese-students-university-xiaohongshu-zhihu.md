@@ -55,7 +55,7 @@ What an admissions team would take from it:
 
 Two RedNote searches a day and four Zhihu searches a week come to $2.74 a month. For what Chinese travelers post about a destination, see [how a tourism board sees Chinese travelers' RedNote posts](/answers/chinese-travelers-xiaohongshu-posts/). The calls also work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can ask: "What did Chinese students post about us on RedNote this week, and which universities did they compare us with?"
 
-A new key comes with $0.20 of trial credit to try it.
+New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

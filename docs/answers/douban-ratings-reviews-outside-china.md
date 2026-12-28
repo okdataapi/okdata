@@ -50,7 +50,7 @@ So a reception report built from one sort order is skewed in whichever direction
 
 That comes to $0.28 per title per week. Only public data comes back, and every answer is a snapshot: keep `meta.fetched_at` next to the numbers in the report.
 
-The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can also ask in plain English: "How are Chinese viewers rating River of No Return this week, and what do they complain about?" For creator and video data on another Chinese platform, see [Bilibili data in English](/answers/bilibili-data-outside-china-english/). A new key comes with $0.20 of trial credit to try it.
+The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so you can also ask in plain English: "How are Chinese viewers rating River of No Return this week, and what do they complain about?" For creator and video data on another Chinese platform, see [Bilibili data in English](/answers/bilibili-data-outside-china-english/). New accounts usually get $0.20 of trial credit to try it.
 
 ## Endpoints used
 

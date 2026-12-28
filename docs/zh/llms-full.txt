@@ -1,8 +1,8 @@
 # okdata：全部接口
 
-> 全部 1402 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 1406 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
-接口目录 0f9b984063b32370，价目表 44664bf152341a60。 English: https://okdata.online/llms-full.txt
+接口目录 5f58b948bbfd749f，价目表 392698685d43a152。 English: https://okdata.online/llms-full.txt
 
 ## 抖音
 
@@ -1817,6 +1817,16 @@
 - [Roblox 游戏搜索](https://okdata.online/zh/apis/roblox/games/search.md) `GET /v1/roblox/search/games` $0.022/次 · 每页约 20 个商品。按关键词搜 Roblox 上的游戏（体验），每页 20 个，按 Roblox 的排序，不含推广位：游戏名、链接、图标和开发者（小组或个人，带主页链接）；ext 里有此刻在线人数（playing）、总访问次数（visits）、点赞和点踩数、点赞占比（like_ratio，0 到 1）、游戏类型、universe ID、开发者是否认证，以及在结果里的名次（rank）。游戏 ID 就是 place ID，即游戏链接里的数字：roblox.get.game 能查收藏数、单服人数上限、简介、Robux 价格和创建、最近更新时间。
 - [Roblox 游戏详情](https://okdata.online/zh/apis/roblox/games/get.md) `GET /v1/roblox/get/game` $0.0025/次。按 place ID 或链接取一个 Roblox 游戏：游戏名、链接、图标和开发者（小组或个人，带主页链接）；ext 里有此刻在线人数（playing）、总访问次数（visits）、收藏数（favorites）、点赞和点踩数、点赞占比（like_ratio，0 到 1）、游戏类型、单个服务器最多容纳几人（max_players）、简介、付费进入的游戏要多少 Robux（price_robux；免费游戏没有）、创建和最近更新时间、universe ID，以及开发者是否认证。
 - [Roblox 虚拟形象商店道具](https://okdata.online/zh/apis/roblox/avatar_items/list.md) `GET /v1/roblox/list/avatar_items` $0.016/次 · 每页约 20 个商品。Roblox 虚拟形象商店（Marketplace）里的道具，每页 20 件，一次搜索最多约 1,000 件，可按关键词搜，也可按类别整类列出，按所选排序：道具名、链接、图片和创作者（小组或个人，带主页链接）；ext 里有 Robux 价格（price_robux，免费或没在卖时为 0）、现在能买到的最低价、玩家转售的最低价（0 表示没人转售）、收藏数、是否限量、Roblox 给道具打的标记（restrictions，如 Collectible、Limited）、是单件（Asset）还是套装（Bundle）、创建时间、创作者是否认证，以及在结果里的名次（rank）。不含销量。
+
+## Mercari 美国站
+
+- [Mercari 美国站商品搜索](https://okdata.online/zh/apis/mercari/products/search.md) `GET /v1/mercari/search/products` $0.028/次 · 每页约 20 个商品。按关键词搜 Mercari 美国站（mercari.com，美国的二手交易平台）的商品，每页 20 件：商品 ID（以 m 开头）、标题、链接、主图、价格（美元）、卖家降价前的价格（original_price）和卖家 ID；ext 里有状态（on_sale 在售；trading 已被买下、交易未完成；sold_out 已售出）、成色（New、Like new、Good、Fair 或 Poor）、品牌（卖家填了才有）和上架时间。status=sold 列出已售出的商品及其页面上显示的价格；可按整美元的价格区间筛选，按相关度、最新或价格排序。把 ID 传给 mercari.get.product 可查描述、全部图片、运费、点赞数和卖家的评分与卖出件数。
+- [Mercari 美国站商品详情](https://okdata.online/zh/apis/mercari/products/get.md) `GET /v1/mercari/get/product` $0.0025/次。按商品 ID 或链接取 Mercari 美国站的一件商品：标题、链接、全部图片、价格（美元）、卖家降价前的价格（original_price），以及卖家 ID、昵称和主页链接；ext 里有状态（on_sale 在售、trading 交易中或 sold_out 已售出）、成色、品牌、描述、运费由谁付（Buyer 买家或 Seller 卖家）、从美国哪个州发货、点赞数、上架和最近更新时间，以及卖家的星级评分（满分 5）、评价数、已卖出件数和在售件数。
+
+## Ozon
+
+- [Ozon 商品搜索](https://okdata.online/zh/apis/ozon/products/search.md) `GET /v1/ozon/search/products` $0.035/次 · 每页约 20 个商品。按关键词搜 Ozon（ozon.ru，俄罗斯最大的电商平台之一）的商品：按 Ozon 默认排序或指定排序（最新、价格或评分）返回前 20 件，没有后续页。每件有商品 ID、标题（Ozon 上的俄文原文）、链接、图片、Ozon 首先显示的卢布价格（有 Ozon 卡价时为用卡价）、打折前的划线价（original_price）、评分（满分 5）和评价数（与 Ozon 上一样，同一商品的各个款式共用）；ext 里有折扣百分比、剩余件数（Ozon 显示时才有，stock）和商品上的标签（如 Распродажа 促销）。用俄文搜结果最多，英文和品牌名也可以。把 ID 传给 ozon.get.product 可查不用卡的价格、是否有货、规格参数、可选款式和卖家。
+- [Ozon 商品详情](https://okdata.online/zh/apis/ozon/products/get.md) `GET /v1/ozon/get/product` $0.0035/次。按商品 ID 或链接取 Ozon 上的一件商品：标题、链接、全部图片、Ozon 首先显示的卢布价格（有 Ozon 卡价时为用卡价）、划线价（original_price）、评分（满分 5）、评价数（两者由各个款式共用），以及卖家 ID、店名和店铺链接；ext 里有不用卡的价格、折扣百分比、是否有货、买家提问数、标签、品牌、类目及类目路径、商品描述和分标题的段落、规格参数、可选款式（颜色、尺码、内存等，每个选项带商品 ID、价格和是否有货）、买家对尺码是否合适的反馈（鞋服才有）、还有几家卖家在卖及其最低价、从国外发货时 Ozon 估算的关税、卖家写的话题标签、描述里的图片、视频，以及卖家的评分、订单数和是否为高级卖家。
 
 ## 全网
 

@@ -50,7 +50,7 @@ What stood out:
 - **As a creator filter.** A creator whose videos average under 3% like rate is mostly being scrolled past; above 5% is worth a closer look.
 - **As a benchmark** for your own videos: likes ÷ plays, against this board's 4.9% floor.
 
-New accounts get $0.20 of free credit, enough to pull this board many times.
+New accounts usually get $0.20 of free credit, enough to pull this board many times.
 
 ## Endpoints used
 

@@ -49,7 +49,7 @@ Three things in it matter to anyone marketing a destination:
 
 Ten keywords searched both ways every week, plus ten pages of comments a week, comes to $6.00 a month. The same calls work from Claude, Cursor or any MCP client through the [okdata MCP server](/mcp/), so a marketer can also just ask: "What did Chinese travelers post about Gullfoss this week, and what did they ask?"
 
-To look at one note before writing any code, paste its link into the free [RedNote comment export](/tools/xiaohongshu-comment-export/), which returns the first 30 comments without signing up. A new key comes with $0.20 of trial credit to try the API.
+To look at one note before writing any code, paste its link into the free [RedNote comment export](/tools/xiaohongshu-comment-export/), which returns the first 30 comments without signing up. New accounts usually get $0.20 of trial credit to try the API.
 
 ## Endpoints used
 

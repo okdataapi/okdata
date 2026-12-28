@@ -43,7 +43,7 @@ Checking five candidate products at two pages each costs $0.75. The same calls w
 - The share of default reviews varies by category and season; treat the 75 of 119 above as one data point.
 - A low written-review count isn't a red flag by itself. It tells you how little the star average is built on.
 
-New accounts get $0.20 of free credit to try it.
+New accounts usually get $0.20 of free credit to try it.
 
 ## Endpoints used
 

@@ -50,7 +50,7 @@ okdata 做的就是中间这一步。客户发请求，我们读取豆瓣公开�
 
 一部剧每周 $0.28。只返回公开数据；每次结果都是当时的快照，`meta.fetched_at` 记着读取时间，写进报告里客户更放心。
 
-这些调用在 Claude、Cursor 这类 MCP 客户端里也能直接用（[okdata MCP](/zh/mcp/)），问一句「这周豆瓣观众怎么评价《两京十五日》，主要在吐槽什么」就行。B 站的同类做法见[海外团队怎么拿到 B 站数据](/zh/answers/bilibili-data-outside-china-english/)。新 key 自带 $0.20 试用额度，可以先跑一遍。
+这些调用在 Claude、Cursor 这类 MCP 客户端里也能直接用（[okdata MCP](/zh/mcp/)），问一句「这周豆瓣观众怎么评价《两京十五日》，主要在吐槽什么」就行。B 站的同类做法见[海外团队怎么拿到 B 站数据](/zh/answers/bilibili-data-outside-china-english/)。新注册的账户一般自带 $0.20 试用额度，可以先跑一遍。
 
 ## 用到的接口
 

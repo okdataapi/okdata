@@ -126,7 +126,7 @@ for a in sorted(articles, key=lambda a: stats[a["url"]]["views"] or 0, reverse=T
 - **粉丝数是估算。** 搜索结果里的 `followers` 来自第三方数据库，不是微信官方数字，`ext.followers_note` 里有标注。
 - **删掉的也计费，跳过就行。** 列出来之后又被删除的文章返回 `not_found`，照常计费。
 - **重发同一个请求不重复扣费。** 每次调用带一个 `Idempotency-Key` 请求头。24 小时内同样的请求配同样的 key，会直接拿回上次的结果，`meta.replayed` 为 `true`，不再扣费。平台出错后的重试算一次新调用，照常计费。
-- **试用额度。** 新 key 的 $0.20 试用额度只够搜索满页的一小部分，第一次搜索返回的公众号可能不到一整页。可以直接从已知的微信号开始，或者先充值。
+- **试用额度。** 新账户的 $0.20 试用额度只够搜索满页的一小部分，第一次搜索返回的公众号可能不到一整页。可以直接从已知的微信号开始，或者先充值。
 - **版权。** 文章归原作者所有。用于研究和监测没问题，引用时保留原文链接。
 
 如果要导出一个号的全部文章而不只是最近的，看[怎么导出公众号的全部文章](https://okdata.online/zh/answers/export-wechat-official-account-articles/)。要长期盯几个号的更新，看[怎么监测竞品公众号](https://okdata.online/zh/answers/monitor-competitor-wechat-official-accounts/)。

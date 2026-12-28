@@ -82,7 +82,7 @@ A subreddit goes by its name, with or without `r/`; a post by its link or the ID
 | Also: Reddit's trending searches once a day for a week | 7 | $0.0175 |
 | Also: the Popular feed, one page a day for a week | 7 | $0.0175 |
 
-You pay per call, with no subscription. Each endpoint has its own price, all on the [pricing page](/pricing/), in US dollars. A new key comes with $0.20 of credit. Claude can read an endpoint's price before it calls it, so ask for an estimate before a long run.
+You pay per call, with no subscription. Each endpoint has its own price, all on the [pricing page](/pricing/), in US dollars. New accounts usually get $0.20 of credit. Claude can read an endpoint's price before it calls it, so ask for an estimate before a long run.
 
 ## The same week in Python
 

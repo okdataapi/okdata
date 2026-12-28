@@ -49,7 +49,7 @@ Google 的指数只能说明谁高谁低，说明不了有多少人在搜。同�
 
 同样的调用在 Claude、Cursor 等支持 MCP 的工具里也能用，接上 [okdata 的 MCP 服务](/zh/mcp/)后，可以直接问：「比一下美国过去 90 天 space heater、electric blanket、heated vest 在 Google 上的搜索热度。」本页四次调用一共花了 $0.094。
 
-新 key 自带 $0.20 试用额度。
+新注册的账户一般自带 $0.20 试用额度。
 
 ## 用到的接口
 

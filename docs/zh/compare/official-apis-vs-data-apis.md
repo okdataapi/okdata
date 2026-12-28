@@ -53,7 +53,7 @@
 
 ## 怎么试
 
-新 key 自带 $0.20 试用额度，不用绑卡，然后照着[快速开始](https://okdata.online/zh/docs/quickstart/)做。同样的搜索换个平台，只换路径：
+新注册的账户一般自带 $0.20 试用额度，不用绑卡，然后照着[快速开始](https://okdata.online/zh/docs/quickstart/)做。同样的搜索换个平台，只换路径：
 
 ```bash
 curl -G "https://api.okdata.online/v1/x/search/posts" \
