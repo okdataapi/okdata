@@ -1,5 +1,5 @@
 {
-  "revision": "9f64b35df37de218",
+  "revision": "2d85b9f035e40f49",
   "priceBook": "f3a1f6b8b8ac3dc2",
   "prices": {
     "version": "f3a1f6b8b8ac3dc2",
@@ -159204,7 +159204,7 @@
       "group": null,
       "aliases": {
         "en": [
-          "website crawler api",
+          "website crawl api",
           "crawl a website to markdown",
           "site crawl for llm",
           "list the pages of a website"

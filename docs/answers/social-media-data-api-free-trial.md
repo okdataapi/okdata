@@ -10,7 +10,7 @@ The point of a trial is to answer one question before spending money: does the d
 
 ## Free with no key at all
 
-- The catalog of all 1395 endpoints with parameters, fields and prices: `https://api.okdata.online/v1/catalog`.
+- The catalog of all 1401 endpoints with parameters, fields and prices: `https://api.okdata.online/v1/catalog`.
 - The service status: `https://api.okdata.online/v1/catalog/status`.
 - The MCP tools `find` and `describe` at https://api.okdata.online/mcp, which let an agent look up endpoints and prices before spending anything. See the [MCP guide](/mcp/).
 

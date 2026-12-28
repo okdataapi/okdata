@@ -2,7 +2,7 @@
 
 > 给 AI 智能体和代码用的公开社媒与内容数据：141 个平台共 1399 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
 
-接口目录 9f64b35df37de218，价目表 f3a1f6b8b8ac3dc2。 English: https://okdata.online/llms.txt
+接口目录 2d85b9f035e40f49，价目表 f3a1f6b8b8ac3dc2。 English: https://okdata.online/llms.txt
 
 ## 调用方式
 

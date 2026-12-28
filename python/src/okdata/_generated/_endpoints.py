@@ -5,7 +5,7 @@ from typing import Dict
 
 from .._types import EndpointInfo
 
-CATALOG_REVISION = "9f64b35df37de218"
+CATALOG_REVISION = "2d85b9f035e40f49"
 PRICE_BOOK = "f3a1f6b8b8ac3dc2"
 
 # public id: (id, path, list, post, batch_max, unit, price, max_charge, page_size, params, object, title, paused, wait_seconds)

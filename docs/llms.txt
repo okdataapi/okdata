@@ -2,7 +2,7 @@
 
 > Public social and content data for AI agents and code: 1399 endpoints on 141 platforms behind one HTTP API and one MCP server, paid per call from $0.00033. No platform accounts, cookies or QR logins.
 
-Catalog 9f64b35df37de218, price book f3a1f6b8b8ac3dc2. 中文版：https://okdata.online/zh/llms.txt
+Catalog 2d85b9f035e40f49, price book f3a1f6b8b8ac3dc2. 中文版：https://okdata.online/zh/llms.txt
 
 ## Call it
 

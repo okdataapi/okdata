@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "okdata API",
-    "version": "9f64b35df37de218",
+    "version": "2d85b9f035e40f49",
     "x-price-book": {
       "version": "f3a1f6b8b8ac3dc2",
       "effective_at": null,
@@ -298992,7 +298992,7 @@
         "x-group": null,
         "x-aliases": {
           "en": [
-            "website crawler api",
+            "website crawl api",
             "crawl a website to markdown",
             "site crawl for llm",
             "list the pages of a website"

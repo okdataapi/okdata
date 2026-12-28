@@ -2,7 +2,7 @@
 
 > All 1399 endpoints, one line each: the name (linked to its full contract in Markdown), the request, the price and what comes back. Calling, paying and errors work the same everywhere: https://okdata.online/llms.txt
 
-Catalog 9f64b35df37de218, price book f3a1f6b8b8ac3dc2. 中文版：https://okdata.online/zh/llms-full.txt
+Catalog 2d85b9f035e40f49, price book f3a1f6b8b8ac3dc2. 中文版：https://okdata.online/zh/llms-full.txt
 
 ## Douyin
 

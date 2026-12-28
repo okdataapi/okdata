@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-1399 endpoints on 141 platforms take calls today, catalog revision 9f64b35df37de218, price book f3a1f6b8b8ac3dc2. The 27 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+1399 endpoints on 141 platforms take calls today, catalog revision 2d85b9f035e40f49, price book f3a1f6b8b8ac3dc2. The 27 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 

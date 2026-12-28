@@ -32,7 +32,7 @@ Each row is a kind of server, not a product; check the one you pick against its 
 | Browser-automation MCP (open source) | Whatever you log in to in its browser: a persistent profile keeps logins, or it connects to tabs you already have open | Anything you could do in that browser | Your machine, usually started from Node.js | Any website | Free; page snapshots such as accessibility trees take up a lot of the model's context |
 | Your own crawler wrapped as an MCP server | Usually your platform accounts, as the crawler needs | Depends on what you build | Wherever you host it | Whatever the crawler covers | Your server, proxies and upkeep |
 | Other hosted social data MCP servers | Usually an API key | Check the provider's tool list | The provider's URL | Check the provider's endpoint list | Check the provider's pricing and billing terms |
-| okdata | None: one API key in the `Authorization` header | No; read-only, public data | Hosted, Streamable HTTP at `https://api.okdata.online/mcp` | 143 platforms, 1395 endpoints, including Douyin, Xiaohongshu and WeChat | `find` and `describe` are free; `call` is charged at the endpoint's price, empty and failed answers from the platform included |
+| okdata | None: one API key in the `Authorization` header | No; read-only, public data | Hosted, Streamable HTTP at `https://api.okdata.online/mcp` | 143 platforms, 1401 endpoints, including Douyin, Xiaohongshu and WeChat | `find` and `describe` are free; `call` is charged at the endpoint's price, empty and failed answers from the platform included |
 
 ## Where okdata differs
 
