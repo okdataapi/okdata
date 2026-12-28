@@ -1,6 +1,6 @@
 # 抖音视频播放量 API
 
-> 按 ID 或链接取一条视频此刻的数字：播放、点赞和分享（偶尔不含分享数，这时 meta.unavailable 会注明）。播放数是抖音多数接口不给的。不返回视频的其他信息；published_at 由视频 ID 推出（误差在一分钟内）。
+> 按 ID 或链接取一条视频此刻的数字：播放、点赞和分享（偶尔不含分享数，这时 meta.unavailable 会注明）。播放数是抖音多数接口不给的。不返回视频的其他信息；published_at 由视频 ID 推出，是上传时间（误差在一分钟内），定时发布的作品会比实际发布时间早。
 
 网页版：https://okdata.online/zh/apis/douyin/videos/metrics/
 

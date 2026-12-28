@@ -5,8 +5,8 @@ from typing import Dict
 
 from .._types import EndpointInfo
 
-CATALOG_REVISION = "2d85b9f035e40f49"
-PRICE_BOOK = "f3a1f6b8b8ac3dc2"
+CATALOG_REVISION = "0f9b984063b32370"
+PRICE_BOOK = "44664bf152341a60"
 
 # public id: (id, path, list, post, batch_max, unit, price, max_charge, page_size, params, object, title, paused, wait_seconds)
 ENDPOINTS: Dict[str, EndpointInfo] = {
@@ -1436,6 +1436,9 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "google.list.search_interest_regions": EndpointInfo("google.list.search_interest_regions", "/v1/google/list/search_interest_regions", True, True, None, "call", "0.007", "0.007", 50, {"keyword": "string", "keywords": "string[]", "window": "string", "type": "string", "country": "string", "view": "string", "fields": "string[]"}, "region_interest", "Google Trends interest by region", False, None),
     "web.list.pages": EndpointInfo("web.list.pages", "/v1/web/list/pages", True, True, 20, "call", "0.005", "0.005", 20, {"ids": "string[]", "view": "string", "fields": "string[]"}, "post", "Several web pages as Markdown", False, None),
     "web.list.site_pages": EndpointInfo("web.list.site_pages", "/v1/web/list/site_pages", True, False, None, "call", "0.005", "0.005", 10, {"url": "string", "limit": "integer", "view": "string", "fields": "string[]"}, "post", "Website crawl as Markdown", False, None),
+    "roblox.search.games": EndpointInfo("roblox.search.games", "/v1/roblox/search/games", True, False, None, "call", "0.022", "0.022", 20, {"query": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Roblox game search", False, None),
+    "roblox.get.game": EndpointInfo("roblox.get.game", "/v1/roblox/get/game", False, False, None, "call", "0.0025", "0.0025", None, {"id": "string", "url": "string", "view": "string", "fields": "string[]"}, "product", "Roblox game details", False, None),
+    "roblox.list.avatar_items": EndpointInfo("roblox.list.avatar_items", "/v1/roblox/list/avatar_items", True, False, None, "call", "0.016", "0.016", 20, {"query": "string", "category": "string", "sort": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "product", "Roblox avatar shop items", False, None),
 }
 
 # Ids endpoints had before their public ids, each with the public id it is now; they keep working.
@@ -2540,4 +2543,7 @@ ALIASES: Dict[str, str] = {
     "google.trends.interest.regions.list": "google.list.search_interest_regions",
     "web.pages.list": "web.list.pages",
     "web.sites.pages.list": "web.list.site_pages",
+    "roblox.games.search": "roblox.search.games",
+    "roblox.games.get": "roblox.get.game",
+    "roblox.avatar_items.list": "roblox.list.avatar_items",
 }

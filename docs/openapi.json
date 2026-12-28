@@ -2,14 +2,14 @@
   "openapi": "3.1.0",
   "info": {
     "title": "okdata API",
-    "version": "2d85b9f035e40f49",
+    "version": "0f9b984063b32370",
     "x-price-book": {
-      "version": "f3a1f6b8b8ac3dc2",
+      "version": "44664bf152341a60",
       "effective_at": null,
       "currency": "USD"
     },
-    "summary": "Public social data from 141 platforms, paid per call.",
-    "description": "1399 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, NodeSeek, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dewu (得物, POIZON), Zhuanzhuan (转转), Baidu Tieba, Douyu, Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, Truth Social, Snapchat, Kick, Yahoo Finance, Stock Analysis, Nasdaq, Company data, Realtor.com, Zillow, Crypto, Polymarket, Tokopedia, Trendyol, PTT, SEO data, Craigslist, Expedia, Nextdoor, XING, Lemmy, Mastodon, LowEndTalk, Odysee, Rumble, Tumblr, Dribbble, Gab, Kalshi, Eventbrite, Bing, DuckDuckGo, Web pages, Fanqie Novel (番茄小说), Weidian (微店), Coupang, Wildberries, Agoda, Behance, All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book f3a1f6b8b8ac3dc2.",
+    "summary": "Public social data from 142 platforms, paid per call.",
+    "description": "1402 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, NodeSeek, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dewu (得物, POIZON), Zhuanzhuan (转转), Baidu Tieba, Douyu, Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, Truth Social, Snapchat, Kick, Yahoo Finance, Stock Analysis, Nasdaq, Company data, Realtor.com, Zillow, Crypto, Polymarket, Tokopedia, Trendyol, PTT, SEO data, Craigslist, Expedia, Nextdoor, XING, Lemmy, Mastodon, LowEndTalk, Odysee, Rumble, Tumblr, Dribbble, Gab, Kalshi, Eventbrite, Bing, DuckDuckGo, Web pages, Fanqie Novel (番茄小说), Weidian (微店), Coupang, Wildberries, Agoda, Behance, Roblox, All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book 44664bf152341a60.",
     "contact": {
       "name": "okdata",
       "url": "https://okdata.online"
@@ -589,6 +589,10 @@
     {
       "name": "behance",
       "description": "Behance. Adobe's network where designers and studios show their work: project search, the projects on a designer's or studio's profile, and one project with its views, appreciations, comments, tags, tools, colors and content."
+    },
+    {
+      "name": "roblox",
+      "description": "Roblox. The game platform where players make and play each other's games and dress their avatars: game search with players online and total visits, one game's favorites, votes, server size and description, and the avatar shop's items with their prices in Robux, resale prices and favorites."
     },
     {
       "name": "all",
@@ -23767,7 +23771,7 @@
       "get": {
         "operationId": "douyin_metrics_video",
         "summary": "Douyin video play count",
-        "description": "A video's counts right now, by ID or link: plays, likes and shares (now and then without shares, and meta.unavailable then says so). Plays are what most Douyin answers leave out. Nothing else about the video comes back; published_at is read from the video ID (to within a minute). Give id or url.\n\nPrice: $0.0025 per call. 1,000 calls cost $2.50. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "description": "A video's counts right now, by ID or link: plays, likes and shares (now and then without shares, and meta.unavailable then says so). Plays are what most Douyin answers leave out. Nothing else about the video comes back; published_at is read from the video ID: the upload time, to within a minute, which for a scheduled post is earlier than when it went public. Give id or url.\n\nPrice: $0.0025 per call. 1,000 calls cost $2.50. A call that reached the platform is charged even when it is empty, not found or failed.",
         "tags": [
           "douyin"
         ],
@@ -87731,7 +87735,7 @@
       "get": {
         "operationId": "douyin_live_rooms_get",
         "summary": "Douyin live room",
-        "description": "A Douyin live room right now, by its room number or live.douyin.com link: whether it is live, title, host, start time, people in the room now, people who have come in since it started, likes, how many products are in its shopping bag, and the cover. A room that is not live answers with status offline. Give id or url.\n\nPrice: $0.0025 per call. 1,000 calls cost $2.50. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "description": "A Douyin live room right now, by its room number or live.douyin.com link: whether it is live, title, host, start time, people in the room now, likes and the cover. Some answers also have the people who have come in since it started and how many products are in its shopping bag; meta.unavailable lists them when an answer lacks them. The host's followers are in douyin.live.users.get. A reading can stay the same for up to about five minutes, so calls closer together may get the same figures. A room that is not live answers with status offline. Give id or url.\n\nPrice: $0.0025 per call. 1,000 calls cost $2.50. A call that reached the platform is charged even when it is empty, not found or failed.",
         "tags": [
           "douyin"
         ],
@@ -87830,17 +87834,17 @@
                         "username": "qingzhuang_tubu",
                         "name": "轻装徒步",
                         "avatar_url": "https://cdn.example.com/avatar/trailkit.jpg",
-                        "followers": 182300,
-                        "verified": true
+                        "followers": null,
+                        "verified": null
                       },
                       "started_at": "2026-11-19T01:12:00Z",
                       "rank": null,
                       "metrics": {
                         "viewers": 5133,
-                        "total_viewers": 100000,
+                        "total_viewers": null,
                         "likes": 274097,
                         "heat": null,
-                        "products": 349
+                        "products": null
                       }
                     }
                   },
@@ -87853,7 +87857,12 @@
                       "currency": "USD",
                       "balance_after": "9.9975"
                     },
-                    "unavailable": {},
+                    "unavailable": {
+                      "metrics.total_viewers": "capability",
+                      "metrics.products": "capability",
+                      "host.followers": "capability",
+                      "host.verified": "capability"
+                    },
                     "cached": false,
                     "replayed": false,
                     "fetched_at": "2026-11-11T08:00:00Z"
@@ -87947,7 +87956,7 @@
       "get": {
         "operationId": "douyin_live_users_get",
         "summary": "Douyin account live status",
-        "description": "Whether a Douyin account is live right now, by its account ID (sec_uid) or profile link. When it is: the room number and link, title, start time, people in the room now and since it started, and the cover; likes and the shopping bag are in douyin.live.rooms.get. When it is not: status offline and the account. Give id or url.\n\nPrice: $0.005 per call. 1,000 calls cost $5.00. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "description": "Whether a Douyin account is live right now, by its account ID (sec_uid) or profile link. When it is: the room number and link, title, start time, people in the room now, the cover and the host's followers; depending on the answer, also the likes or the people who have come in since it started (meta.unavailable lists what an answer lacks). A reading can stay the same for up to about five minutes. When it is not: status offline and the account. Give id or url.\n\nPrice: $0.005 per call. 1,000 calls cost $5.00. A call that reached the platform is charged even when it is empty, not found or failed.",
         "tags": [
           "douyin"
         ],
@@ -88047,14 +88056,14 @@
                         "name": "轻装徒步",
                         "avatar_url": "https://cdn.example.com/avatar/trailkit.jpg",
                         "followers": 182300,
-                        "verified": true
+                        "verified": null
                       },
                       "started_at": "2026-11-19T01:12:00Z",
                       "rank": null,
                       "metrics": {
                         "viewers": 5553,
-                        "total_viewers": 100000,
-                        "likes": null,
+                        "total_viewers": null,
+                        "likes": 274097,
                         "heat": null,
                         "products": null
                       }
@@ -88069,7 +88078,11 @@
                       "currency": "USD",
                       "balance_after": "9.995"
                     },
-                    "unavailable": {},
+                    "unavailable": {
+                      "metrics.total_viewers": "capability",
+                      "metrics.products": "capability",
+                      "host.verified": "capability"
+                    },
                     "cached": false,
                     "replayed": false,
                     "fetched_at": "2026-11-11T08:00:00Z"
@@ -91191,7 +91204,7 @@
                   "data": {
                     "items": [
                       {
-                        "id": "80017709309",
+                        "id": null,
                         "url": "https://live.douyin.com/80017709309",
                         "status": "live",
                         "title": "冬季露营装备专场",
@@ -91203,7 +91216,7 @@
                           "name": "轻装徒步",
                           "avatar_url": "https://cdn.example.com/avatar/trailkit.jpg",
                           "followers": 182300,
-                          "verified": true
+                          "verified": null
                         },
                         "started_at": "2026-11-19T01:12:00Z",
                         "rank": null,
@@ -91212,7 +91225,7 @@
                           "total_viewers": 100000,
                           "likes": 274097,
                           "heat": null,
-                          "products": 349
+                          "products": null
                         }
                       }
                     ]
@@ -91232,7 +91245,11 @@
                       "currency": "USD",
                       "balance_after": "9.925"
                     },
-                    "unavailable": {},
+                    "unavailable": {
+                      "id": "capability",
+                      "metrics.products": "capability",
+                      "host.verified": "capability"
+                    },
                     "cached": false,
                     "replayed": false,
                     "fetched_at": "2026-11-11T08:00:00Z"
@@ -299010,6 +299027,676 @@
         "x-post": false,
         "x-batch-max": null,
         "x-cursor-ttl-seconds": null,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/roblox/search/games": {
+      "get": {
+        "operationId": "roblox_search_games",
+        "summary": "Roblox game search",
+        "description": "Roblox games (experiences) matching keywords, 20 a page in Roblox's order, sponsored ones left out: name, link, icon and creator (a group or a user, with its profile link); ext has the players online now (playing), total visits, up and down votes, the share of up votes (like_ratio, 0 to 1), the genre, the universe ID, whether the creator is verified and the place in the results (rank). A game's ID is its place ID, the number in its link: roblox.get.game gives its favorites, server size, description, price in Robux and when it was made and last updated.\n\nPrice: $0.022 per call. 1,000 items take about 50 calls: $1.10. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "roblox"
+        ],
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "description": "Keywords, as a person would type them into the platform search box.",
+            "schema": {
+              "type": "string",
+              "description": "Keywords, as a person would type them into the platform search box.",
+              "examples": [
+                "Blox Fruits"
+              ]
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "schema": {
+              "type": "string",
+              "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call."
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of product objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "id": "2753915549",
+                        "url": "https://www.roblox.com/games/2753915549/Blox-Fruits",
+                        "title": "Blox Fruits",
+                        "price": null,
+                        "original_price": null,
+                        "currency": null,
+                        "sold": null,
+                        "rating": null,
+                        "reviews": null,
+                        "images": [
+                          "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/512/512/Image/Png/noFilter"
+                        ],
+                        "shop": {
+                          "id": "4372130",
+                          "name": "Gamer Robot Inc",
+                          "url": "https://www.roblox.com/communities/4372130"
+                        }
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+                    "cursor_expires_at": "2026-11-12T08:00:00Z",
+                    "has_more": true,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "roblox.search.games",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.022",
+                      "currency": "USD",
+                      "balance_after": "9.978"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/roblox/games/search/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.022",
+          "max_per_call": "0.022",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.022",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Roblox game search",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "roblox api",
+            "roblox game search",
+            "roblox experiences",
+            "roblox player count"
+          ],
+          "zh": [
+            "Roblox",
+            "罗布乐思",
+            "Roblox 游戏搜索",
+            "Roblox 在线人数"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": 86400,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/roblox/get/game": {
+      "get": {
+        "operationId": "roblox_get_game",
+        "summary": "Roblox game details",
+        "description": "One Roblox game by its place ID or link: name, link, icon and creator (a group or a user, with its profile link); ext has the players online now (playing), total visits, favorites, up and down votes, the share of up votes (like_ratio, 0 to 1), the genre, how many players one server holds (max_players), the description, the price in Robux for a game that costs Robux to join (price_robux; none for a free game), when it was made and last updated, the universe ID and whether the creator is verified. Give id or url.\n\nPrice: $0.0025 per call. 1,000 calls cost $2.50. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "roblox"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "The game's place ID, the number after /games/ in its link. Give id or url.",
+            "schema": {
+              "type": "string",
+              "description": "The game's place ID, the number after /games/ in its link. Give id or url.",
+              "examples": [
+                "2753915549"
+              ]
+            }
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "A share link or page URL; the ID is read from it.",
+            "schema": {
+              "type": "string",
+              "description": "A share link or page URL; the ID is read from it.",
+              "examples": [
+                "https://www.roblox.com/games/2753915549/Blox-Fruits"
+              ]
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One product object.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "item": {
+                      "id": "2753915549",
+                      "url": "https://www.roblox.com/games/2753915549/Blox-Fruits",
+                      "title": "Blox Fruits",
+                      "price": null,
+                      "original_price": null,
+                      "currency": null,
+                      "sold": null,
+                      "rating": null,
+                      "reviews": null,
+                      "images": [
+                        "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/512/512/Image/Png/noFilter"
+                      ],
+                      "shop": {
+                        "id": "4372130",
+                        "name": "Gamer Robot Inc",
+                        "url": "https://www.roblox.com/communities/4372130"
+                      }
+                    }
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "roblox.get.game",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.0025",
+                      "currency": "USD",
+                      "balance_after": "9.9975"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/roblox/games/get/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.0025",
+          "max_per_call": "0.0025",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Roblox game details",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "roblox game stats",
+            "roblox visits",
+            "roblox concurrent players",
+            "roblox place id"
+          ],
+          "zh": [
+            "Roblox 游戏数据",
+            "Roblox 访问量",
+            "Roblox 游戏详情"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [
+          [
+            "id",
+            "url"
+          ]
+        ],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": null,
+        "x-snapshot-seconds": null
+      }
+    },
+    "/v1/roblox/list/avatar_items": {
+      "get": {
+        "operationId": "roblox_list_avatar_items",
+        "summary": "Roblox avatar shop items",
+        "description": "Items in the Roblox avatar shop (Marketplace), 20 a page and up to about 1,000 for one search, found by keywords or listed for a whole kind of item, in the order asked: name, link, picture and creator (a group or a user, with its profile link); ext has the price in Robux (price_robux, 0 when free or off sale), the lowest price it can be bought for now, the lowest resale price (0 when nobody resells it), favorites, whether it is a limited item, Roblox's marks on it (restrictions, such as Collectible or Limited), whether it is a single item (Asset) or a bundle (Bundle), when it was made, whether the creator is verified and the place in the results (rank). Sales counts are not shown.\n\nPrice: $0.016 per call. 1,000 items take about 50 calls: $0.80. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "roblox"
+        ],
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": false,
+            "description": "Keywords; English finds the most. Leave out to list a whole kind of item.",
+            "schema": {
+              "type": "string",
+              "description": "Keywords; English finds the most. Leave out to list a whole kind of item.",
+              "examples": [
+                "hat"
+              ]
+            }
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "description": "The kind of item: all (the default), body, clothing, accessories or animations.",
+            "schema": {
+              "type": "string",
+              "description": "The kind of item: all (the default), body, clothing, accessories or animations.",
+              "enum": [
+                "all",
+                "body",
+                "clothing",
+                "accessories",
+                "animations"
+              ],
+              "default": "all"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "The order: relevance (the default), favorites (most favorited first), bestselling, updated (latest update first), price_asc (cheapest first) or price_desc (dearest first).",
+            "schema": {
+              "type": "string",
+              "description": "The order: relevance (the default), favorites (most favorited first), bestselling, updated (latest update first), price_asc (cheapest first) or price_desc (dearest first).",
+              "enum": [
+                "relevance",
+                "favorites",
+                "bestselling",
+                "updated",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "relevance"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call.",
+            "schema": {
+              "type": "string",
+              "description": "Opaque cursor from page.next_cursor of the previous call. Each page is a separate call."
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of product objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "id": "2753915549",
+                        "url": "https://www.roblox.com/games/2753915549/Blox-Fruits",
+                        "title": "Blox Fruits",
+                        "price": null,
+                        "original_price": null,
+                        "currency": null,
+                        "sold": null,
+                        "rating": null,
+                        "reviews": null,
+                        "images": [
+                          "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/512/512/Image/Png/noFilter"
+                        ],
+                        "shop": {
+                          "id": "4372130",
+                          "name": "Gamer Robot Inc",
+                          "url": "https://www.roblox.com/communities/4372130"
+                        }
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": "c1.k3Vq9TzR0bYw2LmXe8NdPa",
+                    "cursor_expires_at": "2026-11-12T08:00:00Z",
+                    "has_more": true,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "roblox.list.avatar_items",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.016",
+                      "currency": "USD",
+                      "balance_after": "9.984"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/roblox/avatar_items/list/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.016",
+          "max_per_call": "0.016",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.016",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Roblox avatar shop items",
+        "x-group": null,
+        "x-aliases": {
+          "en": [
+            "roblox catalog api",
+            "roblox marketplace",
+            "roblox avatar items",
+            "roblox ugc items",
+            "roblox limiteds"
+          ],
+          "zh": [
+            "Roblox 商店",
+            "Roblox 道具",
+            "Roblox 饰品",
+            "Roblox 限量道具"
+          ]
+        },
+        "x-category": "commerce",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": 86400,
         "x-snapshot-seconds": null
       }
     },

@@ -120,7 +120,7 @@ console.log('cost: $' + body.meta.billing.amount);
   "data": {
     "items": [
       {
-        "id": "80017709309",
+        "id": null,
         "url": "https://live.douyin.com/80017709309",
         "status": "live",
         "title": "冬季露营装备专场",
@@ -132,7 +132,7 @@ console.log('cost: $' + body.meta.billing.amount);
           "name": "轻装徒步",
           "avatar_url": "https://cdn.example.com/avatar/trailkit.jpg",
           "followers": 182300,
-          "verified": true
+          "verified": null
         },
         "started_at": "2026-11-19T01:12:00Z",
         "rank": null,
@@ -141,7 +141,7 @@ console.log('cost: $' + body.meta.billing.amount);
           "total_viewers": 100000,
           "likes": 274097,
           "heat": null,
-          "products": 349
+          "products": null
         }
       }
     ]
@@ -161,7 +161,11 @@ console.log('cost: $' + body.meta.billing.amount);
       "currency": "USD",
       "balance_after": "9.925"
     },
-    "unavailable": {},
+    "unavailable": {
+      "id": "capability",
+      "metrics.products": "capability",
+      "host.verified": "capability"
+    },
     "cached": false,
     "replayed": false,
     "fetched_at": "2026-11-11T08:00:00Z"

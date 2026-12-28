@@ -177,3 +177,6 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Shopee flash sale](https://okdata.online/apis/shopee/flash_sales/list/) (`shopee.list.flash_sales`): $0.035 per call · about 16 products per page
 - [Xianyu seller listings](https://okdata.online/apis/xianyu/sellers/products/list/) (`xianyu.list.seller_products`): $0.005 per call · about 10 products per page
 - [G2 software alternatives](https://okdata.online/apis/g2/products/alternatives/list/) (`g2.list.product_alternatives`): $0.0035 per call · about 10 products per page
+- [Roblox game search](https://okdata.online/apis/roblox/games/search/) (`roblox.search.games`): $0.022 per call · about 20 products per page
+- [Roblox game details](https://okdata.online/apis/roblox/games/get/) (`roblox.get.game`): $0.0025 per call
+- [Roblox avatar shop items](https://okdata.online/apis/roblox/avatar_items/list/) (`roblox.list.avatar_items`): $0.016 per call · about 20 products per page

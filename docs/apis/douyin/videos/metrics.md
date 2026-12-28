@@ -1,6 +1,6 @@
 # Douyin video play count API
 
-> A video's counts right now, by ID or link: plays, likes and shares (now and then without shares, and meta.unavailable then says so). Plays are what most Douyin answers leave out. Nothing else about the video comes back; published_at is read from the video ID (to within a minute).
+> A video's counts right now, by ID or link: plays, likes and shares (now and then without shares, and meta.unavailable then says so). Plays are what most Douyin answers leave out. Nothing else about the video comes back; published_at is read from the video ID: the upload time, to within a minute, which for a scheduled post is earlier than when it went public.
 
 Canonical page: https://okdata.online/apis/douyin/videos/metrics/
 

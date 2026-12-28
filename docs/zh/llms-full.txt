@@ -1,8 +1,8 @@
 # okdata：全部接口
 
-> 全部 1399 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 1402 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
-接口目录 2d85b9f035e40f49，价目表 f3a1f6b8b8ac3dc2。 English: https://okdata.online/llms-full.txt
+接口目录 0f9b984063b32370，价目表 44664bf152341a60。 English: https://okdata.online/llms-full.txt
 
 ## 抖音
 
@@ -17,7 +17,7 @@
 - [抖音评论回复](https://okdata.online/zh/apis/douyin/comments/replies/list.md) `GET /v1/douyin/list/comment_replies` $0.0025/次 · 每页约 20 条评论。按一级评论 ID 和所在视频 ID 取评论下的回复，一页一页取：内容、回复者、点赞、发布时间和 IP 属地。评论不存在时和没有回复一样，返回空结果，不报 404。
 - [抖音话题视频](https://okdata.online/zh/apis/douyin/hashtags/videos/list.md) `GET /v1/douyin/list/hashtag_videos` $0.0025/次 · 每页约 10 条视频。按话题 ID 取带这个话题的视频，可按抖音综合排序、最多点赞或最新发布：文案、作者、点赞、评论、分享、收藏和发布时间。
 - [抖音账号搜索](https://okdata.online/zh/apis/douyin/users/search.md) `GET /v1/douyin/search/users` $0.0025/次 · 每页约 30 个账号。按关键词找抖音账号，每页约 30 个：账号 ID（douyin.users.get 用的 sec_uid）、名称、头像、粉丝数、作品数和获赞总数。这里没有简介和认证，账号信息接口里有。
-- [抖音视频播放量](https://okdata.online/zh/apis/douyin/videos/metrics.md) `GET /v1/douyin/metrics/video` $0.0025/次。按 ID 或链接取一条视频此刻的数字：播放、点赞和分享（偶尔不含分享数，这时 meta.unavailable 会注明）。播放数是抖音多数接口不给的。不返回视频的其他信息；published_at 由视频 ID 推出（误差在一分钟内）。
+- [抖音视频播放量](https://okdata.online/zh/apis/douyin/videos/metrics.md) `GET /v1/douyin/metrics/video` $0.0025/次。按 ID 或链接取一条视频此刻的数字：播放、点赞和分享（偶尔不含分享数，这时 meta.unavailable 会注明）。播放数是抖音多数接口不给的。不返回视频的其他信息；published_at 由视频 ID 推出，是上传时间（误差在一分钟内），定时发布的作品会比实际发布时间早。
 - [抖音相关视频](https://okdata.online/zh/apis/douyin/videos/related.md) `GET /v1/douyin/related/videos` $0.0025/次 · 每页约 10 条视频。按视频 ID 取抖音在这条视频旁推荐的相关视频，一次约 10 条：文案、作者、点赞、评论、分享和收藏。推荐每次可能不同；不存在的视频 ID 也会得到一批无关的推荐。
 - [抖音视频榜](https://okdata.online/zh/apis/douyin/videos/trending.md) `GET /v1/douyin/trending/videos` $0.0025/次 · 每页约 9 条视频。抖音近 24 小时的视频榜之一：低粉爆款、高点赞率、高完播率、高涨粉率或视频总榜。每条带文案、播放、点赞、作者名称和粉丝数，以及这条视频带来的新粉丝。
 - [抖音搜索框联想词](https://okdata.online/zh/apis/douyin/keywords/related.md) `GET /v1/douyin/related/keywords` $0.022/次 · 每页约 10 条结果。在抖音搜索框输入一个词时下拉给出的联想词（自动补全），按抖音列出的顺序，一次约 10 个。只有词和名次，没有指数。没有联想词时返回空列表。
@@ -47,8 +47,8 @@
 - [抖音星图相似达人](https://okdata.online/zh/apis/douyin/xingtu/creators/similar.md) `GET /v1/douyin/related/xingtu_creators` $0.0035/次 · 每页约 12 位达人。按星图达人 ID 取星图认为和这位抖音达人相似的达人，最多 12 位，可按综合、内容、粉丝或商业能力来找。每位带昵称、头像、所在地、性别、粉丝数、类目、预估播放和预期 CPM（元），以及星图给的相似理由。一次给全。
 - [抖音星图达人榜](https://okdata.online/zh/apis/douyin/xingtu/creators/trending.md) `GET /v1/douyin/trending/xingtu_creators` $0.0025/次 · 每页约 5 位达人。取星图品牌种草榜上某个行业本周或本月的前 5 位抖音达人，可选品牌优选榜、投流榜、高潜榜、带货榜和 A3 种草榜。每位带名次、上期名次、榜单分、粉丝数、平均播放、预期 CPM（元）、完成订单数区间和复购率区间。
 - [抖音星图营销活动详情](https://okdata.online/zh/apis/douyin/xingtu/campaigns/get.md) `GET /v1/douyin/get/xingtu_campaign` $0.0025/次。按营销日历里的活动 ID 取星图上的一个活动：名称、介绍、类型、阶段、招商期和活动期，以及招商权益档位和活动方案链接。
-- [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get.md) `GET /v1/douyin/live/rooms/get` $0.0025/次。按直播间号或 live.douyin.com 链接取抖音直播间此刻的情况：是否在播、标题、主播、开播时间、当前在线人数、累计观看人数、点赞数、小黄车里的商品数和封面。没在播的直播间返回 status 为 offline。
-- [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get.md) `GET /v1/douyin/live/users/get` $0.005/次。按账号 ID（sec_uid）或主页链接查抖音账号此刻是否在直播。在播时带直播间号和链接、标题、开播时间、当前在线和累计观看人数、封面；点赞和小黄车商品数在 douyin.live.rooms.get 里。没在播时返回 status 为 offline 和账号信息。
+- [抖音直播间信息](https://okdata.online/zh/apis/douyin/live/rooms/get.md) `GET /v1/douyin/live/rooms/get` $0.0025/次。按直播间号或 live.douyin.com 链接取抖音直播间此刻的情况：是否在播、标题、主播、开播时间、当前在线人数、点赞数和封面。累计观看人数和小黄车商品数只在部分结果里有，没有时 meta.unavailable 会列出。主播粉丝数见 douyin.live.users.get。同一个读数最长可能保持约 5 分钟，间隔更短的调用可能拿到相同的数字。没在播的直播间返回 status 为 offline。
+- [抖音账号开播状态](https://okdata.online/zh/apis/douyin/live/users/get.md) `GET /v1/douyin/live/users/get` $0.005/次。按账号 ID（sec_uid）或主页链接查抖音账号此刻是否在直播。在播时带直播间号和链接、标题、开播时间、当前在线人数、封面和主播粉丝数；视结果不同，还会带点赞数或累计观看人数（缺的字段 meta.unavailable 会列出）。同一个读数最长可能保持约 5 分钟。没在播时返回 status 为 offline 和账号信息。
 - [抖音直播达人榜](https://okdata.online/zh/apis/douyin/live/streamers/trending.md) `GET /v1/douyin/live/streamers/trending` $0.007/次 · 每页约 100 条结果。星图发布的抖音直播达人榜，可选最新一期的日榜、周榜或月榜，每榜 100 位：按商品类目的带货榜（销售额和 GPM 区间、带货商品数）、娱乐和游戏主播的头部榜（场次、场均观看、互动率），以及涨粉最快的黑马榜（涨粉数）。每位带名次、昵称、头像、粉丝数和星图达人 ID（可传给 douyin.xingtu.creators.get）。
 - [抖音主播直播数据](https://okdata.online/zh/apis/douyin/live/streamers/metrics.md) `GET /v1/douyin/live/streamers/metrics` $0.06/次。按星图达人 ID 取这位抖音主播近 30 天或 90 天的直播数据：直播场次，以及平均每场的观看次数、观看人数、平均和最高同时在线、观众停留秒数和互动率；带货的还有场均销售额和 GPM 区间、所卖商品的平均价格和商品数。可以只看带货、游戏或其他类型的场次。
 - [抖音图文搜索](https://okdata.online/zh/apis/douyin/image_posts/search.md) `GET /v1/douyin/image_posts/search` $0.045/次 · 每页约 10 条帖子。按关键词搜抖音图文（多图轮播）：文案、全部图片、点赞、评论、分享和收藏、作者和话题。视频搜索不含这类内容。
@@ -1811,6 +1811,12 @@
 - [Behance 作品搜索](https://okdata.online/zh/apis/behance/projects/search.md) `GET /v1/behance/search/projects` $0.022/次 · 每页约 24 条帖子。按关键词搜 Behance 上的设计作品，每页 24 个，按 Behance 自己的排序：标题、封面图、浏览量、赞赏数（作 likes）、发布时间，以及作品所属的设计师或工作室；ext 里有全部合作作者及主页链接、最近更新时间、主色调、是否获 Behance 推荐（featured），以及是否部分内容仅限订阅者查看（premium）。评论数、标签、所用工具和作品内容看 behance.get.project。
 - [Behance 作品详情](https://okdata.online/zh/apis/behance/projects/get.md) `GET /v1/behance/get/project` $0.0025/次。按 ID 或链接取一个 Behance 作品：标题、简介、封面和作品里的全部图片、作者、发布时间、浏览量、赞赏数（作 likes）、评论数和标签；ext 里有全部合作作者及主页链接、所用工具（如 Adobe Photoshop）、主色调、版权许可、是否获 Behance 推荐，以及按页面顺序排列的作品内容（modules：文字块的文字和图片块的链接，最多前 60 块；module_count 是总块数）。
 - [Behance 设计师的作品](https://okdata.online/zh/apis/behance/users/projects/list.md) `GET /v1/behance/list/user_projects` $0.012/次 · 每页约 12 条帖子。Behance 上某个主页（设计师或工作室）的作品，每页 12 个，按主页上的顺序：标题、封面图、浏览量、赞赏数（作 likes）、发布时间和作者；ext 里有全部合作作者及主页链接、最近更新时间、主色调、是否获 Behance 推荐（featured），以及是否部分内容仅限订阅者查看（premium）。评论数、标签、所用工具和作品内容看 behance.get.project。
+
+## Roblox 罗布乐思
+
+- [Roblox 游戏搜索](https://okdata.online/zh/apis/roblox/games/search.md) `GET /v1/roblox/search/games` $0.022/次 · 每页约 20 个商品。按关键词搜 Roblox 上的游戏（体验），每页 20 个，按 Roblox 的排序，不含推广位：游戏名、链接、图标和开发者（小组或个人，带主页链接）；ext 里有此刻在线人数（playing）、总访问次数（visits）、点赞和点踩数、点赞占比（like_ratio，0 到 1）、游戏类型、universe ID、开发者是否认证，以及在结果里的名次（rank）。游戏 ID 就是 place ID，即游戏链接里的数字：roblox.get.game 能查收藏数、单服人数上限、简介、Robux 价格和创建、最近更新时间。
+- [Roblox 游戏详情](https://okdata.online/zh/apis/roblox/games/get.md) `GET /v1/roblox/get/game` $0.0025/次。按 place ID 或链接取一个 Roblox 游戏：游戏名、链接、图标和开发者（小组或个人，带主页链接）；ext 里有此刻在线人数（playing）、总访问次数（visits）、收藏数（favorites）、点赞和点踩数、点赞占比（like_ratio，0 到 1）、游戏类型、单个服务器最多容纳几人（max_players）、简介、付费进入的游戏要多少 Robux（price_robux；免费游戏没有）、创建和最近更新时间、universe ID，以及开发者是否认证。
+- [Roblox 虚拟形象商店道具](https://okdata.online/zh/apis/roblox/avatar_items/list.md) `GET /v1/roblox/list/avatar_items` $0.016/次 · 每页约 20 个商品。Roblox 虚拟形象商店（Marketplace）里的道具，每页 20 件，一次搜索最多约 1,000 件，可按关键词搜，也可按类别整类列出，按所选排序：道具名、链接、图片和创作者（小组或个人，带主页链接）；ext 里有 Robux 价格（price_robux，免费或没在卖时为 0）、现在能买到的最低价、玩家转售的最低价（0 表示没人转售）、收藏数、是否限量、Roblox 给道具打的标记（restrictions，如 Collectible、Limited）、是单件（Asset）还是套装（Bundle）、创建时间、创作者是否认证，以及在结果里的名次（rank）。不含销量。
 
 ## 全网
 

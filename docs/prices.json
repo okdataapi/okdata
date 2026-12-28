@@ -1,6 +1,6 @@
 {
-  "revision": "2d85b9f035e40f49",
-  "price_book": "f3a1f6b8b8ac3dc2",
+  "revision": "0f9b984063b32370",
+  "price_book": "44664bf152341a60",
   "effective_at": null,
   "currency": "USD",
   "rules": {
@@ -22395,6 +22395,54 @@
       "charge_when_not_found": "0",
       "batch_max": null,
       "per_1000_items": "0.5",
+      "status": "preview"
+    },
+    {
+      "id": "roblox.search.games",
+      "platform": "roblox",
+      "method": "GET",
+      "path": "/v1/roblox/search/games",
+      "unit": "call",
+      "price": "0.022",
+      "max_charge": "0.022",
+      "page_size": 20,
+      "minimum": null,
+      "charge_when_empty": "0.022",
+      "charge_when_not_found": "0",
+      "batch_max": null,
+      "per_1000_items": "1.1",
+      "status": "preview"
+    },
+    {
+      "id": "roblox.get.game",
+      "platform": "roblox",
+      "method": "GET",
+      "path": "/v1/roblox/get/game",
+      "unit": "call",
+      "price": "0.0025",
+      "max_charge": "0.0025",
+      "page_size": null,
+      "minimum": null,
+      "charge_when_empty": "0",
+      "charge_when_not_found": "0",
+      "batch_max": null,
+      "per_1000_items": "2.5",
+      "status": "preview"
+    },
+    {
+      "id": "roblox.list.avatar_items",
+      "platform": "roblox",
+      "method": "GET",
+      "path": "/v1/roblox/list/avatar_items",
+      "unit": "call",
+      "price": "0.016",
+      "max_charge": "0.016",
+      "page_size": 20,
+      "minimum": null,
+      "charge_when_empty": "0.016",
+      "charge_when_not_found": "0",
+      "batch_max": null,
+      "per_1000_items": "0.8",
       "status": "preview"
     }
   ]

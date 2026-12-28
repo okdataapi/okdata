@@ -1,7 +1,7 @@
 # okdata：社媒数据 API + 远程 MCP / Social data API + remote MCP server for AI agents
 
 Public data from TikTok, YouTube, Instagram, X, Reddit, Amazon, RedNote (Xiaohongshu), Douyin, WeChat and more for AI
-agents and code: 1399 endpoints on 141 platforms, one key, pay per call, no platform accounts or cookies.
+agents and code: 1402 endpoints on 142 platforms, one key, pay per call, no platform accounts or cookies.
 
 [Website](https://okdata.online/?src=gh-okdata) · [Get a key with free trial credit](https://okdata.online/signup/?src=gh-okdata) · [Remote MCP](https://okdata.online/mcp/?src=gh-okdata) · [Prices](https://okdata.online/pricing/?src=gh-okdata)
 
@@ -14,7 +14,7 @@ agents and code: 1399 endpoints on 141 platforms, one key, pay per call, no plat
 [okdata](https://okdata.online/?src=gh-okdata) reads public data from TikTok, YouTube, Instagram, X, Reddit, Amazon, Bluesky, Telegram,
 the Meta and Google ad libraries, Xiaohongshu (RedNote), Douyin, WeChat (Official Accounts, Channels and Search), Kuaishou,
 Bilibili, Weibo and Zhihu: posts, accounts, comments, hot lists, transcripts, creators and ads.
-1399 endpoints on 141 platforms, one key, one response shape. You pay per call or per item returned, from $0.00033,
+1402 endpoints on 142 platforms, one key, one response shape. You pay per call or per item returned, from $0.00033,
 with no subscription. No platform accounts, cookies or QR logins on your side.
 
 This repository holds the source of the two SDKs and the command line, and the documents agents read (one
@@ -297,6 +297,7 @@ every endpoint on one page and [docs/prices.json](docs/prices.json) every price 
 | [Wildberries](docs/apis/wildberries.md) | 3 | $0.0025–$0.012 | Russia's biggest online marketplace: a product's listing with its photos, specifications and size table, its buyer reviews with pros and cons, and the questions buyers asked with the seller's answers. |
 | [Agoda](docs/apis/agoda.md) | 3 | $0.0025 | A leading travel booking site in Asia: Agoda's city IDs for a place name, hotels in a city for given dates with the price a night before and after tax, guest rating, star class and area, and a hotel's guest reviews with the stay, the kind of trip and the hotel's reply. Reviewers are not named. |
 | [Behance](docs/apis/behance.md) | 3 | $0.0025–$0.022 | Adobe's network where designers and studios show their work: project search, the projects on a designer's or studio's profile, and one project with its views, appreciations, comments, tags, tools, colors and content. |
+| [Roblox](docs/apis/roblox.md) | 3 | $0.0025–$0.022 | The game platform where players make and play each other's games and dress their avatars: game search with players online and total visits, one game's favorites, votes, server size and description, and the avatar shop's items with their prices in Robux, resale prices and favorites. |
 | [All platforms](docs/apis/all.md) | 11 | $0.0025–$0.06 | Hot lists from several platforms in one call: Weibo, Zhihu, Baidu, Toutiao, Douyin, Bilibili, Xiaohongshu and Kuaishou. |
 <!-- okdata:platforms:en:end -->
 
@@ -336,7 +337,7 @@ Questions and bugs: open an issue. MIT licence. okdata is not affiliated with an
 
 [okdata](https://okdata.online/zh/?src=gh-okdata) 是给 AI 智能体和代码用的社媒数据接口：抖音、小红书、微信（公众号、视频号、搜一搜）、
 快手、B站、微博、知乎、TikTok、X、YouTube、Instagram、Reddit、Telegram，以及 Meta 和 Google 的广告库，
-能查公开的内容、账号、评论、热榜、字幕、达人和广告。141 个平台、1399 个接口，一个 key，同一种返回结构。
+能查公开的内容、账号、评论、热榜、字幕、达人和广告。142 个平台、1402 个接口，一个 key，同一种返回结构。
 按次或按返回条数付费，最低 $0.00033，不用订阅。你这边不需要平台账号、Cookie，也不用扫码。
 
 这个仓库放的是两个 SDK 和命令行工具的源码，以及给智能体读的文档（每个接口一页中英文 Markdown、`llms.txt`、
@@ -558,6 +559,7 @@ MCP 有五个工具：`find`（用中文或英文找接口）、`describe`（看
 | [Wildberries](docs/zh/apis/wildberries.md) | 3 | $0.0025–$0.012 | 俄罗斯最大的电商平台：商品页面信息（图片、参数和尺码表）、买家评价（含优缺点），以及买家提问和卖家的回答。 |
 | [Agoda 安可达](docs/zh/apis/agoda.md) | 3 | $0.0025 | 亚洲主流的旅行预订平台：按地名查 Agoda 城市 ID，按城市和日期搜酒店（每晚税前和含税价、住客评分、星级和片区），以及酒店的住客评价（含入住日期、出行类型和酒店回复）。不含评价人。 |
 | [Behance](docs/zh/apis/behance.md) | 3 | $0.0025–$0.022 | Adobe 旗下的设计作品展示平台，设计师和工作室在这里发布作品：作品搜索、某个设计师或工作室主页上的作品，以及单个作品的浏览量、赞赏数、评论数、标签、所用工具、配色和作品内容。 |
+| [Roblox 罗布乐思](docs/zh/apis/roblox.md) | 3 | $0.0025–$0.022 | 玩家自己做游戏、玩别人做的游戏的游戏平台：按关键词搜游戏（含此刻在线人数和总访问量），单个游戏的收藏、点赞点踩、单服人数和简介，以及虚拟形象商店的道具（Robux 价格、转售价和收藏数）。 |
 | [全网](docs/zh/apis/all.md) | 11 | $0.0025–$0.06 | 一次拿到多个平台的热榜：微博、知乎、百度、头条、抖音、B站、小红书、快手。 |
 <!-- okdata:platforms:zh:end -->
 

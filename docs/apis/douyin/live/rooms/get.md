@@ -1,6 +1,6 @@
 # Douyin live room API
 
-> A Douyin live room right now, by its room number or live.douyin.com link: whether it is live, title, host, start time, people in the room now, people who have come in since it started, likes, how many products are in its shopping bag, and the cover. A room that is not live answers with status offline.
+> A Douyin live room right now, by its room number or live.douyin.com link: whether it is live, title, host, start time, people in the room now, likes and the cover. Some answers also have the people who have come in since it started and how many products are in its shopping bag; meta.unavailable lists them when an answer lacks them. The host's followers are in douyin.live.users.get. A reading can stay the same for up to about five minutes, so calls closer together may get the same figures. A room that is not live answers with status offline.
 
 Canonical page: https://okdata.online/apis/douyin/live/rooms/get/
 
@@ -130,17 +130,17 @@ Or ask an agent that has the MCP server connected:
         "username": "qingzhuang_tubu",
         "name": "轻装徒步",
         "avatar_url": "https://cdn.example.com/avatar/trailkit.jpg",
-        "followers": 182300,
-        "verified": true
+        "followers": null,
+        "verified": null
       },
       "started_at": "2026-11-19T01:12:00Z",
       "rank": null,
       "metrics": {
         "viewers": 5133,
-        "total_viewers": 100000,
+        "total_viewers": null,
         "likes": 274097,
         "heat": null,
-        "products": 349
+        "products": null
       }
     }
   },
@@ -153,7 +153,12 @@ Or ask an agent that has the MCP server connected:
       "currency": "USD",
       "balance_after": "9.9975"
     },
-    "unavailable": {},
+    "unavailable": {
+      "metrics.total_viewers": "capability",
+      "metrics.products": "capability",
+      "host.followers": "capability",
+      "host.verified": "capability"
+    },
     "cached": false,
     "replayed": false,
     "fetched_at": "2026-11-11T08:00:00Z"

@@ -1,6 +1,6 @@
 # 抖音账号开播状态 API
 
-> 按账号 ID（sec_uid）或主页链接查抖音账号此刻是否在直播。在播时带直播间号和链接、标题、开播时间、当前在线和累计观看人数、封面；点赞和小黄车商品数在 douyin.live.rooms.get 里。没在播时返回 status 为 offline 和账号信息。
+> 按账号 ID（sec_uid）或主页链接查抖音账号此刻是否在直播。在播时带直播间号和链接、标题、开播时间、当前在线人数、封面和主播粉丝数；视结果不同，还会带点赞数或累计观看人数（缺的字段 meta.unavailable 会列出）。同一个读数最长可能保持约 5 分钟。没在播时返回 status 为 offline 和账号信息。
 
 网页版：https://okdata.online/zh/apis/douyin/live/users/get/
 
@@ -131,14 +131,14 @@ console.log('cost: $' + body.meta.billing.amount);
         "name": "轻装徒步",
         "avatar_url": "https://cdn.example.com/avatar/trailkit.jpg",
         "followers": 182300,
-        "verified": true
+        "verified": null
       },
       "started_at": "2026-11-19T01:12:00Z",
       "rank": null,
       "metrics": {
         "viewers": 5553,
-        "total_viewers": 100000,
-        "likes": null,
+        "total_viewers": null,
+        "likes": 274097,
         "heat": null,
         "products": null
       }
@@ -153,7 +153,11 @@ console.log('cost: $' + body.meta.billing.amount);
       "currency": "USD",
       "balance_after": "9.995"
     },
-    "unavailable": {},
+    "unavailable": {
+      "metrics.total_viewers": "capability",
+      "metrics.products": "capability",
+      "host.verified": "capability"
+    },
     "cached": false,
     "replayed": false,
     "fetched_at": "2026-11-11T08:00:00Z"

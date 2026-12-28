@@ -11579,6 +11579,34 @@ export type WebListSitePagesParams = CommonParams & {
   limit?: number;
 };
 
+/** Parameters of Roblox game search (`roblox.search.games`). */
+export type RobloxSearchGamesParams = CommonParams & {
+  /** Keywords, as a person would type them into the platform search box. Example: `Blox Fruits`. */
+  query: string;
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
+/** Parameters of Roblox game details (`roblox.get.game`). */
+export type RobloxGetGameParams = CommonParams & ExactlyOne<{
+  /** The game's place ID, the number after /games/ in its link. Give id or url. Example: `2753915549`. */
+  id: string;
+  /** A share link or page URL; the ID is read from it. Example: `https://www.roblox.com/games/2753915549/Blox-Fruits`. */
+  url: string;
+}>;
+
+/** Parameters of Roblox avatar shop items (`roblox.list.avatar_items`). */
+export type RobloxListAvatarItemsParams = CommonParams & {
+  /** Keywords; English finds the most. Leave out to list a whole kind of item. Example: `hat`. */
+  query?: string;
+  /** The kind of item: all (the default), body, clothing, accessories or animations. Default `all`. */
+  category?: 'all' | 'body' | 'clothing' | 'accessories' | 'animations';
+  /** The order: relevance (the default), favorites (most favorited first), bestselling, updated (latest update first), price_asc (cheapest first) or price_desc (dearest first). Default `relevance`. */
+  sort?: 'relevance' | 'favorites' | 'bestselling' | 'updated' | 'price_asc' | 'price_desc';
+  /** Opaque cursor from page.next_cursor of the previous call. Each page is a separate call. */
+  cursor?: string;
+};
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -14878,3 +14906,12 @@ export type WebPagesListParams = WebListPagesParams;
 
 /** @deprecated The previous name of WebListSitePagesParams (`web.sites.pages.list` is now `web.list.site_pages`). */
 export type WebSitesPagesListParams = WebListSitePagesParams;
+
+/** @deprecated The previous name of RobloxSearchGamesParams (`roblox.games.search` is now `roblox.search.games`). */
+export type RobloxGamesSearchParams = RobloxSearchGamesParams;
+
+/** @deprecated The previous name of RobloxGetGameParams (`roblox.games.get` is now `roblox.get.game`). */
+export type RobloxGamesGetParams = RobloxGetGameParams;
+
+/** @deprecated The previous name of RobloxListAvatarItemsParams (`roblox.avatar_items.list` is now `roblox.list.avatar_items`). */
+export type RobloxAvatarItemsListParams = RobloxListAvatarItemsParams;

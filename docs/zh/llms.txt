@@ -1,8 +1,8 @@
 # okdata
 
-> 给 AI 智能体和代码用的公开社媒与内容数据：141 个平台共 1399 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
+> 给 AI 智能体和代码用的公开社媒与内容数据：142 个平台共 1402 个接口，一个 HTTP API 加一个 MCP 服务，按次付费，最低 $0.00033。不需要平台账号、Cookie 或扫码登录。
 
-接口目录 2d85b9f035e40f49，价目表 f3a1f6b8b8ac3dc2。 English: https://okdata.online/llms.txt
+接口目录 0f9b984063b32370，价目表 44664bf152341a60。 English: https://okdata.online/llms.txt
 
 ## 调用方式
 
@@ -25,23 +25,23 @@
 
 每个任务是几次调用整理成一张表，附可安装的 SKILL.md（索引：https://okdata.online/.well-known/agent-skills/index.json）。
 
-- [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？141 个平台中支持 26 个；例：3 次调用，最多 $0.0075。技能 `okdata-comment-analysis`。
-- [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？141 个平台中支持 25 个；例：2 次调用，最多 $0.005。技能 `okdata-competitor-monitoring`。
-- [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？141 个平台中支持 38 个；例：3 次调用，最多 $0.027。技能 `okdata-brand-mentions`。
-- [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？141 个平台中支持 37 个；例：3 次调用，最多 $0.0075。技能 `okdata-trending-topics`。
-- [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？141 个平台中支持 19 个；例：2 次调用，最多 $0.005。技能 `okdata-account-audit`。
-- [爆款拆解](https://okdata.online/zh/skills/viral.md)：这条为什么能火？141 个平台中支持 42 个；例：2 次调用，最多 $0.01。技能 `okdata-viral-post-breakdown`。
-- [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？141 个平台中支持 25 个；例：2 次调用，最多 $0.0075。技能 `okdata-influencer-search`。
-- [视频转文字](https://okdata.online/zh/skills/transcripts.md)：这条视频讲了什么？141 个平台中支持 19 个；例：1 次调用，最多 $0.005。技能 `okdata-video-transcripts`。
-- [广告素材拆解](https://okdata.online/zh/skills/ads.md)：对手在投什么广告？141 个平台中支持 3 个；例：2 次调用，最多 $0.01。技能 `okdata-ad-library-research`。
-- [商品与评价](https://okdata.online/zh/skills/products.md)：什么卖得好，买家怎么评价？141 个平台中支持 23 个；例：4 次调用，最多 $0.02。技能 `okdata-product-research`。
-- [公众号文章监控与导出](https://okdata.online/zh/skills/wechat-articles.md)：这些公众号这周发了什么？能不能全文导出来？141 个平台中支持 1 个；例：35 次调用，最多 $1.16。技能 `okdata-wechat-article-export`。
-- [找爆款选题](https://okdata.online/zh/skills/viral-topic-finder.md)：小红书、抖音最近什么在爆？粉丝不多也能火的选题有哪些？141 个平台中支持 2 个；例：7 次调用，最多 $0.1545。技能 `okdata-viral-topic-finder`。
-- [评论导出](https://okdata.online/zh/skills/comments-export.md)：能把这条内容下面的评论全部导出成表格吗？141 个平台中支持 26 个；例：10 次调用，最多 $0.025。技能 `okdata-comments-export`。
-- [账号视频批量转文字](https://okdata.online/zh/skills/account-videos-to-text.md)：这个号的视频都讲了什么？能全部转成文字稿吗？141 个平台中支持 14 个；例：4 次调用，最多 $0.1825。技能 `okdata-account-videos-to-text`。
-- [达人报告](https://okdata.online/zh/skills/creator-report.md)：这个达人值不值得投？报价多少？141 个平台中支持 3 个；例：5 次调用，最多 $0.069。技能 `okdata-creator-report`。
-- [关键词热度对比](https://okdata.online/zh/skills/keyword-heat-compare.md)：这几个词哪个更热？最近是涨还是跌？141 个平台中支持 3 个；例：2 次调用，最多 $0.0095。技能 `okdata-keyword-heat-compare`。
-- [公众号历史文章导出](https://okdata.online/zh/skills/wechat-history-export.md)：能把这个公众号从第一篇到现在的文章全部列成表吗？141 个平台中支持 1 个；例：10 次调用，最多 $0.28。技能 `okdata-wechat-history-export`。
+- [评论与口碑](https://okdata.online/zh/skills/comments.md)：这条内容底下，大家在夸什么、吐槽什么？142 个平台中支持 26 个；例：3 次调用，最多 $0.0075。技能 `okdata-comment-analysis`。
+- [竞品账号监测](https://okdata.online/zh/skills/competitors.md)：对手最近发了什么，哪条起量了？142 个平台中支持 25 个；例：2 次调用，最多 $0.005。技能 `okdata-competitor-monitoring`。
+- [品牌与关键词提及](https://okdata.online/zh/skills/mentions.md)：这个品牌或关键词，在各平台上大家在说什么？142 个平台中支持 38 个；例：3 次调用，最多 $0.027。技能 `okdata-brand-mentions`。
+- [热点与选题](https://okdata.online/zh/skills/trends.md)：此刻各平台在热什么？142 个平台中支持 37 个；例：3 次调用，最多 $0.0075。技能 `okdata-trending-topics`。
+- [账号体检](https://okdata.online/zh/skills/account-audit.md)：这个号最近表现怎么样？142 个平台中支持 19 个；例：2 次调用，最多 $0.005。技能 `okdata-account-audit`。
+- [爆款拆解](https://okdata.online/zh/skills/viral.md)：这条为什么能火？142 个平台中支持 42 个；例：2 次调用，最多 $0.01。技能 `okdata-viral-post-breakdown`。
+- [找号与达人](https://okdata.online/zh/skills/creators.md)：这个品类该找哪些号合作？142 个平台中支持 25 个；例：2 次调用，最多 $0.0075。技能 `okdata-influencer-search`。
+- [视频转文字](https://okdata.online/zh/skills/transcripts.md)：这条视频讲了什么？142 个平台中支持 19 个；例：1 次调用，最多 $0.005。技能 `okdata-video-transcripts`。
+- [广告素材拆解](https://okdata.online/zh/skills/ads.md)：对手在投什么广告？142 个平台中支持 3 个；例：2 次调用，最多 $0.01。技能 `okdata-ad-library-research`。
+- [商品与评价](https://okdata.online/zh/skills/products.md)：什么卖得好，买家怎么评价？142 个平台中支持 23 个；例：4 次调用，最多 $0.02。技能 `okdata-product-research`。
+- [公众号文章监控与导出](https://okdata.online/zh/skills/wechat-articles.md)：这些公众号这周发了什么？能不能全文导出来？142 个平台中支持 1 个；例：35 次调用，最多 $1.16。技能 `okdata-wechat-article-export`。
+- [找爆款选题](https://okdata.online/zh/skills/viral-topic-finder.md)：小红书、抖音最近什么在爆？粉丝不多也能火的选题有哪些？142 个平台中支持 2 个；例：7 次调用，最多 $0.1545。技能 `okdata-viral-topic-finder`。
+- [评论导出](https://okdata.online/zh/skills/comments-export.md)：能把这条内容下面的评论全部导出成表格吗？142 个平台中支持 26 个；例：10 次调用，最多 $0.025。技能 `okdata-comments-export`。
+- [账号视频批量转文字](https://okdata.online/zh/skills/account-videos-to-text.md)：这个号的视频都讲了什么？能全部转成文字稿吗？142 个平台中支持 14 个；例：4 次调用，最多 $0.1825。技能 `okdata-account-videos-to-text`。
+- [达人报告](https://okdata.online/zh/skills/creator-report.md)：这个达人值不值得投？报价多少？142 个平台中支持 3 个；例：5 次调用，最多 $0.069。技能 `okdata-creator-report`。
+- [关键词热度对比](https://okdata.online/zh/skills/keyword-heat-compare.md)：这几个词哪个更热？最近是涨还是跌？142 个平台中支持 3 个；例：2 次调用，最多 $0.0095。技能 `okdata-keyword-heat-compare`。
+- [公众号历史文章导出](https://okdata.online/zh/skills/wechat-history-export.md)：能把这个公众号从第一篇到现在的文章全部列成表吗？142 个平台中支持 1 个；例：10 次调用，最多 $0.28。技能 `okdata-wechat-history-export`。
 
 ## 查资料（不需要 Key）
 
@@ -100,7 +100,7 @@
 - [Trendyol](https://okdata.online/zh/apis/trendyol.md) `trendyol` (17)
 - [SEO 数据](https://okdata.online/zh/apis/seo.md) `seo` (15)
 - [全网](https://okdata.online/zh/apis/all.md) `all` (11)
-- [全部 141 个平台](https://okdata.online/zh/apis.md)，另有：Meta 广告库 `meta` (5)、微信搜一搜 `wechat` (5)、Telegram `telegram` (7)、Flickr `flickr` (6)、速卖通 `aliexpress` (5)、淘宝天猫 `taobao` (10)、闲鱼 `xianyu` (7)、抖音电商 `douyin_shop` (5)、西瓜视频 `xigua` (7)、百度 `baidu` (6)、Bluesky `bluesky` (5)、苹果应用商店 `app_store` (9)、Twitch `twitch` (6)、优酷 `youku` (4)、Lemon8 `lemon8` (6)、小宇宙 `xiaoyuzhou` (1)、Apple 播客 `apple_podcasts` (1)、网易云音乐 `netease_music` (8)、爱奇艺 `iqiyi` (8)、虎扑 `hupu` (3)、V2EX `v2ex` (2)、NodeSeek `nodeseek` (4)、少数派 `sspai` (2)、东方财富股吧 `guba` (1)、Bangumi 番组计划 `bangumi` (2)、美团 `meituan` (9)、稀土掘金 `juejin` (3)、得物 `dewu` (1)、百度贴吧 `tieba` (3)、斗鱼 `douyu` (3)、懂车帝 `dongchedi` (6)、汽车之家 `autohome` (4)、易车 `yiche` (5)、百家号 `baijiahao` (4)、国内新闻 `news` (5)、企业工商 `company` (2)、eBay `ebay` (7)、Trustpilot `trustpilot` (2)、G2 `g2` (5)、Yelp `yelp` (2)、Tripadvisor 猫途鹰 `tripadvisor` (3)、Similarweb `similarweb` (3)、Walmart 沃尔玛 `walmart` (10)、Etsy `etsy` (4)、Temu `temu` (2)、Dailymotion `dailymotion` (4)、SoundCloud `soundcloud` (4)、Spotify `spotify` (8)、Medium `medium` (7)、Substack `substack` (5)、Booking.com 缤客 `booking` (4)、Glassdoor `glassdoor` (5)、Indeed `indeed` (2)、Airbnb 爱彼迎 `airbnb` (3)、Product Hunt `producthunt` (5)、Hugging Face `huggingface` (6)、arXiv `arxiv` (3)、Hacker News `hackernews` (5)、Discourse 论坛 `discourse` (3)、Discord `discord` (3)、Steam `steam` (2)、DeviantArt `deviantart` (3)、维基百科 `wikipedia` (5)、Lobsters `lobsters` (8)、VK `vk` (3)、Upwork `upwork` (2)、Truth Social `truthsocial` (5)、Snapchat `snapchat` (5)、Kick `kick` (4)、Yahoo Finance 雅虎财经 `yahoo_finance` (7)、Stock Analysis `stockanalysis` (1)、Nasdaq 纳斯达克 `nasdaq` (2)、全球企业数据 `company_data` (4)、Realtor.com `realtor` (2)、Zillow `zillow` (2)、加密货币 `crypto` (7)、Polymarket `polymarket` (9)、PTT 批踢踢 `ptt` (6)、Craigslist `craigslist` (5)、Expedia 亿客行 `expedia` (4)、Nextdoor `nextdoor` (2)、XING `xing` (3)、Lemmy `lemmy` (4)、Mastodon `mastodon` (3)、LowEndTalk `lowendtalk` (3)、Odysee `odysee` (9)、Rumble `rumble` (6)、Tumblr `tumblr` (3)、Dribbble `dribbble` (1)、Gab `gab` (1)、Kalshi `kalshi` (1)、Eventbrite `eventbrite` (3)、Bing 必应 `bing` (1)、DuckDuckGo `duckduckgo` (1)、网页 `web` (4)、番茄小说 `fanqie` (3)、微店 `weidian` (4)、Coupang 酷澎 `coupang` (6)、Wildberries `wildberries` (3)、Agoda 安可达 `agoda` (3)、Behance `behance` (3)
+- [全部 142 个平台](https://okdata.online/zh/apis.md)，另有：Meta 广告库 `meta` (5)、微信搜一搜 `wechat` (5)、Telegram `telegram` (7)、Flickr `flickr` (6)、速卖通 `aliexpress` (5)、淘宝天猫 `taobao` (10)、闲鱼 `xianyu` (7)、抖音电商 `douyin_shop` (5)、西瓜视频 `xigua` (7)、百度 `baidu` (6)、Bluesky `bluesky` (5)、苹果应用商店 `app_store` (9)、Twitch `twitch` (6)、优酷 `youku` (4)、Lemon8 `lemon8` (6)、小宇宙 `xiaoyuzhou` (1)、Apple 播客 `apple_podcasts` (1)、网易云音乐 `netease_music` (8)、爱奇艺 `iqiyi` (8)、虎扑 `hupu` (3)、V2EX `v2ex` (2)、NodeSeek `nodeseek` (4)、少数派 `sspai` (2)、东方财富股吧 `guba` (1)、Bangumi 番组计划 `bangumi` (2)、美团 `meituan` (9)、稀土掘金 `juejin` (3)、得物 `dewu` (1)、百度贴吧 `tieba` (3)、斗鱼 `douyu` (3)、懂车帝 `dongchedi` (6)、汽车之家 `autohome` (4)、易车 `yiche` (5)、百家号 `baijiahao` (4)、国内新闻 `news` (5)、企业工商 `company` (2)、eBay `ebay` (7)、Trustpilot `trustpilot` (2)、G2 `g2` (5)、Yelp `yelp` (2)、Tripadvisor 猫途鹰 `tripadvisor` (3)、Similarweb `similarweb` (3)、Walmart 沃尔玛 `walmart` (10)、Etsy `etsy` (4)、Temu `temu` (2)、Dailymotion `dailymotion` (4)、SoundCloud `soundcloud` (4)、Spotify `spotify` (8)、Medium `medium` (7)、Substack `substack` (5)、Booking.com 缤客 `booking` (4)、Glassdoor `glassdoor` (5)、Indeed `indeed` (2)、Airbnb 爱彼迎 `airbnb` (3)、Product Hunt `producthunt` (5)、Hugging Face `huggingface` (6)、arXiv `arxiv` (3)、Hacker News `hackernews` (5)、Discourse 论坛 `discourse` (3)、Discord `discord` (3)、Steam `steam` (2)、DeviantArt `deviantart` (3)、维基百科 `wikipedia` (5)、Lobsters `lobsters` (8)、VK `vk` (3)、Upwork `upwork` (2)、Truth Social `truthsocial` (5)、Snapchat `snapchat` (5)、Kick `kick` (4)、Yahoo Finance 雅虎财经 `yahoo_finance` (7)、Stock Analysis `stockanalysis` (1)、Nasdaq 纳斯达克 `nasdaq` (2)、全球企业数据 `company_data` (4)、Realtor.com `realtor` (2)、Zillow `zillow` (2)、加密货币 `crypto` (7)、Polymarket `polymarket` (9)、PTT 批踢踢 `ptt` (6)、Craigslist `craigslist` (5)、Expedia 亿客行 `expedia` (4)、Nextdoor `nextdoor` (2)、XING `xing` (3)、Lemmy `lemmy` (4)、Mastodon `mastodon` (3)、LowEndTalk `lowendtalk` (3)、Odysee `odysee` (9)、Rumble `rumble` (6)、Tumblr `tumblr` (3)、Dribbble `dribbble` (1)、Gab `gab` (1)、Kalshi `kalshi` (1)、Eventbrite `eventbrite` (3)、Bing 必应 `bing` (1)、DuckDuckGo `duckduckgo` (1)、网页 `web` (4)、番茄小说 `fanqie` (3)、微店 `weidian` (4)、Coupang 酷澎 `coupang` (6)、Wildberries `wildberries` (3)、Agoda 安可达 `agoda` (3)、Behance `behance` (3)、Roblox 罗布乐思 `roblox` (3)
 
 ## 你的账户
 

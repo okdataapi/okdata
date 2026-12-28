@@ -1,6 +1,6 @@
 # Douyin account live status API
 
-> Whether a Douyin account is live right now, by its account ID (sec_uid) or profile link. When it is: the room number and link, title, start time, people in the room now and since it started, and the cover; likes and the shopping bag are in douyin.live.rooms.get. When it is not: status offline and the account.
+> Whether a Douyin account is live right now, by its account ID (sec_uid) or profile link. When it is: the room number and link, title, start time, people in the room now, the cover and the host's followers; depending on the answer, also the likes or the people who have come in since it started (meta.unavailable lists what an answer lacks). A reading can stay the same for up to about five minutes. When it is not: status offline and the account.
 
 Canonical page: https://okdata.online/apis/douyin/live/users/get/
 
@@ -131,14 +131,14 @@ Or ask an agent that has the MCP server connected:
         "name": "轻装徒步",
         "avatar_url": "https://cdn.example.com/avatar/trailkit.jpg",
         "followers": 182300,
-        "verified": true
+        "verified": null
       },
       "started_at": "2026-11-19T01:12:00Z",
       "rank": null,
       "metrics": {
         "viewers": 5553,
-        "total_viewers": 100000,
-        "likes": null,
+        "total_viewers": null,
+        "likes": 274097,
         "heat": null,
         "products": null
       }
@@ -153,7 +153,11 @@ Or ask an agent that has the MCP server connected:
       "currency": "USD",
       "balance_after": "9.995"
     },
-    "unavailable": {},
+    "unavailable": {
+      "metrics.total_viewers": "capability",
+      "metrics.products": "capability",
+      "host.verified": "capability"
+    },
     "cached": false,
     "replayed": false,
     "fetched_at": "2026-11-11T08:00:00Z"

@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-1399 endpoints on 141 platforms take calls today, catalog revision 2d85b9f035e40f49, price book f3a1f6b8b8ac3dc2. The 27 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+1402 endpoints on 142 platforms take calls today, catalog revision 0f9b984063b32370, price book 44664bf152341a60. The 27 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -2112,6 +2112,14 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | [Behance project search](apis/behance/projects/search.md) | `behance.search.projects` | $0.022 per call · about 24 posts per page |
 | [Behance project details](apis/behance/projects/get.md) | `behance.get.project` | $0.0025 per call |
 | [A designer's Behance projects](apis/behance/users/projects/list.md) | `behance.list.user_projects` | $0.012 per call · about 12 posts per page |
+
+**Roblox**
+
+| Endpoint | ID | Price |
+|---|---|---|
+| [Roblox game search](apis/roblox/games/search.md) | `roblox.search.games` | $0.022 per call · about 20 products per page |
+| [Roblox game details](apis/roblox/games/get.md) | `roblox.get.game` | $0.0025 per call |
+| [Roblox avatar shop items](apis/roblox/avatar_items/list.md) | `roblox.list.avatar_items` | $0.016 per call · about 20 products per page |
 
 **All platforms**
 
@@ -4226,6 +4234,14 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | [Behance 作品搜索](zh/apis/behance/projects/search.md) | `behance.search.projects` | $0.022/次 · 每页约 24 条帖子 |
 | [Behance 作品详情](zh/apis/behance/projects/get.md) | `behance.get.project` | $0.0025/次 |
 | [Behance 设计师的作品](zh/apis/behance/users/projects/list.md) | `behance.list.user_projects` | $0.012/次 · 每页约 12 条帖子 |
+
+**Roblox 罗布乐思**
+
+| 接口 | ID | 价格 |
+|---|---|---|
+| [Roblox 游戏搜索](zh/apis/roblox/games/search.md) | `roblox.search.games` | $0.022/次 · 每页约 20 个商品 |
+| [Roblox 游戏详情](zh/apis/roblox/games/get.md) | `roblox.get.game` | $0.0025/次 |
+| [Roblox 虚拟形象商店道具](zh/apis/roblox/avatar_items/list.md) | `roblox.list.avatar_items` | $0.016/次 · 每页约 20 个商品 |
 
 **全网**
 

@@ -1,6 +1,6 @@
 # Connect okdata in this agent
 
-> You are an AI agent and a person wants you to use okdata: public data from 141 social and content platforms, 1399 endpoints behind one key, paid per call from $0.00033. Work through the four steps in order. If one fails, stop and tell the person which step and why.
+> You are an AI agent and a person wants you to use okdata: public data from 142 social and content platforms, 1402 endpoints behind one key, paid per call from $0.00033. Work through the four steps in order. If one fails, stop and tell the person which step and why.
 
 中文版在本文件后半部分，也可单独读：https://okdata.online/zh/agents.md
 
@@ -96,13 +96,13 @@ The server has 6 tools:
 - No key needed: [catalog](https://api.okdata.online/v1/catalog) and [status](https://api.okdata.online/v1/catalog/status)
 - [Agent skills](https://okdata.online/.well-known/agent-skills/index.json), [MCP server card](https://okdata.online/.well-known/mcp/server-card.json), [API catalog](https://okdata.online/.well-known/api-catalog), [AI catalog](https://okdata.online/.well-known/ai-catalog.json)
 
-Generated from catalog 2d85b9f035e40f49, price book f3a1f6b8b8ac3dc2.
+Generated from catalog 0f9b984063b32370, price book 44664bf152341a60.
 
 ---
 
 ## 在这个 agent 里接入 okdata
 
-> 你是一个 AI agent，有人想让你用上 okdata：141 个社媒和内容平台的公开数据，一把 Key 调 1399 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
+> 你是一个 AI agent，有人想让你用上 okdata：142 个社媒和内容平台的公开数据，一把 Key 调 1402 个接口，按次付费，最低 $0.00033。按顺序做完下面四步；哪一步不成，就停下来告诉对方是哪一步、为什么。
 
 ### 1. 保存 Key
 
@@ -196,4 +196,4 @@ bearer_token_env_var = "OKDATA_API_KEY"
 - 不需要 Key：[接口目录](https://api.okdata.online/v1/catalog)和[服务状态](https://api.okdata.online/v1/catalog/status)
 - [Agent Skills](https://okdata.online/.well-known/agent-skills/index.json)、[MCP 服务卡片](https://okdata.online/.well-known/mcp/server-card.json)、[API 目录](https://okdata.online/.well-known/api-catalog)、[AI 目录](https://okdata.online/.well-known/ai-catalog.json)
 
-根据接口目录 2d85b9f035e40f49、价目表 f3a1f6b8b8ac3dc2 生成。
+根据接口目录 0f9b984063b32370、价目表 44664bf152341a60 生成。

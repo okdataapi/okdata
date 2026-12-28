@@ -66,7 +66,7 @@ curl "https://api.okdata.online/v1/douyin/videos/trending?board=high_like&view=f
 - [抖音完播率高的视频怎么找？完播榜能导出吗？](https://okdata.online/zh/answers/douyin-high-completion-rate-videos/)
 - [抖音低粉爆款怎么找？能批量导出吗？](https://okdata.online/zh/answers/douyin-low-fan-viral-videos/)
 - [怎么找抖音某个品类的爆款视频？](https://okdata.online/zh/answers/douyin-category-viral-videos/)
-- [做竞品监控，有没有能同时拿抖音、小红书、B站数据的 API 服务？](https://okdata.online/zh/answers/competitor-monitoring-douyin-xiaohongshu-bilibili/)
+- [抖音博主的全部作品数据怎么导出？](https://okdata.online/zh/answers/douyin-creator-all-videos/)
 - [国内社交媒体数据 API 怎么选（2026）：同一个词，九个平台实测](https://okdata.online/zh/compare/chinese-social-media-data-apis/)
 - [平台官方 API 和第三方数据接口怎么选（2026）](https://okdata.online/zh/compare/official-apis-vs-data-apis/)
 - [自己爬还是按次调用数据接口：成本、维护和风险](https://okdata.online/zh/compare/scraping-vs-data-api/)
