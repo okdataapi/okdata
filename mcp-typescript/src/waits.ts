@@ -4,7 +4,8 @@
 
 const BY_WAIT: Readonly<Record<number, readonly string[]>> = {
   160: [
-    'aliexpress.products.get', 'douyin.notes.text.get', 'xiaohongshu.notes.text.get',
+    'aliexpress.products.get', 'coupang.products.search_korea', 'coupang.search.korea_products', 'dianping.search.shops',
+    'dianping.shops.search', 'douyin.notes.text.get', 'xiaohongshu.notes.text.get',
   ],
   165: [
     'xiaohongshu.ai_answers.get', 'xiaohongshu.get.ai_answer',
