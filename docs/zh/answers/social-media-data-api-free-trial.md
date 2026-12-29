@@ -10,7 +10,7 @@
 
 ## 不要 key 就能免费用的
 
-- 全部 1412 个接口的目录，含参数、字段和价格：`https://api.okdata.online/v1/catalog`。
+- 全部 1413 个接口的目录，含参数、字段和价格：`https://api.okdata.online/v1/catalog`。
 - 服务状态：`https://api.okdata.online/v1/catalog/status`。
 - https://api.okdata.online/mcp 上的 MCP 工具 `find` 和 `describe`，智能体可以先查接口和价格，再决定花不花钱。见 [MCP 接入](/zh/mcp/)。
 

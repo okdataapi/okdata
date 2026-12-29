@@ -18,7 +18,7 @@ Chinese consumer conversation is spread over more apps than in the West, and eac
 - **Weibo, Bilibili, Kuaishou, Zhihu**: news and public debate, long-form video, lower-tier cities, Q&A.
 - **E-commerce**: Taobao and Tmall, 1688, Xianyu and Douyin Shop listings and reviews.
 
-Write down the five or six calls your job needs (for example "search RedNote notes for a keyword, then read the comments of the top 20") and check each one is offered, not just the platform's name on a logo strip. On okdata these are [RedNote note search](/apis/xiaohongshu/notes/search/), [Douyin video search](/apis/douyin/videos/search/), [WeChat Official Account articles](/apis/wechat_mp/accounts/articles/list/) and [Xingtu creator search](/apis/douyin/xingtu/creators/search/), among 1412 endpoints on 148 platforms.
+Write down the five or six calls your job needs (for example "search RedNote notes for a keyword, then read the comments of the top 20") and check each one is offered, not just the platform's name on a logo strip. On okdata these are [RedNote note search](/apis/xiaohongshu/notes/search/), [Douyin video search](/apis/douyin/videos/search/), [WeChat Official Account articles](/apis/wechat_mp/accounts/articles/list/) and [Xingtu creator search](/apis/douyin/xingtu/creators/search/), among 1413 endpoints on 148 platforms.
 
 ## 2. Does it work from outside China, with no Chinese account?
 

@@ -5,8 +5,8 @@ from typing import Dict
 
 from .._types import EndpointInfo
 
-CATALOG_REVISION = "015056855dfb6312"
-PRICE_BOOK = "6075290e4dfe8967"
+CATALOG_REVISION = "ab9421200032e7b4"
+PRICE_BOOK = "e75033fe2bad51e4"
 
 # public id: (id, path, list, post, batch_max, unit, price, max_charge, page_size, params, object, title, paused, wait_seconds)
 ENDPOINTS: Dict[str, EndpointInfo] = {
@@ -1450,6 +1450,7 @@ ENDPOINTS: Dict[str, EndpointInfo] = {
     "amap.search.places": EndpointInfo("amap.search.places", "/v1/amap/search/places", True, False, None, "call", "0.12", "0.12", 20, {"query": "string", "city": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "place", "Amap place search", False, None),
     "amap.search.nearby_places": EndpointInfo("amap.search.nearby_places", "/v1/amap/search/nearby_places", True, False, None, "call", "0.12", "0.12", 20, {"query": "string", "location": "string", "cursor": "string", "view": "string", "fields": "string[]"}, "place", "Amap nearby place search", False, None),
     "company.list.app_filings": EndpointInfo("company.list.app_filings", "/v1/company/list/app_filings", True, False, None, "call", "0.028", "0.028", 20, {"company": "string", "brand": "string", "view": "string", "fields": "string[]"}, "icp_record", "App ICP filings by company", False, 160),
+    "xiaohongshu.list.hot_searches": EndpointInfo("xiaohongshu.list.hot_searches", "/v1/xiaohongshu/list/hot_searches", True, False, None, "call", "0.012", "0.012", 20, {"view": "string", "fields": "string[]"}, "trend", "Xiaohongshu hot searches", False, None),
 }
 
 # Ids endpoints had before their public ids, each with the public id it is now; they keep working.
@@ -2568,4 +2569,5 @@ ALIASES: Dict[str, str] = {
     "amap.places.search": "amap.search.places",
     "amap.places.search_nearby": "amap.search.nearby_places",
     "company.app_filings.list": "company.list.app_filings",
+    "xiaohongshu.hot_searches.list": "xiaohongshu.list.hot_searches",
 }

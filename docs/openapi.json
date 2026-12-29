@@ -2,14 +2,14 @@
   "openapi": "3.1.0",
   "info": {
     "title": "okdata API",
-    "version": "015056855dfb6312",
+    "version": "ab9421200032e7b4",
     "x-price-book": {
-      "version": "6075290e4dfe8967",
+      "version": "e75033fe2bad51e4",
       "effective_at": null,
       "currency": "USD"
     },
     "summary": "Public social data from 145 platforms, paid per call.",
-    "description": "1410 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, NodeSeek, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dewu (得物, POIZON), Zhuanzhuan (转转), Baidu Tieba, Douyu, Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, Truth Social, Snapchat, Kick, Yahoo Finance, Stock Analysis, Nasdaq, Company data, Realtor.com, Zillow, Crypto, Polymarket, Tokopedia, Trendyol, PTT, SEO data, Craigslist, Expedia, Nextdoor, XING, Lemmy, Mastodon, LowEndTalk, Odysee, Rumble, Tumblr, Dribbble, Gab, Kalshi, Eventbrite, Bing, DuckDuckGo, Web pages, Fanqie Novel (番茄小说), Weidian (微店), Coupang, Wildberries, Agoda, Behance, Roblox, Mercari, Ozon, Amap (高德地图), All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book 6075290e4dfe8967.",
+    "description": "1411 endpoints on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Bilibili, Weibo, TikTok, X (Twitter), YouTube, Meta Ad Library, Google, Instagram, Reddit, Kuaishou, Zhihu, WeChat Channels, WeChat Search, Facebook, LinkedIn, Threads, Telegram, Pinterest, Flickr, Amazon, AliExpress, Taobao & Tmall, 1688, Xianyu (Goofish), JD.com, Douyin Shop, Toutiao, Xigua Video, Baidu, Bluesky, App Store, Twitch, Douban Movie, IMDb, Youku, Lemon8, Xiaoyuzhou (小宇宙), Apple Podcasts, Pipixia (皮皮虾), NetEase Cloud Music, iQiyi, Hongguo (Hongguo Short Drama), Hupu (虎扑), V2EX, NodeSeek, sspai (少数派), Eastmoney Guba (东方财富股吧), Bangumi (番组计划), Maoyan (猫眼), Dianping (大众点评), Meituan (美团), Pinduoduo (拼多多), Juejin (稀土掘金), Dewu (得物, POIZON), Zhuanzhuan (转转), Baidu Tieba, Douyu, Dongchedi (懂车帝), Autohome (汽车之家), Yiche (易车), Baijiahao (百家号), Chinese news, Chinese companies, AI search, Shopee, eBay, Trustpilot, G2, Yelp, Tripadvisor, Google Play, Similarweb, Walmart, Etsy, Temu, GitHub, Dailymotion, SoundCloud, Spotify, Medium, Substack, Naver, Booking.com, Glassdoor, Indeed, Airbnb, Product Hunt, Hugging Face, arXiv, Hacker News, Discourse forums, Discord, Steam, DeviantArt, Alibaba.com, Wikipedia, Lobsters, VK (VKontakte), Upwork, Truth Social, Snapchat, Kick, Yahoo Finance, Stock Analysis, Nasdaq, Company data, Realtor.com, Zillow, Crypto, Polymarket, Tokopedia, Trendyol, PTT, SEO data, Craigslist, Expedia, Nextdoor, XING, Lemmy, Mastodon, LowEndTalk, Odysee, Rumble, Tumblr, Dribbble, Gab, Kalshi, Eventbrite, Bing, DuckDuckGo, Web pages, Fanqie Novel (番茄小说), Weidian (微店), Coupang, Wildberries, Agoda, Behance, Roblox, Mercari, Ozon, Amap (高德地图), All platforms. One envelope, one error format, prices in US dollars per call or per item. A call that reached the platform is charged even when the answer is empty, not found or failed; one refused before that is not. Price book e75033fe2bad51e4.",
     "contact": {
       "name": "okdata",
       "url": "https://okdata.online"
@@ -51561,7 +51561,7 @@
                         "text": "研磨很均匀，声音不大，出差带着方便。",
                         "translation": "Great grinder, the espresso comes out much better.",
                         "published_at": "2026-11-15T15:09:00Z",
-                        "author_name": "t***f",
+                        "author_name": null,
                         "variant": "颜色分类:杏色磨豆机",
                         "images": [
                           "https://cdn.example.com/review/1.jpg"
@@ -58767,10 +58767,10 @@
             "name": "query",
             "in": "query",
             "required": true,
-            "description": "Keywords, as a person would type them into the platform search box.",
+            "description": "Search words, up to 60 characters, as a person would type them into 1688's search box; & = < > \" and \\ count as spaces.",
             "schema": {
               "type": "string",
-              "description": "Keywords, as a person would type them into the platform search box.",
+              "description": "Search words, up to 60 characters, as a person would type them into 1688's search box; & = < > \" and \\ count as spaces.",
               "examples": [
                 "保温杯"
               ]
@@ -271768,7 +271768,7 @@
       "get": {
         "operationId": "coupang_get_product",
         "summary": "Coupang Korea product and price history",
-        "description": "One Coupang Korea product by its link: title, price in won, picture, star rating, number of reviews and the seller's name; ext has the stock status, the unit price, the delivery label and whether it ships by Rocket delivery, and its price history: the all-time low and high, the 3-week average and how far the price is from it in percent, whether it is at its all-time low, the last price change and a one-line price summary in Korean.\n\nPrice: $0.005 per call. 1,000 calls cost $5.00. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "description": "One Coupang Korea product by its link: title, price in won, picture, star rating, number of reviews and the seller's name; ext has the stock status, the unit price, the delivery label and whether it ships by Rocket delivery, and its price history: the all-time low and high, the 3-week average and how far the price is from it in percent, whether it is at its all-time low, the last price change and a one-line price summary in Korean. Some answers come without the price history and unit price; those have the price before discount, the seller's shop link, the option, brand and category path instead.\n\nPrice: $0.005 per call. 1,000 calls cost $5.00. A call that reached the platform is charged even when it is empty, not found or failed.",
         "tags": [
           "coupang"
         ],
@@ -301603,6 +301603,182 @@
         "x-batch-max": null,
         "x-cursor-ttl-seconds": null,
         "x-snapshot-seconds": null
+      }
+    },
+    "/v1/xiaohongshu/list/hot_searches": {
+      "get": {
+        "operationId": "xiaohongshu_list_hot_searches",
+        "summary": "Xiaohongshu hot searches",
+        "description": "Xiaohongshu's hot search list (小红书热搜) right now: usually 20 searches in rank order, all in one answer, each with the heat Xiaohongshu shows for it, a link to its search results and, in ext.label, the tag the board gives it (热, 新) when it has one. Where Xiaohongshu shows a rounded figure (920.8w), heat is that figure as a whole number (9,208,000) and ext.heat_estimated is true; ext.read_at is when the list was read, up to about an hour before the call. These are searches, not notes: the notes for one are xiaohongshu.search.notes. The hot topics Xiaohongshu suggests to creators are another board, xiaohongshu.list.trends.\n\nPrice: $0.012 per call. 1,000 items take about 50 calls: $0.60. A call that reached the platform is charged even when it is empty, not found or failed.",
+        "tags": [
+          "xiaohongshu"
+        ],
+        "parameters": [
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "schema": {
+              "type": "string",
+              "description": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+              "enum": [
+                "brief",
+                "compact",
+                "standard",
+                "full"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "name": "fields",
+            "in": "query",
+            "required": false,
+            "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "description": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+              "examples": [
+                [
+                  "id",
+                  "text",
+                  "metrics.likes"
+                ]
+              ]
+            },
+            "style": "form",
+            "explode": false
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A page of trend objects.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrendListResponse"
+                },
+                "example": {
+                  "code": "ok",
+                  "request_id": "0f6c2a8e-4b1d-4e0a-9a51-3c7d2b9e1f20",
+                  "data": {
+                    "items": [
+                      {
+                        "rank": 1,
+                        "name": "秋冬叠穿",
+                        "heat": 925000,
+                        "url": null,
+                        "platform": "xiaohongshu"
+                      }
+                    ]
+                  },
+                  "page": {
+                    "next_cursor": null,
+                    "cursor_expires_at": null,
+                    "has_more": false,
+                    "returned": 1
+                  },
+                  "warnings": [],
+                  "meta": {
+                    "capability": "xiaohongshu.list.hot_searches",
+                    "result_status": "complete",
+                    "billing": {
+                      "amount": "0.012",
+                      "currency": "USD",
+                      "balance_after": "9.988"
+                    },
+                    "unavailable": {},
+                    "cached": false,
+                    "replayed": false,
+                    "fetched_at": "2026-11-11T08:00:00Z"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/E400"
+          },
+          "401": {
+            "$ref": "#/components/responses/E401"
+          },
+          "402": {
+            "$ref": "#/components/responses/E402"
+          },
+          "403": {
+            "$ref": "#/components/responses/E403"
+          },
+          "404": {
+            "$ref": "#/components/responses/E404"
+          },
+          "409": {
+            "$ref": "#/components/responses/E409"
+          },
+          "410": {
+            "$ref": "#/components/responses/E410"
+          },
+          "429": {
+            "$ref": "#/components/responses/E429"
+          },
+          "500": {
+            "$ref": "#/components/responses/E500"
+          },
+          "502": {
+            "$ref": "#/components/responses/E502"
+          },
+          "503": {
+            "$ref": "#/components/responses/E503"
+          },
+          "504": {
+            "$ref": "#/components/responses/E504"
+          }
+        },
+        "externalDocs": {
+          "url": "https://okdata.online/apis/xiaohongshu/hot_searches/list/"
+        },
+        "x-price": {
+          "unit": "call",
+          "amount": "0.012",
+          "max_per_call": "0.012",
+          "currency": "USD"
+        },
+        "x-charges": {
+          "minimum": null,
+          "when_empty": "0.012",
+          "when_not_found": "0"
+        },
+        "x-status": "preview",
+        "x-short": "Xiaohongshu hot searches",
+        "x-group": "Hot searches",
+        "x-aliases": {
+          "en": [
+            "xiaohongshu hot search",
+            "rednote hot search",
+            "xiaohongshu trending searches",
+            "xiaohongshu hot search list"
+          ],
+          "zh": [
+            "小红书热搜",
+            "小红书热搜榜",
+            "小红书热搜词",
+            "小红书搜索热榜"
+          ]
+        },
+        "x-category": "social",
+        "x-role": null,
+        "x-one-of": [],
+        "x-post": false,
+        "x-batch-max": null,
+        "x-cursor-ttl-seconds": null,
+        "x-snapshot-seconds": 600
       }
     },
     "/v1/catalog": {

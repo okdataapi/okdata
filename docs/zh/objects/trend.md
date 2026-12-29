@@ -82,3 +82,4 @@
 - [Naver 搜索联想词](https://okdata.online/zh/apis/naver/suggestions/list/) (`naver.list.search_suggestions`): $0.0035/次 · 每页约 10 条榜单
 - [Google 地图搜索联想词](https://okdata.online/zh/apis/google/maps/suggestions/list/) (`google.list.maps_suggestions`): $0.0025/次 · 每页约 5 条榜单
 - [微博今日热搜](https://okdata.online/zh/apis/weibo/trends/today/list/) (`weibo.list.today_trends`): $0.0025/次 · 每页约 50 条榜单
+- [小红书热搜榜](https://okdata.online/zh/apis/xiaohongshu/hot_searches/list/) (`xiaohongshu.list.hot_searches`): $0.012/次 · 每页约 20 条榜单

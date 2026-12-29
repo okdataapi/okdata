@@ -2,7 +2,7 @@
 
 <!-- Generated from the okdata catalog by scripts/export-public.mjs in the okdata monorepo. Do not edit by hand. -->
 
-1410 endpoints on 145 platforms take calls today, catalog revision 015056855dfb6312, price book 6075290e4dfe8967. The 30 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
+1411 endpoints on 145 platforms take calls today, catalog revision ab9421200032e7b4, price book e75033fe2bad51e4. The 30 that do not take calls right now are left out here; [catalog.json](catalog.json) has every endpoint and marks them paused. The same pages are at https://okdata.online/apis/. 中文在下面。
 
 ## Files for agents and code
 
@@ -426,6 +426,7 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | [Xiaohongshu shop: related products](apis/xiaohongshu/shop/products/related.md) | `xiaohongshu.related.shop_products` | $0.022 per call · about 20 products per page |
 | [Xiaohongshu shop product review summary](apis/xiaohongshu/shop/products/review_summary/get.md) | `xiaohongshu.get.shop_product_review_summary` | $0.022 per call |
 | [Xiaohongshu PGY note components](apis/xiaohongshu/pgy/notes/components/get.md) | `xiaohongshu.get.pgy_note_components` | $0.045 per call |
+| [Xiaohongshu hot searches](apis/xiaohongshu/hot_searches/list.md) | `xiaohongshu.list.hot_searches` | $0.012 per call · about 20 board entries per page |
 
 **WeChat Official Accounts**
 
@@ -2331,6 +2332,7 @@ Copies of the pages on https://okdata.online, each opening with the link to its 
 | [小红书商城相关商品](zh/apis/xiaohongshu/shop/products/related.md) | `xiaohongshu.related.shop_products` | $0.022/次 · 每页约 20 个商品 |
 | [小红书商城商品评价概览](zh/apis/xiaohongshu/shop/products/review_summary/get.md) | `xiaohongshu.get.shop_product_review_summary` | $0.022/次 |
 | [小红书蒲公英笔记组件](zh/apis/xiaohongshu/pgy/notes/components/get.md) | `xiaohongshu.get.pgy_note_components` | $0.045/次 |
+| [小红书热搜榜](zh/apis/xiaohongshu/hot_searches/list.md) | `xiaohongshu.list.hot_searches` | $0.012/次 · 每页约 20 条榜单 |
 
 **微信公众号**
 

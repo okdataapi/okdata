@@ -1,8 +1,8 @@
 {
-  "revision": "015056855dfb6312",
-  "priceBook": "6075290e4dfe8967",
+  "revision": "ab9421200032e7b4",
+  "priceBook": "e75033fe2bad51e4",
   "prices": {
-    "version": "6075290e4dfe8967",
+    "version": "e75033fe2bad51e4",
     "effectiveAt": null,
     "currency": "USD"
   },
@@ -31907,8 +31907,8 @@
           "required": true,
           "example": "保温杯",
           "description": {
-            "en": "Keywords, as a person would type them into the platform search box.",
-            "zh": "关键词，和在平台搜索框里输入的一样。"
+            "en": "Search words, up to 60 characters, as a person would type them into 1688's search box; & = < > \" and \\ count as spaces.",
+            "zh": "关键词，最多 60 个字，和在 1688 搜索框里输入的一样；& = < > \" 和 \\ 按空格处理。"
           }
         },
         {
@@ -145121,8 +145121,8 @@
         "zh": "Coupang 酷澎韩国商品和价格走势"
       },
       "summary": {
-        "en": "One Coupang Korea product by its link: title, price in won, picture, star rating, number of reviews and the seller's name; ext has the stock status, the unit price, the delivery label and whether it ships by Rocket delivery, and its price history: the all-time low and high, the 3-week average and how far the price is from it in percent, whether it is at its all-time low, the last price change and a one-line price summary in Korean.",
-        "zh": "按链接取 Coupang 酷澎韩国站的一个商品：标题、价格（韩元）、图片、星级、评价数和卖家名；ext 里有库存状态、单位价格、配送标签和是否火箭配送，以及价格走势：历史最低价和最高价、近 3 周均价和当前价相对它的涨跌百分比、是否为历史最低价、最近一次调价和一句话价格总结（韩文）。"
+        "en": "One Coupang Korea product by its link: title, price in won, picture, star rating, number of reviews and the seller's name; ext has the stock status, the unit price, the delivery label and whether it ships by Rocket delivery, and its price history: the all-time low and high, the 3-week average and how far the price is from it in percent, whether it is at its all-time low, the last price change and a one-line price summary in Korean. Some answers come without the price history and unit price; those have the price before discount, the seller's shop link, the option, brand and category path instead.",
+        "zh": "按链接取 Coupang 酷澎韩国站的一个商品：标题、价格（韩元）、图片、星级、评价数和卖家名；ext 里有库存状态、单位价格、配送标签和是否火箭配送，以及价格走势：历史最低价和最高价、近 3 周均价和当前价相对它的涨跌百分比、是否为历史最低价、最近一次调价和一句话价格总结（韩文）。部分结果不带价格走势和单位价格，这时改为给出折前价、卖家店铺链接、规格、品牌和类目路径。"
       },
       "params": [
         {
@@ -161124,6 +161124,99 @@
         "company.app_filings.list"
       ],
       "path": "/v1/company/list/app_filings"
+    },
+    {
+      "method": "GET",
+      "post": false,
+      "batchMax": null,
+      "status": "preview",
+      "maxCharge": "0.012",
+      "minimum": null,
+      "chargeWhenEmpty": "0.012",
+      "chargeWhenNotFound": "0",
+      "short": {
+        "en": "Xiaohongshu hot searches",
+        "zh": "小红书热搜榜"
+      },
+      "group": {
+        "en": "Hot searches",
+        "zh": "热搜"
+      },
+      "aliases": {
+        "en": [
+          "xiaohongshu hot search",
+          "rednote hot search",
+          "xiaohongshu trending searches",
+          "xiaohongshu hot search list"
+        ],
+        "zh": [
+          "小红书热搜",
+          "小红书热搜榜",
+          "小红书热搜词",
+          "小红书搜索热榜"
+        ]
+      },
+      "category": "social",
+      "role": null,
+      "oneOf": [],
+      "cursorTtlSeconds": null,
+      "snapshotSeconds": 600,
+      "waitSeconds": null,
+      "paused": false,
+      "id": "xiaohongshu.list.hot_searches",
+      "platform": "xiaohongshu",
+      "object": "trend",
+      "list": true,
+      "pageSize": 20,
+      "unit": "call",
+      "price": "0.012",
+      "title": {
+        "en": "Xiaohongshu hot searches",
+        "zh": "小红书热搜榜"
+      },
+      "summary": {
+        "en": "Xiaohongshu's hot search list (小红书热搜) right now: usually 20 searches in rank order, all in one answer, each with the heat Xiaohongshu shows for it, a link to its search results and, in ext.label, the tag the board gives it (热, 新) when it has one. Where Xiaohongshu shows a rounded figure (920.8w), heat is that figure as a whole number (9,208,000) and ext.heat_estimated is true; ext.read_at is when the list was read, up to about an hour before the call. These are searches, not notes: the notes for one are xiaohongshu.search.notes. The hot topics Xiaohongshu suggests to creators are another board, xiaohongshu.list.trends.",
+        "zh": "小红书当前的热搜榜：通常 20 个搜索词，按排名一次返回，每条带小红书显示的热度和搜索结果页链接，榜上给了标（热、新）的在 ext.label。小红书只显示约数（如 920.8w）时，heat 是换算成的整数（9,208,000），ext.heat_estimated 为 true；ext.read_at 是读取榜单的时间，最多比这次调用早约 1 小时。这些是搜索词，不是笔记：某个词下的笔记用 xiaohongshu.search.notes。小红书推荐给创作者的热点话题是另一张榜，用 xiaohongshu.list.trends。"
+      },
+      "params": [
+        {
+          "name": "view",
+          "type": "string",
+          "required": false,
+          "enum": [
+            "brief",
+            "compact",
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": {
+            "en": "How much of each object comes back. brief: IDs, title, the first 100 characters of the text, link, time and the main counts, for scanning a list (then get what you need by ID). compact leaves out empty fields and cuts long text at 500 characters. full adds platform-specific fields under ext.",
+            "zh": "返回多少字段。brief：只给 ID、标题、正文前 100 字、链接、时间和主要数字，适合先扫一遍列表，再按 ID 取详情；compact 去掉空字段、长正文截到 500 字；full 会在 ext 里带上平台特有字段。"
+          }
+        },
+        {
+          "name": "fields",
+          "type": "string[]",
+          "required": false,
+          "example": [
+            "id",
+            "text",
+            "metrics.likes"
+          ],
+          "description": {
+            "en": "Fields to keep, by path (author.name), to save tokens. In a query string: comma-separated.",
+            "zh": "只保留这些字段，按路径写（如 author.name），用来省 token。放在查询参数里时用逗号分隔。"
+          }
+        }
+      ],
+      "jobs": [
+        "trend-research"
+      ],
+      "previousIds": [
+        "xiaohongshu.hot_searches.list"
+      ],
+      "path": "/v1/xiaohongshu/list/hot_searches"
     }
   ]
 }

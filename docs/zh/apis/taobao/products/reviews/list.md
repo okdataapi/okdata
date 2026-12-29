@@ -128,7 +128,7 @@ console.log('cost: $' + body.meta.billing.amount);
         "text": "研磨很均匀，声音不大，出差带着方便。",
         "translation": "Great grinder, the espresso comes out much better.",
         "published_at": "2026-11-15T15:09:00Z",
-        "author_name": "t***f",
+        "author_name": null,
         "variant": "颜色分类:杏色磨豆机",
         "images": [
           "https://cdn.example.com/review/1.jpg"

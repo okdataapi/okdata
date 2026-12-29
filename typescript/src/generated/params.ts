@@ -2381,7 +2381,7 @@ export type Alibaba1688ListShopRankingCategoriesParams = CommonParams;
 
 /** Parameters of 1688 dropshipping picks (`alibaba_1688.search.dropship_products`). */
 export type Alibaba1688SearchDropshipProductsParams = CommonParams & {
-  /** Keywords, as a person would type them into the platform search box. Example: `保温杯`. */
+  /** Search words, up to 60 characters, as a person would type them into 1688's search box; & = < > " and \ count as spaces. Example: `保温杯`. */
   query: string;
   /** 1688's order (the default), price low to high or high to low, most dropship units in 30 or 7 days, or newest. Default `default`. */
   sort?: 'default' | 'price_asc' | 'price_desc' | 'dropship_sales_30d' | 'dropship_sales_7d' | 'newest';
@@ -11720,6 +11720,9 @@ export type CompanyListAppFilingsParams = CommonParams & {
   brand?: string;
 };
 
+/** Parameters of Xiaohongshu hot searches (`xiaohongshu.list.hot_searches`). */
+export type XiaohongshuListHotSearchesParams = CommonParams;
+
 /** @deprecated The previous name of DouyinSearchVideosParams (`douyin.videos.search` is now `douyin.search.videos`). */
 export type DouyinVideosSearchParams = DouyinSearchVideosParams;
 
@@ -15061,3 +15064,6 @@ export type AmapPlacesSearchNearbyParams = AmapSearchNearbyPlacesParams;
 
 /** @deprecated The previous name of CompanyListAppFilingsParams (`company.app_filings.list` is now `company.list.app_filings`). */
 export type CompanyAppFilingsListParams = CompanyListAppFilingsParams;
+
+/** @deprecated The previous name of XiaohongshuListHotSearchesParams (`xiaohongshu.hot_searches.list` is now `xiaohongshu.list.hot_searches`). */
+export type XiaohongshuHotSearchesListParams = XiaohongshuListHotSearchesParams;

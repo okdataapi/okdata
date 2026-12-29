@@ -42,7 +42,7 @@ print(f"{items} notes for {spent} USD; null fields: {sorted(nulls)}")
 
 ## okdata against the same list, honestly
 
-- **Coverage:** 1412 endpoints on 148 platforms, including [Xiaohongshu note search](/apis/xiaohongshu/notes/search/), [TikTok video comments](/apis/tiktok/videos/comments/list/) and [Official Account article history](/apis/wechat_mp/accounts/articles/list/) ($0.028 a page).
+- **Coverage:** 1413 endpoints on 148 platforms, including [Xiaohongshu note search](/apis/xiaohongshu/notes/search/), [TikTok video comments](/apis/tiktok/videos/comments/list/) and [Official Account article history](/apis/wechat_mp/accounts/articles/list/) ($0.028 a page).
 - **Billing:** per call from $0.00033, empty or failed answers that reached the platform billed like any call, bad-parameter refusals free, 24-hour idempotent replays, balance that does not expire.
 - **Status:** every endpoint is marked beta, and there is no written SLA yet.
 - **Data:** public only; null fields listed in `meta.unavailable`; read time in `meta.fetched_at`.

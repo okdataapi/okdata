@@ -82,3 +82,4 @@ The same shape on every platform. A field a platform does not have is null, and 
 - [Naver search suggestions](https://okdata.online/apis/naver/suggestions/list/) (`naver.list.search_suggestions`): $0.0035 per call · about 10 board entries per page
 - [Google Maps search suggestions](https://okdata.online/apis/google/maps/suggestions/list/) (`google.list.maps_suggestions`): $0.0025 per call · about 5 board entries per page
 - [Weibo hot searches of today](https://okdata.online/apis/weibo/trends/today/list/) (`weibo.list.today_trends`): $0.0025 per call · about 50 board entries per page
+- [Xiaohongshu hot searches](https://okdata.online/apis/xiaohongshu/hot_searches/list/) (`xiaohongshu.list.hot_searches`): $0.012 per call · about 20 board entries per page

@@ -13,7 +13,7 @@
 GPT 的 Actions 能调用 OpenAPI 文档描述的外部接口。okdata 的文档地址是 `https://okdata.online/openapi.json`。
 
 1. 在 GPT 编辑器里新增一个 Action，从这个地址导入文档。
-2. 删掉用不到的接口，只留三到五个，比如[微博热搜](/zh/apis/weibo/trends/list/)、[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)和[抖音视频搜索](/zh/apis/douyin/videos/search/)。别让 GPT 在全部 1412 个接口里猜。
+2. 删掉用不到的接口，只留三到五个，比如[微博热搜](/zh/apis/weibo/trends/list/)、[小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)和[抖音视频搜索](/zh/apis/douyin/videos/search/)。别让 GPT 在全部 1413 个接口里猜。
 3. 认证方式选 API Key，类型选 Bearer，填入你的 key。
 4. 在指令里写明：每次调用都带 `fields`，超过五次调用先报预估费用。
 

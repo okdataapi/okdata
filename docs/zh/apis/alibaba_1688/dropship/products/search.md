@@ -19,7 +19,7 @@
 
 | 参数名 | 类型 | 必填 | 默认值 | 说明 |
 |---|---|---|---|---|
-| `query` | string | 是 |  | 关键词，和在平台搜索框里输入的一样。（例：`保温杯`） |
+| `query` | string | 是 |  | 关键词，最多 60 个字，和在 1688 搜索框里输入的一样；& = < > " 和 \ 按空格处理。（例：`保温杯`） |
 | `sort` | string: default / price_asc / price_desc / dropship_sales_30d / dropship_sales_7d / newest | 否 | `default` | 综合排序（默认）、价格从低到高或从高到低、近 30 天或 7 天代发件数最多，或最新。 |
 | `price_min` | string | 否 |  | 最低价（元），含。（例：`50`） |
 | `price_max` | string | 否 |  | 最高价（元），含。（例：`300`） |

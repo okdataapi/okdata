@@ -1,6 +1,6 @@
 {
-  "revision": "015056855dfb6312",
-  "price_book": "6075290e4dfe8967",
+  "revision": "ab9421200032e7b4",
+  "price_book": "e75033fe2bad51e4",
   "effective_at": null,
   "currency": "USD",
   "rules": {
@@ -22571,6 +22571,22 @@
       "charge_when_not_found": "0",
       "batch_max": null,
       "per_1000_items": "1.4",
+      "status": "preview"
+    },
+    {
+      "id": "xiaohongshu.list.hot_searches",
+      "platform": "xiaohongshu",
+      "method": "GET",
+      "path": "/v1/xiaohongshu/list/hot_searches",
+      "unit": "call",
+      "price": "0.012",
+      "max_charge": "0.012",
+      "page_size": 20,
+      "minimum": null,
+      "charge_when_empty": "0.012",
+      "charge_when_not_found": "0",
+      "batch_max": null,
+      "per_1000_items": "0.6",
       "status": "preview"
     }
   ]

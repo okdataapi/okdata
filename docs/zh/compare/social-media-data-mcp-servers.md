@@ -32,7 +32,7 @@ Claude、Cursor、ChatGPT 这类 AI 客户端，靠 MCP 服务器拿到自己原
 | 浏览器自动化 MCP（开源） | 浏览器里登录了什么就能用什么：持久化 profile 会保存登录信息，也可以连接你已经打开的标签页 | 浏览器里你能做的它都能做 | 本机，一般用 Node.js 启动 | 任意网站 | 免费；无障碍树（accessibility tree）这类网页快照放进模型上下文会很占篇幅 |
 | 自己的爬虫包一层 MCP | 一般要用爬虫需要的平台账号 | 看你怎么实现 | 你部署在哪就在哪 | 爬虫覆盖什么就是什么 | 服务器、代理和维护都是你的 |
 | 其他托管的社媒数据 MCP | 一般是 API key | 查看服务商的工具列表 | 服务商的地址 | 查看服务商的接口列表 | 查看服务商的价格和计费条款 |
-| okdata | 不需要，`Authorization` 请求头里放一个 API key | 不能，只读公开数据 | 托管，Streamable HTTP，地址 `https://api.okdata.online/mcp` | 148 个平台、1412 个接口，含抖音、小红书和微信 | `find`、`describe` 免费；`call` 按接口价格计费，请求到了平台的空结果和出错也计费 |
+| okdata | 不需要，`Authorization` 请求头里放一个 API key | 不能，只读公开数据 | 托管，Streamable HTTP，地址 `https://api.okdata.online/mcp` | 148 个平台、1413 个接口，含抖音、小红书和微信 | `find`、`describe` 免费；`call` 按接口价格计费，请求到了平台的空结果和出错也计费 |
 
 ## okdata 的不同之处
 

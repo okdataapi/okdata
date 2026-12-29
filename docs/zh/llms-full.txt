@@ -1,8 +1,8 @@
 # okdata：全部接口
 
-> 全部 1410 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
+> 全部 1411 个接口，一行一个：名称（链接到完整说明的 Markdown）、请求、价格和返回内容。调用、计费和错误处理所有接口都一样，见 https://okdata.online/zh/llms.txt
 
-接口目录 015056855dfb6312，价目表 6075290e4dfe8967。 English: https://okdata.online/llms-full.txt
+接口目录 ab9421200032e7b4，价目表 e75033fe2bad51e4。 English: https://okdata.online/llms-full.txt
 
 ## 抖音
 
@@ -161,6 +161,7 @@
 - [小红书商城相关商品](https://okdata.online/zh/apis/xiaohongshu/shop/products/related.md) `GET /v1/xiaohongshu/related/shop_products` $0.022/次 · 每页约 20 个商品。按商品 ID（与 xiaohongshu.get.shop_product 相同）取小红书商城在这件商品旁推荐的相关商品，每页 20 件：商品 ID、链接、标题、价格（元）、图片和店铺 ID；ext 里有卡片上显示的全店销量（全店已售…）。
 - [小红书商城商品评价概览](https://okdata.online/zh/apis/xiaohongshu/shop/products/review_summary/get.md) `GET /v1/xiaohongshu/get/shop_product_review_summary` $0.022/次。小红书商城商品的评价汇总：评价总数、商城展示的评分、各星级的评价数、好评数、差评数和带图评价数、回头客评价数（在 ext），以及概括评价的标签。好评、差评这几类的数量以商城展示为准，这次没展示的为 null。没有评价的商品，或 ID 对不上任何商品时，评价数为 0。
 - [小红书蒲公英笔记组件](https://okdata.online/zh/apis/xiaohongshu/pgy/notes/components/get.md) `GET /v1/xiaohongshu/get/pgy_note_components` $0.045/次。按笔记 ID 取品牌通过蒲公英挂在一篇小红书笔记上的组件：正文里的搜索词组件、评论区顶部的组件卡和笔记底部的组件（大多数笔记没有），每个返回类型、名称、搜索词、文案、按钮、App 内跳转链接和品牌账号。笔记没有某个组件时那一项为 null，一个组件都没有时三项都是 null。组件的点击率档位用 xiaohongshu.get.pgy_note（component_clicks）。
+- [小红书热搜榜](https://okdata.online/zh/apis/xiaohongshu/hot_searches/list.md) `GET /v1/xiaohongshu/list/hot_searches` $0.012/次 · 每页约 20 条榜单。小红书当前的热搜榜：通常 20 个搜索词，按排名一次返回，每条带小红书显示的热度和搜索结果页链接，榜上给了标（热、新）的在 ext.label。小红书只显示约数（如 920.8w）时，heat 是换算成的整数（9,208,000），ext.heat_estimated 为 true；ext.read_at 是读取榜单的时间，最多比这次调用早约 1 小时。这些是搜索词，不是笔记：某个词下的笔记用 xiaohongshu.search.notes。小红书推荐给创作者的热点话题是另一张榜，用 xiaohongshu.list.trends。
 
 ## 微信公众号
 
@@ -1791,7 +1792,7 @@
 
 - [Coupang 酷澎韩国类目商品](https://okdata.online/zh/apis/coupang/categories/products/list.md) `GET /v1/coupang/list/category_products` $0.06/次 · 每页约 32 个商品。Coupang 酷澎韩国站某个一级类目的商品，每页约 32 个，按商店的顺序：商品 ID、标题、链接、图片、价格（韩元）和星级；ext 里有排名、规格 ID 和卖家上架 ID、折扣百分比、是否为历史最低价、是否即将售罄。部分商品带评价数。某页不满 32 个不代表到底。
 - [Coupang 酷澎韩国热销和降价商品](https://okdata.online/zh/apis/coupang/products/popular/list.md) `GET /v1/coupang/list/popular_products` $0.06/次 · 每页约 32 个商品。Coupang 酷澎韩国站当下的热销商品（一页）、刚降价的商品，或低于平时价格的商品，每页约 32 个：商品 ID、标题、链接、图片、价格（韩元）和星级；ext 里有排名、规格 ID 和卖家上架 ID、折扣百分比、是否为历史最低价、是否即将售罄。部分商品带评价数。
-- [Coupang 酷澎韩国商品和价格走势](https://okdata.online/zh/apis/coupang/products/get.md) `GET /v1/coupang/get/product` $0.005/次。按链接取 Coupang 酷澎韩国站的一个商品：标题、价格（韩元）、图片、星级、评价数和卖家名；ext 里有库存状态、单位价格、配送标签和是否火箭配送，以及价格走势：历史最低价和最高价、近 3 周均价和当前价相对它的涨跌百分比、是否为历史最低价、最近一次调价和一句话价格总结（韩文）。
+- [Coupang 酷澎韩国商品和价格走势](https://okdata.online/zh/apis/coupang/products/get.md) `GET /v1/coupang/get/product` $0.005/次。按链接取 Coupang 酷澎韩国站的一个商品：标题、价格（韩元）、图片、星级、评价数和卖家名；ext 里有库存状态、单位价格、配送标签和是否火箭配送，以及价格走势：历史最低价和最高价、近 3 周均价和当前价相对它的涨跌百分比、是否为历史最低价、最近一次调价和一句话价格总结（韩文）。部分结果不带价格走势和单位价格，这时改为给出折前价、卖家店铺链接、规格、品牌和类目路径。
 - [Coupang 酷澎台湾商品搜索](https://okdata.online/zh/apis/coupang/products/search.md) `GET /v1/coupang/search/products` $0.06/次 · 每页约 25 个商品。按关键词搜 Coupang 酷澎台湾站的商品，每页约 25 个：商品 ID、标题、链接、图片和价格（新台币）；ext 里有排名、规格 ID 和卖家上架 ID、各规格的最低价和最高价、是否已下架。按价格排序时只有一页 30 个。某页不满 25 个不代表到底。
 - [Coupang 酷澎韩国商品搜索](https://okdata.online/zh/apis/coupang/products/search_korea.md) `GET /v1/coupang/search/korea_products` $0.0035/次 · 每页约 60 个商品。按关键词搜 Coupang 酷澎韩国站的商品，一次最多 60 个：商品 ID、标题、链接、图片、价格和原价（韩元）、星级和评价数；ext 里有排名、规格 ID 和卖家上架 ID、折扣百分比、单位价格、配送标签（ROCKET、TOMORROW 等）、配送和预计送达说明（韩文）、可得积分，以及是否海外直送（火箭直购）、是否售罄、是否为广告位。可按相关度、价格、销量或最新排序，可限定价格区间或只看火箭配送。没有第二页：换个排序或价格区间能看到其他商品。搜不到时 Coupang 会用其他热门商品填满页面，请核对标题。商品链接可传给 coupang.get.product 查价格走势。
 - [Coupang 酷澎台湾畅销榜](https://okdata.online/zh/apis/coupang/bestsellers/list.md) `GET /v1/coupang/list/bestsellers` $0.06/次 · 每页约 30 个商品。Coupang 酷澎台湾站某个类目的畅销榜，一次约 30 个，按商店的顺序：商品 ID、标题、链接、图片和价格（新台币）；ext 里有排名、类目、规格 ID 和卖家上架 ID、有立减时的立减后价格，以及是否火箭配送、是否海外直送、是否售罄、是否为推广位。

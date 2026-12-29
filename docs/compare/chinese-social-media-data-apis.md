@@ -68,7 +68,7 @@ All nine answers had the same shape, a list of posts with `text`, `author`, `pub
 | Open-source crawlers you run | Whatever the project supports, until the platform changes | Usually your own account, by QR code or cookie | Depends on the project | Free code; you pay for servers, proxies and accounts |
 | General-purpose scraping marketplaces | Depends on each scraper | Check whether a scraper asks for your cookies | Check the provider's docs | Per result or per run; check the pricing page |
 | Other per-call Chinese data APIs | Compare the endpoint lists; depth varies most on WeChat and on creator data | Usually an API key | Check the provider's docs | Often a CNY balance; check the smallest top-up and the currency |
-| okdata | 1412 endpoints on 148 platforms, 50 of them Chinese: search, comments, profiles, a creator's posts, Xingtu and Pugongying creator listings | None: one API key | Hosted MCP server at `https://api.okdata.online/mcp`; `find` and `describe` are free | A US-dollar balance, $0.20 trial credit, top-ups from $15 by card, Alipay or WeChat Pay |
+| okdata | 1413 endpoints on 148 platforms, 50 of them Chinese: search, comments, profiles, a creator's posts, Xingtu and Pugongying creator listings | None: one API key | Hosted MCP server at `https://api.okdata.online/mcp`; `find` and `describe` are free | A US-dollar balance, $0.20 trial credit, top-ups from $15 by card, Alipay or WeChat Pay |
 
 ## Where okdata differs
 

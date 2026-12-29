@@ -18,7 +18,7 @@
 - **微博、B 站、快手、知乎**：新闻和舆论、长视频、下沉市场、问答。
 - **电商**：淘宝天猫、1688、闲鱼、抖音电商的商品和评价。
 
-先把你的任务拆成五六个具体调用（比如「按关键词搜小红书笔记，再读前 20 篇的评论」），逐个核对有没有，别只看首页上的平台图标。okdata 上对应的是 [小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)、[抖音视频搜索](/zh/apis/douyin/videos/search/)、[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)、[星图达人搜索](/zh/apis/douyin/xingtu/creators/search/) 等，148 个平台共 1412 个接口。
+先把你的任务拆成五六个具体调用（比如「按关键词搜小红书笔记，再读前 20 篇的评论」），逐个核对有没有，别只看首页上的平台图标。okdata 上对应的是 [小红书笔记搜索](/zh/apis/xiaohongshu/notes/search/)、[抖音视频搜索](/zh/apis/douyin/videos/search/)、[公众号历史文章](/zh/apis/wechat_mp/accounts/articles/list/)、[星图达人搜索](/zh/apis/douyin/xingtu/creators/search/) 等，148 个平台共 1413 个接口。
 
 ## 2. 人在海外、没有国内账号，能不能用？
 

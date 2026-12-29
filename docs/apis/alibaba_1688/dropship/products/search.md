@@ -19,7 +19,7 @@ One call costs $0.06 and returns one page of about 50 products. Collecting 1,000
 
 | Name | Type | Required | Default | Description |
 |---|---|---|---|---|
-| `query` | string | yes |  | Keywords, as a person would type them into the platform search box. (e.g. `保温杯`) |
+| `query` | string | yes |  | Search words, up to 60 characters, as a person would type them into 1688's search box; & = < > " and \ count as spaces. (e.g. `保温杯`) |
 | `sort` | string: default / price_asc / price_desc / dropship_sales_30d / dropship_sales_7d / newest | no | `default` | 1688's order (the default), price low to high or high to low, most dropship units in 30 or 7 days, or newest. |
 | `price_min` | string | no |  | Lowest price in yuan, inclusive. (e.g. `50`) |
 | `price_max` | string | no |  | Highest price in yuan, inclusive. (e.g. `300`) |

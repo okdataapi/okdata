@@ -1,6 +1,6 @@
 # Coupang Korea product and price history API
 
-> One Coupang Korea product by its link: title, price in won, picture, star rating, number of reviews and the seller's name; ext has the stock status, the unit price, the delivery label and whether it ships by Rocket delivery, and its price history: the all-time low and high, the 3-week average and how far the price is from it in percent, whether it is at its all-time low, the last price change and a one-line price summary in Korean.
+> One Coupang Korea product by its link: title, price in won, picture, star rating, number of reviews and the seller's name; ext has the stock status, the unit price, the delivery label and whether it ships by Rocket delivery, and its price history: the all-time low and high, the 3-week average and how far the price is from it in percent, whether it is at its all-time low, the last price change and a one-line price summary in Korean. Some answers come without the price history and unit price; those have the price before discount, the seller's shop link, the option, brand and category path instead.
 
 Canonical page: https://okdata.online/apis/coupang/products/get/
 

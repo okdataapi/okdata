@@ -48,7 +48,7 @@ That is a 72-bag pack from Luckin Coffee's Tmall store at 259 yuan. Its first pa
 
 - **Remove default reviews first.** The auto-filled five-star text says nothing, and here it was 11 of 20. Filter it out before sentiment analysis or the share of positive reviews comes out too high.
 - **Sales are bands.** `sold` is a "1,000+" or "10,000+" figure, good for rough comparisons only.
-- **Buyer names are masked.** Taobao shows only part of the name and `author_name` is the same; analysis does not need it.
+- **No buyer names.** Reviews come without the reviewer's name, avatar or ID; analysis does not need them.
 - **Public reviews only.** Anything on the product page can be pulled. A shop's refund reasons or customer service chats stay in the seller's own back office.
 - **New products have few reviews.** Stop when `has_more` is false.
 

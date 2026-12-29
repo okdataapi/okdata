@@ -4,7 +4,7 @@ Canonical page: https://okdata.online/answers/langchain-mcp-social-data-tools/
 
 > Add Douyin, Xiaohongshu, X and other social data to a LangChain or LangGraph agent, as a hand-written tool or through langchain-mcp-adapters. Code, costs, limits.
 
-**Short answer: **Either wrap the endpoints you need as LangChain tools that call okdata over HTTP, or load the okdata MCP server with langchain-mcp-adapters and get the find, describe, call, read_more and account tools for all 1412 endpoints at once. Only data calls are billed, for example $0.045 per Xiaohongshu search page and $0.006 per X search page.
+**Short answer: **Either wrap the endpoints you need as LangChain tools that call okdata over HTTP, or load the okdata MCP server with langchain-mcp-adapters and get the find, describe, call, read_more and account tools for all 1413 endpoints at once. Only data calls are billed, for example $0.045 per Xiaohongshu search page and $0.006 per X search page.
 
 Pick the shape by how open the task is. A fixed pipeline, say "every morning, search Xiaohongshu for our three product names and summarize the new notes", is best served by one or two hand-written tools: small prompts, predictable calls, nothing for the model to explore. An open research agent that might need Douyin today and X tomorrow is better off with the MCP server, which lets it discover endpoints and prices by itself.
 
